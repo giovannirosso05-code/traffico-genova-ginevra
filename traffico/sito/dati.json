@@ -1,30 +1,107 @@
 {
- "aggiornato": "2026-11-28T20:41+00:00",
+ "aggiornato": "2026-11-28T20:56+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (319 cantieri)",
+  "Autostrade (cantieri)": "ok (320 cantieri)",
   "Francia": "ok (268 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "805101be95066c71",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 21:39 alle 22:24 del 28 novembre 2026 tra Svincolo Poggio Imperiale e Svincolo Termoli-Molise in direzione Pescara",
+   "id": "972a51afa9b91325",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 21:52 del 28 novembre 2026 tra Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio e Svincolo Rimini Nord in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-11-28T20:53:00Z",
+   "lat2": 44.08676,
+   "lon2": 12.46875,
+   "a": "Rimini Nord",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "101f2d05ac3d5cd3",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 21:50 alle 22:35 del 28 novembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
    "tipo": "lavori",
-   "quando": "2026-11-28T20:40:00Z",
-   "lat": 41.85226,
-   "lon": 15.3598,
-   "da": "Poggio Imperiale",
-   "lat2": 41.9983273,
-   "lon2": 14.9939366,
-   "a": "Termoli-Molise",
+   "quando": "2026-11-28T20:51:00Z",
+   "lat": 42.44882,
+   "lon": 12.34699,
+   "da": "Orte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 15.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "7418d0598dad9393",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 21:46 alle 22:30 del 28 novembre 2026 a Svincolo Modena Nord in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-11-28T20:47:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "34a93faf46fc3322",
+   "strada": "SS106radd Radd Jonica",
+   "testo": "code, senso unico alternato causa incidente tra Incrocio Torricella e Incrocio SS534",
+   "tipo": "incidente",
+   "quando": "2026-11-28T20:45:00Z",
+   "lat": 43.16722,
+   "lon": 12.18916,
+   "da": "Torricella"
+  },
+  {
+   "id": "4d355ddac87a3131",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "personale su strada causa lavori dalle 21:43 alle 22:28 del 28 novembre 2026 tra Svincolo Como Monte Olimpino e Svincolo Como Centro in direzione Lainate",
+   "tipo": "lavori",
+   "quando": "2026-11-28T20:44:00Z",
+   "lat": 45.82569,
+   "lon": 9.0454,
+   "da": "Como Monte Olimpino",
+   "lat2": 45.7799,
+   "lon2": 9.05094,
+   "a": "Como Centro",
+   "km": 6.1,
+   "dirlat": 45.57093,
+   "dirlon": 9.0270637,
+   "dir": "Lainate"
+  },
+  {
+   "id": "b86ca92495f820d9",
+   "strada": "SS693 SSV693 dei Laghi di Lesina e Varano",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 30 novembre 2026 alle 17:00 del 4 dicembre 2026 tra Svincolo Cagnano Varano - SS89 Garganica e Incrocio Carpino",
+   "tipo": "lavori",
+   "quando": "2026-11-28T20:43:00Z",
+   "lat": 41.8328848,
+   "lon": 15.7441133,
+   "da": "Cagnano Varano - SS89 Garganica",
+   "lat2": 41.85272,
+   "lon2": 15.83283,
+   "a": "Carpino",
    "indicativo": true,
-   "km": 41.2,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
+   "km": 9.2
+  },
+  {
+   "id": "53a08991435c3049",
+   "strada": "SS16 Adriatica",
+   "testo": "chiusura complanare causa lavori dalle 07:00 del 23 ottobre 2026 alle 17:00 del 11 dicembre 2026 a Incrocio S.Giorgio",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T20:40:00Z",
+   "lat": 45.86306,
+   "lon": 13.2063,
+   "da": "S.Giorgio"
   },
   {
    "id": "f9457ed27c3f815f",
@@ -82,20 +159,6 @@
    "indicativo": true
   },
   {
-   "id": "b8ae4ebc9d64fdad",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "carreggiata chiusa causa lavori tra 1,004 km dopo Svincolo Perugia Ovest-Ferro Di Cavallo e 1,558 km prima di Svincolo Perugia Centro-Prepo in direzione Perugia",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T20:27:00Z"
-  },
-  {
-   "id": "78435957306d167d",
-   "strada": "SS106radd Radd Jonica",
-   "testo": "code causa incidente con persone a Incrocio SS534",
-   "tipo": "incidente",
-   "quando": "2026-11-28T20:23:00Z"
-  },
-  {
    "id": "a7dbf1b1816dc9b9",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "perdita di carico dalle 21:20 del 28 novembre 2026 tra Svincolo Romagnano Sesia-Ghemme e Allacciamento A4 Torino-Trieste in direzione Genova Voltri",
@@ -149,13 +212,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "39550579a1b50d0a",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "carreggiata chiusa causa lavori tra 2,07 km prima di Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra e 1,533 km dopo Svincolo Perugia Staz.-San Faustino in direzione Raccordo Bettolle",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T20:17:00Z"
   },
   {
    "id": "9e88961e9fe26b59",
@@ -361,13 +417,6 @@
    "da": "Piona"
   },
   {
-   "id": "84be27d529ed65e8",
-   "strada": "SS16 Adriatica",
-   "testo": "incidente a Incrocio Variante Di Rimini in direzione Incrocio Padova",
-   "tipo": "incidente",
-   "quando": "2026-11-28T19:57:00Z"
-  },
-  {
    "id": "8db6cf786d651290",
    "strada": "A1 Diramazione Roma Nord",
    "testo": "veicolo fermo o in avaria dalle 20:53 del 28 novembre 2026 tra Allacciamento A90-GRA e Svincolo Settebagni in direzione autostrada Milano-Napoli",
@@ -485,23 +534,6 @@
    "lon": 8.839608,
    "da": "Induno Olona",
    "indicativo": true
-  },
-  {
-   "id": "3281a0c9a6690324",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 20:46 del 28 novembre 2026 tra Svincolo Cocullo e Svincolo Sulmona-Pratola Peligna in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-11-28T19:47:00Z",
-   "lat": 42.02332,
-   "lon": 13.78707,
-   "da": "Cocullo",
-   "lat2": 42.10791,
-   "lon2": 13.86504,
-   "a": "Sulmona-Pratola Peligna",
-   "km": 13.7,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "48c988042cb2dd22",
@@ -924,20 +956,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "c1b6c7e758b3a052",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "vento forte dalle 10:45 del 28 novembre 2026 tra Svincolo Ancona Sud e Svincolo Macerata",
-   "tipo": "meteo",
-   "quando": "2026-11-28T17:00:00Z",
-   "lat": 43.52657,
-   "lon": 13.51987,
-   "da": "Ancona Sud",
-   "lat2": 43.26612,
-   "lon2": 13.48932,
-   "a": "Macerata",
-   "km": 34.9
   },
   {
    "id": "be185e7c83cf787f",
@@ -6135,6 +6153,27 @@
    "lat2": 42.7657233596962,
    "lon2": 13.9320462728322,
    "km": 8.2
+  },
+  {
+   "id": "aspi964441",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Basso Lodigiano - Bivio A1/Fine Complanare Piacenza (dal km 49.77 al km 56.876) in direzione Napoli: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 23/09 04:58 al 31/12 05:01",
+   "tipo": "lavori",
+   "inizio": "2026-09-23T02:58+00:00",
+   "fine": "2026-12-31T04:01+00:00",
+   "corsie": "flesso a 2 corsie",
+   "lat": 45.1040206096756,
+   "lon": 9.69403583289842,
+   "da": "Basso Lodigiano - Bivio A1/Fine Complanare Piacenza",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.0582904158727,
+   "lon2": 9.74143405006956,
+   "km": 7.1,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi966740",
