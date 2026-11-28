@@ -1,19 +1,80 @@
 {
- "aggiornato": "2026-11-28T21:41+00:00",
+ "aggiornato": "2026-11-28T21:57+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (312 cantieri)",
+  "Autostrade (cantieri)": "ok (311 cantieri)",
   "Francia": "ok (272 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "527328c3357f7b70",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "veicolo contromano a Svincolo Paullo: SS415 Paullese-SS10 Padana Inferiore in direzione Allacciamento A1 Milano-Napoli",
+   "id": "85843e1b2be863e3",
+   "strada": "SS523 Del Colle Di Cento Croci",
+   "testo": "mezzi spargisale in azione tra 3,558 km dopo Incrocio Borgo Val Di Taro e 3,141 km prima di Incrocio Passo Di Cento Croci",
    "tipo": "altro",
-   "quando": "2026-11-28T21:41:00Z"
+   "quando": "2026-11-28T21:55:00Z",
+   "lat": 44.56778,
+   "lon": 9.95092,
+   "da": "Borgo Val Di Taro",
+   "lat2": 44.4216232,
+   "lon2": 9.6233346,
+   "a": "Passo Di Cento Croci",
+   "indicativo": true,
+   "km": 36.8
+  },
+  {
+   "id": "0015f2b9cb98024e",
+   "strada": "SS330 Di Buonviaggio",
+   "testo": "mezzi spargisale in azione tra 7 m dopo Rotatoria La Spezia - SS1 Aurelia e 2,118 km prima di Incrocio Albiano Magra",
+   "tipo": "altro",
+   "quando": "2026-11-28T21:53:00Z"
+  },
+  {
+   "id": "85d876084252bdd0",
+   "strada": "SS1 Via Aurelia",
+   "testo": "mezzi spargisale in azione tra 13,2 km dopo Incrocio Termo e 2,407 km prima di Incrocio Bracco - Sp35 Moneglia",
+   "tipo": "altro",
+   "quando": "2026-11-28T21:53:00Z",
+   "lat": 41.7294045,
+   "lon": 12.2908052,
+   "da": "Termo"
+  },
+  {
+   "id": "be2c219cafc97216",
+   "strada": "A25 Torano-Pescara",
+   "testo": "pioggia dalle 19:25 del 28 novembre 2026 tra Svincolo Cocullo e Allacciamento A14 Bologna-Taranto",
+   "tipo": "meteo",
+   "quando": "2026-11-28T21:53:00Z",
+   "lat": 42.02332,
+   "lon": 13.78707,
+   "da": "Cocullo"
+  },
+  {
+   "id": "702f467aae2580b2",
+   "strada": "SS10 Padana Inferiore",
+   "testo": "mezzi spargisale in azione tra Incrocio Le Mose e 441 m prima di Incrocio Cremona",
+   "tipo": "altro",
+   "quando": "2026-11-28T21:45:00Z",
+   "lat": 45.0398947,
+   "lon": 9.7525371,
+   "da": "Le Mose",
+   "lat2": 45.13872,
+   "lon2": 10.07075,
+   "a": "Cremona",
+   "indicativo": true,
+   "km": 32.7
+  },
+  {
+   "id": "c91f1192c73a5cb7",
+   "strada": "TG-PC Tangenziale Di Piacenza",
+   "testo": "mezzi spargisale in azione tra Svincolo Casello Piacenza Sud A1 Mi-Na e Svincolo Verza - SS45",
+   "tipo": "altro",
+   "quando": "2026-11-28T21:45:00Z",
+   "lat2": 45.0213353,
+   "lon2": 9.6784031,
+   "a": "Verza - SS45",
+   "indicativo": true
   },
   {
    "id": "ea8dc5c64ff17b9d",
@@ -31,32 +92,6 @@
    "dirlat": 43.4714722,
    "dirlon": 10.6797912,
    "dir": "Pisa"
-  },
-  {
-   "id": "8bf8f077e6cd4e57",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 22:37 del 28 novembre 2026 a Svincolo Vomero in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:38:00Z",
-   "lat": 40.84622,
-   "lon": 14.21609,
-   "da": "Vomero",
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
-  },
-  {
-   "id": "02c44462862e942c",
-   "strada": "R03 Raccordo Sicignano-Potenza",
-   "testo": "traffico rallentato causa incidente a Svincolo Buccino in direzione Potenza",
-   "tipo": "incidente",
-   "quando": "2026-11-28T21:33:00Z",
-   "lat": 40.61155,
-   "lon": 15.38543,
-   "da": "Buccino",
-   "dirlat": 40.517312,
-   "dirlon": 15.8216088,
-   "dir": "Potenza"
   },
   {
    "id": "e92f35201a0ce064",
@@ -167,36 +202,6 @@
    "quando": "2026-11-28T21:27:00Z"
   },
   {
-   "id": "972a51afa9b91325",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 21:52 del 28 novembre 2026 tra Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio e Svincolo Rimini Nord in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:27:00Z",
-   "lat2": 44.08676,
-   "lon2": 12.46875,
-   "a": "Rimini Nord",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "53d00b79d2c5787a",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 21:57 del 28 novembre 2026 tra Svincolo Monza e Barriera Di Milano Est in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:26:00Z",
-   "lat": 45.58347,
-   "lon": 9.25102,
-   "da": "Monza",
-   "lat2": 45.55581,
-   "lon2": 9.26861,
-   "a": "Milano Est",
-   "km": 4.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "f9d22804ccabcf27",
    "strada": "R01 Ramo Verde Tangenziale Di Bologna",
    "testo": "mezzi spargisale in azione dalle 22:24 del 28 novembre 2026 tra Svincolo Bologna Borgo Panigale e Allacciamento Tangenziale Di Bologna",
@@ -293,17 +298,6 @@
    "km": 126.9
   },
   {
-   "id": "e75dfbd7980fc505",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 22:19 del 28 novembre 2026 a Svincolo Termoli-Molise",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:21:00Z",
-   "lat": 41.9983273,
-   "lon": 14.9939366,
-   "da": "Termoli-Molise",
-   "indicativo": true
-  },
-  {
    "id": "4ec75f8538026e3a",
    "strada": "A1 Firenze-Roma",
    "testo": "personale su strada dalle 22:17 del 28 novembre 2026 tra Svincolo Arezzo e Svincolo Valdarno in direzione Firenze",
@@ -339,50 +333,6 @@
    "dir": "Milano"
   },
   {
-   "id": "62aa6b2ae11af0c1",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 22:14 del 28 novembre 2026 a Svincolo Casalpusterlengo - Ospedaletto Lodigiano in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:16:00Z",
-   "lat": 45.1799711,
-   "lon": 9.5793471,
-   "da": "Casalpusterlengo - Ospedaletto Lodigiano",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "66e9f9c4b72cf5e3",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 22:13 alle 22:58 del 28 novembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-11-28T21:15:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 41.9983273,
-   "lon2": 14.9939366,
-   "a": "Termoli-Molise",
-   "indicativo": true,
-   "km": 23.5,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "8f0d7dfb4155ab47",
-   "strada": "A4 Torino-Milano",
-   "testo": "materiali dispersi a Svincolo Arluno in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:15:00Z",
-   "lat": 45.49865,
-   "lon": 8.91925,
-   "da": "Arluno",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "0ee0d5fe215849a8",
    "strada": "A4 Torino-Milano",
    "testo": "incidente a Svincolo Brandizzo in direzione Milano",
@@ -394,13 +344,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "b192f4bc73eb65cc",
-   "strada": "T4-TRF Fre Traforo Del Frejus",
-   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 23:00 alle 23:45 del 28 novembre 2026 tra Galleria Inzio Traforo - versante Italiano e Galleria Inzio Traforo - versante Francese",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T21:13:00Z"
   },
   {
    "id": "2e03208431bad5b9",
@@ -726,23 +669,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "0734e92c16a50d79",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 21:15 del 28 novembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-11-28T20:20:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "9e88961e9fe26b59",
    "strada": "A24 Roma-Teramo",
    "testo": "impianto di distribuzione carburante chiuso dalle 21:15 del 28 novembre 2026 a Area di servizio Valle Aterno in direzione Teramo",
@@ -789,23 +715,6 @@
    "lon2": 8.2431418,
    "a": "Tangenziale Di Asti",
    "indicativo": true
-  },
-  {
-   "id": "e7b02d177a3c80c8",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada dalle 21:09 del 28 novembre 2026 tra Svincolo Incisa - Reggello e Svincolo Valdarno in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-11-28T20:10:00Z",
-   "lat": 43.66408,
-   "lon": 11.45984,
-   "da": "Incisa - Reggello",
-   "lat2": 43.54707,
-   "lon2": 11.55982,
-   "a": "Valdarno",
-   "km": 18.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "614f8d34102350d5",
@@ -864,23 +773,6 @@
    "lat": 45.41848,
    "lon": 9.08357,
    "da": "Corsico"
-  },
-  {
-   "id": "e5af073aa1e2a986",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 21:06 alle 21:51 del 28 novembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Val Di Sangro in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-11-28T20:07:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 16.2,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "84e5fca5e42d24de",
@@ -1106,30 +998,6 @@
    "a": "Lago di Como"
   },
   {
-   "id": "68fe432eb83e9aa3",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada dalle 20:01 del 28 novembre 2026 tra Svincolo Valdarno e Svincolo Arezzo",
-   "tipo": "altro",
-   "quando": "2026-11-28T19:02:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.42591,
-   "lon2": 11.95163,
-   "a": "Arezzo",
-   "km": 41.2
-  },
-  {
-   "id": "fcf920a1bcbc941d",
-   "strada": "A25 Torano-Pescara",
-   "testo": "pioggia dalle 19:25 del 28 novembre 2026 tra Svincolo Sulmona-Pratola Peligna e Allacciamento A14 Bologna-Taranto",
-   "tipo": "meteo",
-   "quando": "2026-11-28T18:48:00Z",
-   "lat": 42.10791,
-   "lon": 13.86504,
-   "da": "Sulmona-Pratola Peligna"
-  },
-  {
    "id": "0938cec2e4c519ce",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione A1-Ramo per MI-Via Palmanova",
@@ -1249,6 +1117,82 @@
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione Lecco-Ramo da MI-Via Palmanova",
    "tipo": "chiusura",
    "quando": "2026-11-28T17:54:00Z"
+  },
+  {
+   "id": "3fcf93023ea571c8",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, chiusura area di servizio causa lavori dalle 02:00 alle 06:00 del 1 dicembre 2026 a Area di servizio Cologno M. Est in direzione Svincolo Lecco",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:49:00Z",
+   "lat": 45.3630724,
+   "lon": 9.3687443,
+   "da": "Cologno M. Est",
+   "indicativo": true,
+   "dirlat": 45.8494152,
+   "dirlon": 9.4155496,
+   "dir": "Svincolo Lecco"
+  },
+  {
+   "id": "0aaa283233df1a0e",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo per Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:35:00Z"
+  },
+  {
+   "id": "dca6cd05f9cf8b1f",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo da Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:33:00Z"
+  },
+  {
+   "id": "0aaa283233df1a0e",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo per Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:31:00Z"
+  },
+  {
+   "id": "9a21128c836d2e26",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, chiusura nodo causa tratto chiuso dalle 22:00 del 1 alle 05:00 del 2 dicembre 2026 a Allacciamento A4 Torino-Trieste in direzione Venezia e Torino provenendo da A1",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:28:00Z"
+  },
+  {
+   "id": "f874c8b0496afb6e",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 1 alle 05:00 del 2 dicembre 2026 tra Svincolo SP208 Carugate: Brugherio Nord e Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Svincolo Lecco",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:21:00Z"
+  },
+  {
+   "id": "5ed8b978bb77fcbc",
+   "strada": "SP19",
+   "testo": "senso unico alternato causa lavori dalle 13:30 del 23 alle 23:59 del 28 novembre 2026 a Loc. Ponte Oltra del Comune di Lamon",
+   "tipo": "lavori",
+   "quando": "2026-11-28T17:20:00Z"
+  },
+  {
+   "id": "bdcec6b0a5cc7074",
+   "strada": "Roma Piazzale dello Sport",
+   "testo": "concerto dalle 18:30 alle 23:59 del 28 novembre 2026 a Piazzale dello Sport",
+   "tipo": "altro",
+   "quando": "2026-11-28T17:07:00Z"
+  },
+  {
+   "id": "ef57e3cd6f09f1e8",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 4 alle 05:00 del 5 dicembre 2026 tra Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana e Svincolo C.A.M.M.: Monlue in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:06:00Z",
+   "lat2": 45.4494219,
+   "lon2": 9.2587212,
+   "a": "C.A.M.M.: Monlue",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi553903",
@@ -5794,27 +5738,6 @@
    "lat2": 43.6612677067187,
    "lon2": 11.461862798757,
    "km": 0.4,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "aspi559817",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Incisa - Reggello - Valdarno (dal km 332.6 al km 335.5) in direzione Napoli: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 28/11 21:30 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T20:30+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.5725973579617,
-   "lon": 11.5396756061843,
-   "da": "Incisa - Reggello - Valdarno",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.5521829895221,
-   "lon2": 11.5521801163117,
-   "km": 2.9,
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
