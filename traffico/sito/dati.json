@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T23:38+00:00",
+ "aggiornato": "2026-11-28T23:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,88 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "3de8ef13ba5b9c38",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 00:48 alle 01:33 del 29 novembre 2026 tra Svincolo Pesaro-Urbino e Svincolo Marotta-Mondolfo in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-11-28T23:49:00Z",
+   "lat": 43.89912,
+   "lon": 12.84169,
+   "da": "Pesaro-Urbino",
+   "lat2": 43.76419,
+   "lon2": 13.1277,
+   "a": "Marotta-Mondolfo",
+   "km": 32.9,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "cc67ef1736092ab2",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada dalle 00:48 del 29 novembre 2026 tra Svincolo Poggio Imperiale e Svincolo San Severo in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-11-28T23:49:00Z",
+   "lat": 41.85226,
+   "lon": 15.3598,
+   "da": "Poggio Imperiale",
+   "lat2": 41.69199,
+   "lon2": 15.40778,
+   "a": "San Severo",
+   "km": 21.9,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "044f8e951ba9c82c",
+   "strada": "SS72 Di San Marino",
+   "testo": "mezzi spargisale in azione tra Incrocio Rimini - SS16 Adriatica e 4 m prima di Incrocio Falciano/Confine Con La Repubblica Di S.Marino",
+   "tipo": "altro",
+   "quando": "2026-11-28T23:41:00Z"
+  },
+  {
+   "id": "ce840e3dc57d451a",
+   "strada": "SS106radd Radd Jonica",
+   "testo": "traffico bloccato causa incidente con persone a Incrocio SS534",
+   "tipo": "incidente",
+   "quando": "2026-11-28T23:41:00Z"
+  },
+  {
+   "id": "bd945c3a8413a5ab",
+   "strada": "SS7QuaDir Lago Patria - SS7 Quater Via Domiziana-Ischitella Lido",
+   "testo": "traffico rallentato causa incidente a Incrocio SS7Quater - Domitiana in direzione Lago Patria",
+   "tipo": "incidente",
+   "quando": "2026-11-28T23:41:00Z",
+   "lat": 40.8769629,
+   "lon": 14.0918666,
+   "da": "SS7Quater - Domitiana",
+   "indicativo": true,
+   "dirlat": 40.9259155,
+   "dirlon": 14.037214,
+   "dir": "Lago Patria"
+  },
+  {
+   "id": "2cda4a9e2238af5d",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 00:38 del 29 novembre 2026 a Svincolo Pesaro-Urbino",
+   "tipo": "altro",
+   "quando": "2026-11-28T23:40:00Z",
+   "lat": 43.89912,
+   "lon": 12.84169,
+   "da": "Pesaro-Urbino"
+  },
+  {
+   "id": "51f7ae94c3fa2099",
+   "strada": "SS16 Adriatica",
+   "testo": "mezzi spargisale in azione tra 2,021 km dopo Incrocio Pinarella - SS71 Bis Umbro Casent. Rom. e 1,435 km prima di Incrocio Cattolica",
+   "tipo": "altro",
+   "quando": "2026-11-28T23:39:00Z",
+   "lat2": 43.95238,
+   "lon2": 12.72535,
+   "a": "Cattolica"
+  },
   {
    "id": "dfd6bde9f97110cb",
    "strada": "A5 Torino-Courmayeur",
@@ -208,23 +290,6 @@
    "km": 9.7
   },
   {
-   "id": "f79792592f352949",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 23:31 del 28 novembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:49:00Z",
-   "lat": 41.54494,
-   "lon": 13.48605,
-   "da": "Ceprano",
-   "lat2": 41.5008,
-   "lon2": 13.67471,
-   "a": "Pontecorvo",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "e544278a95111921",
    "strada": "A30 Caserta-Salerno",
    "testo": "personale su strada causa lavori dalle 23:43 del 28 alle 00:28 del 29 novembre 2026 tra Svincolo Mercato S.Severino e Svincolo Nocera Pagani in direzione Caserta",
@@ -340,45 +405,11 @@
    "indicativo": true
   },
   {
-   "id": "6a03cf935abaa39c",
-   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
-   "testo": "incidente dalle 23:26 del 28 novembre 2026 tra Svincolo Navacchio-Visignano e Svincolo Pisa Nord Est in direzione Pisa",
-   "tipo": "incidente",
-   "quando": "2026-11-28T22:27:00Z",
-   "lat": 43.67251,
-   "lon": 10.47095,
-   "da": "Navacchio-Visignano",
-   "lat2": 43.68697,
-   "lon2": 10.44023,
-   "a": "Pisa Nord Est",
-   "km": 3.5,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
    "id": "5fa2c5c4effa505c",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Pianosinatico in direzione Incrocio Passo Del Brennero/Confine Con L austria",
    "tipo": "code",
    "quando": "2026-11-28T22:23:00Z"
-  },
-  {
-   "id": "580f4d741061cd5c",
-   "strada": "A1 Roma-Napoli",
-   "testo": "perdita di carico causa perdita accidentale dalle 23:20 del 28 novembre 2026 tra Svincolo Caianello e Svincolo San Vittore in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:21:00Z",
-   "lat": 41.30548,
-   "lon": 14.08971,
-   "da": "Caianello",
-   "lat2": 41.43389,
-   "lon2": 13.89468,
-   "a": "San Vittore",
-   "km": 26.0,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "deb451ea8c2b5ef4",
@@ -396,24 +427,6 @@
    "lat": 43.74045,
    "lon": 11.28486,
    "da": "Firenze Sud"
-  },
-  {
-   "id": "f0878c0aa632df1a",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 23:09 alle 23:54 del 28 novembre 2026 tra Svincolo Poggio Imperiale e Svincolo Termoli-Molise in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-11-28T22:11:00Z",
-   "lat": 41.85226,
-   "lon": 15.3598,
-   "da": "Poggio Imperiale",
-   "lat2": 41.9983273,
-   "lon2": 14.9939366,
-   "a": "Termoli-Molise",
-   "indicativo": true,
-   "km": 41.2,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "26d22b65f3ec9846",
@@ -784,16 +797,6 @@
    "dir": "Canosa"
   },
   {
-   "id": "34a93faf46fc3322",
-   "strada": "SS106radd Radd Jonica",
-   "testo": "code, senso unico alternato causa incidente tra Incrocio Torricella e Incrocio SS534",
-   "tipo": "incidente",
-   "quando": "2026-11-28T20:45:00Z",
-   "lat": 43.16722,
-   "lon": 12.18916,
-   "da": "Torricella"
-  },
-  {
    "id": "b86ca92495f820d9",
    "strada": "SS693 SSV693 dei Laghi di Lesina e Varano",
    "testo": "senso unico alternato causa lavori dalle 08:00 del 30 novembre 2026 alle 17:00 del 4 dicembre 2026 tra Svincolo Cagnano Varano - SS89 Garganica e Incrocio Carpino",
@@ -897,13 +900,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "89a7fb8f09467c78",
-   "strada": "SS258 Marecchia",
-   "testo": "mezzi spargisale in azione tra 7,465 km dopo Incrocio Badia Tebalda e 621 m prima di Incrocio S.Andrea Ansea Di Rimini",
-   "tipo": "altro",
-   "quando": "2026-11-28T20:11:00Z"
   },
   {
    "id": "2b704f7b87ba0a0e",
@@ -1204,13 +1200,6 @@
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Carnate",
    "tipo": "chiusura",
    "quando": "2026-11-28T18:22:00Z"
-  },
-  {
-   "id": "5770a8d4945ae1e2",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo per Usmate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T18:19:00Z"
   },
   {
    "id": "aspi553903",
