@@ -1,13 +1,20 @@
 {
- "aggiornato": "2026-11-28T23:27+00:00",
+ "aggiornato": "2026-11-28T23:38+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (307 cantieri)",
+  "Autostrade (cantieri)": "ok (306 cantieri)",
   "Francia": "ok (274 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "dfd6bde9f97110cb",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "mezzi spargisale in azione dalle 00:30 del 29 novembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2026-11-28T23:31:00Z"
+  },
   {
    "id": "03aeb63468f260bc",
    "strada": "A14 Pescara-Bari",
@@ -50,19 +57,6 @@
    "km": 99.5
   },
   {
-   "id": "b2d22e8b97613e4e",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "traffico rallentato causa trasporto eccezionale dalle 00:17 del 29 novembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Prato Est in direzione Pisa",
-   "tipo": "code",
-   "quando": "2026-11-28T23:18:00Z",
-   "lat2": 43.85342,
-   "lon2": 11.11794,
-   "a": "Prato Est",
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
    "id": "ca12c24ae5213ab0",
    "strada": "A12 Roma-Civitavecchia",
    "testo": "uscita chiusa causa lavori dalle 00:15 alle 06:00 del 29 novembre 2026 a Svincolo Civitavecchia Nord in direzione da S.s. 1 Aurelia",
@@ -74,23 +68,6 @@
    "dirlat": 41.8982914,
    "dirlon": 12.4280329,
    "dir": "da S.s. 1 Aurelia"
-  },
-  {
-   "id": "9313d7db8ffc0bcd",
-   "strada": "A6 Torino-Savona",
-   "testo": "animali morti tra 7,5 km prima di Svincolo Millesimo e 8,5 km dopo Svincolo Ceva in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-11-28T23:15:00Z",
-   "lat": 44.3651,
-   "lon": 8.19741,
-   "da": "Millesimo",
-   "lat2": 44.37298,
-   "lon2": 8.04001,
-   "a": "Ceva",
-   "km": 15.1,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "909f4f56ba57146f",
@@ -148,19 +125,6 @@
    "dir": "da Bologna"
   },
   {
-   "id": "69a2327767c76419",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 00:03 del 29 novembre 2026 tra Svincolo Tivoli e Allacciamento A1 Milano Napoli in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-11-28T23:05:00Z",
-   "lat": 41.92609,
-   "lon": 12.76793,
-   "da": "Tivoli",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "145d69f496ab082a",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 23:43 del 28 novembre 2026 tra Svincolo Magliano Sabina e Svincolo Ponzano Romano-Soratte in direzione Roma",
@@ -189,23 +153,6 @@
    "dirlat": 41.2904769,
    "dirlon": 13.5323082,
    "dir": "SS7 Appia"
-  },
-  {
-   "id": "8ba7227e1469fe9f",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 23:54 del 28 novembre 2026 tra Svincolo Ferentino e Svincolo Frosinone in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-11-28T23:01:00Z",
-   "lat": 41.64453,
-   "lon": 13.25583,
-   "da": "Ferentino",
-   "lat2": 41.6187,
-   "lon2": 13.31508,
-   "a": "Frosinone",
-   "km": 6.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "d9762bfb4e7fd22c",
@@ -1243,6 +1190,27 @@
    "lat2": 44.15273,
    "lon2": 8.26249,
    "a": "Pietra Ligure"
+  },
+  {
+   "id": "5d5c23fb5192ff19",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T18:24:00Z"
+  },
+  {
+   "id": "7eaf89b55bafe86b",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T18:22:00Z"
+  },
+  {
+   "id": "5770a8d4945ae1e2",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo per Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T18:19:00Z"
   },
   {
    "id": "aspi553903",
@@ -5565,7 +5533,7 @@
    "dir": "Ravenna"
   },
   {
-   "id": "aspi495104",
+   "id": "aspi495102",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Orte - Magliano Sabina (dal km 492.35 al km 495.6) in direzione Napoli: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 28/11 22:00 al 29/11 06:00",
    "tipo": "lavori",
@@ -5833,27 +5801,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi495088",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Colleferro - Ferentino (dal km 603.8 al km 606.5) in direzione Napoli: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 28/11 22:00 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T21:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.7234045392434,
-   "lon": 13.1127247241074,
-   "da": "Colleferro - Ferentino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.7132047417656,
-   "lon2": 13.133626407033,
-   "km": 2.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi237343",
