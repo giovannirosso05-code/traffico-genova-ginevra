@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T01:53+00:00",
+ "aggiornato": "2026-11-29T02:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,51 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "53e602b8cd603433",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 02:58 del 29 novembre 2026 a Svincolo Arezzo",
+   "tipo": "incidente",
+   "quando": "2026-11-29T02:04:00Z",
+   "lat": 43.42591,
+   "lon": 11.95163,
+   "da": "Arezzo"
+  },
+  {
+   "id": "0ac65c1ae8efd1e4",
+   "strada": "SS652 Di Fondo Valle Sangro",
+   "testo": "mezzi spargisale in azione tra 4,74 km dopo Incrocio Cupone e 4,198 km prima di Incrocio Passo Cavalli",
+   "tipo": "altro",
+   "quando": "2026-11-29T02:03:00Z",
+   "lat": 41.66822,
+   "lon": 14.10797,
+   "da": "Cupone"
+  },
+  {
+   "id": "37b44bde05db74b5",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 02:58 alle 03:43 del 29 novembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-11-29T01:59:00Z",
+   "lat": 42.05791,
+   "lon": 14.77133,
+   "da": "Vasto Sud",
+   "lat2": 41.9983273,
+   "lon2": 14.9939366,
+   "a": "Termoli-Molise",
+   "indicativo": true,
+   "km": 23.5,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "63713d367b30b639",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "incidente dalle 02:56 del 29 novembre 2026 tra Allacciamento A12 - Lucca e Allacciamento A12 - Pisa in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-11-29T01:57:00Z"
+  },
   {
    "id": "576e61f22fa91124",
    "strada": "TG-BO Tangenziale Di Bologna",
@@ -67,33 +112,6 @@
    "quando": "2026-11-29T01:45:00Z"
   },
   {
-   "id": "6f16be81d04427f9",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "veicolo in avaria a Svincolo Candiolo in direzione Svincolo S.R. 23",
-   "tipo": "altro",
-   "quando": "2026-11-29T01:41:00Z",
-   "lat": 44.959244,
-   "lon": 7.601722,
-   "da": "Candiolo",
-   "indicativo": true,
-   "dirlat": 43.0609009,
-   "dirlon": 11.6022184,
-   "dir": "Svincolo S.R. 23"
-  },
-  {
-   "id": "091b74a79b92a52a",
-   "strada": "Lodovico Il Moro(MI)",
-   "testo": "veicoli lenti dalle 02:29 del 29 novembre 2026 tra Svincolo Baiano e Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-11-29T01:31:00Z",
-   "lat": 40.94132,
-   "lon": 14.6156,
-   "da": "Baiano",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "ef6c7fdfaaca5108",
    "strada": "A1 Firenze-Roma",
    "testo": "perdita di carico dalle 02:29 del 29 novembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
@@ -106,37 +124,6 @@
    "lon2": 11.76204,
    "a": "Monte San Savino",
    "km": 15.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "ae33ae63c5628b61",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 02:28 del 29 novembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-11-29T01:30:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 15.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "51f329c84f58cb50",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "perdita di carico dalle 02:28 del 29 novembre 2026 tra Svincolo Pontedera Ovest-Ponsacco e Svincolo Pontedera Est in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-11-29T01:29:00Z",
-   "lat2": 43.6634536,
-   "lon2": 10.6354851,
-   "a": "Pontedera Est",
-   "indicativo": true,
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
@@ -185,23 +172,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "32d8cf1e88b4203d",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicoli lenti dalle 23:51 del 28 novembre 2026 tra Svincolo Altopascio e Barriera Di Pisa Nord in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-11-29T01:13:00Z",
-   "lat": 43.82479,
-   "lon": 10.69117,
-   "da": "Altopascio",
-   "lat2": 43.83494,
-   "lon2": 10.47361,
-   "a": "Pisa Nord",
-   "km": 21.0,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "eacc4710ebb4b7f9",
@@ -329,17 +299,6 @@
    "dir": "Genova"
   },
   {
-   "id": "3cf40b8fb97140f8",
-   "strada": "SS537 Di Ghilarza",
-   "testo": "mezzi spargisale in azione tra Incrocio Marta Cantoniera - SS129 Trasversale Sarda e 2,5 km prima di Incrocio Ottana - SS131 Dir/Centr.",
-   "tipo": "altro",
-   "quando": "2026-11-28T23:57:00Z",
-   "lat": 40.3223394,
-   "lon": 9.134454,
-   "da": "Marta Cantoniera - SS129 Trasversale Sarda",
-   "indicativo": true
-  },
-  {
    "id": "7845c253e7535585",
    "strada": "A7 Milano-Genova",
    "testo": "nebbia a banchi tra Svincolo Castelnuovo Scrivia e Svincolo Serravalle Scrivia",
@@ -353,13 +312,6 @@
    "a": "Serravalle Scrivia",
    "indicativo": true,
    "km": 34.3
-  },
-  {
-   "id": "de826f498fb08505",
-   "strada": "SS131d-CN Dir/Centr. Nuorese",
-   "testo": "mezzi spargisale in azione tra Incrocio SS131 Di C. Felice e 307 m prima di Incrocio Nuoro/Incrocio SS389 Del Correboi",
-   "tipo": "altro",
-   "quando": "2026-11-28T23:53:00Z"
   },
   {
    "id": "044f8e951ba9c82c",
@@ -1230,6 +1182,37 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "5a64b726755657da",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "vento forte dalle 07:09 del 28 novembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Pontebba",
+   "tipo": "meteo",
+   "quando": "2026-11-28T18:32:00Z",
+   "lat": 46.25239,
+   "lon": 13.10112,
+   "da": "Gemona-Osoppo",
+   "lat2": 46.50919,
+   "lon2": 13.32345,
+   "a": "Pontebba",
+   "km": 39.9
+  },
+  {
+   "id": "d3861ec2647cc1ba",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "vento forte tra Allacciamento A10 - A06 al Km 45 e Svincolo Pietra Ligure",
+   "tipo": "meteo",
+   "quando": "2026-11-28T18:29:00Z",
+   "lat2": 44.15273,
+   "lon2": 8.26249,
+   "a": "Pietra Ligure"
+  },
+  {
+   "id": "5d5c23fb5192ff19",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T18:24:00Z"
   },
   {
    "id": "aspi553903",
