@@ -1,13 +1,86 @@
 {
- "aggiornato": "2026-11-29T05:53+00:00",
+ "aggiornato": "2026-11-29T06:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (288 cantieri)",
+  "Autostrade (cantieri)": "ok (285 cantieri)",
   "Francia": "ok (279 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8879a082980ec439",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "perdita di carico causa perdita accidentale dalle 07:06 del 29 novembre 2026 tra Svincolo Ercolano-Portici e Svincolo Torre Annunziata Nord in direzione Salerno",
+   "tipo": "altro",
+   "quando": "2026-11-29T06:08:00Z",
+   "lat": 40.81375,
+   "lon": 14.3578,
+   "da": "Ercolano-Portici",
+   "lat2": 40.7673495,
+   "lon2": 14.4272407,
+   "a": "Torre Annunziata Nord",
+   "km": 9.4,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "edfeab6dfad77022",
+   "strada": "A7 Milano-Genova",
+   "testo": "nebbia tra Svincolo Milano e Svincolo Serravalle Scrivia",
+   "tipo": "meteo",
+   "quando": "2026-11-29T06:07:00Z",
+   "lat": 44.51821,
+   "lon": 11.28293,
+   "da": "Milano",
+   "lat2": 44.7255798,
+   "lon2": 8.8547001,
+   "a": "Serravalle Scrivia",
+   "indicativo": true,
+   "km": 232.3
+  },
+  {
+   "id": "3cc7afb7ba5e9f8d",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 07:04 alle 07:49 del 29 novembre 2026 tra Svincolo Ortona e Svincolo Lanciano",
+   "tipo": "lavori",
+   "quando": "2026-11-29T06:06:00Z",
+   "lat": 42.32894,
+   "lon": 14.38399,
+   "da": "Ortona",
+   "lat2": 42.2668,
+   "lon2": 14.43697,
+   "a": "Lanciano",
+   "km": 9.8
+  },
+  {
+   "id": "acfb084c16d68306",
+   "strada": "A90-GRA Appia-Aurelia",
+   "testo": "incidente a Svincolo 25: Via Laurentina in direzione Aurelia",
+   "tipo": "incidente",
+   "quando": "2026-11-29T06:01:00Z",
+   "lat": 41.8107909,
+   "lon": 12.4858143,
+   "da": "25: Via Laurentina",
+   "indicativo": true,
+   "dirlat": 45.5994306,
+   "dirlon": 11.9423149,
+   "dir": "Aurelia"
+  },
+  {
+   "id": "d17a815357029f1f",
+   "strada": "A19 Palermo-Catania",
+   "testo": "carreggiata chiusa causa incidente a Svincolo Agira in direzione Palermo",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T05:54:00Z",
+   "lat": 37.54593,
+   "lon": 14.53612,
+   "da": "Agira",
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
   {
    "id": "15d1346bb65571e2",
    "strada": "A21 Torino-Brescia",
@@ -21,29 +94,6 @@
    "lon2": 10.12846,
    "a": "Pontevico Robecco",
    "km": 27.3
-  },
-  {
-   "id": "d17a815357029f1f",
-   "strada": "A19 Palermo-Catania",
-   "testo": "carreggiata chiusa causa incidente a Svincolo Agira in direzione Palermo",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T05:51:00Z",
-   "lat": 37.54593,
-   "lon": 14.53612,
-   "da": "Agira",
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
-  },
-  {
-   "id": "e8d4c3f07e7da909",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "corsia chiusa causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T05:49:00Z",
-   "lat": 39.94201,
-   "lon": 15.76738,
-   "da": "Maratea"
   },
   {
    "id": "7f669ada610faef5",
@@ -93,13 +143,6 @@
    "dir": "Roma"
   },
   {
-   "id": "bbda50e8fc74f8e2",
-   "strada": "SS125 Orientale Sarda",
-   "testo": "traffico rallentato causa lavori di manutenzione tra 5,191 km dopo Incrocio Suaredda e 861 m prima di Incrocio Monte Petrosu in direzione Incrocio Palau - SS133 Di Palau",
-   "tipo": "lavori",
-   "quando": "2026-11-29T05:45:00Z"
-  },
-  {
    "id": "c6a1d0c3c833f906",
    "strada": "SS125 Orientale Sarda",
    "testo": "corsia chiusa tra 861 m prima di Incrocio Monte Petrosu e 5,191 km dopo Incrocio Suaredda in direzione Incrocio Cagliari",
@@ -127,13 +170,6 @@
    "a": "Passo S.Leonardo",
    "indicativo": true,
    "km": 6.9
-  },
-  {
-   "id": "97118071afc245e4",
-   "strada": "SS132 Di Ozieri",
-   "testo": "traffico rallentato causa lavori di manutenzione tra 91 m dopo Incrocio Casa Cantoniera Carralzu e 5,861 km prima di Incrocio Chiaramonti/Incrocio SS672 SS-Tempio",
-   "tipo": "lavori",
-   "quando": "2026-11-29T05:37:00Z"
   },
   {
    "id": "3c5a30247eeca9f6",
@@ -168,23 +204,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "58282dbdfa9d2df7",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 06:29 del 29 novembre 2026 tra Svincolo Val Vibrata e Svincolo Teramo-Giulianova-Mosciano in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-11-29T05:33:00Z",
-   "lat": 42.84195,
-   "lon": 13.90283,
-   "da": "Val Vibrata",
-   "lat2": 42.71665,
-   "lon2": 13.91362,
-   "a": "Teramo-Giulianova-Mosciano",
-   "km": 16.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "6aa978ac54884fab",
@@ -337,20 +356,6 @@
    "lat2": 41.15044,
    "lon2": 15.52224,
    "a": "Candela"
-  },
-  {
-   "id": "16d2c50d7b431549",
-   "strada": "A90-GRA Appia-Aurelia",
-   "testo": "corsia chiusa causa incidente a Svincolo 25: Via Laurentina in direzione Aurelia",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T04:21:00Z",
-   "lat": 41.8107909,
-   "lon": 12.4858143,
-   "da": "25: Via Laurentina",
-   "indicativo": true,
-   "dirlat": 45.5994306,
-   "dirlon": 11.9423149,
-   "dir": "Aurelia"
   },
   {
    "id": "ef07286bc3cb9830",
@@ -554,13 +559,6 @@
    "dir": "Incrocio Ferrara"
   },
   {
-   "id": "05fed79dfd7bbae3",
-   "strada": "SS13 Pontebbana",
-   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
-   "tipo": "altro",
-   "quando": "2026-11-29T03:09:00Z"
-  },
-  {
    "id": "e167e071e4543aa6",
    "strada": "A24 Roma-Teramo",
    "testo": "perdita di carico dalle 03:46 del 29 novembre 2026 tra Svincolo Assergi e Svincolo Colledara-San Gabriele in direzione Teramo",
@@ -613,17 +611,6 @@
    "a": "Posta - SS4 Via Salaria",
    "indicativo": true,
    "km": 21.8
-  },
-  {
-   "id": "4dd0707b71cc0919",
-   "strada": "SS87 Sannitica",
-   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
-   "tipo": "altro",
-   "quando": "2026-11-29T02:13:00Z",
-   "lat": 41.4139375,
-   "lon": 14.6572772,
-   "da": "Staz. Di Sepino",
-   "indicativo": true
   },
   {
    "id": "d0cd837217d27457",
@@ -1105,6 +1092,33 @@
    "testo": "chiusura notturna, tratto chiuso causa lavori dalle 00:00 del 3 alle 03:00 del 4 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione Allacciamento A8 Milano-Varese",
    "tipo": "chiusura",
    "quando": "2026-11-28T16:03:00Z"
+  },
+  {
+   "id": "f6b2c10371772f26",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, chiusura area di servizio causa tratto chiuso dalle 00:00 del 3 alle 03:00 del 4 dicembre 2026 a Area di servizio Assago Ovest in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T15:58:00Z",
+   "lat": 45.40309,
+   "lon": 9.11949,
+   "da": "Assago Ovest",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "18ec2f08a9a2c242",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 00:00 del 3 alle 03:00 del 4 dicembre 2026 tra Svincolo SS494 Vigevanese Nuova: Lorenteggio e Allacciamento A7 Milano-Genova in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T15:56:00Z"
+  },
+  {
+   "id": "a853e1de2d3bd768",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 01:00 alle 05:00 del 3 dicembre 2026 a Svincolo SS11 Padana Superiore E SS33: Molino Dorino in direzione A8-Ramo per S.S.11 Novara",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T15:47:00Z"
   },
   {
    "id": "aspi553903",
@@ -6153,27 +6167,6 @@
    "dir": "Genova Voltri"
   },
   {
-   "id": "aspi751703",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Mercato San Severino - Nocera Pagani (dal km 51.0 al km 42.7) in direzione Caserta: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 28/11 20:00 al 29/11 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T19:00+00:00",
-   "fine": "2026-11-29T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.7707215865317,
-   "lon": 14.7419344712737,
-   "da": "Mercato San Severino - Nocera Pagani",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7747663255499,
-   "lon2": 14.6492661682974,
-   "km": 8.3,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "aspi956339",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra All. Tang. Est Mi-Racc. P.Le Corvetto - Allacc. A1 Milano-Napoli (dal km 1.7 al km 0.367) in direzione Autostrada Milano-Napoli: flesso a 3 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 29/09 05:00 al 15/02 05:00",
@@ -6248,24 +6241,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi555451",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Roseto Degli Abruzzi - Val Vibrata (dal km 335.9 al km 327.7) in direzione Autostrada Milano-Napoli: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 28/11 20:00 al 29/11 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T19:00+00:00",
-   "fine": "2026-11-29T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.6978682548156,
-   "lon": 13.9193889431053,
-   "da": "Roseto Degli Abruzzi - Val Vibrata",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.7657233596962,
-   "lon2": 13.9320462728322,
-   "km": 8.2
   },
   {
    "id": "aspi84559800",
@@ -6491,27 +6466,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aspi55545100",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Val Vibrata - Roseto Degli Abruzzi (dal km 329.108 al km 333.072) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 28/11 20:00 al 29/11 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T19:00+00:00",
-   "fine": "2026-11-29T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.7518975396315,
-   "lon": 13.9339006807937,
-   "da": "Val Vibrata - Roseto Degli Abruzzi",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.7218356161529,
-   "lon2": 13.9188026589826,
-   "km": 4.0,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "1dccf2d487b894d9",
