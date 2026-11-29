@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T07:09+00:00",
+ "aggiornato": "2026-11-29T07:14+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,18 +9,25 @@
  },
  "eventi": [
   {
-   "id": "aa99c33583b15a21",
+   "id": "317ee8843d864583",
+   "strada": "Roma Viale Marco Polo",
+   "testo": "deviazioni sul posto traffico rallentato a Via Cristoforo Colombo",
+   "tipo": "code",
+   "quando": "2026-11-29T07:13:00Z"
+  },
+  {
+   "id": "61e298902993b6cd",
    "strada": "SS9 Via Emilia",
-   "testo": "traffico rallentato causa incidente a Incrocio Variante Di Guardamiglio",
-   "tipo": "incidente",
-   "quando": "2026-11-29T07:07:00Z"
+   "testo": "traffico rallentato causa ghiaccio a Incrocio Variante Di Guardamiglio",
+   "tipo": "code",
+   "quando": "2026-11-29T07:13:00Z"
   },
   {
    "id": "affbe060b18b5e05",
    "strada": "A14 Bologna-Ancona",
    "testo": "perdita di carico causa perdita accidentale dalle 08:06 del 29 novembre 2026 tra Allacciamento Diramazione Per Ravenna e Svincolo Imola in direzione Bologna",
    "tipo": "altro",
-   "quando": "2026-11-29T07:07:00Z",
+   "quando": "2026-11-29T07:12:00Z",
    "lat": 44.4107202,
    "lon": 12.1078116,
    "da": "Per Ravenna",
@@ -32,6 +39,31 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
+  },
+  {
+   "id": "3c291bd2906a6c88",
+   "strada": "Roma Via Tiburtina",
+   "testo": "riduzione di carreggiata causa lavori di potatura dalle 09:00 del 2 alle 15:00 del 3 dicembre 2026 tra Piazza delle Crociate e Piazzale Valerio Massimo in direzione centro",
+   "tipo": "lavori",
+   "quando": "2026-11-29T07:11:00Z",
+   "lat": 41.908619,
+   "lon": 12.52622,
+   "da": "Piazza delle Crociate",
+   "lat2": 41.9057774,
+   "lon2": 12.5215812,
+   "a": "Piazzale Valerio Massimo",
+   "indicativo": true,
+   "km": 0.6,
+   "dirlat": 45.5259397,
+   "dirlon": 11.1327204,
+   "dir": "centro"
+  },
+  {
+   "id": "aa99c33583b15a21",
+   "strada": "SS9 Via Emilia",
+   "testo": "traffico rallentato causa incidente a Incrocio Variante Di Guardamiglio",
+   "tipo": "incidente",
+   "quando": "2026-11-29T07:07:00Z"
   },
   {
    "id": "00f6d71a486818e7",
@@ -48,45 +80,11 @@
    "km": 16.7
   },
   {
-   "id": "b2f2fec208a7d2e3",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa rimozione ostacolo dalle 08:06 del 29 novembre 2026 tra Svincolo Val Di Sangro e Svincolo Lanciano in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-11-29T07:07:00Z",
-   "lat": 42.20968,
-   "lon": 14.49438,
-   "da": "Val Di Sangro",
-   "lat2": 42.2668,
-   "lon2": 14.43697,
-   "a": "Lanciano",
-   "km": 9.5,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "b927f0f174bfdb0c",
    "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
    "testo": "personale su strada dalle 08:05 del 29 novembre 2026 tra Svincolo Pontedera Ovest-Ponsacco e Svincolo Gello - Allacciamento Diramazione per Pisa in direzione Livorno",
    "tipo": "altro",
    "quando": "2026-11-29T07:06:00Z"
-  },
-  {
-   "id": "66389091ccb5be88",
-   "strada": "A14 Pescara-Bari",
-   "testo": "perdita di carico dalle 08:06 del 29 novembre 2026 tra Svincolo Val Di Sangro e Svincolo Lanciano in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-11-29T07:06:00Z",
-   "lat": 42.20968,
-   "lon": 14.49438,
-   "da": "Val Di Sangro",
-   "lat2": 42.2668,
-   "lon2": 14.43697,
-   "a": "Lanciano",
-   "km": 9.5,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "0a1af27fcb801292",
@@ -113,20 +111,6 @@
    "dirlat": 38.1112268,
    "dirlon": 13.3524434,
    "dir": "Palermo"
-  },
-  {
-   "id": "a024a8eba3dcb0f8",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 07:04 alle 08:30 del 29 novembre 2026 tra Svincolo Ortona e Svincolo Lanciano",
-   "tipo": "lavori",
-   "quando": "2026-11-29T07:05:00Z",
-   "lat": 42.32894,
-   "lon": 14.38399,
-   "da": "Ortona",
-   "lat2": 42.2668,
-   "lon2": 14.43697,
-   "a": "Lanciano",
-   "km": 9.8
   },
   {
    "id": "fe9cf0962df1caeb",
@@ -195,13 +179,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "61e298902993b6cd",
-   "strada": "SS9 Via Emilia",
-   "testo": "traffico rallentato causa ghiaccio a Incrocio Variante Di Guardamiglio",
-   "tipo": "code",
-   "quando": "2026-11-29T06:59:00Z"
   },
   {
    "id": "7c2bf2595d2abb90",
@@ -744,13 +721,6 @@
    "indicativo": true
   },
   {
-   "id": "d30d52fc0ccad147",
-   "strada": "SS696 Del Parco Regionale Sirente - Velino",
-   "testo": "mezzi spargisale in azione tra Incrocio A24 - Tornimparte e Incrocio SS5 - A25 - Aielli -Celano",
-   "tipo": "altro",
-   "quando": "2026-11-29T03:21:00Z"
-  },
-  {
    "id": "c237721879f10ebd",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,224 km prima di Incrocio Rionero Sannitico - SS652",
@@ -1151,6 +1121,27 @@
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Usmate",
    "tipo": "chiusura",
    "quando": "2026-11-28T17:58:00Z"
+  },
+  {
+   "id": "041d4e217de668d6",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione Lecco-Ramo da MI-Via Palmanova",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:54:00Z"
+  },
+  {
+   "id": "3fcf93023ea571c8",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, chiusura area di servizio causa lavori dalle 02:00 alle 06:00 del 1 dicembre 2026 a Area di servizio Cologno M. Est in direzione Svincolo Lecco",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:49:00Z",
+   "lat": 45.3630724,
+   "lon": 9.3687443,
+   "da": "Cologno M. Est",
+   "indicativo": true,
+   "dirlat": 45.8494152,
+   "dirlon": 9.4155496,
+   "dir": "Svincolo Lecco"
   },
   {
    "id": "aspi553903",
