@@ -1,13 +1,245 @@
 {
- "aggiornato": "2026-11-29T06:53+00:00",
+ "aggiornato": "2026-11-29T07:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (285 cantieri)",
-  "Francia": "ok (283 eventi)",
+  "Autostrade (cantieri)": "ok (282 cantieri)",
+  "Francia": "ok (281 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "aa99c33583b15a21",
+   "strada": "SS9 Via Emilia",
+   "testo": "traffico rallentato causa incidente a Incrocio Variante Di Guardamiglio",
+   "tipo": "incidente",
+   "quando": "2026-11-29T07:07:00Z"
+  },
+  {
+   "id": "affbe060b18b5e05",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "perdita di carico causa perdita accidentale dalle 08:06 del 29 novembre 2026 tra Allacciamento Diramazione Per Ravenna e Svincolo Imola in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:07:00Z",
+   "lat": 44.4107202,
+   "lon": 12.1078116,
+   "da": "Per Ravenna",
+   "lat2": 44.37922,
+   "lon2": 11.74643,
+   "a": "Imola",
+   "indicativo": true,
+   "km": 34.7,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "00f6d71a486818e7",
+   "strada": "A24 Roma-Teramo",
+   "testo": "vento forte dalle 08:07 del 29 novembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola",
+   "tipo": "meteo",
+   "quando": "2026-11-29T07:07:00Z",
+   "lat": 42.01929,
+   "lon": 12.9174,
+   "da": "Vicovaro-Mandela",
+   "lat2": 42.08735,
+   "lon2": 13.05826,
+   "a": "Carsoli-Oricola",
+   "km": 16.7
+  },
+  {
+   "id": "b2f2fec208a7d2e3",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa rimozione ostacolo dalle 08:06 del 29 novembre 2026 tra Svincolo Val Di Sangro e Svincolo Lanciano in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:07:00Z",
+   "lat": 42.20968,
+   "lon": 14.49438,
+   "da": "Val Di Sangro",
+   "lat2": 42.2668,
+   "lon2": 14.43697,
+   "a": "Lanciano",
+   "km": 9.5,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "b927f0f174bfdb0c",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "personale su strada dalle 08:05 del 29 novembre 2026 tra Svincolo Pontedera Ovest-Ponsacco e Svincolo Gello - Allacciamento Diramazione per Pisa in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:06:00Z"
+  },
+  {
+   "id": "66389091ccb5be88",
+   "strada": "A14 Pescara-Bari",
+   "testo": "perdita di carico dalle 08:06 del 29 novembre 2026 tra Svincolo Val Di Sangro e Svincolo Lanciano in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:06:00Z",
+   "lat": 42.20968,
+   "lon": 14.49438,
+   "da": "Val Di Sangro",
+   "lat2": 42.2668,
+   "lon2": 14.43697,
+   "a": "Lanciano",
+   "km": 9.5,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "0a1af27fcb801292",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "perdita di carico dalle 08:05 del 29 novembre 2026 tra Svincolo Arenzano e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:06:00Z",
+   "lat": 44.40006,
+   "lon": 8.66522,
+   "da": "Arenzano",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "d17a815357029f1f",
+   "strada": "A19 Palermo-Catania",
+   "testo": "carreggiata chiusa causa incidente a Svincolo Agira in direzione Palermo",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T07:05:00Z",
+   "lat": 37.54593,
+   "lon": 14.53612,
+   "da": "Agira",
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
+  {
+   "id": "a024a8eba3dcb0f8",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 07:04 alle 08:30 del 29 novembre 2026 tra Svincolo Ortona e Svincolo Lanciano",
+   "tipo": "lavori",
+   "quando": "2026-11-29T07:05:00Z",
+   "lat": 42.32894,
+   "lon": 14.38399,
+   "da": "Ortona",
+   "lat2": 42.2668,
+   "lon2": 14.43697,
+   "a": "Lanciano",
+   "km": 9.8
+  },
+  {
+   "id": "fe9cf0962df1caeb",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 07:15 alle 08:30 del 29 novembre 2026 tra Svincolo Pescara Sud-Francavilla e Svincolo Lanciano",
+   "tipo": "lavori",
+   "quando": "2026-11-29T07:04:00Z",
+   "lat": 42.39452,
+   "lon": 14.28882,
+   "da": "Pescara Sud-Francavilla",
+   "lat2": 42.2668,
+   "lon2": 14.43697,
+   "a": "Lanciano",
+   "km": 22.5
+  },
+  {
+   "id": "dd0fc3bff2d0b593",
+   "strada": "A14 Pescara-Bari",
+   "testo": "perdita di carico dalle 08:02 del 29 novembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara Ovest-Chieti in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:04:00Z",
+   "lat2": 42.39754,
+   "lon2": 14.16859,
+   "a": "Pescara Ovest-Chieti",
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "6aa3c7bcf1992e5b",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "mezzi spargisale in azione dalle 08:02 del 29 novembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:03:00Z"
+  },
+  {
+   "id": "2081823f67f3a55f",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "perdita di carico dalle 08:00 del 29 novembre 2026 tra Svincolo Genova Est e Svincolo Genova Nervi in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:01:00Z",
+   "lat": 44.43707,
+   "lon": 8.94385,
+   "da": "Genova Est",
+   "lat2": 44.39564,
+   "lon2": 9.01026,
+   "a": "Genova Nervi",
+   "km": 8.4,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "7a14cc26b36f8f80",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 07:58 del 29 novembre 2026 tra Svincolo Alessandria Sud e Allacciamento Diram. Predosa-Bettole in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:01:00Z",
+   "lat": 44.87699,
+   "lon": 8.57041,
+   "da": "Alessandria Sud",
+   "lat2": 44.7632379,
+   "lon2": 8.647828,
+   "a": "Predosa-Bettole",
+   "km": 16.9,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "61e298902993b6cd",
+   "strada": "SS9 Via Emilia",
+   "testo": "traffico rallentato causa ghiaccio a Incrocio Variante Di Guardamiglio",
+   "tipo": "code",
+   "quando": "2026-11-29T06:59:00Z"
+  },
+  {
+   "id": "7c2bf2595d2abb90",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 07:57 del 29 novembre 2026 tra Svincolo Casale Monferrato Sud e Allacciamento A21 Torino-Piacenza-Brescia in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-11-29T06:58:00Z",
+   "lat": 45.12879,
+   "lon": 8.48688,
+   "da": "Casale Monferrato Sud",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "55f8492cf99006b2",
+   "strada": "A6 Torino-Savona",
+   "testo": "nebbia tra Allacciamento Tangenziale Sud Di Torino - DirMoncalieri e Barriera Di Torino",
+   "tipo": "meteo",
+   "quando": "2026-11-29T06:56:00Z",
+   "lat2": 44.35797,
+   "lon2": 8.23068,
+   "a": "Torino"
+  },
+  {
+   "id": "5c0ae16db3984015",
+   "strada": "SS131 Diramazione Carlo Felice",
+   "testo": "traffico rallentato a Incrocio Cagliari Nord - SS131 Carlo Felice in direzione Incrocio Cagliari Nord - SS131 Carlo Felice",
+   "tipo": "code",
+   "quando": "2026-11-29T06:55:00Z"
+  },
+  {
+   "id": "e30adcab0ea5d700",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 07:53 alle 08:37 del 29 novembre 2026 tra Svincolo Collesalvetti/Sgc Fi-Pi-Li e Svincolo Livorno - Raccordo Per Livorno in direzione Livorno",
+   "tipo": "lavori",
+   "quando": "2026-11-29T06:54:00Z"
+  },
   {
    "id": "1a572a01c960d710",
    "strada": "A1 Diramazione Roma Nord",
@@ -39,62 +271,11 @@
    "dir": "Bologna"
   },
   {
-   "id": "f808d7a527d6bd9f",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa rimozione ostacolo dalle 07:50 del 29 novembre 2026 tra Svincolo Lanciano e Svincolo Val Di Sangro in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-11-29T06:53:00Z",
-   "lat": 42.2668,
-   "lon": 14.43697,
-   "da": "Lanciano",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 9.5,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "a5728cd86e5187d6",
    "strada": "Roma Via delle Fornaci",
    "testo": "lavori di potatura dalle 00:00 del 1 alle 23:00 del 31 dicembre 2026 a Via delle Fornaci",
    "tipo": "lavori",
    "quando": "2026-11-29T06:52:00Z"
-  },
-  {
-   "id": "6816ef2e52871eb1",
-   "strada": "A14 Pescara-Bari",
-   "testo": "perdita di carico dalle 07:50 del 29 novembre 2026 tra Svincolo Lanciano e Svincolo Val Di Sangro in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-11-29T06:52:00Z",
-   "lat": 42.2668,
-   "lon": 14.43697,
-   "da": "Lanciano",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 9.5,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "e0c7af7833eddb4d",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico rallentato causa perdita di carico dalle 07:45 del 29 novembre 2026 tra Svincolo Firenze Impruneta e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "code",
-   "quando": "2026-11-29T06:47:00Z",
-   "lat": 43.72306,
-   "lon": 11.22488,
-   "da": "Firenze Impruneta",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 24.0,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "fe9035b2363d5bc9",
@@ -150,43 +331,6 @@
    "testo": "incidente a Incrocio Spinetta Marengo - SS35 Bis Dei Giovi",
    "tipo": "incidente",
    "quando": "2026-11-29T06:39:00Z"
-  },
-  {
-   "id": "0251ea8457a40607",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "incidente dalle 07:35 del 29 novembre 2026 a Svincolo Val Vibrata in direzione Pescara",
-   "tipo": "incidente",
-   "quando": "2026-11-29T06:36:00Z",
-   "lat": 42.84195,
-   "lon": 13.90283,
-   "da": "Val Vibrata",
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "0a6933709eaba8b5",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "incidente dalle 07:26 del 29 novembre 2026 tra Svincolo Val Vibrata e Svincolo Teramo-Giulianova-Mosciano in direzione Pescara",
-   "tipo": "incidente",
-   "quando": "2026-11-29T06:36:00Z",
-   "lat": 42.84195,
-   "lon": 13.90283,
-   "da": "Val Vibrata",
-   "lat2": 42.71665,
-   "lon2": 13.91362,
-   "a": "Teramo-Giulianova-Mosciano",
-   "km": 16.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "d3d7b351e7623032",
-   "strada": "SS199 Di Monti",
-   "testo": "lavori di manutenzione tra 1,92 km dopo Incrocio Ozieri - SS132 Di Orzieri e 13,971 km prima di Incrocio Oschiri - SS597 Di Logudoro in direzione Incrocio Monti - SS389 Di Budduso E Del Correboi",
-   "tipo": "lavori",
-   "quando": "2026-11-29T06:35:00Z"
   },
   {
    "id": "e44ccbe4fb212190",
@@ -271,20 +415,6 @@
    "quando": "2026-11-29T06:19:00Z"
   },
   {
-   "id": "47553abaa50cd27e",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 07:15 alle 07:58 del 29 novembre 2026 tra Svincolo Pescara Sud-Francavilla e Svincolo Lanciano",
-   "tipo": "lavori",
-   "quando": "2026-11-29T06:16:00Z",
-   "lat": 42.39452,
-   "lon": 14.28882,
-   "da": "Pescara Sud-Francavilla",
-   "lat2": 42.2668,
-   "lon2": 14.43697,
-   "a": "Lanciano",
-   "km": 22.5
-  },
-  {
    "id": "418d20987dae8d84",
    "strada": "A16 Napoli-Canosa",
    "testo": "problemi in area di servizio causa interruzione erogazione idrica dalle 06:33 del 29 novembre 2026 a Area di servizio Ofanto in direzione Napoli",
@@ -326,33 +456,6 @@
    "km": 232.3
   },
   {
-   "id": "3cc7afb7ba5e9f8d",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 07:04 alle 07:49 del 29 novembre 2026 tra Svincolo Ortona e Svincolo Lanciano",
-   "tipo": "lavori",
-   "quando": "2026-11-29T06:06:00Z",
-   "lat": 42.32894,
-   "lon": 14.38399,
-   "da": "Ortona",
-   "lat2": 42.2668,
-   "lon2": 14.43697,
-   "a": "Lanciano",
-   "km": 9.8
-  },
-  {
-   "id": "d17a815357029f1f",
-   "strada": "A19 Palermo-Catania",
-   "testo": "carreggiata chiusa causa incidente a Svincolo Agira in direzione Palermo",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T05:54:00Z",
-   "lat": 37.54593,
-   "lon": 14.53612,
-   "da": "Agira",
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
-  },
-  {
    "id": "15d1346bb65571e2",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia a banchi tra Svincolo Castelvetro e Svincolo Pontevico Robecco",
@@ -365,19 +468,6 @@
    "lon2": 10.12846,
    "a": "Pontevico Robecco",
    "km": 27.3
-  },
-  {
-   "id": "7f669ada610faef5",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 06:23 del 29 novembre 2026 tra Svincolo Tagliacozzo e Allacciamento A25 Torano-Pescara in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-11-29T05:49:00Z",
-   "lat": 42.13652,
-   "lon": 13.14214,
-   "da": "Tagliacozzo",
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "6ec0b73dac63e927",
@@ -566,20 +656,6 @@
    "km": 27.0
   },
   {
-   "id": "1dec6fe2e142f6b8",
-   "strada": "A4 Torino-Milano",
-   "testo": "nebbia a banchi tra Area di servizio Settimo Torinese e Svincolo Chivasso Est",
-   "tipo": "meteo",
-   "quando": "2026-11-29T04:12:00Z",
-   "lat": 45.15257,
-   "lon": 7.77003,
-   "da": "Settimo Torinese",
-   "lat2": 45.22417,
-   "lon2": 7.92465,
-   "a": "Chivasso Est",
-   "km": 17.4
-  },
-  {
    "id": "5f1fddbde5f0694d",
    "strada": "SS51 Di Alemagna",
    "testo": "mezzi spargisale in azione tra 2,525 km dopo Incrocio Ponte Nelle Alpi e 1,509 km prima di Incrocio Valle Di Cadore",
@@ -617,13 +693,6 @@
    "dirlat": 44.1395327,
    "dirlon": 11.2716716,
    "dir": "Incrocio Firenze"
-  },
-  {
-   "id": "3a828c80b021b5af",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra 124 m prima di Incrocio La Lima - SS66 Pistoiese e 214 m dopo Incrocio Lucca - SS12 Var in direzione Incrocio Pisa - SS1 Aurelia",
-   "tipo": "code",
-   "quando": "2026-11-29T03:45:00Z"
   },
   {
    "id": "018649c98410f83d",
@@ -1082,62 +1151,6 @@
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Usmate",
    "tipo": "chiusura",
    "quando": "2026-11-28T17:58:00Z"
-  },
-  {
-   "id": "041d4e217de668d6",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione Lecco-Ramo da MI-Via Palmanova",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T17:54:00Z"
-  },
-  {
-   "id": "3fcf93023ea571c8",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, chiusura area di servizio causa lavori dalle 02:00 alle 06:00 del 1 dicembre 2026 a Area di servizio Cologno M. Est in direzione Svincolo Lecco",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T17:49:00Z",
-   "lat": 45.3630724,
-   "lon": 9.3687443,
-   "da": "Cologno M. Est",
-   "indicativo": true,
-   "dirlat": 45.8494152,
-   "dirlon": 9.4155496,
-   "dir": "Svincolo Lecco"
-  },
-  {
-   "id": "0aaa283233df1a0e",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo per Carnate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T17:35:00Z"
-  },
-  {
-   "id": "dca6cd05f9cf8b1f",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo da Usmate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T17:33:00Z"
-  },
-  {
-   "id": "0aaa283233df1a0e",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo per Carnate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T17:31:00Z"
-  },
-  {
-   "id": "9a21128c836d2e26",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, chiusura nodo causa tratto chiuso dalle 22:00 del 1 alle 05:00 del 2 dicembre 2026 a Allacciamento A4 Torino-Trieste in direzione Venezia e Torino provenendo da A1",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T17:28:00Z"
-  },
-  {
-   "id": "f874c8b0496afb6e",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 1 alle 05:00 del 2 dicembre 2026 tra Svincolo SP208 Carugate: Brugherio Nord e Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Svincolo Lecco",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T17:21:00Z"
   },
   {
    "id": "aspi553903",
@@ -5991,24 +6004,6 @@
    "dir": "Rosignano"
   },
   {
-   "id": "aspi237435",
-   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra Pontebba - Carnia (dal km 88.5 al km 82.6) in direzione Autostrada Torino-Trieste: corsia unica (galleria impianto elettrico), limite 60 km/h · dal 16/11 09:36 al 19/12 20:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-16T08:36+00:00",
-   "fine": "2026-12-19T19:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.4842421568393,
-   "lon": 13.2935119955599,
-   "da": "Pontebba - Carnia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.4338699200669,
-   "lon2": 13.3135975487192,
-   "km": 5.9
-  },
-  {
    "id": "aspi821960",
    "strada": "A12 Genova-Roma (Autostrade)",
    "testo": "cantiere tra Entrata Genova Est in direzione Entrambe: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 21/03/2022 15:35 al 23/09/2027 14:00",
@@ -6048,27 +6043,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi237433",
-   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra Carnia - Pontebba (dal km 86.6 al km 87.6) in direzione Confine Di Stato: corsia unica (galleria impianto elettrico), limite 60 km/h · dal 16/11 09:36 al 19/12 20:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-16T08:36+00:00",
-   "fine": "2026-12-19T19:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.471501153072,
-   "lon": 13.2990026234422,
-   "da": "Carnia - Pontebba",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.4763332518053,
-   "lon2": 13.295862540807,
-   "km": 1.0,
-   "dirlat": 45.9263785,
-   "dirlon": 9.0368772,
-   "dir": "Confine Di Stato"
-  },
-  {
    "id": "aspi555288",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Termoli - Vasto Sud (dal km 476.8 al km 472.8) in direzione Autostrada Milano-Napoli: deviazione a 1 corsia (viadotto o ponte altre cause), limite 40 km/h · dal 15/09 21:46 al 03/12 06:00",
@@ -6106,27 +6080,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi237431",
-   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra Carnia - Pontebba (dal km 81.7 al km 82.8) in direzione Confine Di Stato: corsia unica (galleria impianto elettrico), limite 60 km/h · dal 16/11 09:36 al 19/12 20:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-16T08:36+00:00",
-   "fine": "2026-12-19T19:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.4262525637827,
-   "lon": 13.3177691542188,
-   "da": "Carnia - Pontebba",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.4346151278709,
-   "lon2": 13.3132693802221,
-   "km": 1.1,
-   "dirlat": 45.9263785,
-   "dirlon": 9.0368772,
-   "dir": "Confine Di Stato"
   },
   {
    "id": "aspi535597",
@@ -10199,21 +10152,6 @@
    "paese": "Francia"
   },
   {
-   "id": "9f1cf9c5a74800bc",
-   "strada": "A64 (Francia)",
-   "testo": "lavori dalle 04:23 del 29 novembre 2026 alle 08:00 del 29 novembre 2026 · Da 2297 m a nord di Muret sud fino a 1032 m a sud di Muret-Notre-Dame · Direzione Toulouse (da Bayonne)",
-   "tipo": "lavori",
-   "quando": "2026-11-29T04:24:28.793+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T04:23:59.471000+01:00",
-   "fine": "2026-11-29T08:00:28.886000+01:00",
-   "lat": 43.45563,
-   "lon": 1.30634,
-   "paese": "Francia",
-   "lat2": 43.45126,
-   "lon2": 1.30567
-  },
-  {
    "id": "23ce0edca4f7b9d1",
    "strada": "A64 (Francia)",
    "testo": "lavori dalle 04:24 del 29 novembre 2026 · Da 2297 m a nord di Muret sud fino a 1032 m a sud di Muret-Notre-Dame · Direzione Toulouse (da Bayonne)",
@@ -10240,21 +10178,6 @@
    "lat": 45.54847,
    "lon": 6.46793,
    "paese": "Francia"
-  },
-  {
-   "id": "400c77ce954f3345",
-   "strada": "A64 (Francia)",
-   "testo": "lavori dalle 05:28 del 29 novembre 2026 alle 08:00 del 29 novembre 2026 · Da 1032 m a sud di Muret-Notre-Dame fino a 2297 m a nord di Muret sud · Direzione Bayonne (da Toulouse)",
-   "tipo": "lavori",
-   "quando": "2026-11-29T05:29:27.656+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T05:28:53.278000+01:00",
-   "fine": "2026-11-29T08:00:02.330000+01:00",
-   "lat": 43.45124,
-   "lon": 1.30551,
-   "paese": "Francia",
-   "lat2": 43.45566,
-   "lon2": 1.30617
   },
   {
    "id": "219733e7f84edaf7",
