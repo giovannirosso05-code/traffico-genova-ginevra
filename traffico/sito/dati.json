@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T01:08+00:00",
+ "aggiornato": "2026-11-29T01:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,65 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "1ce4c95adb656667",
+   "strada": "SS67 Tosco Romagnola",
+   "testo": "lavori tra 12,29 km dopo Incrocio Ravenna - SS16 Adriatica e 2,12 km prima di Incrocio Punta Marina in direzione Incrocio Marina Di Ravenna",
+   "tipo": "lavori",
+   "quando": "2026-11-29T01:19:00Z"
+  },
+  {
+   "id": "2c4f84184dca5b30",
+   "strada": "SS523 Del Colle Di Cento Croci",
+   "testo": "pulizia del manto stradale a Incrocio Passo Di Cento Croci",
+   "tipo": "altro",
+   "quando": "2026-11-29T01:17:00Z",
+   "lat": 44.4216232,
+   "lon": 9.6233346,
+   "da": "Passo Di Cento Croci",
+   "indicativo": true
+  },
+  {
+   "id": "446dda6e1e562e8e",
+   "strada": "A8 Milano-Varese",
+   "testo": "veicolo fermo o in avaria dalle 02:13 del 29 novembre 2026 a Svincolo Gallarate in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-11-29T01:15:00Z",
+   "lat": 45.66427,
+   "lon": 8.80065,
+   "da": "Gallarate",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "98ae69cb8a4bb886",
+   "strada": "SS523 Del Colle Di Cento Croci",
+   "testo": "incidente a Incrocio Passo Di Cento Croci",
+   "tipo": "incidente",
+   "quando": "2026-11-29T01:13:00Z",
+   "lat": 44.4216232,
+   "lon": 9.6233346,
+   "da": "Passo Di Cento Croci",
+   "indicativo": true
+  },
+  {
+   "id": "32d8cf1e88b4203d",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicoli lenti dalle 23:51 del 28 novembre 2026 tra Svincolo Altopascio e Barriera Di Pisa Nord in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-11-29T01:13:00Z",
+   "lat": 43.82479,
+   "lon": 10.69117,
+   "da": "Altopascio",
+   "lat2": 43.83494,
+   "lon2": 10.47361,
+   "a": "Pisa Nord",
+   "km": 21.0,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
   {
    "id": "eacc4710ebb4b7f9",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
@@ -146,23 +205,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "132b528bc9e27eb2",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicoli lenti dalle 23:51 del 28 novembre 2026 tra Svincolo Montecatini e Barriera Di Pisa Nord in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-11-29T00:19:00Z",
-   "lat": 43.87653,
-   "lon": 10.79764,
-   "da": "Montecatini",
-   "lat2": 43.83494,
-   "lon2": 10.47361,
-   "a": "Pisa Nord",
-   "km": 31.7,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "3d55300676f33d56",
@@ -523,23 +565,6 @@
    "lat": 46.01662,
    "lon": 12.28511,
    "da": "Vittorio Veneto Nord"
-  },
-  {
-   "id": "0015f2b9cb98024e",
-   "strada": "SS330 Di Buonviaggio",
-   "testo": "mezzi spargisale in azione tra 7 m dopo Rotatoria La Spezia - SS1 Aurelia e 2,118 km prima di Incrocio Albiano Magra",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:53:00Z"
-  },
-  {
-   "id": "85d876084252bdd0",
-   "strada": "SS1 Via Aurelia",
-   "testo": "mezzi spargisale in azione tra 13,2 km dopo Incrocio Termo e 2,407 km prima di Incrocio Bracco - Sp35 Moneglia",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:53:00Z",
-   "lat": 41.7294045,
-   "lon": 12.2908052,
-   "da": "Termo"
   },
   {
    "id": "be2c219cafc97216",
@@ -1199,20 +1224,6 @@
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Usmate",
    "tipo": "chiusura",
    "quando": "2026-11-28T18:24:00Z"
-  },
-  {
-   "id": "7eaf89b55bafe86b",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Carnate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T18:22:00Z"
-  },
-  {
-   "id": "5770a8d4945ae1e2",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo per Usmate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T18:19:00Z"
   },
   {
    "id": "aspi553903",
