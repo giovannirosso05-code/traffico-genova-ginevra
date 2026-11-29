@@ -1,25 +1,123 @@
 {
- "aggiornato": "2026-11-29T13:30+00:00",
+ "aggiornato": "2026-11-29T13:45+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (284 cantieri)",
-  "Francia": "ok (275 eventi)",
+  "Francia": "ok (274 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "18717ff229d8b477",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 14:27 del 29 novembre 2026 tra Allacciamento A1 Milano Napoli e Barriera Di Roma Est in direzione Roma",
+   "id": "91464145b42e00f7",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 14:38 del 29 novembre 2026 a Svincolo Prato Ovest",
    "tipo": "altro",
-   "quando": "2026-11-29T13:29:00Z",
-   "lat2": 41.92567,
-   "lon2": 12.70465,
-   "a": "Roma Est",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
+   "quando": "2026-11-29T13:42:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest"
+  },
+  {
+   "id": "56b16fa8bb806032",
+   "strada": "R18 Raccordo Per Benevento",
+   "testo": "traffico rallentato causa manifestazione a Svincolo Benevento-Stazione",
+   "tipo": "code",
+   "quando": "2026-11-29T13:41:00Z",
+   "lat": 41.2105007,
+   "lon": 14.5714873,
+   "da": "Benevento-Stazione",
+   "indicativo": true
+  },
+  {
+   "id": "730d256583047093",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "veicolo in avaria tra 7,891 km prima di Svincolo Bagnara Calabra e 392 m dopo Svincolo Palmi in direzione Allacciamento Fisciano - A30-RA02",
+   "tipo": "altro",
+   "quando": "2026-11-29T13:41:00Z",
+   "lat2": 38.3716,
+   "lon2": 15.86677,
+   "a": "Palmi"
+  },
+  {
+   "id": "72675248b94d6a71",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "code causa incidente dalle 14:39 del 29 novembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-11-29T13:41:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "996eea1ce69b0ffc",
+   "strada": "A55 Diramazione Per Pinerolo",
+   "testo": "veicolo in avaria a Allacciamento Drosso - Allacciamento Tangenziale Sud Di Torino in direzione Svincolo S.R. 23",
+   "tipo": "altro",
+   "quando": "2026-11-29T13:40:00Z"
+  },
+  {
+   "id": "b7111b4d543bcb6f",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "incidente dalle 14:34 del 29 novembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-11-29T13:36:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "1dd6be8ba403cff4",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "materiali dispersi a Svincolo 11: Via Nomentana in direzione Salaria",
+   "tipo": "altro",
+   "quando": "2026-11-29T13:35:00Z"
+  },
+  {
+   "id": "afe530d9a4ae9db4",
+   "strada": "A6 Torino-Savona",
+   "testo": "veicolo in avaria in uscita a Svincolo Marene - Interconnessione A33 in direzione Savona",
+   "tipo": "altro",
+   "quando": "2026-11-29T13:35:00Z"
+  },
+  {
+   "id": "1b61e9d72ded3cea",
+   "strada": "SS284 Occidentale Etnea",
+   "testo": "code causa incidente a Incrocio Biancavilla in direzione Incrocio Paterno - SS121 Catanese",
+   "tipo": "incidente",
+   "quando": "2026-11-29T13:33:00Z",
+   "lat": 37.6462764,
+   "lon": 14.8614108,
+   "da": "Biancavilla",
+   "indicativo": true,
+   "dirlat": 37.7863675,
+   "dirlon": 13.6712485,
+   "dir": "SS121 Catanese"
+  },
+  {
+   "id": "2cb1be798a7542f4",
+   "strada": "SS80 Del Gran Sasso D italia",
+   "testo": "incidente a Incrocio Arischia",
+   "tipo": "incidente",
+   "quando": "2026-11-29T13:31:00Z",
+   "lat": 42.4192267,
+   "lon": 13.3427567,
+   "da": "Arischia",
+   "indicativo": true
   },
   {
    "id": "64e68a5d093e612c",
@@ -44,13 +142,6 @@
    "dirlat": 40.2305702,
    "dirlon": 15.252,
    "dir": "SS18 Tirrena Inferiore"
-  },
-  {
-   "id": "afe530d9a4ae9db4",
-   "strada": "A6 Torino-Savona",
-   "testo": "veicolo in avaria in uscita a Svincolo Marene - Interconnessione A33 in direzione Savona",
-   "tipo": "altro",
-   "quando": "2026-11-29T13:27:00Z"
   },
   {
    "id": "94d1b8cec533ece2",
@@ -83,19 +174,6 @@
    "dir": "Milano"
   },
   {
-   "id": "65e6833814e0c719",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicolo fermo o in avaria dalle 14:20 del 29 novembre 2026 tra Svincolo Montelupo Fiorentino e Svincolo Empoli Est in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-11-29T13:22:00Z",
-   "lat2": 43.71832,
-   "lon2": 10.98087,
-   "a": "Empoli Est",
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
    "id": "5bec3cd00709066d",
    "strada": "A25 Torano-Pescara",
    "testo": "veicolo fermo o in avaria dalle 14:15 del 29 novembre 2026 tra Svincolo Bussi-Popoli e Svincolo Sulmona-Pratola Peligna in direzione autostrada Roma-Teramo",
@@ -113,19 +191,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "6ebcfead3d3749b3",
-   "strada": "RA02 Raccordo Autostradale Salerno-Avellino",
-   "testo": "traffico rallentato a Svincolo Montoro in direzione Raccordo Autostradale Salerno",
-   "tipo": "code",
-   "quando": "2026-11-29T13:15:00Z",
-   "lat": 42.51749,
-   "lon": 12.46627,
-   "da": "Montoro",
-   "dirlat": 40.5962368,
-   "dirlon": 15.3509232,
-   "dir": "Raccordo Autostradale Salerno"
-  },
-  {
    "id": "23ca3637e7a216f6",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 14:09 del 29 novembre 2026 tra Allacciamento A1 Milano Napoli e Barriera Di Roma Est in direzione Roma",
@@ -137,16 +202,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "8da26dd5dc0dde4e",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo fermo o in avaria dalle 14:12 del 29 novembre 2026 a Svincolo Genova Bolzaneto",
-   "tipo": "altro",
-   "quando": "2026-11-29T13:14:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto"
   },
   {
    "id": "6ef467703cf30eb1",
@@ -300,24 +355,6 @@
    "km": 13.8
   },
   {
-   "id": "2cb1be798a7542f4",
-   "strada": "SS80 Del Gran Sasso D italia",
-   "testo": "incidente a Incrocio Arischia",
-   "tipo": "incidente",
-   "quando": "2026-11-29T13:03:00Z",
-   "lat": 42.4192267,
-   "lon": 13.3427567,
-   "da": "Arischia",
-   "indicativo": true
-  },
-  {
-   "id": "a1078db1c33db503",
-   "strada": "SS5quater via Valeria variante Tiburtina",
-   "testo": "traffico rallentato a Incrocio SP23a - Tagliocozzo",
-   "tipo": "code",
-   "quando": "2026-11-29T12:59:00Z"
-  },
-  {
    "id": "2f378b6fb9adaafd",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "vento forte dalle 07:09 del 28 novembre 2026 tra Svincolo Udine Nord e Barriera Di Ugovizza-Tarvisio",
@@ -367,20 +404,6 @@
    "km": 62.1
   },
   {
-   "id": "0e62b882c6ba78fe",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 13:48 alle 14:33 del 29 novembre 2026 tra Svincolo Grottaminarda e Svincolo Lacedonia",
-   "tipo": "lavori",
-   "quando": "2026-11-29T12:50:00Z",
-   "lat": 41.06379,
-   "lon": 15.0608,
-   "da": "Grottaminarda",
-   "lat2": 41.08162,
-   "lon2": 15.3585,
-   "a": "Lacedonia",
-   "km": 30.0
-  },
-  {
    "id": "65f60ce0f6f0a5e3",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 23:00 del 4 alle 05:00 del 5 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Lecco Ramo da S.P.13 Monza",
@@ -420,13 +443,6 @@
    "km": 23.2
   },
   {
-   "id": "3cb28a9aca3bda79",
-   "strada": "Vicenza Viale Jacopo Dal Verme",
-   "testo": "incidente possibili rallentamenti a Viale Jacopo Dal Verme",
-   "tipo": "incidente",
-   "quando": "2026-11-29T12:41:00Z"
-  },
-  {
    "id": "a0d89781d0216700",
    "strada": "Roma Via Nomentana",
    "testo": "incidente traffico rallentato a Via Messina",
@@ -448,13 +464,6 @@
    "quando": "2026-11-29T12:35:00Z"
   },
   {
-   "id": "17ae5d3c14f12ec0",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "incidente a Incrocio Guardia Piemontese Marina in direzione Incrocio Napoli",
-   "tipo": "incidente",
-   "quando": "2026-11-29T12:33:00Z"
-  },
-  {
    "id": "e49624385715981e",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 13:31 del 29 novembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
@@ -470,13 +479,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "5064c6da620c19e3",
-   "strada": "Monza Via della Taccona",
-   "testo": "incidente a Via della Taccona",
-   "tipo": "incidente",
-   "quando": "2026-11-29T12:32:00Z"
   },
   {
    "id": "c71c13e8378fd69c",
@@ -496,25 +498,11 @@
    "dir": "Napoli"
   },
   {
-   "id": "125884f4554836db",
-   "strada": "SS114 Orientale Sicula",
-   "testo": "traffico rallentato causa incidente a Incrocio SS193 - NSA339 in direzione Incrocio Siracusa - SS115 e SS124 Ragusana",
-   "tipo": "incidente",
-   "quando": "2026-11-29T12:25:00Z"
-  },
-  {
    "id": "40acfb8e40e5b71b",
    "strada": "Bologna Via del Fresatore",
    "testo": "fondo stradale dissestato a Via della Libera Professione",
    "tipo": "altro",
    "quando": "2026-11-29T12:16:00Z"
-  },
-  {
-   "id": "0e60b7ece1f83c32",
-   "strada": "Genova Via Brignole De Ferrari",
-   "testo": "incidente a Via Brignole De Ferrari",
-   "tipo": "incidente",
-   "quando": "2026-11-29T12:08:00Z"
   },
   {
    "id": "6ff06e9476a74304",
@@ -532,17 +520,6 @@
    "lat": 46.2944352,
    "lon": 11.2726831,
    "da": "Egna",
-   "indicativo": true
-  },
-  {
-   "id": "b3e6d5a28c2eeb21",
-   "strada": "A91 Autostrada Aeroporto Di Fiumicino",
-   "testo": "materiali dispersi a Allacciamento G.R.A. in direzione Incrocio Via Laurentina",
-   "tipo": "altro",
-   "quando": "2026-11-29T11:55:00Z",
-   "lat": 41.8577092,
-   "lon": 12.3767694,
-   "da": "G.R.A",
    "indicativo": true
   },
   {
@@ -573,13 +550,6 @@
    "quando": "2026-11-29T11:41:00Z"
   },
   {
-   "id": "30c1a67f60395bc6",
-   "strada": "Albiolo Via Monte Bianco",
-   "testo": "incidente a Via Monte Bianco",
-   "tipo": "incidente",
-   "quando": "2026-11-29T11:41:00Z"
-  },
-  {
    "id": "1649e434c5950641",
    "strada": "A52 Tangenziale Nord Di Milano",
    "testo": "entrata chiusa causa lavori dalle 07:00 alle 14:00 del 5 dicembre 2026 a Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione A8-Ramo da Sesto San Giovanni Nord Viale Italia",
@@ -587,58 +557,11 @@
    "quando": "2026-11-29T11:39:00Z"
   },
   {
-   "id": "d885043dba23a76c",
-   "strada": "SS5 Via Tiburtina Valeria",
-   "testo": "corsia chiusa tra 134 m dopo Incrocio Piano D orta e 3,595 km prima di Incrocio Scafa S.Valentino - SS487 Di Caramanico Terme",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T11:31:00Z",
-   "lat": 41.916671,
-   "lon": 12.6836387,
-   "da": "Piano D orta",
-   "indicativo": true
-  },
-  {
-   "id": "a59f9e9d5942bd43",
-   "strada": "SS3 Via Flaminia",
-   "testo": "traffico rallentato causa pulizia del manto stradale a Incrocio Sp Campagnese Per Magliano Romano",
-   "tipo": "code",
-   "quando": "2026-11-29T11:31:00Z"
-  },
-  {
    "id": "edc55658028c719b",
    "strada": "A52 Tangenziale nord di Milano",
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 23:00 del 3 alle 05:00 del 4 dicembre 2026 a SP ex SS35 in direzione SUD(A51) Rami da Meda e Milano-Cormano",
    "tipo": "chiusura",
    "quando": "2026-11-29T11:30:00Z"
-  },
-  {
-   "id": "937e2cecac0b90a1",
-   "strada": "TG-CT Tangenziale Di Catania",
-   "testo": "code causa traffico intenso tra 4,982 km dopo Svincolo S.Giovanni Galermo e 177 m prima di Svincolo S.Giorgio in direzione Svincolo Simeto - SS114",
-   "tipo": "code",
-   "quando": "2026-11-29T11:28:00Z",
-   "lat": 37.551853,
-   "lon": 15.050426,
-   "da": "S.Giovanni Galermo",
-   "lat2": 45.86306,
-   "lon2": 13.2063,
-   "a": "S.Giorgio",
-   "indicativo": true,
-   "km": 1124.0,
-   "dirlat": 37.3718049,
-   "dirlon": 15.0808081,
-   "dir": "SS114"
-  },
-  {
-   "id": "59d6aa1517d0a1eb",
-   "strada": "SS88 Dei Due Principati",
-   "testo": "traffico rallentato causa manifestazione a Incrocio Fragneto Monforte",
-   "tipo": "code",
-   "quando": "2026-11-29T11:23:00Z",
-   "lat": 41.2460387,
-   "lon": 14.760604,
-   "da": "Fragneto Monforte",
-   "indicativo": true
   },
   {
    "id": "9c54421c08a659ee",
@@ -724,17 +647,6 @@
    "quando": "2026-11-29T11:00:00Z"
   },
   {
-   "id": "b55522215f72839c",
-   "strada": "SS116 Randazzo - Capo D orlando",
-   "testo": "materiali dispersi a Incrocio Ucria",
-   "tipo": "altro",
-   "quando": "2026-11-29T10:43:00Z",
-   "lat": 38.0459194,
-   "lon": 14.8811122,
-   "da": "Ucria",
-   "indicativo": true
-  },
-  {
    "id": "17757060fe20ee76",
    "strada": "A16 Napoli-Canosa",
    "testo": "personale su strada causa lavori dalle 11:41 del 29 novembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento",
@@ -789,17 +701,6 @@
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Monza Centro: 1 Maggio in direzione Allacciamento Tangenziale Est Di Milano",
    "tipo": "chiusura",
    "quando": "2026-11-29T10:24:00Z"
-  },
-  {
-   "id": "0eb26a792bb15066",
-   "strada": "SS113dir Diramazione Settentrionale Sicula",
-   "testo": "materiali dispersi a Incrocio Sparta",
-   "tipo": "altro",
-   "quando": "2026-11-29T10:23:00Z",
-   "lat": 38.2943244,
-   "lon": 15.5418238,
-   "da": "Sparta",
-   "indicativo": true
   },
   {
    "id": "9600b698ddab14ef",
@@ -934,13 +835,6 @@
    "quando": "2026-11-29T08:48:00Z"
   },
   {
-   "id": "9a643399b393475b",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "materiali dispersi a Svincolo Rogliano-Grimaldi in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "altro",
-   "quando": "2026-11-29T08:47:00Z"
-  },
-  {
    "id": "1c1c2c82ad3d29bd",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 4 alle 06:00 del 5 dicembre 2026 a Svincolo V. Rubattino: Segrate-Citta Studi in direzione Lecco Ramo da Mi-Rubattino",
@@ -1064,6 +958,145 @@
    "testo": "lavori di potatura dalle 00:00 del 1 alle 23:00 del 31 dicembre 2026 a Via delle Fornaci",
    "tipo": "lavori",
    "quando": "2026-11-29T06:52:00Z"
+  },
+  {
+   "id": "767f7ec80d273857",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "vento forte dalle 07:18 del 29 novembre 2026 tra Svincolo Lacedonia e Allacciamento A14 Bologna-Taranto",
+   "tipo": "meteo",
+   "quando": "2026-11-29T06:19:00Z",
+   "lat": 41.08162,
+   "lon": 15.3585,
+   "da": "Lacedonia"
+  },
+  {
+   "id": "bf1bf917e6df7713",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "vento forte dalle 05:57 del 29 novembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo A10 - A06 al Km 44",
+   "tipo": "meteo",
+   "quando": "2026-11-29T04:59:00Z"
+  },
+  {
+   "id": "10d71c54371ec4bf",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "pioggia dalle 00:24 del 29 novembre 2026 tra Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani e Svincolo Candela",
+   "tipo": "meteo",
+   "quando": "2026-11-29T04:32:00Z",
+   "lat2": 41.15044,
+   "lon2": 15.52224,
+   "a": "Candela"
+  },
+  {
+   "id": "ef07286bc3cb9830",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "vento forte dalle 22:58 del 28 novembre 2026 tra Svincolo Vittorio Veneto Sud e Barriera Di Belluno",
+   "tipo": "meteo",
+   "quando": "2026-11-29T04:17:00Z",
+   "lat": 45.96263,
+   "lon": 12.28657,
+   "da": "Vittorio Veneto Sud",
+   "lat2": 46.16437,
+   "lon2": 12.31264,
+   "a": "Belluno",
+   "km": 27.0
+  },
+  {
+   "id": "6a530f74da6e4c1a",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "perdita di carico causa perdita accidentale dalle 04:32 del 29 novembre 2026 tra Svincolo Pompei e Svincolo Castellammare Di Stabia in direzione Salerno",
+   "tipo": "altro",
+   "quando": "2026-11-29T03:33:00Z",
+   "lat": 40.74572,
+   "lon": 14.51673,
+   "da": "Pompei",
+   "lat2": 40.74111,
+   "lon2": 14.48306,
+   "a": "Castellammare Di Stabia",
+   "km": 3.5,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "5ee7c94fec356749",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "vento forte dalle 23:36 del 28 novembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone",
+   "tipo": "meteo",
+   "quando": "2026-11-28T22:38:00Z",
+   "lat2": 44.50584,
+   "lon2": 8.70467,
+   "a": "Masone"
+  },
+  {
+   "id": "9f8d74e5840568ba",
+   "strada": "A14 Pescara-Bari",
+   "testo": "vento forte dalle 15:07 del 28 novembre 2026 tra Svincolo Cattolica e Svincolo Poggio Imperiale",
+   "tipo": "meteo",
+   "quando": "2026-11-28T21:05:00Z",
+   "lat": 43.95146,
+   "lon": 12.73038,
+   "da": "Cattolica",
+   "lat2": 41.85226,
+   "lon2": 15.3598,
+   "a": "Poggio Imperiale",
+   "km": 380.1
+  },
+  {
+   "id": "b86ca92495f820d9",
+   "strada": "SS693 SSV693 dei Laghi di Lesina e Varano",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 30 novembre 2026 alle 17:00 del 4 dicembre 2026 tra Svincolo Cagnano Varano - SS89 Garganica e Incrocio Carpino",
+   "tipo": "lavori",
+   "quando": "2026-11-28T20:43:00Z",
+   "lat": 41.8328848,
+   "lon": 15.7441133,
+   "da": "Cagnano Varano - SS89 Garganica",
+   "lat2": 41.85272,
+   "lon2": 15.83283,
+   "a": "Carpino",
+   "indicativo": true,
+   "km": 9.2
+  },
+  {
+   "id": "53a08991435c3049",
+   "strada": "SS16 Adriatica",
+   "testo": "chiusura complanare causa lavori dalle 07:00 del 23 ottobre 2026 alle 17:00 del 11 dicembre 2026 a Incrocio S.Giorgio",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T20:40:00Z",
+   "lat": 45.86306,
+   "lon": 13.2063,
+   "da": "S.Giorgio"
+  },
+  {
+   "id": "7c07047e58c6cc29",
+   "strada": "SS28 Del Colle Di Nava",
+   "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 12 novembre 2026 alle 17:00 del 31 dicembre 2026 a Incrocio Pontedassio in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-11-28T20:33:00Z",
+   "lat": 43.940324,
+   "lon": 8.01385,
+   "da": "Pontedassio",
+   "indicativo": true,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "be23d7cc7af975dd",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 4 novembre 2026 alle 18:00 del 11 dicembre 2026 tra Incrocio Montebruno e Incrocio Loco",
+   "tipo": "lavori",
+   "quando": "2026-11-28T20:29:00Z",
+   "lat2": 46.4277267,
+   "lon2": 10.3561294,
+   "a": "Loco",
+   "indicativo": true
+  },
+  {
+   "id": "57dbb7cd8c47d828",
+   "strada": "SS340 Regina",
+   "testo": "senso unico alternato causa lavori dalle 09:00 del 28 novembre 2026 alle 16:00 del 4 dicembre 2026 tra Incrocio Tremezzo e Incrocio Griante",
+   "tipo": "lavori",
+   "quando": "2026-11-28T20:21:00Z"
   },
   {
    "id": "aspi553903",
@@ -10143,19 +10176,6 @@
    "fine": "",
    "lat": 45.48241,
    "lon": 4.33899,
-   "paese": "Francia"
-  },
-  {
-   "id": "f87ce8e7cf778bb0",
-   "strada": "N5 (Francia)",
-   "testo": "incidente dalle 13:35 del 29 novembre 2026 alle 14:45 del 29 novembre 2026 · Prudence · 6128 m a nord di i Rousses · Direzione Suisse - Nyon (da Poligny)",
-   "tipo": "incidente",
-   "quando": "2026-11-29T13:36:45.801+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T13:35:00+01:00",
-   "fine": "2026-11-29T14:45:00+01:00",
-   "lat": 46.50317,
-   "lon": 6.02996,
    "paese": "Francia"
   },
   {
