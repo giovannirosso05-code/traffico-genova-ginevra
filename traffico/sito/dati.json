@@ -1,24 +1,129 @@
 {
- "aggiornato": "2026-11-29T07:14+00:00",
+ "aggiornato": "2026-11-29T07:29+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (282 cantieri)",
-  "Francia": "ok (281 eventi)",
+  "Autostrade (cantieri)": "ok (283 cantieri)",
+  "Francia": "ok (266 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
+   "id": "b6c83030701d6cd0",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicoli scortati per maltempo causa animali sulla strada dalle 08:26 del 29 novembre 2026 tra Svincolo Arenzano e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:28:00Z",
+   "lat": 44.40006,
+   "lon": 8.66522,
+   "da": "Arenzano",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "1b815c7f476d1c33",
+   "strada": "R00 Raccordo Siena-Firenze",
+   "testo": "veicolo in avaria a Svincolo Colle Val D elsa Sud in direzione Raccordo Siena",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:27:00Z",
+   "lat": 43.41247,
+   "lon": 11.16343,
+   "da": "Colle Val D elsa Sud",
+   "dirlat": 43.2403773,
+   "dirlon": 11.7243869,
+   "dir": "Raccordo Siena"
+  },
+  {
+   "id": "5a1389e9780da946",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "perdita di carico dalle 08:24 del 29 novembre 2026 tra Svincolo Pontedera Est e Svincolo Montopoli In Val D arno in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:26:00Z",
+   "lat": 43.6634536,
+   "lon": 10.6354851,
+   "da": "Pontedera Est",
+   "lat2": 43.6702986,
+   "lon2": 10.7608316,
+   "a": "Montopoli In Val D arno",
+   "indicativo": true,
+   "km": 12.1,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "f3b9cacb5d2b45a0",
+   "strada": "SS131 Carlo Felice",
+   "testo": "traffico rallentato a Incrocio Elmas in direzione Incrocio Porto Torres",
+   "tipo": "code",
+   "quando": "2026-11-29T07:23:00Z",
+   "lat": 39.26307,
+   "lon": 9.06215,
+   "da": "Elmas"
+  },
+  {
+   "id": "81adc155b31790b1",
+   "strada": "SS9 Via Emilia",
+   "testo": "tratto chiuso causa incidente a Incrocio Variante Di Guardamiglio",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T07:23:00Z"
+  },
+  {
+   "id": "3c18892cf0c707f9",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "personale su strada dalle 08:05 del 29 novembre 2026 tra Svincolo Pontedera Ovest-Ponsacco e Svincolo Montopoli In Val D arno in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:20:00Z",
+   "lat2": 43.6702986,
+   "lon2": 10.7608316,
+   "a": "Montopoli In Val D arno",
+   "indicativo": true,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "f27d675bfe474bbd",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "materiali dispersi a Svincolo Finale Ligure in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-11-29T07:19:00Z",
+   "lat": 44.18492,
+   "lon": 8.3035,
+   "da": "Finale Ligure",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "30fdaf76196d20ac",
+   "strada": "SS9 Via Emilia",
+   "testo": "tratto chiuso causa ghiaccio a Incrocio Variante Di Guardamiglio",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T07:19:00Z"
+  },
+  {
+   "id": "c6b15368285d088f",
+   "strada": "Roma Via Cristoforo Colombo",
+   "testo": "traffico rallentato, deviazioni sul posto causa incidente a Via Cilicia",
+   "tipo": "incidente",
+   "quando": "2026-11-29T07:15:00Z"
+  },
+  {
+   "id": "b49fe1ff8d7c48ed",
+   "strada": "A14 Pescara-Bari",
+   "testo": "vento forte dalle 08:13 del 29 novembre 2026 tra Svincolo San Severo e Allacciamento A16 Napoli-Canosa",
+   "tipo": "meteo",
+   "quando": "2026-11-29T07:14:00Z",
+   "lat": 41.69199,
+   "lon": 15.40778,
+   "da": "San Severo"
+  },
+  {
    "id": "317ee8843d864583",
    "strada": "Roma Viale Marco Polo",
    "testo": "deviazioni sul posto traffico rallentato a Via Cristoforo Colombo",
-   "tipo": "code",
-   "quando": "2026-11-29T07:13:00Z"
-  },
-  {
-   "id": "61e298902993b6cd",
-   "strada": "SS9 Via Emilia",
-   "testo": "traffico rallentato causa ghiaccio a Incrocio Variante Di Guardamiglio",
    "tipo": "code",
    "quando": "2026-11-29T07:13:00Z"
   },
@@ -59,13 +164,6 @@
    "dir": "centro"
   },
   {
-   "id": "aa99c33583b15a21",
-   "strada": "SS9 Via Emilia",
-   "testo": "traffico rallentato causa incidente a Incrocio Variante Di Guardamiglio",
-   "tipo": "incidente",
-   "quando": "2026-11-29T07:07:00Z"
-  },
-  {
    "id": "00f6d71a486818e7",
    "strada": "A24 Roma-Teramo",
    "testo": "vento forte dalle 08:07 del 29 novembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola",
@@ -78,13 +176,6 @@
    "lon2": 13.05826,
    "a": "Carsoli-Oricola",
    "km": 16.7
-  },
-  {
-   "id": "b927f0f174bfdb0c",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 08:05 del 29 novembre 2026 tra Svincolo Pontedera Ovest-Ponsacco e Svincolo Gello - Allacciamento Diramazione per Pisa in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-11-29T07:06:00Z"
   },
   {
    "id": "0a1af27fcb801292",
@@ -125,19 +216,6 @@
    "lon2": 14.43697,
    "a": "Lanciano",
    "km": 22.5
-  },
-  {
-   "id": "dd0fc3bff2d0b593",
-   "strada": "A14 Pescara-Bari",
-   "testo": "perdita di carico dalle 08:02 del 29 novembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara Ovest-Chieti in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-11-29T07:04:00Z",
-   "lat2": 42.39754,
-   "lon2": 14.16859,
-   "a": "Pescara Ovest-Chieti",
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "6aa3c7bcf1992e5b",
@@ -204,13 +282,6 @@
    "a": "Torino"
   },
   {
-   "id": "5c0ae16db3984015",
-   "strada": "SS131 Diramazione Carlo Felice",
-   "testo": "traffico rallentato a Incrocio Cagliari Nord - SS131 Carlo Felice in direzione Incrocio Cagliari Nord - SS131 Carlo Felice",
-   "tipo": "code",
-   "quando": "2026-11-29T06:55:00Z"
-  },
-  {
    "id": "e30adcab0ea5d700",
    "strada": "A12 Genova-Rosignano",
    "testo": "personale su strada causa lavori dalle 07:53 alle 08:37 del 29 novembre 2026 tra Svincolo Collesalvetti/Sgc Fi-Pi-Li e Svincolo Livorno - Raccordo Per Livorno in direzione Livorno",
@@ -233,19 +304,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "0709c14db778a422",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "malore dalle 07:52 del 29 novembre 2026 a Area di servizio La Pioppa in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-11-29T06:53:00Z",
-   "lat": 44.51976,
-   "lon": 11.21945,
-   "da": "La Pioppa",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "a5728cd86e5187d6",
@@ -303,13 +361,6 @@
    "dir": "Roma"
   },
   {
-   "id": "4721daff6503a6c1",
-   "strada": "SS10 Padana Inferiore",
-   "testo": "incidente a Incrocio Spinetta Marengo - SS35 Bis Dei Giovi",
-   "tipo": "incidente",
-   "quando": "2026-11-29T06:39:00Z"
-  },
-  {
    "id": "e44ccbe4fb212190",
    "strada": "Pavia Via Tangenziale Est",
    "testo": "incidente a Via Tangenziale Est",
@@ -322,13 +373,6 @@
    "testo": "incidente a Via Sporla",
    "tipo": "incidente",
    "quando": "2026-11-29T06:33:00Z"
-  },
-  {
-   "id": "0f304a44c57fcc7c",
-   "strada": "Roma Via Cristoforo Colombo",
-   "testo": "incidente traffico rallentato a Via Cilicia",
-   "tipo": "incidente",
-   "quando": "2026-11-29T06:31:00Z"
   },
   {
    "id": "2cb991082514fbd6",
@@ -542,19 +586,6 @@
    "km": 23.3
   },
   {
-   "id": "e006a262685b6ab6",
-   "strada": "A4 Torino-Milano",
-   "testo": "incidente causa imprecisate a Svincolo Volpiano Sud in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-11-29T05:19:00Z",
-   "lat": 45.17492,
-   "lon": 7.81494,
-   "da": "Volpiano Sud",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "2fab2bf83fca440a",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
    "testo": "mezzi spargisale in azione tra 3,51 km dopo Incrocio Campodolcino e 415 m prima di Incrocio Montespluga",
@@ -568,16 +599,6 @@
    "a": "Montespluga",
    "indicativo": true,
    "km": 11.4
-  },
-  {
-   "id": "5176e554481e2106",
-   "strada": "SS47 Della Valsugana",
-   "testo": "mezzi spargisale in azione tra 1,059 km dopo Incrocio Rosa - SS245 Castellana e Incrocio Martincelli",
-   "tipo": "altro",
-   "quando": "2026-11-29T05:03:00Z",
-   "lat2": 45.98222,
-   "lon2": 11.67696,
-   "a": "Martincelli"
   },
   {
    "id": "bf1bf917e6df7713",
@@ -595,17 +616,6 @@
    "lat2": 41.8621848,
    "lon2": 14.0671779,
    "a": "Roccaraso - SS84 Frentana",
-   "indicativo": true
-  },
-  {
-   "id": "c1015bd0d6b161f7",
-   "strada": "SS453 Della Valle Arroscia",
-   "testo": "mezzi spargisale in azione tra Incrocio Pieve Di Teco - SS28 Del Colle Di Nava e Incrocio Casello Albenga A10 Genova-Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-11-29T04:51:00Z",
-   "lat": 44.0556722,
-   "lon": 7.9048768,
-   "da": "Pieve Di Teco - SS28 Del Colle Di Nava",
    "indicativo": true
   },
   {
@@ -656,20 +666,6 @@
    "a": "Ugovizza-Tarvisio",
    "indicativo": true,
    "km": 49.3
-  },
-  {
-   "id": "8e3d2494e9e92496",
-   "strada": "SS65 Della Futa",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra 3,565 km prima di Incrocio Monghidoro e 1,271 km dopo Incrocio SP37-Colle Barucci in direzione Incrocio Firenze",
-   "tipo": "code",
-   "quando": "2026-11-29T03:53:00Z",
-   "lat": 44.2198594,
-   "lon": 11.3187467,
-   "da": "Monghidoro",
-   "indicativo": true,
-   "dirlat": 44.1395327,
-   "dirlon": 11.2716716,
-   "dir": "Incrocio Firenze"
   },
   {
    "id": "018649c98410f83d",
@@ -1142,6 +1138,20 @@
    "dirlat": 45.8494152,
    "dirlon": 9.4155496,
    "dir": "Svincolo Lecco"
+  },
+  {
+   "id": "0aaa283233df1a0e",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo per Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:35:00Z"
+  },
+  {
+   "id": "dca6cd05f9cf8b1f",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo da Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:33:00Z"
   },
   {
    "id": "aspi553903",
@@ -5222,6 +5232,27 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
+  },
+  {
+   "id": "aspi337668",
+   "strada": "A14 Bologna-Taranto (Autostrade)",
+   "testo": "cantiere tra Trani - Molfetta (dal km 642.0 al km 644.2) in direzione Taranto: corsia unica (regolazione traffico), limite 60 km/h · dal 29/11 11:00 al 29/11 19:00",
+   "tipo": "lavori",
+   "inizio": "2026-11-29T10:00+00:00",
+   "fine": "2026-11-29T18:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 41.2013522241169,
+   "lon": 16.4549382506759,
+   "da": "Trani - Molfetta",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 41.1939848063157,
+   "lon2": 16.4774077825806,
+   "km": 2.2,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
   },
   {
    "id": "aspi826443",
@@ -10104,32 +10135,6 @@
    "lon2": 1.29227
   },
   {
-   "id": "904e6bec05e59a1e",
-   "strada": "N90 (Francia)",
-   "testo": "incidente dalle 04:21 del 29 novembre 2026 · 1213 m a sud di Conflans · Direzione Albertville (da Bourg Saint Maurice)",
-   "tipo": "incidente",
-   "quando": "2026-11-29T04:21:06.324+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T04:21:04.058000+01:00",
-   "fine": "",
-   "lat": 45.65971,
-   "lon": 6.42286,
-   "paese": "Francia"
-  },
-  {
-   "id": "f788779955e74e46",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 04:23 del 29 novembre 2026 · Incidente 1 VL seule in fossé, zona Freterive",
-   "tipo": "incidente",
-   "quando": "2026-11-29T04:23:21.332+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T04:23:19.418000+01:00",
-   "fine": "",
-   "lat": 45.57071,
-   "lon": 6.22655,
-   "paese": "Francia"
-  },
-  {
    "id": "496c15864ddee410",
    "strada": "Strada (Francia)",
    "testo": "segnalazione dalle 22:40 del 28 novembre 2026 · Installazione di un senso unico alternato par panneaux di signalisation",
@@ -10158,77 +10163,6 @@
    "lon2": 1.30567
   },
   {
-   "id": "604cb624edb8a239",
-   "strada": "N90 (Francia)",
-   "testo": "segnalazione dalle 04:40 del 29 novembre 2026 · Renard écrasé, zona Le Rocher · 747 m a sud di Feissons-sur-Isère sud · Direzione Albertville (da Bourg Saint Maurice)",
-   "tipo": "altro",
-   "quando": "2026-11-29T04:40:18.377+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T04:40:16.301000+01:00",
-   "fine": "",
-   "lat": 45.54847,
-   "lon": 6.46793,
-   "paese": "Francia"
-  },
-  {
-   "id": "219733e7f84edaf7",
-   "strada": "A64 (Francia)",
-   "testo": "lavori dalle 05:29 del 29 novembre 2026 · Da 1032 m a sud di Muret-Notre-Dame fino a 2297 m a nord di Muret sud · Direzione Bayonne (da Toulouse)",
-   "tipo": "lavori",
-   "quando": "2026-11-29T05:29:27.656+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-11-29T05:29:23.422000+01:00",
-   "fine": "",
-   "lat": 43.45124,
-   "lon": 1.30551,
-   "paese": "Francia",
-   "lat2": 43.45566,
-   "lon2": 1.30617
-  },
-  {
-   "id": "6d74f1ac70f7198f",
-   "strada": "Strada (Francia)",
-   "testo": "segnalazione dalle 05:46 del 29 novembre 2026 · Arbre su demi carreggiata",
-   "tipo": "altro",
-   "quando": "2026-11-29T05:46:09.223+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T05:46:06.939000+01:00",
-   "fine": "",
-   "lat": 45.5887,
-   "lon": 5.64262,
-   "paese": "Francia"
-  },
-  {
-   "id": "f1fb7609ff2c3e37",
-   "strada": "N57 (Francia)",
-   "testo": "condizioni meteo dalle 06:00 del 29 novembre 2026 · Traitement in corso · Da 4392 m a sud di Arches fino a 1883 m a nord di Remiremont · GE_DIRE/Service regionale di gestione Grand Est (SREX)/District Nancy/CEI Saint Nabord",
-   "tipo": "meteo",
-   "quando": "2026-11-29T06:00:09.834+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T06:00:02.047000+01:00",
-   "fine": "",
-   "lat": 48.03453,
-   "lon": 6.58064,
-   "paese": "Francia",
-   "lat2": 48.11026,
-   "lon2": 6.56966
-  },
-  {
-   "id": "03189f2fdad31287",
-   "strada": "A75 (Francia)",
-   "testo": "lavori dalle 08:00 del 29 novembre 2026 · Battue sanglier · Da 730 m a nord di Issoire i Prés fino a 1950 m a sud di area di servizio del Val di Allier · Fuori dalle corsie di marcia · Direzione Clermont-Ferrand (da Béziers)",
-   "tipo": "lavori",
-   "quando": "2026-11-29T06:20:23.236+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-11-29T08:00:03.743000+01:00",
-   "fine": "",
-   "lat": 45.58166,
-   "lon": 3.24046,
-   "paese": "Francia",
-   "lat2": 45.55885,
-   "lon2": 3.26759
-  },
-  {
    "id": "2398d2b43756bb58",
    "strada": "A6 (Francia)",
    "testo": "incidente dalle 06:31 del 29 novembre 2026 · Su 0 m · 507 m a nord di Chilly-Mazarin · Fuori dalle corsie di marcia · Direzione Lyon (da Paris)",
@@ -10239,58 +10173,6 @@
    "fine": "",
    "lat": 48.70293,
    "lon": 2.3071,
-   "paese": "Francia"
-  },
-  {
-   "id": "f257cdfa1ce9cb81",
-   "strada": "A620 (Francia)",
-   "testo": "incidente dalle 06:36 del 29 novembre 2026 · 101 m a nord di Bordelongue · Fuori dalle corsie di marcia · Direzione Toulouse sud (da Toulouse nord)",
-   "tipo": "incidente",
-   "quando": "2026-11-29T06:36:20.886+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T06:36:17.107000+01:00",
-   "fine": "",
-   "lat": 43.5692,
-   "lon": 1.4144,
-   "paese": "Francia"
-  },
-  {
-   "id": "6e0d16812eb1b433",
-   "strada": "A63 (Francia)",
-   "testo": "incidente dalle 06:47 del 29 novembre 2026 · 372 m a sud di Cestas · Direzione Bordeaux (da Biriatou – Espagne)",
-   "tipo": "incidente",
-   "quando": "2026-11-29T06:47:31.436+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T06:47:29.190000+01:00",
-   "fine": "",
-   "lat": 44.75199,
-   "lon": -0.69233,
-   "paese": "Francia"
-  },
-  {
-   "id": "6a84cf4883eac001",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 06:33 del 29 novembre 2026 · 4119 m a est di Guidel · Su rampa di uscita · Direzione Brest (da Nantes)",
-   "tipo": "incidente",
-   "quando": "2026-11-29T06:53:56.937+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T06:33:11.087000+01:00",
-   "fine": "",
-   "lat": 47.77896,
-   "lon": -3.41965,
-   "paese": "Francia"
-  },
-  {
-   "id": "0084d0585a62acb7",
-   "strada": "N165 (Francia)",
-   "testo": "incidente dalle 06:54 del 29 novembre 2026 · 2983 m a ovest di Plougoumelen · Direzione Nantes (da Brest)",
-   "tipo": "incidente",
-   "quando": "2026-11-29T06:54:28.064+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T06:54:24.946000+01:00",
-   "fine": "",
-   "lat": 47.67224,
-   "lon": -2.93382,
    "paese": "Francia"
   },
   {
@@ -10309,66 +10191,6 @@
    "lon2": 2.28866
   },
   {
-   "id": "2ffb8c1ec935d6e4",
-   "strada": "A30 (Francia)",
-   "testo": "condizioni meteo dalle 07:00 del 29 novembre 2026 · Traitement in corso · Da 2258 m a ovest di area di servizio del Bois dei Tillots fino a 0 m a est di Aumetz · GE_DIRE/Service regionale di gestione Grand Est (SREX)/District Metz/CEI Fameck",
-   "tipo": "meteo",
-   "quando": "2026-11-29T07:00:04.416+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T07:00:02.089000+01:00",
-   "fine": "",
-   "lat": 49.41554,
-   "lon": 5.91816,
-   "paese": "Francia",
-   "lat2": 49.3521,
-   "lon2": 5.98377
-  },
-  {
-   "id": "87c263fa67df140f",
-   "strada": "A30 (Francia)",
-   "testo": "condizioni meteo dalle 07:00 del 29 novembre 2026 · Traitement in corso · Da 2453 m a ovest di Hayange est fino a 815 m a est di Fontoy · GE_DIRE/Service regionale di gestione Grand Est (SREX)/District Metz/CEI Fameck",
-   "tipo": "meteo",
-   "quando": "2026-11-29T07:00:05.211+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T07:00:02.089000+01:00",
-   "fine": "",
-   "lat": 49.3521,
-   "lon": 5.98377,
-   "paese": "Francia",
-   "lat2": 49.33143,
-   "lon2": 6.05201
-  },
-  {
-   "id": "932afd5dabcbb688",
-   "strada": "N52 (Francia)",
-   "testo": "condizioni meteo dalle 07:00 del 29 novembre 2026 · Traitement in corso · Da 3703 m a nord di Mexy fino a 97 m a sud di Mont-Saint-Martin - Belgique · GE_DIRE/Service regionale di gestione Grand Est (SREX)/District Metz/CEI Villers-la-Montagne",
-   "tipo": "meteo",
-   "quando": "2026-11-29T07:00:05.908+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T07:00:02.089000+01:00",
-   "fine": "",
-   "lat": 49.54926,
-   "lon": 5.80591,
-   "paese": "Francia",
-   "lat2": 49.5152,
-   "lon2": 5.74925
-  },
-  {
-   "id": "4d802e8182de33cd",
-   "strada": "N52 (Francia)",
-   "testo": "condizioni meteo dalle 07:00 del 29 novembre 2026 · Traitement in corso · Da 1129 m a nord di Marange-Silvange fino a 314 m a sud di Longwy · GE_DIRE/Service regionale di gestione Grand Est (SREX)/District Metz/CEI Villers-la-Montagne",
-   "tipo": "meteo",
-   "quando": "2026-11-29T07:00:06.929+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T07:00:02.089000+01:00",
-   "fine": "",
-   "lat": 49.5152,
-   "lon": 5.74925,
-   "paese": "Francia",
-   "lat2": 49.4599,
-   "lon2": 5.85873
-  },
-  {
    "id": "34acced41f241670",
    "strada": "Strada (Francia)",
    "testo": "incidente dalle 07:00 del 29 novembre 2026 · 663 m a ovest di Villeneuve-la-Garenne · Su rampa di uscita · Direzione Versailles (da Rueil-Malmaison)",
@@ -10379,86 +10201,6 @@
    "fine": "",
    "lat": 48.93695,
    "lon": 2.31759,
-   "paese": "Francia"
-  },
-  {
-   "id": "7eb69b92b807d7b1",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 07:06 del 29 novembre 2026 · 670 m a ovest di Gennevilliers · Direzione Gennevilliers (N315) (da Cergy-Pontoise (N14))",
-   "tipo": "incidente",
-   "quando": "2026-11-29T07:10:03.871+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T07:06:28+01:00",
-   "fine": "",
-   "lat": 48.93972,
-   "lon": 2.29395,
-   "paese": "Francia"
-  },
-  {
-   "id": "7de77ffe821bd572",
-   "strada": "N338 (Francia)",
-   "testo": "segnalazione dalle 07:13 del 29 novembre 2026 · 1214 m a nord di Jonction RD418 · Fuori dalle corsie di marcia · Direzione Paris (da Rouen)",
-   "tipo": "altro",
-   "quando": "2026-11-29T07:13:21.307+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T07:13:18.100000+01:00",
-   "fine": "",
-   "lat": 49.39466,
-   "lon": 1.03505,
-   "paese": "Francia"
-  },
-  {
-   "id": "93fdd260e47c6eab",
-   "strada": "A31 (Francia)",
-   "testo": "incidente dalle 06:19 del 29 novembre 2026 · 290 m a nord di A30 · Direzione Lyon (da Luxembourg)",
-   "tipo": "incidente",
-   "quando": "2026-11-29T07:17:51.049+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T06:19:18.330000+01:00",
-   "fine": "",
-   "lat": 49.28979,
-   "lon": 6.17342,
-   "paese": "Francia"
-  },
-  {
-   "id": "c0519a4467abfef2",
-   "strada": "A31 (Francia)",
-   "testo": "lavori dalle 06:57 del 29 novembre 2026 · Dû a incidente en corsia di sinistra a PR 323+300 direzione Metz · Da 845 m a sud di Bertrange fino a 290 m a nord di A30 · GE_DIRE/Service regionale di gestione Grand Est (SREX)/District Metz/CEI Fameck · Direzione Lyon (da Luxembourg)",
-   "tipo": "lavori",
-   "quando": "2026-11-29T07:17:51.049+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-11-29T06:57:08.816000+01:00",
-   "fine": "",
-   "lat": 49.28979,
-   "lon": 6.17342,
-   "paese": "Francia",
-   "lat2": 49.29053,
-   "lon2": 6.17422
-  },
-  {
-   "id": "7103aadcb10e67f0",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 06:49 del 29 novembre 2026 · Su rampa di uscita · Direzione Royan (da Saintes)",
-   "tipo": "incidente",
-   "quando": "2026-11-29T07:18:35.873+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T06:49:29.547000+01:00",
-   "fine": "",
-   "lat": 45.67885,
-   "lon": -0.93127,
-   "paese": "Francia"
-  },
-  {
-   "id": "572b7f5501a5e93f",
-   "strada": "Strada (Francia)",
-   "testo": "segnalazione dalle 07:18 del 29 novembre 2026 · Su rampa di uscita · Direzione Royan (da Saintes)",
-   "tipo": "altro",
-   "quando": "2026-11-29T07:18:35.873+01:00",
-   "corsie": "",
-   "inizio": "2026-11-29T07:18:33.521000+01:00",
-   "fine": "",
-   "lat": 45.67885,
-   "lon": -0.93127,
    "paese": "Francia"
   },
   {
@@ -10485,6 +10227,86 @@
    "fine": "",
    "lat": 45.68087,
    "lon": -0.91453,
+   "paese": "Francia"
+  },
+  {
+   "id": "0cfa4ac4107a7df3",
+   "strada": "N109 (Francia)",
+   "testo": "incidente dalle 08:01 del 29 novembre 2026 · 2054 m a ovest di 50155 · Fuori dalle corsie di marcia · Direzione Montpellier (N113) (da Lodève sud (N9))",
+   "tipo": "incidente",
+   "quando": "2026-11-29T08:01:32.415+01:00",
+   "corsie": "",
+   "inizio": "2026-11-29T08:01:29.777000+01:00",
+   "fine": "",
+   "lat": 43.61176,
+   "lon": 3.80138,
+   "paese": "Francia"
+  },
+  {
+   "id": "69ffab8e2ff1ea75",
+   "strada": "A28 (Francia)",
+   "testo": "segnalazione dalle 08:03 del 29 novembre 2026 · 1836 m a nord di Échangeur-de-la-Ronce · Fuori dalle corsie di marcia · Direzione Rouen (da Abbeville)",
+   "tipo": "altro",
+   "quando": "2026-11-29T08:03:32.800+01:00",
+   "corsie": "",
+   "inizio": "2026-11-29T08:03:30.985000+01:00",
+   "fine": "",
+   "lat": 49.49388,
+   "lon": 1.16372,
+   "paese": "Francia"
+  },
+  {
+   "id": "03189f2fdad31287",
+   "strada": "A75 (Francia)",
+   "testo": "lavori dalle 08:04 del 29 novembre 2026 · Battue sanglier · Da 530 m a nord di Issoire i Prés fino a 1021 m a sud di Veneix · Fuori dalle corsie di marcia · Direzione Clermont-Ferrand (da Béziers)",
+   "tipo": "lavori",
+   "quando": "2026-11-29T08:04:41.342+01:00",
+   "corsie": "corsie ridotte",
+   "inizio": "2026-11-29T08:04:38.325000+01:00",
+   "fine": "",
+   "lat": 45.5935,
+   "lon": 3.23261,
+   "paese": "Francia",
+   "lat2": 45.55706,
+   "lon2": 3.26789
+  },
+  {
+   "id": "3e6d4ba496eedc46",
+   "strada": "A68 (Francia)",
+   "testo": "incidente dalle 08:06 del 29 novembre 2026 · 4511 m a est di Gaillac · Direzione Toulouse (da Albi)",
+   "tipo": "incidente",
+   "quando": "2026-11-29T08:06:19.736+01:00",
+   "corsie": "",
+   "inizio": "2026-11-29T08:06:17.175000+01:00",
+   "fine": "",
+   "lat": 43.88923,
+   "lon": 1.95809,
+   "paese": "Francia"
+  },
+  {
+   "id": "e56345d405f6efa9",
+   "strada": "N176 (Francia)",
+   "testo": "segnalazione dalle 08:19 del 29 novembre 2026 · 783 m a est di Jugon-les-Lacs Saint-Igneuc · Direzione Saint-Brieuc (da Avranches)",
+   "tipo": "altro",
+   "quando": "2026-11-29T08:19:53.030+01:00",
+   "corsie": "",
+   "inizio": "2026-11-29T08:19:50.431000+01:00",
+   "fine": "",
+   "lat": 48.41034,
+   "lon": -2.33108,
+   "paese": "Francia"
+  },
+  {
+   "id": "126aa6da2e3bffa6",
+   "strada": "N118 (Francia)",
+   "testo": "incidente dalle 08:23 del 29 novembre 2026 · Su 0 m · 245 m a nord di Orsay centro · Fuori dalle corsie di marcia · Direzione i Ulis (A10) (da Sèvres (N10))",
+   "tipo": "incidente",
+   "quando": "2026-11-29T08:24:03.219+01:00",
+   "corsie": "",
+   "inizio": "2026-11-29T08:23:12+01:00",
+   "fine": "",
+   "lat": 48.69365,
+   "lon": 2.19257,
    "paese": "Francia"
   }
  ]
