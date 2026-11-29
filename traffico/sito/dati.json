@@ -1,36 +1,68 @@
 {
- "aggiornato": "2026-11-29T00:38+00:00",
+ "aggiornato": "2026-11-29T00:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (304 cantieri)",
+  "Autostrade (cantieri)": "ok (305 cantieri)",
   "Francia": "ok (282 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "5fa2c5c4effa505c",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Pianosinatico in direzione Incrocio Passo Del Brennero/Confine Con L austria",
-   "tipo": "code",
-   "quando": "2026-11-29T00:37:00Z"
+   "id": "4373da2ec47ab8d9",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 01:43 del 29 novembre 2026 tra Svincolo S. Giuliano e Allacciamento Piazzale Corvetto in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:46:00Z",
+   "lat": 45.8124517,
+   "lon": 9.0903732,
+   "da": "S. Giuliano",
+   "lat2": 45.4450954,
+   "lon2": 9.2235656,
+   "a": "Piazzale Corvetto",
+   "indicativo": true,
+   "km": 50.6,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
-   "id": "dbc1bafb477ed07c",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 01:35 del 29 novembre 2026 tra Svincolo Montecatini e Svincolo Chiesina Uzzanese in direzione Pisa",
+   "id": "25ce217d2f3d928f",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "veicolo in avaria a Svincolo 11: Via Nomentana in direzione Casilina",
    "tipo": "altro",
-   "quando": "2026-11-29T00:37:00Z",
-   "lat": 43.87653,
-   "lon": 10.79764,
-   "da": "Montecatini",
-   "lat2": 43.84222,
-   "lon2": 10.71857,
-   "a": "Chiesina Uzzanese",
-   "km": 8.9,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
+   "quando": "2026-11-29T00:45:00Z"
+  },
+  {
+   "id": "926ab8bcbad6929d",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 01:43 alle 02:28 del 29 novembre 2026 tra Svincolo Pedaso e Svincolo San Benedetto Del Tronto",
+   "tipo": "lavori",
+   "quando": "2026-11-29T00:45:00Z",
+   "lat": 43.0948,
+   "lon": 13.83754,
+   "da": "Pedaso",
+   "lat2": 42.89536,
+   "lon2": 13.89621,
+   "a": "San Benedetto Del Tronto",
+   "km": 27.2
+  },
+  {
+   "id": "1722b505ecf8d0bc",
+   "strada": "A13 Bologna-Padova",
+   "testo": "animali sulla strada dalle 01:42 del 29 novembre 2026 tra Svincolo Ferrara Sud e Svincolo Altedo in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:44:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.69033,
+   "lon2": 11.48172,
+   "a": "Altedo",
+   "km": 15.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
   },
   {
    "id": "a3df8205f0951d9b",
@@ -147,23 +179,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "6910dc2c372387b2",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicoli lenti dalle 01:13 del 29 novembre 2026 tra Svincolo San Severo e Svincolo Poggio Imperiale in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-11-29T00:14:00Z",
-   "lat": 41.69199,
-   "lon": 15.40778,
-   "da": "San Severo",
-   "lat2": 41.85226,
-   "lon2": 15.3598,
-   "a": "Poggio Imperiale",
-   "km": 21.9,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "248728d065594e4c",
@@ -315,19 +330,6 @@
    "quando": "2026-11-28T23:31:00Z"
   },
   {
-   "id": "03aeb63468f260bc",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 00:09 del 29 novembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Canosa in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-11-28T23:26:00Z",
-   "lat2": 41.24041,
-   "lon2": 16.10341,
-   "a": "Canosa",
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "9e884109d23fd25d",
    "strada": "A16 Napoli-Canosa",
    "testo": "pioggia dalle 00:24 del 29 novembre 2026 tra Svincolo Avellino Est e Svincolo Candela",
@@ -449,21 +451,6 @@
    "km": 50.2
   },
   {
-   "id": "93453a8edbb5ba67",
-   "strada": "R24 Raccordo Torino-Aeroporto Caselle",
-   "testo": "mezzi spargisale in azione tra Svincolo Torino - Corso Grosseto e Svincolo Caselle Torinese",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:51:00Z",
-   "lat": 45.1054904,
-   "lon": 7.6574318,
-   "da": "Torino - Corso Grosseto",
-   "lat2": 45.1774901,
-   "lon2": 7.6463671,
-   "a": "Caselle Torinese",
-   "indicativo": true,
-   "km": 9.7
-  },
-  {
    "id": "e544278a95111921",
    "strada": "A30 Caserta-Salerno",
    "testo": "personale su strada causa lavori dalle 23:43 del 28 alle 00:28 del 29 novembre 2026 tra Svincolo Mercato S.Severino e Svincolo Nocera Pagani in direzione Caserta",
@@ -577,16 +564,6 @@
    "testo": "mezzi spargisale in azione tra Incrocio Staz. Bussi Sul Tirino - SS5 Tiburtina Val. e 158 m prima di Incrocio Navelli - SS17 Dell appen. Abruzzese",
    "tipo": "altro",
    "quando": "2026-11-28T22:17:00Z"
-  },
-  {
-   "id": "333333a9cb7d44b7",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada dalle 23:12 del 28 novembre 2026 a Svincolo Firenze Sud",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:13:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud"
   },
   {
    "id": "26d22b65f3ec9846",
@@ -1259,6 +1236,20 @@
    "lon2": 11.6172207,
    "a": "Interconnessione A21",
    "km": 205.4
+  },
+  {
+   "id": "0938cec2e4c519ce",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione A1-Ramo per MI-Via Palmanova",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T18:43:00Z"
+  },
+  {
+   "id": "5d38df0098c5c026",
+   "strada": "A51-Tangenziale est di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Sesto San Giovanni Sud - Via di Vittorio in direzione A1-Bologna Ramo Sesto San Giovanni Sud - Via di Vittorio",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T18:40:00Z"
   },
   {
    "id": "aspi553903",
@@ -5357,6 +5348,27 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
+  },
+  {
+   "id": "aspi555957",
+   "strada": "A14 Bologna-Taranto (Autostrade)",
+   "testo": "cantiere tra Vasto Sud - Termoli-Molise (dal km 471.2 al km 472.8) in direzione Taranto: corsia unica (altre cause), limite 60 km/h · dal 28/11 20:00 al 29/11 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-11-28T19:00+00:00",
+   "fine": "2026-11-29T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 42.0024706945745,
+   "lon": 14.9718911452361,
+   "da": "Vasto Sud - Termoli-Molise",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 42.0002494411663,
+   "lon2": 14.975293597918,
+   "km": 1.6,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
   },
   {
    "id": "aspi556987",
