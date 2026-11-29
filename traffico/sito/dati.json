@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T04:08+00:00",
+ "aggiornato": "2026-11-29T04:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,144 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ad8f7d8969d64da9",
+   "strada": "A1 Firenze-Roma",
+   "testo": "area di servizio chiusa causa lavori dalle 20:50 del 28 alle 05:00 del 29 novembre 2026 a Area di servizio Chianti in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T04:22:00Z",
+   "lat": 43.72906,
+   "lon": 11.3384,
+   "da": "Chianti",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "16d2c50d7b431549",
+   "strada": "A90-GRA Appia-Aurelia",
+   "testo": "corsia chiusa causa incidente a Svincolo 25: Via Laurentina in direzione Aurelia",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T04:21:00Z",
+   "lat": 41.8107909,
+   "lon": 12.4858143,
+   "da": "25: Via Laurentina",
+   "indicativo": true,
+   "dirlat": 45.5994306,
+   "dirlon": 11.9423149,
+   "dir": "Aurelia"
+  },
+  {
+   "id": "36e3a573c463ffe5",
+   "strada": "A1 Firenze-Roma",
+   "testo": "tratto chiuso causa lavori dalle 22:04 del 28 alle 05:00 del 29 novembre 2026 tra Svincolo Incisa - Reggello e Svincolo Firenze Sud in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T04:20:00Z",
+   "lat": 43.66408,
+   "lon": 11.45984,
+   "da": "Incisa - Reggello",
+   "lat2": 43.74045,
+   "lon2": 11.28486,
+   "a": "Firenze Sud",
+   "km": 19.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "4c875bb266f56e22",
+   "strada": "A1 Firenze-Roma",
+   "testo": "tratto chiuso causa lavori dalle 22:05 del 28 alle 05:00 del 29 novembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T04:19:00Z",
+   "lat": 43.74045,
+   "lon": 11.28486,
+   "da": "Firenze Sud",
+   "lat2": 43.66408,
+   "lon2": 11.45984,
+   "a": "Incisa - Reggello",
+   "km": 19.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "ef07286bc3cb9830",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "vento forte dalle 22:58 del 28 novembre 2026 tra Svincolo Vittorio Veneto Sud e Barriera Di Belluno",
+   "tipo": "meteo",
+   "quando": "2026-11-29T04:17:00Z",
+   "lat": 45.96263,
+   "lon": 12.28657,
+   "da": "Vittorio Veneto Sud",
+   "lat2": 46.16437,
+   "lon2": 12.31264,
+   "a": "Belluno",
+   "km": 27.0
+  },
+  {
+   "id": "cf2f8d256f3bd594",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa tratto chiuso dalle 05:15 del 29 novembre 2026 tra Svincolo Firenze Impruneta e Svincolo Firenze Sud in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T04:17:00Z",
+   "lat": 43.72306,
+   "lon": 11.22488,
+   "da": "Firenze Impruneta",
+   "lat2": 43.74045,
+   "lon2": 11.28486,
+   "a": "Firenze Sud",
+   "km": 6.2,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "1f9e8ca738095526",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 05:14 alle 05:59 del 29 novembre 2026 tra Svincolo Pesaro-Urbino e Svincolo Marotta-Mondolfo in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-11-29T04:16:00Z",
+   "lat": 43.89912,
+   "lon": 12.84169,
+   "da": "Pesaro-Urbino",
+   "lat2": 43.76419,
+   "lon2": 13.1277,
+   "a": "Marotta-Mondolfo",
+   "km": 32.9,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "1dec6fe2e142f6b8",
+   "strada": "A4 Torino-Milano",
+   "testo": "nebbia a banchi tra Area di servizio Settimo Torinese e Svincolo Chivasso Est",
+   "tipo": "meteo",
+   "quando": "2026-11-29T04:12:00Z",
+   "lat": 45.15257,
+   "lon": 7.77003,
+   "da": "Settimo Torinese",
+   "lat2": 45.22417,
+   "lon2": 7.92465,
+   "a": "Chivasso Est",
+   "km": 17.4
+  },
+  {
+   "id": "eaa66efed10e2c7e",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 05:09 alle 05:54 del 29 novembre 2026 tra Svincolo Nocera Pagani e Svincolo Mercato S.Severino",
+   "tipo": "lavori",
+   "quando": "2026-11-29T04:11:00Z",
+   "lat": 40.78479,
+   "lon": 14.61874,
+   "da": "Nocera Pagani",
+   "lat2": 40.7831498,
+   "lon2": 14.7557301,
+   "a": "Mercato S.Severino",
+   "indicativo": true,
+   "km": 13.8
+  },
   {
    "id": "ba3624af925c6e7f",
    "strada": "A12 Roma-Civitavecchia",
@@ -56,16 +194,6 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
-  },
-  {
-   "id": "a7f4debc4cd24e61",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 23:30 del 28 novembre 2026 tra Svincolo Alessandria Sud e Svincolo SS33 Del Sempione",
-   "tipo": "altro",
-   "quando": "2026-11-29T03:59:00Z",
-   "lat": 44.87699,
-   "lon": 8.57041,
-   "da": "Alessandria Sud"
   },
   {
    "id": "d037434c75573379",
@@ -134,20 +262,6 @@
    "dir": "Incrocio Firenze"
   },
   {
-   "id": "4285708d1d7cee11",
-   "strada": "A90-GRA Appia-Aurelia",
-   "testo": "traffico rallentato causa incidente a Svincolo 25: Via Laurentina in direzione Aurelia",
-   "tipo": "incidente",
-   "quando": "2026-11-29T03:51:00Z",
-   "lat": 41.8107909,
-   "lon": 12.4858143,
-   "da": "25: Via Laurentina",
-   "indicativo": true,
-   "dirlat": 45.5994306,
-   "dirlon": 11.9423149,
-   "dir": "Aurelia"
-  },
-  {
    "id": "b8246a10d16bdd05",
    "strada": "A14 Ancona-Pescara",
    "testo": "personale su strada causa lavori dalle 04:50 alle 05:35 del 29 novembre 2026 tra Svincolo Val Vibrata e Svincolo Roseto Degli Abruzzi",
@@ -186,41 +300,11 @@
    "quando": "2026-11-29T03:47:00Z"
   },
   {
-   "id": "3e89940265a24914",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 04:45 del 29 novembre 2026 tra Svincolo Monza e Allacciamento Tangenziale Est Di Milano in direzione Brescia",
-   "tipo": "altro",
-   "quando": "2026-11-29T03:46:00Z",
-   "lat": 45.58347,
-   "lon": 9.25102,
-   "da": "Monza",
-   "lat2": 45.33764,
-   "lon2": 9.33496,
-   "a": "Tangenziale Est Di Milano",
-   "km": 33.7,
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
-  },
-  {
    "id": "3a828c80b021b5af",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "traffico rallentato causa mezzi spargisale in azione tra 124 m prima di Incrocio La Lima - SS66 Pistoiese e 214 m dopo Incrocio Lucca - SS12 Var in direzione Incrocio Pisa - SS1 Aurelia",
    "tipo": "code",
    "quando": "2026-11-29T03:45:00Z"
-  },
-  {
-   "id": "d3d47e3a90dba2d9",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "veicolo fermo o in avaria dalle 04:07 del 29 novembre 2026 tra Svincolo Castelletto Ticino e Allacciamento A26 Ge Voltri-Gravellona T. in direzione A26 Genova Voltri-Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-11-29T03:45:00Z",
-   "lat": 45.70075,
-   "lon": 8.60839,
-   "da": "Castelletto Ticino",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "018649c98410f83d",
@@ -472,23 +556,6 @@
    "km": 21.8
   },
   {
-   "id": "19de3a14a6f054b7",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 03:30 del 29 novembre 2026 tra Svincolo Prato Est e Svincolo Prato Ovest in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-11-29T02:33:00Z",
-   "lat": 43.85342,
-   "lon": 11.11794,
-   "da": "Prato Est",
-   "lat2": 43.87863,
-   "lon2": 11.03288,
-   "a": "Prato Ovest",
-   "km": 8.8,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
    "id": "a0ad62fe233e43a6",
    "strada": "A55 Diramazione Per Pinerolo",
    "testo": "lavori tra 2,29 km dopo Svincolo Orbassano e 2,19 km prima di Svincolo Volvera in direzione Svincolo S.R. 23",
@@ -708,13 +775,6 @@
    "dir": "Bruzzano"
   },
   {
-   "id": "1b6b43769c7eb810",
-   "strada": "A26 Diramazione Stroppiana-Santhia",
-   "testo": "mezzi spargisale in azione dalle 23:31 del 28 novembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:32:00Z"
-  },
-  {
    "id": "d73b668171bc1861",
    "strada": "A5 Raccordo A4",
    "testo": "nebbia tra Allacciamento A5 Torino-Courmayeur e Svincolo Albiano",
@@ -753,71 +813,11 @@
    "dir": "Lainate"
   },
   {
-   "id": "fe4ce355d4b37f78",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "vento forte dalle 22:58 del 28 novembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Cadola-Svincolo Di Belluno",
-   "tipo": "meteo",
-   "quando": "2026-11-28T22:00:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord"
-  },
-  {
    "id": "a68822a1731cfc88",
    "strada": "A14 Diramazione Per Ravenna",
    "testo": "mezzi spargisale in azione dalle 22:28 del 28 novembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
    "tipo": "altro",
    "quando": "2026-11-28T21:30:00Z"
-  },
-  {
-   "id": "fa9fb5aacb5c3e8a",
-   "strada": "A13 Raccordo Porto Garibaldi",
-   "testo": "mezzi spargisale in azione dalle 22:26 del 28 novembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo Ferrara-SS 16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:28:00Z"
-  },
-  {
-   "id": "349131b736d6c733",
-   "strada": "A13 Bologna-Padova",
-   "testo": "mezzi spargisale in azione dalle 22:25 del 28 novembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:27:00Z"
-  },
-  {
-   "id": "fbbb516b53d07750",
-   "strada": "A1 Raccordo Sasso Marconi-SS64",
-   "testo": "mezzi spargisale in azione dalle 22:23 del 28 novembre 2026 tra Svincolo Sasso Marconi - SS325 e Svincolo Sasso Marconi - SS64",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:25:00Z",
-   "lat": 44.3508128,
-   "lon": 11.2674111,
-   "da": "Sasso Marconi - SS325",
-   "lat2": 44.4488095,
-   "lon2": 11.2722551,
-   "a": "Sasso Marconi - SS64",
-   "indicativo": true,
-   "km": 13.1
-  },
-  {
-   "id": "c066a5fed8761eb8",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "mezzi spargisale in azione dalle 22:23 del 28 novembre 2026 tra Svincolo Bologna Casalecchio e Svincolo Idice",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:25:00Z",
-   "lat": 44.48958,
-   "lon": 11.26905,
-   "da": "Bologna Casalecchio",
-   "lat2": 44.47616,
-   "lon2": 11.45827,
-   "a": "Idice",
-   "km": 18.1
-  },
-  {
-   "id": "b41dbba5439c3a19",
-   "strada": "A14 Ramo Casalecchio",
-   "testo": "mezzi spargisale in azione dalle 22:22 del 28 novembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A14 Bologna-Taranto",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:24:00Z"
   },
   {
    "id": "75e8ebf3a8da0b44",
@@ -835,50 +835,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "2e03208431bad5b9",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "riduzione di carreggiata causa lavori dalle 20:00 del 16 alle 05:00 del 29 novembre 2026 tra Incrocio A14 / Cesena Nord e Incrocio Casemurate",
-   "tipo": "lavori",
-   "quando": "2026-11-28T21:10:00Z",
-   "lat2": 44.24285,
-   "lon2": 12.21835,
-   "a": "Casemurate"
-  },
-  {
-   "id": "4c875bb266f56e22",
-   "strada": "A1 Firenze-Roma",
-   "testo": "tratto chiuso causa lavori dalle 22:05 del 28 alle 05:00 del 29 novembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T21:07:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "36e3a573c463ffe5",
-   "strada": "A1 Firenze-Roma",
-   "testo": "tratto chiuso causa lavori dalle 22:04 del 28 alle 05:00 del 29 novembre 2026 tra Svincolo Incisa - Reggello e Svincolo Firenze Sud in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T21:06:00Z",
-   "lat": 43.66408,
-   "lon": 11.45984,
-   "da": "Incisa - Reggello",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 19.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "9f8d74e5840568ba",
@@ -1039,19 +995,6 @@
    "km": 20.2
   },
   {
-   "id": "ad8f7d8969d64da9",
-   "strada": "A1 Firenze-Roma",
-   "testo": "area di servizio chiusa causa lavori dalle 20:50 del 28 alle 05:00 del 29 novembre 2026 a Area di servizio Chianti in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T19:52:00Z",
-   "lat": 43.72906,
-   "lon": 11.3384,
-   "da": "Chianti",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "c5f7f01064be007e",
    "strada": "A1 Firenze-Roma",
    "testo": "area di servizio chiusa causa lavori dalle 20:50 del 28 alle 05:00 del 29 novembre 2026 a Area di servizio Chianti in direzione Roma",
@@ -1187,6 +1130,68 @@
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Carnate",
    "tipo": "chiusura",
    "quando": "2026-11-28T18:22:00Z"
+  },
+  {
+   "id": "5770a8d4945ae1e2",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo per Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T18:19:00Z"
+  },
+  {
+   "id": "1a085a493b182d44",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "lavori tra 356 m dopo Allacciamento A11 Firenze-Pisa Nord e 9,539 km prima di Svincolo Pisa Centro in direzione Rosignano",
+   "tipo": "lavori",
+   "quando": "2026-11-28T18:16:00Z",
+   "lat2": 43.6875,
+   "lon2": 10.35434,
+   "a": "Pisa Centro",
+   "dirlat": 43.3879184,
+   "dirlon": 10.4381133,
+   "dir": "Rosignano"
+  },
+  {
+   "id": "22ce7f92e5513d27",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, chiusura notturna causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo da Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T18:01:00Z"
+  },
+  {
+   "id": "2495c91862593e40",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:58:00Z"
+  },
+  {
+   "id": "041d4e217de668d6",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione Lecco-Ramo da MI-Via Palmanova",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:54:00Z"
+  },
+  {
+   "id": "3fcf93023ea571c8",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, chiusura area di servizio causa lavori dalle 02:00 alle 06:00 del 1 dicembre 2026 a Area di servizio Cologno M. Est in direzione Svincolo Lecco",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:49:00Z",
+   "lat": 45.3630724,
+   "lon": 9.3687443,
+   "da": "Cologno M. Est",
+   "indicativo": true,
+   "dirlat": 45.8494152,
+   "dirlon": 9.4155496,
+   "dir": "Svincolo Lecco"
+  },
+  {
+   "id": "0aaa283233df1a0e",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo per Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:35:00Z"
   },
   {
    "id": "aspi553903",
@@ -5467,27 +5472,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi559004",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Valdarno - Arezzo (dal km 340.5 al km 343.62) in direzione Napoli: deviazione a 1 corsia (viadotto o ponte giunti), limite 40 km/h · dal 28/11 21:00 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T20:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "deviazione a 1 corsia",
-   "lat": 43.5216689914378,
-   "lon": 11.602326924029,
-   "da": "Valdarno - Arezzo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.5143869493953,
-   "lon2": 11.6365960899479,
-   "km": 3.1,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "aspi750896",
    "strada": "A16 Napoli-Canosa (Autostrade)",
    "testo": "cantiere tra Avellino Est - Benevento - Racc. Di Benevento (dal km 51.8 al km 53.1) in direzione Canosa: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 14/11 11:58 al 30/11 14:00",
@@ -5588,6 +5572,27 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
+  },
+  {
+   "id": "aspi35908",
+   "strada": "A12 Genova-Roma (Autostrade)",
+   "testo": "cantiere tra Collesalvetti/Sgc Fi-Pi-Li - Livorno - Raccordo Per Livorno (dal km 176.5 al km 175.1) in direzione Genova: corsia unica (altre cause), limite 60 km/h · dal 29/11 08:00 al 29/11 17:00",
+   "tipo": "lavori",
+   "inizio": "2026-11-29T07:00+00:00",
+   "fine": "2026-11-29T16:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 43.620462992388,
+   "lon": 10.4274302346175,
+   "da": "Collesalvetti/Sgc Fi-Pi-Li - Livorno - Raccordo Per Livorno",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.6209865333324,
+   "lon2": 10.4108373371218,
+   "km": 1.4,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
   },
   {
    "id": "aspi1000497",
@@ -6473,27 +6478,6 @@
    "dir": "Torino"
   },
   {
-   "id": "aspi55900400",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Arezzo - Valdarno (dal km 343.62 al km 342.23) in direzione Milano: corsia unica (viadotto o ponte giunti), limite 40 km/h · dal 28/11 21:00 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T20:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.5144788337923,
-   "lon": 11.636605184941,
-   "da": "Arezzo - Valdarno",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.5144342538123,
-   "lon2": 11.6253923300213,
-   "km": 1.4,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi54828200",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Vasto Sud - Vasto Nord-Casalbordino (dal km 448.55 al km 444.491) in direzione Autostrada Milano-Napoli: corsia unica (barriera di sicurezza), limite 40 km/h · dal 14/09 20:00 al 03/12 06:00",
@@ -6636,6 +6620,27 @@
    "dirlat": 42.0387539,
    "dirlon": 11.917814,
    "dir": "Ss1 Aurelia"
+  },
+  {
+   "id": "aspi75169700",
+   "strada": "A30 Caserta-Salerno (Autostrade)",
+   "testo": "cantiere tra Nocera Pagani - Mercato San Severino (dal km 43.86 al km 49.1) in direzione Salerno: riduzione a 2 corsie (viadotto o ponte giunti), limite 40 km/h · dal 26/11 22:00 al 18/12 10:00",
+   "tipo": "lavori",
+   "inizio": "2026-11-26T21:00+00:00",
+   "fine": "2026-12-18T09:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 40.7721434865634,
+   "lon": 14.6616201517751,
+   "da": "Nocera Pagani - Mercato San Severino",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 40.7724082140071,
+   "lon2": 14.7194050114089,
+   "km": 5.2,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
   },
   {
    "id": "aspi55366600",
