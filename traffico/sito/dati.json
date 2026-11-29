@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T22:56+00:00",
+ "aggiornato": "2026-11-29T23:03+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,87 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ecb2dc1ba07bff16",
+   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
+   "testo": "tratto chiuso tra 6,465 km dopo Incrocio Limone e 22,679 km prima di Incrocio Fanghetto/Confine Con La Francia",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T23:03:00Z",
+   "lat": 45.5745375,
+   "lon": 10.4550721,
+   "da": "Limone",
+   "indicativo": true
+  },
+  {
+   "id": "5e18f33b9988faf7",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T23:03:00Z",
+   "lat": 39.94201,
+   "lon": 15.76738,
+   "da": "Maratea"
+  },
+  {
+   "id": "3e9e585430cf2c42",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 23:59 del 29 alle 00:44 del 30 novembre 2026 tra Svincolo Nocera Pagani e Barriera Di Salerno M.S.Severino in direzione Salerno",
+   "tipo": "lavori",
+   "quando": "2026-11-29T23:01:00Z",
+   "lat": 40.78479,
+   "lon": 14.61874,
+   "da": "Nocera Pagani",
+   "lat2": 40.0890661,
+   "lon2": 15.3462762,
+   "a": "Salerno M.S.Severino",
+   "indicativo": true,
+   "km": 118.6,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "dfd15bfe17261261",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento A1 Milano-Napoli",
+   "tipo": "meteo",
+   "quando": "2026-11-29T23:01:00Z"
+  },
+  {
+   "id": "a8324e09ab45c0aa",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 23:59 del 29 novembre 2026 tra Svincolo Mercato S.Severino e Svincolo Nocera Pagani in direzione Caserta",
+   "tipo": "lavori",
+   "quando": "2026-11-29T23:00:00Z",
+   "lat": 40.7831498,
+   "lon": 14.7557301,
+   "da": "Mercato S.Severino",
+   "lat2": 40.78479,
+   "lon2": 14.61874,
+   "a": "Nocera Pagani",
+   "indicativo": true,
+   "km": 13.8,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "7e42bd1254b0c456",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 23:56 del 29 alle 00:41 del 30 novembre 2026 tra Svincolo Rapallo e Svincolo Chiavari in direzione Livorno",
+   "tipo": "lavori",
+   "quando": "2026-11-29T22:58:00Z",
+   "lat": 44.35961,
+   "lon": 9.20682,
+   "da": "Rapallo",
+   "lat2": 44.32817,
+   "lon2": 9.31866,
+   "a": "Chiavari",
+   "km": 11.5,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
   {
    "id": "8a8699533eb2f3dd",
    "strada": "A1 Firenze-Roma",
@@ -57,23 +138,6 @@
    "a": "Pisa",
    "indicativo": true,
    "km": 63.6
-  },
-  {
-   "id": "93f507f85920c020",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 23:45 del 29 novembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-11-29T22:48:00Z",
-   "lat": 41.43389,
-   "lon": 13.89468,
-   "da": "San Vittore",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 26.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "9c666cc3dca7e607",
@@ -362,13 +426,6 @@
    "quando": "2026-11-29T21:15:00Z"
   },
   {
-   "id": "a1cb94756f7f647c",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "nebbia a Allacciamento A7 Milano-Genova",
-   "tipo": "meteo",
-   "quando": "2026-11-29T21:13:00Z"
-  },
-  {
    "id": "0c202760e573b38a",
    "strada": "A9 Lainate-Chiasso",
    "testo": "tratto chiuso causa lavori dalle 22:10 del 29 alle 05:00 del 30 novembre 2026 tra Svincolo Como Nord e Svincolo Como Centro in direzione Lainate",
@@ -415,32 +472,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "83062e4c26d5e471",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "problemi in area di servizio dalle 22:05 del 29 alle 06:00 del 30 novembre 2026 a Area di servizio Vesuvio in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-11-29T21:06:00Z",
-   "lat": 40.9015,
-   "lon": 14.36915,
-   "da": "Vesuvio",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
-   "id": "83062e4c26d5e471",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "problemi in area di servizio dalle 22:05 del 29 alle 06:00 del 30 novembre 2026 a Area di servizio Vesuvio in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-11-29T21:06:00Z",
-   "lat": 40.9015,
-   "lon": 14.36915,
-   "da": "Vesuvio",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "7f1936cbab685624",
@@ -619,36 +650,6 @@
    "dir": "Trieste"
   },
   {
-   "id": "1fae4056a8f942d8",
-   "strada": "A24 Roma-Teramo",
-   "testo": "impianto di distribuzione carburante chiuso dalle 21:11 del 29 alle 06:00 del 30 novembre 2026 a Area di servizio Valle Aterno in direzione Teramo",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T20:13:00Z",
-   "lat": 42.34732,
-   "lon": 13.3535,
-   "da": "Valle Aterno",
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
-   "id": "61a984399cfdd1d2",
-   "strada": "A24 Roma-Teramo",
-   "testo": "incidente dalle 20:11 del 29 novembre 2026 tra Svincolo Assergi e Svincolo Colledara-San Gabriele in direzione Teramo",
-   "tipo": "incidente",
-   "quando": "2026-11-29T20:02:00Z",
-   "lat": 42.4195,
-   "lon": 13.50895,
-   "da": "Assergi",
-   "lat2": 42.5303,
-   "lon2": 13.65995,
-   "a": "Colledara-San Gabriele",
-   "km": 21.0,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "5e09f00071e29c57",
    "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
    "testo": "personale su strada dalle 19:26 del 29 novembre 2026 tra Svincolo Centro Intermodale Est e Svincolo SGC Fi-Pi-Li in direzione Livorno",
@@ -771,19 +772,6 @@
    "dirlat": 44.6952006,
    "dirlon": 10.0979869,
    "dir": "Parma"
-  },
-  {
-   "id": "c22b0eab91f258ae",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "incidente causa imprecisate a Svincolo Debouche in direzione Svincolo Santena - A21 Torino-Brescia",
-   "tipo": "incidente",
-   "quando": "2026-11-29T17:51:00Z",
-   "lat": 44.99672,
-   "lon": 7.62531,
-   "da": "Debouche",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "bafddc5fdf03246e",
@@ -1012,19 +1000,6 @@
    "quando": "2026-11-29T10:00:00Z"
   },
   {
-   "id": "453446b9c5280bdd",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
-   "tipo": "lavori",
-   "quando": "2026-11-29T09:49:00Z",
-   "lat2": 44.82158,
-   "lon2": 10.20626,
-   "a": "Parma Ovest",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
-  },
-  {
    "id": "0f894fd8627c9af6",
    "strada": "A52 Tangenziale Nord Di Milano",
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 05:00 del 1 dicembre 2026 a Svincolo Monza-S.Alessandro in direzione A51(SUD) e Ramo per A4-Torino",
@@ -1132,6 +1107,37 @@
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo per Carnate",
    "tipo": "chiusura",
    "quando": "2026-11-29T08:08:00Z"
+  },
+  {
+   "id": "c318b153be0e2533",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 2 settembre 2026 alle 18:00 del 31 dicembre 2026 tra Svincolo Susa Ovest-Venaus e Barriera Di Salbertrand in direzione Bardonecchia",
+   "tipo": "lavori",
+   "quando": "2026-11-29T07:41:00Z",
+   "lat2": 45.05814,
+   "lon2": 6.86636,
+   "a": "Salbertrand",
+   "dirlat": 45.078339,
+   "dirlon": 6.703205,
+   "dir": "Bardonecchia"
+  },
+  {
+   "id": "3c291bd2906a6c88",
+   "strada": "Roma Via Tiburtina",
+   "testo": "riduzione di carreggiata causa lavori di potatura dalle 09:00 del 2 alle 15:00 del 3 dicembre 2026 tra Piazza delle Crociate e Piazzale Valerio Massimo in direzione centro",
+   "tipo": "lavori",
+   "quando": "2026-11-29T07:11:00Z",
+   "lat": 41.908619,
+   "lon": 12.52622,
+   "da": "Piazza delle Crociate",
+   "lat2": 41.9057774,
+   "lon2": 12.5215812,
+   "a": "Piazzale Valerio Massimo",
+   "indicativo": true,
+   "km": 0.6,
+   "dirlat": 45.5259397,
+   "dirlon": 11.1327204,
+   "dir": "centro"
   },
   {
    "id": "aspi553903",
