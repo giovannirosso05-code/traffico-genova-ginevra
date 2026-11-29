@@ -1,13 +1,106 @@
 {
- "aggiornato": "2026-11-29T00:27+00:00",
+ "aggiornato": "2026-11-29T00:38+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (305 cantieri)",
+  "Autostrade (cantieri)": "ok (304 cantieri)",
   "Francia": "ok (282 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5fa2c5c4effa505c",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Pianosinatico in direzione Incrocio Passo Del Brennero/Confine Con L austria",
+   "tipo": "code",
+   "quando": "2026-11-29T00:37:00Z"
+  },
+  {
+   "id": "dbc1bafb477ed07c",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 01:35 del 29 novembre 2026 tra Svincolo Montecatini e Svincolo Chiesina Uzzanese in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:37:00Z",
+   "lat": 43.87653,
+   "lon": 10.79764,
+   "da": "Montecatini",
+   "lat2": 43.84222,
+   "lon2": 10.71857,
+   "a": "Chiesina Uzzanese",
+   "km": 8.9,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "a3df8205f0951d9b",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 01:35 del 29 novembre 2026 tra Svincolo Ercolano-Portici e Svincolo Torre Del Greco in direzione Salerno",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:37:00Z",
+   "lat": 40.81375,
+   "lon": 14.3578,
+   "da": "Ercolano-Portici",
+   "lat2": 40.78607,
+   "lon2": 14.38558,
+   "a": "Torre Del Greco",
+   "km": 4.6,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "31a066c150bc8676",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicolo fermo o in avaria dalle 00:55 del 29 novembre 2026 tra Svincolo Chiavari e Svincolo Rapallo in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:36:00Z",
+   "lat": 44.32817,
+   "lon": 9.31866,
+   "da": "Chiavari",
+   "lat2": 44.35961,
+   "lon2": 9.20682,
+   "a": "Rapallo",
+   "km": 11.5,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "0c708a61fcd1d464",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 01:30 alle 02:15 del 29 novembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-11-29T00:32:00Z",
+   "lat": 42.05791,
+   "lon": 14.77133,
+   "da": "Vasto Sud",
+   "lat2": 41.9983273,
+   "lon2": 14.9939366,
+   "a": "Termoli-Molise",
+   "indicativo": true,
+   "km": 23.5,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "20a1888d920d24ee",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "tratto chiuso causa trasporto eccezionale dalle 01:02 alle 04:00 del 29 novembre 2026 tra Svincolo Sestri Levante e Svincolo Chiavari in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T00:29:00Z",
+   "lat": 44.27368,
+   "lon": 9.42238,
+   "da": "Sestri Levante",
+   "lat2": 44.32817,
+   "lon2": 9.31866,
+   "a": "Chiavari",
+   "km": 12.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
   {
    "id": "9109d517e467846c",
    "strada": "A4 Torino-Milano",
@@ -97,23 +190,6 @@
    "dir": "Milano"
   },
   {
-   "id": "24aab40e0f4c993c",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 01:08 del 29 novembre 2026 tra Svincolo Terre di Canossa - Campegine e Svincolo Reggio Emilia in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-11-29T00:09:00Z",
-   "lat": 44.78276,
-   "lon": 10.48831,
-   "da": "Terre di Canossa - Campegine",
-   "lat2": 44.72938,
-   "lon2": 10.62759,
-   "a": "Reggio Emilia",
-   "km": 15.0,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "bf106b9fcc29e62f",
    "strada": "A1 Firenze-Roma",
    "testo": "personale su strada causa lavori dalle 01:05 alle 01:50 del 29 novembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
@@ -155,23 +231,6 @@
    "dir": "Genova"
   },
   {
-   "id": "5104dca3b7f2e1d3",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "tratto chiuso causa trasporto eccezionale dalle 01:02 alle 04:00 del 29 novembre 2026 tra Svincolo Sestri Levante e Svincolo Lavagna in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T00:04:00Z",
-   "lat": 44.27368,
-   "lon": 9.42238,
-   "da": "Sestri Levante",
-   "lat2": 44.31637,
-   "lon2": 9.3529,
-   "a": "Lavagna",
-   "km": 8.7,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "3cf40b8fb97140f8",
    "strada": "SS537 Di Ghilarza",
    "testo": "mezzi spargisale in azione tra Incrocio Marta Cantoniera - SS129 Trasversale Sarda e 2,5 km prima di Incrocio Ottana - SS131 Dir/Centr.",
@@ -181,23 +240,6 @@
    "lon": 9.134454,
    "da": "Marta Cantoniera - SS129 Trasversale Sarda",
    "indicativo": true
-  },
-  {
-   "id": "31a066c150bc8676",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 00:55 del 29 novembre 2026 tra Svincolo Chiavari e Svincolo Rapallo in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-11-28T23:56:00Z",
-   "lat": 44.32817,
-   "lon": 9.31866,
-   "da": "Chiavari",
-   "lat2": 44.35961,
-   "lon2": 9.20682,
-   "a": "Rapallo",
-   "km": 11.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "7845c253e7535585",
@@ -528,13 +570,6 @@
    "lon2": 8.3371575,
    "a": "Masera - SS337 Della Val Vigezzo",
    "indicativo": true
-  },
-  {
-   "id": "5fa2c5c4effa505c",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Pianosinatico in direzione Incrocio Passo Del Brennero/Confine Con L austria",
-   "tipo": "code",
-   "quando": "2026-11-28T22:23:00Z"
   },
   {
    "id": "deb451ea8c2b5ef4",
@@ -1078,13 +1113,6 @@
    "indicativo": true
   },
   {
-   "id": "107f3115a591a1cf",
-   "strada": "A35 BreBeMi",
-   "testo": "mezzi operativi in azione tra Allacciamento A4 - Milano Venezia e Allacciamento A58",
-   "tipo": "altro",
-   "quando": "2026-11-28T20:01:00Z"
-  },
-  {
    "id": "b0e509fb01abdadf",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
    "testo": "traffico rallentato causa mezzi spargisale in azione a Incrocio Piona",
@@ -1231,20 +1259,6 @@
    "lon2": 11.6172207,
    "a": "Interconnessione A21",
    "km": 205.4
-  },
-  {
-   "id": "a83da7af1e690aa8",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 19:23 del 28 novembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-11-28T19:04:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 131.5
   },
   {
    "id": "aspi553903",
@@ -5361,27 +5375,6 @@
    "lat2": 43.7212148185477,
    "lon2": 11.2360997686631,
    "km": 1.1
-  },
-  {
-   "id": "aspi555955",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Vasto Sud - Termoli-Molise (dal km 471.2 al km 472.8) in direzione Taranto: corsia unica (altre cause), limite 60 km/h · dal 28/11 20:00 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T19:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.0024706945745,
-   "lon": 14.9718911452361,
-   "da": "Vasto Sud - Termoli-Molise",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.0002494411663,
-   "lon2": 14.975293597918,
-   "km": 1.6,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi556363",
