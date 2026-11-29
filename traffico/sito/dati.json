@@ -1,13 +1,70 @@
 {
- "aggiornato": "2026-11-29T23:42+00:00",
+ "aggiornato": "2026-11-29T23:56+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (312 cantieri)",
+  "Autostrade (cantieri)": "ok (310 cantieri)",
   "Francia": "ok (264 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "18b01bda1ff1fe00",
+   "strada": "SS1 Via Aurelia",
+   "testo": "carreggiata chiusa causa lavori tra 1,697 km dopo Incrocio Montenero e 2,491 km prima di Incrocio Livorno Centro in direzione Incrocio Ponte S.Luigi/Allacciamento A10 Genova-Ventimiglia",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T23:47:00Z",
+   "lat": 43.51246,
+   "lon": 10.33356,
+   "da": "Montenero",
+   "lat2": 43.56273,
+   "lon2": 10.346,
+   "a": "Livorno Centro",
+   "km": 6.8,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "ebb84a161abaebb6",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "veicolo in avaria tra Barriera Di Terrazzano e Svincolo SS33 Del Sempione: Rho-Pero in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-11-29T23:45:00Z",
+   "lat": 45.54099,
+   "lon": 9.05919,
+   "da": "Terrazzano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "c833d63c3c1aa89a",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 00:42 del 30 novembre 2026 tra Svincolo Torre Annunziata e Svincolo Torre Annunziata Nord in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-11-29T23:44:00Z",
+   "lat": 40.73763,
+   "lon": 14.48502,
+   "da": "Torre Annunziata",
+   "lat2": 40.7673495,
+   "lon2": 14.4272407,
+   "a": "Torre Annunziata Nord",
+   "km": 7.1,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "146576cb46602785",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 00:42 del 30 novembre 2026 a Svincolo Casale Monferrato Nord",
+   "tipo": "altro",
+   "quando": "2026-11-29T23:44:00Z",
+   "lat": 45.16878,
+   "lon": 8.49052,
+   "da": "Casale Monferrato Nord"
+  },
   {
    "id": "13aeba16fab7cc94",
    "strada": "A14 Pescara-Bari",
@@ -118,16 +175,6 @@
    "da": "San Vittore"
   },
   {
-   "id": "b05f8a21c9dc724e",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 00:23 alle 01:08 del 30 novembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Grottaminarda",
-   "tipo": "lavori",
-   "quando": "2026-11-29T23:24:00Z",
-   "lat2": 41.06379,
-   "lon2": 15.0608,
-   "a": "Grottaminarda"
-  },
-  {
    "id": "df9131b3c340c628",
    "strada": "SS73 Bis Di Bocca Trabaria",
    "testo": "mezzi spargisale in azione tra 10 km dopo Incrocio S.Giustino Umbro - SS3 Bis Tiberina e 7,955 km prima di Incrocio Lamoli",
@@ -209,13 +256,6 @@
    "lat": 39.94201,
    "lon": 15.76738,
    "da": "Maratea"
-  },
-  {
-   "id": "dfd15bfe17261261",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento A1 Milano-Napoli",
-   "tipo": "meteo",
-   "quando": "2026-11-29T23:01:00Z"
   },
   {
    "id": "7e42bd1254b0c456",
@@ -303,19 +343,6 @@
    "lat": 41.21921,
    "lon": 16.41196,
    "da": "Trani"
-  },
-  {
-   "id": "61e29961483abcc0",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "incidente a Svincolo Andora in direzione Genova",
-   "tipo": "incidente",
-   "quando": "2026-11-29T22:26:00Z",
-   "lat": 43.97532,
-   "lon": 8.14103,
-   "da": "Andora",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "4665ecd462238cec",
@@ -496,19 +523,6 @@
    "km": 55.3
   },
   {
-   "id": "d0184bad238e677b",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo in avaria tra Allacciamento A21 Torino-Piacenza-Brescia e Svincolo Castelnuovo Scrivia in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-11-29T21:48:00Z",
-   "lat2": 44.98078,
-   "lon2": 8.89974,
-   "a": "Castelnuovo Scrivia",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "5c5729e422e7665e",
    "strada": "A12 Genova-Rosignano",
    "testo": "lavori tra 701 m prima di Svincolo Versilia e 8,889 km dopo Svincolo Massa in direzione Genova",
@@ -616,23 +630,6 @@
    "a": "Oppeano"
   },
   {
-   "id": "7bf40cabed00b1ee",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 21:43 del 29 novembre 2026 tra Svincolo Valdarno e Svincolo Arezzo in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-11-29T20:44:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.42591,
-   "lon2": 11.95163,
-   "a": "Arezzo",
-   "km": 41.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "28797349aab23b65",
    "strada": "SS309 Romea",
    "testo": "lavori di manutenzione a Incrocio Marina Romea in direzione Incrocio Ravenna - SS309Diramazione Romea",
@@ -725,20 +722,6 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
-  },
-  {
-   "id": "73723fdf8892e97b",
-   "strada": "A14 Pescara-Bari",
-   "testo": "pioggia dalle 18:18 del 26 novembre 2026 tra Svincolo Vasto Sud e Svincolo Poggio Imperiale",
-   "tipo": "meteo",
-   "quando": "2026-11-29T19:29:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 41.85226,
-   "lon2": 15.3598,
-   "a": "Poggio Imperiale",
-   "km": 64.5
   },
   {
    "id": "43de15f994fd2faa",
@@ -1122,6 +1105,20 @@
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Usmate",
    "tipo": "chiusura",
    "quando": "2026-11-29T08:14:00Z"
+  },
+  {
+   "id": "939dc9ff4911fc74",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T08:11:00Z"
+  },
+  {
+   "id": "48588985308c2309",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo per Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T08:08:00Z"
   },
   {
    "id": "aspi553903",
@@ -5248,27 +5245,6 @@
    "dir": "Venezia"
   },
   {
-   "id": "aspi1009544",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Recco - Genova Nervi (dal km 12.4 al km 11.5) in direzione Genova: corsia unica (altre cause), limite 60 km/h · dal 29/11 21:00 al 30/11 01:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-29T20:00+00:00",
-   "fine": "2026-11-30T00:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3948187122879,
-   "lon": 9.01943054262218,
-   "da": "Recco - Genova Nervi",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3959273464165,
-   "lon2": 9.00925515606652,
-   "km": 0.9,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi237414",
    "strada": "A27 Venezia - Belluno (Autostrade)",
    "testo": "cantiere tra Fadalto-Lago Di S.Croce - Barriera Di Belluno (dal km 67.5 al km 73.4) in direzione Ss51 Alemagna: corsia unica (galleria altri interventi), limite 60 km/h · dal 30/11 00:00 al 30/11 23:00",
@@ -6392,27 +6368,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi35983",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Rosignano Svincolo - Livorno - Raccordo Per Livorno (dal km 178.1 al km 177.0) in direzione Genova: corsia unica (altre cause), limite 60 km/h · dal 29/11 16:52 al 30/11 00:52",
-   "tipo": "lavori",
-   "inizio": "2026-11-29T15:52+00:00",
-   "fine": "2026-11-29T23:52+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.6110599440725,
-   "lon": 10.4422631352913,
-   "da": "Rosignano Svincolo - Livorno - Raccordo Per Livorno",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.6180667424822,
-   "lon2": 10.4331850763387,
-   "km": 1.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi15071",
