@@ -1,19 +1,64 @@
 {
- "aggiornato": "2026-11-29T02:39+00:00",
+ "aggiornato": "2026-11-29T02:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (304 cantieri)",
+  "Autostrade (cantieri)": "ok (302 cantieri)",
   "Francia": "ok (271 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "fa55c7dafe258213",
-   "strada": "A28 Portogruaro-Sacile",
-   "testo": "incidente in uscita a Svincolo Cimpello-Allacciamento Raccordo Cimpello-SS13 in direzione Portogruaro",
-   "tipo": "incidente",
-   "quando": "2026-11-29T02:38:00Z"
+   "id": "4ad9eafb19fc7310",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 23:30 del 28 novembre 2026 tra Svincolo Masone e Svincolo SS33 Del Sempione",
+   "tipo": "altro",
+   "quando": "2026-11-29T02:49:00Z",
+   "lat": 44.50584,
+   "lon": 8.70467,
+   "da": "Masone"
+  },
+  {
+   "id": "e167e071e4543aa6",
+   "strada": "A24 Roma-Teramo",
+   "testo": "perdita di carico dalle 03:46 del 29 novembre 2026 tra Svincolo Assergi e Svincolo Colledara-San Gabriele in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-11-29T02:47:00Z",
+   "lat": 42.4195,
+   "lon": 13.50895,
+   "da": "Assergi",
+   "lat2": 42.5303,
+   "lon2": 13.65995,
+   "a": "Colledara-San Gabriele",
+   "km": 21.0,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "22e61bdfe7098e7f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 03:44 alle 04:29 del 29 novembre 2026 tra Svincolo Valdarno e Svincolo Arezzo",
+   "tipo": "lavori",
+   "quando": "2026-11-29T02:46:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.42591,
+   "lon2": 11.95163,
+   "a": "Arezzo",
+   "km": 41.2
+  },
+  {
+   "id": "34eb679b849415a1",
+   "strada": "SS24 Del Monginevro",
+   "testo": "mezzi spargisale in azione tra 7,882 km dopo Incrocio Chiomonte e Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "altro",
+   "quando": "2026-11-29T02:43:00Z",
+   "lat": 45.119542,
+   "lon": 6.985306,
+   "da": "Chiomonte",
+   "indicativo": true
   },
   {
    "id": "89a38e3af7fd29e7",
@@ -196,34 +241,6 @@
    "indicativo": true
   },
   {
-   "id": "888bd4dd6f89de57",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 03:09 alle 03:54 del 29 novembre 2026 tra Svincolo Poggio Imperiale e Svincolo Termoli-Molise in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-11-29T02:10:00Z",
-   "lat": 41.85226,
-   "lon": 15.3598,
-   "da": "Poggio Imperiale",
-   "lat2": 41.9983273,
-   "lon2": 14.9939366,
-   "a": "Termoli-Molise",
-   "indicativo": true,
-   "km": 41.2,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "53e602b8cd603433",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 02:58 del 29 novembre 2026 a Svincolo Arezzo",
-   "tipo": "incidente",
-   "quando": "2026-11-29T02:04:00Z",
-   "lat": 43.42591,
-   "lon": 11.95163,
-   "da": "Arezzo"
-  },
-  {
    "id": "0ac65c1ae8efd1e4",
    "strada": "SS652 Di Fondo Valle Sangro",
    "testo": "mezzi spargisale in azione tra 4,74 km dopo Incrocio Cupone e 4,198 km prima di Incrocio Passo Cavalli",
@@ -232,24 +249,6 @@
    "lat": 41.66822,
    "lon": 14.10797,
    "da": "Cupone"
-  },
-  {
-   "id": "37b44bde05db74b5",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 02:58 alle 03:43 del 29 novembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-11-29T01:59:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 41.9983273,
-   "lon2": 14.9939366,
-   "a": "Termoli-Molise",
-   "indicativo": true,
-   "km": 23.5,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "576e61f22fa91124",
@@ -264,23 +263,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "e88433b540622107",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 02:46 del 29 novembre 2026 tra Svincolo Colleferro e Svincolo Valmontone in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-11-29T01:49:00Z",
-   "lat": 41.74908,
-   "lon": 12.99594,
-   "da": "Colleferro",
-   "lat2": 41.76583,
-   "lon2": 12.92644,
-   "a": "Valmontone",
-   "km": 7.3,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "436225a1f5257b21",
@@ -537,20 +519,6 @@
    "indicativo": true
   },
   {
-   "id": "c9be5fd541efe867",
-   "strada": "A1 Bologna-Firenze",
-   "testo": "mezzi spargisale in azione dalle 23:51 del 28 novembre 2026 tra Svincolo Sasso Marconi e Svincolo Barberino di Mugello",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:52:00Z",
-   "lat": 44.35801,
-   "lon": 11.26224,
-   "da": "Sasso Marconi",
-   "lat2": 43.98346,
-   "lon2": 11.21441,
-   "a": "Barberino di Mugello",
-   "km": 50.2
-  },
-  {
    "id": "eac93626d3b2d6a5",
    "strada": "A8 Diramazione Per Gallarate-Gattico",
    "testo": "mezzi spargisale in azione dalle 23:31 del 28 novembre 2026 tra Svincolo Sesto Calende-Vergiate e Allacciamento A26 Ge Voltri-Gravellona T.",
@@ -607,13 +575,6 @@
    "lat2": 45.42316,
    "lon2": 7.94813,
    "a": "Albiano"
-  },
-  {
-   "id": "dce0f51c88e4743a",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 23:30 del 28 novembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo SS33 Del Sempione",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:31:00Z"
   },
   {
    "id": "4e507719a845de29",
@@ -1240,6 +1201,37 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "5a64b726755657da",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "vento forte dalle 07:09 del 28 novembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Pontebba",
+   "tipo": "meteo",
+   "quando": "2026-11-28T18:32:00Z",
+   "lat": 46.25239,
+   "lon": 13.10112,
+   "da": "Gemona-Osoppo",
+   "lat2": 46.50919,
+   "lon2": 13.32345,
+   "a": "Pontebba",
+   "km": 39.9
+  },
+  {
+   "id": "d3861ec2647cc1ba",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "vento forte tra Allacciamento A10 - A06 al Km 45 e Svincolo Pietra Ligure",
+   "tipo": "meteo",
+   "quando": "2026-11-28T18:29:00Z",
+   "lat2": 44.15273,
+   "lon2": 8.26249,
+   "a": "Pietra Ligure"
+  },
+  {
+   "id": "5d5c23fb5192ff19",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T18:24:00Z"
   },
   {
    "id": "aspi553903",
@@ -5340,27 +5332,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi555957",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Vasto Sud - Termoli-Molise (dal km 471.2 al km 472.8) in direzione Taranto: corsia unica (altre cause), limite 60 km/h · dal 28/11 20:00 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T19:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.0024706945745,
-   "lon": 14.9718911452361,
-   "da": "Vasto Sud - Termoli-Molise",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.0002494411663,
-   "lon2": 14.975293597918,
-   "km": 1.6,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "aspi556987",
    "strada": "A1 Complanare Fi Impruneta (Autostrade)",
    "testo": "cantiere tra Inizio Complanare Impruneta - Fine Complanare Impruneta (dal km 297.77 al km 296.65) in direzione : corsia unica (altre cause), limite 60 km/h · dal 22/10 05:00 al 30/11 22:00",
@@ -5743,27 +5714,6 @@
    "lat2": 45.0582904158727,
    "lon2": 9.74143405006956,
    "km": 7.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "aspi559817",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Incisa - Reggello - Valdarno (dal km 332.6 al km 335.5) in direzione Napoli: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 28/11 21:30 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T20:30+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.5725973579617,
-   "lon": 11.5396756061843,
-   "da": "Incisa - Reggello - Valdarno",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.5521829895221,
-   "lon2": 11.5521801163117,
-   "km": 2.9,
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
