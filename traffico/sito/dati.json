@@ -1,19 +1,32 @@
 {
- "aggiornato": "2026-11-29T05:08+00:00",
+ "aggiornato": "2026-11-29T05:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (289 cantieri)",
+  "Autostrade (cantieri)": "ok (288 cantieri)",
   "Francia": "ok (278 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "f925ad3bb113188a",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "incidente dalle 06:03 del 29 novembre 2026 tra Svincolo Rimini Sud e Svincolo Riccione in direzione Ancona",
+   "id": "e006a262685b6ab6",
+   "strada": "A4 Torino-Milano",
+   "testo": "incidente causa imprecisate a Svincolo Volpiano Sud in direzione Milano",
    "tipo": "incidente",
-   "quando": "2026-11-29T05:08:00Z",
+   "quando": "2026-11-29T05:19:00Z",
+   "lat": 45.17492,
+   "lon": 7.81494,
+   "da": "Volpiano Sud",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "384eae5516d44e77",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicoli scortati per maltempo dalle 06:14 del 29 novembre 2026 tra Svincolo Rimini Sud e Svincolo Riccione in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-11-29T05:19:00Z",
    "lat": 44.03793,
    "lon": 12.5659,
    "da": "Rimini Sud",
@@ -24,6 +37,106 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
+  },
+  {
+   "id": "16d066abcb1e59a7",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 92 m dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 278 m prima di Incrocio Cortina D ampezzo - SS51racc Via Olimpia",
+   "tipo": "altro",
+   "quando": "2026-11-29T05:17:00Z"
+  },
+  {
+   "id": "79cc57d4a5f56415",
+   "strada": "Cerchia Dei Bastioni(MI)",
+   "testo": "veicolo fermo o in avaria dalle 06:15 del 29 novembre 2026 tra Svincolo Cesena e Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-11-29T05:16:00Z",
+   "lat": 44.16989,
+   "lon": 12.28354,
+   "da": "Cesena",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "27a13b99c68cb452",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 06:13 alle 06:58 del 29 novembre 2026 tra Svincolo Pedaso e Svincolo San Benedetto Del Tronto",
+   "tipo": "lavori",
+   "quando": "2026-11-29T05:15:00Z",
+   "lat": 43.0948,
+   "lon": 13.83754,
+   "da": "Pedaso",
+   "lat2": 42.89536,
+   "lon2": 13.89621,
+   "a": "San Benedetto Del Tronto",
+   "km": 27.2
+  },
+  {
+   "id": "2fab2bf83fca440a",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "mezzi spargisale in azione tra 3,51 km dopo Incrocio Campodolcino e 415 m prima di Incrocio Montespluga",
+   "tipo": "altro",
+   "quando": "2026-11-29T05:13:00Z",
+   "lat": 46.4043271,
+   "lon": 9.3497395,
+   "da": "Campodolcino",
+   "lat2": 46.4892372,
+   "lon2": 9.3365387,
+   "a": "Montespluga",
+   "indicativo": true,
+   "km": 11.4
+  },
+  {
+   "id": "79d3efbb66c3ecfa",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "nebbia dalle 06:12 del 29 novembre 2026 tra Allacciamento A21 Torino-Piacenza-Brescia e Svincolo Casale Monferrato Sud",
+   "tipo": "meteo",
+   "quando": "2026-11-29T05:13:00Z",
+   "lat2": 45.12879,
+   "lon2": 8.48688,
+   "a": "Casale Monferrato Sud"
+  },
+  {
+   "id": "66fe5613e067460e",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "incidente dalle 05:40 del 29 novembre 2026 tra Svincolo A13 Bo-Pd e Svincolo 6 Castelmaggiore in direzione autostrada Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-11-29T05:11:00Z",
+   "lat2": 44.5475091,
+   "lon2": 11.3374335,
+   "a": "6 Castelmaggiore",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "72daa07a426a2a81",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 04:50 alle 07:15 del 29 novembre 2026 tra Svincolo Val Vibrata e Svincolo Roseto Degli Abruzzi",
+   "tipo": "lavori",
+   "quando": "2026-11-29T05:11:00Z",
+   "lat": 42.84195,
+   "lon": 13.90283,
+   "da": "Val Vibrata",
+   "lat2": 42.64946,
+   "lon2": 13.97101,
+   "a": "Roseto Degli Abruzzi",
+   "km": 26.5
+  },
+  {
+   "id": "a77367d1f43193c8",
+   "strada": "A19 Palermo-Catania",
+   "testo": "traffico rallentato causa incidente a Svincolo Agira in direzione Palermo",
+   "tipo": "incidente",
+   "quando": "2026-11-29T05:09:00Z",
+   "lat": 37.54593,
+   "lon": 14.53612,
+   "da": "Agira",
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
   },
   {
    "id": "9c56a601d5d63b60",
@@ -83,19 +196,6 @@
    "testo": "vento forte dalle 05:57 del 29 novembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo A10 - A06 al Km 44",
    "tipo": "meteo",
    "quando": "2026-11-29T04:59:00Z"
-  },
-  {
-   "id": "e6f2ce78f9a3ef93",
-   "strada": "A19 Palermo-Catania",
-   "testo": "traffico rallentato a Svincolo Agira in direzione Palermo",
-   "tipo": "code",
-   "quando": "2026-11-29T04:57:00Z",
-   "lat": 37.54593,
-   "lon": 14.53612,
-   "da": "Agira",
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
   },
   {
    "id": "4278ccc3a83f2316",
@@ -166,20 +266,6 @@
    "km": 84.9
   },
   {
-   "id": "66fe5613e067460e",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "incidente dalle 05:40 del 29 novembre 2026 tra Svincolo A13 Bo-Pd e Svincolo 6 Castelmaggiore in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-11-29T04:41:00Z",
-   "lat2": 44.5475091,
-   "lon2": 11.3374335,
-   "a": "6 Castelmaggiore",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "a78f760ae9397245",
    "strada": "A1 Milano-Bologna",
    "testo": "personale su strada causa lavori dalle 05:36 alle 06:21 del 29 novembre 2026 tra Svincolo Reggio Emilia e Svincolo Modena Nord in direzione Bologna",
@@ -220,40 +306,6 @@
    "a": "Candela"
   },
   {
-   "id": "501ed87ea12ac753",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 05:27 alle 06:12 del 29 novembre 2026 tra Svincolo Firenze Impruneta e Svincolo Firenze Sud in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-11-29T04:29:00Z",
-   "lat": 43.72306,
-   "lon": 11.22488,
-   "da": "Firenze Impruneta",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 6.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "2819d7bb9f9cb152",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 05:21 del 29 novembre 2026 tra Svincolo Monza e Barriera Di Milano Est in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-11-29T04:23:00Z",
-   "lat": 45.58347,
-   "lon": 9.25102,
-   "da": "Monza",
-   "lat2": 45.55581,
-   "lon2": 9.26861,
-   "a": "Milano Est",
-   "km": 4.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "16d2c50d7b431549",
    "strada": "A90-GRA Appia-Aurelia",
    "testo": "corsia chiusa causa incidente a Svincolo 25: Via Laurentina in direzione Aurelia",
@@ -280,23 +332,6 @@
    "lon2": 12.31264,
    "a": "Belluno",
    "km": 27.0
-  },
-  {
-   "id": "1f9e8ca738095526",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 05:14 alle 05:59 del 29 novembre 2026 tra Svincolo Pesaro-Urbino e Svincolo Marotta-Mondolfo in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-11-29T04:16:00Z",
-   "lat": 43.89912,
-   "lon": 12.84169,
-   "da": "Pesaro-Urbino",
-   "lat2": 43.76419,
-   "lon2": 13.1277,
-   "a": "Marotta-Mondolfo",
-   "km": 32.9,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "1dec6fe2e142f6b8",
@@ -365,20 +400,6 @@
    "dirlat": 44.1395327,
    "dirlon": 11.2716716,
    "dir": "Incrocio Firenze"
-  },
-  {
-   "id": "b8246a10d16bdd05",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 04:50 alle 05:35 del 29 novembre 2026 tra Svincolo Val Vibrata e Svincolo Roseto Degli Abruzzi",
-   "tipo": "lavori",
-   "quando": "2026-11-29T03:51:00Z",
-   "lat": 42.84195,
-   "lon": 13.90283,
-   "da": "Val Vibrata",
-   "lat2": 42.64946,
-   "lon2": 13.97101,
-   "a": "Roseto Degli Abruzzi",
-   "km": 26.5
   },
   {
    "id": "ae639615cf26e1e8",
@@ -660,13 +681,6 @@
    "indicativo": true
   },
   {
-   "id": "1ce4c95adb656667",
-   "strada": "SS67 Tosco Romagnola",
-   "testo": "lavori tra 12,29 km dopo Incrocio Ravenna - SS16 Adriatica e 2,12 km prima di Incrocio Punta Marina in direzione Incrocio Marina Di Ravenna",
-   "tipo": "lavori",
-   "quando": "2026-11-29T01:19:00Z"
-  },
-  {
    "id": "7845c253e7535585",
    "strada": "A7 Milano-Genova",
    "testo": "nebbia a banchi tra Svincolo Castelnuovo Scrivia e Svincolo Serravalle Scrivia",
@@ -680,34 +694,6 @@
    "a": "Serravalle Scrivia",
    "indicativo": true,
    "km": 34.3
-  },
-  {
-   "id": "909f4f56ba57146f",
-   "strada": "SS16 Adriatica",
-   "testo": "perdita di liquido sull asfalto tra 2,983 km dopo Incrocio S.Samuele e 1,457 km prima di Incrocio Canosa in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
-   "tipo": "altro",
-   "quando": "2026-11-28T23:11:00Z",
-   "lat": 45.0693569,
-   "lon": 11.7879201,
-   "da": "S.Samuele",
-   "lat2": 41.24041,
-   "lon2": 16.10341,
-   "a": "Canosa",
-   "indicativo": true,
-   "km": 661.2
-  },
-  {
-   "id": "97708c5a19270ea9",
-   "strada": "TG-PZ Tangenziale Di Potenza",
-   "testo": "lavori di manutenzione a Svincolo Potenza - Raccordo Sicignano-Potenza in direzione Svincolo Potenza Est - SS7 Appia",
-   "tipo": "lavori",
-   "quando": "2026-11-28T23:01:00Z",
-   "lat": 40.6244487,
-   "lon": 15.8054742,
-   "da": "Potenza - Raccordo Sicignano-Potenza",
-   "dirlat": 41.2904769,
-   "dirlon": 13.5323082,
-   "dir": "SS7 Appia"
   },
   {
    "id": "a16a6abfa25cec67",
@@ -729,17 +715,6 @@
    "lat2": 44.50584,
    "lon2": 8.70467,
    "a": "Masone"
-  },
-  {
-   "id": "4e507719a845de29",
-   "strada": "SS33 Del Sempione",
-   "testo": "mezzi spargisale in azione tra 1,004 km dopo Incrocio Feriolo - SS33 Racc Del Sempione e 503 m prima di Incrocio Masera - SS337 Della Val Vigezzo",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:29:00Z",
-   "lat2": 46.1292726,
-   "lon2": 8.3371575,
-   "a": "Masera - SS337 Della Val Vigezzo",
-   "indicativo": true
   },
   {
    "id": "9f8d74e5840568ba",
@@ -865,16 +840,6 @@
    "indicativo": true
   },
   {
-   "id": "b0e509fb01abdadf",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "traffico rallentato causa mezzi spargisale in azione a Incrocio Piona",
-   "tipo": "code",
-   "quando": "2026-11-28T19:59:00Z",
-   "lat": 46.11754,
-   "lon": 9.3504,
-   "da": "Piona"
-  },
-  {
    "id": "053b33198bc1c330",
    "strada": "SS145 Sorrentina",
    "testo": "tratto chiuso, chiusura notturna causa lavori dalle 22:00 del 1 alle 06:00 del 12 dicembre 2026 tra Incrocio Casello Castellammare Di Stabia A3 Na-Sa e Incrocio Vico Equense - SS269 Del Faito",
@@ -898,17 +863,6 @@
    "lon2": 8.89502,
    "a": "Genova Ovest",
    "km": 20.2
-  },
-  {
-   "id": "f746e8acd6ed4f70",
-   "strada": "SS344 Di Porto Ceresio",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Induno Olona e Incrocio Porto Ceresio/Confine Con La Svizzera",
-   "tipo": "code",
-   "quando": "2026-11-28T19:47:00Z",
-   "lat": 45.8524484,
-   "lon": 8.839608,
-   "da": "Induno Olona",
-   "indicativo": true
   },
   {
    "id": "48c988042cb2dd22",
@@ -1145,6 +1099,34 @@
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 02:00 alle 05:00 del 5 dicembre 2026 a Svincolo SS.35 Dei Giovi: Pavia-Rozzano-Assago in direzione A8-Ramo da Mi-Ticinese",
    "tipo": "chiusura",
    "quando": "2026-11-28T16:42:00Z"
+  },
+  {
+   "id": "14b2ce2cba827612",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 4 alle 02:00 del 5 dicembre 2026 a Svincolo SS.35 Dei Giovi: Pavia-Rozzano-Assago in direzione A1-Ramo da Mi-Ticinese",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T16:36:00Z"
+  },
+  {
+   "id": "5cb3bbe302f0d1aa",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 02:00 alle 05:00 del 4 dicembre 2026 a Svincolo SP59 Vigevanese Vecchia: Trezzano in direzione Allacciamento A8 Milano-Varese",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T16:20:00Z"
+  },
+  {
+   "id": "1c8957479bb7043b",
+   "strada": "A24 Roma-Teramo",
+   "testo": "pioggia dalle 17:16 del 28 novembre 2026 tra Svincolo L aquila Est e Svincolo Colledara-San Gabriele",
+   "tipo": "meteo",
+   "quando": "2026-11-28T16:18:00Z",
+   "lat": 42.35222,
+   "lon": 13.42862,
+   "da": "L aquila Est",
+   "lat2": 42.5303,
+   "lon2": 13.65995,
+   "a": "Colledara-San Gabriele",
+   "km": 32.9
   },
   {
    "id": "aspi553903",
@@ -5534,27 +5516,6 @@
    "lat2": 42.5492652626146,
    "lon2": 14.0989651907825,
    "km": 3.1
-  },
-  {
-   "id": "aspi556365",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Pesaro-Urbino - Marotta-Mondolfo (dal km 169.1 al km 173.8) in direzione Taranto: riduzione a 2 corsie (segnaletica orizzontale), limite 90 km/h · dal 28/11 20:50 al 29/11 06:50",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T19:50+00:00",
-   "fine": "2026-11-29T05:50+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 43.8399915354086,
-   "lon": 12.9822352298913,
-   "da": "Pesaro-Urbino - Marotta-Mondolfo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.8145690966313,
-   "lon2": 13.0155986990694,
-   "km": 4.7,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi555435",
