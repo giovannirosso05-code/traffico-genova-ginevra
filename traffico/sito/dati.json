@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T20:56+00:00",
+ "aggiornato": "2026-11-29T21:11+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,111 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "2e004da81bf18089",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "tratto chiuso causa lavori dalle 22:08 del 29 alle 01:00 del 30 novembre 2026 tra Svincolo Genova Nervi e Svincolo Genova Est in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T21:09:00Z",
+   "lat": 44.39564,
+   "lon": 9.01026,
+   "da": "Genova Nervi",
+   "lat2": 44.43707,
+   "lon2": 8.94385,
+   "a": "Genova Est",
+   "km": 8.4,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "5420db6e310bd6b1",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "veicolo fermo o in avaria dalle 22:06 del 29 novembre 2026 tra Svincolo Cerveteri-Ladispoli e Svincolo Torrimpietra in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-11-29T21:07:00Z",
+   "lat": 41.98084,
+   "lon": 12.08261,
+   "da": "Cerveteri-Ladispoli",
+   "lat2": 41.92074,
+   "lon2": 12.20253,
+   "a": "Torrimpietra",
+   "km": 14.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "83062e4c26d5e471",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "problemi in area di servizio dalle 22:05 del 29 alle 06:00 del 30 novembre 2026 a Area di servizio Vesuvio in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-11-29T21:06:00Z",
+   "lat": 40.9015,
+   "lon": 14.36915,
+   "da": "Vesuvio",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "83062e4c26d5e471",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "problemi in area di servizio dalle 22:05 del 29 alle 06:00 del 30 novembre 2026 a Area di servizio Vesuvio in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-11-29T21:06:00Z",
+   "lat": 40.9015,
+   "lon": 14.36915,
+   "da": "Vesuvio",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "7f1936cbab685624",
+   "strada": "A14 Diramazione Per Ravenna",
+   "testo": "uscita chiusa causa lavori dalle 22:04 del 29 alle 05:00 del 30 novembre 2026 a Svincolo Ravenna - S.Vitale in direzione da Ravenna",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T21:05:00Z",
+   "lat": 44.4176734,
+   "lon": 12.1992379,
+   "da": "Ravenna - S.Vitale",
+   "indicativo": true,
+   "dirlat": 41.9132469,
+   "dirlon": 12.5169679,
+   "dir": "da Ravenna"
+  },
+  {
+   "id": "a3cf91f528462ff5",
+   "strada": "A14 Diramazione Per Ravenna",
+   "testo": "rampa di accesso chiusa causa lavori dalle 22:04 del 29 alle 05:00 del 30 novembre 2026 a Svincolo Ravenna - S.Vitale in direzione autostrada Bologna-Taranto",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T21:05:00Z",
+   "lat": 44.4176734,
+   "lon": 12.1992379,
+   "da": "Ravenna - S.Vitale",
+   "indicativo": true,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
+  },
+  {
+   "id": "6ab6fce55d2b573e",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "veicolo fermo o in avaria dalle 21:56 del 29 novembre 2026 tra Barriera Di Roma Sud e Svincolo Monteporzio in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-11-29T20:57:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "lat2": 41.82751,
+   "lon2": 12.70923,
+   "a": "Monteporzio",
+   "km": 11.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "c483a757480a116b",
    "strada": "A6 Torino-Savona",
@@ -33,23 +138,6 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
-  },
-  {
-   "id": "b64f59ce700fccc7",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "traffico rallentato causa veicolo fermo o in avaria dalle 21:52 del 29 novembre 2026 tra Svincolo Prato Est e Svincolo Prato Ovest in direzione Pisa",
-   "tipo": "code",
-   "quando": "2026-11-29T20:53:00Z",
-   "lat": 43.85342,
-   "lon": 11.11794,
-   "da": "Prato Est",
-   "lat2": 43.87863,
-   "lon2": 11.03288,
-   "a": "Prato Ovest",
-   "km": 8.8,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "f6e7a06b3937dbd2",
@@ -78,19 +166,6 @@
    "lon": 8.839608,
    "da": "Induno Olona",
    "indicativo": true
-  },
-  {
-   "id": "1c2e57a3714fdcaf",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 21:46 del 29 novembre 2026 tra Svincolo Sesto San Giovanni-Viale Zara e Svincolo Cormano in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-11-29T20:47:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "279a69e105fac2c2",
@@ -221,23 +296,6 @@
    "km": 24.3
   },
   {
-   "id": "9ffc421547be9d44",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 21:36 del 29 novembre 2026 tra Svincolo Prato Est e Svincolo Prato Ovest in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-11-29T20:37:00Z",
-   "lat": 43.85342,
-   "lon": 11.11794,
-   "da": "Prato Est",
-   "lat2": 43.87863,
-   "lon2": 11.03288,
-   "a": "Prato Ovest",
-   "km": 8.8,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
    "id": "e14c72b8d9f40b03",
    "strada": "A1 Roma-Napoli",
    "testo": "veicolo fermo o in avaria dalle 21:31 del 29 novembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
@@ -292,45 +350,11 @@
    "quando": "2026-11-29T20:34:00Z"
   },
   {
-   "id": "a6b4bf924fc44b9d",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 20:43 alle 22:10 del 29 novembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-11-29T20:33:00Z",
-   "lat": 44.37668,
-   "lon": 9.14547,
-   "da": "Recco",
-   "lat2": 44.39564,
-   "lon2": 9.01026,
-   "a": "Genova Nervi",
-   "km": 13.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "9e8f532c5306dab7",
    "strada": "SS4 Via Salaria",
    "testo": "carreggiata chiusa causa incidente tra 25 m dopo Incrocio Maglianello e 2,167 km prima di Incrocio Rieti - SS578 Salto Cicolana in direzione Incrocio Porto D ascoli - SS16 Adriatica",
    "tipo": "chiusura",
    "quando": "2026-11-29T20:33:00Z"
-  },
-  {
-   "id": "83a9f8b79c80d791",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 21:29 del 29 novembre 2026 tra Svincolo Frosinone e Svincolo Ceprano in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-11-29T20:32:00Z",
-   "lat": 41.6187,
-   "lon": 13.31508,
-   "da": "Frosinone",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "7f2557249ec8eeb5",
@@ -341,24 +365,6 @@
    "lat": 42.6059,
    "lon": 14.05046,
    "da": "Atri-Pineto"
-  },
-  {
-   "id": "7cc51200c4297c36",
-   "strada": "A14 Diramazione Per Ravenna",
-   "testo": "personale su strada causa lavori dalle 21:29 alle 22:14 del 29 novembre 2026 tra Svincolo S.S.16 Adriatica e Svincolo Bagnacavallo in direzione autostrada Bologna-Taranto",
-   "tipo": "lavori",
-   "quando": "2026-11-29T20:30:00Z",
-   "lat": 44.5960601,
-   "lon": 11.8743483,
-   "da": "S.S.16 Adriatica",
-   "lat2": 44.40268,
-   "lon2": 11.97038,
-   "a": "Bagnacavallo",
-   "indicativo": true,
-   "km": 27.4,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "bfd616fd5decdad8",
@@ -545,23 +551,6 @@
    "dir": "SS81 Piceno Aprutina"
   },
   {
-   "id": "7cd5651fd1ad53f1",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 21:06 del 29 novembre 2026 tra Svincolo Sulmona-Pratola Peligna e Svincolo Cocullo in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-11-29T20:08:00Z",
-   "lat": 42.10791,
-   "lon": 13.86504,
-   "da": "Sulmona-Pratola Peligna",
-   "lat2": 42.02332,
-   "lon2": 13.78707,
-   "a": "Cocullo",
-   "km": 13.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "ea0eb313633486a0",
    "strada": "A16 Napoli-Canosa",
    "testo": "personale su strada causa lavori dalle 21:06 del 29 novembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Grottaminarda",
@@ -577,23 +566,6 @@
    "testo": "traffico rallentato causa incidente a Rotatoria Acropoli Di Selinunte in direzione Incrocio Seggio - SS115 Sud Occidentale Sicula",
    "tipo": "incidente",
    "quando": "2026-11-29T20:05:00Z"
-  },
-  {
-   "id": "b8a6eecf052c96eb",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 21:03 alle 21:48 del 29 novembre 2026 tra Svincolo Pescara Ovest-Chieti e Svincolo Pescara Sud-Francavilla in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-11-29T20:05:00Z",
-   "lat": 42.39754,
-   "lon": 14.16859,
-   "da": "Pescara Ovest-Chieti",
-   "lat2": 42.39452,
-   "lon2": 14.28882,
-   "a": "Pescara Sud-Francavilla",
-   "km": 11.9,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "61a984399cfdd1d2",
@@ -613,20 +585,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "cbd8764184aaf154",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "pioggia dalle 20:55 del 29 novembre 2026 tra Svincolo Grottaminarda e Svincolo Vallata",
-   "tipo": "meteo",
-   "quando": "2026-11-29T19:57:00Z",
-   "lat": 41.06379,
-   "lon": 15.0608,
-   "da": "Grottaminarda",
-   "lat2": 41.06067,
-   "lon2": 15.28744,
-   "a": "Vallata",
-   "km": 22.8
-  },
-  {
    "id": "2a120d99964865de",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia tra Svincolo Asti Est - E74 - A33 Cuneo e Svincolo Alessandria Ovest",
@@ -635,23 +593,6 @@
    "lat2": 44.93857,
    "lon2": 8.58071,
    "a": "Alessandria Ovest"
-  },
-  {
-   "id": "b9c81d4faf600460",
-   "strada": "A14 Bari-Taranto",
-   "testo": "veicolo fermo o in avaria dalle 20:37 del 29 novembre 2026 tra Svincolo Gioia Del Colle e Svincolo Acquaviva Delle Fonti in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-11-29T19:39:00Z",
-   "lat": 40.80151,
-   "lon": 16.94111,
-   "da": "Gioia Del Colle",
-   "lat2": 40.89296,
-   "lon2": 16.87404,
-   "a": "Acquaviva Delle Fonti",
-   "km": 14.0,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "772df9c278a3ee61",
@@ -1180,16 +1121,6 @@
    "dir": "Bardonecchia"
   },
   {
-   "id": "b49fe1ff8d7c48ed",
-   "strada": "A14 Pescara-Bari",
-   "testo": "vento forte dalle 08:13 del 29 novembre 2026 tra Svincolo San Severo e Allacciamento A16 Napoli-Canosa",
-   "tipo": "meteo",
-   "quando": "2026-11-29T07:14:00Z",
-   "lat": 41.69199,
-   "lon": 15.40778,
-   "da": "San Severo"
-  },
-  {
    "id": "3c291bd2906a6c88",
    "strada": "Roma Via Tiburtina",
    "testo": "riduzione di carreggiata causa lavori di potatura dalle 09:00 del 2 alle 15:00 del 3 dicembre 2026 tra Piazza delle Crociate e Piazzale Valerio Massimo in direzione centro",
@@ -1206,6 +1137,44 @@
    "dirlat": 45.5259397,
    "dirlon": 11.1327204,
    "dir": "centro"
+  },
+  {
+   "id": "a5728cd86e5187d6",
+   "strada": "Roma Via delle Fornaci",
+   "testo": "lavori di potatura dalle 00:00 del 1 alle 23:00 del 31 dicembre 2026 a Via delle Fornaci",
+   "tipo": "lavori",
+   "quando": "2026-11-29T06:52:00Z"
+  },
+  {
+   "id": "767f7ec80d273857",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "vento forte dalle 07:18 del 29 novembre 2026 tra Svincolo Lacedonia e Allacciamento A14 Bologna-Taranto",
+   "tipo": "meteo",
+   "quando": "2026-11-29T06:19:00Z",
+   "lat": 41.08162,
+   "lon": 15.3585,
+   "da": "Lacedonia"
+  },
+  {
+   "id": "bf1bf917e6df7713",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "vento forte dalle 05:57 del 29 novembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo A10 - A06 al Km 44",
+   "tipo": "meteo",
+   "quando": "2026-11-29T04:59:00Z"
+  },
+  {
+   "id": "ef07286bc3cb9830",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "vento forte dalle 22:58 del 28 novembre 2026 tra Svincolo Vittorio Veneto Sud e Barriera Di Belluno",
+   "tipo": "meteo",
+   "quando": "2026-11-29T04:17:00Z",
+   "lat": 45.96263,
+   "lon": 12.28657,
+   "da": "Vittorio Veneto Sud",
+   "lat2": 46.16437,
+   "lon2": 12.31264,
+   "a": "Belluno",
+   "km": 27.0
   },
   {
    "id": "aspi553903",
