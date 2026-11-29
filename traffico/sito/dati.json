@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T23:03+00:00",
+ "aggiornato": "2026-11-29T23:12+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,47 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d8f6aff088fae9b1",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 3,167 km dopo Incrocio Valico Bocca Trabaria e 72 m prima di Incrocio Lamoli",
+   "tipo": "altro",
+   "quando": "2026-11-29T23:11:00Z"
+  },
+  {
+   "id": "3c4491f3a838b8c0",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Casteggio e Allacciamento A1-A21 Brescia",
+   "tipo": "meteo",
+   "quando": "2026-11-29T23:08:00Z",
+   "lat": 45.03879,
+   "lon": 9.13709,
+   "da": "Casteggio"
+  },
+  {
+   "id": "2857b3fd08488e5f",
+   "strada": "SS64 Porrettana",
+   "testo": "mezzi spargisale in azione tra 893 m dopo Incrocio Pavana Pistoiese e 17,103 km prima di Incrocio Casenuove",
+   "tipo": "altro",
+   "quando": "2026-11-29T23:05:00Z",
+   "lat": 44.1209647,
+   "lon": 11.0007563,
+   "da": "Pavana Pistoiese",
+   "indicativo": true
+  },
+  {
+   "id": "daec503646765736",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "personale su strada causa lavori dalle 23:14 del 29 alle 23:58 del 30 novembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Vittorio Veneto Nord in direzione Belluno",
+   "tipo": "lavori",
+   "quando": "2026-11-29T23:04:00Z",
+   "lat2": 46.01662,
+   "lon2": 12.28511,
+   "a": "Vittorio Veneto Nord",
+   "dirlat": 46.2805407,
+   "dirlon": 12.0789137,
+   "dir": "Belluno"
+  },
   {
    "id": "ecb2dc1ba07bff16",
    "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
@@ -203,19 +244,6 @@
    "dir": "Venezia"
   },
   {
-   "id": "cc3914bf1095a34a",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "personale su strada causa lavori dalle 23:14 alle 23:58 del 29 novembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Vittorio Veneto Nord in direzione Belluno",
-   "tipo": "lavori",
-   "quando": "2026-11-29T22:16:00Z",
-   "lat2": 46.01662,
-   "lon2": 12.28511,
-   "a": "Vittorio Veneto Nord",
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
-  },
-  {
    "id": "bf58938d7e662e6e",
    "strada": "A26 Diramazione Stroppiana-Santhia",
    "testo": "mezzi spargisale in azione dalle 23:09 del 29 novembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5",
@@ -377,17 +405,6 @@
    "dir": "Milano"
   },
   {
-   "id": "f80c48a253f20d9c",
-   "strada": "SS299 Di Alagna",
-   "testo": "mezzi spargisale in azione tra 2 km dopo Incrocio Novara - SS11 Padana Superiore e 664 m prima di Incrocio Romagnano Sesia A26 Ge-Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-11-29T21:39:00Z",
-   "lat": 45.4398773,
-   "lon": 8.6758677,
-   "da": "Novara - SS11 Padana Superiore",
-   "indicativo": true
-  },
-  {
    "id": "5c5729e422e7665e",
    "strada": "A12 Genova-Rosignano",
    "testo": "lavori tra 701 m prima di Svincolo Versilia e 8,889 km dopo Svincolo Massa in direzione Genova",
@@ -441,20 +458,6 @@
    "dirlat": 45.57093,
    "dirlon": 9.0270637,
    "dir": "Lainate"
-  },
-  {
-   "id": "7441838676ace324",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Casteggio e Svincolo Broni-Stradella",
-   "tipo": "meteo",
-   "quando": "2026-11-29T21:11:00Z",
-   "lat": 45.03879,
-   "lon": 9.13709,
-   "da": "Casteggio",
-   "lat2": 45.07928,
-   "lon2": 9.27481,
-   "a": "Broni-Stradella",
-   "km": 14.1
   },
   {
    "id": "2e004da81bf18089",
@@ -587,23 +590,6 @@
    "lon2": 8.92525,
    "a": "Casei Gerola",
    "km": 233.0
-  },
-  {
-   "id": "5ed3fdf9eda1d09a",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "lavori tra 1,99 km dopo Svincolo Orbassano e 2,19 km prima di Svincolo Volvera in direzione Svincolo S.R. 23",
-   "tipo": "lavori",
-   "quando": "2026-11-29T20:22:00Z",
-   "lat": 45.00531,
-   "lon": 7.56608,
-   "da": "Orbassano",
-   "lat2": 44.95399,
-   "lon2": 7.50004,
-   "a": "Volvera",
-   "km": 9.3,
-   "dirlat": 43.0609009,
-   "dirlon": 11.6022184,
-   "dir": "Svincolo S.R. 23"
   },
   {
    "id": "e5a2c0642194a8cb",
