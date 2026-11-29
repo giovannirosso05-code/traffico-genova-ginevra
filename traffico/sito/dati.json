@@ -1,13 +1,184 @@
 {
- "aggiornato": "2026-11-29T03:08+00:00",
+ "aggiornato": "2026-11-29T03:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (299 cantieri)",
+  "Autostrade (cantieri)": "ok (298 cantieri)",
   "Francia": "ok (271 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d30d52fc0ccad147",
+   "strada": "SS696 Del Parco Regionale Sirente - Velino",
+   "testo": "mezzi spargisale in azione tra Incrocio A24 - Tornimparte e Incrocio SS5 - A25 - Aielli -Celano",
+   "tipo": "altro",
+   "quando": "2026-11-29T03:21:00Z"
+  },
+  {
+   "id": "6395a65e6d80394c",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "veicolo in avaria a Svincolo Rosarno in direzione Allacciamento Fisciano - A30-RA02",
+   "tipo": "altro",
+   "quando": "2026-11-29T03:21:00Z",
+   "lat": 38.48349,
+   "lon": 16.00224,
+   "da": "Rosarno"
+  },
+  {
+   "id": "c237721879f10ebd",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,224 km prima di Incrocio Rionero Sannitico - SS652",
+   "tipo": "altro",
+   "quando": "2026-11-29T03:21:00Z",
+   "lat2": 41.716479,
+   "lon2": 14.1253519,
+   "a": "Rionero Sannitico - SS652",
+   "indicativo": true
+  },
+  {
+   "id": "5894d37b5ea09db1",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "mezzi spargisale in azione tra Incrocio Rivoli - Tangenziale Nord Di Torino e 5,982 km prima di Incrocio Molaretto",
+   "tipo": "altro",
+   "quando": "2026-11-29T03:21:00Z",
+   "lat2": 45.1729841,
+   "lon2": 7.0028146,
+   "a": "Molaretto",
+   "indicativo": true
+  },
+  {
+   "id": "7e9cb95c22eb3845",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "tratto chiuso causa trasporto eccezionale dalle 01:02 alle 04:30 del 29 novembre 2026 tra Svincolo Sestri Levante e Svincolo Chiavari in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T03:21:00Z",
+   "lat": 44.27368,
+   "lon": 9.42238,
+   "da": "Sestri Levante",
+   "lat2": 44.32817,
+   "lon2": 9.31866,
+   "a": "Chiavari",
+   "km": 12.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "453d32cd87ed48c0",
+   "strada": "A25 Torano-Pescara",
+   "testo": "vento forte dalle 08:22 del 28 novembre 2026 tra Svincolo Celano e Svincolo Scafa-Alanno",
+   "tipo": "meteo",
+   "quando": "2026-11-29T03:19:00Z",
+   "lat": 42.06133,
+   "lon": 13.55816,
+   "da": "Celano",
+   "lat2": 42.27483,
+   "lon2": 14.01393,
+   "a": "Scafa-Alanno",
+   "km": 53.3
+  },
+  {
+   "id": "21b367b476b2e70f",
+   "strada": "A25 Torano-Pescara",
+   "testo": "pioggia dalle 19:25 del 28 novembre 2026 tra Svincolo Celano e Allacciamento A14 Bologna-Taranto",
+   "tipo": "meteo",
+   "quando": "2026-11-29T03:18:00Z",
+   "lat": 42.06133,
+   "lon": 13.55816,
+   "da": "Celano"
+  },
+  {
+   "id": "1db9e47592149965",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "traffico bloccato causa incidente a Incrocio Piona in direzione Incrocio Passo Dello Spluga/Confine Con La Svizzera",
+   "tipo": "incidente",
+   "quando": "2026-11-29T03:17:00Z",
+   "lat": 46.11754,
+   "lon": 9.3504,
+   "da": "Piona"
+  },
+  {
+   "id": "588859a8d2217def",
+   "strada": "SS64 Porrettana",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 200 m dopo Incrocio Pistoia e 232 m prima di Incrocio Ponte Della Venturina - SS632 Pracchia in direzione Incrocio Ferrara",
+   "tipo": "code",
+   "quando": "2026-11-29T03:17:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 44.1285958,
+   "lon2": 10.9907273,
+   "a": "Ponte Della Venturina - SS632 Pracchia",
+   "indicativo": true,
+   "km": 29.5,
+   "dirlat": 44.7480847,
+   "dirlon": 11.9162379,
+   "dir": "Incrocio Ferrara"
+  },
+  {
+   "id": "1953b2c9efd24699",
+   "strada": "SS336dir dell Aeroporto della Malpensa",
+   "testo": "malore dalle 04:13 del 29 novembre 2026 tra Svincolo Legnano e Terminal 1 - Aeroporto Malpensa in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-11-29T03:14:00Z",
+   "lat": 45.5946464,
+   "lon": 8.9181625,
+   "da": "Legnano",
+   "indicativo": true,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "a17eaa8790ecfc79",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 04:10 alle 04:55 del 29 novembre 2026 tra Svincolo Nocera Pagani e Barriera Di Salerno M.S.Severino in direzione Salerno",
+   "tipo": "lavori",
+   "quando": "2026-11-29T03:11:00Z",
+   "lat": 40.78479,
+   "lon": 14.61874,
+   "da": "Nocera Pagani",
+   "lat2": 40.0890661,
+   "lon2": 15.3462762,
+   "a": "Salerno M.S.Severino",
+   "indicativo": true,
+   "km": 118.6,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "fca6ecfcecd2802b",
+   "strada": "SS120 Dell etna E Delle Madonie",
+   "testo": "traffico rallentato causa incidente a Incrocio Linguaglossa",
+   "tipo": "incidente",
+   "quando": "2026-11-29T03:09:00Z",
+   "lat": 37.8409138,
+   "lon": 15.1437161,
+   "da": "Linguaglossa",
+   "indicativo": true
+  },
+  {
+   "id": "05fed79dfd7bbae3",
+   "strada": "SS13 Pontebbana",
+   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
+   "tipo": "altro",
+   "quando": "2026-11-29T03:09:00Z"
+  },
+  {
+   "id": "d3d47e3a90dba2d9",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "veicolo fermo o in avaria dalle 04:07 del 29 novembre 2026 tra Svincolo Castelletto Ticino e Allacciamento A26 Ge Voltri-Gravellona T. in direzione A26 Genova Voltri-Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-11-29T03:09:00Z",
+   "lat": 45.70075,
+   "lon": 8.60839,
+   "da": "Castelletto Ticino",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
   {
    "id": "a01ec839e525fc87",
    "strada": "A12 Genova-Rosignano",
@@ -33,23 +204,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "20a1888d920d24ee",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "tratto chiuso causa trasporto eccezionale dalle 01:02 alle 04:00 del 29 novembre 2026 tra Svincolo Sestri Levante e Svincolo Chiavari in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T03:06:00Z",
-   "lat": 44.27368,
-   "lon": 9.42238,
-   "da": "Sestri Levante",
-   "lat2": 44.32817,
-   "lon2": 9.31866,
-   "a": "Chiavari",
-   "km": 12.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "6987a6e66a0f789c",
@@ -277,21 +431,6 @@
    "dir": "Milano"
   },
   {
-   "id": "9b3c32693a48488a",
-   "strada": "SS120 Dell etna E Delle Madonie",
-   "testo": "traffico rallentato causa incidente tra 295 m dopo Incrocio Linguaglossa e 4,612 km prima di Incrocio Piedimonte Etneo",
-   "tipo": "incidente",
-   "quando": "2026-11-29T02:13:00Z",
-   "lat": 37.8409138,
-   "lon": 15.1437161,
-   "da": "Linguaglossa",
-   "lat2": 37.8067066,
-   "lon2": 15.1781933,
-   "a": "Piedimonte Etneo",
-   "indicativo": true,
-   "km": 5.8
-  },
-  {
    "id": "4dd0707b71cc0919",
    "strada": "SS87 Sannitica",
    "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
@@ -347,20 +486,6 @@
    "lon": 11.0338449,
    "da": "S. Antonio",
    "indicativo": true
-  },
-  {
-   "id": "271b3f5cb8efb647",
-   "strada": "A25 Torano-Pescara",
-   "testo": "vento forte dalle 08:22 del 28 novembre 2026 tra Svincolo Pescina e Svincolo Scafa-Alanno",
-   "tipo": "meteo",
-   "quando": "2026-11-29T01:23:00Z",
-   "lat": 42.04025,
-   "lon": 13.6581,
-   "da": "Pescina",
-   "lat2": 42.27483,
-   "lon2": 14.01393,
-   "a": "Scafa-Alanno",
-   "km": 47.1
   },
   {
    "id": "1ce4c95adb656667",
@@ -436,23 +561,6 @@
    "a": "Serravalle Scrivia",
    "indicativo": true,
    "km": 34.3
-  },
-  {
-   "id": "044f8e951ba9c82c",
-   "strada": "SS72 Di San Marino",
-   "testo": "mezzi spargisale in azione tra Incrocio Rimini - SS16 Adriatica e 4 m prima di Incrocio Falciano/Confine Con La Repubblica Di S.Marino",
-   "tipo": "altro",
-   "quando": "2026-11-28T23:41:00Z"
-  },
-  {
-   "id": "51f7ae94c3fa2099",
-   "strada": "SS16 Adriatica",
-   "testo": "mezzi spargisale in azione tra 2,021 km dopo Incrocio Pinarella - SS71 Bis Umbro Casent. Rom. e 1,435 km prima di Incrocio Cattolica",
-   "tipo": "altro",
-   "quando": "2026-11-28T23:39:00Z",
-   "lat2": 43.95238,
-   "lon2": 12.72535,
-   "a": "Cattolica"
   },
   {
    "id": "dfd6bde9f97110cb",
@@ -625,16 +733,6 @@
    "lat": 46.01662,
    "lon": 12.28511,
    "da": "Vittorio Veneto Nord"
-  },
-  {
-   "id": "be2c219cafc97216",
-   "strada": "A25 Torano-Pescara",
-   "testo": "pioggia dalle 19:25 del 28 novembre 2026 tra Svincolo Cocullo e Allacciamento A14 Bologna-Taranto",
-   "tipo": "meteo",
-   "quando": "2026-11-28T21:53:00Z",
-   "lat": 42.02332,
-   "lon": 13.78707,
-   "da": "Cocullo"
   },
   {
    "id": "a68822a1731cfc88",
@@ -966,20 +1064,6 @@
    "da": "Piona"
   },
   {
-   "id": "1edb6a695673b8cf",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 20:52 alle 21:37 del 28 novembre 2026 tra Svincolo Ronco Scrivia e Svincolo Genova Bolzaneto",
-   "tipo": "lavori",
-   "quando": "2026-11-28T19:54:00Z",
-   "lat": 44.60227,
-   "lon": 8.95115,
-   "da": "Ronco Scrivia",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "km": 18.1
-  },
-  {
    "id": "053b33198bc1c330",
    "strada": "SS145 Sorrentina",
    "testo": "tratto chiuso, chiusura notturna causa lavori dalle 22:00 del 1 alle 06:00 del 12 dicembre 2026 tra Incrocio Casello Castellammare Di Stabia A3 Na-Sa e Incrocio Vico Equense - SS269 Del Faito",
@@ -1160,68 +1244,6 @@
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Usmate",
    "tipo": "chiusura",
    "quando": "2026-11-28T18:24:00Z"
-  },
-  {
-   "id": "7eaf89b55bafe86b",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Carnate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T18:22:00Z"
-  },
-  {
-   "id": "5770a8d4945ae1e2",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo per Usmate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T18:19:00Z"
-  },
-  {
-   "id": "1a085a493b182d44",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "lavori tra 356 m dopo Allacciamento A11 Firenze-Pisa Nord e 9,539 km prima di Svincolo Pisa Centro in direzione Rosignano",
-   "tipo": "lavori",
-   "quando": "2026-11-28T18:16:00Z",
-   "lat2": 43.6875,
-   "lon2": 10.35434,
-   "a": "Pisa Centro",
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
-  },
-  {
-   "id": "22ce7f92e5513d27",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, chiusura notturna causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo da Usmate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T18:01:00Z"
-  },
-  {
-   "id": "2495c91862593e40",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Usmate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T17:58:00Z"
-  },
-  {
-   "id": "041d4e217de668d6",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione Lecco-Ramo da MI-Via Palmanova",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T17:54:00Z"
-  },
-  {
-   "id": "3fcf93023ea571c8",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, chiusura area di servizio causa lavori dalle 02:00 alle 06:00 del 1 dicembre 2026 a Area di servizio Cologno M. Est in direzione Svincolo Lecco",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T17:49:00Z",
-   "lat": 45.3630724,
-   "lon": 9.3687443,
-   "da": "Cologno M. Est",
-   "indicativo": true,
-   "dirlat": 45.8494152,
-   "dirlon": 9.4155496,
-   "dir": "Svincolo Lecco"
   },
   {
    "id": "aspi553903",
@@ -6046,27 +6068,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi1008178",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Busalla - Ronco Scrivia (dal km 107.1 al km 106.5) in direzione Milano: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 28/11 21:00 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T20:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.5969508761429,
-   "lon": 8.95462272236907,
-   "da": "Busalla - Ronco Scrivia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.6013262616147,
-   "lon2": 8.95130038773236,
-   "km": 0.6,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi752445",
