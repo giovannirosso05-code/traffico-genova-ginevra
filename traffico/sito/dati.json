@@ -1,26 +1,67 @@
 {
- "aggiornato": "2026-11-29T14:30+00:00",
+ "aggiornato": "2026-11-29T14:45+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (283 cantieri)",
+  "Autostrade (cantieri)": "ok (282 cantieri)",
   "Francia": "ok (292 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "c4e6f96a5bde5fc9",
-   "strada": "Genova Via Paolo Giacometti",
-   "testo": "fondo stradale dissestato a Piazza Giovanni Martinez",
+   "id": "c22a32c6b6c9c22f",
+   "strada": "SS3 Via Flaminia",
+   "testo": "traffico rallentato a Incrocio Variante S.Eraclio E Foligno in direzione Incrocio Fano - SS16 Adriatica",
+   "tipo": "code",
+   "quando": "2026-11-29T14:43:00Z"
+  },
+  {
+   "id": "63239c3c4b28262e",
+   "strada": "A1 Firenze-Roma",
+   "testo": "perdita di carico dalle 15:42 del 29 novembre 2026 tra Svincolo Orvieto e Svincolo Fabro in direzione Firenze",
    "tipo": "altro",
-   "quando": "2026-11-29T14:29:00Z"
+   "quando": "2026-11-29T14:43:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 25.4,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "4d3b59dde530370d",
+   "strada": "RA02 Raccordo Autostradale Salerno-Avellino",
+   "testo": "traffico rallentato tra 3,669 km dopo Svincolo Fisciano-A2-A30 e 2,256 km prima di Svincolo Torchiati",
+   "tipo": "code",
+   "quando": "2026-11-29T14:39:00Z",
+   "lat2": 40.8191766,
+   "lon2": 14.801646,
+   "a": "Torchiati",
+   "indicativo": true
+  },
+  {
+   "id": "9fbdb038962f3b69",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "incidente tra Svincolo C.A.M.M.: Monlue e Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana in direzione Svincolo Lecco",
+   "tipo": "incidente",
+   "quando": "2026-11-29T14:39:00Z",
+   "lat": 45.4494219,
+   "lon": 9.2587212,
+   "da": "C.A.M.M.: Monlue",
+   "dirlat": 45.8494152,
+   "dirlon": 9.4155496,
+   "dir": "Svincolo Lecco"
   },
   {
    "id": "21f3bac1a678596a",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 15:27 del 29 novembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
    "tipo": "altro",
-   "quando": "2026-11-29T14:28:00Z",
+   "quando": "2026-11-29T14:38:00Z",
    "lat": 42.01929,
    "lon": 12.9174,
    "da": "Vicovaro-Mandela",
@@ -33,21 +74,183 @@
    "dir": "Teramo"
   },
   {
-   "id": "c1882d96c5df5a9a",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 15:26 del 29 novembre 2026 tra Svincolo Monselice e Svincolo Terme Euganee in direzione Padova",
+   "id": "fbf8b0d3447e9c71",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 15:36 del 29 novembre 2026 tra Svincolo Carpugnino e Svincolo Meina in direzione Genova Voltri",
    "tipo": "altro",
-   "quando": "2026-11-29T14:28:00Z",
-   "lat": 45.23592,
-   "lon": 11.77464,
-   "da": "Monselice",
-   "lat2": 45.28979,
-   "lon2": 11.80101,
-   "a": "Terme Euganee",
-   "km": 7.6,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
+   "quando": "2026-11-29T14:37:00Z",
+   "lat": 45.85493,
+   "lon": 8.53647,
+   "da": "Carpugnino",
+   "lat2": 45.77517,
+   "lon2": 8.49979,
+   "a": "Meina",
+   "km": 11.2,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "a8ed88f5c6cb0529",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "animali sulla strada dalle 15:35 del 29 novembre 2026 tra Svincolo Montopoli In Val D arno e Svincolo Pontedera Est",
+   "tipo": "altro",
+   "quando": "2026-11-29T14:36:00Z",
+   "lat": 43.6702986,
+   "lon": 10.7608316,
+   "da": "Montopoli In Val D arno",
+   "lat2": 43.6634536,
+   "lon2": 10.6354851,
+   "a": "Pontedera Est",
+   "indicativo": true,
+   "km": 12.1
+  },
+  {
+   "id": "69342c1e1df783cd",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "personale su strada dalle 15:34 del 29 novembre 2026 tra Svincolo SS1 Aurelia Per Pisa e Svincolo Livorno Porto in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-11-29T14:36:00Z",
+   "lat2": 43.5845356,
+   "lon2": 10.3238908,
+   "a": "Livorno Porto",
+   "indicativo": true,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "255d9ba3589f5bd0",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 15:33 del 29 novembre 2026 tra Svincolo Firenze Sud e Svincolo Firenze Impruneta in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-11-29T14:35:00Z",
+   "lat": 43.74045,
+   "lon": 11.28486,
+   "da": "Firenze Sud",
+   "lat2": 43.72306,
+   "lon2": 11.22488,
+   "a": "Firenze Impruneta",
+   "km": 6.2,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "cbdb353424f2379b",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 15:34 del 29 novembre 2026 tra Svincolo Romagnano Sesia-Ghemme e Allacciamento A4 Torino-Trieste in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-11-29T14:35:00Z",
+   "lat": 45.60347,
+   "lon": 8.40368,
+   "da": "Romagnano Sesia-Ghemme",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "9f6397279d0a3714",
+   "strada": "A28 Portogruaro-Sacile",
+   "testo": "traffico rallentato causa traffico intenso a Svincolo Portogruaro in direzione Portogruaro",
+   "tipo": "code",
+   "quando": "2026-11-29T14:35:00Z",
+   "lat": 45.80135,
+   "lon": 12.82129,
+   "da": "Portogruaro",
+   "dirlat": 45.7577387,
+   "dirlon": 12.7691166,
+   "dir": "Portogruaro"
+  },
+  {
+   "id": "6b4dc25da44476a7",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "perdita di carico causa perdita accidentale dalle 15:33 del 29 novembre 2026 tra Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni e Svincolo Senigallia in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-11-29T14:34:00Z",
+   "lat2": 43.70285,
+   "lon2": 13.21112,
+   "a": "Senigallia",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "8353e8fbda8f9189",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 15:32 del 29 novembre 2026 tra Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni e Svincolo Senigallia in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-11-29T14:34:00Z",
+   "lat2": 43.70285,
+   "lon2": 13.21112,
+   "a": "Senigallia",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "8123d23f3000d73e",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "veicolo fermo o in avaria dalle 15:29 del 29 novembre 2026 tra Svincolo Montopoli In Val D arno e Svincolo Pontedera Est in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-11-29T14:31:00Z",
+   "lat": 43.6702986,
+   "lon": 10.7608316,
+   "da": "Montopoli In Val D arno",
+   "lat2": 43.6634536,
+   "lon2": 10.6354851,
+   "a": "Pontedera Est",
+   "indicativo": true,
+   "km": 12.1,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "a0776ca4d896bf0e",
+   "strada": "TG-PD Tangenziale Di Limena",
+   "testo": "tratto chiuso causa incidente tra Limena - Zona Industriale e Incrocio Limena Sud in direzione Incrocio A4 Padova Ovest",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T14:31:00Z",
+   "lat": 45.4591188,
+   "lon": 11.8547334,
+   "da": "Limena - Zona Industriale",
+   "lat2": 45.4782147,
+   "lon2": 11.8303191,
+   "a": "Limena Sud",
+   "indicativo": true,
+   "km": 3.4
+  },
+  {
+   "id": "252ba59c80b65b92",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 15:29 del 29 novembre 2026 tra Svincolo Ceprano e Svincolo Frosinone in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-11-29T14:30:00Z",
+   "lat": 41.54494,
+   "lon": 13.48605,
+   "da": "Ceprano",
+   "lat2": 41.6187,
+   "lon2": 13.31508,
+   "a": "Frosinone",
+   "km": 19.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "d400c5dec9526206",
+   "strada": "Genova Via Giovanni Tomaso Invrea",
+   "testo": "incidente a Via Giovanni Tomaso Invrea",
+   "tipo": "incidente",
+   "quando": "2026-11-29T14:30:00Z"
+  },
+  {
+   "id": "c4e6f96a5bde5fc9",
+   "strada": "Genova Via Paolo Giacometti",
+   "testo": "fondo stradale dissestato a Piazza Giovanni Martinez",
+   "tipo": "altro",
+   "quando": "2026-11-29T14:29:00Z"
   },
   {
    "id": "1f070d1d12421fec",
@@ -57,31 +260,11 @@
    "quando": "2026-11-29T14:28:00Z"
   },
   {
-   "id": "458e64b433b31f87",
-   "strada": "A6 Torino-Savona",
-   "testo": "veicolo in avaria a Allacciamento Tangenziale Sud Di Torino - DirMoncalieri in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-11-29T14:27:00Z"
-  },
-  {
    "id": "1d21e161e2b4ebf3",
    "strada": "SS16 Adriatica",
    "testo": "traffico rallentato causa incidente a Incrocio Giulianova Lido in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
    "tipo": "incidente",
    "quando": "2026-11-29T14:27:00Z"
-  },
-  {
-   "id": "51ab263b40a20d4e",
-   "strada": "A28 Portogruaro-Sacile",
-   "testo": "code in uscita causa traffico intenso a Svincolo Portogruaro in direzione Portogruaro",
-   "tipo": "code",
-   "quando": "2026-11-29T14:27:00Z",
-   "lat": 45.80135,
-   "lon": 12.82129,
-   "da": "Portogruaro",
-   "dirlat": 45.7577387,
-   "dirlon": 12.7691166,
-   "dir": "Portogruaro"
   },
   {
    "id": "9f80c99cb3707b98",
@@ -102,24 +285,6 @@
    "dirlat": 45.9548046,
    "dirlon": 12.5034415,
    "dir": "Sacile"
-  },
-  {
-   "id": "1c2cfa4b0411ab78",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicoli lenti dalle 15:21 del 29 novembre 2026 tra Svincolo Atri-Pineto e Svincolo Pescara N. Citta S.Angelo in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-11-29T14:24:00Z",
-   "lat": 42.60722,
-   "lon": 14.04496,
-   "da": "Atri-Pineto",
-   "lat2": 42.5237485,
-   "lon2": 14.1328701,
-   "a": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "km": 14.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "cb326bf1b88a2ceb",
@@ -249,19 +414,6 @@
    "dir": "Genova"
   },
   {
-   "id": "57605597f0d7ad7f",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicoli scortati per maltempo dalle 15:18 del 29 novembre 2026 tra Svincolo SS1 Aurelia Per Pisa e Svincolo Tirrenia in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-11-29T14:19:00Z",
-   "lat2": 43.58753,
-   "lon2": 10.3204,
-   "a": "Tirrenia",
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
    "id": "7081dce8e7dbe1f3",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "code in entrata causa traffico intenso a Svincolo Udine Sud-Tangenziale",
@@ -319,13 +471,6 @@
    "dir": "Venezia"
   },
   {
-   "id": "c870ccb2d5d6163b",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "pedoni dalle 15:14 del 29 novembre 2026 tra Svincolo 12 Quartiere Mazzini - SS 65 Delle Futa e Svincolo 10 Zona Industriale Roveri in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-11-29T14:16:00Z"
-  },
-  {
    "id": "ddaaadbf0669ef6f",
    "strada": "A28 Portogruaro-Sacile",
    "testo": "code causa incidente tra 4,21 km dopo Svincolo Godega S.Urbano e Allacciamento A27 Mestre-Belluno in direzione Sacile",
@@ -364,33 +509,6 @@
    "indicativo": true
   },
   {
-   "id": "ea4539adc6ea207b",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 15:07 del 29 novembre 2026 tra Svincolo Genova Est e Allacciamento A7 Milano-Genova in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-11-29T14:11:00Z",
-   "lat": 44.43707,
-   "lon": 8.94385,
-   "da": "Genova Est",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "5dc5ae35e9de2b28",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 15:08 del 29 novembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-11-29T14:10:00Z",
-   "lat": 42.5237485,
-   "lon": 14.1328701,
-   "da": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "5f422de32988e38b",
    "strada": "A5 Torino-Courmayeur",
    "testo": "veicolo fermo o in avaria dalle 14:48 del 29 novembre 2026 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Entrata Courmayeur Sud in direzione Monte Bianco",
@@ -402,31 +520,6 @@
    "dirlat": 44.2472592,
    "dirlon": 7.5206967,
    "dir": "Monte Bianco"
-  },
-  {
-   "id": "8887fee7ede81106",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 14:55 del 29 novembre 2026 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-11-29T14:09:00Z"
-  },
-  {
-   "id": "8f69e944c2f9108e",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo fermo o in avaria dalle 15:06 del 29 novembre 2026 tra Svincolo Vignole Borbera e Svincolo Isola Del Cantone in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-11-29T14:07:00Z",
-   "lat": 44.7099475,
-   "lon": 8.8912621,
-   "da": "Vignole Borbera",
-   "lat2": 44.64092,
-   "lon2": 8.95535,
-   "a": "Isola Del Cantone",
-   "indicativo": true,
-   "km": 11.0,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "c7f089616ebdbb5c",
@@ -460,31 +553,11 @@
    "dir": "Bari"
   },
   {
-   "id": "793d09b766c78845",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "personale su strada dalle 14:50 del 29 novembre 2026 a Svincolo Castelnuovo di Porto",
-   "tipo": "altro",
-   "quando": "2026-11-29T13:52:00Z",
-   "lat": 42.0931,
-   "lon": 12.5725,
-   "da": "Castelnuovo di Porto"
-  },
-  {
    "id": "59d4257e99240e5c",
    "strada": "Trezzano sul Naviglio Viale Leonardo da Vinci",
    "testo": "incidente a Viale Leonardo da Vinci",
    "tipo": "incidente",
    "quando": "2026-11-29T13:49:00Z"
-  },
-  {
-   "id": "91464145b42e00f7",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 14:38 del 29 novembre 2026 a Svincolo Prato Ovest",
-   "tipo": "altro",
-   "quando": "2026-11-29T13:42:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest"
   },
   {
    "id": "56b16fa8bb806032",
@@ -775,20 +848,6 @@
    "dirlat": 45.5801845,
    "dirlon": 11.5096396,
    "dir": "tangenziale"
-  },
-  {
-   "id": "68f0ce1bf86cfcad",
-   "strada": "TG-MO Tangenziale Di Modena",
-   "testo": "corsia chiusa causa manifestazione tra 1,235 km prima di Svincolo Via Della Barchetta e 1,138 km dopo Svincolo Modena - SS413 in direzione Svincolo Modena - SS12",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T11:19:00Z",
-   "lat2": 44.6803618,
-   "lon2": 10.8938992,
-   "a": "Modena - SS413",
-   "indicativo": true,
-   "dirlat": 45.4573421,
-   "dirlon": 10.876587,
-   "dir": "SS12"
   },
   {
    "id": "92545dce2fdc7898",
@@ -1101,33 +1160,6 @@
    "testo": "lavori di potatura dalle 00:00 del 1 alle 23:00 del 31 dicembre 2026 a Via delle Fornaci",
    "tipo": "lavori",
    "quando": "2026-11-29T06:52:00Z"
-  },
-  {
-   "id": "767f7ec80d273857",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "vento forte dalle 07:18 del 29 novembre 2026 tra Svincolo Lacedonia e Allacciamento A14 Bologna-Taranto",
-   "tipo": "meteo",
-   "quando": "2026-11-29T06:19:00Z",
-   "lat": 41.08162,
-   "lon": 15.3585,
-   "da": "Lacedonia"
-  },
-  {
-   "id": "bf1bf917e6df7713",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "vento forte dalle 05:57 del 29 novembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo A10 - A06 al Km 44",
-   "tipo": "meteo",
-   "quando": "2026-11-29T04:59:00Z"
-  },
-  {
-   "id": "10d71c54371ec4bf",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "pioggia dalle 00:24 del 29 novembre 2026 tra Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani e Svincolo Candela",
-   "tipo": "meteo",
-   "quando": "2026-11-29T04:32:00Z",
-   "lat2": 41.15044,
-   "lon2": 15.52224,
-   "a": "Candela"
   },
   {
    "id": "aspi553903",
@@ -5741,27 +5773,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi35908",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Collesalvetti/Sgc Fi-Pi-Li - Livorno - Raccordo Per Livorno (dal km 176.5 al km 175.1) in direzione Genova: corsia unica (altre cause), limite 60 km/h · dal 29/11 08:00 al 29/11 17:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-29T07:00+00:00",
-   "fine": "2026-11-29T16:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.620462992388,
-   "lon": 10.4274302346175,
-   "da": "Collesalvetti/Sgc Fi-Pi-Li - Livorno - Raccordo Per Livorno",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.6209865333324,
-   "lon2": 10.4108373371218,
-   "km": 1.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi15071",
