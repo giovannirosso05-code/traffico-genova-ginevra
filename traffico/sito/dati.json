@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T00:08+00:00",
+ "aggiornato": "2026-11-29T00:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,125 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "3b7b38734dbcbdda",
+   "strada": "SS7QuaDir Lago Patria - SS7 Quater Via Domiziana-Ischitella Lido",
+   "testo": "incidente a Incrocio SS7Quater - Domitiana in direzione Lago Patria",
+   "tipo": "incidente",
+   "quando": "2026-11-29T00:21:00Z",
+   "lat": 40.8769629,
+   "lon": 14.0918666,
+   "da": "SS7Quater - Domitiana",
+   "indicativo": true,
+   "dirlat": 40.9259155,
+   "dirlon": 14.037214,
+   "dir": "Lago Patria"
+  },
+  {
+   "id": "9109d517e467846c",
+   "strada": "A4 Torino-Milano",
+   "testo": "animali morti a Svincolo Carisio in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:20:00Z",
+   "lat": 45.43945,
+   "lon": 8.24006,
+   "da": "Carisio",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "132b528bc9e27eb2",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicoli lenti dalle 23:51 del 28 novembre 2026 tra Svincolo Montecatini e Barriera Di Pisa Nord in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:19:00Z",
+   "lat": 43.87653,
+   "lon": 10.79764,
+   "da": "Montecatini",
+   "lat2": 43.83494,
+   "lon2": 10.47361,
+   "a": "Pisa Nord",
+   "km": 31.7,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "3d55300676f33d56",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 01:14 del 29 novembre 2026 tra Svincolo Reggio Emilia e Svincolo Terre di Canossa - Campegine in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:16:00Z",
+   "lat": 44.72938,
+   "lon": 10.62759,
+   "da": "Reggio Emilia",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "km": 15.0,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "6910dc2c372387b2",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicoli lenti dalle 01:13 del 29 novembre 2026 tra Svincolo San Severo e Svincolo Poggio Imperiale in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:14:00Z",
+   "lat": 41.69199,
+   "lon": 15.40778,
+   "da": "San Severo",
+   "lat2": 41.85226,
+   "lon2": 15.3598,
+   "a": "Poggio Imperiale",
+   "km": 21.9,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "248728d065594e4c",
+   "strada": "SS470dir Diramazione Della Valle Brembana",
+   "testo": "traffico rallentato causa incidente a Incrocio Dalmine - SS525 Del Brembo",
+   "tipo": "incidente",
+   "quando": "2026-11-29T00:13:00Z"
+  },
+  {
+   "id": "bc16a53dd5ea7b03",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo in avaria tra Svincolo Casei Gerola e Svincolo Gropello Cairoli in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:09:00Z",
+   "lat": 45.01638,
+   "lon": 8.92525,
+   "da": "Casei Gerola",
+   "lat2": 45.173,
+   "lon2": 9.00385,
+   "a": "Gropello Cairoli",
+   "km": 22.2,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "24aab40e0f4c993c",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 01:08 del 29 novembre 2026 tra Svincolo Terre di Canossa - Campegine e Svincolo Reggio Emilia in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-11-29T00:09:00Z",
+   "lat": 44.78276,
+   "lon": 10.48831,
+   "da": "Terre di Canossa - Campegine",
+   "lat2": 44.72938,
+   "lon2": 10.62759,
+   "a": "Reggio Emilia",
+   "km": 15.0,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
   {
    "id": "bf106b9fcc29e62f",
    "strada": "A1 Firenze-Roma",
@@ -65,30 +184,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "3bb167085dcce4be",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicoli lenti dalle 23:51 del 28 novembre 2026 tra Svincolo Pistoia e Barriera Di Pisa Nord in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-11-29T00:03:00Z",
-   "lat": 43.91443,
-   "lon": 10.91479,
-   "da": "Pistoia",
-   "lat2": 43.83494,
-   "lon2": 10.47361,
-   "a": "Pisa Nord",
-   "km": 43.7,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
-   "id": "f2b4d393ecc68a99",
-   "strada": "SS106radd Radd Jonica",
-   "testo": "traffico rallentato causa incidente con persone a Incrocio SS534",
-   "tipo": "incidente",
-   "quando": "2026-11-29T00:01:00Z"
   },
   {
    "id": "3cf40b8fb97140f8",
@@ -163,20 +258,6 @@
    "testo": "mezzi spargisale in azione tra Incrocio Rimini - SS16 Adriatica e 4 m prima di Incrocio Falciano/Confine Con La Repubblica Di S.Marino",
    "tipo": "altro",
    "quando": "2026-11-28T23:41:00Z"
-  },
-  {
-   "id": "bd945c3a8413a5ab",
-   "strada": "SS7QuaDir Lago Patria - SS7 Quater Via Domiziana-Ischitella Lido",
-   "testo": "traffico rallentato causa incidente a Incrocio SS7Quater - Domitiana in direzione Lago Patria",
-   "tipo": "incidente",
-   "quando": "2026-11-28T23:41:00Z",
-   "lat": 40.8769629,
-   "lon": 14.0918666,
-   "da": "SS7Quater - Domitiana",
-   "indicativo": true,
-   "dirlat": 40.9259155,
-   "dirlon": 14.037214,
-   "dir": "Lago Patria"
   },
   {
    "id": "2cda4a9e2238af5d",
@@ -445,13 +526,6 @@
    "km": 66.2
   },
   {
-   "id": "4603324f6f4fac96",
-   "strada": "SS29 Del Colle Di Cadibona",
-   "testo": "mezzi spargisale in azione tra Incrocio Piana Crixia - SS30 Di Val Bormida e 47 m prima di Incrocio S.Giuseppe Di Cairo Montenotte",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:31:00Z"
-  },
-  {
    "id": "dce0f51c88e4743a",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "mezzi spargisale in azione dalle 23:30 del 28 novembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo SS33 Del Sempione",
@@ -648,21 +722,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "dbec10095af4c7cc",
-   "strada": "A14 Pescara-Bari",
-   "testo": "vento forte dalle 22:20 del 28 novembre 2026 tra Svincolo Termoli-Molise e Svincolo Cerignola Est",
-   "tipo": "meteo",
-   "quando": "2026-11-28T21:22:00Z",
-   "lat": 41.9983273,
-   "lon": 14.9939366,
-   "da": "Termoli-Molise",
-   "lat2": 41.3248,
-   "lon2": 15.893,
-   "a": "Cerignola Est",
-   "indicativo": true,
-   "km": 126.9
   },
   {
    "id": "d8dec7fd695788a3",
@@ -1186,34 +1245,6 @@
    "lon2": 11.6172207,
    "a": "Interconnessione A21",
    "km": 205.4
-  },
-  {
-   "id": "a83da7af1e690aa8",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 19:23 del 28 novembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-11-28T19:04:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 131.5
-  },
-  {
-   "id": "0938cec2e4c519ce",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione A1-Ramo per MI-Via Palmanova",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T18:43:00Z"
-  },
-  {
-   "id": "5d38df0098c5c026",
-   "strada": "A51-Tangenziale est di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Sesto San Giovanni Sud - Via di Vittorio in direzione A1-Bologna Ramo Sesto San Giovanni Sud - Via di Vittorio",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T18:40:00Z"
   },
   {
    "id": "aspi553903",
@@ -5659,6 +5690,27 @@
    "dir": "Gravellona Toce"
   },
   {
+   "id": "aspi1009219",
+   "strada": "A12 Genova-Roma (Autostrade)",
+   "testo": "cantiere tra C.C. A12 Tronco 1-Cdt A12  - Sestri Levante (dal km 49.3 al km 48.7) in direzione Genova: corsia unica (transito te), limite 60 km/h · dal 28/11 23:59 al 29/11 04:00",
+   "tipo": "lavori",
+   "inizio": "2026-11-28T22:59+00:00",
+   "fine": "2026-11-29T03:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.274994770284,
+   "lon": 9.42080844133154,
+   "da": "C.C. A12 Tronco 1-Cdt A12  - Sestri Levante",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.2754328888124,
+   "lon2": 9.42029210183348,
+   "km": 0.6,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
    "id": "aspi852945",
    "strada": "A13 Bologna-Padova (Autostrade)",
    "testo": "cantiere tra Occhiobello - Ferrara Nord (dal km 46.6 al km 45.5) in direzione Bologna: corsia unica (cavalcavia), limite 60 km/h · dal 28/11 22:00 al 29/11 06:00",
@@ -6044,27 +6096,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi966740",
-   "strada": "A9 Lainate-Como Chiasso (Autostrade)",
-   "testo": "cantiere tra Svincolo Di Como Monte Olimpino - Como Centro (dal km 36.0 al km 34.2) in direzione Lainate: corsia unica (barriera antirumore), limite 60 km/h · dal 28/11 22:00 al 29/11 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T21:00+00:00",
-   "fine": "2026-11-29T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.8008818441941,
-   "lon": 9.05200007087068,
-   "da": "Svincolo Di Como Monte Olimpino - Como Centro",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.7853529702875,
-   "lon2": 9.05101236917337,
-   "km": 1.8,
-   "dirlat": 45.57093,
-   "dirlon": 9.0270637,
-   "dir": "Lainate"
   },
   {
    "id": "aspi559180",
