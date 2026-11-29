@@ -1,13 +1,102 @@
 {
- "aggiornato": "2026-11-29T04:53+00:00",
+ "aggiornato": "2026-11-29T05:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (292 cantieri)",
+  "Autostrade (cantieri)": "ok (289 cantieri)",
   "Francia": "ok (278 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f925ad3bb113188a",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "incidente dalle 06:03 del 29 novembre 2026 tra Svincolo Rimini Sud e Svincolo Riccione in direzione Ancona",
+   "tipo": "incidente",
+   "quando": "2026-11-29T05:08:00Z",
+   "lat": 44.03793,
+   "lon": 12.5659,
+   "da": "Rimini Sud",
+   "lat2": 43.98734,
+   "lon2": 12.6355,
+   "a": "Riccione",
+   "km": 9.5,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "9c56a601d5d63b60",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "animali morti a Svincolo Finale Ligure in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-11-29T05:05:00Z",
+   "lat": 44.18492,
+   "lon": 8.3035,
+   "da": "Finale Ligure",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "5176e554481e2106",
+   "strada": "SS47 Della Valsugana",
+   "testo": "mezzi spargisale in azione tra 1,059 km dopo Incrocio Rosa - SS245 Castellana e Incrocio Martincelli",
+   "tipo": "altro",
+   "quando": "2026-11-29T05:03:00Z",
+   "lat2": 45.98222,
+   "lon2": 11.67696,
+   "a": "Martincelli"
+  },
+  {
+   "id": "3cf35ee00beb697f",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 06:01 alle 06:46 del 29 novembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise",
+   "tipo": "lavori",
+   "quando": "2026-11-29T05:02:00Z",
+   "lat": 42.05791,
+   "lon": 14.77133,
+   "da": "Vasto Sud",
+   "lat2": 41.9983273,
+   "lon2": 14.9939366,
+   "a": "Termoli-Molise",
+   "indicativo": true,
+   "km": 23.5
+  },
+  {
+   "id": "73b14d8f90fe2f83",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Castelvetro e Svincolo Manerbio",
+   "tipo": "meteo",
+   "quando": "2026-11-29T05:01:00Z",
+   "lat": 45.08742,
+   "lon": 9.99619,
+   "da": "Castelvetro",
+   "lat2": 45.36253,
+   "lon2": 10.16828,
+   "a": "Manerbio",
+   "km": 40.1
+  },
+  {
+   "id": "bf1bf917e6df7713",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "vento forte dalle 05:57 del 29 novembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo A10 - A06 al Km 44",
+   "tipo": "meteo",
+   "quando": "2026-11-29T04:59:00Z"
+  },
+  {
+   "id": "e6f2ce78f9a3ef93",
+   "strada": "A19 Palermo-Catania",
+   "testo": "traffico rallentato a Svincolo Agira in direzione Palermo",
+   "tipo": "code",
+   "quando": "2026-11-29T04:57:00Z",
+   "lat": 37.54593,
+   "lon": 14.53612,
+   "da": "Agira",
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
   {
    "id": "4278ccc3a83f2316",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
@@ -25,19 +114,6 @@
    "testo": "traffico rallentato causa mezzi spargisale in azione tra 1,435 km prima di Incrocio Dogana Nuova e 268 m dopo Incrocio Pianosinatico in direzione Incrocio Pisa - SS1 Aurelia",
    "tipo": "code",
    "quando": "2026-11-29T04:53:00Z"
-  },
-  {
-   "id": "e6f2ce78f9a3ef93",
-   "strada": "A19 Palermo-Catania",
-   "testo": "traffico rallentato a Svincolo Agira in direzione Palermo",
-   "tipo": "code",
-   "quando": "2026-11-29T04:53:00Z",
-   "lat": 37.54593,
-   "lon": 14.53612,
-   "da": "Agira",
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
   },
   {
    "id": "c1015bd0d6b161f7",
@@ -88,23 +164,6 @@
    "a": "Serravalle Scrivia",
    "indicativo": true,
    "km": 84.9
-  },
-  {
-   "id": "1c6dd1c7936d16e1",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "personale su strada causa lavori dalle 05:39 alle 06:24 del 29 novembre 2026 tra Svincolo Como Nord e Svincolo Como Centro in direzione Lainate",
-   "tipo": "lavori",
-   "quando": "2026-11-29T04:41:00Z",
-   "lat": 45.8392202,
-   "lon": 9.0448807,
-   "da": "Como Nord",
-   "lat2": 45.7799,
-   "lon2": 9.05094,
-   "a": "Como Centro",
-   "km": 7.9,
-   "dirlat": 45.57093,
-   "dirlon": 9.0270637,
-   "dir": "Lainate"
   },
   {
    "id": "66fe5613e067460e",
@@ -176,37 +235,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "47cf1cee27d64b62",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 05:27 alle 06:12 del 29 novembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-11-29T04:28:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 18.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "f1b6fa4a6754ee18",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia a banchi tra Svincolo Cremona e Svincolo Manerbio",
-   "tipo": "meteo",
-   "quando": "2026-11-29T04:28:00Z",
-   "lat": 45.14423,
-   "lon": 10.07207,
-   "da": "Cremona",
-   "lat2": 45.36253,
-   "lon2": 10.16828,
-   "a": "Manerbio",
-   "km": 30.5
   },
   {
    "id": "2819d7bb9f9cb152",
@@ -412,16 +440,6 @@
    "dir": "Salerno"
   },
   {
-   "id": "f12cd1f0c48bc3e2",
-   "strada": "A6 Torino-Savona",
-   "testo": "nebbia a banchi tra Svincolo Marene - Interconnessione A33 e Svincolo Fossano",
-   "tipo": "meteo",
-   "quando": "2026-11-29T03:33:00Z",
-   "lat2": 44.53687,
-   "lon2": 7.78883,
-   "a": "Fossano"
-  },
-  {
    "id": "07f4c6790feb6eff",
    "strada": "SS83 Marsicana",
    "testo": "mezzi spargisale in azione tra 839 m dopo Incrocio Gioia Dei Marsi e 3,22 km prima di Incrocio Alfedena",
@@ -599,13 +617,6 @@
    "dir": "Svincolo S.R. 23"
   },
   {
-   "id": "49bbf41e173792f5",
-   "strada": "SS42 Del Tonale E Della Mendola",
-   "testo": "mezzi spargisale in azione tra 75 m dopo Incrocio Edolo - SS39 Del Passo Di Aprica e Incrocio Passo Del Tonale",
-   "tipo": "altro",
-   "quando": "2026-11-29T02:29:00Z"
-  },
-  {
    "id": "4dd0707b71cc0919",
    "strada": "SS87 Sannitica",
    "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
@@ -654,37 +665,6 @@
    "testo": "lavori tra 12,29 km dopo Incrocio Ravenna - SS16 Adriatica e 2,12 km prima di Incrocio Punta Marina in direzione Incrocio Marina Di Ravenna",
    "tipo": "lavori",
    "quando": "2026-11-29T01:19:00Z"
-  },
-  {
-   "id": "ab09603c040d59d1",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 22:27 del 28 novembre 2026 tra Svincolo Imola e Svincolo Forli",
-   "tipo": "altro",
-   "quando": "2026-11-29T01:06:00Z",
-   "lat": 44.37922,
-   "lon": 11.74643,
-   "da": "Imola",
-   "lat2": 44.2508,
-   "lon2": 12.09554,
-   "a": "Forli",
-   "km": 37.5
-  },
-  {
-   "id": "3d55300676f33d56",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 01:14 del 29 novembre 2026 tra Svincolo Reggio Emilia e Svincolo Terre di Canossa - Campegine in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-11-29T00:16:00Z",
-   "lat": 44.72938,
-   "lon": 10.62759,
-   "da": "Reggio Emilia",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 15.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "7845c253e7535585",
@@ -751,20 +731,6 @@
    "a": "Masone"
   },
   {
-   "id": "0b69f35f18094a2a",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "veicolo in avaria tra Svincolo Monza-S.Alessandro e Svincolo Monza Centro: 1 Maggio in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:37:00Z",
-   "lat": 45.5895331,
-   "lon": 9.268338,
-   "da": "Monza-S.Alessandro",
-   "indicativo": true,
-   "dirlat": 45.5286902,
-   "dirlon": 9.1735008,
-   "dir": "Bruzzano"
-  },
-  {
    "id": "4e507719a845de29",
    "strada": "SS33 Del Sempione",
    "testo": "mezzi spargisale in azione tra 1,004 km dopo Incrocio Feriolo - SS33 Racc Del Sempione e 503 m prima di Incrocio Masera - SS337 Della Val Vigezzo",
@@ -774,47 +740,6 @@
    "lon2": 8.3371575,
    "a": "Masera - SS337 Della Val Vigezzo",
    "indicativo": true
-  },
-  {
-   "id": "26d22b65f3ec9846",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "tratto chiuso causa lavori dalle 23:07 del 28 alle 06:00 del 29 novembre 2026 tra Svincolo Como Nord e Svincolo Como Centro in direzione Lainate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T22:09:00Z",
-   "lat": 45.8392202,
-   "lon": 9.0448807,
-   "da": "Como Nord",
-   "lat2": 45.7799,
-   "lon2": 9.05094,
-   "a": "Como Centro",
-   "km": 7.9,
-   "dirlat": 45.57093,
-   "dirlon": 9.0270637,
-   "dir": "Lainate"
-  },
-  {
-   "id": "a68822a1731cfc88",
-   "strada": "A14 Diramazione Per Ravenna",
-   "testo": "mezzi spargisale in azione dalle 22:28 del 28 novembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
-   "tipo": "altro",
-   "quando": "2026-11-28T21:30:00Z"
-  },
-  {
-   "id": "75e8ebf3a8da0b44",
-   "strada": "A1 Milano-Bologna",
-   "testo": "tratto chiuso causa lavori dalle 22:04 del 28 alle 06:00 del 29 novembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T21:22:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "9f8d74e5840568ba",
@@ -1173,6 +1098,53 @@
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco-Ramo per Carnate",
    "tipo": "chiusura",
    "quando": "2026-11-28T17:31:00Z"
+  },
+  {
+   "id": "9a21128c836d2e26",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, chiusura nodo causa tratto chiuso dalle 22:00 del 1 alle 05:00 del 2 dicembre 2026 a Allacciamento A4 Torino-Trieste in direzione Venezia e Torino provenendo da A1",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:28:00Z"
+  },
+  {
+   "id": "f874c8b0496afb6e",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 1 alle 05:00 del 2 dicembre 2026 tra Svincolo SP208 Carugate: Brugherio Nord e Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Svincolo Lecco",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:21:00Z"
+  },
+  {
+   "id": "ef57e3cd6f09f1e8",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 4 alle 05:00 del 5 dicembre 2026 tra Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana e Svincolo C.A.M.M.: Monlue in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:06:00Z",
+   "lat2": 45.4494219,
+   "lon2": 9.2587212,
+   "a": "C.A.M.M.: Monlue",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "74f7ef65efbb8c60",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 30 novembre 2026 alle 05:00 del 3 dicembre 2026 tra Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana e Svincolo C.A.M.M.: Monlue in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T17:02:00Z",
+   "lat2": 45.4494219,
+   "lon2": 9.2587212,
+   "a": "C.A.M.M.: Monlue",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "d7b67b77880a751c",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 02:00 alle 05:00 del 5 dicembre 2026 a Svincolo SS.35 Dei Giovi: Pavia-Rozzano-Assago in direzione A8-Ramo da Mi-Ticinese",
+   "tipo": "chiusura",
+   "quando": "2026-11-28T16:42:00Z"
   },
   {
    "id": "aspi553903",
@@ -5566,10 +5538,10 @@
   {
    "id": "aspi556365",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Pesaro-Urbino - Marotta-Mondolfo (dal km 169.1 al km 173.8) in direzione Taranto: riduzione a 2 corsie (segnaletica orizzontale), limite 90 km/h · dal 28/11 20:50 al 29/11 06:00",
+   "testo": "cantiere tra Pesaro-Urbino - Marotta-Mondolfo (dal km 169.1 al km 173.8) in direzione Taranto: riduzione a 2 corsie (segnaletica orizzontale), limite 90 km/h · dal 28/11 20:50 al 29/11 06:50",
    "tipo": "lavori",
    "inizio": "2026-11-28T19:50+00:00",
-   "fine": "2026-11-29T05:00+00:00",
+   "fine": "2026-11-29T05:50+00:00",
    "corsie": "riduzione a 2 corsie",
    "lat": 43.8399915354086,
    "lon": 12.9822352298913,
@@ -5627,27 +5599,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "aspi495059",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Nodo Viab. A12 Dir Porto - Barriera Aurelia (dal km 61.0 al km 54.1) in direzione Roma: deviazione a 1 corsia (viadotto o ponte giunti), limite 40 km/h · dal 28/11 22:00 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T21:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "deviazione a 1 corsia",
-   "lat": 42.1348838607938,
-   "lon": 11.8195063660811,
-   "da": "Nodo Viab. A12 Dir Porto - Barriera Aurelia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.0755826462206,
-   "lon2": 11.8236971501628,
-   "km": 6.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "aspi843799",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Ravenna - Allac. A14 Bologna-Taranto (dal km 4.291 al km 2.327) in direzione Autostrada Bologna-Taranto: deviazione a 1 corsia (viadotto o ponte impalcato), limite 40 km/h · dal 22/09 04:00 al 31/12 22:00",
@@ -5682,27 +5633,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aspi853006",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Reggio Emilia - Modena Nord (dal km 153.7 al km 157.6) in direzione Napoli: corsia unica (viadotto o ponte impalcato), limite 40 km/h · dal 28/11 22:00 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T21:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.6728410706103,
-   "lon": 10.8292062051261,
-   "da": "Reggio Emilia - Modena Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.6537234095422,
-   "lon2": 10.8629483636038,
-   "km": 3.9,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi555765",
@@ -6383,10 +6313,10 @@
   {
    "id": "aspi555451",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Roseto Degli Abruzzi - Val Vibrata (dal km 335.9 al km 327.7) in direzione Autostrada Milano-Napoli: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 28/11 20:00 al 29/11 06:00",
+   "testo": "cantiere tra Roseto Degli Abruzzi - Val Vibrata (dal km 335.9 al km 327.7) in direzione Autostrada Milano-Napoli: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 28/11 20:00 al 29/11 07:00",
    "tipo": "lavori",
    "inizio": "2026-11-28T19:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
+   "fine": "2026-11-29T06:00+00:00",
    "corsie": "corsia unica",
    "lat": 42.6978682548156,
    "lon": 13.9193889431053,
@@ -6457,27 +6387,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "aspi49505900",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Barriera Aurelia - Nodo Viab. A12 Dir Porto (dal km 55.4 al km 59.35) in direzione Ss1 Aurelia: corsia unica (viadotto o ponte giunti), limite 40 km/h · dal 28/11 22:00 al 29/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-28T21:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.0862883455611,
-   "lon": 11.8278673232986,
-   "da": "Barriera Aurelia - Nodo Viab. A12 Dir Porto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.1202777215251,
-   "lon2": 11.823089573722,
-   "km": 4.0,
-   "dirlat": 42.0387539,
-   "dirlon": 11.917814,
-   "dir": "Ss1 Aurelia"
   },
   {
    "id": "aspi75169700",
@@ -6647,10 +6556,10 @@
   {
    "id": "aspi55545100",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Val Vibrata - Roseto Degli Abruzzi (dal km 329.108 al km 333.072) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 28/11 20:00 al 29/11 06:00",
+   "testo": "cantiere tra Val Vibrata - Roseto Degli Abruzzi (dal km 329.108 al km 333.072) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 28/11 20:00 al 29/11 07:00",
    "tipo": "lavori",
    "inizio": "2026-11-28T19:00+00:00",
-   "fine": "2026-11-29T05:00+00:00",
+   "fine": "2026-11-29T06:00+00:00",
    "corsie": "corsia unica",
    "lat": 42.7518975396315,
    "lon": 13.9339006807937,
