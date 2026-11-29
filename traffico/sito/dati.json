@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T02:08+00:00",
+ "aggiornato": "2026-11-29T02:24+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,82 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9712d385c98362fc",
+   "strada": "SS336dir dell Aeroporto della Malpensa",
+   "testo": "veicolo fermo o in avaria dalle 03:07 del 29 novembre 2026 tra Svincolo Legnano e Terminal 1 - Aeroporto Malpensa in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-11-29T02:19:00Z",
+   "lat": 45.5946464,
+   "lon": 8.9181625,
+   "da": "Legnano",
+   "indicativo": true,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "9b3c32693a48488a",
+   "strada": "SS120 Dell etna E Delle Madonie",
+   "testo": "traffico rallentato causa incidente tra 295 m dopo Incrocio Linguaglossa e 4,612 km prima di Incrocio Piedimonte Etneo",
+   "tipo": "incidente",
+   "quando": "2026-11-29T02:13:00Z",
+   "lat": 37.8409138,
+   "lon": 15.1437161,
+   "da": "Linguaglossa",
+   "lat2": 37.8067066,
+   "lon2": 15.1781933,
+   "a": "Piedimonte Etneo",
+   "indicativo": true,
+   "km": 5.8
+  },
+  {
+   "id": "4dd0707b71cc0919",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-11-29T02:13:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
+  {
+   "id": "d0cd837217d27457",
+   "strada": "SS614 Della Maielletta",
+   "testo": "mezzi spargisale in azione tra Incrocio Pretoro - SS539 Di Manoppello e Incrocio Blokhaus",
+   "tipo": "altro",
+   "quando": "2026-11-29T02:11:00Z",
+   "lat": 42.2203563,
+   "lon": 14.1445229,
+   "da": "Pretoro - SS539 Di Manoppello",
+   "indicativo": true
+  },
+  {
+   "id": "63713d367b30b639",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "incidente dalle 02:56 del 29 novembre 2026 tra Allacciamento A12 - Lucca e Allacciamento A12 - Pisa in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-11-29T02:11:00Z"
+  },
+  {
+   "id": "888bd4dd6f89de57",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 03:09 alle 03:54 del 29 novembre 2026 tra Svincolo Poggio Imperiale e Svincolo Termoli-Molise in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-11-29T02:10:00Z",
+   "lat": 41.85226,
+   "lon": 15.3598,
+   "da": "Poggio Imperiale",
+   "lat2": 41.9983273,
+   "lon2": 14.9939366,
+   "a": "Termoli-Molise",
+   "indicativo": true,
+   "km": 41.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
   {
    "id": "53e602b8cd603433",
    "strada": "A1 Firenze-Roma",
@@ -45,13 +121,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "63713d367b30b639",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "incidente dalle 02:56 del 29 novembre 2026 tra Allacciamento A12 - Lucca e Allacciamento A12 - Pisa in direzione Pisa",
-   "tipo": "incidente",
-   "quando": "2026-11-29T01:57:00Z"
   },
   {
    "id": "576e61f22fa91124",
@@ -517,20 +586,6 @@
    "a": "Albiano"
   },
   {
-   "id": "a17dd7695a213b40",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "mezzi spargisale in azione dalle 22:38 del 28 novembre 2026 tra Barriera Di Firenze Ovest e Barriera Di Pisa Nord",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:32:00Z",
-   "lat": 43.82612,
-   "lon": 11.16172,
-   "da": "Firenze Ovest",
-   "lat2": 43.83494,
-   "lon2": 10.47361,
-   "a": "Pisa Nord",
-   "km": 66.2
-  },
-  {
    "id": "dce0f51c88e4743a",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "mezzi spargisale in azione dalle 23:30 del 28 novembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo SS33 Del Sempione",
@@ -547,13 +602,6 @@
    "lon2": 8.3371575,
    "a": "Masera - SS337 Della Val Vigezzo",
    "indicativo": true
-  },
-  {
-   "id": "deb451ea8c2b5ef4",
-   "strada": "SS153 Della Valle Del Tirino",
-   "testo": "mezzi spargisale in azione tra Incrocio Staz. Bussi Sul Tirino - SS5 Tiburtina Val. e 158 m prima di Incrocio Navelli - SS17 Dell appen. Abruzzese",
-   "tipo": "altro",
-   "quando": "2026-11-28T22:17:00Z"
   },
   {
    "id": "26d22b65f3ec9846",
@@ -1182,37 +1230,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "5a64b726755657da",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "vento forte dalle 07:09 del 28 novembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Pontebba",
-   "tipo": "meteo",
-   "quando": "2026-11-28T18:32:00Z",
-   "lat": 46.25239,
-   "lon": 13.10112,
-   "da": "Gemona-Osoppo",
-   "lat2": 46.50919,
-   "lon2": 13.32345,
-   "a": "Pontebba",
-   "km": 39.9
-  },
-  {
-   "id": "d3861ec2647cc1ba",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "vento forte tra Allacciamento A10 - A06 al Km 45 e Svincolo Pietra Ligure",
-   "tipo": "meteo",
-   "quando": "2026-11-28T18:29:00Z",
-   "lat2": 44.15273,
-   "lon2": 8.26249,
-   "a": "Pietra Ligure"
-  },
-  {
-   "id": "5d5c23fb5192ff19",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Usmate",
-   "tipo": "chiusura",
-   "quando": "2026-11-28T18:24:00Z"
   },
   {
    "id": "aspi553903",
