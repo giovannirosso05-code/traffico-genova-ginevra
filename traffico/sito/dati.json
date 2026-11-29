@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T21:41+00:00",
+ "aggiornato": "2026-11-29T21:56+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,102 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "1c14e8279aef9161",
+   "strada": "SS115dir Diramazione Sud Occidentale Sicula",
+   "testo": "incidente a Rotatoria Acropoli Di Selinunte in direzione Incrocio Seggio - SS115 Sud Occidentale Sicula",
+   "tipo": "incidente",
+   "quando": "2026-11-29T21:55:00Z"
+  },
+  {
+   "id": "400b8bbdeccaae61",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 22:52 del 29 novembre 2026 tra Svincolo Zona Ospedaliera e Svincolo Camaldoli in direzione Pozzuoli",
+   "tipo": "altro",
+   "quando": "2026-11-29T21:53:00Z",
+   "lat": 40.86186,
+   "lon": 14.23335,
+   "da": "Zona Ospedaliera",
+   "lat2": 40.8562,
+   "lon2": 14.22056,
+   "a": "Camaldoli",
+   "km": 1.5,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "0a169925ef2824a3",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "lavori tra 2,429 km prima di Svincolo Ventimiglia e 4,23 km dopo Svincolo Sanremo Ovest in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-11-29T21:52:00Z",
+   "lat": 43.80098,
+   "lon": 7.59639,
+   "da": "Ventimiglia",
+   "lat2": 43.8170397,
+   "lon2": 7.7750646,
+   "a": "Sanremo Ovest",
+   "indicativo": true,
+   "km": 17.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "41e1e35fd7dcf1bd",
+   "strada": "A7 Milano-Genova",
+   "testo": "uscita chiusa causa lavori dalle 22:50 del 29 alle 06:00 del 30 novembre 2026 a Svincolo Busalla in direzione da Genova",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T21:51:00Z",
+   "lat": 44.5683,
+   "lon": 8.95061,
+   "da": "Busalla",
+   "dirlat": 41.8994358,
+   "dirlon": 12.4918271,
+   "dir": "da Genova"
+  },
+  {
+   "id": "772df9c278a3ee61",
+   "strada": "A1 Milano-Bologna",
+   "testo": "mezzi spargisale in azione dalle 19:38 del 29 novembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
+   "tipo": "altro",
+   "quando": "2026-11-29T21:50:00Z",
+   "lat": 45.33764,
+   "lon": 9.33496,
+   "da": "Milano-Tangenziale Est",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "km": 131.5
+  },
+  {
+   "id": "d2aca167a97c15df",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia a banchi dalle 22:48 del 29 novembre 2026 tra Allacciamento Milano-Tangenziale Est e Allacciamento Piacenza sud",
+   "tipo": "meteo",
+   "quando": "2026-11-29T21:49:00Z",
+   "lat": 45.33764,
+   "lon": 9.33496,
+   "da": "Milano-Tangenziale Est",
+   "lat2": 45.04483,
+   "lon2": 9.7504,
+   "a": "Piacenza sud",
+   "km": 55.3
+  },
+  {
+   "id": "d0184bad238e677b",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo in avaria tra Allacciamento A21 Torino-Piacenza-Brescia e Svincolo Castelnuovo Scrivia in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-11-29T21:48:00Z",
+   "lat2": 44.98078,
+   "lon2": 8.89974,
+   "a": "Castelnuovo Scrivia",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
   {
    "id": "1675cb3d3ad714d0",
    "strada": "A10 Genova-Ventimiglia",
@@ -257,23 +353,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "f6e7a06b3937dbd2",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 21:32 alle 22:17 del 29 novembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Ronco Scrivia in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-11-29T20:50:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.60227,
-   "lon2": 8.95115,
-   "a": "Ronco Scrivia",
-   "km": 18.1,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "ae17d55c66e3c338",
    "strada": "SS344 Di Porto Ceresio",
    "testo": "mezzi spargisale in azione tra Incrocio Induno Olona e Incrocio Porto Ceresio/Confine Con La Svizzera",
@@ -370,23 +449,6 @@
    "a": "Pian Di Vedoia-SS51 Di Alemagna",
    "indicativo": true,
    "km": 24.3
-  },
-  {
-   "id": "40075c8fcc983092",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "traffico rallentato causa veicolo fermo o in avaria dalle 21:35 del 29 novembre 2026 tra Svincolo Vallata e Svincolo Grottaminarda in direzione Napoli",
-   "tipo": "code",
-   "quando": "2026-11-29T20:36:00Z",
-   "lat": 41.06067,
-   "lon": 15.28744,
-   "da": "Vallata",
-   "lat2": 41.06379,
-   "lon2": 15.0608,
-   "a": "Grottaminarda",
-   "km": 22.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "b0658b88ef22f164",
@@ -556,13 +618,6 @@
    "a": "Grottaminarda"
   },
   {
-   "id": "bc96da379f3441c6",
-   "strada": "SS115dir Diramazione Sud Occidentale Sicula",
-   "testo": "traffico rallentato causa incidente a Rotatoria Acropoli Di Selinunte in direzione Incrocio Seggio - SS115 Sud Occidentale Sicula",
-   "tipo": "incidente",
-   "quando": "2026-11-29T20:05:00Z"
-  },
-  {
    "id": "61a984399cfdd1d2",
    "strada": "A24 Roma-Teramo",
    "testo": "incidente dalle 20:11 del 29 novembre 2026 tra Svincolo Assergi e Svincolo Colledara-San Gabriele in direzione Teramo",
@@ -578,20 +633,6 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
-  },
-  {
-   "id": "772df9c278a3ee61",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 19:38 del 29 novembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-11-29T19:37:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 131.5
   },
   {
    "id": "5e09f00071e29c57",
@@ -1129,37 +1170,6 @@
    "testo": "lavori di potatura dalle 00:00 del 1 alle 23:00 del 31 dicembre 2026 a Via delle Fornaci",
    "tipo": "lavori",
    "quando": "2026-11-29T06:52:00Z"
-  },
-  {
-   "id": "767f7ec80d273857",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "vento forte dalle 07:18 del 29 novembre 2026 tra Svincolo Lacedonia e Allacciamento A14 Bologna-Taranto",
-   "tipo": "meteo",
-   "quando": "2026-11-29T06:19:00Z",
-   "lat": 41.08162,
-   "lon": 15.3585,
-   "da": "Lacedonia"
-  },
-  {
-   "id": "bf1bf917e6df7713",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "vento forte dalle 05:57 del 29 novembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo A10 - A06 al Km 44",
-   "tipo": "meteo",
-   "quando": "2026-11-29T04:59:00Z"
-  },
-  {
-   "id": "ef07286bc3cb9830",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "vento forte dalle 22:58 del 28 novembre 2026 tra Svincolo Vittorio Veneto Sud e Barriera Di Belluno",
-   "tipo": "meteo",
-   "quando": "2026-11-29T04:17:00Z",
-   "lat": 45.96263,
-   "lon": 12.28657,
-   "da": "Vittorio Veneto Sud",
-   "lat2": 46.16437,
-   "lon2": 12.31264,
-   "a": "Belluno",
-   "km": 27.0
   },
   {
    "id": "aspi553903",
