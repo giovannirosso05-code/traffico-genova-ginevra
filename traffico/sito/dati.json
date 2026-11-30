@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T04:10+00:00",
+ "aggiornato": "2026-11-30T04:12+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,40 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8417dd979ab37251",
+   "strada": "A55 Tangenziale Sud Di Torino",
+   "testo": "nebbia a banchi tra Svincolo Santena - A21 Torino-Brescia e Svincolo Stupinigi",
+   "tipo": "meteo",
+   "quando": "2026-11-30T04:11:00Z",
+   "lat2": 45.00782,
+   "lon2": 7.61927,
+   "a": "Stupinigi"
+  },
+  {
+   "id": "3ab7e6c2a3d0ea97",
+   "strada": "A5 Raccordo A4",
+   "testo": "lavori tra 8,28 km dopo Svincolo Albiano e 6,245 km prima di Allacciamento A4 Torino-Trieste in direzione Allacciamento A4 Torino-Trieste",
+   "tipo": "lavori",
+   "quando": "2026-11-30T04:11:00Z",
+   "lat": 45.42316,
+   "lon": 7.94813,
+   "da": "Albiano",
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "653258d3d8c1c0da",
+   "strada": "SS107 Silana Crotonese",
+   "testo": "mezzi spargisale in azione tra 4,388 km dopo Incrocio Spezzano Della Sila - SS648 e 3,454 km prima di Incrocio Cerenzia",
+   "tipo": "altro",
+   "quando": "2026-11-30T04:11:00Z",
+   "lat2": 39.2440865,
+   "lon2": 16.7883328,
+   "a": "Cerenzia",
+   "indicativo": true
+  },
   {
    "id": "b9b4cf6ad8e5e938",
    "strada": "A9 Lainate-Chiasso",
@@ -199,17 +233,6 @@
    "km": 14.1
   },
   {
-   "id": "8e016a64ead5d7e9",
-   "strada": "SS107 Silana Crotonese",
-   "testo": "ghiaccio tra 4,388 km dopo Incrocio Spezzano Della Sila - SS648 e 3,454 km prima di Incrocio Cerenzia",
-   "tipo": "altro",
-   "quando": "2026-11-30T03:43:00Z",
-   "lat2": 39.2440865,
-   "lon2": 16.7883328,
-   "a": "Cerenzia",
-   "indicativo": true
-  },
-  {
    "id": "08d54942f7322d90",
    "strada": "SS128 Centrale Sarda",
    "testo": "traffico rallentato causa mezzi spargisale in azione tra 7,534 km dopo Incrocio Isili e 3,564 km prima di Incrocio Tiana",
@@ -259,19 +282,6 @@
    "testo": "incidente a Incrocio SS219 Gubbio E Pian D assino in direzione Incrocio Ponte S. Giovanni - SS3",
    "tipo": "incidente",
    "quando": "2026-11-30T03:37:00Z"
-  },
-  {
-   "id": "a0c7c786daeb6ee7",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria a Svincolo Fornovo in direzione La Spezia",
-   "tipo": "altro",
-   "quando": "2026-11-30T03:37:00Z",
-   "lat": 44.69476,
-   "lon": 10.08696,
-   "da": "Fornovo",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
   },
   {
    "id": "caa0dbd01ad78217",
@@ -1168,20 +1178,6 @@
    "testo": "chiusura notturna, chiusura nodo causa lavori dalle 22:00 del 30 novembre 2026 alle 05:00 del 1 dicembre 2026 a Allacciamento A4 Torino-Trieste in direzione Torino e Monza s. Alessandro provenendo da A51",
    "tipo": "chiusura",
    "quando": "2026-11-29T10:00:00Z"
-  },
-  {
-   "id": "0f894fd8627c9af6",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 30 novembre 2026 alle 05:00 del 1 dicembre 2026 a Svincolo Monza-S.Alessandro in direzione A51(SUD) e Ramo per A4-Torino",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T09:49:00Z",
-   "lat": 45.5895331,
-   "lon": 9.268338,
-   "da": "Monza-S.Alessandro",
-   "indicativo": true,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "aspi553903",
