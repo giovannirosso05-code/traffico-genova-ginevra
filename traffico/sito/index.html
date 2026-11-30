@@ -118,6 +118,7 @@ details[open]{padding-bottom:12px}
   <div class="card" id="res" hidden>
     <div id="status"></div>
     <div class="routes" id="routes"></div>
+    <div id="tmb" hidden style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:8px 10px;border:1px solid var(--line);border-radius:8px;margin-top:6px"></div>
     <div class="muted" id="vxn"></div>
   </div>
 
@@ -226,6 +227,18 @@ const map=L.map('map').setView([45.6,8],6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap'}).addTo(map);
 const lyrRoutes=L.layerGroup().addTo(map),lyrEv=L.layerGroup().addTo(map),lyrPins=L.layerGroup().addTo(map);
 const MK={};
+// Traforo del Monte Bianco: stato del traffico letto dal sito ATMB a ogni aggiornamento
+let TMB=null;const lyrTMB=L.layerGroup().addTo(map),TMBPOS=[45.855,6.91];
+function tmbColore(s){s=(s||'').toLowerCase();return /chius|ferm|bloccat|interrott/.test(s)?'#d61f1f':/rallent|intens|dens|attesa|coda/.test(s)?'#f5b400':/scorrev|fluid/.test(s)?'#15803d':'#5b675f'}
+function mostraTMB(){
+ lyrTMB.clearLayers();const b=$('tmb');
+ if(!TMB){if(b)b.hidden=true;return}
+ const c=tmbColore(TMB.stato),t=new Date(TMB.ora).toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'});
+ L.marker(TMBPOS,{icon:L.divIcon({className:'',html:`<div style="background:${c};color:#fff;font:700 11px/1 Inter,sans-serif;padding:5px 7px;border-radius:6px;border:2px solid #fff;box-shadow:0 1px 4px #0006;white-space:nowrap">⛰ Monte Bianco</div>`,iconSize:[104,24],iconAnchor:[52,12]})})
+  .bindPopup(`<b>Traforo del Monte Bianco</b><br>${esc(TMB.stato)}<br><span class="muted">Letto da ATMB alle ${t}</span><br><a href="https://www.tunnelmb.net/it" target="_blank" rel="noopener">Sito ufficiale del traforo</a>`).addTo(lyrTMB);
+ const R=ROUTES[SEL],sul=R&&distKm(TMBPOS,R.line)<8;
+ if(b){b.hidden=!sul;b.innerHTML=`<span class="dot" style="background:${c};width:12px;height:12px"></span> <b>Traforo del Monte Bianco:</b> <span style="color:${c};font-weight:700">${esc(TMB.stato)}</span> <span class="muted">(alle ${t})</span>`}
+}
 // autovelox fissi (OpenStreetMap): puntini blu piccoli, solo lungo il percorso o quando sei abbastanza vicino
 const lyrVx=L.layerGroup().addTo(map);let VX=[];
 fetch('velox.json?'+Math.floor(Date.now()/864e5)).then(r=>r.json()).then(v=>{VX=v;mostraVelox()}).catch(()=>{});
@@ -356,7 +369,7 @@ function showRoutes(fit){
  ROUTES.forEach((R,i)=>{if(i!==SEL)L.polyline(R.line,{color:'#8a948d',weight:5,opacity:.7}).on('click',()=>{SEL=i;showRoutes()}).addTo(lyrRoutes)});
  const R=ROUTES[SEL];
  L.polyline(R.line,{color:css('--route'),weight:7,opacity:.9}).addTo(lyrRoutes);
- drawEvents(R.ev,R.line);mostraVelox();
+ drawEvents(R.ev,R.line);mostraVelox();mostraTMB();
  if(fit)map.fitBounds(R.line,{padding:[30,30]});
  const now=R.ev.filter(e=>grave(e)&&/^(in corso|attivo)/.test(fase(e))).length,prog=R.ev.filter(e=>grave(e)&&/^(programmato|inizia)/.test(fase(e))).length,alt=R.ev.length-now-prog;
  $('status').innerHTML=(now?`<b class="ko">⛔ ${now} chiusure o incidenti ${PARTENZA?'alla tua partenza':'adesso'}</b>`:prog?`<b class="mid">Aperto, ma ${prog} chiusure ${PARTENZA?'che iniziano durante il viaggio':'programmate'}</b>`:`<b class="ok">Nessuna chiusura</b>`)+' sul percorso scelto'+(alt>0?` · ${alt} tra lavori, code e meteo`:'')+(R.opp?`<div class="muted">Esclusi ${R.opp} avvisi sulla carreggiata opposta.</div>`:'');
@@ -509,6 +522,7 @@ async function carica(){
   $('updbig').innerHTML=`Ultimo aggiornamento: <b>${t.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})}</b> del ${t.toLocaleDateString('it-IT')} <span class="muted">(${min<1?'adesso':min<60?min+' min fa':Math.floor(min/60)+' h fa'})</span><br><span class="muted">Si aggiorna da solo <b style="font-size:inherit">ogni 15 minuti</b> circa (GitHub a volte ritarda). La pagina ricarica i dati da sola.</span>`;
   $('upd').textContent='Dati aggiornati '+t.toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'})+' · aggiornamento ogni 15 minuti circa · Fonti: '+Object.entries(d.fonti||{Italia:'ok'}).map(([k,v])=>k+' '+(String(v).startsWith('ok')?'✓':'✗ ('+v+')')).join(', ')+'.';
   let fr=null;try{fr=await (await fetch('atmb.json?'+Date.now())).json()}catch(e){}
+  TMB=fr&&fr.tunnel?{stato:fr.tunnel,ora:fr.aggiornato}:null;mostraTMB();
   if(fr&&fr.eventi)fr.eventi.forEach((x,i)=>{if(typeof x.lat==='number'&&x.tipo!=='altro')EV.push({id:'fr'+i,strada:(x.titolo.match(/^A\d+\w*/)||[''])[0]+' ('+x.gestore+')',testo:x.titolo,tipo:x.tipo,lat:x.lat,lon:x.lon,lat2:x.lat2,lon2:x.lon2,approx:x.approx,url:x.url,paese:'Francia'})});
   const live2=EV.filter(e=>fase(e)!=='terminato');
   drawEvents(live2);listEvents(live2,PARTENZA?'Problemi previsti alla tua partenza':'Tutti i problemi segnalati');
