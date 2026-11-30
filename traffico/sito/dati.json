@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T01:57+00:00",
+ "aggiornato": "2026-11-30T02:12+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,46 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "7eb47715f0f57f29",
+   "strada": "SS711 NSA277 Tangenziale Ovest di Campobasso",
+   "testo": "mezzi spargisale in azione tra Svincolo San Vito - SS87 e Svincolo Santa Maria de Foras",
+   "tipo": "altro",
+   "quando": "2026-11-30T02:07:00Z",
+   "lat": 39.443245,
+   "lon": 9.540751,
+   "da": "San Vito - SS87",
+   "lat2": 41.5638562,
+   "lon2": 14.6302137,
+   "a": "Santa Maria de Foras",
+   "indicativo": true,
+   "km": 588.7
+  },
+  {
+   "id": "4dd0707b71cc0919",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-11-30T02:03:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
+  {
+   "id": "4e292e7fcafe06db",
+   "strada": "SS4 Via Salaria",
+   "testo": "mezzi spargisale in azione tra 141 m dopo Incrocio Santa Rufina e 2,631 km prima di Incrocio Santa Croce",
+   "tipo": "altro",
+   "quando": "2026-11-30T01:59:00Z",
+   "lat": 42.39363,
+   "lon": 12.92305,
+   "da": "Santa Rufina",
+   "lat2": 41.38907,
+   "lon2": 14.72773,
+   "a": "Santa Croce",
+   "km": 223.8
+  },
   {
    "id": "86642ab0116aa433",
    "strada": "A1 Roma-Napoli",
@@ -50,40 +90,6 @@
    "a": "Maccarese-Fregene"
   },
   {
-   "id": "2acd183ee94fa0d4",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "personale su strada causa lavori dalle 02:43 alle 03:28 del 30 novembre 2026 tra Svincolo Carnia e Svincolo Gemona-Osoppo in direzione autostrada Torino-Trieste",
-   "tipo": "lavori",
-   "quando": "2026-11-30T01:44:00Z",
-   "lat": 46.36698,
-   "lon": 13.08116,
-   "da": "Carnia",
-   "lat2": 46.25239,
-   "lon2": 13.10112,
-   "a": "Gemona-Osoppo",
-   "km": 15.4,
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
-   "id": "04391ea8b399f5ce",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "personale su strada causa lavori dalle 02:36 alle 03:21 del 30 novembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Udine Nord in direzione autostrada Torino-Trieste",
-   "tipo": "lavori",
-   "quando": "2026-11-30T01:37:00Z",
-   "lat": 46.25239,
-   "lon": 13.10112,
-   "da": "Gemona-Osoppo",
-   "lat2": 46.11451,
-   "lon2": 13.20508,
-   "a": "Udine Nord",
-   "km": 20.8,
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
    "id": "af5892971aa5c00b",
    "strada": "A12 Roma-Civitavecchia",
    "testo": "personale su strada dalle 02:30 del 30 novembre 2026 tra Svincolo S.Severa-S.Marinella e Svincolo Civitavecchia Sud",
@@ -113,36 +119,6 @@
    "dirlat": 45.4371908,
    "dirlon": 12.3345898,
    "dir": "Venezia"
-  },
-  {
-   "id": "2fa4f8f1a09946ab",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "personale su strada causa lavori dalle 02:13 alle 02:58 del 30 novembre 2026 tra Barriera Di Gallarate Ovest e Allacciamento A8 Milano-Varese in direzione autostrada Milano-Varese",
-   "tipo": "lavori",
-   "quando": "2026-11-30T01:14:00Z",
-   "lat": 45.68846,
-   "lon": 8.77645,
-   "da": "Gallarate Ovest",
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
-  },
-  {
-   "id": "459cf4fb840eeac0",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 02:11 alle 02:56 del 30 novembre 2026 tra Svincolo Pescara Ovest-Chieti e Svincolo Pescara Sud-Francavilla in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-11-30T01:12:00Z",
-   "lat": 42.39754,
-   "lon": 14.16859,
-   "da": "Pescara Ovest-Chieti",
-   "lat2": 42.39452,
-   "lon2": 14.28882,
-   "a": "Pescara Sud-Francavilla",
-   "km": 11.9,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "1d36b312438aeb79",
@@ -389,13 +365,6 @@
    "lon2": 11.1753,
    "a": "Calenzano-Sesto Fiorentino",
    "km": 67.7
-  },
-  {
-   "id": "bad57d55c0e54b18",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 23:47 del 29 novembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-11-29T22:49:00Z"
   },
   {
    "id": "9c666cc3dca7e607",
@@ -1128,6 +1097,26 @@
    "testo": "chiusura notturna, entrata chiusa dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Carnate",
    "tipo": "chiusura",
    "quando": "2026-11-29T08:11:00Z"
+  },
+  {
+   "id": "48588985308c2309",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo per Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T08:08:00Z"
+  },
+  {
+   "id": "c318b153be0e2533",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 2 settembre 2026 alle 18:00 del 31 dicembre 2026 tra Svincolo Susa Ovest-Venaus e Barriera Di Salbertrand in direzione Bardonecchia",
+   "tipo": "lavori",
+   "quando": "2026-11-29T07:41:00Z",
+   "lat2": 45.05814,
+   "lon2": 6.86636,
+   "a": "Salbertrand",
+   "dirlat": 45.078339,
+   "dirlon": 6.703205,
+   "dir": "Bardonecchia"
   },
   {
    "id": "aspi553903",
