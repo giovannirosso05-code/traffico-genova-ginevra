@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T01:42+00:00",
+ "aggiornato": "2026-11-30T01:57+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,64 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "86642ab0116aa433",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 02:51 del 30 novembre 2026 tra Svincolo Cassino e Svincolo Pontecorvo in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-11-30T01:52:00Z",
+   "lat": 41.45947,
+   "lon": 13.79302,
+   "da": "Cassino",
+   "lat2": 41.5008,
+   "lon2": 13.67471,
+   "a": "Pontecorvo",
+   "km": 13.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "83fcb00457b01dd7",
+   "strada": "A1 Firenze-Roma",
+   "testo": "mezzi spargisale in azione dalle 23:35 del 29 novembre 2026 tra Svincolo Valdarno e Svincolo Fabro",
+   "tipo": "altro",
+   "quando": "2026-11-30T01:51:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 99.5
+  },
+  {
+   "id": "6661e564a611db7e",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "vento forte dalle 02:48 del 30 novembre 2026 tra Allacciamento A91 Roma-Fiumicino e Svincolo Maccarese-Fregene",
+   "tipo": "meteo",
+   "quando": "2026-11-30T01:49:00Z",
+   "lat2": 41.89515,
+   "lon2": 12.22258,
+   "a": "Maccarese-Fregene"
+  },
+  {
+   "id": "2acd183ee94fa0d4",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "personale su strada causa lavori dalle 02:43 alle 03:28 del 30 novembre 2026 tra Svincolo Carnia e Svincolo Gemona-Osoppo in direzione autostrada Torino-Trieste",
+   "tipo": "lavori",
+   "quando": "2026-11-30T01:44:00Z",
+   "lat": 46.36698,
+   "lon": 13.08116,
+   "da": "Carnia",
+   "lat2": 46.25239,
+   "lon2": 13.10112,
+   "a": "Gemona-Osoppo",
+   "km": 15.4,
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
   {
    "id": "04391ea8b399f5ce",
    "strada": "A23 Palmanova-Tarvisio",
@@ -168,23 +226,6 @@
    "indicativo": true
   },
   {
-   "id": "933cada05195b465",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "lavori tra 2,19 km prima di Svincolo Volvera e 1,99 km dopo Svincolo Orbassano in direzione Svincolo Torino - Corso Orbassano",
-   "tipo": "lavori",
-   "quando": "2026-11-30T00:16:00Z",
-   "lat": 44.95399,
-   "lon": 7.50004,
-   "da": "Volvera",
-   "lat2": 45.00531,
-   "lon2": 7.56608,
-   "a": "Orbassano",
-   "km": 9.3,
-   "dirlat": 45.037596,
-   "dirlon": 7.6290789,
-   "dir": "Corso Orbassano"
-  },
-  {
    "id": "bc9ba7521aa27df1",
    "strada": "A12 Genova-Rosignano",
    "testo": "tratto chiuso causa trasporto eccezionale dalle 01:01 alle 04:00 del 30 novembre 2026 tra Svincolo Chiavari e Svincolo Sestri Levante in direzione Livorno",
@@ -336,20 +377,6 @@
    "da": "Maratea"
   },
   {
-   "id": "8a8699533eb2f3dd",
-   "strada": "A1 Firenze-Roma",
-   "testo": "mezzi spargisale in azione dalle 23:35 del 29 novembre 2026 tra Svincolo Firenze Sud e Svincolo Fabro",
-   "tipo": "altro",
-   "quando": "2026-11-29T22:55:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 135.1
-  },
-  {
    "id": "70cb202d731bc9ad",
    "strada": "A1 Bologna-Firenze",
    "testo": "mezzi spargisale in azione dalle 23:49 del 29 novembre 2026 tra Svincolo Sasso Marconi e Svincolo Calenzano-Sesto Fiorentino",
@@ -369,21 +396,6 @@
    "testo": "mezzi spargisale in azione dalle 23:47 del 29 novembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
    "tipo": "altro",
    "quando": "2026-11-29T22:49:00Z"
-  },
-  {
-   "id": "532cf8108763c39b",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "mezzi spargisale in azione dalle 23:48 del 29 novembre 2026 tra Svincolo Firenze-Peretola e Svincolo Pisa",
-   "tipo": "altro",
-   "quando": "2026-11-29T22:49:00Z",
-   "lat": 43.7973619,
-   "lon": 11.1966117,
-   "da": "Firenze-Peretola",
-   "lat2": 43.6343,
-   "lon2": 10.57658,
-   "a": "Pisa",
-   "indicativo": true,
-   "km": 63.6
   },
   {
    "id": "9c666cc3dca7e607",
@@ -696,23 +708,6 @@
    "km": 233.0
   },
   {
-   "id": "e5a2c0642194a8cb",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "tratto chiuso causa lavori dalle 21:14 del 29 alle 05:00 del 30 novembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Udine Nord in direzione autostrada Torino-Trieste",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T20:21:00Z",
-   "lat": 46.25239,
-   "lon": 13.10112,
-   "da": "Gemona-Osoppo",
-   "lat2": 46.11451,
-   "lon2": 13.20508,
-   "a": "Udine Nord",
-   "km": 20.8,
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
    "id": "91396740ec6ae7db",
    "strada": "R06 Raccordo Bettolle-Perugia",
    "testo": "carreggiata chiusa causa lavori tra 1,104 km dopo Svincolo Perugia Ovest-Ferro Di Cavallo e 1,673 km prima di Svincolo Perugia Est-Piscille in direzione Perugia",
@@ -725,19 +720,6 @@
    "testo": "carreggiata chiusa causa lavori tra 2,07 km prima di Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra e 1,533 km dopo Svincolo Perugia Staz.-San Faustino in direzione Raccordo Bettolle",
    "tipo": "chiusura",
    "quando": "2026-11-29T20:19:00Z"
-  },
-  {
-   "id": "e835ec21fff53163",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "area di servizio chiusa causa lavori dalle 21:15 del 29 alle 05:00 del 30 novembre 2026 a Area di servizio Ledra in direzione autostrada Torino-Trieste",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T20:17:00Z",
-   "lat": 46.18797,
-   "lon": 13.11651,
-   "da": "Ledra",
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
   },
   {
    "id": "5e09f00071e29c57",
@@ -1139,6 +1121,13 @@
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Usmate",
    "tipo": "chiusura",
    "quando": "2026-11-29T08:14:00Z"
+  },
+  {
+   "id": "939dc9ff4911fc74",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-11-29T08:11:00Z"
   },
   {
    "id": "aspi553903",
