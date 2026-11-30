@@ -39,6 +39,7 @@ button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{o
 .itb{background:linear-gradient(90deg,#009246 0 33%,#fff 33% 66%,#ce2b37 66%)!important}.chb{background:#d52b1e!important;color:#fff!important;text-shadow:none!important}
 #evfiltro button.on{outline:2px solid var(--sign);font-weight:700}
 .frb{display:inline-block;font-size:.7rem;font-weight:700;padding:1px 6px;border-radius:4px;color:#17201b;background:linear-gradient(90deg,#0055a4 0 33%,#fff 33% 66%,#ef4135 66%);text-shadow:0 0 2px #fff,0 0 2px #fff;border:1px solid #c9cfd6;vertical-align:1px}
+.lg{cursor:pointer;display:flex;align-items:center;gap:4px;padding:1px 3px;border-radius:5px}.lg.off{opacity:.3}.lg.on{background:var(--bg);font-weight:700}
 .legend{position:absolute;top:10px;right:10px;z-index:500;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:.75rem;display:grid;gap:3px;box-shadow:0 2px 8px rgb(0 0 0/.15)}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:2px solid #fff;box-shadow:0 0 0 1px rgb(0 0 0/.2)}
 .locbtn{position:absolute;left:10px;bottom:22px;z-index:500;box-shadow:0 2px 8px rgb(0 0 0/.25)}
@@ -105,12 +106,13 @@ details[open]{padding-bottom:12px}
   <div class="mapwrap">
     <div id="map"></div>
     <div class="legend">
-      <div><span class="dot" style="background:#d61f1f"></span>Chiusura</div>
-      <div><span class="dot" style="background:#111111"></span>Incidente</div>
-      <div><span class="dot" style="background:#f5b400"></span>Lavori</div>
-      <div><span class="dot" style="background:#8b3fd1"></span>Code</div>
-      <div><span class="dot" style="background:#0f9d8a"></span>Neve, ghiaccio, nebbia</div>
-      <label style="display:flex;gap:4px;align-items:center;cursor:pointer"><input type="checkbox" id="vxon" checked style="width:auto;margin:0"><span class="dot" style="background:#1e40af;width:8px;height:8px"></span>Autovelox fissi</label>
+      <div class="lg" data-t="chiusura" role="button" tabindex="0"><span class="dot" style="background:#d61f1f"></span>Chiusura</div>
+      <div class="lg" data-t="incidente" role="button" tabindex="0"><span class="dot" style="background:#111111"></span>Incidente</div>
+      <div class="lg" data-t="lavori" role="button" tabindex="0"><span class="dot" style="background:#f5b400"></span>Lavori</div>
+      <div class="lg" data-t="code" role="button" tabindex="0"><span class="dot" style="background:#8b3fd1"></span>Code</div>
+      <div class="lg" data-t="meteo" role="button" tabindex="0"><span class="dot" style="background:#0f9d8a"></span>Neve, ghiaccio, nebbia</div>
+      <div class="lg" data-t="velox" role="button" tabindex="0"><span class="dot" style="background:#1e40af;width:8px;height:8px"></span>Autovelox fissi</div>
+      <div class="muted" id="lgtip" style="font-size:.68rem">Tocca una voce per vedere solo quella</div>
     </div>
     <button class="locbtn" type="button" id="loc">📍 Dove sono</button>
   </div>
@@ -244,7 +246,7 @@ const lyrVx=L.layerGroup().addTo(map);let VX=[];
 fetch('velox.json?'+Math.floor(Date.now()/864e5)).then(r=>r.json()).then(v=>{VX=v;mostraVelox()}).catch(()=>{});
 function vxMarker(v){return L.circleMarker([v[0],v[1]],{radius:4,color:'#fff',weight:1.5,fillColor:'#1e40af',fillOpacity:1}).bindTooltip('Autovelox fisso'+(v[2]?' · limite '+v[2]+' km/h':''))}
 function mostraVelox(){
- lyrVx.clearLayers();if(!VX.length||!$('vxon').checked)return;
+ lyrVx.clearLayers();if(!VX.length||(FILTRO&&FILTRO!=='velox'))return;
  const R=ROUTES[SEL];
  if(R){
   let a=90,b=-90,c=180,d=-180;R.line.forEach(([la,lo])=>{a=Math.min(a,la);b=Math.max(b,la);c=Math.min(c,lo);d=Math.max(d,lo)});
@@ -256,7 +258,10 @@ function mostraVelox(){
  }
 }
 map.on('moveend',()=>{if(!ROUTES.length)mostraVelox()});
+let FILTRO=null,ULTDRAW=[[],null];
+const passaFiltro=e=>!FILTRO||(FILTRO!=='velox'&&e.tipo===FILTRO);
 function drawEvents(list,line){
+ ULTDRAW=[list,line];list=list.filter(passaFiltro);
  lyrEv.clearLayers();for(const k in MK)delete MK[k];
  list.filter(e=>typeof e.lat==='number').forEach(e=>{
   // tratto interessato: lo coloro SOPRA il percorso, seguendo la strada (niente più linee dritte tra due svincoli)
@@ -271,7 +276,7 @@ function drawEvents(list,line){
 let PAESE='tutti',ULTIMA=null,TUTTI=false;
 const paeseDi=e=>fr(e)?'FR':ch(e)?'CH':'IT';
 function listEvents(list,title){
- ULTIMA=[list,title];
+ ULTIMA=[list,title];list=list.filter(passaFiltro);
  const n={IT:0,FR:0,CH:0};list.forEach(e=>n[paeseDi(e)]++);
  if(PAESE!=='tutti'&&!n[PAESE])PAESE='tutti';
  const L2=[...list].filter(e=>PAESE==='tutti'||paeseDi(e)===PAESE).sort((a,b)=>grave(b)-grave(a));
@@ -491,7 +496,10 @@ function leggiQuando(){
  else{drawEvents(live);listEvents(live,PARTENZA?'Problemi previsti alla tua partenza':'Tutti i problemi segnalati')}
 }
 $('quando').onchange=leggiQuando;
-$('vxon').onchange=mostraVelox;
+document.querySelectorAll('.lg').forEach(d=>{const f=()=>{FILTRO=FILTRO===d.dataset.t?null:d.dataset.t;
+ document.querySelectorAll('.lg').forEach(x=>{x.classList.toggle('on',FILTRO===x.dataset.t);x.classList.toggle('off',!!FILTRO&&FILTRO!==x.dataset.t)});
+ $('lgtip').textContent=FILTRO?'Tocca di nuovo per vedere tutto':'Tocca una voce per vedere solo quella';
+ drawEvents(...ULTDRAW);mostraVelox();if(ULTIMA)listEvents(...ULTIMA)};d.onclick=f;d.onkeydown=k=>{if(k.key==='Enter')f()}});
 $('adesso').onclick=()=>{$('quando').value='';leggiQuando()};
 {const d=new Date();$('day').value=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}$('day').onchange=when;when();
 
