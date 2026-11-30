@@ -1,13 +1,314 @@
 {
- "aggiornato": "2026-11-30T04:57+00:00",
+ "aggiornato": "2026-11-30T05:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (396 cantieri)",
+  "Autostrade (cantieri)": "ok (391 cantieri)",
   "Francia": "ok (270 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8985a60d80aa1441",
+   "strada": "SS128 Centrale Sarda",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 10,927 km dopo Incrocio Sorgono e 494 m prima di Incrocio Casa Cantoniera Di Oniferi - SS129 TraSvincolo Le Sarda",
+   "tipo": "code",
+   "quando": "2026-11-30T05:11:00Z"
+  },
+  {
+   "id": "e742d1b0a4de4cef",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa lavori dalle 06:10 alle 06:54 del 30 novembre 2026 tra Allacciamento A4 Torino-Trieste e Allacciamento Diramazione Stroppiana-Santhia in direzione Genova Voltri",
+   "tipo": "lavori",
+   "quando": "2026-11-30T05:11:00Z",
+   "lat2": 45.2544918,
+   "lon2": 8.443617,
+   "a": "Stroppiana-Santhia",
+   "indicativo": true,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "e03592a2873ca083",
+   "strada": "A24 Roma-Teramo",
+   "testo": "personale su strada dalle 06:08 del 30 novembre 2026 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela",
+   "tipo": "altro",
+   "quando": "2026-11-30T05:09:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 42.01929,
+   "lon2": 12.9174,
+   "a": "Vicovaro-Mandela",
+   "km": 9.8
+  },
+  {
+   "id": "fa2982dd3e50d03f",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "mezzi spargisale in azione dalle 06:07 del 30 novembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2026-11-30T05:08:00Z"
+  },
+  {
+   "id": "c87dbb8a6f73e401",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 92 m dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 1,914 km prima di Incrocio Peaio",
+   "tipo": "altro",
+   "quando": "2026-11-30T05:07:00Z"
+  },
+  {
+   "id": "37e48394e252be63",
+   "strada": "SS125 Orientale Sarda",
+   "testo": "corsia chiusa causa lavori di manutenzione tra 4,553 km dopo Incrocio Urzulei e 7,504 km prima di Incrocio Orosei - SS129 Trasversale Sarda in direzione Incrocio Palau - SS133 Di Palau",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T05:07:00Z",
+   "lat": 40.0933379,
+   "lon": 9.5080494,
+   "da": "Urzulei",
+   "indicativo": true,
+   "dirlat": 41.1711898,
+   "dirlon": 9.3422843,
+   "dir": "SS133 Di Palau"
+  },
+  {
+   "id": "ebb6b2e59515314c",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 06:06 del 30 novembre 2026 tra Svincolo Firenze Impruneta e Svincolo Firenze Scandicci in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-11-30T05:07:00Z",
+   "lat": 43.72306,
+   "lon": 11.22488,
+   "da": "Firenze Impruneta",
+   "lat2": 43.77666,
+   "lon2": 11.1617,
+   "a": "Firenze Scandicci",
+   "km": 9.4,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "e3134c202c42ce43",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 06:06 del 30 novembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-11-30T05:07:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 16.0,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "49913cd073d60cee",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 06:03 alle 06:48 del 30 novembre 2026 tra Svincolo San Benedetto Del Tronto e Svincolo Val Vibrata in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-11-30T05:04:00Z",
+   "lat": 42.89536,
+   "lon": 13.89621,
+   "da": "San Benedetto Del Tronto",
+   "lat2": 42.84195,
+   "lon2": 13.90283,
+   "a": "Val Vibrata",
+   "km": 7.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "67ecfc18bb918357",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "code causa viabilità esterna non riceve dalle 06:03 del 30 novembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
+   "tipo": "code",
+   "quando": "2026-11-30T05:04:00Z",
+   "lat": 41.83646,
+   "lon": 12.64376,
+   "da": "Torrenova",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "56caffdb84bde6fe",
+   "strada": "A4 Torino-Milano",
+   "testo": "lavori tra 1,011 km prima di Svincolo Santhia e 5,81 km dopo Svincolo Borgo D ale in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-11-30T05:03:00Z",
+   "lat": 45.38551,
+   "lon": 8.14222,
+   "da": "Santhia",
+   "lat2": 45.32866,
+   "lon2": 8.08051,
+   "a": "Borgo D ale",
+   "km": 9.5,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "cbdd15d00783b758",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Nibionno - SS342 Briantea in direzione Incrocio Monza - SS527 Bustese",
+   "tipo": "code",
+   "quando": "2026-11-30T05:03:00Z",
+   "lat": 45.7485492,
+   "lon": 9.2622934,
+   "da": "Nibionno - SS342 Briantea",
+   "indicativo": true,
+   "dirlat": 45.602631,
+   "dirlon": 8.8117939,
+   "dir": "SS527 Bustese"
+  },
+  {
+   "id": "2c61b1c12c337c24",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 8,112 km dopo Incrocio S.Vito Di Cadore e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
+   "tipo": "altro",
+   "quando": "2026-11-30T05:03:00Z"
+  },
+  {
+   "id": "fa0190b7d4e479e4",
+   "strada": "SS13 Pontebbana",
+   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e 811 m prima di Incrocio Thorl/Confine Con L austria",
+   "tipo": "altro",
+   "quando": "2026-11-30T05:03:00Z"
+  },
+  {
+   "id": "dde7d880cd594118",
+   "strada": "SS52 Carnica",
+   "testo": "mezzi spargisale in azione tra Incrocio Passo Mauria e 250 m prima di Incrocio Lozzo Di Cadore - SS51 Bis Di Alemagna",
+   "tipo": "altro",
+   "quando": "2026-11-30T05:03:00Z"
+  },
+  {
+   "id": "5487fcdbf5ebd9b9",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 06:02 alle 06:47 del 30 novembre 2026 tra Svincolo San Severo e Svincolo Poggio Imperiale in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-11-30T05:03:00Z",
+   "lat": 41.69199,
+   "lon": 15.40778,
+   "da": "San Severo",
+   "lat2": 41.85226,
+   "lon2": 15.3598,
+   "a": "Poggio Imperiale",
+   "km": 21.9,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "6f7127b6fbe6b7ca",
+   "strada": "SS231 Di S.Vittoria",
+   "testo": "scambio di carreggiata, entrata chiusa causa lavori di manutenzione dalle 14:00 del 31 luglio 2026 alle 23:59 del 16 dicembre 2026 tra Incrocio Cervere e Incrocio S.Sebastiano",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T05:02:00Z",
+   "lat2": 40.4320091,
+   "lon2": 8.7165531,
+   "a": "S.Sebastiano",
+   "indicativo": true
+  },
+  {
+   "id": "12d69a4aea344525",
+   "strada": "SS7 Via Appia",
+   "testo": "tratto chiuso causa lavori tra 7,108 km dopo Incrocio Francavilla Fontana - SS603 S.Giorgio Jonico e 5,155 km prima di Incrocio Mesagne",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T05:01:00Z",
+   "lat2": 40.56704,
+   "lon2": 17.78302,
+   "a": "Mesagne"
+  },
+  {
+   "id": "802cd929cee75bae",
+   "strada": "SS16 Adriatica",
+   "testo": "divieto di circolazione dei mezzi pesanti causa lavori dalle 10:00 del 9 settembre 2026 alle 10:00 del 30 novembre 2026 tra Incrocio Fasano e Incrocio Fasano - SS172 Diramazione Dei Trulli",
+   "tipo": "lavori",
+   "quando": "2026-11-30T05:00:00Z",
+   "lat": 40.83379,
+   "lon": 17.40555,
+   "da": "Fasano"
+  },
+  {
+   "id": "0584676f1d04591b",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "carreggiata chiusa causa lavori di manutenzione tra 1,291 km prima di Svincolo Calcinelli Di Saltara e 1,536 km dopo Svincolo S.Ippolito in direzione Incrocio S.Giustino Umbro - SS3 Bis Tiberina",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T04:59:00Z",
+   "lat": 43.7515517,
+   "lon": 12.9196163,
+   "da": "Calcinelli Di Saltara",
+   "lat2": 43.6218595,
+   "lon2": 13.1558983,
+   "a": "S.Ippolito",
+   "indicativo": true,
+   "km": 28.6,
+   "dirlat": 43.4655849,
+   "dirlon": 12.227559,
+   "dir": "SS3 Bis Tiberina"
+  },
+  {
+   "id": "43b677248c5cc8c1",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa lavori dalle 03:31 alle 07:16 del 30 novembre 2026 tra Svincolo Meina e Svincolo Baveno",
+   "tipo": "lavori",
+   "quando": "2026-11-30T04:59:00Z",
+   "lat": 45.77517,
+   "lon": 8.49979,
+   "da": "Meina",
+   "lat2": 45.91456,
+   "lon2": 8.48516,
+   "a": "Baveno",
+   "km": 18.6
+  },
+  {
+   "id": "ec49660f534cd670",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Santena - Tangenziale Sud Torino e Svincolo Asti Ovest",
+   "tipo": "meteo",
+   "quando": "2026-11-30T04:59:00Z",
+   "lat": 44.9594996,
+   "lon": 7.7772308,
+   "da": "Santena - Tangenziale Sud Torino",
+   "lat2": 44.90985,
+   "lon2": 8.17856,
+   "a": "Asti Ovest",
+   "km": 38.5
+  },
+  {
+   "id": "978fda96d8ce484e",
+   "strada": "TG-PV Tangenziale Di Pavia",
+   "testo": "visibilita ridotta causa foschia tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
+   "tipo": "altro",
+   "quando": "2026-11-30T04:59:00Z"
+  },
+  {
+   "id": "569d55fdfd34a9d5",
+   "strada": "A7 Raccordo Bereguardo-Pavia",
+   "testo": "visibilita ridotta causa foschia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
+   "tipo": "altro",
+   "quando": "2026-11-30T04:58:00Z",
+   "lat2": 45.1862964,
+   "lon2": 9.2083602,
+   "a": "Tangenziale Di Pavia",
+   "indicativo": true
+  },
+  {
+   "id": "1389635b62d46493",
+   "strada": "SS71 Umbro Casentinese Romagnola",
+   "testo": "senso unico alternato causa lavori dalle 09:00 del 7 aprile 2026 alle 12:00 del 30 novembre 2026 tra Incrocio Saiaccio e Incrocio Sarsina",
+   "tipo": "lavori",
+   "quando": "2026-11-30T04:58:00Z",
+   "lat2": 43.90846,
+   "lon2": 12.11855,
+   "a": "Sarsina"
+  },
   {
    "id": "deef0fd5dafc1873",
    "strada": "A26 Diramazione Predosa-Bettole",
@@ -20,24 +321,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "8b562578d6877612",
-   "strada": "TG-PV Tangenziale Di Pavia",
-   "testo": "nebbia, visibilita ridotta tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
-   "tipo": "meteo",
-   "quando": "2026-11-30T04:54:00Z"
-  },
-  {
-   "id": "2aa83523b7091d47",
-   "strada": "A7 Raccordo Bereguardo-Pavia",
-   "testo": "nebbia, visibilita ridotta tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
-   "tipo": "meteo",
-   "quando": "2026-11-30T04:54:00Z",
-   "lat2": 45.1862964,
-   "lon2": 9.2083602,
-   "a": "Tangenziale Di Pavia",
-   "indicativo": true
   },
   {
    "id": "e9aaa6adf7edd45a",
@@ -118,16 +401,6 @@
    "dir": "Roma"
   },
   {
-   "id": "4d5d1b79a49f1a4c",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 05:45 alle 06:30 del 30 novembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Grottaminarda",
-   "tipo": "lavori",
-   "quando": "2026-11-30T04:46:00Z",
-   "lat2": 41.06379,
-   "lon2": 15.0608,
-   "a": "Grottaminarda"
-  },
-  {
    "id": "45f861bf2f1876d7",
    "strada": "A24 Roma-Teramo",
    "testo": "personale su strada dalle 05:44 del 30 novembre 2026 tra Svincolo Valle Del Salto e Svincolo Vicovaro-Mandela in direzione Roma",
@@ -201,23 +474,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "c216718bbbd88966",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 05:30 alle 06:15 del 30 novembre 2026 tra Svincolo Isola Del Cantone e Svincolo Ronco Scrivia in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-11-30T04:32:00Z",
-   "lat": 44.64092,
-   "lon": 8.95535,
-   "da": "Isola Del Cantone",
-   "lat2": 44.60227,
-   "lon2": 8.95115,
-   "a": "Ronco Scrivia",
-   "km": 5.2,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "90941f8b96bb407d",
@@ -369,23 +625,6 @@
    "dir": "Ventimiglia"
   },
   {
-   "id": "409959abc7588803",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "personale su strada causa lavori dalle 04:59 alle 05:46 del 30 novembre 2026 tra Svincolo Cerveteri-Ladispoli e Svincolo S.Severa-S.Marinella in direzione S.s. 1 Aurelia",
-   "tipo": "lavori",
-   "quando": "2026-11-30T04:05:00Z",
-   "lat": 41.98084,
-   "lon": 12.08261,
-   "da": "Cerveteri-Ladispoli",
-   "lat2": 42.03539,
-   "lon2": 11.94533,
-   "a": "S.Severa-S.Marinella",
-   "km": 15.4,
-   "dirlat": 44.1125891,
-   "dirlon": 8.244297,
-   "dir": "S.s. 1 Aurelia"
-  },
-  {
    "id": "e836a7a2d1a47d54",
    "strada": "SS487 Di Caramanico Terme",
    "testo": "mezzi spargisale in azione tra 239 m dopo Incrocio Caramanico Terme e 553 m prima di Incrocio Passo S.Leonardo",
@@ -417,13 +656,6 @@
    "dirlat": 44.7480847,
    "dirlon": 11.9162379,
    "dir": "Incrocio Ferrara"
-  },
-  {
-   "id": "24e24ebd1dbc715c",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "lavori tra 1,104 km dopo Svincolo Perugia Ovest-Ferro Di Cavallo e 1,673 km prima di Svincolo Perugia Est-Piscille in direzione Perugia",
-   "tipo": "lavori",
-   "quando": "2026-11-30T03:51:00Z"
   },
   {
    "id": "caa0dbd01ad78217",
@@ -493,37 +725,6 @@
    "km": 26.5
   },
   {
-   "id": "4be5f3de745ac8b7",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa lavori dalle 03:31 alle 04:16 del 30 novembre 2026 tra Svincolo Meina e Svincolo Baveno",
-   "tipo": "lavori",
-   "quando": "2026-11-30T02:33:00Z",
-   "lat": 45.77517,
-   "lon": 8.49979,
-   "da": "Meina",
-   "lat2": 45.91456,
-   "lon2": 8.48516,
-   "a": "Baveno",
-   "km": 18.6
-  },
-  {
-   "id": "a2e81afeb9d8912b",
-   "strada": "A24 Tratto Urbano",
-   "testo": "perdita di carico dalle 03:19 del 30 novembre 2026 tra Svincolo Via Togliatti e Svincolo Via Fiorentini in direzione tangenziale Est",
-   "tipo": "altro",
-   "quando": "2026-11-30T02:21:00Z",
-   "lat": 41.91043,
-   "lon": 12.58158,
-   "da": "Via Togliatti",
-   "lat2": 41.90389,
-   "lon2": 12.56183,
-   "a": "Via Fiorentini",
-   "km": 2.1,
-   "dirlat": 45.5801845,
-   "dirlon": 11.5096396,
-   "dir": "tangenziale"
-  },
-  {
    "id": "fc8a0c04910f5a6f",
    "strada": "A52 Tangenziale Nord Di Milano",
    "testo": "lavori a Svincolo Monza-S.Alessandro in direzione A8 Laghi ramo per Monza Sant Alessandro",
@@ -533,20 +734,6 @@
    "lon": 9.268338,
    "da": "Monza-S.Alessandro",
    "indicativo": true
-  },
-  {
-   "id": "ae524776fbf7a6fe",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 01:52 alle 02:37 del 30 novembre 2026 tra Svincolo Candela e Svincolo Cerignola",
-   "tipo": "lavori",
-   "quando": "2026-11-30T00:54:00Z",
-   "lat": 41.15044,
-   "lon": 15.52224,
-   "da": "Candela",
-   "lat2": 41.27554,
-   "lon2": 15.86966,
-   "a": "Cerignola",
-   "km": 38.7
   },
   {
    "id": "18b01bda1ff1fe00",
@@ -736,21 +923,6 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
-  },
-  {
-   "id": "43de15f994fd2faa",
-   "strada": "Roma Via dei Grottoni",
-   "testo": "chiusura notturna, strada chiusa causa lavori dalle 18:00 del 29 alle 06:00 del 30 novembre 2026 tra Via Alberto Mancini e Via Augusto Armellini",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T18:51:00Z",
-   "lat": 41.8558752,
-   "lon": 12.4553204,
-   "da": "Via Alberto Mancini",
-   "lat2": 41.8532446,
-   "lon2": 12.4563748,
-   "a": "Via Augusto Armellini",
-   "indicativo": true,
-   "km": 0.4
   },
   {
    "id": "a9ee87ab37f36be2",
@@ -1038,139 +1210,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "4efe61d618f5369f",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 6 alle 06:00 del 7 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Lecco Ramo per S.P.13 Monza",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T09:37:00Z"
-  },
-  {
-   "id": "1bab97008e4875a5",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 6 alle 06:00 del 7 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione A1 Ramo da S.P.13 Agrate Brianza",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T09:33:00Z"
-  },
-  {
-   "id": "c392150e43dea432",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 6 alle 06:00 del 7 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione A1-Ramo per S.P.13 Monza",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T09:29:00Z"
-  },
-  {
-   "id": "9d059c5125670a84",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 5 alle 06:00 del 6 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Lecco Ramo da S.P.13 Agrate Brianza",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T09:22:00Z"
-  },
-  {
-   "id": "bee4e48300c7e73f",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 5 alle 06:00 del 6 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Lecco Ramo per S.P.13 Monza",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T09:18:00Z"
-  },
-  {
-   "id": "1e51a270d55ac086",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 23:00 del 4 alle 05:00 del 5 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione A1-Ramo per S.P.13 Agrate Brianza",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T09:06:00Z"
-  },
-  {
-   "id": "399a028e1429a1bf",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 23:00 del 4 alle 05:00 del 5 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Svincolo Lecco",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T08:48:00Z"
-  },
-  {
-   "id": "1c1c2c82ad3d29bd",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 4 alle 06:00 del 5 dicembre 2026 a Svincolo V. Rubattino: Segrate-Citta Studi in direzione Lecco Ramo da Mi-Rubattino",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T08:24:00Z",
-   "lat": 45.4805211,
-   "lon": 9.264691,
-   "da": "V. Rubattino: Segrate-Citta Studi",
-   "indicativo": true,
-   "dirlat": 45.4773704,
-   "dirlon": 9.246706,
-   "dir": "Rubattino"
-  },
-  {
-   "id": "cbec840ee7ccb4b1",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 4 alle 06:00 del 5 dicembre 2026 a Svincolo V. Rubattino: Segrate-Citta Studi in direzione Lecco Ramo per MI–Rubattino",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T08:20:00Z",
-   "lat": 45.4805211,
-   "lon": 9.264691,
-   "da": "V. Rubattino: Segrate-Citta Studi",
-   "indicativo": true
-  },
-  {
-   "id": "071c7da8c7e31825",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Usmate",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T08:14:00Z"
-  },
-  {
-   "id": "939dc9ff4911fc74",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo da Carnate",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T08:11:00Z"
-  },
-  {
-   "id": "48588985308c2309",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo per Carnate",
-   "tipo": "chiusura",
-   "quando": "2026-11-29T08:08:00Z"
-  },
-  {
-   "id": "c318b153be0e2533",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 2 settembre 2026 alle 18:00 del 31 dicembre 2026 tra Svincolo Susa Ovest-Venaus e Barriera Di Salbertrand in direzione Bardonecchia",
-   "tipo": "lavori",
-   "quando": "2026-11-29T07:41:00Z",
-   "lat2": 45.05814,
-   "lon2": 6.86636,
-   "a": "Salbertrand",
-   "dirlat": 45.078339,
-   "dirlon": 6.703205,
-   "dir": "Bardonecchia"
-  },
-  {
-   "id": "3c291bd2906a6c88",
-   "strada": "Roma Via Tiburtina",
-   "testo": "riduzione di carreggiata causa lavori di potatura dalle 09:00 del 2 alle 15:00 del 3 dicembre 2026 tra Piazza delle Crociate e Piazzale Valerio Massimo in direzione centro",
-   "tipo": "lavori",
-   "quando": "2026-11-29T07:11:00Z",
-   "lat": 41.908619,
-   "lon": 12.52622,
-   "da": "Piazza delle Crociate",
-   "lat2": 41.9057774,
-   "lon2": 12.5215812,
-   "a": "Piazzale Valerio Massimo",
-   "indicativo": true,
-   "km": 0.6,
-   "dirlat": 45.5259397,
-   "dirlon": 11.1327204,
-   "dir": "centro"
-  },
-  {
-   "id": "a5728cd86e5187d6",
-   "strada": "Roma Via delle Fornaci",
-   "testo": "lavori di potatura dalle 00:00 del 1 alle 23:00 del 31 dicembre 2026 a Via delle Fornaci",
-   "tipo": "lavori",
-   "quando": "2026-11-29T06:52:00Z"
   },
   {
    "id": "aspi553903",
@@ -5798,27 +5837,6 @@
    "dir": "Pozzuoli"
   },
   {
-   "id": "aspi495109",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Ponzano Romano-Soratte - Magliano Sabina (dal km 513.4 al km 510.85) in direzione Milano: corsia unica (altre cause), limite 60 km/h · dal 29/11 21:00 al 30/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-29T20:00+00:00",
-   "fine": "2026-11-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.2861806797391,
-   "lon": 12.5098347407653,
-   "da": "Ponzano Romano-Soratte - Magliano Sabina",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.2992187988102,
-   "lon2": 12.4954596116788,
-   "km": 2.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi848449",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Ravenna - Fornace Zarattini (dal km 29.8 al km 27.988) in direzione Autostrada Bologna-Taranto: corsia unica (regolazione idraulica), limite 60 km/h · dal 22/10 23:00 al 06/12 05:00",
@@ -6410,24 +6428,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi555563",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Lanciano - Ortona (dal km 405.5 al km 403.8) in direzione Autostrada Milano-Napoli: corsia unica (galleria altri interventi), limite 60 km/h · dal 29/11 21:00 al 30/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-29T20:00+00:00",
-   "fine": "2026-11-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.3207014067052,
-   "lon": 14.3978176618361,
-   "da": "Lanciano - Ortona",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.3301945483538,
-   "lon2": 14.3816696428577,
-   "km": 1.7
-  },
-  {
    "id": "aspi35920",
    "strada": "A12 (Autostrade)",
    "testo": "cantiere tra  (dal km 68.9 al km 65.302) in direzione : deviazione a 1 corsia (pavimentazione altri lavori), limite 40 km/h · dal 29/11 22:00 al 13/12 22:00",
@@ -6511,11 +6511,11 @@
   {
    "id": "aspi337473",
    "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Candela - Cerignola Ovest (dal km 147.0 al km 151.0) in direzione Canosa: corsia unica (pav. drenanti), limite 40 km/h · dal 30/11 01:00 al 30/11 18:00",
+   "testo": "cantiere tra Candela - Cerignola Ovest (dal km 147.0 al km 151.0) in direzione Canosa: deviazione a 1 corsia (pav. drenanti), limite 40 km/h · dal 30/11 01:00 al 30/11 18:00",
    "tipo": "lavori",
    "inizio": "2026-11-30T00:00+00:00",
    "fine": "2026-11-30T17:00+00:00",
-   "corsie": "corsia unica",
+   "corsie": "deviazione a 1 corsia",
    "lat": 41.179301755113,
    "lon": 15.742442328041,
    "da": "Candela - Cerignola Ovest",
@@ -7133,24 +7133,6 @@
    "km": 3.1
   },
   {
-   "id": "aspi555552",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Roseto Degli Abruzzi - Val Vibrata (dal km 335.4 al km 327.7) in direzione Autostrada Milano-Napoli: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 29/11 20:00 al 30/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-29T19:00+00:00",
-   "fine": "2026-11-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.7033227458132,
-   "lon": 13.9163449829004,
-   "da": "Roseto Degli Abruzzi - Val Vibrata",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.7657233596962,
-   "lon2": 13.9320462728322,
-   "km": 7.7
-  },
-  {
    "id": "aspi1009277",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
    "testo": "cantiere tra Allac. Diram. Predosa-Bettole - Alessandria Sud (dal km 45.8 al km 49.1) in direzione Gravellona Toce: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 30/11 06:00 al 30/11 14:00",
@@ -7233,24 +7215,6 @@
    "dirlat": 45.4371908,
    "dirlon": 12.3345898,
    "dir": "Venezia"
-  },
-  {
-   "id": "aspi1009030",
-   "strada": "A26 Ge-Voltri-Ss 33 Semp.-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Novi Ligure - Allac. A7 Milano-Genova (dal km 13.6 al km 15.0) in direzione Autostrada Milano-Genova: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 30/11 06:00 al 30/11 20:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-30T05:00+00:00",
-   "fine": "2026-11-30T19:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.8230184594128,
-   "lon": 8.78842036446969,
-   "da": "Novi Ligure - Allac. A7 Milano-Genova",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.8276698933956,
-   "lon2": 8.80400034096472,
-   "km": 1.4
   },
   {
    "id": "aspi753078",
@@ -8578,27 +8542,6 @@
    "lat2": 44.5281669153702,
    "lon2": 11.2681023121945,
    "km": 1.3,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
-   "id": "aspi55555200",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Val Vibrata - Roseto Degli Abruzzi (dal km 329.108 al km 333.072) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 29/11 20:00 al 30/11 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-29T19:00+00:00",
-   "fine": "2026-11-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.7518975396315,
-   "lon": 13.9339006807937,
-   "da": "Val Vibrata - Roseto Degli Abruzzi",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.7218356161529,
-   "lon2": 13.9188026589826,
-   "km": 4.0,
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
