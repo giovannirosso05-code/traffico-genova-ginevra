@@ -1,13 +1,50 @@
 {
- "aggiornato": "2026-11-29T23:56+00:00",
+ "aggiornato": "2026-11-30T00:11+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (310 cantieri)",
+  "Autostrade (cantieri)": "ok (309 cantieri)",
   "Francia": "ok (264 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d8f6aff088fae9b1",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 3,167 km dopo Incrocio Valico Bocca Trabaria e 72 m prima di Incrocio Lamoli",
+   "tipo": "altro",
+   "quando": "2026-11-30T00:11:00Z"
+  },
+  {
+   "id": "bc9ba7521aa27df1",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "tratto chiuso causa trasporto eccezionale dalle 01:01 alle 04:00 del 30 novembre 2026 tra Svincolo Chiavari e Svincolo Sestri Levante in direzione Livorno",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T00:03:00Z",
+   "lat": 44.32817,
+   "lon": 9.31866,
+   "da": "Chiavari",
+   "lat2": 44.27368,
+   "lon2": 9.42238,
+   "a": "Sestri Levante",
+   "km": 12.3,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "edb42c35b90603e8",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "area di servizio chiusa causa tratto chiuso dalle 01:02 alle 04:00 del 30 novembre 2026 a Area di servizio Riviera in direzione Livorno",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T00:03:00Z",
+   "lat": 44.27515,
+   "lon": 9.42086,
+   "da": "Riviera",
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
   {
    "id": "18b01bda1ff1fe00",
    "strada": "SS1 Via Aurelia",
@@ -39,23 +76,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "c833d63c3c1aa89a",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 00:42 del 30 novembre 2026 tra Svincolo Torre Annunziata e Svincolo Torre Annunziata Nord in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-11-29T23:44:00Z",
-   "lat": 40.73763,
-   "lon": 14.48502,
-   "da": "Torre Annunziata",
-   "lat2": 40.7673495,
-   "lon2": 14.4272407,
-   "a": "Torre Annunziata Nord",
-   "km": 7.1,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "146576cb46602785",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "veicolo fermo o in avaria dalle 00:42 del 30 novembre 2026 a Svincolo Casale Monferrato Nord",
@@ -64,40 +84,6 @@
    "lat": 45.16878,
    "lon": 8.49052,
    "da": "Casale Monferrato Nord"
-  },
-  {
-   "id": "13aeba16fab7cc94",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 00:37 alle 01:22 del 30 novembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Val Di Sangro in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-11-29T23:38:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 16.2,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "8af0c2078b633c2f",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 00:35 alle 01:20 del 30 novembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-11-29T23:37:00Z",
-   "lat": 44.37668,
-   "lon": 9.14547,
-   "da": "Recco",
-   "lat2": 44.39564,
-   "lon2": 9.01026,
-   "a": "Genova Nervi",
-   "km": 13.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "0b0f602725836e45",
@@ -196,13 +182,6 @@
    "dir": "Lecce"
   },
   {
-   "id": "d8f6aff088fae9b1",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "mezzi spargisale in azione tra 3,167 km dopo Incrocio Valico Bocca Trabaria e 72 m prima di Incrocio Lamoli",
-   "tipo": "altro",
-   "quando": "2026-11-29T23:11:00Z"
-  },
-  {
    "id": "3c4491f3a838b8c0",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia tra Svincolo Casteggio e Allacciamento A1-A21 Brescia",
@@ -256,23 +235,6 @@
    "lat": 39.94201,
    "lon": 15.76738,
    "da": "Maratea"
-  },
-  {
-   "id": "7e42bd1254b0c456",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 23:56 del 29 alle 00:41 del 30 novembre 2026 tra Svincolo Rapallo e Svincolo Chiavari in direzione Livorno",
-   "tipo": "lavori",
-   "quando": "2026-11-29T22:58:00Z",
-   "lat": 44.35961,
-   "lon": 9.20682,
-   "da": "Rapallo",
-   "lat2": 44.32817,
-   "lon2": 9.31866,
-   "a": "Chiavari",
-   "km": 11.5,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "8a8699533eb2f3dd",
@@ -1119,6 +1081,37 @@
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 3 alle 06:00 del 4 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1-Ramo per Carnate",
    "tipo": "chiusura",
    "quando": "2026-11-29T08:08:00Z"
+  },
+  {
+   "id": "c318b153be0e2533",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 2 settembre 2026 alle 18:00 del 31 dicembre 2026 tra Svincolo Susa Ovest-Venaus e Barriera Di Salbertrand in direzione Bardonecchia",
+   "tipo": "lavori",
+   "quando": "2026-11-29T07:41:00Z",
+   "lat2": 45.05814,
+   "lon2": 6.86636,
+   "a": "Salbertrand",
+   "dirlat": 45.078339,
+   "dirlon": 6.703205,
+   "dir": "Bardonecchia"
+  },
+  {
+   "id": "3c291bd2906a6c88",
+   "strada": "Roma Via Tiburtina",
+   "testo": "riduzione di carreggiata causa lavori di potatura dalle 09:00 del 2 alle 15:00 del 3 dicembre 2026 tra Piazza delle Crociate e Piazzale Valerio Massimo in direzione centro",
+   "tipo": "lavori",
+   "quando": "2026-11-29T07:11:00Z",
+   "lat": 41.908619,
+   "lon": 12.52622,
+   "da": "Piazza delle Crociate",
+   "lat2": 41.9057774,
+   "lon2": 12.5215812,
+   "a": "Piazzale Valerio Massimo",
+   "indicativo": true,
+   "km": 0.6,
+   "dirlat": 45.5259397,
+   "dirlon": 11.1327204,
+   "dir": "centro"
   },
   {
    "id": "aspi553903",
@@ -6284,27 +6277,6 @@
    "dirlat": 45.4371908,
    "dirlon": 12.3345898,
    "dir": "Venezia"
-  },
-  {
-   "id": "aspi1003853",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra C.C. A12 Tronco 1-Cdt A12  - Sestri Levante (dal km 49.3 al km 48.7) in direzione Genova: corsia unica (transito te), limite 60 km/h · dal 29/11 23:59 al 30/11 04:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-29T22:59+00:00",
-   "fine": "2026-11-30T03:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.274994770284,
-   "lon": 9.42080844133154,
-   "da": "C.C. A12 Tronco 1-Cdt A12  - Sestri Levante",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.2754328888124,
-   "lon2": 9.42029210183348,
-   "km": 0.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi560070",
