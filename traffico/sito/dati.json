@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T00:41+00:00",
+ "aggiornato": "2026-11-30T00:57+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,21 +9,56 @@
  },
  "eventi": [
   {
-   "id": "4710f66580a73d94",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "veicolo fermo o in avaria dalle 01:17 del 30 novembre 2026 tra Barriera Di Roma Sud e Svincolo Monteporzio in direzione autostrada Milano-Napoli",
+   "id": "1d36b312438aeb79",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 01:54 alle 02:39 del 30 novembre 2026 tra Svincolo Atri-Pineto e Allacciamento A25 Torano-Pescara",
+   "tipo": "lavori",
+   "quando": "2026-11-30T00:56:00Z",
+   "lat": 42.6059,
+   "lon": 14.05046,
+   "da": "Atri-Pineto"
+  },
+  {
+   "id": "fc8a0c04910f5a6f",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "lavori a Svincolo Monza-S.Alessandro in direzione A8 Laghi ramo per Monza Sant Alessandro",
+   "tipo": "lavori",
+   "quando": "2026-11-30T00:55:00Z",
+   "lat": 45.5895331,
+   "lon": 9.268338,
+   "da": "Monza-S.Alessandro",
+   "indicativo": true
+  },
+  {
+   "id": "ae524776fbf7a6fe",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 01:52 alle 02:37 del 30 novembre 2026 tra Svincolo Candela e Svincolo Cerignola",
+   "tipo": "lavori",
+   "quando": "2026-11-30T00:54:00Z",
+   "lat": 41.15044,
+   "lon": 15.52224,
+   "da": "Candela",
+   "lat2": 41.27554,
+   "lon2": 15.86966,
+   "a": "Cerignola",
+   "km": 38.7
+  },
+  {
+   "id": "d5c4fe62b4433045",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "personale su strada dalle 01:51 del 30 novembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Vittorio Veneto Sud in direzione Venezia",
    "tipo": "altro",
-   "quando": "2026-11-30T00:41:00Z",
-   "lat": 41.80258,
-   "lon": 12.82107,
-   "da": "Roma Sud",
-   "lat2": 41.82751,
-   "lon2": 12.70923,
-   "a": "Monteporzio",
-   "km": 11.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
+   "quando": "2026-11-30T00:52:00Z",
+   "lat": 46.01662,
+   "lon": 12.28511,
+   "da": "Vittorio Veneto Nord",
+   "lat2": 45.96263,
+   "lon2": 12.28657,
+   "a": "Vittorio Veneto Sud",
+   "km": 7.2,
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
   },
   {
    "id": "487b9aad5e326fe4",
@@ -215,19 +250,6 @@
    "indicativo": true
   },
   {
-   "id": "daec503646765736",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "personale su strada causa lavori dalle 23:14 del 29 alle 23:58 del 30 novembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Vittorio Veneto Nord in direzione Belluno",
-   "tipo": "lavori",
-   "quando": "2026-11-29T23:04:00Z",
-   "lat2": 46.01662,
-   "lon2": 12.28511,
-   "a": "Vittorio Veneto Nord",
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
-  },
-  {
    "id": "ecb2dc1ba07bff16",
    "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
    "testo": "tratto chiuso tra 6,465 km dopo Incrocio Limone e 22,679 km prima di Incrocio Fanghetto/Confine Con La Francia",
@@ -334,19 +356,6 @@
    "dirlat": 44.2334238,
    "dirlon": 8.2525727,
    "dir": "Savona"
-  },
-  {
-   "id": "9d5838d735d16307",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "personale su strada dalle 23:14 del 29 novembre 2026 tra Svincolo Vittorio Veneto Nord e Allacciamento A28 Venezia-Belluno in direzione Venezia",
-   "tipo": "altro",
-   "quando": "2026-11-29T22:17:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord",
-   "dirlat": 45.4371908,
-   "dirlon": 12.3345898,
-   "dir": "Venezia"
   },
   {
    "id": "bf58938d7e662e6e",
@@ -467,20 +476,6 @@
    "dirlat": 41.8994358,
    "dirlon": 12.4918271,
    "dir": "da Genova"
-  },
-  {
-   "id": "772df9c278a3ee61",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 19:38 del 29 novembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-11-29T21:50:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 131.5
   },
   {
    "id": "d2aca167a97c15df",
