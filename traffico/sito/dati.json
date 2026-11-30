@@ -1,13 +1,370 @@
 {
- "aggiornato": "2026-11-30T09:49+00:00",
+ "aggiornato": "2026-11-30T10:04+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (346 cantieri)",
-  "Francia": "ok (446 eventi)",
+  "Autostrade (cantieri)": "ok (345 cantieri)",
+  "Francia": "ok (445 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5732deffb67ab062",
+   "strada": "A24 Tratto Urbano",
+   "testo": "code causa viabilità esterna non riceve dalle 06:21 del 30 novembre 2026 tra Svincolo Portonaccio - Galla Placidia e Svincolo Tangenziale Est in direzione tangenziale Est",
+   "tipo": "code",
+   "quando": "2026-11-30T10:02:00Z",
+   "lat2": 45.40951,
+   "lon2": 11.08996,
+   "a": "Tangenziale Est",
+   "dirlat": 45.5801845,
+   "dirlon": 11.5096396,
+   "dir": "tangenziale"
+  },
+  {
+   "id": "0b667886f91c3836",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada dalle 10:41 del 30 novembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Ferrara Sud in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-11-30T10:02:00Z",
+   "lat2": 44.79482,
+   "lon2": 11.55278,
+   "a": "Ferrara Sud",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "bd6f82d266a024a2",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "personale su strada dalle 11:00 del 30 novembre 2026 a Svincolo Chiesina Uzzanese",
+   "tipo": "altro",
+   "quando": "2026-11-30T10:02:00Z",
+   "lat": 43.84222,
+   "lon": 10.71857,
+   "da": "Chiesina Uzzanese"
+  },
+  {
+   "id": "572eb3f54de515b8",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 10:58 del 30 novembre 2026 tra Svincolo Loreto-Porto Recanati e Svincolo Macerata in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-11-30T10:02:00Z",
+   "lat": 43.43227,
+   "lon": 13.64533,
+   "da": "Loreto-Porto Recanati",
+   "lat2": 43.26612,
+   "lon2": 13.48932,
+   "a": "Macerata",
+   "km": 26.8,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "9fb7c423d0e8a236",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "tratto chiuso causa lavori dalle 22:00 del 3 alle 01:00 del 4 dicembre 2026 tra Svincolo San Bartolomeo e Svincolo Andora in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T10:02:00Z",
+   "lat": 37.2332,
+   "lon": 14.5448,
+   "da": "San Bartolomeo",
+   "lat2": 43.97532,
+   "lon2": 8.14103,
+   "a": "Andora",
+   "km": 1108.4,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "8146578d9f646390",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "materiali dispersi tra 3,265 km dopo Svincolo Imperia Ovest e 11,412 km prima di Svincolo Arma Di Taggia in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-11-30T10:02:00Z",
+   "lat": 43.87841,
+   "lon": 7.99771,
+   "da": "Imperia Ovest",
+   "lat2": 43.85035,
+   "lon2": 7.83905,
+   "a": "Arma Di Taggia",
+   "km": 15.7,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "52d32f90778e1cf2",
+   "strada": "Roma Piazza della Repubblica",
+   "testo": "cerimonia pubblica dalle 00:01 del 30 novembre 2026 a Piazza della Repubblica",
+   "tipo": "altro",
+   "quando": "2026-11-30T10:01:00Z"
+  },
+  {
+   "id": "ac6f4a875afdff74",
+   "strada": "Roma Via Suor Maria Agostina",
+   "testo": "incidente traffico rallentato a Via Serravalle Scrivia",
+   "tipo": "incidente",
+   "quando": "2026-11-30T10:00:00Z"
+  },
+  {
+   "id": "5babc5578577c6b6",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 10:58 del 30 novembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Valmontone in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-11-30T10:00:00Z",
+   "lat2": 41.76583,
+   "lon2": 12.92644,
+   "a": "Valmontone",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "96903f31694646a1",
+   "strada": "SS78 Picena",
+   "testo": "incidente a Incrocio Pian Di Pieca - SS502 Di Cingoli in direzione Incrocio Taverna Piccinini - SS4 Salaria",
+   "tipo": "incidente",
+   "quando": "2026-11-30T09:59:00Z"
+  },
+  {
+   "id": "97f88a8924b67848",
+   "strada": "SS693 SSV693 dei Laghi di Lesina e Varano",
+   "testo": "corsia chiusa a Incrocio Carpino in direzione Rotatoria A14 - Poggio Imperiale",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T09:59:00Z",
+   "lat": 41.85272,
+   "lon": 15.83283,
+   "da": "Carpino",
+   "dirlat": 41.8243564,
+   "dirlon": 15.3668996,
+   "dir": "Poggio Imperiale"
+  },
+  {
+   "id": "1d662177255f226a",
+   "strada": "A7 Milano-Genova",
+   "testo": "ostacolo sulla strada tra Svincolo Casei Gerola e Svincolo Gropello Cairoli in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-11-30T09:59:00Z",
+   "lat": 45.01638,
+   "lon": 8.92525,
+   "da": "Casei Gerola",
+   "lat2": 45.173,
+   "lon2": 9.00385,
+   "a": "Gropello Cairoli",
+   "km": 22.2,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "5041928fd3c21fe7",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 10:49 del 30 novembre 2026 a Svincolo Teramo Est in direzione da Roma",
+   "tipo": "altro",
+   "quando": "2026-11-30T09:58:00Z",
+   "lat": 42.6639,
+   "lon": 13.7281,
+   "da": "Teramo Est",
+   "dirlat": 41.4294261,
+   "dirlon": 13.2132272,
+   "dir": "da Roma"
+  },
+  {
+   "id": "ee23d5f27691a774",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "code causa lavori dalle 10:44 del 30 novembre 2026 tra Svincolo San Benedetto Del Tronto e Svincolo Pedaso in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-11-30T09:58:00Z",
+   "lat": 42.89536,
+   "lon": 13.89621,
+   "da": "San Benedetto Del Tronto",
+   "lat2": 43.0948,
+   "lon2": 13.83754,
+   "a": "Pedaso",
+   "km": 27.2,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "bddbd5930391017a",
+   "strada": "SS211 Della Lomellina",
+   "testo": "fondo stradale dissestato a Incrocio Tortona - SS10 Padana Inferiore",
+   "tipo": "altro",
+   "quando": "2026-11-30T09:57:00Z"
+  },
+  {
+   "id": "d0bfcc5aa74a2216",
+   "strada": "A1 Roma-Napoli",
+   "testo": "perdita di carico causa perdita accidentale dalle 10:52 del 30 novembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Valmontone in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-11-30T09:57:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "lat2": 41.76583,
+   "lon2": 12.92644,
+   "a": "Valmontone",
+   "km": 11.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "b230d85f623220cb",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 10:55 del 30 novembre 2026 tra Svincolo Candela e Svincolo Lacedonia in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-11-30T09:57:00Z",
+   "lat": 41.15044,
+   "lon": 15.52224,
+   "da": "Candela",
+   "lat2": 41.08162,
+   "lon2": 15.3585,
+   "a": "Lacedonia",
+   "km": 18.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "aaeb64a323ae4102",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 10:54 alle 11:39 del 30 novembre 2026 tra Svincolo Foggia e Svincolo San Severo in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-11-30T09:56:00Z",
+   "lat": 41.5033,
+   "lon": 15.56694,
+   "da": "Foggia",
+   "lat2": 41.69199,
+   "lon2": 15.40778,
+   "a": "San Severo",
+   "km": 29.8,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "96586b3eac553ffd",
+   "strada": "SS554 Cagliaritana",
+   "testo": "corsia chiusa causa incidente a Incrocio Selargius in direzione Incrocio Cagliari - SS130 Iglesiente",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T09:55:00Z",
+   "lat": 39.26275,
+   "lon": 9.17426,
+   "da": "Selargius",
+   "dirlat": 39.2960829,
+   "dirlon": 8.5469546,
+   "dir": "SS130 Iglesiente"
+  },
+  {
+   "id": "73ca816d7c6b8d32",
+   "strada": "Bari Vico Francesco Crispi",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 1 dicembre 2026 alle 20:00 del 26 febbraio 2027 tra Via Giambattista Nitto De Rossi e Via Hrand Nazariantz",
+   "tipo": "lavori",
+   "quando": "2026-11-30T09:55:00Z"
+  },
+  {
+   "id": "c14b2c5ae1c4b8f0",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "veicolo fermo o in avaria dalle 10:50 del 30 novembre 2026 tra Svincolo Maccarese-Fregene e Allacciamento A91 Roma-Fiumicino in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-11-30T09:53:00Z",
+   "lat": 41.89515,
+   "lon": 12.22258,
+   "da": "Maccarese-Fregene",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "57ed1df39aeb07e6",
+   "strada": "TG-SI Tangenziale Di Siena",
+   "testo": "incidente a Svincolo Porta S.Marco - SS73 Senese Aretina in direzione Svincolo SS223/SS2/SS73 Raccordo Si-Bettolle",
+   "tipo": "incidente",
+   "quando": "2026-11-30T09:53:00Z"
+  },
+  {
+   "id": "d5e1b5394c4b0b24",
+   "strada": "SS33 Del Sempione",
+   "testo": "lavori di manutenzione tra 303 m dopo Incrocio Crevoladossola - SS659 Valle Antigorio e 4,508 km prima di Incrocio Varzo",
+   "tipo": "lavori",
+   "quando": "2026-11-30T09:53:00Z",
+   "lat2": 46.18434,
+   "lon2": 8.27957,
+   "a": "Varzo"
+  },
+  {
+   "id": "3cc90ba8bb476bd1",
+   "strada": "A8 Milano-Varese",
+   "testo": "veicolo fermo o in avaria dalle 10:34 del 30 novembre 2026 tra Svincolo A60 - Gazzada-Lago Di Varese e Svincolo Castronno in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-11-30T09:52:00Z",
+   "lat2": 45.75644,
+   "lon2": 8.80875,
+   "a": "Castronno",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "a26c131c161db09e",
+   "strada": "Bari Via Nicola De Crescenzo",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 1 dicembre 2026 alle 20:00 del 26 febbraio 2027 tra Via Giambattista Nitto De Rossi e Via Hrand Nazariantz",
+   "tipo": "lavori",
+   "quando": "2026-11-30T09:51:00Z",
+   "lat": 41.1224806,
+   "lon": 16.8504702,
+   "da": "Via Giambattista Nitto De Rossi",
+   "lat2": 41.1225335,
+   "lon2": 16.8482364,
+   "a": "Via Hrand Nazariantz",
+   "indicativo": true,
+   "km": 0.2
+  },
+  {
+   "id": "f788376e09f34c3a",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "personale su strada dalle 10:48 del 30 novembre 2026 a Svincolo Ercolano-Portici in direzione da Salerno",
+   "tipo": "altro",
+   "quando": "2026-11-30T09:50:00Z",
+   "lat": 40.81375,
+   "lon": 14.3578,
+   "da": "Ercolano-Portici",
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "da Salerno"
+  },
+  {
+   "id": "f01266cba577d455",
+   "strada": "A4 Torino-Milano",
+   "testo": "incidente a Area di servizio Settimo Torinese in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-11-30T09:49:00Z",
+   "lat": 45.15257,
+   "lon": 7.77003,
+   "da": "Settimo Torinese",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "c30d8b3a573b9e12",
+   "strada": "SS394 Del Verbano Orientale",
+   "testo": "traffico rallentato tra 5,659 km dopo Incrocio Mesenzana-Grantola e 3,599 km prima di Incrocio Colmegna",
+   "tipo": "code",
+   "quando": "2026-11-30T09:49:00Z"
+  },
+  {
+   "id": "093ccf81948a8094",
+   "strada": "SS99 Di Matera",
+   "testo": "traffico rallentato causa materiali dispersi a Incrocio Matera - SS7 E SS175 Della V. Del Bradano in direzione Incrocio Altamura - SS96 Barese",
+   "tipo": "code",
+   "quando": "2026-11-30T09:49:00Z"
+  },
   {
    "id": "10ec0eb2f34e107e",
    "strada": "Bari Via Vittorio Malcangi",
@@ -40,47 +397,6 @@
    "quando": "2026-11-30T09:47:00Z"
   },
   {
-   "id": "9ed3323e2cf58ea3",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada dalle 10:45 del 30 novembre 2026 tra Svincolo Frosinone e Svincolo Ceprano in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:46:00Z",
-   "lat": 41.6187,
-   "lon": 13.31508,
-   "da": "Frosinone",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "17b586201c8451f8",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 10:45 del 30 novembre 2026 tra Svincolo San Benedetto Del Tronto e Svincolo Grottammare in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:46:00Z",
-   "lat": 42.89536,
-   "lon": 13.89621,
-   "da": "San Benedetto Del Tronto",
-   "lat2": 42.9823,
-   "lon2": 13.8621,
-   "a": "Grottammare",
-   "km": 12.1,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "8428427dda651c38",
-   "strada": "SS9 Via Emilia",
-   "testo": "corsia chiusa a Incrocio Ozzano Dell emilia",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T09:45:00Z"
-  },
-  {
    "id": "05183a617be262fe",
    "strada": "SS26 Della Valle D aosta",
    "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Villefranche in direzione Incrocio Chivasso - SS11 Padana Superiore",
@@ -93,20 +409,6 @@
    "dirlat": 45.1844682,
    "dirlon": 7.8595983,
    "dir": "SS11 Padana Superiore"
-  },
-  {
-   "id": "6d15144f0189a226",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "personale su strada dalle 10:44 del 30 novembre 2026 tra Svincolo Capodimonte e Svincolo Corso Malta in direzione allacciamento diramazione Capodichino",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:45:00Z",
-   "lat": 40.86684,
-   "lon": 14.24429,
-   "da": "Capodimonte",
-   "lat2": 40.87229,
-   "lon2": 14.28002,
-   "a": "Corso Malta",
-   "km": 3.7
   },
   {
    "id": "299636816b57a9f3",
@@ -124,23 +426,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "6b7433156202c260",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "code causa ripristino urgente fondo stradale dalle 10:44 del 30 novembre 2026 tra Svincolo San Benedetto Del Tronto e Svincolo Grottammare in direzione Ancona",
-   "tipo": "code",
-   "quando": "2026-11-30T09:45:00Z",
-   "lat": 42.89536,
-   "lon": 13.89621,
-   "da": "San Benedetto Del Tronto",
-   "lat2": 42.9823,
-   "lon2": 13.8621,
-   "a": "Grottammare",
-   "km": 12.1,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "a2635e66b39b8da8",
@@ -233,23 +518,6 @@
    "quando": "2026-11-30T09:42:00Z"
   },
   {
-   "id": "876478583e209204",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada dalle 10:41 del 30 novembre 2026 tra Svincolo Ferrara Nord e Svincolo Occhiobello in direzione Padova",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:42:00Z",
-   "lat": 44.86831,
-   "lon": 11.56993,
-   "da": "Ferrara Nord",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "km": 7.6,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
    "id": "da94ff03233326fb",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 10:39 del 30 novembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
@@ -284,13 +552,6 @@
    "dir": "Bari"
   },
   {
-   "id": "6c84dae34fcf976f",
-   "strada": "SS16 Adriatica",
-   "testo": "incidente a Incrocio S.Spirito Nord-SS16 Adriatica in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
-   "tipo": "incidente",
-   "quando": "2026-11-30T09:41:00Z"
-  },
-  {
    "id": "55c5a16620e0c410",
    "strada": "A91 Autostrada Aeroporto Di Fiumicino",
    "testo": "corsia chiusa causa lavori di manutenzione tra 2,533 km dopo Allacciamento A12 Roma-Civitavecchia e 463 m prima di Svincolo Aeroporto Di Fiumicino in direzione Svincolo Aeroporto Di Fiumicino",
@@ -314,13 +575,6 @@
    "a": "Sommatino",
    "indicativo": true,
    "km": 23.6
-  },
-  {
-   "id": "1f15e2657ac4f760",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicolo fermo o in avaria dalle 10:38 del 30 novembre 2026 a Svincolo Montelupo Fiorentino in direzione da Firenze",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:40:00Z"
   },
   {
    "id": "bd4510467dfa768c",
@@ -356,26 +610,6 @@
    "dir": "Palermo"
   },
   {
-   "id": "c5689e4280ed5a1d",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "senso unico alternato causa lavori dalle 09:00 del 30 novembre 2026 alle 16:00 del 3 dicembre 2026 tra Incrocio Casello Bolzano Nord A22 Brennero-Modena e Incrocio Prato Isarco",
-   "tipo": "lavori",
-   "quando": "2026-11-30T09:36:00Z"
-  },
-  {
-   "id": "3cc90ba8bb476bd1",
-   "strada": "A8 Milano-Varese",
-   "testo": "veicolo fermo o in avaria dalle 10:34 del 30 novembre 2026 tra Svincolo A60 - Gazzada-Lago Di Varese e Svincolo Castronno in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:35:00Z",
-   "lat2": 45.75644,
-   "lon2": 8.80875,
-   "a": "Castronno",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "b4ab8fd36f4583be",
    "strada": "SS590 Della Valle Cerrina",
    "testo": "senso unico alternato causa lavori dalle 00:00 del 2 alle 23:59 del 11 dicembre 2026 tra Incrocio Brozolo e Incrocio Murisengo",
@@ -409,19 +643,6 @@
    "quando": "2026-11-30T09:33:00Z"
   },
   {
-   "id": "73309f417d9f8ab5",
-   "strada": "A4 Torino-Milano",
-   "testo": "materiali dispersi a Svincolo Novara Est in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:32:00Z",
-   "lat": 45.46843,
-   "lon": 8.67307,
-   "da": "Novara Est",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "8c8096522cd24eb3",
    "strada": "A1 Milano-Bologna",
    "testo": "veicolo fermo o in avaria dalle 10:30 del 30 novembre 2026 tra Svincolo Reggio Emilia e Svincolo Terre di Canossa - Campegine in direzione Milano",
@@ -437,13 +658,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "c5689e4280ed5a1d",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "senso unico alternato causa lavori dalle 09:00 del 30 novembre 2026 alle 16:00 del 3 dicembre 2026 tra Incrocio Casello Bolzano Nord A22 Brennero-Modena e Incrocio Prato Isarco",
-   "tipo": "lavori",
-   "quando": "2026-11-30T09:31:00Z"
   },
   {
    "id": "01b6dd0014d4d1a3",
@@ -622,13 +836,6 @@
    "dir": "Brescia"
   },
   {
-   "id": "617ebcda07aeb581",
-   "strada": "SS78 Picena",
-   "testo": "traffico rallentato causa incidente a Incrocio Pian Di Pieca - SS502 Di Cingoli in direzione Incrocio Taverna Piccinini - SS4 Salaria",
-   "tipo": "incidente",
-   "quando": "2026-11-30T09:25:00Z"
-  },
-  {
    "id": "de3986d0fe6da500",
    "strada": "A4 Milano-Brescia",
    "testo": "veicolo fermo o in avaria dalle 10:23 del 30 novembre 2026 tra Barriera Di Milano Est e Svincolo Monza in direzione Brescia",
@@ -644,23 +851,6 @@
    "dirlat": 45.7795805,
    "dirlon": 10.425873,
    "dir": "Brescia"
-  },
-  {
-   "id": "6a70d8feb1f03ce4",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 10:02 del 30 novembre 2026 tra Svincolo Avellino Ovest e Svincolo Baiano in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:24:00Z",
-   "lat": 40.91423,
-   "lon": 14.74741,
-   "da": "Avellino Ovest",
-   "lat2": 40.94132,
-   "lon2": 14.6156,
-   "a": "Baiano",
-   "km": 13.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "94d1fb9d75125ba9",
@@ -679,23 +869,6 @@
    "lon": 12.9629764,
    "da": "Sambuca Di Sicilia",
    "indicativo": true
-  },
-  {
-   "id": "8bd7aa8fb76909c8",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 10:15 del 30 novembre 2026 tra Svincolo Celano e Svincolo Avezzano in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:23:00Z",
-   "lat": 42.06133,
-   "lon": 13.55816,
-   "da": "Celano",
-   "lat2": 42.05786,
-   "lon2": 13.41163,
-   "a": "Avezzano",
-   "km": 14.5,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "98625c27fea66532",
@@ -802,19 +975,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "b72a8cede210e97a",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "personale su strada causa lavori dalle 10:16 alle 11:01 del 30 novembre 2026 tra Allacciamento A91 Roma-Fiumicino e Barriera Di Roma Ovest in direzione S.s. 1 Aurelia",
-   "tipo": "lavori",
-   "quando": "2026-11-30T09:18:00Z",
-   "lat2": 41.89123,
-   "lon2": 12.2267,
-   "a": "Roma Ovest",
-   "dirlat": 44.1125891,
-   "dirlon": 8.244297,
-   "dir": "S.s. 1 Aurelia"
   },
   {
    "id": "43ab941c7adacb6b",
@@ -1013,19 +1173,6 @@
    "dir": "Catania"
   },
   {
-   "id": "3cd41f0c404584b8",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 10:11 alle 10:56 del 30 novembre 2026 tra Svincolo Sarno e Allacciamento A16 Napoli-Canosa in direzione Caserta",
-   "tipo": "lavori",
-   "quando": "2026-11-30T09:13:00Z",
-   "lat": 40.80951,
-   "lon": 14.59563,
-   "da": "Sarno",
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "fc94cf99b446cae6",
    "strada": "SS211 Della Lomellina",
    "testo": "traffico rallentato causa lavori di manutenzione a Incrocio Mortara/Incrocio SS494 Vigevan. E SS596 Dei Cairoli",
@@ -1053,39 +1200,11 @@
    "dir": "Parma"
   },
   {
-   "id": "6312438540110997",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 10:07 del 30 novembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Guidonia - Montecelio in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:11:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 41.97093,
-   "lon2": 12.69643,
-   "a": "Guidonia - Montecelio",
-   "km": 27.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "c5689e4280ed5a1d",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "senso unico alternato causa lavori dalle 09:00 del 30 novembre 2026 alle 16:00 del 3 dicembre 2026 tra Incrocio Casello Bolzano Nord A22 Brennero-Modena e Incrocio Prato Isarco",
    "tipo": "lavori",
    "quando": "2026-11-30T09:10:00Z"
-  },
-  {
-   "id": "28d61e8e894c3a1e",
-   "strada": "SS39 Del Passo Di Aprica",
-   "testo": "traffico rallentato causa lavori di manutenzione tra 4,6 km dopo Incrocio Tresenda - SS38 Dello Stelvio e 7,785 km prima di Incrocio Passo Dell aprica",
-   "tipo": "lavori",
-   "quando": "2026-11-30T09:09:00Z",
-   "lat2": 46.1543295,
-   "lon2": 10.1541791,
-   "a": "Passo Dell aprica",
-   "indicativo": true
   },
   {
    "id": "1b48ac0dfb850202",
@@ -1105,139 +1224,11 @@
    "quando": "2026-11-30T09:09:00Z"
   },
   {
-   "id": "4400c1b63889d76b",
-   "strada": "SS7 Bis Di Terra Di Lavoro",
-   "testo": "lavori di manutenzione a Incrocio Nola A30 Ce-Sa - Sgc Nola-Domitio in direzione Incrocio Pianodardine - SS7 Via Appia",
-   "tipo": "lavori",
-   "quando": "2026-11-30T09:07:00Z"
-  },
-  {
-   "id": "c274bf0ff01e0f5a",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "code causa lavori dalle 06:48 del 30 novembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Svincolo Atri-Pineto in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-11-30T09:07:00Z",
-   "lat": 42.5237485,
-   "lon": 14.1328701,
-   "da": "Pescara N. Citta S.Angelo",
-   "lat2": 42.60722,
-   "lon2": 14.04496,
-   "a": "Atri-Pineto",
-   "indicativo": true,
-   "km": 14.1,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "1072e198d5565e6e",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 10:04 alle 10:49 del 30 novembre 2026 tra Svincolo Candela e Svincolo Lacedonia in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-11-30T09:06:00Z",
-   "lat": 41.15044,
-   "lon": 15.52224,
-   "da": "Candela",
-   "lat2": 41.08162,
-   "lon2": 15.3585,
-   "a": "Lacedonia",
-   "km": 18.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "ce4dd56316a2db73",
    "strada": "SS7 Via Appia",
    "testo": "senso unico alternato causa lavori dalle 22:00 del 1 alle 06:00 del 4 dicembre 2026 a Incrocio Atripalda",
    "tipo": "lavori",
    "quando": "2026-11-30T09:06:00Z",
-   "lat": 40.92662,
-   "lon": 14.82913,
-   "da": "Atripalda"
-  },
-  {
-   "id": "40fd54a61a6980fa",
-   "strada": "SS76 Della Val D esino",
-   "testo": "corsia chiusa causa manifestazione tra 3,465 km dopo Incrocio Metelica - Cerreto D Esi e 3,458 km prima di Incrocio Gola Della Rossa in direzione Incrocio Falconara Alta - SS16 Adriatica",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T09:05:00Z",
-   "lat2": 43.43478,
-   "lon2": 13.01803,
-   "a": "Gola Della Rossa",
-   "dirlat": 42.262098,
-   "dirlon": 14.5002315,
-   "dir": "SS16 Adriatica"
-  },
-  {
-   "id": "c34ec735a5b74886",
-   "strada": "SS106 Jonica",
-   "testo": "traffico rallentato causa lavori di manutenzione tra 1,066 km prima di Incrocio Guardamarina - SS653 Della Valle Del Sinni e 8,699 km dopo Incrocio Rocca Imperiale Marina in direzione Incrocio Reggio Calabria - SS18 Tirrena Inferiore",
-   "tipo": "lavori",
-   "quando": "2026-11-30T09:05:00Z"
-  },
-  {
-   "id": "a47ab23fee61c928",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 10:01 del 30 novembre 2026 tra Svincolo Livorno Centro e Svincolo Livorno Porto in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:04:00Z",
-   "lat": 43.56273,
-   "lon": 10.346,
-   "da": "Livorno Centro",
-   "lat2": 43.5845356,
-   "lon2": 10.3238908,
-   "a": "Livorno Porto",
-   "indicativo": true,
-   "km": 3.6,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "34c8570d2a6d6afe",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa lavori dalle 10:02 alle 10:47 del 30 novembre 2026 tra Svincolo Alessandria Sud e Allacciamento Diram. Predosa-Bettole in direzione Genova Voltri",
-   "tipo": "lavori",
-   "quando": "2026-11-30T09:04:00Z",
-   "lat": 44.87699,
-   "lon": 8.57041,
-   "da": "Alessandria Sud",
-   "lat2": 44.7632379,
-   "lon2": 8.647828,
-   "a": "Predosa-Bettole",
-   "km": 16.9,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "802632b04b9562da",
-   "strada": "SS658 S.S.V. Melfi-Potenza",
-   "testo": "traffico rallentato a Incrocio Melfi - SS401 in direzione Potenza",
-   "tipo": "code",
-   "quando": "2026-11-30T09:03:00Z",
-   "lat": 40.9930865,
-   "lon": 15.6391909,
-   "da": "Melfi - SS401",
-   "indicativo": true,
-   "dirlat": 40.517312,
-   "dirlon": 15.8216088,
-   "dir": "Potenza"
-  },
-  {
-   "id": "f0896b1840eb8790",
-   "strada": "SS655 Bradanica",
-   "testo": "animali morti a Incrocio S.Nicola Di Melfi in direzione Incrocio Foggia - SS16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-11-30T09:01:00Z"
-  },
-  {
-   "id": "8abe6bf39536854e",
-   "strada": "SS7 Via Appia",
-   "testo": "entrata chiusa dalle 22:00 del 1 alle 06:00 del 4 dicembre 2026 tra Incrocio Atripalda e Incrocio Atripalda Nord",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T08:58:00Z",
    "lat": 40.92662,
    "lon": 14.82913,
    "da": "Atripalda"
@@ -5517,24 +5508,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi337322",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Foggia - San Severo (dal km 553.2 al km 551.8) in direzione Autostrada Milano-Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 30/11 05:00 al 30/11 17:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-30T04:00+00:00",
-   "fine": "2026-11-30T16:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.5079549283232,
-   "lon": 15.5619039631349,
-   "da": "Foggia - San Severo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.5161510811995,
-   "lon2": 15.5533013204784,
-   "km": 1.4
   },
   {
    "id": "aspi753119",
@@ -13219,19 +13192,6 @@
    "paese": "Francia",
    "lat2": 45.72784,
    "lon2": 0.32937
-  },
-  {
-   "id": "d6760728c0293fe9",
-   "strada": "N5 (Francia)",
-   "testo": "incidente dalle 09:49 del 30 novembre 2026 alle 11:00 del 30 novembre 2026 · Incidente impliquant 2 VL, prudence · 9788 m a nord di i Rousses · Direzione Suisse - Nyon (da Poligny)",
-   "tipo": "incidente",
-   "quando": "2026-11-30T09:50:59.605+01:00",
-   "corsie": "",
-   "inizio": "2026-11-30T09:49:00+01:00",
-   "fine": "2026-11-30T11:00:00+01:00",
-   "lat": 46.53391,
-   "lon": 6.02532,
-   "paese": "Francia"
   },
   {
    "id": "3da50e378a96941a",
