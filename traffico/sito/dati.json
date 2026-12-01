@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-01T02:22+00:00",
+ "aggiornato": "2026-12-01T02:37+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (499 cantieri)",
-  "Francia": "ok (361 eventi)",
+  "Autostrade (cantieri)": "ok (497 cantieri)",
+  "Francia": "ok (348 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
@@ -26,19 +26,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "e304e1a39ef43e17",
-   "strada": "A1 Firenze-Roma",
-   "testo": "uscita chiusa causa lavori dalle 23:54 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Firenze Impruneta in direzione da Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T22:56:00Z",
-   "lat": 43.72306,
-   "lon": 11.22488,
-   "da": "Firenze Impruneta",
-   "dirlat": 41.913637,
-   "dirlon": 12.5208131,
-   "dir": "da Bologna"
-  },
-  {
    "id": "d27f15866580bbbc",
    "strada": "A4 Brescia-Padova",
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 21:00 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Peschiera in direzione MILANO (Brescia)",
@@ -57,19 +44,6 @@
    "testo": "corsia chiusa causa lavori di manutenzione a Allacciamento 30: Allacciamento Autos. Per Aeroporto Fiumicino",
    "tipo": "chiusura",
    "quando": "2026-11-30T22:51:00Z"
-  },
-  {
-   "id": "0980b37b59738233",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 23:48 del 30 novembre 2026 alle 00:33 del 1 dicembre 2026 tra Svincolo Nola e Allacciamento A1 Milano-Napoli in direzione Caserta",
-   "tipo": "lavori",
-   "quando": "2026-11-30T22:50:00Z",
-   "lat": 40.93571,
-   "lon": 14.49396,
-   "da": "Nola",
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "4fbffceba1eb9364",
@@ -111,21 +85,6 @@
    "lon2": 12.01636,
    "a": "Fabro",
    "km": 145.7
-  },
-  {
-   "id": "e25c918fee298f78",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "mezzi spargisale in azione dalle 21:20 del 30 novembre 2026 tra Svincolo Treviso Nord e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
-   "tipo": "altro",
-   "quando": "2026-11-30T22:31:00Z",
-   "lat": 45.72494,
-   "lon": 12.28581,
-   "da": "Treviso Nord",
-   "lat2": 46.1987776,
-   "lon2": 12.2865915,
-   "a": "Pian Di Vedoia-SS51 Di Alemagna",
-   "indicativo": true,
-   "km": 63.2
   },
   {
    "id": "7b564958fc59cdd3",
@@ -181,6 +140,259 @@
    "dirlat": 45.8399103,
    "dirlon": 8.754179,
    "dir": "Varese"
+  },
+  {
+   "id": "8ac67a638ffa7c15",
+   "strada": "A8 Milano-Varese",
+   "testo": "rampa di accesso chiusa causa lavori dalle 23:14 del 30 novembre 2026 alle 05:00 del 1 dicembre 2026 a Svincolo Castronno in direzione Varese",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T22:15:00Z",
+   "lat": 45.75644,
+   "lon": 8.80875,
+   "da": "Castronno",
+   "dirlat": 45.8399103,
+   "dirlon": 8.754179,
+   "dir": "Varese"
+  },
+  {
+   "id": "32fd82f3d280ec36",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "uscita chiusa causa lavori dalle 23:13 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Doganella in direzione da Pozzuoli",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T22:14:00Z",
+   "lat": 40.87205,
+   "lon": 14.28139,
+   "da": "Doganella",
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "da Pozzuoli"
+  },
+  {
+   "id": "3a8044ea0d984dde",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "mezzi spargisale in azione dalle 23:11 del 30 novembre 2026 tra Svincolo Sesto Calende-Vergiate e Allacciamento A26 Ge Voltri-Gravellona T.",
+   "tipo": "altro",
+   "quando": "2026-11-30T22:14:00Z",
+   "lat": 45.71817,
+   "lon": 8.66785,
+   "da": "Sesto Calende-Vergiate"
+  },
+  {
+   "id": "892796c354020f8d",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "rampa di accesso chiusa causa lavori dalle 23:12 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 a Svincolo Doganella in direzione allacciamento diramazione Capodichino",
+   "tipo": "chiusura",
+   "quando": "2026-11-30T22:14:00Z",
+   "lat": 40.87205,
+   "lon": 14.28139,
+   "da": "Doganella"
+  },
+  {
+   "id": "2e331fa7654b774c",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 03:32 alle 04:17 del 1 dicembre 2026 tra Svincolo Lanciano e Svincolo Val Di Sangro in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-01T02:34:00Z",
+   "lat": 42.2668,
+   "lon": 14.43697,
+   "da": "Lanciano",
+   "lat2": 42.20968,
+   "lon2": 14.49438,
+   "a": "Val Di Sangro",
+   "km": 9.5,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "1d227e4d01562c15",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada causa lavori dalle 03:30 alle 04:15 del 1 dicembre 2026 tra Svincolo Ferrara Nord e Svincolo Altedo in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-01T02:32:00Z",
+   "lat": 44.86831,
+   "lon": 11.56993,
+   "da": "Ferrara Nord",
+   "lat2": 44.69033,
+   "lon2": 11.48172,
+   "a": "Altedo",
+   "km": 25.2,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "e0627bd9deca7544",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 00:01 alle 03:00 del 2 dicembre 2026 a Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione A1 Bologna ramo da Vigevano",
+   "tipo": "chiusura",
+   "quando": "2026-12-01T02:32:00Z"
+  },
+  {
+   "id": "9e9785dec37f13a7",
+   "strada": "A1 Milano-Bologna",
+   "testo": "perdita di carico causa perdita accidentale dalle 03:25 del 1 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-01T02:31:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "lat2": 44.57894,
+   "lon2": 10.98035,
+   "a": "Modena Sud",
+   "km": 15.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "fec3b5f7b8e830b4",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 23:48 del 30 novembre 2026 tra Svincolo Nola e Allacciamento A1 Milano-Napoli in direzione Caserta",
+   "tipo": "lavori",
+   "quando": "2026-12-01T02:31:00Z",
+   "lat": 40.93571,
+   "lon": 14.49396,
+   "da": "Nola",
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "da768855893c4888",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, chiusura nodo causa tratto chiuso dalle 00:01 alle 03:00 del 2 dicembre 2026 a Allacciamento Tangenziale Ovest Di Milano in direzione NORD (A8 Laghi) provenendo da Genova e Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-01T02:30:00Z",
+   "lat": 45.502787,
+   "lon": 9.066088,
+   "da": "Tangenziale Ovest Di Milano",
+   "indicativo": true,
+   "dirlat": 45.6846189,
+   "dirlon": 8.8031103,
+   "dir": "NORD (A8 Laghi)"
+  },
+  {
+   "id": "ad160c2858953ae2",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 03:28 alle 04:13 del 1 dicembre 2026 tra Svincolo Anagni - Fiuggi e Svincolo Ferentino in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-01T02:30:00Z",
+   "lat": 41.72172,
+   "lon": 13.11652,
+   "da": "Anagni - Fiuggi",
+   "lat2": 41.64453,
+   "lon2": 13.25583,
+   "a": "Ferentino",
+   "km": 17.3,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "fd164f2283037178",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 03:28 alle 04:05 del 1 dicembre 2026 tra Svincolo Caianello e Svincolo San Vittore in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-01T02:30:00Z",
+   "lat": 41.30548,
+   "lon": 14.08971,
+   "da": "Caianello",
+   "lat2": 41.43389,
+   "lon2": 13.89468,
+   "a": "San Vittore",
+   "km": 26.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "25ea228c852549dc",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 00:01 alle 03:00 del 2 dicembre 2026 a Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione A1 Bologna ramo da Mi-Lorenteggio",
+   "tipo": "chiusura",
+   "quando": "2026-12-01T02:28:00Z"
+  },
+  {
+   "id": "ba4149a808fa5ca0",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 00:01 alle 03:00 del 2 dicembre 2026 tra Svincolo SS494 Vigevanese Nuova: Lorenteggio e Allacciamento A7 Milano-Genova in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-01T02:28:00Z"
+  },
+  {
+   "id": "00c2abec00848abb",
+   "strada": "A13 Bologna-Padova",
+   "testo": "perdita di carico dalle 03:25 del 1 dicembre 2026 tra Svincolo Occhiobello e Svincolo Rovigo Sud - Villa Marzana in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-01T02:27:00Z",
+   "lat": 44.92331,
+   "lon": 11.59147,
+   "da": "Occhiobello",
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "2c4e4142e05f1585",
+   "strada": "A8 Milano-Varese",
+   "testo": "personale su strada causa lavori dalle 03:26 alle 04:11 del 1 dicembre 2026 tra Svincolo Busto Arsizio e Svincolo Legnano in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-01T02:27:00Z",
+   "lat": 45.63928,
+   "lon": 8.85913,
+   "da": "Busto Arsizio",
+   "lat2": 45.60094,
+   "lon2": 8.9504,
+   "a": "Legnano",
+   "km": 9.9,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "64cbd670e44ee51c",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 00:01 alle 03:00 del 2 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione Allacciamento A8 Milano-Varese",
+   "tipo": "chiusura",
+   "quando": "2026-12-01T02:27:00Z"
+  },
+  {
+   "id": "1cf28ea40009207e",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "personale su strada causa lavori dalle 03:23 alle 04:08 del 1 dicembre 2026 tra Svincolo Castelletto Ticino e Allacciamento A26 Ge Voltri-Gravellona T. in direzione A26 Genova Voltri-Gravellona Toce",
+   "tipo": "lavori",
+   "quando": "2026-12-01T02:25:00Z",
+   "lat": 45.70075,
+   "lon": 8.60839,
+   "da": "Castelletto Ticino",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "f3bd946f494b3c1d",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 00:01 alle 03:00 del 2 dicembre 2026 a Svincolo SP59 Vigevanese Vecchia: Trezzano in direzione A1 Bologna ramo da Vigevano-Mi-P.ta Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-01T02:24:00Z"
+  },
+  {
+   "id": "981b54b63e65af0d",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 03:20 alle 04:05 del 1 dicembre 2026 tra Allacciamento Fiorenzuola e Svincolo Fidenza in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-01T02:22:00Z",
+   "lat": 44.95754,
+   "lon": 9.91092,
+   "da": "Fiorenzuola",
+   "lat2": 44.88795,
+   "lon2": 10.09872,
+   "a": "Fidenza",
+   "km": 20.0,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
   },
   {
    "id": "e09e3cdcff7711e1",
@@ -272,19 +484,6 @@
    "da": "Predosa-Bettole"
   },
   {
-   "id": "27c4e9ba35a2d120",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "personale su strada causa lavori dalle 03:13 alle 03:58 del 1 dicembre 2026 tra Svincolo Via Triumvirato e Svincolo 3 Allacciamento Ramo Verde-Via Emilia in direzione autostrada Milano-Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-01T02:15:00Z",
-   "lat": 44.5245,
-   "lon": 11.29631,
-   "da": "Via Triumvirato",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "d0acea244c31a33f",
    "strada": "A1 Firenze-Roma",
    "testo": "personale su strada causa lavori dalle 03:12 alle 03:57 del 1 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo Firenze Sud",
@@ -333,19 +532,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "c46f18a6d1079656",
-   "strada": "A6 Torino-Savona",
-   "testo": "mancanza di carburante a Area di servizio Rio Ghidone in direzione Savona",
-   "tipo": "altro",
-   "quando": "2026-12-01T02:13:00Z",
-   "lat": 44.55067,
-   "lon": 7.78479,
-   "da": "Rio Ghidone",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
    "id": "29936d5e981168d2",
    "strada": "A1 Firenze-Roma",
    "testo": "personale su strada causa lavori dalle 03:10 alle 03:55 del 1 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
@@ -388,23 +574,6 @@
    "lat2": 43.70285,
    "lon2": 13.21112,
    "a": "Senigallia",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "d8d19b4dea72aa5f",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 03:06 alle 03:51 del 1 dicembre 2026 tra Svincolo San Benedetto Del Tronto e Svincolo Grottammare in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-01T02:09:00Z",
-   "lat": 42.89536,
-   "lon": 13.89621,
-   "da": "San Benedetto Del Tronto",
-   "lat2": 42.9823,
-   "lon2": 13.8621,
-   "a": "Grottammare",
-   "km": 12.1,
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
@@ -634,13 +803,6 @@
    "km": 26.8
   },
   {
-   "id": "7bad8be4bf9c5940",
-   "strada": "SS7 Bis Di Terra Di Lavoro",
-   "testo": "veicolo in fiamme a Incrocio Nola A30 Ce-Sa - Sgc Nola-Domitio in direzione Incrocio Pianodardine - SS7 Via Appia",
-   "tipo": "altro",
-   "quando": "2026-12-01T01:51:00Z"
-  },
-  {
    "id": "0a6d8519cb19872a",
    "strada": "A14 Bologna-Ancona",
    "testo": "personale su strada causa lavori dalle 02:49 alle 03:34 del 1 dicembre 2026 tra Svincolo Marotta-Mondolfo e Allacciamento Fano - Raccordo Per Fossombrone in direzione Bologna",
@@ -703,24 +865,6 @@
    "km": 16.2
   },
   {
-   "id": "8690d07a1528ea95",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 02:38 alle 03:23 del 1 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-01T01:39:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 41.9983273,
-   "lon2": 14.9939366,
-   "a": "Termoli-Molise",
-   "indicativo": true,
-   "km": 23.5,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "b9ba88a4a3da67dc",
    "strada": "A1 Milano-Bologna",
    "testo": "personale su strada causa lavori dalle 02:38 alle 03:23 del 1 dicembre 2026 tra Svincolo Sasso Marconi e Allacciamento Ramo Casalecchio in direzione Bologna",
@@ -734,23 +878,6 @@
    "a": "Ramo Casalecchio",
    "indicativo": true,
    "km": 19.5,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "823e935c87a5416d",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada causa lavori dalle 02:36 alle 03:21 del 1 dicembre 2026 tra Svincolo Altedo e Svincolo Bologna Interporto in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-01T01:37:00Z",
-   "lat": 44.69033,
-   "lon": 11.48172,
-   "da": "Altedo",
-   "lat2": 44.58848,
-   "lon2": 11.40217,
-   "a": "Bologna Interporto",
-   "km": 15.5,
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
@@ -858,23 +985,6 @@
    "lat2": 43.52657,
    "lon2": 13.51987,
    "a": "Ancona Sud"
-  },
-  {
-   "id": "8dccc8ca4120d7a6",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 02:14 alle 02:59 del 1 dicembre 2026 tra Svincolo San Vittore e Svincolo Capua in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-01T01:16:00Z",
-   "lat": 41.43389,
-   "lon": 13.89468,
-   "da": "San Vittore",
-   "lat2": 41.16377,
-   "lon2": 14.17859,
-   "a": "Capua",
-   "km": 45.9,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "15ae202b9de4cd16",
@@ -1060,45 +1170,11 @@
    "a": "Cerveteri-Ladispoli"
   },
   {
-   "id": "99165559c5ab0bd6",
-   "strada": "A19 Palermo-Catania",
-   "testo": "corsia chiusa causa lavori di manutenzione a Svincolo Villabate in direzione Catania",
-   "tipo": "chiusura",
-   "quando": "2026-12-01T00:05:00Z",
-   "lat": 38.0832,
-   "lon": 13.4445,
-   "da": "Villabate",
-   "dirlat": 37.5023612,
-   "dirlon": 15.0873718,
-   "dir": "Catania"
-  },
-  {
-   "id": "214efb44d6fe4cac",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 00:58 del 1 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-01T00:00:00Z"
-  },
-  {
    "id": "e521c9fc892b87da",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "lavori tra Svincolo SP3 Brugherio: Cologno M. Nord e Svincolo SP113 Cernusco Sul Naviglio in direzione Svincolo Lecco",
    "tipo": "lavori",
    "quando": "2026-11-30T23:59:00Z"
-  },
-  {
-   "id": "a4891a2b4f01560e",
-   "strada": "A7 Milano-Genova",
-   "testo": "chiusura notturna, chiusura nodo causa tratto chiuso dalle 00:01 del 1 alle 03:00 del 2 dicembre 2026 a Allacciamento Tangenziale Ovest Di Milano in direzione NORD (A8 Laghi) provenendo da Genova e Milano",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T23:55:00Z",
-   "lat": 45.502787,
-   "lon": 9.066088,
-   "da": "Tangenziale Ovest Di Milano",
-   "indicativo": true,
-   "dirlat": 45.6846189,
-   "dirlon": 8.8031103,
-   "dir": "NORD (A8 Laghi)"
   },
   {
    "id": "7e93576d4c35fbc0",
@@ -1135,27 +1211,6 @@
    "quando": "2026-11-30T23:46:00Z"
   },
   {
-   "id": "9a287f957439f609",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 00:01 del 1 alle 03:00 del 2 dicembre 2026 a Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione A1 Bologna ramo da Mi-Lorenteggio",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T23:42:00Z"
-  },
-  {
-   "id": "baecd90fc8d44626",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 00:01 del 1 alle 03:00 del 2 dicembre 2026 a Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione A1 Bologna ramo da Vigevano",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T23:39:00Z"
-  },
-  {
-   "id": "3ecc9dff03ce44f3",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 00:01 del 1 alle 03:00 del 2 dicembre 2026 a Svincolo SP59 Vigevanese Vecchia: Trezzano in direzione A1 Bologna ramo da Vigevano-Mi-P.ta Genova",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T23:36:00Z"
-  },
-  {
    "id": "81036fc185d9a224",
    "strada": "A16 Napoli-Canosa",
    "testo": "pioggia dalle 00:26 del 1 dicembre 2026 tra Svincolo Baiano e Svincolo Benevento - Raccordo Di Benevento",
@@ -1164,30 +1219,6 @@
    "lat": 40.94132,
    "lon": 14.6156,
    "da": "Baiano"
-  },
-  {
-   "id": "ed69cea302a53a5a",
-   "strada": "A13 Bologna-Padova",
-   "testo": "tratto chiuso causa lavori dalle 00:26 alle 05:00 del 1 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Altedo in direzione Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T23:27:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "lat2": 44.69033,
-   "lon2": 11.48172,
-   "a": "Altedo",
-   "km": 15.5,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "fb029b8f687e15ca",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 00:01 del 1 alle 03:00 del 2 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T23:17:00Z"
   },
   {
    "id": "4e4f85e48b7568a2",
@@ -1201,13 +1232,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "1d41c68ccd95e2ed",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 00:01 del 1 alle 03:00 del 2 dicembre 2026 tra Svincolo SS494 Vigevanese Nuova: Lorenteggio e Allacciamento A7 Milano-Genova in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T23:12:00Z"
   },
   {
    "id": "4dbf9fbaa6f32cc7",
@@ -1254,21 +1278,6 @@
    "lat": 45.1799711,
    "lon": 9.5793471,
    "da": "Casalpusterlengo - Ospedaletto Lodigiano"
-  },
-  {
-   "id": "8080393fff6183c0",
-   "strada": "A7 Milano-Genova",
-   "testo": "mezzi spargisale in azione dalle 23:09 del 30 novembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Genova Bolzaneto",
-   "tipo": "altro",
-   "quando": "2026-11-30T23:07:00Z",
-   "lat": 44.7255798,
-   "lon": 8.8547001,
-   "da": "Serravalle Scrivia",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "indicativo": true,
-   "km": 34.5
   },
   {
    "id": "618ffe517c9b3e58",
@@ -8807,27 +8816,6 @@
    "dir": "Pozzuoli"
   },
   {
-   "id": "aspi853710",
-   "strada": "A13 Bologna-Padova (Autostrade)",
-   "testo": "cantiere tra Altedo - Bologna Interporto (dal km 19.5 al km 16.5) in direzione Bologna: corsia unica (barriera di sicurezza), limite 60 km/h · dal 30/11 21:00 al 01/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-30T20:00+00:00",
-   "fine": "2026-12-01T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.6761875175767,
-   "lon": 11.4703482930157,
-   "da": "Altedo - Bologna Interporto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.6586894619343,
-   "lon2": 11.4536446170758,
-   "km": 3.0,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "aspi853541",
    "strada": "A13 Bologna-Padova (Autostrade)",
    "testo": "cantiere tra Altedo - Ferrara Nord (dal km 30.5 al km 33.8) in direzione Padova: corsia unica (barriera di sicurezza), limite 60 km/h · dal 30/11 22:00 al 01/12 06:00",
@@ -9330,24 +9318,6 @@
    "dirlat": 42.0387539,
    "dirlon": 11.917814,
    "dir": "Ss1 Aurelia"
-  },
-  {
-   "id": "aspi1009282",
-   "strada": "A8 Milano-Varese (Autostrade)",
-   "testo": "cantiere tra Castelletto Ticino - Allac. A26 Ge Pra'-Gravellona T. (dal km 19.0 al km 21.4) in direzione Autostrada Dei Trafori: riduzione a 2 corsie (barriera di sicurezza), limite 90 km/h · dal 30/11 21:00 al 01/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-30T20:00+00:00",
-   "fine": "2026-12-01T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 45.7044322526309,
-   "lon": 8.59332558102039,
-   "da": "Castelletto Ticino - Allac. A26 Ge Pra'-Gravellona T.",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.7074676677262,
-   "lon2": 8.56490839390014,
-   "km": 2.4
   },
   {
    "id": "aspi966296",
@@ -15131,19 +15101,6 @@
    "lon2": 3.01335
   },
   {
-   "id": "724d6a6e2aeaecd6",
-   "strada": "A7 (Francia)",
-   "testo": "incidente dalle 20:44 del 30 novembre 2026 · 781 m a sud di Berre-Rognac · Direzione Lyon (da Marseille)",
-   "tipo": "incidente",
-   "quando": "2026-11-30T20:44:46.331+01:00",
-   "corsie": "",
-   "inizio": "2026-11-30T20:44:38.935000+01:00",
-   "fine": "",
-   "lat": 43.48873,
-   "lon": 5.2406,
-   "paese": "Francia"
-  },
-  {
    "id": "6e8ea23f78d11982",
    "strada": "A150 (Francia)",
    "testo": "lavori dalle 20:45 del 30 novembre 2026 · Da 1708 m a nord di 28604 fino a 1270 m a sud di La Vaupalière · Direzione Barentin (da Rouen)",
@@ -15691,36 +15648,6 @@
    "lon2": 5.42645
   },
   {
-   "id": "c578d2e691bf08ff",
-   "strada": "A630 (Francia)",
-   "testo": "lavori dalle 21:34 del 30 novembre 2026 · Da 57 m a sud di Aéroport di Bordeaux - Mérigna fino a 1156 m a nord di Saint-Jean di Illac",
-   "tipo": "lavori",
-   "quando": "2026-11-30T21:36:24.320+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-11-30T21:34:27.258000+01:00",
-   "fine": "",
-   "lat": 44.81734,
-   "lon": -0.6733,
-   "paese": "Francia",
-   "lat2": 44.83158,
-   "lon2": -0.67631
-  },
-  {
-   "id": "0258e275594924fd",
-   "strada": "A630 (Francia)",
-   "testo": "lavori dalle 21:36 del 30 novembre 2026 · Da 1156 m a nord di Saint-Jean di Illac fino a 55 m a sud di Aéroport di Bordeaux - Mérigna",
-   "tipo": "lavori",
-   "quando": "2026-11-30T21:36:24.320+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-11-30T21:36:21.066000+01:00",
-   "fine": "",
-   "lat": 44.83157,
-   "lon": -0.67613,
-   "paese": "Francia",
-   "lat2": 44.81736,
-   "lon2": -0.67313
-  },
-  {
    "id": "035f0c04d4780bc5",
    "strada": "A50 (Francia)",
    "testo": "lavori dalle 21:43 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 · Chiusura di LA traffico · Da 171 m a ovest di La Penne-sur-Huveaune fino a 0 m a est di Menpenti · Direzione Marseille (da Toulon)",
@@ -15749,49 +15676,6 @@
    "paese": "Francia",
    "lat2": 43.28585,
    "lon2": 5.51203
-  },
-  {
-   "id": "f85d30fff3de637c",
-   "strada": "N814 (Francia)",
-   "testo": "lavori dalle 20:36 del 30 novembre 2026 · Lavori di costruzione · Da 1154 m a ovest di Caen Porte di Paris fino a 646 m a est di Caen Montalivet",
-   "tipo": "lavori",
-   "quando": "2026-11-30T21:54:04.752+01:00",
-   "corsie": "",
-   "inizio": "2026-11-30T20:36:19.220000+01:00",
-   "fine": "",
-   "lat": 49.17946,
-   "lon": -0.3222,
-   "paese": "Francia",
-   "lat2": 49.17584,
-   "lon2": -0.3138
-  },
-  {
-   "id": "51098a001db7803f",
-   "strada": "N814 (Francia)",
-   "testo": "segnalazione dalle 20:39 del 30 novembre 2026 · 184 m a ovest di Caen Pays di Auge",
-   "tipo": "altro",
-   "quando": "2026-11-30T21:54:04.752+01:00",
-   "corsie": "",
-   "inizio": "2026-11-30T20:39:43.868000+01:00",
-   "fine": "",
-   "lat": 49.16305,
-   "lon": -0.30657,
-   "paese": "Francia"
-  },
-  {
-   "id": "fbfdc46232573f87",
-   "strada": "N814 (Francia)",
-   "testo": "lavori dalle 20:36 del 30 novembre 2026 · Lavori di costruzione · Da 655 m a est di Caen Vallée Sèche fino a 104 m a ovest di Caen Pays di Auge",
-   "tipo": "lavori",
-   "quando": "2026-11-30T21:54:04.752+01:00",
-   "corsie": "",
-   "inizio": "2026-11-30T20:36:19.220000+01:00",
-   "fine": "",
-   "lat": 49.16366,
-   "lon": -0.30602,
-   "paese": "Francia",
-   "lat2": 49.15948,
-   "lon2": -0.30985
   },
   {
    "id": "05a06b2182270148",
@@ -15835,36 +15719,6 @@
    "lat": 43.28379,
    "lon": 5.40265,
    "paese": "Francia"
-  },
-  {
-   "id": "f51c025a496e8dff",
-   "strada": "N10 (Francia)",
-   "testo": "strada chiusa dalle 22:21 del 30 novembre 2026 · Da 1136 m a sud di Carrefour di la Ville Dieu fino a 5607 m a nord di 23139 · Direzione Espagne - San Sebastián (da Paris)",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T22:22:04.857+01:00",
-   "corsie": "carreggiata chiusa",
-   "inizio": "2026-11-30T22:21:05+01:00",
-   "fine": "",
-   "lat": 48.75794,
-   "lon": 1.94431,
-   "paese": "Francia",
-   "lat2": 48.7595,
-   "lon2": 1.95187
-  },
-  {
-   "id": "d962f68762b66288",
-   "strada": "N10 (Francia)",
-   "testo": "lavori dalle 22:20 del 30 novembre 2026 · Da 1136 m a sud di Carrefour di la Ville Dieu fino a 5607 m a nord di 23139 · Direzione Espagne - San Sebastián (da Paris)",
-   "tipo": "lavori",
-   "quando": "2026-11-30T22:22:04.857+01:00",
-   "corsie": "",
-   "inizio": "2026-11-30T22:20:37+01:00",
-   "fine": "",
-   "lat": 48.75794,
-   "lon": 1.94431,
-   "paese": "Francia",
-   "lat2": 48.7595,
-   "lon2": 1.95187
   },
   {
    "id": "2c813b27d2571838",
@@ -16069,60 +15923,6 @@
    "lon2": 5.07514
   },
   {
-   "id": "b6730a26b2aa4f80",
-   "strada": "A660 (Francia)",
-   "testo": "incidente dalle 23:06 del 30 novembre 2026 · 1158 m a est di La Hume · Fuori dalle corsie di marcia · Direzione Arcachon (da Bordeaux)",
-   "tipo": "incidente",
-   "quando": "2026-11-30T23:07:24.759+01:00",
-   "corsie": "",
-   "inizio": "2026-11-30T23:06:33.737000+01:00",
-   "fine": "",
-   "lat": 44.61431,
-   "lon": -1.08791,
-   "paese": "Francia"
-  },
-  {
-   "id": "ef0db611ceb9290e",
-   "strada": "A660 (Francia)",
-   "testo": "segnalazione dalle 23:06 del 30 novembre 2026 · 1158 m a est di La Hume · Fuori dalle corsie di marcia · Direzione Arcachon (da Bordeaux)",
-   "tipo": "altro",
-   "quando": "2026-11-30T23:07:24.759+01:00",
-   "corsie": "",
-   "inizio": "2026-11-30T23:06:33.737000+01:00",
-   "fine": "",
-   "lat": 44.61431,
-   "lon": -1.08791,
-   "paese": "Francia"
-  },
-  {
-   "id": "59ddb2f730e5051a",
-   "strada": "A55 (Francia)",
-   "testo": "strada chiusa dalle 22:37 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 · 84 m a est di i Pennes Mirabeau · Direzione Martigues (da Marseille)",
-   "tipo": "chiusura",
-   "quando": "2026-11-30T23:30:09.127+01:00",
-   "corsie": "carreggiata chiusa",
-   "inizio": "2026-11-30T22:37:50.452000+01:00",
-   "fine": "2026-12-01T06:00:00+01:00",
-   "lat": 43.3996,
-   "lon": 5.29307,
-   "paese": "Francia"
-  },
-  {
-   "id": "d8d4eb64dc7d95cf",
-   "strada": "A55 (Francia)",
-   "testo": "lavori dalle 22:37 del 30 novembre 2026 alle 06:00 del 1 dicembre 2026 · Chiusura di LA traffico · Da 0 m a ovest di La Joliette fino a 84 m a est di i Pennes Mirabeau · Direzione Martigues (da Marseille)",
-   "tipo": "lavori",
-   "quando": "2026-11-30T23:30:09.127+01:00",
-   "corsie": "",
-   "inizio": "2026-11-30T22:37:55.373000+01:00",
-   "fine": "2026-12-01T06:00:00+01:00",
-   "lat": 43.3996,
-   "lon": 5.29307,
-   "paese": "Francia",
-   "lat2": 43.31264,
-   "lon2": 5.36819
-  },
-  {
    "id": "da5af0ce266cd24e",
    "strada": "N106 (Francia)",
    "testo": "incidente dalle 22:56 del 30 novembre 2026 · 2470 m a est di i Salles-du-Gardon",
@@ -16201,19 +16001,6 @@
    "paese": "Francia"
   },
   {
-   "id": "79c1d23b6da3caca",
-   "strada": "N104 (Francia)",
-   "testo": "incidente dalle 01:26 del 1 dicembre 2026 · Su 0 m · 1781 m a ovest di Sainte-Geneviève-des-Bois · Direzione Villiers-Adam (da i Ulis)",
-   "tipo": "incidente",
-   "quando": "2026-12-01T01:26:41.174+01:00",
-   "corsie": "",
-   "inizio": "2026-12-01T01:26:04+01:00",
-   "fine": "",
-   "lat": 48.625,
-   "lon": 2.31771,
-   "paese": "Francia"
-  },
-  {
    "id": "0c7862d543dabc63",
    "strada": "A21 (Francia)",
    "testo": "lavori dalle 01:26 del 1 dicembre 2026 · Da 242 m a ovest di Douvrin fino a 3379 m a est di Grenay · Direzione Aix-Noulette (A26) (da Douchy-les-Mines (A2))",
@@ -16227,47 +16014,6 @@
    "paese": "Francia",
    "lat2": 50.45107,
    "lon2": 2.82773
-  },
-  {
-   "id": "ae0de0756b06207e",
-   "strada": "A55 (Francia)",
-   "testo": "incidente dalle 01:51 del 1 dicembre 2026 · 975 m a est di Martigues centro · Fuori dalle corsie di marcia · Direzione Martigues (da Marseille)",
-   "tipo": "incidente",
-   "quando": "2026-12-01T01:52:19.077+01:00",
-   "corsie": "",
-   "inizio": "2026-12-01T01:51:48.457000+01:00",
-   "fine": "",
-   "lat": 43.39956,
-   "lon": 5.09354,
-   "paese": "Francia"
-  },
-  {
-   "id": "e1e233d59429e621",
-   "strada": "A7 (Francia)",
-   "testo": "incidente dalle 01:55 del 1 dicembre 2026 · 767 m a sud di i Aygalades · Direzione Lyon (da Marseille)",
-   "tipo": "incidente",
-   "quando": "2026-12-01T01:55:45.715+01:00",
-   "corsie": "",
-   "inizio": "2026-12-01T01:55:18.678000+01:00",
-   "fine": "",
-   "lat": 43.35841,
-   "lon": 5.36261,
-   "paese": "Francia"
-  },
-  {
-   "id": "54fe325e77ee4479",
-   "strada": "A1 (Francia)",
-   "testo": "incidente dalle 02:00 del 1 dicembre 2026 · Da 1096 m a nord di Ronchin - Lezennes fino a 7 m a sud di Lille Ronchin · Fuori dalle corsie di marcia · Direzione Lille (da Paris)",
-   "tipo": "incidente",
-   "quando": "2026-12-01T02:00:40.252+01:00",
-   "corsie": "",
-   "inizio": "2026-12-01T02:00:17+01:00",
-   "fine": "",
-   "lat": 50.61542,
-   "lon": 3.08449,
-   "paese": "Francia",
-   "lat2": 50.61373,
-   "lon2": 3.08676
   },
   {
    "id": "6bc773416727b6a8",
@@ -16285,21 +16031,6 @@
    "lon2": 3.32175
   },
   {
-   "id": "2528ae18c44e93b1",
-   "strada": "A27 (Francia)",
-   "testo": "incidente dalle 02:11 del 1 dicembre 2026 · Da 6155 m a ovest di Baisieux - Camphin-en-Pévèle fino a 821 m a est di Lille-Quatre-Cantons · Fuori dalle corsie di marcia · Direzione Lille (da Belgique - Tournai)",
-   "tipo": "incidente",
-   "quando": "2026-12-01T02:12:13.008+01:00",
-   "corsie": "",
-   "inizio": "2026-12-01T02:11:32+01:00",
-   "fine": "",
-   "lat": 50.59898,
-   "lon": 3.17851,
-   "paese": "Francia",
-   "lat2": 50.6,
-   "lon2": 3.19476
-  },
-  {
    "id": "87ec17bab5d9ff74",
    "strada": "A63 (Francia)",
    "testo": "lavori dalle 20:50 del 30 novembre 2026 · 2618 m a nord di 12918 · Direzione Biriatou – Espagne (da Bordeaux)",
@@ -16310,6 +16041,60 @@
    "fine": "",
    "lat": 44.73383,
    "lon": -0.72131,
+   "paese": "Francia"
+  },
+  {
+   "id": "b6f5216d13b11361",
+   "strada": "Strada (Francia)",
+   "testo": "lavori dalle 02:37 del 1 dicembre 2026 · 193 m a sud di Kœnig · Fuori dalle corsie di marcia · Su rampa di entrata",
+   "tipo": "lavori",
+   "quando": "2026-12-01T02:37:33.536+01:00",
+   "corsie": "",
+   "inizio": "2026-12-01T02:37:31.473000+01:00",
+   "fine": "",
+   "lat": 49.17621,
+   "lon": -0.4288,
+   "paese": "Francia"
+  },
+  {
+   "id": "1b6f965a0e02930c",
+   "strada": "Strada (Francia)",
+   "testo": "incidente dalle 02:57 del 1 dicembre 2026 · 1190 m a ovest di Gennevilliers centro · Su rampa di uscita · Direzione Versailles (da Rueil-Malmaison)",
+   "tipo": "incidente",
+   "quando": "2026-12-01T02:58:04.005+01:00",
+   "corsie": "",
+   "inizio": "2026-12-01T02:57:35+01:00",
+   "fine": "",
+   "lat": 48.93509,
+   "lon": 2.26618,
+   "paese": "Francia"
+  },
+  {
+   "id": "258d97efeb18b0e9",
+   "strada": "N66 (Francia)",
+   "testo": "condizioni meteo dalle 03:00 del 1 dicembre 2026 · Traitement in corso · Da 738 m a est di Saint-Maurice-sur-Moselle fino a 783 m a ovest di Morschwiller-le-Bas",
+   "tipo": "meteo",
+   "quando": "2026-12-01T03:00:04.949+01:00",
+   "corsie": "",
+   "inizio": "2026-12-01T03:00:02.006000+01:00",
+   "fine": "",
+   "lat": 47.88952,
+   "lon": 6.8972,
+   "paese": "Francia",
+   "lat2": 47.87305,
+   "lon2": 6.78941
+  },
+  {
+   "id": "aeb4c121658f333a",
+   "strada": "N13 (Francia)",
+   "testo": "segnalazione dalle 03:08 del 1 dicembre 2026 · 4690 m a est di La Cambe - Vouilly · Fuori dalle corsie di marcia · Direzione Cherbourg (da Paris)",
+   "tipo": "altro",
+   "quando": "2026-12-01T03:08:21.634+01:00",
+   "corsie": "",
+   "inizio": "2026-12-01T03:08:19.063000+01:00",
+   "fine": "",
+   "lat": 49.34042,
+   "lon": -0.94542,
    "paese": "Francia"
   }
  ]
