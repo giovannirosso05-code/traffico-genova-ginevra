@@ -1,13 +1,147 @@
 {
- "aggiornato": "2026-12-01T23:24+00:00",
+ "aggiornato": "2026-12-01T23:39+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (480 cantieri)",
+  "Autostrade (cantieri)": "ok (479 cantieri)",
   "Francia": "ok (386 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "2ff03dc11ad4d145",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "lavori tra 4,768 km dopo Svincolo Arma Di Taggia e 3,6 km prima di Svincolo Sanremo Ovest in direzione Ventimiglia",
+   "tipo": "lavori",
+   "quando": "2026-12-01T23:38:00Z",
+   "lat": 43.85035,
+   "lon": 7.83905,
+   "da": "Arma Di Taggia",
+   "lat2": 43.8170397,
+   "lon2": 7.7750646,
+   "a": "Sanremo Ovest",
+   "indicativo": true,
+   "km": 7.6,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "7e3525b9297a2d6e",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "lavori tra Svincolo Paullo: SS415 Paullese-SS10 Padana Inferiore e Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana in direzione Svincolo Lecco",
+   "tipo": "lavori",
+   "quando": "2026-12-01T23:36:00Z"
+  },
+  {
+   "id": "9dd441650113291f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa incidente dalle 00:35 del 2 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo Firenze Impruneta in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-01T23:36:00Z",
+   "lat": 43.77666,
+   "lon": 11.1617,
+   "da": "Firenze Scandicci",
+   "lat2": 43.72306,
+   "lon2": 11.22488,
+   "a": "Firenze Impruneta",
+   "km": 9.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "ce5e003f1bb2e991",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 00:31 alle 01:16 del 2 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento A24 Roma-Teramo in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-01T23:33:00Z",
+   "lat": 41.96629,
+   "lon": 12.69807,
+   "da": "Guidonia - Montecelio",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "2b485ed75988a46f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 00:30 del 2 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo Firenze Impruneta in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-01T23:32:00Z",
+   "lat": 43.77666,
+   "lon": 11.1617,
+   "da": "Firenze Scandicci",
+   "lat2": 43.72306,
+   "lon2": 11.22488,
+   "a": "Firenze Impruneta",
+   "km": 9.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "695002b41bbab943",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Felizzano e Svincolo Alessandria Ovest",
+   "tipo": "meteo",
+   "quando": "2026-12-01T23:28:00Z",
+   "lat": 44.90881,
+   "lon": 8.40392,
+   "da": "Felizzano",
+   "lat2": 44.93857,
+   "lon2": 8.58071,
+   "a": "Alessandria Ovest",
+   "km": 17.2
+  },
+  {
+   "id": "a5874ed8b8b3c509",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa lavori dalle 00:26 alle 01:11 del 2 dicembre 2026 tra Svincolo Carpugnino e Svincolo Meina in direzione Genova Voltri",
+   "tipo": "lavori",
+   "quando": "2026-12-01T23:28:00Z",
+   "lat": 45.85493,
+   "lon": 8.53647,
+   "da": "Carpugnino",
+   "lat2": 45.77517,
+   "lon2": 8.49979,
+   "a": "Meina",
+   "km": 11.2,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "d5c41309382a6e65",
+   "strada": "A24 Roma-Teramo",
+   "testo": "mezzi spargisale in azione dalle 00:12 del 2 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Colledara-San Gabriele",
+   "tipo": "altro",
+   "quando": "2026-12-01T23:25:00Z",
+   "lat": 42.08735,
+   "lon": 13.05826,
+   "da": "Carsoli-Oricola",
+   "lat2": 42.5303,
+   "lon2": 13.65995,
+   "a": "Colledara-San Gabriele",
+   "km": 83.8
+  },
+  {
+   "id": "0c74acf6f6c8b41a",
+   "strada": "A25 Torano-Pescara",
+   "testo": "mezzi spargisale in azione dalle 23:59 del 1 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Sulmona-Pratola Peligna",
+   "tipo": "altro",
+   "quando": "2026-12-01T23:25:00Z",
+   "lat2": 42.10791,
+   "lon2": 13.86504,
+   "a": "Sulmona-Pratola Peligna"
+  },
+  {
+   "id": "fbf0623838d7138c",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "mezzi spargisale in azione dalle 00:24 del 2 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
+   "tipo": "altro",
+   "quando": "2026-12-01T23:25:00Z"
+  },
   {
    "id": "6f31233eb96ae2ed",
    "strada": "A14 Bologna-Ancona",
@@ -24,20 +158,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "68ca3a71cc9b210c",
-   "strada": "A24 Roma-Teramo",
-   "testo": "mezzi spargisale in azione dalle 00:12 del 2 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo Colledara-San Gabriele",
-   "tipo": "altro",
-   "quando": "2026-12-01T23:24:00Z",
-   "lat": 42.17292,
-   "lon": 13.28013,
-   "da": "Valle Del Salto",
-   "lat2": 42.5303,
-   "lon2": 13.65995,
-   "a": "Colledara-San Gabriele",
-   "km": 60.6
   },
   {
    "id": "a0ea8f208c417c7d",
@@ -97,19 +217,6 @@
    "lon2": 14.0671779,
    "a": "Roccaraso - SS84 Frentana",
    "indicativo": true
-  },
-  {
-   "id": "a135c695eaa18c26",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "personale su strada causa lavori dalle 00:12 alle 00:57 del 2 dicembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Treviso Nord in direzione Venezia",
-   "tipo": "lavori",
-   "quando": "2026-12-01T23:14:00Z",
-   "lat2": 45.72494,
-   "lon2": 12.28581,
-   "a": "Treviso Nord",
-   "dirlat": 45.4371908,
-   "dirlon": 12.3345898,
-   "dir": "Venezia"
   },
   {
    "id": "017c5edcb202ee3d",
@@ -263,38 +370,6 @@
    "dir": "Livorno"
   },
   {
-   "id": "028178c6652d0ced",
-   "strada": "A25 Torano-Pescara",
-   "testo": "mezzi spargisale in azione dalle 23:59 del 1 dicembre 2026 tra Svincolo Avezzano e Svincolo Sulmona-Pratola Peligna",
-   "tipo": "altro",
-   "quando": "2026-12-01T23:01:00Z",
-   "lat": 42.05786,
-   "lon": 13.41163,
-   "da": "Avezzano",
-   "lat2": 42.10791,
-   "lon2": 13.86504,
-   "a": "Sulmona-Pratola Peligna",
-   "km": 45.4
-  },
-  {
-   "id": "fe663abd73e8c79d",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 23:58 del 1 alle 00:43 del 2 dicembre 2026 tra Svincolo Castel S.Pietro e Allacciamento Diramazione Per Ravenna in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-01T23:00:00Z",
-   "lat": 43.3197151,
-   "lon": 13.1301735,
-   "da": "Castel S.Pietro",
-   "lat2": 44.4107202,
-   "lon2": 12.1078116,
-   "a": "Per Ravenna",
-   "indicativo": true,
-   "km": 175.7,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "fb2a9c4f63937ddb",
    "strada": "A14 Ramo Casalecchio",
    "testo": "tratto chiuso causa lavori dalle 22:07 del 1 alle 05:00 del 2 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
@@ -329,23 +404,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "c6a380d189f2a97d",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 23:52 del 1 alle 00:37 del 2 dicembre 2026 tra Svincolo Cesena Nord e Svincolo Cesena in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-01T22:55:00Z",
-   "lat": 44.188,
-   "lon": 12.22421,
-   "da": "Cesena Nord",
-   "lat2": 44.16788,
-   "lon2": 12.2888,
-   "a": "Cesena",
-   "km": 6.7,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "6c9c710f76752669",
    "strada": "A1 Milano-Bologna",
    "testo": "mezzi spargisale in azione dalle 19:23 del 1 dicembre 2026 tra Svincolo Piacenza Nord e Svincolo Terre di Canossa - Campegine",
@@ -358,23 +416,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 132.6
-  },
-  {
-   "id": "54cf2c85f1379c78",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 23:53 del 1 alle 00:38 del 2 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Nord in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-01T22:55:00Z",
-   "lat": 41.97093,
-   "lon": 12.69643,
-   "da": "Guidonia - Montecelio",
-   "lat2": 42.16898,
-   "lon2": 12.61242,
-   "a": "Roma Nord",
-   "km": 27.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "36540d0c8ee8d573",
@@ -429,19 +470,6 @@
    "dir": "G.r.a"
   },
   {
-   "id": "4132d220d289cf50",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 23:44 del 1 alle 00:29 del 2 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Nola in direzione Salerno",
-   "tipo": "lavori",
-   "quando": "2026-12-01T22:45:00Z",
-   "lat2": 40.93571,
-   "lon2": 14.49396,
-   "a": "Nola",
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
    "id": "7f0eb5945829ad10",
    "strada": "A1 Firenze-Roma",
    "testo": "area di servizio chiusa causa lavori dalle 23:43 del 1 alle 06:00 del 2 dicembre 2026 a Area di servizio Flaminia in direzione Roma",
@@ -472,33 +500,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "1f1913b2179220b9",
-   "strada": "A35 BreBeMi",
-   "testo": "temperature in calo tra Svincolo Romano di Lombardia e Allacciamento A58",
-   "tipo": "altro",
-   "quando": "2026-12-01T22:44:00Z",
-   "lat": 45.48977,
-   "lon": 9.74133,
-   "da": "Romano di Lombardia"
-  },
-  {
-   "id": "ecf8cd32e7332da1",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 23:38 del 1 alle 00:23 del 2 dicembre 2026 tra Svincolo Ceprano e Svincolo Frosinone in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-01T22:42:00Z",
-   "lat": 41.54494,
-   "lon": 13.48605,
-   "da": "Ceprano",
-   "lat2": 41.6187,
-   "lon2": 13.31508,
-   "a": "Frosinone",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "0eb139c6ded726f5",
    "strada": "A4 Milano-Brescia",
    "testo": "incidente dalle 23:38 del 1 dicembre 2026 a Barriera Di Milano Est in direzione Milano",
@@ -510,20 +511,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "695002b41bbab943",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Felizzano e Svincolo Alessandria Ovest",
-   "tipo": "meteo",
-   "quando": "2026-12-01T22:37:00Z",
-   "lat": 44.90881,
-   "lon": 8.40392,
-   "da": "Felizzano",
-   "lat2": 44.93857,
-   "lon2": 8.58071,
-   "a": "Alessandria Ovest",
-   "km": 17.2
   },
   {
    "id": "37f92d7b2c5fe161",
@@ -869,20 +856,6 @@
    "lat": 44.88795,
    "lon": 10.09872,
    "da": "Fidenza"
-  },
-  {
-   "id": "7372331b23588fae",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "personale su strada causa lavori dalle 23:02 alle 23:47 del 1 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 8 Fiera-Via Michelino in direzione autostrada Bologna-Taranto",
-   "tipo": "lavori",
-   "quando": "2026-12-01T22:04:00Z",
-   "lat": 44.5204686,
-   "lon": 11.3228727,
-   "da": "5 Bologna Quartiere Lame",
-   "indicativo": true,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "fc2dff3a751b567f",
@@ -1306,6 +1279,13 @@
    "a": "Genova Bolzaneto",
    "indicativo": true,
    "km": 34.5
+  },
+  {
+   "id": "d7d4982bb27e26f0",
+   "strada": "A26 Diramazione Predosa-Bettole",
+   "testo": "mezzi spargisale in azione dalle 22:31 del 1 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
+   "tipo": "altro",
+   "quando": "2026-12-01T21:33:00Z"
   },
   {
    "id": "ada13f8f048a08b1",
@@ -5351,24 +5331,6 @@
    "km": 5.6
   },
   {
-   "id": "aspi556353",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Senigallia - Marotta-Mondolfo (dal km 188.5 al km 187.6) in direzione Autostrada Milano-Napoli: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 01/12 21:00 al 02/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-01T20:00+00:00",
-   "fine": "2026-12-02T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.7407527623746,
-   "lon": 13.1668160863395,
-   "da": "Senigallia - Marotta-Mondolfo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.7436073353885,
-   "lon2": 13.1628868746006,
-   "km": 0.9
-  },
-  {
    "id": "aspi831359",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Sasso Marconi - Sasso Marconi Nord (dal km 210.1 al km 206.0) in direzione Milano: riduzione a 2 corsie (galleria altri interventi), limite 90 km/h · dal 14/05/2026 21:00 al 31/12/2028 21:00",
@@ -5733,6 +5695,27 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
+  },
+  {
+   "id": "aspi1009310",
+   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
+   "testo": "cantiere tra Svincolo Di Carpugnino - Meina (dal km 172.1 al km 171.8) in direzione Genova Voltri: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 01/12 21:00 al 02/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-01T20:00+00:00",
+   "fine": "2026-12-02T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 45.7829746006228,
+   "lon": 8.51031701590611,
+   "da": "Svincolo Di Carpugnino - Meina",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.7820150259034,
+   "lon2": 8.50959917710329,
+   "km": 0.3,
+   "dirlat": 44.428369,
+   "dirlon": 8.7586939,
+   "dir": "Genova Voltri"
   },
   {
    "id": "aspi559579",
@@ -6623,27 +6606,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi853507",
-   "strada": "A13 Bologna-Padova (Autostrade)",
-   "testo": "cantiere tra Terme Euganee - Boara (dal km 90.0 al km 88.3) in direzione Bologna: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 01/12 21:00 al 02/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-01T20:00+00:00",
-   "fine": "2026-12-02T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.252370254742,
-   "lon": 11.7747239504908,
-   "da": "Terme Euganee - Boara",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.2375167571309,
-   "lon2": 11.7745188583741,
-   "km": 1.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "aspi494780",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Ponzano Romano-Soratte - Magliano Sabina (dal km 513.5 al km 511.2) in direzione Milano: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 01/12 21:00 al 02/12 06:00",
@@ -6833,6 +6795,27 @@
    "dir": "Napoli"
   },
   {
+   "id": "aspi753509",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra All.R07/Ramo D - Allac. A01 Nord/Capodichino (dal km 1.5 al km 2.7) in direzione Tangenziale: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 01/12 21:00 al 02/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-01T20:00+00:00",
+   "fine": "2026-12-02T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 40.8859196033291,
+   "lon": 14.3080034798923,
+   "da": "All.R07/Ramo D - Allac. A01 Nord/Capodichino",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 40.8836368085314,
+   "lon2": 14.296932292437,
+   "km": 1.2,
+   "dirlat": 45.58182,
+   "dirlon": 11.5079375,
+   "dir": "Tangenziale"
+  },
+  {
    "id": "aspi957209",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Allacciamento A1 A21 Fiorenzuola - Basso Lodigiano (dal km 59.0 al km 51.85) in direzione Milano: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 23/09 05:00 al 15/12 05:00",
@@ -6873,27 +6856,6 @@
    "dirlat": 44.428369,
    "dirlon": 8.7586939,
    "dir": "Genova Voltri"
-  },
-  {
-   "id": "aspi752532",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Maddaloni - Nola (dal km 18.1 al km 18.9) in direzione Salerno: riduzione a 2 corsie (pali luce), limite 90 km/h · dal 01/12 20:00 al 02/12 02:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-01T19:00+00:00",
-   "fine": "2026-12-02T01:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 40.9426962811374,
-   "lon": 14.4877973152519,
-   "da": "Maddaloni - Nola",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.9370957185234,
-   "lon2": 14.4927757039963,
-   "km": 0.8,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "aspi753501",
