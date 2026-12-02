@@ -1,13 +1,123 @@
 {
- "aggiornato": "2026-12-02T23:25+00:00",
+ "aggiornato": "2026-12-02T23:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (480 cantieri)",
+  "Autostrade (cantieri)": "ok (481 cantieri)",
   "Francia": "ok (371 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "57b897e2fe44131b",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 00:37 del 3 dicembre 2026 a Svincolo Agnano",
+   "tipo": "altro",
+   "quando": "2026-12-02T23:39:00Z",
+   "lat": 40.8397,
+   "lon": 14.16648,
+   "da": "Agnano"
+  },
+  {
+   "id": "ee3093cd09dd4bca",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "personale su strada causa lavori dalle 00:38 alle 01:23 del 3 dicembre 2026 tra Svincolo 7 Bologna Centro-V.Stalingrado e Svincolo 5 Bologna Quartiere Lame in direzione autostrada Milano-Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-02T23:39:00Z",
+   "lat2": 44.5204686,
+   "lon2": 11.3228727,
+   "a": "5 Bologna Quartiere Lame",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "85420ebdb12f9b98",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 00:36 del 3 dicembre 2026 tra Svincolo Occhiobello e Svincolo Ferrara Nord in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-02T23:38:00Z",
+   "lat": 44.92331,
+   "lon": 11.59147,
+   "da": "Occhiobello",
+   "lat2": 44.86831,
+   "lon2": 11.56993,
+   "a": "Ferrara Nord",
+   "km": 7.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "f7f96b28b10b6e00",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 00:36 del 3 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-02T23:37:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 42.71551,
+   "lon2": 12.14887,
+   "a": "Orvieto",
+   "km": 25.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "22fddb9b53ea1bf3",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "mezzi spargisale in azione dalle 21:56 del 2 dicembre 2026 tra Allacciamento A91 Roma-Fiumicino e Svincolo S.Severa-S.Marinella",
+   "tipo": "altro",
+   "quando": "2026-12-02T23:32:00Z",
+   "lat2": 42.03539,
+   "lon2": 11.94533,
+   "a": "S.Severa-S.Marinella"
+  },
+  {
+   "id": "ff79330429df3507",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 00:29 alle 01:14 del 3 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-02T23:31:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 42.71551,
+   "lon2": 12.14887,
+   "a": "Orvieto",
+   "km": 25.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "7af854bf7b679ddd",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa ripristino incidente dalle 00:29 del 3 dicembre 2026 tra Svincolo Livorno - Raccordo Per Livorno e Svincolo Collesalvetti/Sgc Fi-Pi-Li in direzione Rosignano",
+   "tipo": "incidente",
+   "quando": "2026-12-02T23:30:00Z"
+  },
+  {
+   "id": "f04b8759abab01fd",
+   "strada": "A55 Diramazione Per Pinerolo",
+   "testo": "lavori tra 970 m prima di Barriera Beinasco e 553 m dopo Svincolo Torino - Corso Orbassano in direzione Svincolo Torino - Corso Orbassano",
+   "tipo": "lavori",
+   "quando": "2026-12-02T23:29:00Z",
+   "lat": 45.00944,
+   "lon": 7.57571,
+   "da": "Beinasco",
+   "lat2": 45.0321715,
+   "lon2": 7.6175613,
+   "a": "Torino - Corso Orbassano",
+   "indicativo": true,
+   "km": 5.0,
+   "dirlat": 45.037596,
+   "dirlon": 7.6290789,
+   "dir": "Corso Orbassano"
+  },
   {
    "id": "3bf907a1baa001f3",
    "strada": "A4 Milano-Brescia",
@@ -17,13 +127,6 @@
    "lat": 45.5381,
    "lon": 9.16661,
    "da": "Cormano"
-  },
-  {
-   "id": "5885d612cacf587a",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "personale su strada causa lavori dalle 00:21 alle 01:06 del 3 dicembre 2026 a Svincolo 8 Fiera-Via Michelino in direzione autostrada Milano-Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-02T23:23:00Z"
   },
   {
    "id": "87a6576deeb26687",
@@ -115,20 +218,6 @@
    "km": 9.8
   },
   {
-   "id": "a2df3d66abeea398",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "personale su strada causa lavori dalle 00:20 alle 01:05 del 3 dicembre 2026 tra Svincolo 10 Zona Industriale Roveri e Svincolo 7 Bis Per Ferrara in direzione autostrada Milano-Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-02T23:21:00Z",
-   "lat2": 44.794613,
-   "lon2": 11.560734,
-   "a": "7 Bis Per Ferrara",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "5f61f4744b7a151c",
    "strada": "A32 Torino-Bardonecchia",
    "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:30 del 2 alle 05:30 del 3 dicembre 2026 tra Svincolo Oulx Ovest e Svincolo Susa Est in direzione Torino",
@@ -191,13 +280,6 @@
    "testo": "chiusura notturna, chiusura nodo causa tratto chiuso dalle 00:16 del 3 alle 03:00 del 4 dicembre 2026 a Allacciamento A7 Milano-Genova in direzione Genova provenendo da entrambe",
    "tipo": "chiusura",
    "quando": "2026-12-02T23:18:00Z"
-  },
-  {
-   "id": "0056827d453f8870",
-   "strada": "SS309 Romea",
-   "testo": "fondo stradale dissestato a Incrocio Conche",
-   "tipo": "altro",
-   "quando": "2026-12-02T23:15:00Z"
   },
   {
    "id": "dbde0a5ca7a6b707",
@@ -540,23 +622,6 @@
    "km": 14.7
   },
   {
-   "id": "3ef9839c5706fc64",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 23:42 del 2 alle 00:27 del 3 dicembre 2026 tra Allacciamento Fiorenzuola e Svincolo Fidenza in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-02T22:44:00Z",
-   "lat": 44.95754,
-   "lon": 9.91092,
-   "da": "Fiorenzuola",
-   "lat2": 44.88795,
-   "lon2": 10.09872,
-   "a": "Fidenza",
-   "km": 20.0,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "dbdad5b808ea7771",
    "strada": "SS73 Bis Di Bocca Trabaria",
    "testo": "mezzi spargisale in azione tra 3,167 km dopo Incrocio Valico Bocca Trabaria e 620 m prima di Incrocio Urbania",
@@ -671,19 +736,6 @@
    "lon2": 11.6172207,
    "a": "Interconnessione A21",
    "km": 205.4
-  },
-  {
-   "id": "307763715872d35b",
-   "strada": "A1 Milano-Bologna",
-   "testo": "code causa traffico intenso dalle 23:35 del 2 dicembre 2026 a Svincolo Modena Sud in direzione da Milano",
-   "tipo": "code",
-   "quando": "2026-12-02T22:36:00Z",
-   "lat": 44.57894,
-   "lon": 10.98035,
-   "da": "Modena Sud",
-   "dirlat": 45.4641669,
-   "dirlon": 9.1916121,
-   "dir": "da Milano"
   },
   {
    "id": "cb6a05a5bf37e742",
@@ -832,24 +884,6 @@
    "lon2": 12.34699,
    "a": "Orte",
    "km": 9.7
-  },
-  {
-   "id": "f04b8759abab01fd",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "lavori tra 970 m prima di Barriera Beinasco e 553 m dopo Svincolo Torino - Corso Orbassano in direzione Svincolo Torino - Corso Orbassano",
-   "tipo": "lavori",
-   "quando": "2026-12-02T22:22:00Z",
-   "lat": 45.00944,
-   "lon": 7.57571,
-   "da": "Beinasco",
-   "lat2": 45.0321715,
-   "lon2": 7.6175613,
-   "a": "Torino - Corso Orbassano",
-   "indicativo": true,
-   "km": 5.0,
-   "dirlat": 45.037596,
-   "dirlon": 7.6290789,
-   "dir": "Corso Orbassano"
   },
   {
    "id": "29e276e26b733b76",
@@ -1090,23 +1124,6 @@
    "dir": "tangenziale"
   },
   {
-   "id": "cd8ec33a3c8f1666",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 23:03 del 2 dicembre 2026 tra Svincolo Attigliano e Svincolo Orte in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-02T22:06:00Z",
-   "lat": 42.50959,
-   "lon": 12.29278,
-   "da": "Attigliano",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 9.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "7ae38966c61d84f2",
    "strada": "A3 Napoli-Salerno",
    "testo": "rampa di accesso chiusa causa lavori dalle 23:04 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo S.Giovanni-Zona Industriale in direzione Salerno",
@@ -1314,19 +1331,6 @@
    "lon2": 8.48688,
    "a": "Casale Monferrato Sud",
    "km": 34.5
-  },
-  {
-   "id": "e5952753f8db09ce",
-   "strada": "A1 Milano-Bologna",
-   "testo": "chiusura nodo causa lavori dalle 22:51 del 2 alle 05:00 del 3 dicembre 2026 a Allacciamento Milano-Tangenziale Est in direzione Milano",
-   "tipo": "chiusura",
-   "quando": "2026-12-02T21:52:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi551157",
@@ -6836,6 +6840,24 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
+  },
+  {
+   "id": "aspi753718",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Allac. A30 Caserta-Salerno in direzione Napoli: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 02/12 20:00 al 03/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-02T19:00+00:00",
+   "fine": "2026-12-03T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 41.04219,
+   "lon": 14.32236,
+   "da": "Allac. A30 Caserta-Salerno",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi1001360",
