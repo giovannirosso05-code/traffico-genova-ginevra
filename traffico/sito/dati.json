@@ -1,13 +1,149 @@
 {
- "aggiornato": "2026-12-02T00:39+00:00",
+ "aggiornato": "2026-12-02T00:55+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (454 cantieri)",
+  "Autostrade (cantieri)": "ok (451 cantieri)",
   "Francia": "ok (381 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "564f80b60bd77c57",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 01:52 alle 02:37 del 2 dicembre 2026 tra Svincolo Attigliano e Svincolo Orte in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-02T00:54:00Z",
+   "lat": 42.50959,
+   "lon": 12.29278,
+   "da": "Attigliano",
+   "lat2": 42.44882,
+   "lon2": 12.34699,
+   "a": "Orte",
+   "km": 9.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "b7c42c742bcd742a",
+   "strada": "A25 Torano-Pescara",
+   "testo": "mezzi spargisale in azione dalle 23:59 del 1 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Avezzano",
+   "tipo": "altro",
+   "quando": "2026-12-02T00:52:00Z",
+   "lat2": 42.05786,
+   "lon2": 13.41163,
+   "a": "Avezzano"
+  },
+  {
+   "id": "892c7307a691954d",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 01:47 alle 02:32 del 2 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Genova Est in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-02T00:50:00Z",
+   "lat": 44.39564,
+   "lon": 9.01026,
+   "da": "Genova Nervi",
+   "lat2": 44.43707,
+   "lon2": 8.94385,
+   "a": "Genova Est",
+   "km": 8.4,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "9eecf0780949f6b7",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 01:48 alle 02:32 del 2 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Genova Est in direzione Livorno",
+   "tipo": "lavori",
+   "quando": "2026-12-02T00:50:00Z",
+   "lat2": 44.43707,
+   "lon2": 8.94385,
+   "a": "Genova Est",
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "4dd0707b71cc0919",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-12-02T00:47:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
+  {
+   "id": "f791e20ab4523846",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada causa lavori dalle 01:46 alle 02:30 del 2 dicembre 2026 tra Svincolo Ferrara Nord e Svincolo Altedo in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-02T00:47:00Z",
+   "lat": 44.86831,
+   "lon": 11.56993,
+   "da": "Ferrara Nord",
+   "lat2": 44.69033,
+   "lon2": 11.48172,
+   "a": "Altedo",
+   "km": 25.2,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "93756bf523d0149f",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada causa lavori dalle 01:45 alle 02:30 del 2 dicembre 2026 tra Svincolo Altedo e Svincolo Ferrara Sud in direzione Padova",
+   "tipo": "lavori",
+   "quando": "2026-12-02T00:47:00Z",
+   "lat": 44.69033,
+   "lon": 11.48172,
+   "da": "Altedo",
+   "lat2": 44.79482,
+   "lon2": 11.55278,
+   "a": "Ferrara Sud",
+   "km": 15.5,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "65a88d8b21fb0dfb",
+   "strada": "A1 Bologna-Firenze",
+   "testo": "uscita chiusa causa lavori dalle 22:37 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Sasso Marconi in direzione da Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-02T00:45:00Z",
+   "lat": 44.35801,
+   "lon": 11.26224,
+   "da": "Sasso Marconi",
+   "dirlat": 41.9271375,
+   "dirlon": 12.7340204,
+   "dir": "da Firenze"
+  },
+  {
+   "id": "d12f218d67279274",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "lavori di manutenzione tra 939 m prima di Svincolo 21: SS215 Via Tuscolana e 131 m dopo Svincolo 13: SS5 Via Tiburtina in direzione Salaria",
+   "tipo": "lavori",
+   "quando": "2026-12-02T00:43:00Z",
+   "lat2": 42.4580411,
+   "lon2": 14.2103847,
+   "a": "13: SS5 Via Tiburtina",
+   "indicativo": true,
+   "dirlat": 42.9126816,
+   "dirlon": 13.8853522,
+   "dir": "Salaria"
+  },
+  {
+   "id": "d61ad11800100618",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e 149 m prima di Incrocio Larino - SS480 Di Ururi",
+   "tipo": "altro",
+   "quando": "2026-12-02T00:41:00Z"
+  },
   {
    "id": "76a3b0841bc7b997",
    "strada": "A14 Bologna-Ancona",
@@ -177,20 +313,6 @@
    "dir": "Milano"
   },
   {
-   "id": "c90f08659476de12",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 01:19 alle 02:04 del 2 dicembre 2026 tra Svincolo Ancona Nord e Svincolo Ancona Sud",
-   "tipo": "lavori",
-   "quando": "2026-12-02T00:21:00Z",
-   "lat": 43.5952,
-   "lon": 13.45418,
-   "da": "Ancona Nord",
-   "lat2": 43.52657,
-   "lon2": 13.51987,
-   "a": "Ancona Sud",
-   "km": 11.1
-  },
-  {
    "id": "0cfdb0861836e160",
    "strada": "A8 Diramazione Per Gallarate-Gattico",
    "testo": "personale su strada causa lavori dalle 01:19 alle 02:03 del 2 dicembre 2026 tra Svincolo Sesto Calende-Vergiate e Svincolo Besnate in direzione autostrada Milano-Varese",
@@ -238,23 +360,6 @@
    "dir": "Caserta"
   },
   {
-   "id": "5de75eba0fd87e94",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "code causa incidente dalle 01:15 del 2 dicembre 2026 tra Svincolo Ancona Sud e Svincolo Ancona Nord in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-02T00:16:00Z",
-   "lat": 43.52877,
-   "lon": 13.50989,
-   "da": "Ancona Sud",
-   "lat2": 43.5952,
-   "lon2": 13.45418,
-   "a": "Ancona Nord",
-   "km": 10.4,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "f8c6067c108712e9",
    "strada": "A14 Pescara-Bari",
    "testo": "personale su strada causa lavori dalle 01:14 alle 01:59 del 2 dicembre 2026 tra Svincolo Val Di Sangro e Svincolo Lanciano in direzione Pescara",
@@ -270,23 +375,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "2174aea4860e41a9",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 01:14 alle 01:59 del 2 dicembre 2026 tra Svincolo Pedaso e Svincolo Porto Sant Elpidio in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-02T00:15:00Z",
-   "lat": 43.0948,
-   "lon": 13.83754,
-   "da": "Pedaso",
-   "lat2": 43.23204,
-   "lon2": 13.76063,
-   "a": "Porto Sant Elpidio",
-   "km": 19.8,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "c5e5a5054ec849d6",
@@ -348,23 +436,6 @@
    "dirlat": 39.2602159,
    "dirlon": 9.0915855,
    "dir": "SS554 Cagliaritana"
-  },
-  {
-   "id": "bec49ccc02be8078",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 01:04 alle 01:49 del 2 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Pedaso in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-02T00:05:00Z",
-   "lat": 43.1576009,
-   "lon": 13.8014971,
-   "da": "Fermo-Porto S.Giorgio",
-   "lat2": 43.0948,
-   "lon2": 13.83754,
-   "a": "Pedaso",
-   "km": 9.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "6829dc7ba2f5e3d4",
@@ -557,16 +628,6 @@
    "km": 83.8
   },
   {
-   "id": "0c74acf6f6c8b41a",
-   "strada": "A25 Torano-Pescara",
-   "testo": "mezzi spargisale in azione dalle 23:59 del 1 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Sulmona-Pratola Peligna",
-   "tipo": "altro",
-   "quando": "2026-12-01T23:25:00Z",
-   "lat2": 42.10791,
-   "lon2": 13.86504,
-   "a": "Sulmona-Pratola Peligna"
-  },
-  {
    "id": "fbf0623838d7138c",
    "strada": "A1 Diramazione Roma Sud",
    "testo": "mezzi spargisale in azione dalle 00:24 del 2 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
@@ -625,23 +686,6 @@
    "a": "Albiano"
   },
   {
-   "id": "5e3a0a9343dd7e95",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "veicolo fermo o in avaria dalle 23:44 del 1 dicembre 2026 tra Svincolo Castelnuovo di Porto e Svincolo Settebagni in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-01T22:47:00Z",
-   "lat": 42.0931,
-   "lon": 12.5725,
-   "da": "Castelnuovo di Porto",
-   "lat2": 42.01824,
-   "lon2": 12.52988,
-   "a": "Settebagni",
-   "km": 10.8,
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
-  },
-  {
    "id": "7f0eb5945829ad10",
    "strada": "A1 Firenze-Roma",
    "testo": "area di servizio chiusa causa lavori dalle 23:43 del 1 alle 06:00 del 2 dicembre 2026 a Area di servizio Flaminia in direzione Roma",
@@ -693,23 +737,6 @@
    "testo": "uscita chiusa causa lavori a Allacciamento A1 Milano-Napoli in direzione Parma",
    "tipo": "chiusura",
    "quando": "2026-12-01T22:36:00Z"
-  },
-  {
-   "id": "17db50cb2d9b5012",
-   "strada": "A4 Torino-Milano",
-   "testo": "lavori tra Svincolo Carisio e Svincolo Santhia in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2026-12-01T22:26:00Z",
-   "lat": 45.43945,
-   "lon": 8.24006,
-   "da": "Carisio",
-   "lat2": 45.38551,
-   "lon2": 8.14222,
-   "a": "Santhia",
-   "km": 11.7,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "a355e2075dca802d",
@@ -876,13 +903,6 @@
    "lat": 40.87205,
    "lon": 14.28139,
    "da": "Doganella"
-  },
-  {
-   "id": "315bbd215c3c33cb",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "mezzi spargisale in azione tra 3,012 km dopo Incrocio Sp Bettona e 4,102 km prima di Incrocio Sansepolcro Sud",
-   "tipo": "altro",
-   "quando": "2026-12-01T22:05:00Z"
   },
   {
    "id": "593e2de5fbce3fce",
@@ -1227,19 +1247,6 @@
    "da": "Quattordio"
   },
   {
-   "id": "65a88d8b21fb0dfb",
-   "strada": "A1 Bologna-Firenze",
-   "testo": "uscita chiusa causa lavori dalle 22:37 del 1 alle 06:00 del 2 dicembre 2026 a Svincolo Sasso Marconi in direzione da Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-12-01T21:38:00Z",
-   "lat": 44.35801,
-   "lon": 11.26224,
-   "da": "Sasso Marconi",
-   "dirlat": 41.9271375,
-   "dirlon": 12.7340204,
-   "dir": "da Firenze"
-  },
-  {
    "id": "3f24e7dc7ec961b6",
    "strada": "A1 Milano-Bologna",
    "testo": "tratto chiuso causa lavori dalle 22:32 del 1 alle 05:00 del 2 dicembre 2026 tra Svincolo Fidenza e Svincolo Parma in direzione Bologna",
@@ -1300,17 +1307,6 @@
    "a": "Genova Bolzaneto",
    "indicativo": true,
    "km": 34.5
-  },
-  {
-   "id": "ada13f8f048a08b1",
-   "strada": "SS26 Della Valle D aosta",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 2 alle 16:45 del 18 dicembre 2026 a Incrocio Bard",
-   "tipo": "lavori",
-   "quando": "2026-12-01T21:31:00Z",
-   "lat": 45.6145812,
-   "lon": 7.7493232,
-   "da": "Bard",
-   "indicativo": true
   },
   {
    "id": "aspi553903",
@@ -5189,24 +5185,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "aspi556477",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Pedaso - Porto Sant¿Elpidio (dal km 279.8 al km 276.9) in direzione Autostrada Milano-Napoli: corsia unica (altre cause), limite 60 km/h · dal 01/12 22:00 al 02/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-01T21:00+00:00",
-   "fine": "2026-12-02T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.1618579188109,
-   "lon": 13.7976720065343,
-   "da": "Pedaso - Porto Sant¿Elpidio",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.1842392248909,
-   "lon2": 13.788176015828,
-   "km": 2.9
-  },
-  {
    "id": "aspi852731",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Ravenna - Fornace Zarattini (dal km 29.8 al km 28.0) in direzione Autostrada Bologna-Taranto: corsia unica (regolazione idraulica), limite 60 km/h · dal 28/11 21:00 al 04/12 05:00",
@@ -5625,27 +5603,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "aspi1009310",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Svincolo Di Carpugnino - Meina (dal km 172.1 al km 171.8) in direzione Genova Voltri: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 01/12 21:00 al 02/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-01T20:00+00:00",
-   "fine": "2026-12-02T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.7829746006228,
-   "lon": 8.51031701590611,
-   "da": "Svincolo Di Carpugnino - Meina",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.7820150259034,
-   "lon2": 8.50959917710329,
-   "km": 0.3,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
   },
   {
    "id": "aspi559579",
@@ -8039,6 +7996,27 @@
    "dir": "Caserta"
   },
   {
+   "id": "aspi753514",
+   "strada": "A30 Caserta-Salerno (Autostrade)",
+   "testo": "cantiere tra Allac. A1 Milano-Napoli - Nola (dal km 0.0 al km 6.0) in direzione Salerno: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 01/12 20:00 al 02/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-01T19:00+00:00",
+   "fine": "2026-12-02T05:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 41.0368315239153,
+   "lon": 14.3224023779521,
+   "da": "Allac. A1 Milano-Napoli - Nola",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 41.0117267462928,
+   "lon2": 14.3846021890603,
+   "km": 6.0,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
    "id": "aspi1008868",
    "strada": "A10 Genova-Ventimiglia (Autostrade)",
    "testo": "cantiere tra Arenzano - Allac. A26 Ge Pra'-Gravellona T. (dal km 13.5 al km 12.6) in direzione Genova: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 01/12 21:00 al 02/12 06:00",
@@ -8223,27 +8201,6 @@
    "lat2": 44.6537234095422,
    "lon2": 10.8629483636038,
    "km": 2.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "aspi853075",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Allac. A14 Bologna Borgo Panigale - Sasso Marconi Nord (dal km 193.3 al km 195.7) in direzione Napoli: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 01/12 21:00 al 02/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-01T20:00+00:00",
-   "fine": "2026-12-02T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4914407087628,
-   "lon": 11.2448687824544,
-   "da": "Allac. A14 Bologna Borgo Panigale - Sasso Marconi Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4827392223256,
-   "lon2": 11.260794966965,
-   "km": 2.4,
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
@@ -9225,27 +9182,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi556015",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Fermo-Porto S.Giorgio - Pedaso (dal km 280.8 al km 283.0) in direzione Taranto: corsia unica (altre cause), limite 60 km/h · dal 01/12 21:00 al 02/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-01T20:00+00:00",
-   "fine": "2026-12-02T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.1524093305856,
-   "lon": 13.8050073464121,
-   "da": "Fermo-Porto S.Giorgio - Pedaso",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.1378065059722,
-   "lon2": 13.818647817988,
-   "km": 2.2,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi1009120",
