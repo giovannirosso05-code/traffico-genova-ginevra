@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T03:01+00:00",
+ "aggiornato": "2026-12-02T03:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,95 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "77f5910d2a4196a1",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 04:05 alle 04:50 del 2 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Genova Pegli in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-02T03:07:00Z",
+   "lat2": 44.42974,
+   "lon2": 8.8215,
+   "a": "Genova Pegli",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "595f56b908450c58",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "veicolo fermo o in avaria dalle 03:59 del 2 dicembre 2026 tra Barriera Aurelia e Svincolo Civitavecchia Nord in direzione S.s. 1 Aurelia",
+   "tipo": "altro",
+   "quando": "2026-12-02T03:06:00Z",
+   "lat": 41.89102,
+   "lon": 12.3811,
+   "da": "Aurelia",
+   "lat2": 42.10641,
+   "lon2": 11.82642,
+   "a": "Civitavecchia Nord",
+   "km": 62.1,
+   "dirlat": 44.1125891,
+   "dirlon": 8.244297,
+   "dir": "S.s. 1 Aurelia"
+  },
+  {
+   "id": "baa325dff45308e7",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "personale su strada causa lavori dalle 04:04 alle 04:49 del 2 dicembre 2026 tra Barriera Di Ugovizza-Tarvisio e Svincolo Pontebba in direzione autostrada Torino-Trieste",
+   "tipo": "lavori",
+   "quando": "2026-12-02T03:05:00Z",
+   "lat": 46.502968,
+   "lon": 13.4951477,
+   "da": "Ugovizza-Tarvisio",
+   "lat2": 46.50919,
+   "lon2": 13.32345,
+   "a": "Pontebba",
+   "indicativo": true,
+   "km": 15.8,
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "332164adb098b510",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "personale su strada causa lavori dalle 04:01 alle 04:46 del 2 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Fiano Romano in direzione G.r.a.",
+   "tipo": "lavori",
+   "quando": "2026-12-02T03:03:00Z",
+   "lat2": 42.13961,
+   "lon2": 12.60514,
+   "a": "Fiano Romano",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "dd04052eb265e7d6",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 04:00 alle 04:45 del 2 dicembre 2026 tra Allacciamento A13 Bologna-Padova e Allacciamento Ramo Casalecchio in direzione autostrada Milano-Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-02T03:02:00Z",
+   "lat2": 44.5106595,
+   "lon2": 11.2761027,
+   "a": "Ramo Casalecchio",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "eff233ac0d5c9ba9",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa lavori dalle 03:59 alle 04:44 del 2 dicembre 2026 tra Svincolo Masone e Svincolo Ovada",
+   "tipo": "lavori",
+   "quando": "2026-12-02T03:01:00Z",
+   "lat": 44.50584,
+   "lon": 8.70467,
+   "da": "Masone",
+   "lat2": 44.63081,
+   "lon2": 8.66101,
+   "a": "Ovada",
+   "km": 17.2
+  },
   {
    "id": "d3b08b55d67048c5",
    "strada": "A25 Torano-Pescara",
@@ -356,30 +445,6 @@
    "indicativo": true
   },
   {
-   "id": "2995a2eec10210f0",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 03:36 del 2 dicembre 2026 tra Svincolo Avellino Est e Svincolo Avellino Ovest in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-02T02:38:00Z",
-   "lat": 40.94849,
-   "lon": 14.83345,
-   "da": "Avellino Est",
-   "lat2": 40.91423,
-   "lon2": 14.74741,
-   "a": "Avellino Ovest",
-   "km": 9.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "78639624391c998d",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "veicolo in avaria a Svincolo Bagnara Calabra in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "altro",
-   "quando": "2026-12-02T02:35:00Z"
-  },
-  {
    "id": "40cc891a9dafedf6",
    "strada": "SS1 Via Aurelia",
    "testo": "incidente a Incrocio Casello Celle Ligure A10 Genova-Ventimiglia",
@@ -491,23 +556,6 @@
    "lon2": 9.00385,
    "a": "Gropello Cairoli",
    "km": 232.6
-  },
-  {
-   "id": "1d9cc9de54726938",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 03:15 alle 04:00 del 2 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-02T02:16:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "c14baa5a1c086c71",
@@ -677,24 +725,6 @@
    "km": 9.2
   },
   {
-   "id": "954d38594e926da4",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 02:56 del 2 dicembre 2026 tra Allacciamento Salerno - Raccordo Salerno-Avellino e Svincolo Mercato S.Severino in direzione Caserta",
-   "tipo": "lavori",
-   "quando": "2026-12-02T01:58:00Z",
-   "lat": 40.7810263,
-   "lon": 14.7818498,
-   "da": "Salerno - Raccordo Salerno-Avellino",
-   "lat2": 40.7831498,
-   "lon2": 14.7557301,
-   "a": "Mercato S.Severino",
-   "indicativo": true,
-   "km": 2.7,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "b0b35affcdca094b",
    "strada": "A13 Raccordo Porto Garibaldi",
    "testo": "mezzi spargisale in azione tra Svincolo Ferrara-SS 16 Adriatica e Svincolo A8 - Porto Garibaldi",
@@ -717,20 +747,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "3ebe8dbd448b693a",
-   "strada": "A90-GRA Appia-Aurelia",
-   "testo": "corsia chiusa causa lavori di manutenzione a Svincolo 27: Via C.Colombo in direzione Aurelia",
-   "tipo": "chiusura",
-   "quando": "2026-12-02T01:55:00Z",
-   "lat": 45.230345,
-   "lon": 11.7466767,
-   "da": "27: Via C.Colombo",
-   "indicativo": true,
-   "dirlat": 45.5994306,
-   "dirlon": 11.9423149,
-   "dir": "Aurelia"
   },
   {
    "id": "6731555c3fd5f5f7",
@@ -799,23 +815,6 @@
    "km": 12.6
   },
   {
-   "id": "d65b9dba36f2a576",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 02:43 del 2 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-02T01:45:00Z",
-   "lat": 41.43389,
-   "lon": 13.89468,
-   "da": "San Vittore",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 26.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "ce25be23d4db93aa",
    "strada": "SS50 Del Grappa E Del Passo Rolle",
    "testo": "mezzi spargisale in azione tra 530 m dopo Incrocio Busche e 8,441 km prima di Incrocio Arten - SS141 Strada Cadorna",
@@ -842,13 +841,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "6cec55c2d4f2c5f7",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 02:36 alle 03:21 del 2 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Allacciamento A1 Nord/Diramazione Capodichino in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-02T01:38:00Z"
   },
   {
    "id": "57d6e61fa28f7b0b",
@@ -1140,13 +1132,6 @@
    "da": "Maratea"
   },
   {
-   "id": "fb2a9c4f63937ddb",
-   "strada": "A14 Ramo Casalecchio",
-   "testo": "tratto chiuso causa lavori dalle 22:07 del 1 alle 05:00 del 2 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-01T22:59:00Z"
-  },
-  {
    "id": "0b5f836419405e00",
    "strada": "A5 Raccordo A4",
    "testo": "nebbia a banchi tra Allacciamento A5 Torino-Courmayeur e Svincolo Albiano",
@@ -1181,20 +1166,6 @@
    "dirlat": 43.6187776,
    "dirlon": 13.5079218,
    "dir": "da Ancona"
-  },
-  {
-   "id": "948e7e47497b9afa",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "lavori in uscita a Allacciamento A1 Milano-Napoli in direzione Parma",
-   "tipo": "lavori",
-   "quando": "2026-12-01T22:36:00Z"
-  },
-  {
-   "id": "3b257c8307abd29c",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "uscita chiusa causa lavori a Allacciamento A1 Milano-Napoli in direzione Parma",
-   "tipo": "chiusura",
-   "quando": "2026-12-01T22:36:00Z"
   },
   {
    "id": "cb682fdd5ff3856c",
@@ -1352,6 +1323,50 @@
    "lat": 44.88795,
    "lon": 10.09872,
    "da": "Fidenza"
+  },
+  {
+   "id": "fc2dff3a751b567f",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "lavori tra Allacciamento Tangenziale Est Di Milano e Svincolo Sesto S.Giovanni Sud: Cologno M. in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "lavori",
+   "quando": "2026-12-01T22:03:00Z",
+   "lat": 45.34132,
+   "lon": 9.32065,
+   "da": "Tangenziale Est Di Milano",
+   "dirlat": 45.5286902,
+   "dirlon": 9.1735008,
+   "dir": "Bruzzano"
+  },
+  {
+   "id": "3d4dde0b456663cc",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "tratto chiuso causa lavori dalle 23:02 del 1 alle 06:00 del 2 dicembre 2026 tra Svincolo Secondigliano-Raccordo A1 Capodichino e Svincolo Doganella in direzione Pozzuoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-01T22:03:00Z",
+   "lat2": 40.87205,
+   "lon2": 14.28139,
+   "a": "Doganella",
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "43bbe43cd5bd4cc4",
+   "strada": "T4-TRF Fre Traforo Del Frejus",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 23:01 del 1 alle 06:00 del 4 dicembre 2026 tra Galleria Inzio Traforo - versante Italiano e Galleria Inzio Traforo - versante Francese",
+   "tipo": "chiusura",
+   "quando": "2026-12-01T22:03:00Z"
+  },
+  {
+   "id": "cfc800485e94d86c",
+   "strada": "SS80 Racc Di Teramo",
+   "testo": "lavori di manutenzione tra 1,018 km prima di Svincolo A14-Teramo Giulianova e Incrocio Teramo A24 in direzione Incrocio Teramo A24",
+   "tipo": "lavori",
+   "quando": "2026-12-01T22:01:00Z",
+   "lat2": 42.4427184,
+   "lon2": 13.5680701,
+   "a": "Teramo A24",
+   "indicativo": true
   },
   {
    "id": "aspi553903",
