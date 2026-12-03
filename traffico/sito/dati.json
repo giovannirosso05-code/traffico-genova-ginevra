@@ -1,13 +1,33 @@
 {
- "aggiornato": "2026-12-03T01:55+00:00",
+ "aggiornato": "2026-12-03T02:00+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (441 cantieri)",
+  "Autostrade (cantieri)": "ok (434 cantieri)",
   "Francia": "ok (360 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8454bf0684b6df3f",
+   "strada": "SS76 Della Val D esino",
+   "testo": "traffico rallentato tra 3,888 km dopo Incrocio Metelica - Cerreto D Esi e 153 m prima di Incrocio Valtreara in direzione Incrocio Falconara Alta - SS16 Adriatica",
+   "tipo": "code",
+   "quando": "2026-12-03T01:59:00Z",
+   "lat2": 43.39882,
+   "lon2": 12.98183,
+   "a": "Valtreara",
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "3967e632378cd72b",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo in avaria a Allacciamento A4-A5 in direzione Courmayeur",
+   "tipo": "altro",
+   "quando": "2026-12-03T01:58:00Z"
+  },
   {
    "id": "07c89d901bb89d13",
    "strada": "SS537 Di Ghilarza",
@@ -176,23 +196,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "387ca1856ad5d520",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "veicoli scortati per maltempo causa lavori dalle 02:14 del 3 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Barriera Di Belluno in direzione Belluno",
-   "tipo": "lavori",
-   "quando": "2026-12-03T01:49:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord",
-   "lat2": 46.16437,
-   "lon2": 12.31264,
-   "a": "Belluno",
-   "km": 19.9,
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
-  },
-  {
    "id": "d3a71c9e0b925843",
    "strada": "A24 Roma-Teramo",
    "testo": "personale su strada causa lavori dalle 02:47 del 3 dicembre 2026 tra Barriera Di Teramo e Svincolo Colledara-San Gabriele in direzione Roma",
@@ -268,17 +271,6 @@
    "testo": "chiusura notturna, chiusura nodo causa tratto chiuso dalle 00:00 alle 03:00 del 4 dicembre 2026 a Allacciamento A7 Milano-Genova in direzione Genova provenendo da entrambe",
    "tipo": "chiusura",
    "quando": "2026-12-03T01:46:00Z"
-  },
-  {
-   "id": "77e4ae62fe3d111d",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 02:42 alle 03:27 del 3 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-03T01:44:00Z",
-   "lat": 42.5237485,
-   "lon": 14.1328701,
-   "da": "Pescara N. Citta S.Angelo",
-   "indicativo": true
   },
   {
    "id": "93e6e09815c92b8c",
@@ -752,23 +744,6 @@
    "quando": "2026-12-03T00:28:00Z"
   },
   {
-   "id": "46dd46a862edfb1d",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 01:23 alle 02:08 del 3 dicembre 2026 tra Svincolo Riccione e Svincolo Rimini Nord in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-03T00:25:00Z",
-   "lat": 43.98734,
-   "lon": 12.6355,
-   "da": "Riccione",
-   "lat2": 44.08676,
-   "lon2": 12.46875,
-   "a": "Rimini Nord",
-   "km": 20.8,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "757a0b966c89e0f6",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 4,177 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e 58 m prima di Incrocio Sulmona/Incrocio SS487 Di Caramanico Terme",
@@ -1200,36 +1175,6 @@
    "dir": "Varese"
   },
   {
-   "id": "6a3cb48b470cac03",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "personale su strada causa lavori dalle 23:29 del 2 alle 00:14 del 3 dicembre 2026 tra Svincolo Cadola-Svincolo Di Belluno e Svincolo Fadalto-Lago Di S.Croce in direzione Venezia",
-   "tipo": "lavori",
-   "quando": "2026-12-02T22:31:00Z",
-   "lat2": 46.0740572,
-   "lon2": 12.3397433,
-   "a": "Fadalto-Lago Di S.Croce",
-   "dirlat": 45.4371908,
-   "dirlon": 12.3345898,
-   "dir": "Venezia"
-  },
-  {
-   "id": "815a95cd03fbdfea",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "personale su strada causa lavori dalle 23:29 del 2 alle 00:14 del 3 dicembre 2026 tra Svincolo Fadalto-Lago Di S.Croce e Barriera Di Belluno in direzione Belluno",
-   "tipo": "lavori",
-   "quando": "2026-12-02T22:30:00Z",
-   "lat": 46.0740572,
-   "lon": 12.3397433,
-   "da": "Fadalto-Lago Di S.Croce",
-   "lat2": 46.16437,
-   "lon2": 12.31264,
-   "a": "Belluno",
-   "km": 12.3,
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
-  },
-  {
    "id": "4ef5d59a0ba3e0a9",
    "strada": "A13 Bologna-Padova",
    "testo": "area di servizio chiusa causa tratto chiuso dalle 21:42 del 2 alle 05:00 del 3 dicembre 2026 a Area di servizio Adige in direzione Bologna",
@@ -1334,6 +1279,27 @@
    "da": "Sesto Calende-Vergiate"
   },
   {
+   "id": "3751705c1a2d1eba",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "area di servizio chiusa causa lavori dalle 23:10 del 2 alle 06:00 del 3 dicembre 2026 a Area di servizio Antica Campana in direzione allacciamento diramazione Capodichino",
+   "tipo": "chiusura",
+   "quando": "2026-12-02T22:11:00Z",
+   "lat": 40.9233318,
+   "lon": 14.1578732,
+   "da": "Antica Campana",
+   "indicativo": true
+  },
+  {
+   "id": "2470e868fa5d96be",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "rampa di accesso chiusa causa lavori dalle 23:10 del 2 alle 06:00 del 3 dicembre 2026 a Svincolo Pozzuoli-Via Campana in direzione allacciamento diramazione Capodichino",
+   "tipo": "chiusura",
+   "quando": "2026-12-02T22:11:00Z",
+   "lat": 40.83934,
+   "lon": 14.11447,
+   "da": "Pozzuoli-Via Campana"
+  },
+  {
    "id": "5d816096b317da7d",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "tratto chiuso causa lavori tra Svincolo Pietra Ligure e Svincolo Finale Ligure in direzione Genova",
@@ -1349,6 +1315,17 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "c91f1192c73a5cb7",
+   "strada": "TG-PC Tangenziale Di Piacenza",
+   "testo": "mezzi spargisale in azione tra Svincolo Casello Piacenza Sud A1 Mi-Na e Svincolo Verza - SS45",
+   "tipo": "altro",
+   "quando": "2026-12-02T22:09:00Z",
+   "lat2": 45.0213353,
+   "lon2": 9.6784031,
+   "a": "Verza - SS45",
+   "indicativo": true
   },
   {
    "id": "aspi551157",
@@ -5180,27 +5157,6 @@
    "dir": "Venezia"
   },
   {
-   "id": "aspi237414",
-   "strada": "A27 Venezia - Belluno (Autostrade)",
-   "testo": "cantiere tra Fadalto-Lago Di S.Croce - Barriera Di Belluno (dal km 67.5 al km 69.8) in direzione Ss51 Alemagna: corsia unica (galleria altri interventi), limite 60 km/h · dal 02/12 00:00 al 03/12 03:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-01T23:00+00:00",
-   "fine": "2026-12-03T02:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.0809352547584,
-   "lon": 12.3355847643077,
-   "da": "Fadalto-Lago Di S.Croce - Barriera Di Belluno",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.0976531661518,
-   "lon2": 12.3244496742964,
-   "km": 2.3,
-   "dirlat": 46.5678708,
-   "dirlon": 12.1202361,
-   "dir": "Ss51 Alemagna"
-  },
-  {
    "id": "aspi852731",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Ravenna - Fornace Zarattini (dal km 29.8 al km 28.0) in direzione Autostrada Bologna-Taranto: corsia unica (regolazione idraulica), limite 60 km/h · dal 28/11 21:00 al 04/12 05:00",
@@ -5577,27 +5533,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi560345",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Firenze Scandicci - Firenze Impruneta (dal km 291.7 al km 295.2) in direzione Napoli: riduzione a 2 corsie (barriera di sicurezza), limite 90 km/h · dal 02/12 22:00 al 03/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-02T21:00+00:00",
-   "fine": "2026-12-03T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 43.7383066986239,
-   "lon": 11.1846857399139,
-   "da": "Firenze Scandicci - Firenze Impruneta",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.7259307776847,
-   "lon2": 11.2171419623081,
-   "km": 3.5,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi1009217",
@@ -6261,27 +6196,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi1009754",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Genova Aeroporto - Genova Pegli (dal km 3.6 al km 5.3) in direzione Ventimiglia: corsia unica (barriera antirumore), limite 60 km/h · dal 02/12 21:00 al 03/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-02T20:00+00:00",
-   "fine": "2026-12-03T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4302068567189,
-   "lon": 8.85296887613458,
-   "da": "Genova Aeroporto - Genova Pegli",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4295705760478,
-   "lon2": 8.83284221247456,
-   "km": 1.7,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "aspi967808",
@@ -7340,24 +7254,6 @@
    "dir": "Ss1 Aurelia"
   },
   {
-   "id": "aspi337373",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Acquaviva Delle Fonti - Bari Sud (dal km 679.1 al km 677.8) in direzione Autostrada Milano-Napoli: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 02/12 20:00 al 03/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-02T19:00+00:00",
-   "fine": "2026-12-03T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0565515030415,
-   "lon": 16.8383699223969,
-   "da": "Acquaviva Delle Fonti - Bari Sud",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0642066397226,
-   "lon2": 16.8316704019923,
-   "km": 1.3
-  },
-  {
    "id": "aspi751628",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Allac. A1 Milano-Napoli - Allac. A14 Bologna-Taranto (dal km 0.255 al km 1.404) in direzione Autostrada Bologna-Taranto: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 09/08/2024 22:00 al 31/12 22:00",
@@ -7805,27 +7701,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi1009721",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Arenzano - Varazze (dal km 20.3 al km 26.6) in direzione Ventimiglia: corsia unica (barriera di sicurezza), limite 60 km/h · dal 02/12 21:00 al 03/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-02T20:00+00:00",
-   "fine": "2026-12-03T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4006399188481,
-   "lon": 8.6657045313963,
-   "da": "Arenzano - Varazze",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.369423012113,
-   "lon2": 8.61094346568752,
-   "km": 6.3,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "aspi1008994",
    "strada": "A26 Ge-Voltri-Ss 33 Semp.-Gravell.Toce (Autostrade)",
    "testo": "cantiere tra Allac. A4 Torino-Trieste/Racc.A4-A5 - Vercelli Ovest (dal km 9.9 al km 8.3) in direzione Autostrada Dei Trafori: corsia unica (barriera di sicurezza), limite 60 km/h · dal 02/12 21:00 al 03/12 06:00",
@@ -8213,27 +8088,6 @@
    "km": 6.8
   },
   {
-   "id": "aspi1009294",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Arona - Allac. Diramaz. Gallarate-Gattico (dal km 164.0 al km 162.8) in direzione Genova Voltri: corsia unica (barriera di sicurezza), limite 60 km/h · dal 02/12 21:00 al 03/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-02T20:00+00:00",
-   "fine": "2026-12-03T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.7231393763911,
-   "lon": 8.52218115344923,
-   "da": "Arona - Allac. Diramaz. Gallarate-Gattico",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.7156027853043,
-   "lon2": 8.53585513712588,
-   "km": 1.2,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
-  },
-  {
    "id": "aspi853877",
    "strada": "A13 Bologna-Padova (Autostrade)",
    "testo": "cantiere tra Rovigo S-Villam - Occhiobello (dal km 54.8 al km 53.0) in direzione Bologna: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 02/12 21:00 al 03/12 05:00",
@@ -8400,27 +8254,6 @@
    "dirlat": 44.2472592,
    "dirlon": 7.5206967,
    "dir": "Monte Bianco"
-  },
-  {
-   "id": "aspi853905",
-   "strada": "A13 Bologna-Padova (Autostrade)",
-   "testo": "cantiere tra Altedo - Ferrara Nord (dal km 31.0 al km 33.9) in direzione Padova: corsia unica (barriera di sicurezza), limite 60 km/h · dal 02/12 21:00 al 03/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-02T20:00+00:00",
-   "fine": "2026-12-03T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.7713328930993,
-   "lon": 11.5430994356259,
-   "da": "Altedo - Ferrara Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.7942743190133,
-   "lon2": 11.5528562391494,
-   "km": 2.9,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "aspi1009226",
