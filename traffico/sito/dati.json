@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T02:00+00:00",
+ "aggiornato": "2026-12-03T02:10+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,80 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "6d57584f55d860ae",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 03:05 alle 03:50 del 3 dicembre 2026 tra Svincolo Ferentino e Svincolo Anagni - Fiuggi in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-03T02:07:00Z",
+   "lat": 41.64453,
+   "lon": 13.25583,
+   "da": "Ferentino",
+   "lat2": 41.72172,
+   "lon2": 13.11652,
+   "a": "Anagni - Fiuggi",
+   "km": 17.3,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "f9c4dff3a5f486bd",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 22:33 del 2 dicembre 2026 tra Svincolo Masone e Svincolo Gravellona Toce-SS34 Lago Maggiore in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-03T02:06:00Z",
+   "lat": 44.50584,
+   "lon": 8.70467,
+   "da": "Masone",
+   "lat2": 45.9340701,
+   "lon2": 8.4404364,
+   "a": "Gravellona Toce-SS34 Lago Maggiore",
+   "indicativo": true,
+   "km": 192.2,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "ea222a659ca30559",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "ripristino incidente causa incidente dalle 15:48 del 2 dicembre 2026 tra Svincolo A10 - A06 al Km 44 e Allacciamento A10 - A06 al Km 45 in direzione Ventimiglia",
+   "tipo": "incidente",
+   "quando": "2026-12-03T02:04:00Z"
+  },
+  {
+   "id": "69787fab5729362b",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "mezzi spargisale in azione tra 4,419 km dopo Incrocio Caluso - SS595 Di Mazze e 1,106 km prima di Incrocio Pont St. Martin",
+   "tipo": "altro",
+   "quando": "2026-12-03T02:03:00Z"
+  },
+  {
+   "id": "05fed79dfd7bbae3",
+   "strada": "SS13 Pontebbana",
+   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
+   "tipo": "altro",
+   "quando": "2026-12-03T02:03:00Z"
+  },
+  {
+   "id": "24a8ce5629152069",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa lavori dalle 02:59 alle 03:44 del 3 dicembre 2026 tra Svincolo Arona e Allacciamento Diramazione Gallarate-Gattico in direzione Genova Voltri",
+   "tipo": "lavori",
+   "quando": "2026-12-03T02:01:00Z",
+   "lat": 45.72778,
+   "lon": 8.51624,
+   "da": "Arona",
+   "lat2": 45.6855609,
+   "lon2": 8.7872799,
+   "a": "Gallarate-Gattico",
+   "indicativo": true,
+   "km": 25.9,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
   {
    "id": "8454bf0684b6df3f",
    "strada": "SS76 Della Val D esino",
@@ -26,6 +100,13 @@
    "strada": "A5 Torino-Courmayeur",
    "testo": "veicolo in avaria a Allacciamento A4-A5 in direzione Courmayeur",
    "tipo": "altro",
+   "quando": "2026-12-03T01:58:00Z"
+  },
+  {
+   "id": "1b9e3b2f54d98c0f",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "traffico rallentato causa incidente a Incrocio Quadrelli",
+   "tipo": "incidente",
    "quando": "2026-12-03T01:58:00Z"
   },
   {
@@ -116,23 +197,6 @@
    "lon2": 13.76063,
    "a": "Porto Sant Elpidio",
    "km": 26.8
-  },
-  {
-   "id": "ac0c99188475d639",
-   "strada": "A1 Roma-Napoli",
-   "testo": "perdita di carico causa perdita accidentale dalle 02:54 del 3 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-03T01:55:00Z",
-   "lat": 41.54494,
-   "lon": 13.48605,
-   "da": "Ceprano",
-   "lat2": 41.5008,
-   "lon2": 13.67471,
-   "a": "Pontecorvo",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "21ae7d1bd47f3bc0",
@@ -297,30 +361,6 @@
    "dir": "Padova"
   },
   {
-   "id": "fb1c677f36f7477f",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 02:37 alle 03:22 del 3 dicembre 2026 tra Svincolo Lanciano e Svincolo Val Di Sangro in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-03T01:38:00Z",
-   "lat": 42.2668,
-   "lon": 14.43697,
-   "da": "Lanciano",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 9.5,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "69787fab5729362b",
-   "strada": "SS26 Della Valle D aosta",
-   "testo": "mezzi spargisale in azione tra 4,419 km dopo Incrocio Caluso - SS595 Di Mazze e 1,106 km prima di Incrocio Pont St. Martin",
-   "tipo": "altro",
-   "quando": "2026-12-03T01:37:00Z"
-  },
-  {
    "id": "ebf09f23a1c4ddf1",
    "strada": "A1 Firenze-Roma",
    "testo": "personale su strada causa lavori dalle 02:35 alle 03:20 del 3 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
@@ -372,13 +412,6 @@
    "da": "Novara Est"
   },
   {
-   "id": "fb055896076a6fa0",
-   "strada": "A26 Diramazione Stroppiana-Santhia",
-   "testo": "mezzi spargisale in azione dalle 02:31 del 3 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5",
-   "tipo": "altro",
-   "quando": "2026-12-03T01:32:00Z"
-  },
-  {
    "id": "ec017d05d0cbcd24",
    "strada": "A6 Torino-Savona",
    "testo": "nebbia a banchi tra Allacciamento Tangenziale Sud Di Torino - DirMoncalieri e Barriera Di Torino",
@@ -426,23 +459,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "4ea96430517bb7d3",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicoli lenti dalle 02:22 del 3 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-03T01:24:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 25.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "f5c6c2f657db4e5e",
    "strada": "A14 Ancona-Pescara",
    "testo": "personale su strada causa lavori dalle 02:23 alle 03:08 del 3 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Pedaso",
@@ -455,23 +471,6 @@
    "lon2": 13.83754,
    "a": "Pedaso",
    "km": 9.1
-  },
-  {
-   "id": "ffa05033feddbf7e",
-   "strada": "A8 Milano-Varese",
-   "testo": "incidente dalle 02:01 del 3 dicembre 2026 tra Svincolo Legnano e Svincolo Castellanza in direzione Varese",
-   "tipo": "incidente",
-   "quando": "2026-12-03T01:22:00Z",
-   "lat": 45.60094,
-   "lon": 8.9504,
-   "da": "Legnano",
-   "lat2": 45.60763,
-   "lon2": 8.93445,
-   "a": "Castellanza",
-   "km": 1.7,
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
   },
   {
    "id": "9289a587fb466240",
@@ -547,23 +546,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "a5bd2fac16a75a8c",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 02:13 alle 02:58 del 3 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Nord in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-03T01:14:00Z",
-   "lat": 41.97093,
-   "lon": 12.69643,
-   "da": "Guidonia - Montecelio",
-   "lat2": 42.16898,
-   "lon2": 12.61242,
-   "a": "Roma Nord",
-   "km": 27.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "4b185a303d621443",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia a banchi tra Svincolo Asti Ovest e Svincolo Alessandria Est",
@@ -615,23 +597,6 @@
    "lat2": 40.08981,
    "lon2": 16.20874,
    "a": "Francavilla In Sinni"
-  },
-  {
-   "id": "d1dd7a80300b56f1",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 01:51 alle 02:36 del 3 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Guidonia - Montecelio in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-03T00:52:00Z",
-   "lat": 41.81351,
-   "lon": 12.80814,
-   "da": "Roma Sud",
-   "lat2": 41.97093,
-   "lon2": 12.69643,
-   "a": "Guidonia - Montecelio",
-   "km": 23.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "b99ab8796c5c5e0e",
@@ -1269,16 +1234,6 @@
    "dir": "Varese"
   },
   {
-   "id": "6262cee48f42d31b",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "rampa di accesso chiusa causa lavori dalle 22:57 del 2 alle 05:00 del 3 dicembre 2026 a Svincolo Sesto Calende-Vergiate",
-   "tipo": "chiusura",
-   "quando": "2026-12-02T22:13:00Z",
-   "lat": 45.71817,
-   "lon": 8.66785,
-   "da": "Sesto Calende-Vergiate"
-  },
-  {
    "id": "3751705c1a2d1eba",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "area di servizio chiusa causa lavori dalle 23:10 del 2 alle 06:00 del 3 dicembre 2026 a Area di servizio Antica Campana in direzione allacciamento diramazione Capodichino",
@@ -1326,6 +1281,36 @@
    "lon2": 9.6784031,
    "a": "Verza - SS45",
    "indicativo": true
+  },
+  {
+   "id": "6704485224d5d69c",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "tratto chiuso causa lavori dalle 23:04 del 2 alle 06:00 del 3 dicembre 2026 tra Svincolo Secondigliano-Raccordo A1 Capodichino e Svincolo Doganella in direzione Pozzuoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-02T22:06:00Z",
+   "lat2": 40.87205,
+   "lon2": 14.28139,
+   "a": "Doganella",
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "d51cfaf9c7383d97",
+   "strada": "A1 Diramazione Per Capodichino",
+   "testo": "tratto chiuso causa lavori dalle 23:05 del 2 alle 06:00 del 3 dicembre 2026 tra Svincolo Capodichino e Allacciamento Tangenziale Di Napoli in direzione tangenziale",
+   "tipo": "chiusura",
+   "quando": "2026-12-02T22:06:00Z",
+   "lat": 40.87177,
+   "lon": 14.27724,
+   "da": "Capodichino",
+   "lat2": 40.89565,
+   "lon2": 14.31834,
+   "a": "Tangenziale Di Napoli",
+   "km": 5.2,
+   "dirlat": 45.5801845,
+   "dirlon": 11.5096396,
+   "dir": "tangenziale"
   },
   {
    "id": "aspi551157",
