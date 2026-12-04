@@ -1,13 +1,164 @@
 {
- "aggiornato": "2026-12-04T23:44+00:00",
+ "aggiornato": "2026-12-04T23:59+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (315 cantieri)",
+  "Autostrade (cantieri)": "ok (312 cantieri)",
   "Francia": "ok (295 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e14a29c5abb4215d",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "nebbia tra Svincolo Versilia e Allacciamento A11 Firenze-Pisa Nord",
+   "tipo": "meteo",
+   "quando": "2026-12-04T23:52:00Z",
+   "lat": 43.95547,
+   "lon": 10.2006,
+   "da": "Versilia"
+  },
+  {
+   "id": "3380bd2d3aa79b91",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 00:50 alle 01:35 del 5 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Pesaro-Urbino in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-04T23:52:00Z",
+   "lat2": 43.89912,
+   "lon2": 12.84169,
+   "a": "Pesaro-Urbino",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "b724f0c45c57fc22",
+   "strada": "SS9 Via Emilia",
+   "testo": "mezzi spargisale in azione tra 895 m dopo Incrocio Inizio Variante Di Lavino e 17,5 km prima di Incrocio Rubiera",
+   "tipo": "altro",
+   "quando": "2026-12-04T23:51:00Z",
+   "lat2": 44.56069,
+   "lon2": 10.76526,
+   "a": "Rubiera"
+  },
+  {
+   "id": "7320d125a14e95fe",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 00:46 del 5 dicembre 2026 tra Svincolo Celle Ligure e Svincolo Varazze in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-04T23:50:00Z",
+   "lat": 44.34923,
+   "lon": 8.55365,
+   "da": "Celle Ligure",
+   "lat2": 44.36659,
+   "lon2": 8.60075,
+   "a": "Varazze",
+   "km": 5.1,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "b11961c24979ff89",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 00:48 del 5 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Imola in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-04T23:49:00Z",
+   "lat": 43.3197151,
+   "lon": 13.1301735,
+   "da": "Castel S.Pietro",
+   "lat2": 44.37922,
+   "lon2": 11.74643,
+   "a": "Imola",
+   "indicativo": true,
+   "km": 194.2,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "041e14f78a2a17e3",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada dalle 00:47 del 5 dicembre 2026 tra Svincolo Reggio Emilia e Svincolo Terre di Canossa - Campegine in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-04T23:48:00Z",
+   "lat": 44.72938,
+   "lon": 10.62759,
+   "da": "Reggio Emilia",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "km": 15.0,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "c4d99216b5884c7c",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "mezzi spargisale in azione dalle 22:38 del 4 dicembre 2026 tra Svincolo Udine Nord e Barriera Di Ugovizza-Tarvisio",
+   "tipo": "altro",
+   "quando": "2026-12-04T23:48:00Z",
+   "lat": 46.11451,
+   "lon": 13.20508,
+   "da": "Udine Nord",
+   "lat2": 46.502968,
+   "lon2": 13.4951477,
+   "a": "Ugovizza-Tarvisio",
+   "indicativo": true,
+   "km": 58.3
+  },
+  {
+   "id": "4d3ff844e2b91d97",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "personale su strada causa lavori dalle 00:46 alle 01:31 del 5 dicembre 2026 tra Svincolo Monteporzio e Svincolo Torrenova in direzione G.r.a.",
+   "tipo": "lavori",
+   "quando": "2026-12-04T23:47:00Z",
+   "lat": 41.82751,
+   "lon": 12.70923,
+   "da": "Monteporzio",
+   "lat2": 41.83646,
+   "lon2": 12.64376,
+   "a": "Torrenova",
+   "km": 6.6,
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "8ad697b42feae6eb",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "personale su strada dalle 00:45 del 5 dicembre 2026 tra Svincolo Empoli e Svincolo Empoli Est in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-04T23:46:00Z",
+   "lat": 43.70819,
+   "lon": 10.91773,
+   "da": "Empoli",
+   "lat2": 43.71832,
+   "lon2": 10.98087,
+   "a": "Empoli Est",
+   "km": 6.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "0c884329147c24d0",
+   "strada": "A4 Milano-Brescia",
+   "testo": "perdita di carico dalle 00:44 del 5 dicembre 2026 tra Svincolo Capriate e Svincolo Dalmine in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-04T23:45:00Z",
+   "lat": 45.61165,
+   "lon": 9.54821,
+   "da": "Capriate",
+   "lat2": 45.6476,
+   "lon2": 9.62611,
+   "a": "Dalmine",
+   "km": 8.7,
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
   {
    "id": "7e2070f784f5e1a1",
    "strada": "A1 Roma-Napoli",
@@ -30,26 +181,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "e4ddc59c8dc44a93",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "personale su strada causa lavori dalle 00:41 alle 01:26 del 5 dicembre 2026 a Svincolo Vittorio Veneto Nord",
-   "tipo": "lavori",
-   "quando": "2026-12-04T23:42:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord"
-  },
-  {
-   "id": "e4ddc59c8dc44a93",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "personale su strada causa lavori dalle 00:41 alle 01:26 del 5 dicembre 2026 a Svincolo Vittorio Veneto Nord",
-   "tipo": "lavori",
-   "quando": "2026-12-04T23:42:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord"
   },
   {
    "id": "8cabea35ec3511bd",
@@ -455,17 +586,6 @@
    "indicativo": true
   },
   {
-   "id": "c91f1192c73a5cb7",
-   "strada": "TG-PC Tangenziale Di Piacenza",
-   "testo": "mezzi spargisale in azione tra Svincolo Casello Piacenza Sud A1 Mi-Na e Svincolo Verza - SS45",
-   "tipo": "altro",
-   "quando": "2026-12-04T23:11:00Z",
-   "lat2": 45.0213353,
-   "lon2": 9.6784031,
-   "a": "Verza - SS45",
-   "indicativo": true
-  },
-  {
    "id": "7435e225b8617f74",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "tratto chiuso causa lavori dalle 00:03 alle 06:00 del 5 dicembre 2026 tra Svincolo Varazze e Svincolo Celle Ligure in direzione Ventimiglia",
@@ -498,19 +618,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "d5d43c89ef42a0f1",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada dalle 00:06 del 5 dicembre 2026 tra Svincolo Occhiobello e Svincolo Rovigo Sud - Villa Marzana in direzione Padova",
-   "tipo": "altro",
-   "quando": "2026-12-04T23:08:00Z",
-   "lat": 44.92331,
-   "lon": 11.59147,
-   "da": "Occhiobello",
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "1a554b73bcf382fd",
@@ -607,21 +714,6 @@
    "dir": "tangenziale"
   },
   {
-   "id": "0cb55a5440fa907a",
-   "strada": "SS10 Padana Inferiore",
-   "testo": "mezzi spargisale in azione tra 138 m dopo Incrocio Le Mose e 352 m prima di Incrocio Cremona",
-   "tipo": "altro",
-   "quando": "2026-12-04T23:01:00Z",
-   "lat": 45.0398947,
-   "lon": 9.7525371,
-   "da": "Le Mose",
-   "lat2": 45.13872,
-   "lon2": 10.07075,
-   "a": "Cremona",
-   "indicativo": true,
-   "km": 32.7
-  },
-  {
    "id": "5fd444294a02040d",
    "strada": "SS2 Via Cassia",
    "testo": "lavori tra 57 m dopo Incrocio Abbadia S.Salvatore e 72 m prima di Incrocio La Bisarca - SS478 Di Sarteano",
@@ -655,19 +747,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 39.4
-  },
-  {
-   "id": "3fc6c67f9dbead6b",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada dalle 23:55 del 4 dicembre 2026 tra Allacciamento A22 Modena-Brennero e Svincolo Reggio Emilia in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-04T22:57:00Z",
-   "lat2": 44.72938,
-   "lon2": 10.62759,
-   "a": "Reggio Emilia",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "fc46d3dfc48ad784",
@@ -825,23 +904,6 @@
    "km": 40.6
   },
   {
-   "id": "18f63a27892d1c3e",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 23:30 del 4 dicembre 2026 tra Svincolo Firenze Impruneta e Svincolo Firenze Sud in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-04T22:33:00Z",
-   "lat": 43.72306,
-   "lon": 11.22488,
-   "da": "Firenze Impruneta",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 6.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "24c23cd588766189",
    "strada": "A32 Torino-Bardonecchia",
    "testo": "chiusura notturna, tratto chiuso dalle 23:23 del 4 alle 06:00 del 5 dicembre 2026 tra Svincolo Susa Est e Svincolo Oulx Ovest",
@@ -874,13 +936,6 @@
    "testo": "animali morti a Incrocio Villaseta",
    "tipo": "altro",
    "quando": "2026-12-04T22:21:00Z"
-  },
-  {
-   "id": "17ea2ad0877e566e",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 21:58 del 4 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-04T22:19:00Z"
   },
   {
    "id": "edfa06f37f12f648",
@@ -1052,23 +1107,6 @@
    "indicativo": true
   },
   {
-   "id": "c7aad5bb064e7df5",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 22:53 del 4 dicembre 2026 tra Svincolo Pescina e Svincolo Cocullo in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-04T21:57:00Z",
-   "lat": 42.04025,
-   "lon": 13.6581,
-   "da": "Pescina",
-   "lat2": 42.02332,
-   "lon2": 13.78707,
-   "a": "Cocullo",
-   "km": 13.0,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "dd5691ee95f0e313",
    "strada": "A12 Genova-Rosignano",
    "testo": "lavori tra 13,574 km prima di Allacciamento A11 Firenze-Pisa Nord e 7,699 km dopo Svincolo Versilia in direzione Genova",
@@ -1155,17 +1193,6 @@
    "lat": 46.1806346,
    "lon": 10.3332567,
    "da": "Edolo",
-   "indicativo": true
-  },
-  {
-   "id": "022d246c435b69a4",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "mezzi spargisale in azione dalle 22:38 del 4 dicembre 2026 tra Barriera Di Ugovizza-Tarvisio e Svincolo Dogana Di Coccau-Confine Di Stato",
-   "tipo": "altro",
-   "quando": "2026-12-04T21:40:00Z",
-   "lat": 46.502968,
-   "lon": 13.4951477,
-   "da": "Ugovizza-Tarvisio",
    "indicativo": true
   },
   {
@@ -4752,27 +4779,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi854230",
-   "strada": "A13 Bologna-Padova (Autostrade)",
-   "testo": "cantiere tra Occhiobello - Rovigo S-Villam (dal km 50.7 al km 52.0) in direzione Padova: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 04/12 23:00 al 05/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-04T22:00+00:00",
-   "fine": "2026-12-05T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.9349012851623,
-   "lon": 11.6124961625149,
-   "da": "Occhiobello - Rovigo S-Villam",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.9403829916427,
-   "lon2": 11.6224479179721,
-   "km": 1.3,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
    "id": "aspi826443",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Forli' - Faenza (dal km 76.28 al km 72.5) in direzione Autostrada Milano-Napoli: flesso a 3 corsie (ispezione opera d'arte), limite 60 km/h · dal 23/12/2024 10:28 al 31/12 22:00",
@@ -5011,27 +5017,6 @@
    "lat2": 44.4302476388076,
    "lon2": 8.77228435012754,
    "km": 0.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "aspi1009329",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Rapallo - Recco (dal km 24.2 al km 22.8) in direzione Genova: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 04/12 22:00 al 05/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-04T21:00+00:00",
-   "fine": "2026-12-05T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3693507395391,
-   "lon": 9.15760542772441,
-   "da": "Rapallo - Recco",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3767207195813,
-   "lon2": 9.1453544307042,
-   "km": 1.4,
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
@@ -5689,24 +5674,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi1010854",
-   "strada": "A8 Milano-Varese (Autostrade)",
-   "testo": "cantiere tra Castelletto Ticino - Allac. A26 Ge Pra'-Gravellona T. (dal km 20.5 al km 21.6) in direzione Autostrada Dei Trafori: corsia unica (barriera di sicurezza), limite 60 km/h · dal 04/12 19:30 al 05/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-04T18:30+00:00",
-   "fine": "2026-12-05T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.7056435707795,
-   "lon": 8.57458112364701,
-   "da": "Castelletto Ticino - Allac. A26 Ge Pra'-Gravellona T.",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.7084079303515,
-   "lon2": 8.56168395182411,
-   "km": 1.1
   },
   {
    "id": "aspi957209",
