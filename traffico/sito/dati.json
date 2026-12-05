@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T20:21+00:00",
+ "aggiornato": "2026-12-05T20:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,24 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e06ac494c21b0823",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 21:01 del 5 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Allacciamento Piazzale Corvetto in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-05T20:22:00Z",
+   "lat": 45.33764,
+   "lon": 9.33496,
+   "da": "Milano-Tangenziale Est",
+   "lat2": 45.4450954,
+   "lon2": 9.2235656,
+   "a": "Piazzale Corvetto",
+   "indicativo": true,
+   "km": 17.7,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
   {
    "id": "7e4e0006f6d4959d",
    "strada": "A1 Firenze-Roma",
@@ -130,19 +148,6 @@
    "km": 17.6
   },
   {
-   "id": "d3803cd5676a12e4",
-   "strada": "A8 Milano-Varese",
-   "testo": "veicolo fermo o in avaria dalle 21:08 del 5 dicembre 2026 a Svincolo Cavaria in direzione da Milano",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:10:00Z",
-   "lat": 45.70142,
-   "lon": 8.80754,
-   "da": "Cavaria",
-   "dirlat": 45.4641669,
-   "dirlon": 9.1916121,
-   "dir": "da Milano"
-  },
-  {
    "id": "0b845da55c1794cb",
    "strada": "SS81 Piceno Aprutina",
    "testo": "mezzi spargisale in azione tra 4,291 km dopo Incrocio Maltignano - SS259 Vibrata e 259 m prima di Incrocio Teramo",
@@ -231,24 +236,6 @@
    "testo": "veicolo in fiamme a Incrocio Bisceglie Sud-SS16 Adriatica in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
    "tipo": "altro",
    "quando": "2026-12-05T20:03:00Z"
-  },
-  {
-   "id": "5761d44d25e9e2b2",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 21:01 del 5 dicembre 2026 tra Allacciamento Piazzale Corvetto e Allacciamento Milano-Tangenziale Est in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:03:00Z",
-   "lat": 45.4450954,
-   "lon": 9.2235656,
-   "da": "Piazzale Corvetto",
-   "lat2": 45.33764,
-   "lon2": 9.33496,
-   "a": "Milano-Tangenziale Est",
-   "indicativo": true,
-   "km": 17.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "7d9ab1c742e2b8d0",
@@ -740,30 +727,6 @@
    "dir": "Poggio Imperiale"
   },
   {
-   "id": "b4db5ca891f6a5e2",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 19:26 del 5 dicembre 2026 tra Svincolo Chiesina Uzzanese e Svincolo Altopascio in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-05T18:27:00Z",
-   "lat": 43.84222,
-   "lon": 10.71857,
-   "da": "Chiesina Uzzanese",
-   "lat2": 43.82479,
-   "lon2": 10.69117,
-   "a": "Altopascio",
-   "km": 3.5,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
-   "id": "e09d01156f4319e5",
-   "strada": "Roma Piazzale dello Stadio Olimpico",
-   "testo": "possibili rallentamenti causa partita di calcio dalle 12:30 alle 18:00 del 5 dicembre 2026 a Piazzale dello Stadio Olimpico",
-   "tipo": "code",
-   "quando": "2026-12-05T17:49:00Z"
-  },
-  {
    "id": "de7c5be36edb20b7",
    "strada": "A3 Napoli-Salerno",
    "testo": "code causa viabilità esterna non riceve dalle 18:37 del 5 dicembre 2026 a Svincolo Castellammare Di Stabia in direzione da Napoli",
@@ -1148,6 +1111,27 @@
    "lat": 45.34132,
    "lon": 9.32065,
    "da": "Tangenziale Est Di Milano"
+  },
+  {
+   "id": "54fe43092443091c",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 12 dicembre 2026 a Svincolo SS36 Del Lago Di Como: Lecco-Monza in direzione A8 ramo per Lecco-Monza Villa Reale e per Milano V.le Zara",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T12:00:00Z"
+  },
+  {
+   "id": "4e525b93c7b9d6b8",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 12 dicembre 2026 a Svincolo SS36 Del Lago Di Como: Lecco-Monza in direzione A8 ramo da S.S.36 Monza/Mi - V.le Zara",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:59:00Z"
+  },
+  {
+   "id": "8840a17643e05868",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 00:00 alle 05:00 del 11 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione Lecco rami da MI-Via Palmanova e Vimodrone",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:57:00Z"
   },
   {
    "id": "aspi551157",
