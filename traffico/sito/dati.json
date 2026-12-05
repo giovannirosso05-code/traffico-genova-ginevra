@@ -1,13 +1,111 @@
 {
- "aggiornato": "2026-12-05T03:44+00:00",
+ "aggiornato": "2026-12-05T03:59+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (258 cantieri)",
+  "Autostrade (cantieri)": "ok (260 cantieri)",
   "Francia": "ok (297 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "c9efd1b5f3918f68",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "incidente dalle 04:33 del 5 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Palma Campania in direzione Salerno",
+   "tipo": "incidente",
+   "quando": "2026-12-05T03:58:00Z",
+   "lat2": 40.8455,
+   "lon2": 14.54639,
+   "a": "Palma Campania",
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "d02592debd2a3511",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicoli scortati per maltempo dalle 04:46 del 5 dicembre 2026 tra Svincolo Isola Del Cantone e Svincolo Serravalle Scrivia in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-05T03:57:00Z",
+   "lat": 44.64092,
+   "lon": 8.95535,
+   "da": "Isola Del Cantone",
+   "lat2": 44.7255798,
+   "lon2": 8.8547001,
+   "a": "Serravalle Scrivia",
+   "indicativo": true,
+   "km": 14.8,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "c2272acb14f04877",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 887 m dopo Incrocio Ponte Nelle Alpi - SS50 Grappa E Passo Rolle e 1,797 km prima di Incrocio Variante Di Castello Lavazzo",
+   "tipo": "altro",
+   "quando": "2026-12-05T03:55:00Z"
+  },
+  {
+   "id": "2eb8337896ca4b30",
+   "strada": "SS107 Silana Crotonese",
+   "testo": "mezzi spargisale in azione tra 1,526 km dopo Incrocio Celico e 8,454 km prima di Incrocio Cerenzia",
+   "tipo": "altro",
+   "quando": "2026-12-05T03:53:00Z",
+   "lat2": 39.2440865,
+   "lon2": 16.7883328,
+   "a": "Cerenzia",
+   "indicativo": true
+  },
+  {
+   "id": "197d900661b53671",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 04:52 alle 05:37 del 5 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-05T03:53:00Z",
+   "lat": 42.05791,
+   "lon": 14.77133,
+   "da": "Vasto Sud",
+   "lat2": 41.9983273,
+   "lon2": 14.9939366,
+   "a": "Termoli-Molise",
+   "indicativo": true,
+   "km": 23.5,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "ae639615cf26e1e8",
+   "strada": "SS52 Carnica",
+   "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
+   "tipo": "altro",
+   "quando": "2026-12-05T03:51:00Z"
+  },
+  {
+   "id": "f605c30a35ac7b37",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 04:49 del 5 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-05T03:49:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 15.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "ed103b68ceed573f",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 3,814 km dopo Incrocio SP80 e 15,2 km prima di Incrocio Verona Nord - SS11 Padana Superiore",
+   "tipo": "altro",
+   "quando": "2026-12-05T03:45:00Z"
+  },
   {
    "id": "a2d1debe54ebf7d0",
    "strada": "SS73 Bis Di Bocca Trabaria",
@@ -28,37 +126,6 @@
    "dirlat": 37.7863675,
    "dirlon": 13.6712485,
    "dir": "SS121 Catanese"
-  },
-  {
-   "id": "e6456f1198d83146",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo fermo o in avaria dalle 04:38 del 5 dicembre 2026 tra Svincolo Vignole Borbera e Svincolo Serravalle Scrivia in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-05T03:39:00Z",
-   "lat": 44.7099475,
-   "lon": 8.8912621,
-   "da": "Vignole Borbera",
-   "lat2": 44.7255798,
-   "lon2": 8.8547001,
-   "a": "Serravalle Scrivia",
-   "indicativo": true,
-   "km": 4.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "c9efd1b5f3918f68",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "incidente dalle 04:33 del 5 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Palma Campania in direzione Salerno",
-   "tipo": "incidente",
-   "quando": "2026-12-05T03:38:00Z",
-   "lat2": 40.8455,
-   "lon2": 14.54639,
-   "a": "Palma Campania",
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "707c0b29bcf71524",
@@ -258,23 +325,6 @@
    "quando": "2026-12-05T03:14:00Z"
   },
   {
-   "id": "fb413154b2e4d39c",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "personale su strada causa lavori dalle 04:11 alle 04:56 del 5 dicembre 2026 tra Svincolo Castelnuovo di Porto e Svincolo Settebagni in direzione G.r.a.",
-   "tipo": "lavori",
-   "quando": "2026-12-05T03:12:00Z",
-   "lat": 42.0931,
-   "lon": 12.5725,
-   "da": "Castelnuovo di Porto",
-   "lat2": 42.01824,
-   "lon2": 12.52988,
-   "a": "Settebagni",
-   "km": 10.8,
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
-  },
-  {
    "id": "ea54c6aa767e78bd",
    "strada": "SS340dir Diramazione Regina",
    "testo": "tratto chiuso, chiusura notturna causa lavori di manutenzione dalle 21:00 del 30 novembre 2026 alle 05:00 del 5 dicembre 2026 tra Incrocio Pianello Lario e Incrocio Dongo",
@@ -323,19 +373,6 @@
    "lon": 9.4114177,
    "da": "Colico/Trivio Fuentes/S.Agata/SS38",
    "indicativo": true
-  },
-  {
-   "id": "8f4e76b43da76e6c",
-   "strada": "A26 Diramazione Stroppiana-Santhia",
-   "testo": "personale su strada causa lavori dalle 04:01 alle 04:46 del 5 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Vercelli Ovest in direzione autostrada Torino-Trieste",
-   "tipo": "lavori",
-   "quando": "2026-12-05T03:03:00Z",
-   "lat2": 45.29168,
-   "lon2": 8.38656,
-   "a": "Vercelli Ovest",
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
   },
   {
    "id": "0ad880529216e8fc",
@@ -409,23 +446,6 @@
    "testo": "mezzi spargisale in azione dalle 03:46 del 5 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
    "tipo": "altro",
    "quando": "2026-12-05T02:49:00Z"
-  },
-  {
-   "id": "2139f7d81afaf68d",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicoli scortati per maltempo causa lavori dalle 03:45 del 5 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Ronco Scrivia in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-05T02:47:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.60227,
-   "lon2": 8.95115,
-   "a": "Ronco Scrivia",
-   "km": 18.1,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "38cc38add4592423",
@@ -535,34 +555,6 @@
    "lon2": 8.58071,
    "a": "Alessandria Ovest",
    "km": 17.2
-  },
-  {
-   "id": "3abd50d6b1fe0ec6",
-   "strada": "A24 Roma-Teramo",
-   "testo": "mezzi spargisale in azione dalle 02:11 del 5 dicembre 2026 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela",
-   "tipo": "altro",
-   "quando": "2026-12-05T01:12:00Z",
-   "lat": 41.95638,
-   "lon": 12.86561,
-   "da": "Castel Madama",
-   "lat2": 42.01929,
-   "lon2": 12.9174,
-   "a": "Vicovaro-Mandela",
-   "km": 9.8
-  },
-  {
-   "id": "7b45280627e651b2",
-   "strada": "A24 Roma-Teramo",
-   "testo": "mezzi spargisale in azione dalle 02:05 del 5 dicembre 2026 tra Svincolo Lunghezza e Svincolo Castel Madama",
-   "tipo": "altro",
-   "quando": "2026-12-05T01:06:00Z",
-   "lat": 41.92572,
-   "lon": 12.70201,
-   "da": "Lunghezza",
-   "lat2": 41.95638,
-   "lon2": 12.86561,
-   "a": "Castel Madama",
-   "km": 16.7
   },
   {
    "id": "9e4321e9f17bc9f0",
@@ -1200,21 +1192,6 @@
    "lon": 9.9338154,
    "da": "Romito Magra",
    "indicativo": true
-  },
-  {
-   "id": "9c5fc98f71ed2dcb",
-   "strada": "SR43",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 9 alle 16:30 del 10 dicembre 2026 tra Via Adriatico e Via La Bassa",
-   "tipo": "lavori",
-   "quando": "2026-12-04T19:51:00Z",
-   "lat": 45.5138554,
-   "lon": 12.6339273,
-   "da": "Via Adriatico",
-   "lat2": 45.5286058,
-   "lon2": 12.6376588,
-   "a": "Via La Bassa",
-   "indicativo": true,
-   "km": 2.0
   },
   {
    "id": "aspi551157",
@@ -4816,6 +4793,27 @@
    "dir": "Milano"
   },
   {
+   "id": "aspi237651",
+   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
+   "testo": "cantiere tra C.C. A23 Tronco 9-Alto Adriatico - Udine Nord (dal km 23.7 al km 25.7) in direzione Confine Di Stato: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 04/12 20:25 al 05/12 12:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-04T19:25+00:00",
+   "fine": "2026-12-05T11:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 46.0965305772497,
+   "lon": 13.1979431039472,
+   "da": "C.C. A23 Tronco 9-Alto Adriatico - Udine Nord",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 46.1101388409276,
+   "lon2": 13.2039262843881,
+   "km": 2.0,
+   "dirlat": 45.9263785,
+   "dirlon": 9.0368772,
+   "dir": "Confine Di Stato"
+  },
+  {
    "id": "aspi751628",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Allac. A1 Milano-Napoli - Allac. A14 Bologna-Taranto (dal km 0.255 al km 1.404) in direzione Autostrada Bologna-Taranto: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 09/08/2024 22:00 al 31/12 22:00",
@@ -5276,6 +5274,24 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "aspi237648",
+   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
+   "testo": "cantiere tra Carnia - Gemona-Osoppo (dal km 46.3 al km 44.9) in direzione Autostrada Torino-Trieste: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 04/12 20:25 al 05/12 12:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-04T19:25+00:00",
+   "fine": "2026-12-05T11:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 46.261784139938,
+   "lon": 13.0987309401896,
+   "da": "Carnia - Gemona-Osoppo",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 46.2499100620443,
+   "lon2": 13.10046707102,
+   "km": 1.4
   },
   {
    "id": "aspi36007",
