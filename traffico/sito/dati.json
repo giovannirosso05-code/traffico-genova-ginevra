@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T03:09+00:00",
+ "aggiornato": "2026-12-05T03:15+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,30 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "fb413154b2e4d39c",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "personale su strada causa lavori dalle 04:11 alle 04:56 del 5 dicembre 2026 tra Svincolo Castelnuovo di Porto e Svincolo Settebagni in direzione G.r.a.",
+   "tipo": "lavori",
+   "quando": "2026-12-05T03:12:00Z",
+   "lat": 42.0931,
+   "lon": 12.5725,
+   "da": "Castelnuovo di Porto",
+   "lat2": 42.01824,
+   "lon2": 12.52988,
+   "a": "Settebagni",
+   "km": 10.8,
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "a58e5a1eca2a0fc5",
+   "strada": "SS16 Adriatica",
+   "testo": "tratto chiuso causa lavori dalle 21:00 del 4 alle 05:00 del 5 dicembre 2026 tra Incrocio SS16 Adriatica A14dir - SS309 Diramazione Romea e Incrocio Ravenna - SS253 S.Vitale",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T03:10:00Z"
+  },
   {
    "id": "ce1a9d90dfd8fbe2",
    "strada": "SS42 Del Tonale E Della Mendola",
@@ -616,19 +640,6 @@
    "quando": "2026-12-04T23:30:00Z"
   },
   {
-   "id": "2dcd56d47150d903",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 00:19 del 5 dicembre 2026 tra Svincolo Sarno e Allacciamento A16 Napoli-Canosa in direzione Caserta",
-   "tipo": "lavori",
-   "quando": "2026-12-04T23:21:00Z",
-   "lat": 40.80951,
-   "lon": 14.59563,
-   "da": "Sarno",
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "4a47dd2e8f0f3a89",
    "strada": "A31 della Valdastico",
    "testo": "nebbia tra Piovene Rocchette - SS434 e Svincolo Santa Margherita d Adige",
@@ -888,45 +899,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aadde908eac522ca",
-   "strada": "SS344 Di Porto Ceresio",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Induno Olona e 162 m prima di Incrocio Porto Ceresio/Confine Con La Svizzera",
-   "tipo": "code",
-   "quando": "2026-12-04T21:57:00Z",
-   "lat": 45.8524484,
-   "lon": 8.839608,
-   "da": "Induno Olona",
-   "indicativo": true
-  },
-  {
-   "id": "1388a47b0fbdd008",
-   "strada": "SS598 Di Fondo Valle D agri",
-   "testo": "traffico rallentato causa incidente a Incrocio Paterno",
-   "tipo": "incidente",
-   "quando": "2026-12-04T21:51:00Z",
-   "lat": 37.57124,
-   "lon": 14.91604,
-   "da": "Paterno"
-  },
-  {
-   "id": "915ba079e9be0990",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "materiali dispersi a Svincolo Bagnara Calabra in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "altro",
-   "quando": "2026-12-04T21:47:00Z"
-  },
-  {
-   "id": "4143c4e6c88ce8bc",
-   "strada": "SS39 Del Passo Di Aprica",
-   "testo": "traffico rallentato causa perdita di liquido sull asfalto a Incrocio Edolo",
-   "tipo": "code",
-   "quando": "2026-12-04T21:41:00Z",
-   "lat": 46.1806346,
-   "lon": 10.3332567,
-   "da": "Edolo",
-   "indicativo": true
-  },
-  {
    "id": "c937a6d0e6e85b09",
    "strada": "A14 Diramazione Per Ravenna",
    "testo": "mezzi spargisale in azione dalle 22:36 del 4 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
@@ -1012,26 +984,6 @@
    "a": "Bologna San Lazzaro"
   },
   {
-   "id": "77b51a0305b6e706",
-   "strada": "SS121 Catanese",
-   "testo": "lavori di manutenzione tra 170 m dopo Incrocio Misterbianco e 10,728 km prima di Incrocio Paterno - SS284 Occidentale Etnea in direzione Incrocio Casello Villabate A19 Pa-Ct - Tangenziale Di Pa",
-   "tipo": "lavori",
-   "quando": "2026-12-04T21:29:00Z",
-   "lat": 37.50509,
-   "lon": 15.0213,
-   "da": "Misterbianco",
-   "dirlat": 40.8469177,
-   "dirlon": 14.2163672,
-   "dir": "Tangenziale Di Pa"
-  },
-  {
-   "id": "70c6c93647faf50f",
-   "strada": "SS650 Di Fondo Valle Trigno",
-   "testo": "corsia chiusa tra 10,8 km dopo Incrocio Isernia - SS17 Dell app. Abr. E App. Sann. e 745 m prima di Incrocio Pescolanciano - SS651 Di Pescolanciano",
-   "tipo": "chiusura",
-   "quando": "2026-12-04T21:29:00Z"
-  },
-  {
    "id": "06b2ebad47dd5153",
    "strada": "A32 Torino-Bardonecchia",
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:38 del 4 alle 06:00 del 5 dicembre 2026 a Svincolo Avigliana Ovest in direzione Torino",
@@ -1057,27 +1009,6 @@
    "lon2": 9.09763,
    "a": "Binasco",
    "km": 233.7
-  },
-  {
-   "id": "d937b503e3829516",
-   "strada": "SS62 Della Cisa",
-   "testo": "mezzi spargisale in azione tra 5,493 km dopo Incrocio Montelungo e 1,302 km prima di Incrocio Gaiano",
-   "tipo": "altro",
-   "quando": "2026-12-04T21:25:00Z"
-  },
-  {
-   "id": "84f5b59104ef57fa",
-   "strada": "SS148 Pontina",
-   "testo": "lavori di manutenzione tra 4,908 km prima di Rotatoria Latina - SS156 e 754 m dopo Incrocio Via Cristoforo Colombo in direzione Incrocio Via Cristoforo Colombo",
-   "tipo": "lavori",
-   "quando": "2026-12-04T21:25:00Z",
-   "lat2": 41.8163635,
-   "lon2": 12.4618273,
-   "a": "Via Cristoforo Colombo",
-   "indicativo": true,
-   "dirlat": 44.7675606,
-   "dirlon": 10.6028876,
-   "dir": "Incrocio Via Cristoforo Colombo"
   },
   {
    "id": "0a8825a17de8d996",
@@ -1109,41 +1040,6 @@
    "lon2": 12.22421,
    "a": "Cesena Nord",
    "km": 85.0
-  },
-  {
-   "id": "6e81a254f490eba7",
-   "strada": "SS7 Via Appia",
-   "testo": "tratto chiuso tra 2,05 km dopo Incrocio Atripalda e 2,554 km prima di Incrocio Atripalda Nord",
-   "tipo": "chiusura",
-   "quando": "2026-12-04T21:21:00Z",
-   "lat": 40.92662,
-   "lon": 14.82913,
-   "da": "Atripalda"
-  },
-  {
-   "id": "a2ab10f1d54dd0a9",
-   "strada": "SS116 Randazzo - Capo D orlando",
-   "testo": "tratto chiuso tra 100 m dopo Incrocio Randazzo - SS120 Dell etna E Delle Madonie e 5,868 km prima di Incrocio S.Domenica Vittoria in direzione Capo D orlando",
-   "tipo": "chiusura",
-   "quando": "2026-12-04T21:19:00Z",
-   "lat2": 37.916744,
-   "lon2": 14.9625921,
-   "a": "S.Domenica Vittoria",
-   "indicativo": true,
-   "dirlat": 38.1595733,
-   "dirlon": 14.7450733,
-   "dir": "Capo D orlando"
-  },
-  {
-   "id": "e275012854e5c5b0",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "mezzi spargisale in azione tra 1,755 km dopo Incrocio Canavaccio e 70 m prima di Svincolo SP92 - Fano",
-   "tipo": "altro",
-   "quando": "2026-12-04T21:17:00Z",
-   "lat": 43.6954709,
-   "lon": 12.6992415,
-   "da": "Canavaccio",
-   "indicativo": true
   },
   {
    "id": "6573e2d3066d390c",
@@ -1250,6 +1146,136 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
+  },
+  {
+   "id": "5f5fcc0206ae9f1d",
+   "strada": "A21 Torino-Brescia",
+   "testo": "GPL esaurito a Area di servizio Crocetta in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-04T20:24:00Z",
+   "lat": 44.90442,
+   "lon": 8.36686,
+   "da": "Crocetta",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "b0bc71fb3394a3ec",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "lavori dalle 21:16 del 4 alle 05:00 del 5 dicembre 2026 tra Svincolo Gobba: Treviglio-Vimodrone e Svincolo C.A.M.M.: Monlue in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-04T20:17:00Z",
+   "lat2": 45.4494219,
+   "lon2": 9.2587212,
+   "a": "C.A.M.M.: Monlue",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "17eb3c872766ef49",
+   "strada": "SS13 Pontebbana",
+   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 a Incrocio Variante Di Udine in direzione Venezia",
+   "tipo": "chiusura",
+   "quando": "2026-12-04T20:12:00Z",
+   "lat": 46.3721957,
+   "lon": 13.081291,
+   "da": "Variante Di Udine",
+   "indicativo": true,
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "7f1cf7489bdb95b2",
+   "strada": "A4 Torino-Milano",
+   "testo": "lavori tra 1,95 km dopo Svincolo Carisio e 1,691 km prima di Svincolo Balocco in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-04T20:10:00Z",
+   "lat": 45.43945,
+   "lon": 8.24006,
+   "da": "Carisio",
+   "lat2": 45.45039,
+   "lon2": 8.30619,
+   "a": "Balocco",
+   "km": 6.4,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "77250f02222d3601",
+   "strada": "A4 Torino-Milano",
+   "testo": "lavori tra 1,964 km dopo Svincolo Brandizzo e 1,1 km prima di Svincolo Chivasso Est in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-04T20:10:00Z",
+   "lat": 45.18365,
+   "lon": 7.83247,
+   "da": "Brandizzo",
+   "lat2": 45.22417,
+   "lon2": 7.92465,
+   "a": "Chivasso Est",
+   "km": 10.2,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "dc0b383fe6b1fb71",
+   "strada": "SS13 Pontebbana",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 tra Incrocio Variante Di Udine e Incrocio Casello Udine A23 Palmanova-Tarvisio in direzione Venezia",
+   "tipo": "chiusura",
+   "quando": "2026-12-04T20:10:00Z",
+   "lat": 46.3721957,
+   "lon": 13.081291,
+   "da": "Variante Di Udine",
+   "lat2": 45.89652,
+   "lon2": 13.29052,
+   "a": "Casello Udine A23 Palmanova-Tarvisio",
+   "indicativo": true,
+   "km": 66.4,
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "0c522a2c7426f389",
+   "strada": "TG-UD Tangenziale di Udine",
+   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 a Zona Industriale Tavagnacco in direzione Tarvisio",
+   "tipo": "chiusura",
+   "quando": "2026-12-04T20:07:00Z"
+  },
+  {
+   "id": "ec0d5902a6342bee",
+   "strada": "TG-UD Tangenziale di Udine",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 tra Zona Industriale Tavagnacco e Incrocio SS13 in direzione Tarvisio",
+   "tipo": "chiusura",
+   "quando": "2026-12-04T20:06:00Z"
+  },
+  {
+   "id": "b6e3b2db8593a6b5",
+   "strada": "A21 Torino-Brescia",
+   "testo": "lavori tra 8,12 km prima di Svincolo Alessandria Est e 898 m dopo Svincolo Alessandria Ovest in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-04T20:06:00Z",
+   "lat": 44.92421,
+   "lon": 8.69971,
+   "da": "Alessandria Est",
+   "lat2": 44.93857,
+   "lon2": 8.58071,
+   "a": "Alessandria Ovest",
+   "km": 11.4,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "001478a16b9ac7be",
+   "strada": "SP73",
+   "testo": "lavori dalle 00:00 del 1 alle 23:59 del 19 dicembre 2026 a SS45",
+   "tipo": "lavori",
+   "quando": "2026-12-04T20:02:00Z"
   },
   {
    "id": "aspi551157",
