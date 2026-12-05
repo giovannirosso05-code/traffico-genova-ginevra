@@ -1,13 +1,202 @@
 {
- "aggiornato": "2026-12-05T16:35+00:00",
+ "aggiornato": "2026-12-05T16:50+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (241 cantieri)",
-  "Francia": "ok (319 eventi)",
+  "Francia": "ok (316 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "df30f69d8dd848bf",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "veicolo in panne a Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana in direzione Svincolo Lecco",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:50:00Z"
+  },
+  {
+   "id": "8507cbf4ace9cbc4",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 17:05 del 5 dicembre 2026 tra Svincolo Altedo e Svincolo Ferrara Sud in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:50:00Z",
+   "lat": 44.69033,
+   "lon": 11.48172,
+   "da": "Altedo",
+   "lat2": 44.79482,
+   "lon2": 11.55278,
+   "a": "Ferrara Sud",
+   "km": 15.5,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "885a934145be22b8",
+   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
+   "testo": "code dalle 18:45 del 5 dicembre 2026 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
+   "tipo": "code",
+   "quando": "2026-12-05T16:49:00Z"
+  },
+  {
+   "id": "e4d0c11717dadbbd",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "fumo dalle 17:44 del 5 dicembre 2026 tra Svincolo San Miniato Basso e Svincolo Empoli Ovest in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:46:00Z",
+   "lat": 43.6928368,
+   "lon": 10.8430038,
+   "da": "San Miniato Basso",
+   "lat2": 43.70695,
+   "lon2": 10.89284,
+   "a": "Empoli Ovest",
+   "indicativo": true,
+   "km": 5.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "fb1f32db647adb8e",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 17:44 del 5 dicembre 2026 tra Svincolo Albisola e Svincolo Celle Ligure in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:45:00Z",
+   "lat": 44.33489,
+   "lon": 8.50747,
+   "da": "Albisola",
+   "lat2": 44.34923,
+   "lon2": 8.55365,
+   "a": "Celle Ligure",
+   "km": 4.8,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "a35c676a9c7f7b71",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "code causa viabilità esterna non riceve dalle 17:42 del 5 dicembre 2026 a Svincolo Lastra A Signa in direzione da Firenze",
+   "tipo": "code",
+   "quando": "2026-12-05T16:44:00Z",
+   "lat": 43.7694,
+   "lon": 11.1266,
+   "da": "Lastra A Signa",
+   "dirlat": 41.9271375,
+   "dirlon": 12.7340204,
+   "dir": "da Firenze"
+  },
+  {
+   "id": "29c05869511b9d99",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 17:42 del 5 dicembre 2026 a Svincolo Dalmine in direzione da Brescia",
+   "tipo": "incidente",
+   "quando": "2026-12-05T16:43:00Z",
+   "lat": 45.6476,
+   "lon": 9.62611,
+   "da": "Dalmine",
+   "dirlat": 40.8818802,
+   "dirlon": 14.1352393,
+   "dir": "da Brescia"
+  },
+  {
+   "id": "90971268c8960937",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 17:41 del 5 dicembre 2026 tra Svincolo Treviso Nord e Svincolo Treviso Sud in direzione Venezia",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:43:00Z",
+   "lat": 45.72494,
+   "lon": 12.28581,
+   "da": "Treviso Nord",
+   "lat2": 45.64841,
+   "lon2": 12.31645,
+   "a": "Treviso Sud",
+   "km": 10.6,
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "56c2caaf0acb6efe",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "veicolo fermo o in avaria dalle 17:40 del 5 dicembre 2026 tra Svincolo 10 Zona Industriale Roveri e Svincolo 11 SS253 S.Vitale-Ravenna in direzione autostrada Bologna-Taranto",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:42:00Z"
+  },
+  {
+   "id": "9fcd87338d1eb2d7",
+   "strada": "SS640 Di Porto Empedocle",
+   "testo": "non funzionante impianto di illuminazione tunnel a Incrocio Agrigento - SS122 Agrigentina",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:41:00Z",
+   "lat": 37.315587,
+   "lon": 13.6037286,
+   "da": "Agrigento - SS122 Agrigentina",
+   "indicativo": true
+  },
+  {
+   "id": "2c6566b0fa668713",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada dalle 17:39 del 5 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Imola in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:41:00Z",
+   "lat": 43.3197151,
+   "lon": 13.1301735,
+   "da": "Castel S.Pietro",
+   "lat2": 44.37922,
+   "lon2": 11.74643,
+   "a": "Imola",
+   "indicativo": true,
+   "km": 194.2,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "d5b751cf40869496",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 3,167 km dopo Incrocio Valico Bocca Trabaria e 6,255 km prima di Incrocio S.Angelo In Vado",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:39:00Z"
+  },
+  {
+   "id": "8a4cd36a4ad1bbdc",
+   "strada": "SS76 Della Val D esino",
+   "testo": "traffico rallentato causa veicolo in avaria a Aeroporto in direzione Incrocio Falconara Alta - SS16 Adriatica",
+   "tipo": "code",
+   "quando": "2026-12-05T16:39:00Z"
+  },
+  {
+   "id": "edc04ee6492b0bdc",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "animali morti a Svincolo Laino Borgo in direzione Allacciamento Fisciano - A30-RA02",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:39:00Z",
+   "lat": 39.96449,
+   "lon": 15.93271,
+   "da": "Laino Borgo"
+  },
+  {
+   "id": "df9131b3c340c628",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 10 km dopo Incrocio S.Giustino Umbro - SS3 Bis Tiberina e 7,955 km prima di Incrocio Lamoli",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:37:00Z"
+  },
+  {
+   "id": "bbdec177244061dc",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 17:35 del 5 dicembre 2026 tra Svincolo Prato Est e Allacciamento A1 Milano-Napoli in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:37:00Z",
+   "lat": 43.85342,
+   "lon": 11.11794,
+   "da": "Prato Est",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "a5950eb9a07ebb86",
    "strada": "R24 Raccordo Torino-Aeroporto Caselle",
@@ -25,23 +214,6 @@
    "dirlat": 45.2009688,
    "dirlon": 7.6489751,
    "dir": "Aeroporto Caselle"
-  },
-  {
-   "id": "22712eee06684706",
-   "strada": "A1 Milano-Bologna",
-   "testo": "pedoni dalle 17:33 del 5 dicembre 2026 tra Barriera Di Milano Sud e Svincolo Lodi in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-05T16:35:00Z",
-   "lat": 45.3494,
-   "lon": 9.30996,
-   "da": "Milano Sud",
-   "lat2": 45.2753,
-   "lon2": 9.44963,
-   "a": "Lodi",
-   "km": 16.4,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "0e3441bf916ce88c",
@@ -76,23 +248,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "775c700a4fb1fcb3",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 17:31 del 5 dicembre 2026 tra Svincolo Pescina e Svincolo Celano in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-05T16:33:00Z",
-   "lat": 42.04025,
-   "lon": 13.6581,
-   "da": "Pescina",
-   "lat2": 42.06133,
-   "lon2": 13.55816,
-   "a": "Celano",
-   "km": 10.3,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "6ba1806ec9aa1af2",
@@ -187,30 +342,6 @@
    "dir": "Milano"
   },
   {
-   "id": "85ebfe660fe4a274",
-   "strada": "A5 Raccordo A4",
-   "testo": "code a tratti per 800 m causa lavori tra 4,825 km prima di Allacciamento A4 Torino-Trieste e 10,03 km dopo Svincolo Albiano in direzione Allacciamento A5 Torino-Courmayeur",
-   "tipo": "lavori",
-   "quando": "2026-12-05T16:28:00Z",
-   "lat2": 45.42316,
-   "lon2": 7.94813,
-   "a": "Albiano",
-   "dirlat": 45.8316548,
-   "dirlon": 6.9461565,
-   "dir": "Courmayeur"
-  },
-  {
-   "id": "1139b7dd44e23e77",
-   "strada": "SS10 Padana Inferiore",
-   "testo": "pulizia del manto stradale a Incrocio S.Nicolo A Trebbia",
-   "tipo": "altro",
-   "quando": "2026-12-05T16:27:00Z",
-   "lat": 45.0542439,
-   "lon": 9.6094451,
-   "da": "S.Nicolo A Trebbia",
-   "indicativo": true
-  },
-  {
    "id": "79f9bcf2c42afb28",
    "strada": "A16 Napoli-Canosa",
    "testo": "veicolo fermo o in avaria dalle 17:26 del 5 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
@@ -242,13 +373,6 @@
    "dirlat": 43.7917623,
    "dirlon": 7.6033131,
    "dir": "Ventimiglia"
-  },
-  {
-   "id": "8a4cd36a4ad1bbdc",
-   "strada": "SS76 Della Val D esino",
-   "testo": "traffico rallentato causa veicolo in avaria a Aeroporto in direzione Incrocio Falconara Alta - SS16 Adriatica",
-   "tipo": "code",
-   "quando": "2026-12-05T16:25:00Z"
   },
   {
    "id": "c76f36061ee9445d",
@@ -306,24 +430,6 @@
    "quando": "2026-12-05T16:21:00Z"
   },
   {
-   "id": "a41ec99ac526bbd8",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "perdita di carico dalle 17:19 del 5 dicembre 2026 tra Allacciamento Salerno - Raccordo Salerno-Avellino e Svincolo Mercato S.Severino in direzione Caserta",
-   "tipo": "altro",
-   "quando": "2026-12-05T16:20:00Z",
-   "lat": 40.7810263,
-   "lon": 14.7818498,
-   "da": "Salerno - Raccordo Salerno-Avellino",
-   "lat2": 40.7831498,
-   "lon2": 14.7557301,
-   "a": "Mercato S.Severino",
-   "indicativo": true,
-   "km": 2.7,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "97fcc4d3fabed6ac",
    "strada": "Genova Via Antonio Gramsci",
    "testo": "incidente a Via Antonio Gramsci",
@@ -378,52 +484,11 @@
    "dir": "Roma"
   },
   {
-   "id": "cbb4d3434b49ca5a",
-   "strada": "Genova Via Mogadiscio",
-   "testo": "impianto semaforico non funzionante a Via Mogadiscio",
-   "tipo": "altro",
-   "quando": "2026-12-05T16:08:00Z"
-  },
-  {
    "id": "104d11d55becdcd1",
    "strada": "SS51 Di Alemagna",
    "testo": "traffico intenso a Incrocio Peaio",
    "tipo": "altro",
    "quando": "2026-12-05T16:07:00Z"
-  },
-  {
-   "id": "0efb3538b195cd0b",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 17:01 del 5 dicembre 2026 tra Svincolo Sulmona-Pratola Peligna e Svincolo Cocullo in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-05T16:07:00Z",
-   "lat": 42.10791,
-   "lon": 13.86504,
-   "da": "Sulmona-Pratola Peligna",
-   "lat2": 42.02332,
-   "lon2": 13.78707,
-   "a": "Cocullo",
-   "km": 13.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
-   "id": "8507cbf4ace9cbc4",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 17:05 del 5 dicembre 2026 tra Svincolo Altedo e Svincolo Ferrara Sud in direzione Padova",
-   "tipo": "altro",
-   "quando": "2026-12-05T16:07:00Z",
-   "lat": 44.69033,
-   "lon": 11.48172,
-   "da": "Altedo",
-   "lat2": 44.79482,
-   "lon2": 11.55278,
-   "a": "Ferrara Sud",
-   "km": 15.5,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "03232a7d8453af13",
@@ -514,23 +579,6 @@
    "dir": "S.s. 1 Aurelia"
   },
   {
-   "id": "50c9de83c93d07ae",
-   "strada": "A25 Torano-Pescara",
-   "testo": "perdita di carico dalle 16:57 del 5 dicembre 2026 tra Svincolo Pescina e Svincolo Celano in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-05T15:58:00Z",
-   "lat": 42.04025,
-   "lon": 13.6581,
-   "da": "Pescina",
-   "lat2": 42.06133,
-   "lon2": 13.55816,
-   "a": "Celano",
-   "km": 10.3,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "b40ed7306ac190e7",
    "strada": "A55 Tangenziale Sud Di Torino",
    "testo": "veicolo in avaria a Allacciamento Interscambio Drosso in direzione Allacciamento Interconnessione Tangenziale Nord",
@@ -575,19 +623,6 @@
    "quando": "2026-12-05T15:53:00Z"
   },
   {
-   "id": "37afb09d3ac363a1",
-   "strada": "A14 Pescara-Bari",
-   "testo": "incendio dalle 16:51 del 5 dicembre 2026 tra Svincolo Bitonto e Allacciamento Bari Nord - Raccordo Per La Tangenziale in direzione Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-05T15:52:00Z",
-   "lat": 41.14145,
-   "lon": 16.68787,
-   "da": "Bitonto",
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "6c8d3947faf3fb25",
    "strada": "A29 Diramazione Alcamo-Trapani",
    "testo": "corsia chiusa causa fondo stradale dissestato tra 3,055 km prima di Svincolo Dattilo e 3,3 km dopo Svincolo Fulgatore in direzione Diramazione Alcamo",
@@ -603,13 +638,6 @@
    "dirlat": 37.9785665,
    "dirlon": 12.9158108,
    "dir": "Diramazione Alcamo"
-  },
-  {
-   "id": "6937189e35a029c6",
-   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
-   "testo": "code dalle 17:42 del 5 dicembre 2026 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
-   "tipo": "code",
-   "quando": "2026-12-05T15:47:00Z"
   },
   {
    "id": "17dab60502824c31",
@@ -724,38 +752,11 @@
    "dir": "Ventimiglia"
   },
   {
-   "id": "6e27075e8795a611",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 16:04 del 5 dicembre 2026 tra Allacciamento Tangenziale Nord Di Milano e Svincolo Sesto San Giovanni-Viale Zara in direzione Torino",
-   "tipo": "incidente",
-   "quando": "2026-12-05T15:29:00Z",
-   "lat": 45.56706,
-   "lon": 9.2294133,
-   "da": "Tangenziale Nord Di Milano",
-   "indicativo": true,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "51a229e46b71d40f",
    "strada": "Milano Via Monte Cengio",
    "testo": "incidente a Via Monte Popera",
    "tipo": "incidente",
    "quando": "2026-12-05T15:27:00Z"
-  },
-  {
-   "id": "96518277ea46aa59",
-   "strada": "A15 Diramazione La Spezia-S.Stefano Magra",
-   "testo": "incidente a Svincolo Zona Industriale in direzione S.Stefano Magra",
-   "tipo": "incidente",
-   "quando": "2026-12-05T15:25:00Z",
-   "lat": 45.51502,
-   "lon": 10.16974,
-   "da": "Zona Industriale",
-   "dirlat": 44.1087605,
-   "dirlon": 9.9387056,
-   "dir": "S.Stefano Magra"
   },
   {
    "id": "76c6b9ee52593fc0",
@@ -1029,19 +1030,6 @@
    "dir": "Parma"
   },
   {
-   "id": "022426124edef431",
-   "strada": "TG-PZ Tangenziale Di Potenza",
-   "testo": "non funzionante impianto di illuminazione tunnel a Svincolo Potenza Sud in direzione Svincolo Potenza - Raccordo Sicignano-Potenza",
-   "tipo": "altro",
-   "quando": "2026-12-05T12:59:00Z",
-   "lat": 40.6435329,
-   "lon": 15.8414745,
-   "da": "Potenza Sud",
-   "dirlat": 40.517312,
-   "dirlon": 15.8216088,
-   "dir": "Potenza"
-  },
-  {
    "id": "569d55fdfd34a9d5",
    "strada": "A7 Raccordo Bereguardo-Pavia",
    "testo": "visibilita ridotta causa foschia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
@@ -1155,13 +1143,6 @@
    "testo": "chiusura notturna, chiusura nodo causa lavori dalle 00:00 alle 05:00 del 10 dicembre 2026 a Allacciamento A4 Torino-Trieste in direzione Torino e Venezia provenendo da A1",
    "tipo": "chiusura",
    "quando": "2026-12-05T11:54:00Z"
-  },
-  {
-   "id": "e9f2f0d48528a663",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Lecco ramo da SP13 Agrate",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T11:52:00Z"
   },
   {
    "id": "aspi551157",
@@ -9809,19 +9790,6 @@
    "paese": "Francia"
   },
   {
-   "id": "0e829fd6c0ff72ec",
-   "strada": "N57 (Francia)",
-   "testo": "segnalazione dalle 16:01 del 5 dicembre 2026 alle 17:45 del 5 dicembre 2026 · Débris su carreggiata. Prudence · 8932 m a nord di Étalans · Direzione Suisse - Lausanne (da Metz)",
-   "tipo": "altro",
-   "quando": "2026-12-05T16:03:45.715+01:00",
-   "corsie": "",
-   "inizio": "2026-12-05T16:01:00+01:00",
-   "fine": "2026-12-05T17:45:00+01:00",
-   "lat": 47.19416,
-   "lon": 6.16019,
-   "paese": "Francia"
-  },
-  {
    "id": "fa3c03df3a869be5",
    "strada": "Strada (Francia)",
    "testo": "code dalle 16:11 del 5 dicembre 2026",
@@ -9899,34 +9867,6 @@
    "fine": "",
    "lat": 48.79937,
    "lon": 1.74114,
-   "paese": "Francia"
-  },
-  {
-   "id": "8dc0ada8e8909f9c",
-   "strada": "N57 (Francia)",
-   "testo": "lavori dalle 16:33 del 5 dicembre 2026 alle 17:45 del 5 dicembre 2026 · Corsia di destra chiusa · Da 2900 m a sud di 43278 fino a 10452 m a nord di Étalans · Direzione Suisse - Lausanne (da Metz)",
-   "tipo": "lavori",
-   "quando": "2026-12-05T16:34:51.793+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-05T16:33:00+01:00",
-   "fine": "2026-12-05T17:45:00+01:00",
-   "lat": 47.19985,
-   "lon": 6.14279,
-   "paese": "Francia",
-   "lat2": 47.20075,
-   "lon2": 6.14051
-  },
-  {
-   "id": "cb168b1c4df084e9",
-   "strada": "N57 (Francia)",
-   "testo": "incidente dalle 16:32 del 5 dicembre 2026 alle 17:45 del 5 dicembre 2026 · VL en panne · 10552 m a nord di Étalans · Direzione Suisse - Lausanne (da Metz)",
-   "tipo": "incidente",
-   "quando": "2026-12-05T16:34:51.793+01:00",
-   "corsie": "",
-   "inizio": "2026-12-05T16:32:00+01:00",
-   "fine": "2026-12-05T17:45:00+01:00",
-   "lat": 47.20029,
-   "lon": 6.14163,
    "paese": "Francia"
   },
   {
