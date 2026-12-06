@@ -1,13 +1,38 @@
 {
- "aggiornato": "2026-12-06T00:23+00:00",
+ "aggiornato": "2026-12-06T00:38+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (240 cantieri)",
-  "Francia": "ok (313 eventi)",
+  "Francia": "ok (307 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "992d4849238c56c9",
+   "strada": "SS39 Del Passo Di Aprica",
+   "testo": "traffico rallentato causa pulizia del manto stradale a Incrocio Motta - SS550 Di Villa Di Tirano in direzione Incrocio Edolo - SS42 Del Tonale E Della Mendola",
+   "tipo": "code",
+   "quando": "2026-12-06T00:27:00Z"
+  },
+  {
+   "id": "c237721879f10ebd",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,224 km prima di Incrocio Rionero Sannitico - SS652",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:27:00Z",
+   "lat2": 41.716479,
+   "lon2": 14.1253519,
+   "a": "Rionero Sannitico - SS652",
+   "indicativo": true
+  },
+  {
+   "id": "d61ad11800100618",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e 149 m prima di Incrocio Larino - SS480 Di Ururi",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:25:00Z"
+  },
   {
    "id": "650dbaaeb5f93068",
    "strada": "A24 Roma-Teramo",
@@ -37,13 +62,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "981731b9604c3f1c",
-   "strada": "SS106 Jonica",
-   "testo": "perdita di liquido sull asfalto tra 3,927 km prima di Incrocio Le Castella e 253 m dopo Rotatoria Steccato - SS109 Della Piccola Sila in direzione Incrocio Reggio Calabria - SS18 Tirrena Inferiore",
-   "tipo": "altro",
-   "quando": "2026-12-06T00:19:00Z"
   },
   {
    "id": "f26fe0ddd9ca3400",
@@ -124,19 +142,6 @@
    "dir": "Genova"
   },
   {
-   "id": "b5c4b16ab3cc94e2",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 01:01 del 6 dicembre 2026 tra Svincolo Caserta Nord e Allacciamento A30 Caserta-Salerno in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-06T00:02:00Z",
-   "lat": 41.07892,
-   "lon": 14.29545,
-   "da": "Caserta Nord",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "d4db8931bd1efecb",
    "strada": "SS6 Via Casilina",
    "testo": "incidente a Incrocio Labico",
@@ -166,23 +171,6 @@
    "testo": "mezzi spargisale in azione tra 16,13 km dopo Incrocio Castel Boglione e 242 m prima di Incrocio Gnocchetto",
    "tipo": "altro",
    "quando": "2026-12-05T23:39:00Z"
-  },
-  {
-   "id": "cef3e5e98cc1b78b",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 00:38 del 6 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-05T23:39:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "97a583236155b14f",
@@ -335,20 +323,6 @@
    "a": "Bagnara",
    "indicativo": true,
    "km": 716.1
-  },
-  {
-   "id": "43c2090c01f7d4ee",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 15:26 del 5 dicembre 2026 tra Allacciamento Piacenza sud e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:54:00Z",
-   "lat": 45.04483,
-   "lon": 9.7504,
-   "da": "Piacenza sud",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 78.0
   },
   {
    "id": "e56f0c8dcc90cc0c",
@@ -692,16 +666,6 @@
    "quando": "2026-12-05T21:03:00Z"
   },
   {
-   "id": "44e3f5a6e0e67da3",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 21:54 del 5 dicembre 2026 a Svincolo Frosinone",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:55:00Z",
-   "lat": 41.6187,
-   "lon": 13.31508,
-   "da": "Frosinone"
-  },
-  {
    "id": "dcab4c5d766460ff",
    "strada": "SS45 Di Val Di Trebbia",
    "testo": "mezzi spargisale in azione tra 3,462 km dopo Incrocio Torriglia e 12,396 km prima di Incrocio Ottone",
@@ -904,16 +868,6 @@
    "quando": "2026-12-05T20:05:00Z"
   },
   {
-   "id": "beabff7796a65fc1",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "mezzi spargisale in azione dalle 20:59 del 5 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Barriera Di Roma Nord",
-   "tipo": "altro",
-   "quando": "2026-12-05T19:59:00Z",
-   "lat2": 42.16625,
-   "lon2": 12.61539,
-   "a": "Roma Nord"
-  },
-  {
    "id": "d67ec09998344234",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "vento forte dalle 20:52 del 5 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Albisola",
@@ -1111,6 +1065,37 @@
    "lat2": 45.81705,
    "lon2": 13.01191,
    "a": "Latisana"
+  },
+  {
+   "id": "e529cc7ca9c20d13",
+   "strada": "SS13 Pontebbana",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 18 novembre 2026 alle 16:30 del 18 dicembre 2026 a Incrocio Basagliapenta",
+   "tipo": "lavori",
+   "quando": "2026-12-05T15:40:00Z"
+  },
+  {
+   "id": "2c55b8bf524682cc",
+   "strada": "A4 Raccordo Sistiana-Trieste",
+   "testo": "riduzione di carreggiata causa lavori dalle 22:00 del 16 novembre 2026 alle 20:00 del 18 dicembre 2026 tra Svincolo Prosecco e Svincolo Diramazione Opicina-Fernetti",
+   "tipo": "lavori",
+   "quando": "2026-12-05T15:39:00Z",
+   "lat": 45.70628,
+   "lon": 13.7465,
+   "da": "Prosecco",
+   "lat2": 45.6967587,
+   "lon2": 13.8055652,
+   "a": "Opicina-Fernetti",
+   "km": 5.6
+  },
+  {
+   "id": "a05e878a65d0542f",
+   "strada": "SS52bis Bis Carnica",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 9 alle 18:00 del 22 dicembre 2026 tra Incrocio Tolmezzo e Incrocio Sutrio - SS465 Della Forcella Di Lavardet",
+   "tipo": "lavori",
+   "quando": "2026-12-05T15:37:00Z",
+   "lat": 46.36329,
+   "lon": 13.07496,
+   "da": "Tolmezzo"
   },
   {
    "id": "aspi551157",
@@ -7552,36 +7537,6 @@
    "lon2": 1.29183
   },
   {
-   "id": "765de5184a40fc9e",
-   "strada": "A77 (Francia)",
-   "testo": "condizioni meteo dalle 06:30 del 2 novembre 2023 · Frana di un scarpata e di un muro anti bruit · Da 2178 m a sud di Cosne centro fino a 163 m a nord di Cosne-Cours-sur-Loire Sud · Direzione Nevers (da Paris)",
-   "tipo": "meteo",
-   "quando": "2026-12-01T11:26:13.291+01:00",
-   "corsie": "",
-   "inizio": "2023-11-02T06:30:00+01:00",
-   "fine": "2026-12-31T18:00:00+01:00",
-   "lat": 47.38409,
-   "lon": 2.92292,
-   "paese": "Francia",
-   "lat2": 47.39845,
-   "lon2": 2.93746
-  },
-  {
-   "id": "08adadc6500861ed",
-   "strada": "A77 (Francia)",
-   "testo": "lavori dalle 06:30 del 2 novembre 2023 · Corsia di destra chiusa giorno e notte fine settimana e giorno férié y compresi · Da 2178 m a sud di Cosne centro fino a 163 m a nord di Cosne-Cours-sur-Loire Sud · Direzione Nevers (da Paris)",
-   "tipo": "lavori",
-   "quando": "2026-12-01T11:26:13.291+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2023-11-02T06:30:00+01:00",
-   "fine": "2026-12-31T18:00:00+01:00",
-   "lat": 47.38409,
-   "lon": 2.92292,
-   "paese": "Francia",
-   "lat2": 47.39845,
-   "lon2": 2.93746
-  },
-  {
    "id": "b6871b36943f8f52",
    "strada": "A620 (Francia)",
    "testo": "lavori dalle 14:00 del 6 novembre 2026 · Lavori di costruzione · Station TOTAL chiuso · 711 m a nord di La Cépière · Fuori dalle corsie di marcia · Direzione Toulouse sud (da Toulouse nord)",
@@ -9711,32 +9666,6 @@
    "lon2": 1.78209
   },
   {
-   "id": "e6a5dddfbc19a9e6",
-   "strada": "N136 (Francia)",
-   "testo": "incidente dalle 23:14 del 5 dicembre 2026 · 954 m a ovest di Rennes Porte Saint-Laurent",
-   "tipo": "incidente",
-   "quando": "2026-12-05T23:14:58.417+01:00",
-   "corsie": "",
-   "inizio": "2026-12-05T23:14:35.332000+01:00",
-   "fine": "",
-   "lat": 48.14144,
-   "lon": -1.67209,
-   "paese": "Francia"
-  },
-  {
-   "id": "6fb1baa2c8bacadd",
-   "strada": "N136 (Francia)",
-   "testo": "lavori dalle 23:14 del 5 dicembre 2026 · 954 m a ovest di Rennes Porte Saint-Laurent",
-   "tipo": "lavori",
-   "quando": "2026-12-05T23:14:58.417+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-05T23:14:54.637000+01:00",
-   "fine": "",
-   "lat": 48.14144,
-   "lon": -1.67209,
-   "paese": "Francia"
-  },
-  {
    "id": "d6ac756b4fbf146e",
    "strada": "A51 (Francia)",
    "testo": "strada chiusa dalle 23:17 del 5 dicembre 2026 · Da 0 m a nord di 12723 fino a 1067 m a sud di Plan-de-Campagne · Direzione Grenoble (da Marseille)",
@@ -9762,32 +9691,6 @@
    "fine": "",
    "lat": 45.71263,
    "lon": -0.69401,
-   "paese": "Francia"
-  },
-  {
-   "id": "0a82e4e4fee3ed15",
-   "strada": "N165 (Francia)",
-   "testo": "incidente dalle 23:00 del 5 dicembre 2026 · 557 m a ovest di Arzal - La Corne-de-Cerf · Direzione Nantes (da Brest)",
-   "tipo": "incidente",
-   "quando": "2026-12-05T23:29:59.764+01:00",
-   "corsie": "",
-   "inizio": "2026-12-05T23:00:53.087000+01:00",
-   "fine": "",
-   "lat": 47.53616,
-   "lon": -2.40401,
-   "paese": "Francia"
-  },
-  {
-   "id": "25cded917d56dc44",
-   "strada": "N165 (Francia)",
-   "testo": "lavori dalle 23:29 del 5 dicembre 2026 · 557 m a ovest di Arzal - La Corne-de-Cerf · Direzione Nantes (da Brest)",
-   "tipo": "lavori",
-   "quando": "2026-12-05T23:29:59.764+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-05T23:29:43.200000+01:00",
-   "fine": "",
-   "lat": 47.53616,
-   "lon": -2.40401,
    "paese": "Francia"
   },
   {
@@ -9836,49 +9739,6 @@
    "lon2": 4.10963
   },
   {
-   "id": "a6cf4a267c7bf766",
-   "strada": "A1 (Francia)",
-   "testo": "incidente dalle 23:51 del 5 dicembre 2026 · Da 470 m a nord di zona Multimodale DELTA 3 fino a 518 m a sud di Carvin · Direzione Lille (da Paris)",
-   "tipo": "incidente",
-   "quando": "2026-12-05T23:51:29.286+01:00",
-   "corsie": "",
-   "inizio": "2026-12-05T23:51:08+01:00",
-   "fine": "",
-   "lat": 50.48075,
-   "lon": 2.98169,
-   "paese": "Francia",
-   "lat2": 50.46347,
-   "lon2": 2.97505
-  },
-  {
-   "id": "739a1ca37ea9aedc",
-   "strada": "A1 (Francia)",
-   "testo": "incidente dalle 23:52 del 5 dicembre 2026 · Da 710 m a nord di Carvin fino a 4887 m a sud di area di servizio di Phalempin Est · Direzione Lille (da Paris)",
-   "tipo": "incidente",
-   "quando": "2026-12-05T23:52:50.444+01:00",
-   "corsie": "",
-   "inizio": "2026-12-05T23:52:18+01:00",
-   "fine": "",
-   "lat": 50.49574,
-   "lon": 2.99997,
-   "paese": "Francia",
-   "lat2": 50.49014,
-   "lon2": 2.99057
-  },
-  {
-   "id": "c962c0ca7b6a782c",
-   "strada": "A507 (Francia)",
-   "testo": "incidente dalle 23:54 del 5 dicembre 2026 · Direzione A50 - Autoroute Est (da A7 - Autoroute del Soleil)",
-   "tipo": "incidente",
-   "quando": "2026-12-05T23:55:22.944+01:00",
-   "corsie": "",
-   "inizio": "2026-12-05T23:54:51.021000+01:00",
-   "fine": "",
-   "lat": 43.33302,
-   "lon": 5.38485,
-   "paese": "Francia"
-  },
-  {
    "id": "219ab5b6fec5d790",
    "strada": "N24 (Francia)",
    "testo": "incidente dalle 23:56 del 5 dicembre 2026 · 2284 m a ovest di Paimpont - Brocéliande · Fuori dalle corsie di marcia · Direzione Rennes (da Lorient)",
@@ -9892,32 +9752,6 @@
    "paese": "Francia"
   },
   {
-   "id": "c50284e437b7c426",
-   "strada": "A630 (Francia)",
-   "testo": "incidente dalle 23:56 del 5 dicembre 2026 · 1067 m a est di Lormont - Carbon-Blanc · Fuori dalle corsie di marcia",
-   "tipo": "incidente",
-   "quando": "2026-12-05T23:56:31.415+01:00",
-   "corsie": "",
-   "inizio": "2026-12-05T23:56:29.653000+01:00",
-   "fine": "",
-   "lat": 44.88504,
-   "lon": -0.50998,
-   "paese": "Francia"
-  },
-  {
-   "id": "0dbc86e71aaeecd5",
-   "strada": "A68 (Francia)",
-   "testo": "incidente dalle 23:56 del 5 dicembre 2026 · 8577 m a est di Lagrave · Direzione Toulouse (da Albi)",
-   "tipo": "incidente",
-   "quando": "2026-12-05T23:57:00.105+01:00",
-   "corsie": "",
-   "inizio": "2026-12-05T23:56:18.878000+01:00",
-   "fine": "",
-   "lat": 43.91243,
-   "lon": 2.05161,
-   "paese": "Francia"
-  },
-  {
    "id": "f4da9072b7359de9",
    "strada": "N27 (Francia)",
    "testo": "segnalazione dalle 23:58 del 5 dicembre 2026 · 3218 m a nord di Manéhouville [N27] · Fuori dalle corsie di marcia · Direzione Rouen (da Dieppe)",
@@ -9928,32 +9762,6 @@
    "fine": "",
    "lat": 49.84865,
    "lon": 1.08688,
-   "paese": "Francia"
-  },
-  {
-   "id": "9eb9480bfd1f64b3",
-   "strada": "A621 (Francia)",
-   "testo": "segnalazione dalle 00:03 del 6 dicembre 2026 · 955 m a ovest di Saint-Michel-du-Touch · Direzione Toulouse (da Aéroport Blagnac)",
-   "tipo": "altro",
-   "quando": "2026-12-06T00:03:31.378+01:00",
-   "corsie": "",
-   "inizio": "2026-12-06T00:03:27.903000+01:00",
-   "fine": "",
-   "lat": 43.62655,
-   "lon": 1.38415,
-   "paese": "Francia"
-  },
-  {
-   "id": "a2d55fea38890a2b",
-   "strada": "N13 (Francia)",
-   "testo": "incidente dalle 00:03 del 6 dicembre 2026 · Su 0 m · 210 m a ovest di ponte di Neuilly Rive Droite · Fuori dalle corsie di marcia · Direzione Paris (da Chambourcy)",
-   "tipo": "incidente",
-   "quando": "2026-12-06T00:04:06.376+01:00",
-   "corsie": "",
-   "inizio": "2026-12-06T00:03:28+01:00",
-   "fine": "",
-   "lat": 48.88741,
-   "lon": 2.25175,
    "paese": "Francia"
   },
   {
@@ -9983,70 +9791,139 @@
    "paese": "Francia"
   },
   {
-   "id": "49420ac92484a8d8",
-   "strada": "A1 (Francia)",
-   "testo": "incidente dalle 00:08 del 6 dicembre 2026 · Da 1689 m a nord di Lille-Lesquin fino a 461 m a sud di Ronchin - Lezennes · Direzione Lille (da Paris)",
+   "id": "940efa3800198ee2",
+   "strada": "N106 (Francia)",
+   "testo": "incidente dalle 00:32 del 6 dicembre 2026 · 1493 m a sud di Alès · Direzione Mende (da Nîmes)",
    "tipo": "incidente",
-   "quando": "2026-12-06T00:08:23.061+01:00",
+   "quando": "2026-12-06T00:32:28.227+01:00",
    "corsie": "",
-   "inizio": "2026-12-06T00:08:11+01:00",
+   "inizio": "2026-12-06T00:32:06.306000+01:00",
    "fine": "",
-   "lat": 50.59804,
-   "lon": 3.10346,
+   "lat": 44.09753,
+   "lon": 4.10409,
+   "paese": "Francia"
+  },
+  {
+   "id": "765de5184a40fc9e",
+   "strada": "A77 (Francia)",
+   "testo": "condizioni meteo dalle 06:30 del 2 novembre 2023 · Frana di un scarpata e di un muro anti bruit · Da 2178 m a sud di Cosne centro fino a 163 m a nord di Cosne-Cours-sur-Loire Sud · Direzione Nevers (da Paris)",
+   "tipo": "meteo",
+   "quando": "2026-12-06T00:33:18.856+01:00",
+   "corsie": "",
+   "inizio": "2023-11-02T06:30:00+01:00",
+   "fine": "2026-12-31T18:00:00+01:00",
+   "lat": 47.38409,
+   "lon": 2.92292,
    "paese": "Francia",
-   "lat2": 50.59178,
-   "lon2": 3.09897
+   "lat2": 47.39845,
+   "lon2": 2.93746
   },
   {
-   "id": "ce76f981a38fd4a9",
-   "strada": "N118 (Francia)",
-   "testo": "incidente dalle 00:08 del 6 dicembre 2026 · Su 0 m · 863 m a nord di Bièvres - Igny · Direzione i Ulis (A10) (da Sèvres (N10))",
-   "tipo": "incidente",
-   "quando": "2026-12-06T00:09:04.096+01:00",
-   "corsie": "",
-   "inizio": "2026-12-06T00:08:03+01:00",
-   "fine": "",
-   "lat": 48.75454,
-   "lon": 2.22343,
-   "paese": "Francia"
+   "id": "08adadc6500861ed",
+   "strada": "A77 (Francia)",
+   "testo": "lavori dalle 06:30 del 2 novembre 2023 · Corsia di destra chiusa giorno e notte fine settimana e giorno férié y compresi · Da 2178 m a sud di Cosne centro fino a 163 m a nord di Cosne-Cours-sur-Loire Sud · Direzione Nevers (da Paris)",
+   "tipo": "lavori",
+   "quando": "2026-12-06T00:33:18.856+01:00",
+   "corsie": "corsie ridotte",
+   "inizio": "2023-11-02T06:30:00+01:00",
+   "fine": "2026-12-31T18:00:00+01:00",
+   "lat": 47.38409,
+   "lon": 2.92292,
+   "paese": "Francia",
+   "lat2": 47.39845,
+   "lon2": 2.93746
   },
   {
-   "id": "f28a4eba66a0207c",
-   "strada": "A47 (Francia)",
-   "testo": "segnalazione dalle 00:09 del 6 dicembre 2026 · 3254 m a est di Trèves · Fuori dalle corsie di marcia · Direzione Saint-Étienne (da Lyon)",
+   "id": "e5a06bffaf40b4df",
+   "strada": "A77 (Francia)",
+   "testo": "segnalazione dalle 00:29 del 6 dicembre 2026 alle 02:00 del 6 dicembre 2026 · Da 2178 m a sud di Cosne centro fino a 163 m a nord di Cosne-Cours-sur-Loire Sud · Direzione Nevers (da Paris)",
    "tipo": "altro",
-   "quando": "2026-12-06T00:09:05.003+01:00",
+   "quando": "2026-12-06T00:33:18.856+01:00",
    "corsie": "",
-   "inizio": "2026-12-06T00:09:01.645000+01:00",
-   "fine": "",
-   "lat": 45.55864,
-   "lon": 4.68948,
-   "paese": "Francia"
+   "inizio": "2026-12-06T00:29:00+01:00",
+   "fine": "2026-12-06T02:00:00+01:00",
+   "lat": 47.38409,
+   "lon": 2.92292,
+   "paese": "Francia",
+   "lat2": 47.39845,
+   "lon2": 2.93746
   },
   {
-   "id": "7d726cc291fc9691",
-   "strada": "N104 (Francia)",
-   "testo": "incidente dalle 00:10 del 6 dicembre 2026 · Su 0 m · 472 m a est di Saint-Germain-lès-Corbeil · Direzione i Ulis (da Villiers-Adam)",
-   "tipo": "incidente",
-   "quando": "2026-12-06T00:11:03.273+01:00",
-   "corsie": "",
-   "inizio": "2026-12-06T00:10:17+01:00",
-   "fine": "",
-   "lat": 48.63181,
-   "lon": 2.50136,
-   "paese": "Francia"
-  },
-  {
-   "id": "7260fb410f18370f",
+   "id": "8a2828052c64a71a",
    "strada": "Strada (Francia)",
-   "testo": "code dalle 00:13 del 6 dicembre 2026 · 311 m a nord di Rennes - Porte di Saint-Nazair · Su rampa di uscita",
-   "tipo": "code",
-   "quando": "2026-12-06T00:13:11.600+01:00",
+   "testo": "incidente dalle 00:34 del 6 dicembre 2026 · Incidente impliquant 1VL seul all'altezza di Voglans",
+   "tipo": "incidente",
+   "quando": "2026-12-06T00:34:10.294+01:00",
    "corsie": "",
-   "inizio": "2026-12-06T00:13:09.388000+01:00",
+   "inizio": "2026-12-06T00:34:08.413000+01:00",
    "fine": "",
-   "lat": 48.09224,
-   "lon": -1.70772,
+   "lat": 45.63489,
+   "lon": 5.89663,
+   "paese": "Francia"
+  },
+  {
+   "id": "8af7139d95ec0ae9",
+   "strada": "N406 (Francia)",
+   "testo": "incidente dalle 00:48 del 6 dicembre 2026 · Su 0 m · 473 m a ovest di Valenton · Fuori dalle corsie di marcia · Direzione Boissy-Saint-Léger (N19) (da Créteil)",
+   "tipo": "incidente",
+   "quando": "2026-12-06T00:50:03.677+01:00",
+   "corsie": "",
+   "inizio": "2026-12-06T00:48:50+01:00",
+   "fine": "",
+   "lat": 48.7572,
+   "lon": 2.47554,
+   "paese": "Francia"
+  },
+  {
+   "id": "224c9f8c298200bc",
+   "strada": "A63 (Francia)",
+   "testo": "incidente dalle 00:53 del 6 dicembre 2026 · 63 m a sud di Gradignan · Fuori dalle corsie di marcia · Direzione Bordeaux (da Biriatou – Espagne)",
+   "tipo": "incidente",
+   "quando": "2026-12-06T00:53:21.392+01:00",
+   "corsie": "",
+   "inizio": "2026-12-06T00:53:19.554000+01:00",
+   "fine": "",
+   "lat": 44.68964,
+   "lon": -0.77283,
+   "paese": "Francia"
+  },
+  {
+   "id": "3d709ca7b25ed711",
+   "strada": "N141 (Francia)",
+   "testo": "incidente dalle 00:28 del 6 dicembre 2026 · 298 m a ovest di Taponnat-Fleurignac nord · Fuori dalle corsie di marcia · Direzione Limoges (da Saintes)",
+   "tipo": "incidente",
+   "quando": "2026-12-06T00:58:10.904+01:00",
+   "corsie": "",
+   "inizio": "2026-12-06T00:28:01.858000+01:00",
+   "fine": "",
+   "lat": 45.78776,
+   "lon": 0.41517,
+   "paese": "Francia"
+  },
+  {
+   "id": "1eee69fe62cdeb3d",
+   "strada": "N2 (Francia)",
+   "testo": "segnalazione dalle 01:01 del 6 dicembre 2026 · Su 0 m · 5124 m a sud di Le Plessis Belleville ovest · Fuori dalle corsie di marcia · Direzione Belgique - Mons (da Paris)",
+   "tipo": "altro",
+   "quando": "2026-12-06T01:03:03.766+01:00",
+   "corsie": "",
+   "inizio": "2026-12-06T01:01:52+01:00",
+   "fine": "",
+   "lat": 49.06245,
+   "lon": 2.70519,
+   "paese": "Francia"
+  },
+  {
+   "id": "d92516936b76f928",
+   "strada": "Strada (Francia)",
+   "testo": "incidente dalle 01:04 del 6 dicembre 2026 · VL en panne su la rampa di uscita n. 14 di la Motte-Servolex in le direzione Aix => Grenoble · 1381 m a ovest di La Motte-Servolex · Su rampa di uscita · Direzione Chambéry (da Montmélian)",
+   "tipo": "incidente",
+   "quando": "2026-12-06T01:04:32.842+01:00",
+   "corsie": "",
+   "inizio": "2026-12-06T01:04:29.973000+01:00",
+   "fine": "",
+   "lat": 45.5967,
+   "lon": 5.89331,
    "paese": "Francia"
   },
   {
@@ -10054,12 +9931,12 @@
    "strada": "Strada (Francia)",
    "testo": "incidente dalle 00:13 del 6 dicembre 2026",
    "tipo": "incidente",
-   "quando": "2026-12-06T00:14:08.169+01:00",
+   "quando": "2026-12-06T01:06:07.409+01:00",
    "corsie": "",
    "inizio": "2026-12-06T00:13:29.257000+01:00",
    "fine": "",
-   "lat": 43.58571,
-   "lon": 1.15356,
+   "lat": 43.58142,
+   "lon": 1.19172,
    "paese": "Francia"
   },
   {
@@ -10067,7 +9944,7 @@
    "strada": "Strada (Francia)",
    "testo": "segnalazione dalle 00:13 del 6 dicembre 2026",
    "tipo": "altro",
-   "quando": "2026-12-06T00:14:08.169+01:00",
+   "quando": "2026-12-06T01:06:07.409+01:00",
    "corsie": "",
    "inizio": "2026-12-06T00:13:29.257000+01:00",
    "fine": "",
@@ -10076,29 +9953,55 @@
    "paese": "Francia"
   },
   {
-   "id": "0943d4754cbb9b3f",
-   "strada": "N88 (Francia)",
-   "testo": "incidente dalle 00:18 del 6 dicembre 2026 · 949 m a est di Saint-Étienne est · Fuori dalle corsie di marcia · Direzione Le Puy (da Lyon)",
+   "id": "0c8197a961d5966b",
+   "strada": "N27 (Francia)",
+   "testo": "incidente dalle 00:31 del 6 dicembre 2026 · 3677 m a nord di Beautot N27 / A15 [N27] · Fuori dalle corsie di marcia · Direzione Rouen (da Dieppe)",
    "tipo": "incidente",
-   "quando": "2026-12-06T00:18:39.439+01:00",
+   "quando": "2026-12-06T01:08:51.970+01:00",
    "corsie": "",
-   "inizio": "2026-12-06T00:18:36.550000+01:00",
+   "inizio": "2026-12-06T00:31:14.416000+01:00",
    "fine": "",
-   "lat": 45.43639,
-   "lon": 4.44529,
+   "lat": 49.67631,
+   "lon": 1.03278,
    "paese": "Francia"
   },
   {
-   "id": "714903cccc64ca54",
-   "strada": "A75 (Francia)",
-   "testo": "segnalazione dalle 00:22 del 6 dicembre 2026 · 5062 m a sud dell’Hospitalet-du-Larzac · Direzione Clermont-Ferrand (da Béziers)",
-   "tipo": "altro",
-   "quando": "2026-12-06T00:22:23.481+01:00",
+   "id": "ea0e9b94756b7f06",
+   "strada": "N88 (Francia)",
+   "testo": "incidente dalle 01:18 del 6 dicembre 2026 · 51 m a nord di Saint-Étienne centro - La Méta",
+   "tipo": "incidente",
+   "quando": "2026-12-06T01:18:07.238+01:00",
    "corsie": "",
-   "inizio": "2026-12-06T00:22:20.439000+01:00",
+   "inizio": "2026-12-06T01:18:04.371000+01:00",
    "fine": "",
-   "lat": 43.97889,
-   "lon": 3.18927,
+   "lat": 45.42239,
+   "lon": 4.41247,
+   "paese": "Francia"
+  },
+  {
+   "id": "fa30a4d61c8f100b",
+   "strada": "A4 (Francia)",
+   "testo": "incidente dalle 01:21 del 6 dicembre 2026 · Su 0 m · 110 m a ovest di Champigny - Le Tremblay · Fuori dalle corsie di marcia · Direzione Strasbourg (da Paris)",
+   "tipo": "incidente",
+   "quando": "2026-12-06T01:23:04.067+01:00",
+   "corsie": "",
+   "inizio": "2026-12-06T01:21:54+01:00",
+   "fine": "",
+   "lat": 48.83028,
+   "lon": 2.49373,
+   "paese": "Francia"
+  },
+  {
+   "id": "26bceb717c607e91",
+   "strada": "A12 (Francia)",
+   "testo": "incidente dalle 01:23 del 6 dicembre 2026 · Su 0 m · 1886 m a sud di A12 / A13 · Fuori dalle corsie di marcia · Direzione Rocquencourt (A13) (da Saint-Quentin-en-Yvelines (N10))",
+   "tipo": "incidente",
+   "quando": "2026-12-06T01:24:03.724+01:00",
+   "corsie": "",
+   "inizio": "2026-12-06T01:23:12+01:00",
+   "fine": "",
+   "lat": 48.83071,
+   "lon": 2.08216,
    "paese": "Francia"
   }
  ]
