@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T15:08+00:00",
+ "aggiornato": "2026-12-06T15:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,148 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "01bf831441e8ccc0",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "veicolo in panne tra Svincolo Vimercate Nord: Frazione Velasca e Svincolo Vimercate Centro: Oreno in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T15:20:00Z",
+   "lat2": 45.6215817,
+   "lon2": 9.360596,
+   "a": "Vimercate Centro: Oreno",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "eaab567b75eb5661",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 16:17 del 6 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-06T15:20:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 16.0,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "c50a2c95e3535120",
+   "strada": "Roma Viale del Muro Torto",
+   "testo": "traffico rallentato causa traffico intenso a Viale del Muro Torto in direzione Piazzale Flaminio",
+   "tipo": "code",
+   "quando": "2026-12-06T15:19:00Z"
+  },
+  {
+   "id": "f9d8ea9d9873fc44",
+   "strada": "A1 Milano-Bologna",
+   "testo": "mezzi spargisale in azione dalle 15:14 del 6 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Piacenza Nord",
+   "tipo": "altro",
+   "quando": "2026-12-06T15:17:00Z",
+   "lat": 45.33764,
+   "lon": 9.33496,
+   "da": "Milano-Tangenziale Est",
+   "lat2": 45.03488,
+   "lon2": 9.13096,
+   "a": "Piacenza Nord",
+   "km": 44.7
+  },
+  {
+   "id": "eae38ff7cd0d3050",
+   "strada": "SS77 Della Val Di Chienti",
+   "testo": "corsia chiusa causa incidente a Incrocio Tolentino Ovest in direzione Incrocio Foligno - SS3 Flaminia",
+   "tipo": "chiusura",
+   "quando": "2026-12-06T15:15:00Z",
+   "lat": 43.19373,
+   "lon": 13.26508,
+   "da": "Tolentino Ovest",
+   "dirlat": 42.5303871,
+   "dirlon": 12.5471995,
+   "dir": "SS3 Flaminia"
+  },
+  {
+   "id": "94e59d4f9023b440",
+   "strada": "SS7 Via Appia",
+   "testo": "tratto chiuso causa incidente a Incrocio Matera",
+   "tipo": "chiusura",
+   "quando": "2026-12-06T15:15:00Z",
+   "lat": 41.08709,
+   "lon": 15.59638,
+   "da": "Matera"
+  },
+  {
+   "id": "c671eadf1a62fd84",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 16:13 del 6 dicembre 2026 tra Svincolo Caserta Sud e Svincolo Asse Supporto in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T15:15:00Z",
+   "lat": 41.03222,
+   "lon": 14.32228,
+   "da": "Caserta Sud",
+   "lat2": 40.953738,
+   "lon2": 14.4888929,
+   "a": "Asse Supporto",
+   "indicativo": true,
+   "km": 19.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "6c18a1dd4c9de069",
+   "strada": "A6 Torino-Savona",
+   "testo": "code a tratti per 1 km causa recupero mezzi tra 8,4 km dopo Svincolo Altare e 4,684 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
+   "tipo": "code",
+   "quando": "2026-12-06T15:15:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "316d01ce084361ed",
+   "strada": "A6 Torino-Savona",
+   "testo": "code a tratti per 1 km causa incidente tra 3,684 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 9,4 km dopo Svincolo Altare in direzione Torino",
+   "tipo": "incidente",
+   "quando": "2026-12-06T15:15:00Z",
+   "lat2": 44.34516,
+   "lon2": 8.32298,
+   "a": "Altare",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "2107596fe5a91b24",
+   "strada": "Genova Via 12 Ottobre",
+   "testo": "traffico rallentato causa traffico intenso a Largo San Giuseppe",
+   "tipo": "code",
+   "quando": "2026-12-06T15:12:00Z"
+  },
+  {
+   "id": "de8c93f4c0b0f239",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 16:04 del 6 dicembre 2026 tra Svincolo Castellammare Di Stabia e Svincolo Scafati in direzione Salerno",
+   "tipo": "altro",
+   "quando": "2026-12-06T15:08:00Z",
+   "lat": 40.74111,
+   "lon": 14.48306,
+   "da": "Castellammare Di Stabia",
+   "lat2": 40.74947,
+   "lon2": 14.55344,
+   "a": "Scafati",
+   "km": 7.2,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
   {
    "id": "d5e4a55a3ed0260f",
    "strada": "SS126 Sud Occidentale Sarda",
@@ -18,55 +160,6 @@
    "lon": 8.4670702,
    "da": "Bacu Abis",
    "indicativo": true
-  },
-  {
-   "id": "94e59d4f9023b440",
-   "strada": "SS7 Via Appia",
-   "testo": "tratto chiuso causa incidente a Incrocio Matera",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T15:07:00Z",
-   "lat": 41.08709,
-   "lon": 15.59638,
-   "da": "Matera"
-  },
-  {
-   "id": "08cd314acdada6ef",
-   "strada": "A6 Torino-Savona",
-   "testo": "code a tratti per 1 km tra 3,684 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 9,4 km dopo Svincolo Altare in direzione Torino",
-   "tipo": "code",
-   "quando": "2026-12-06T15:06:00Z",
-   "lat2": 44.34516,
-   "lon2": 8.32298,
-   "a": "Altare",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "f8ca5ceb4b12f413",
-   "strada": "A6 Torino-Savona",
-   "testo": "code a tratti per 1 km tra 8,4 km dopo Svincolo Altare e 4,684 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
-   "tipo": "code",
-   "quando": "2026-12-06T15:06:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
-   "id": "71e74cc9c3629d3d",
-   "strada": "A6 Torino-Savona",
-   "testo": "incidente causa imprecisate a Svincolo Altare in direzione Torino",
-   "tipo": "incidente",
-   "quando": "2026-12-06T15:06:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "43dc62fa1b62020e",
@@ -153,13 +246,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "466c333dd65d0766",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "pedoni tra Svincolo Gobba: Treviglio-Vimodrone e Svincolo Lambrate: Melzo - Dogana Segrate in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-06T14:57:00Z"
-  },
-  {
    "id": "5cf09b7572458d84",
    "strada": "A14 Bologna-Ancona",
    "testo": "veicolo fermo o in avaria dalle 15:56 del 6 dicembre 2026 tra Svincolo Cesena e Svincolo Cesena Nord in direzione Bologna",
@@ -213,20 +299,6 @@
    "testo": "incidente a Viale dell Industria",
    "tipo": "incidente",
    "quando": "2026-12-06T14:54:00Z"
-  },
-  {
-   "id": "47be59782c544cad",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "personale su strada dalle 15:53 del 6 dicembre 2026 tra Svincolo Pozzuoli-Via Campana e Barriera Napoli Ovest in direzione allacciamento diramazione Capodichino",
-   "tipo": "altro",
-   "quando": "2026-12-06T14:54:00Z",
-   "lat": 40.83934,
-   "lon": 14.11447,
-   "da": "Pozzuoli-Via Campana",
-   "lat2": 40.8721065,
-   "lon2": 14.2810645,
-   "a": "Napoli Ovest",
-   "km": 17.4
   },
   {
    "id": "88007e2d351e7a52",
@@ -404,23 +476,6 @@
    "quando": "2026-12-06T14:37:00Z"
   },
   {
-   "id": "70aad798cba5edd6",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 15:35 del 6 dicembre 2026 tra Svincolo Senigallia e Svincolo Marotta-Mondolfo in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-06T14:36:00Z",
-   "lat": 43.70285,
-   "lon": 13.21112,
-   "da": "Senigallia",
-   "lat2": 43.76419,
-   "lon2": 13.1277,
-   "a": "Marotta-Mondolfo",
-   "km": 11.5,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "ca898e3c79ec9fde",
    "strada": "A6 Torino-Savona",
    "testo": "incidente causa imprecisate a Svincolo Carmagnola in direzione Torino",
@@ -491,23 +546,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "ff9b3ad6f96e3de6",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 15:08 del 6 dicembre 2026 tra Svincolo Sulmona-Pratola Peligna e Svincolo Cocullo in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-06T14:22:00Z",
-   "lat": 42.10791,
-   "lon": 13.86504,
-   "da": "Sulmona-Pratola Peligna",
-   "lat2": 42.02332,
-   "lon2": 13.78707,
-   "a": "Cocullo",
-   "km": 13.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "f95eb26bf72cae11",
    "strada": "A14 Pescara-Bari",
    "testo": "veicolo fermo o in avaria dalle 14:57 del 6 dicembre 2026 tra Svincolo Canosa e Svincolo Andria-Barletta in direzione Bari",
@@ -523,23 +561,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "45090db2adf314ec",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 15:14 del 6 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Piacenza Nord in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-06T14:15:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 45.03488,
-   "lon2": 9.13096,
-   "a": "Piacenza Nord",
-   "km": 44.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "42504ae8f5b5bf4c",
@@ -562,13 +583,6 @@
    "dir": "La Spezia"
   },
   {
-   "id": "69ffec874cf7aaff",
-   "strada": "SP16(PV) SS494-Zeme-SP193bis-SP30-SP122-Pieve Albignola",
-   "testo": "incidente a Incrocio SP183-Ottobiano",
-   "tipo": "incidente",
-   "quando": "2026-12-06T14:12:00Z"
-  },
-  {
    "id": "2dd02db041c94524",
    "strada": "A13 Bologna-Padova",
    "testo": "veicolo fermo o in avaria dalle 15:04 del 6 dicembre 2026 tra Svincolo Bologna Interporto e Svincolo Altedo in direzione Padova",
@@ -584,30 +598,6 @@
    "dirlat": 45.391408,
    "dirlon": 11.8058487,
    "dir": "Padova"
-  },
-  {
-   "id": "dc3e3c2a8f2a2423",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 15:03 del 6 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-06T14:05:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "b8b1d7c4c2272272",
-   "strada": "Como Via Mariano Tentorio",
-   "testo": "incidente a Via Mariano Tentorio",
-   "tipo": "incidente",
-   "quando": "2026-12-06T14:05:00Z"
   },
   {
    "id": "34382780add11009",
@@ -719,20 +709,6 @@
    "dirlat": 46.5052624,
    "dirlon": 13.5783734,
    "dir": "Tarvisio"
-  },
-  {
-   "id": "fd3c91a6ceebbd41",
-   "strada": "Bologna Via Azzo Gardino",
-   "testo": "traffico rallentato causa traffico intenso a Via Azzo Gardino",
-   "tipo": "code",
-   "quando": "2026-12-06T11:51:00Z"
-  },
-  {
-   "id": "72c94b52d396b4dd",
-   "strada": "Bologna Mura di Porta Galliera",
-   "testo": "traffico congestionato a Via del Pallone",
-   "tipo": "altro",
-   "quando": "2026-12-06T11:36:00Z"
   },
   {
    "id": "22b00b0bab7634bb",
@@ -1182,6 +1158,37 @@
    "lat2": 45.81705,
    "lon2": 13.01191,
    "a": "Latisana"
+  },
+  {
+   "id": "e529cc7ca9c20d13",
+   "strada": "SS13 Pontebbana",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 18 novembre 2026 alle 16:30 del 18 dicembre 2026 a Incrocio Basagliapenta",
+   "tipo": "lavori",
+   "quando": "2026-12-05T15:40:00Z"
+  },
+  {
+   "id": "2c55b8bf524682cc",
+   "strada": "A4 Raccordo Sistiana-Trieste",
+   "testo": "riduzione di carreggiata causa lavori dalle 22:00 del 16 novembre 2026 alle 20:00 del 18 dicembre 2026 tra Svincolo Prosecco e Svincolo Diramazione Opicina-Fernetti",
+   "tipo": "lavori",
+   "quando": "2026-12-05T15:39:00Z",
+   "lat": 45.70628,
+   "lon": 13.7465,
+   "da": "Prosecco",
+   "lat2": 45.6967587,
+   "lon2": 13.8055652,
+   "a": "Opicina-Fernetti",
+   "km": 5.6
+  },
+  {
+   "id": "a05e878a65d0542f",
+   "strada": "SS52bis Bis Carnica",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 9 alle 18:00 del 22 dicembre 2026 tra Incrocio Tolmezzo e Incrocio Sutrio - SS465 Della Forcella Di Lavardet",
+   "tipo": "lavori",
+   "quando": "2026-12-05T15:37:00Z",
+   "lat": 46.36329,
+   "lon": 13.07496,
+   "da": "Tolmezzo"
   },
   {
    "id": "aspi551157",
