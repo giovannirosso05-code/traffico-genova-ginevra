@@ -1,13 +1,192 @@
 {
- "aggiornato": "2026-12-06T11:37+00:00",
+ "aggiornato": "2026-12-06T11:52+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (233 cantieri)",
+  "Autostrade (cantieri)": "ok (234 cantieri)",
   "Francia": "ok (306 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "68e7f4a68e985d40",
+   "strada": "A14 Bari-Taranto",
+   "testo": "perdita di carico dalle 12:51 del 6 dicembre 2026 tra Svincolo Mottola-Castellaneta e Barriera Di Taranto Nord",
+   "tipo": "altro",
+   "quando": "2026-12-06T11:52:00Z",
+   "lat": 40.68281,
+   "lon": 16.95251,
+   "da": "Mottola-Castellaneta",
+   "lat2": 40.59826,
+   "lon2": 16.98817,
+   "a": "Taranto Nord",
+   "km": 11.8
+  },
+  {
+   "id": "5dc574a88c98bc71",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "veicolo contromano tra Svincolo SS33 Del Sempione: Rho-Pero e Barriera Di Terrazzano in direzione Allacciamento A8 Milano-Varese",
+   "tipo": "altro",
+   "quando": "2026-12-06T11:51:00Z",
+   "lat2": 45.54099,
+   "lon2": 9.05919,
+   "a": "Terrazzano",
+   "dirlat": 45.8399103,
+   "dirlon": 8.754179,
+   "dir": "Varese"
+  },
+  {
+   "id": "fd3c91a6ceebbd41",
+   "strada": "Bologna Via Azzo Gardino",
+   "testo": "traffico rallentato causa traffico intenso a Via Azzo Gardino",
+   "tipo": "code",
+   "quando": "2026-12-06T11:51:00Z"
+  },
+  {
+   "id": "4c8e474d35b55eed",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "code causa viabilità esterna non riceve dalle 12:49 del 6 dicembre 2026 a Svincolo Castellammare Di Stabia in direzione da Napoli",
+   "tipo": "code",
+   "quando": "2026-12-06T11:51:00Z",
+   "lat": 40.74111,
+   "lon": 14.48306,
+   "da": "Castellammare Di Stabia",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "da Napoli"
+  },
+  {
+   "id": "0f2d966409c83798",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "traffico rallentato causa incidente a Incrocio Caporciano",
+   "tipo": "incidente",
+   "quando": "2026-12-06T11:49:00Z",
+   "lat": 42.2513326,
+   "lon": 13.6696134,
+   "da": "Caporciano",
+   "indicativo": true
+  },
+  {
+   "id": "cd420d2fe390d295",
+   "strada": "TG-CT Tangenziale Di Catania",
+   "testo": "code a Svincolo S.Giorgio in direzione Svincolo Simeto - SS114",
+   "tipo": "code",
+   "quando": "2026-12-06T11:47:00Z",
+   "lat": 45.86306,
+   "lon": 13.2063,
+   "da": "S.Giorgio",
+   "dirlat": 37.3718049,
+   "dirlon": 15.0808081,
+   "dir": "SS114"
+  },
+  {
+   "id": "b64a8e9ca268b9f5",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "incendio dalle 12:45 del 6 dicembre 2026 tra Svincolo Palma Campania e Allacciamento A16 Napoli-Canosa in direzione Caserta",
+   "tipo": "altro",
+   "quando": "2026-12-06T11:47:00Z",
+   "lat": 40.8455,
+   "lon": 14.54639,
+   "da": "Palma Campania",
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "ece75dd8147ab14f",
+   "strada": "Roma Via Palermo",
+   "testo": "incidente traffico rallentato a Via Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-06T11:46:00Z"
+  },
+  {
+   "id": "68994bb97e9345f1",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 12:43 del 6 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Guidonia - Montecelio in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-06T11:45:00Z",
+   "lat2": 41.97093,
+   "lon2": 12.69643,
+   "a": "Guidonia - Montecelio",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "ec8e9f96031c855e",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo in avaria a Svincolo S. Giorgio Canavese in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-06T11:43:00Z",
+   "lat": 45.334155,
+   "lon": 7.796819,
+   "da": "S. Giorgio Canavese",
+   "indicativo": true,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "e0c65bcd051a4fa8",
+   "strada": "Rodengo-Saiano Via del Borgo",
+   "testo": "incidente a Via del Borgo",
+   "tipo": "incidente",
+   "quando": "2026-12-06T11:42:00Z"
+  },
+  {
+   "id": "ff93c86b529e451b",
+   "strada": "A21 Torino-Brescia",
+   "testo": "pedoni a Svincolo Asti Ovest in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-06T11:41:00Z",
+   "lat": 44.90985,
+   "lon": 8.17856,
+   "da": "Asti Ovest",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "9ddaa3d02e5c035e",
+   "strada": "Roma Via Laurentina",
+   "testo": "incidente possibili rallentamenti a A90 in direzione centro",
+   "tipo": "incidente",
+   "quando": "2026-12-06T11:41:00Z"
+  },
+  {
+   "id": "35aa774a5eaff358",
+   "strada": "Roma Viale Adriatico",
+   "testo": "incidente traffico rallentato a Via Montecristo",
+   "tipo": "incidente",
+   "quando": "2026-12-06T11:39:00Z"
+  },
+  {
+   "id": "be470cdba922b5b5",
+   "strada": "Roma Piazzale delle Belle Arti",
+   "testo": "incidente traffico rallentato a Lungotevere Flaminio",
+   "tipo": "incidente",
+   "quando": "2026-12-06T11:39:00Z"
+  },
+  {
+   "id": "97fcc4d3fabed6ac",
+   "strada": "Genova Via Antonio Gramsci",
+   "testo": "incidente a Via Antonio Gramsci",
+   "tipo": "incidente",
+   "quando": "2026-12-06T11:38:00Z"
+  },
+  {
+   "id": "4414fe1ae8a69c07",
+   "strada": "Roma Via Flaminia",
+   "testo": "incidente traffico rallentato tra A90 e Via di Grottarossa in direzione Via di Grottarossa",
+   "tipo": "incidente",
+   "quando": "2026-12-06T11:38:00Z",
+   "lat2": 41.96428,
+   "lon2": 12.48947,
+   "a": "Via di Grottarossa",
+   "dirlat": 41.9743131,
+   "dirlon": 12.4858237,
+   "dir": "Via di Grottarossa"
+  },
   {
    "id": "cac40edeca6f9d28",
    "strada": "A24 Roma-Teramo",
@@ -26,21 +205,11 @@
    "dir": "Teramo"
   },
   {
-   "id": "2bf57612bf1867e6",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicoli lenti dalle 12:34 del 6 dicembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-06T11:36:00Z",
-   "lat": 43.91443,
-   "lon": 10.91479,
-   "da": "Pistoia",
-   "lat2": 43.87653,
-   "lon2": 10.79764,
-   "a": "Montecatini",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
+   "id": "6a164f1ee5eb3449",
+   "strada": "Vicenza Strada delle Cattane",
+   "testo": "incidente a Strada delle Cattane",
+   "tipo": "incidente",
+   "quando": "2026-12-06T11:37:00Z"
   },
   {
    "id": "72c94b52d396b4dd",
@@ -48,30 +217,6 @@
    "testo": "traffico congestionato a Via del Pallone",
    "tipo": "altro",
    "quando": "2026-12-06T11:36:00Z"
-  },
-  {
-   "id": "f826f4e5e1f763da",
-   "strada": "Roma Piazzale delle Belle Arti",
-   "testo": "incidente a Lungotevere Flaminio",
-   "tipo": "incidente",
-   "quando": "2026-12-06T11:35:00Z"
-  },
-  {
-   "id": "c0e982e559b0ced1",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 12:32 del 6 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Genova Est in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-06T11:34:00Z",
-   "lat": 44.39564,
-   "lon": 9.01026,
-   "da": "Genova Nervi",
-   "lat2": 44.43707,
-   "lon2": 8.94385,
-   "a": "Genova Est",
-   "km": 8.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "c043fcc38de279e8",
@@ -103,33 +248,6 @@
    "lon2": 14.04496,
    "a": "Atri-Pineto",
    "km": 41.1
-  },
-  {
-   "id": "78639624391c998d",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "veicolo in avaria a Svincolo Bagnara Calabra in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "altro",
-   "quando": "2026-12-06T11:33:00Z"
-  },
-  {
-   "id": "80ebd4a9499dc165",
-   "strada": "Roma Viale Adriatico",
-   "testo": "incidente a Via Montecristo",
-   "tipo": "incidente",
-   "quando": "2026-12-06T11:33:00Z"
-  },
-  {
-   "id": "2a3ee273dfd1946a",
-   "strada": "Roma Via Flaminia",
-   "testo": "incidente tra A90 e Via di Grottarossa in direzione Via di Grottarossa",
-   "tipo": "incidente",
-   "quando": "2026-12-06T11:32:00Z",
-   "lat2": 41.96428,
-   "lon2": 12.48947,
-   "a": "Via di Grottarossa",
-   "dirlat": 41.9743131,
-   "dirlon": 12.4858237,
-   "dir": "Via di Grottarossa"
   },
   {
    "id": "209dc1de841707ad",
@@ -177,19 +295,6 @@
    "lon2": 8.32199,
    "a": "Orco Feglino",
    "km": 7.0,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
-   "id": "385fe522b8be508c",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "materiali dispersi a Svincolo Spotorno in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-06T11:24:00Z",
-   "lat": 44.22812,
-   "lon": 8.39258,
-   "da": "Spotorno",
    "dirlat": 43.7917623,
    "dirlon": 7.6033131,
    "dir": "Ventimiglia"
@@ -245,13 +350,6 @@
    "dirlat": 41.9119122,
    "dirlon": 12.4762263,
    "dir": "Piazzale Flaminio"
-  },
-  {
-   "id": "e0c65bcd051a4fa8",
-   "strada": "Rodengo-Saiano Via del Borgo",
-   "testo": "incidente a Via del Borgo",
-   "tipo": "incidente",
-   "quando": "2026-12-06T11:21:00Z"
   },
   {
    "id": "22b00b0bab7634bb",
@@ -329,36 +427,6 @@
    "dir": "Padova"
   },
   {
-   "id": "381432feda0034ef",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 11:58 del 6 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Genova Est in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-06T11:14:00Z",
-   "lat": 44.39564,
-   "lon": 9.01026,
-   "da": "Genova Nervi",
-   "lat2": 44.43707,
-   "lon2": 8.94385,
-   "a": "Genova Est",
-   "km": 8.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "53b9f3ab54e4177c",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 12:10 del 6 dicembre 2026 tra Svincolo Pomigliano D arco e Allacciamento A1 Milano-Napoli in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-06T11:13:00Z",
-   "lat": 40.90195,
-   "lon": 14.40066,
-   "da": "Pomigliano D arco",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "826c514054815d5b",
    "strada": "A24 Tratto Urbano",
    "testo": "code causa viabilità esterna non riceve dalle 12:11 del 6 dicembre 2026 tra Svincolo Portonaccio - Galla Placidia e Svincolo Tangenziale Est in direzione tangenziale Est",
@@ -401,37 +469,6 @@
    "testo": "animali morti a Svincolo La Loggia-SS20 Del Colle Di Tenda in direzione Allacciamento Interconnessione Tangenziale Nord",
    "tipo": "altro",
    "quando": "2026-12-06T11:09:00Z"
-  },
-  {
-   "id": "83f47db652ce6eb6",
-   "strada": "A21 Torino-Brescia",
-   "testo": "materiali dispersi tra Svincolo Piacenza Ovest e Allacciamento A21-A1 in direzione Brescia",
-   "tipo": "altro",
-   "quando": "2026-12-06T11:08:00Z",
-   "lat": 45.06163,
-   "lon": 9.64725,
-   "da": "Piacenza Ovest",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
-  },
-  {
-   "id": "c15ab29824bcaab9",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 12:03 del 6 dicembre 2026 tra Allacciamento Diramazione Stroppiana-Santhia e Svincolo Casale Monferrato Nord in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-06T11:08:00Z",
-   "lat": 45.2544918,
-   "lon": 8.443617,
-   "da": "Stroppiana-Santhia",
-   "lat2": 45.16878,
-   "lon2": 8.49052,
-   "a": "Casale Monferrato Nord",
-   "indicativo": true,
-   "km": 12.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "c20b226dd7841232",
@@ -477,13 +514,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "739f21724c6b08b8",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "code per 2 km causa traffico intenso tra Svincolo SS11 Padana Superiore E SS33: Molino Dorino e Svincolo SS33 Del Sempione: Rho-Pero in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "code",
-   "quando": "2026-12-06T10:49:00Z"
   },
   {
    "id": "86659540a8081351",
@@ -549,19 +579,6 @@
    "lat": 45.4294,
    "lon": 10.70693,
    "da": "Peschiera"
-  },
-  {
-   "id": "cd420d2fe390d295",
-   "strada": "TG-CT Tangenziale Di Catania",
-   "testo": "code a Svincolo S.Giorgio in direzione Svincolo Simeto - SS114",
-   "tipo": "code",
-   "quando": "2026-12-06T10:35:00Z",
-   "lat": 45.86306,
-   "lon": 13.2063,
-   "da": "S.Giorgio",
-   "dirlat": 37.3718049,
-   "dirlon": 15.0808081,
-   "dir": "SS114"
   },
   {
    "id": "5e23856c5e3a581b",
@@ -683,13 +700,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "7370fb5894229367",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "code causa traffico intenso a Svincolo SS33 Del Sempione: Rho-Pero in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "code",
-   "quando": "2026-12-06T09:38:00Z"
-  },
-  {
    "id": "58cc4654eff2feb0",
    "strada": "A1 Milano-Bologna",
    "testo": "problemi in area di servizio causa guasto impianto dalle 10:35 del 6 dicembre 2026 a Area di servizio Arda in direzione Bologna",
@@ -715,13 +725,6 @@
    "testo": "incidente traffico rallentato a Piazzale Magellano",
    "tipo": "incidente",
    "quando": "2026-12-06T09:26:00Z"
-  },
-  {
-   "id": "739f21724c6b08b8",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "code per 2 km causa traffico intenso tra Svincolo SS11 Padana Superiore E SS33: Molino Dorino e Svincolo SS33 Del Sempione: Rho-Pero in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "code",
-   "quando": "2026-12-06T09:24:00Z"
   },
   {
    "id": "017edc79d1f9041f",
@@ -752,30 +755,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "981ed69b91a5e7b7",
-   "strada": "Roma Via Cristoforo Colombo",
-   "testo": "veicolo in avaria traffico rallentato a Via Diade in direzione Ostia",
-   "tipo": "code",
-   "quando": "2026-12-06T09:07:00Z"
-  },
-  {
-   "id": "91323637260fc17c",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "veicolo fermo o in avaria dalle 09:01 del 6 dicembre 2026 tra Svincolo Malborghetto-Valbruna e Svincolo Tarvisio Sud in direzione Tarvisio",
-   "tipo": "altro",
-   "quando": "2026-12-06T09:05:00Z",
-   "lat": 46.50683,
-   "lon": 13.48249,
-   "da": "Malborghetto-Valbruna",
-   "lat2": 46.5049131,
-   "lon2": 13.512443,
-   "a": "Tarvisio Sud",
-   "km": 2.8,
-   "dirlat": 46.5052624,
-   "dirlon": 13.5783734,
-   "dir": "Tarvisio"
   },
   {
    "id": "cf044d2a0f64e48c",
@@ -825,13 +804,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "6ee168440eda54bc",
-   "strada": "Roma Via del Canale della Lingua",
-   "testo": "incidente possibili rallentamenti a Via Niceneto",
-   "tipo": "incidente",
-   "quando": "2026-12-06T08:21:00Z"
   },
   {
    "id": "01205a6ed1f9c977",
@@ -887,23 +859,6 @@
    "dir": "centro"
   },
   {
-   "id": "cf5673e1a7db6bd2",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada dalle 08:55 del 6 dicembre 2026 tra Svincolo Reggio Emilia e Svincolo Terre di Canossa - Campegine in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-06T07:56:00Z",
-   "lat": 44.72938,
-   "lon": 10.62759,
-   "da": "Reggio Emilia",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 15.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "b0f8689905ef7dad",
    "strada": "SS129 Trasversale Sarda",
    "testo": "traffico rallentato causa lavori di manutenzione tra 971 m dopo Incrocio Silanus e 2,147 km prima di Incrocio Bortigali",
@@ -946,13 +901,6 @@
    "quando": "2026-12-06T07:39:00Z"
   },
   {
-   "id": "b5e51c1c96f086ba",
-   "strada": "Genova Corso Ugo Bassi",
-   "testo": "semaforo non funzionante correttamente a Via Ambrogio Spinola",
-   "tipo": "altro",
-   "quando": "2026-12-06T07:35:00Z"
-  },
-  {
    "id": "c290f6da941c48b1",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "veicoli lenti dalle 08:23 del 6 dicembre 2026 tra Svincolo Camaldoli e Svincolo Vomero in direzione Pozzuoli",
@@ -968,23 +916,6 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
-  },
-  {
-   "id": "670ed65236a769cc",
-   "strada": "Cassanese Moderna",
-   "testo": "fondo stradale dissestato tra Segrate e Centro Intermodale in direzione Nord",
-   "tipo": "altro",
-   "quando": "2026-12-06T07:23:00Z",
-   "lat": 45.48354,
-   "lon": 9.25121,
-   "da": "Segrate",
-   "lat2": 45.48452,
-   "lon2": 9.27206,
-   "a": "Centro Intermodale",
-   "km": 2.0,
-   "dirlat": 46.0487586,
-   "dirlon": 10.0613499,
-   "dir": "Nord"
   },
   {
    "id": "ada222dc85af40bf",
@@ -1050,16 +981,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "d73b668171bc1861",
-   "strada": "A5 Raccordo A4",
-   "testo": "nebbia tra Allacciamento A5 Torino-Courmayeur e Svincolo Albiano",
-   "tipo": "meteo",
-   "quando": "2026-12-06T03:54:00Z",
-   "lat2": 45.42316,
-   "lon2": 7.94813,
-   "a": "Albiano"
   },
   {
    "id": "1410fa9a6085381c",
@@ -1184,6 +1105,60 @@
    "testo": "manifestazione dalle 09:00 alle 14:00 del 9 dicembre 2026 a Via Molise",
    "tipo": "altro",
    "quando": "2026-12-05T16:30:00Z"
+  },
+  {
+   "id": "32a1bf2d40f4ffb7",
+   "strada": "Roma Piazza dei Santi Apostoli",
+   "testo": "manifestazione dalle 15:30 alle 18:00 del 11 dicembre 2026 a Piazza dei Santi Apostoli",
+   "tipo": "altro",
+   "quando": "2026-12-05T16:21:00Z"
+  },
+  {
+   "id": "ba0f8315c054d59f",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "senso unico alternato causa lavori dalle 06:00 del 17 ottobre 2026 alle 18:00 del 18 dicembre 2026 tra Incrocio Villeneuve e Incrocio Rochefort",
+   "tipo": "lavori",
+   "quando": "2026-12-05T16:05:00Z"
+  },
+  {
+   "id": "bb474afd3ec3522d",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "tratto chiuso causa lavori di manutenzione dalle 10:00 del 10 alle 07:00 del 18 dicembre 2026 tra Incrocio Bard e Incrocio Arnaz",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T16:02:00Z",
+   "lat": 45.6145812,
+   "lon": 7.7493232,
+   "da": "Bard",
+   "lat2": 45.6440929,
+   "lon2": 7.7458311,
+   "a": "Arnaz",
+   "indicativo": true,
+   "km": 4.0
+  },
+  {
+   "id": "ada13f8f048a08b1",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 2 alle 16:45 del 18 dicembre 2026 a Incrocio Bard",
+   "tipo": "lavori",
+   "quando": "2026-12-05T16:02:00Z",
+   "lat": 45.6145812,
+   "lon": 7.7493232,
+   "da": "Bard",
+   "indicativo": true
+  },
+  {
+   "id": "5259839a7a8e6861",
+   "strada": "SS14 Della Venezia Giulia",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 26 gennaio alle 23:59 del 31 dicembre 2026 tra Incrocio Campalto e Incrocio Latisana",
+   "tipo": "lavori",
+   "quando": "2026-12-05T15:42:00Z",
+   "lat": 45.40739,
+   "lon": 11.0793,
+   "da": "Campalto",
+   "lat2": 45.81705,
+   "lon2": 13.01191,
+   "a": "Latisana",
+   "km": 188.5
   },
   {
    "id": "aspi551157",
@@ -5009,6 +4984,27 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
+  },
+  {
+   "id": "aspi36038",
+   "strada": "A12 Genova-Roma (Autostrade)",
+   "testo": "cantiere tra Livorno - Raccordo Per Livorno - Collesalvetti/Sgc Fi-Pi-Li (dal km 173.7 al km 174.8) in direzione Rosignano: corsia unica (barriera antirumore), limite 60 km/h · dal 06/12 12:39 al 06/12 20:39",
+   "tipo": "lavori",
+   "inizio": "2026-12-06T11:39+00:00",
+   "fine": "2026-12-06T19:39+00:00",
+   "corsie": "corsia unica",
+   "lat": 43.6169503044357,
+   "lon": 10.3984209553171,
+   "da": "Livorno - Raccordo Per Livorno - Collesalvetti/Sgc Fi-Pi-Li",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.6198124101811,
+   "lon2": 10.4067542655342,
+   "km": 1.1,
+   "dirlat": 43.3879184,
+   "dirlon": 10.4381133,
+   "dir": "Rosignano"
   },
   {
    "id": "aspi82265",
