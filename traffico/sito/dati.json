@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T00:38+00:00",
+ "aggiornato": "2026-12-06T00:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,57 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "be9146012b20f2d8",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 01:45 del 6 dicembre 2026 tra Svincolo Piacenza Nord e Allacciamento A21 Torino-Brescia in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:46:00Z",
+   "lat": 45.03488,
+   "lon": 9.13096,
+   "da": "Piacenza Nord",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "48dc6367b7451a38",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 01:43 del 6 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Bologna San Lazzaro in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:45:00Z",
+   "lat": 43.3197151,
+   "lon": 13.1301735,
+   "da": "Castel S.Pietro",
+   "lat2": 44.48067,
+   "lon2": 11.43326,
+   "a": "Bologna San Lazzaro",
+   "indicativo": true,
+   "km": 225.0,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "deb451ea8c2b5ef4",
+   "strada": "SS153 Della Valle Del Tirino",
+   "testo": "mezzi spargisale in azione tra Incrocio Staz. Bussi Sul Tirino - SS5 Tiburtina Val. e 158 m prima di Incrocio Navelli - SS17 Dell appen. Abruzzese",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:39:00Z"
+  },
+  {
+   "id": "4b2a81b9ef0372c4",
+   "strada": "SS16 Adriatica",
+   "testo": "carichi dispersi a Incrocio Trani-Sant angelo in direzione Incrocio Padova",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:39:00Z",
+   "lat": 41.27138,
+   "lon": 16.40372,
+   "da": "Trani-Sant angelo",
+   "dirlat": 45.6260662,
+   "dirlon": 11.8835439,
+   "dir": "Incrocio Padova"
+  },
   {
    "id": "992d4849238c56c9",
    "strada": "SS39 Del Passo Di Aprica",
@@ -32,23 +83,6 @@
    "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e 149 m prima di Incrocio Larino - SS480 Di Ururi",
    "tipo": "altro",
    "quando": "2026-12-06T00:25:00Z"
-  },
-  {
-   "id": "650dbaaeb5f93068",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 00:58 del 6 dicembre 2026 tra Svincolo Teramo Est e Svincolo Teramo Ovest in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-06T00:22:00Z",
-   "lat": 42.6639,
-   "lon": 13.7281,
-   "da": "Teramo Est",
-   "lat2": 42.65952,
-   "lon2": 13.7237,
-   "a": "Teramo Ovest",
-   "km": 0.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "674bd8611703c8d9",
@@ -153,38 +187,11 @@
    "indicativo": true
   },
   {
-   "id": "2782037db2ef053e",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 00:43 del 6 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Palma Campania in direzione Salerno",
-   "tipo": "altro",
-   "quando": "2026-12-05T23:44:00Z",
-   "lat2": 40.8455,
-   "lon2": 14.54639,
-   "a": "Palma Campania",
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
    "id": "09cd4de341d25a6e",
    "strada": "SS456 Del Turchino",
    "testo": "mezzi spargisale in azione tra 16,13 km dopo Incrocio Castel Boglione e 242 m prima di Incrocio Gnocchetto",
    "tipo": "altro",
    "quando": "2026-12-05T23:39:00Z"
-  },
-  {
-   "id": "97a583236155b14f",
-   "strada": "A1 Roma-Napoli",
-   "testo": "mezzi spargisale in azione dalle 20:58 del 5 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ceprano",
-   "tipo": "altro",
-   "quando": "2026-12-05T23:36:00Z",
-   "lat": 42.16625,
-   "lon": 12.61539,
-   "da": "Roma Nord",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 119.8
   },
   {
    "id": "1af7557f56b75b22",
@@ -202,13 +209,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "7549a704572bf25f",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "mezzi spargisale in azione dalle 00:21 del 6 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
-   "tipo": "altro",
-   "quando": "2026-12-05T23:23:00Z"
   },
   {
    "id": "fbf274c3e11bc512",
@@ -666,13 +666,6 @@
    "quando": "2026-12-05T21:03:00Z"
   },
   {
-   "id": "dcab4c5d766460ff",
-   "strada": "SS45 Di Val Di Trebbia",
-   "testo": "mezzi spargisale in azione tra 3,462 km dopo Incrocio Torriglia e 12,396 km prima di Incrocio Ottone",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:51:00Z"
-  },
-  {
    "id": "32e403a0d2110ec0",
    "strada": "SS146 Di Chianciano",
    "testo": "mezzi spargisale in azione tra Incrocio Staz. Chiusi - SS71 Umbro Casen. Rom. e Incrocio S.Quirico D orcia - SS2 Cassia",
@@ -794,26 +787,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "912066e725bc8edc",
-   "strada": "SS16 Adriatica",
-   "testo": "corsia chiusa causa carichi dispersi a Incrocio Trani-Sant angelo in direzione Incrocio Padova",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T20:19:00Z",
-   "lat": 41.27138,
-   "lon": 16.40372,
-   "da": "Trani-Sant angelo",
-   "dirlat": 45.6260662,
-   "dirlon": 11.8835439,
-   "dir": "Incrocio Padova"
-  },
-  {
-   "id": "4024c444a5244541",
-   "strada": "SS263 Di Val Di Foro E Di Bocca Di Valle",
-   "testo": "mezzi spargisale in azione tra 8,072 km dopo Incrocio Miglianico/Ripa Teatina e Incrocio Torre Del Colle - SS539 Di Manoppello",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:15:00Z"
   },
   {
    "id": "5ed2910eafce7cb1",
@@ -1096,6 +1069,34 @@
    "lat": 46.36329,
    "lon": 13.07496,
    "da": "Tolmezzo"
+  },
+  {
+   "id": "16d25c85d45484da",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 23:00 del 9 alle 05:00 del 10 dicembre 2026 a Allacciamento A1 Milano-Napoli in direzione Milano provenendo da A8",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T14:47:00Z"
+  },
+  {
+   "id": "6fbce1994d877607",
+   "strada": "A14 Pescara-Bari",
+   "testo": "vento forte dalle 09:25 del 5 dicembre 2026 tra Svincolo Loreto-Porto Recanati e Svincolo Poggio Imperiale",
+   "tipo": "meteo",
+   "quando": "2026-12-05T14:32:00Z",
+   "lat": 43.43227,
+   "lon": 13.64533,
+   "da": "Loreto-Porto Recanati",
+   "lat2": 41.85226,
+   "lon2": 15.3598,
+   "a": "Poggio Imperiale",
+   "km": 269.7
+  },
+  {
+   "id": "612dba8a89824fbd",
+   "strada": "SS162 Della Valle Caudina",
+   "testo": "fondo stradale dissestato tra Incrocio Lago Di Patria - SS7 Quater Via Domiziana e 250 m prima di Incrocio Masseria - Sgc Nola-Domitio - SS162 Dir",
+   "tipo": "altro",
+   "quando": "2026-12-05T13:15:00Z"
   },
   {
    "id": "aspi551157",
