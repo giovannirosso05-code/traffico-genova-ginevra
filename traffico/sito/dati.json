@@ -1,13 +1,57 @@
 {
- "aggiornato": "2026-12-06T02:53+00:00",
+ "aggiornato": "2026-12-06T03:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (238 cantieri)",
+  "Autostrade (cantieri)": "ok (237 cantieri)",
   "Francia": "ok (305 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "1a9ab48f001cf514",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "vento forte tra Allacciamento A10 - A06 al Km 45 e Svincolo Albenga",
+   "tipo": "meteo",
+   "quando": "2026-12-06T03:04:00Z",
+   "lat2": 44.06612,
+   "lon2": 8.17497,
+   "a": "Albenga"
+  },
+  {
+   "id": "895e79cfb6170c96",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 03:57 alle 04:41 del 6 dicembre 2026 tra Svincolo Teramo-Giulianova-Mosciano e Svincolo Roseto Degli Abruzzi in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-06T02:58:00Z",
+   "lat": 42.71665,
+   "lon": 13.91362,
+   "da": "Teramo-Giulianova-Mosciano",
+   "lat2": 42.64946,
+   "lon2": 13.97101,
+   "a": "Roseto Degli Abruzzi",
+   "km": 10.6,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "9be1b0a4372a4a7b",
+   "strada": "A1 Roma-Napoli",
+   "testo": "incidente dalle 03:52 del 6 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-06T02:54:00Z",
+   "lat": 41.54494,
+   "lon": 13.48605,
+   "da": "Ceprano",
+   "lat2": 41.5008,
+   "lon2": 13.67471,
+   "a": "Pontecorvo",
+   "km": 19.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "704a88b3bc34bd2f",
    "strada": "SS9 Via Emilia",
@@ -46,19 +90,6 @@
    "quando": "2026-12-06T02:51:00Z"
   },
   {
-   "id": "e2b37cedefa0b58b",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "veicolo in avaria a Svincolo Savonera in direzione Allacciamento A32 Torino-Bardonecchia",
-   "tipo": "altro",
-   "quando": "2026-12-06T02:47:00Z",
-   "lat": 45.1063,
-   "lon": 7.60488,
-   "da": "Savonera",
-   "dirlat": 45.078339,
-   "dirlon": 6.703205,
-   "dir": "Bardonecchia"
-  },
-  {
    "id": "180805d7f4457957",
    "strada": "A12 Genova-Rosignano",
    "testo": "perdita di carico dalle 03:38 del 6 dicembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
@@ -74,19 +105,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "57a0ca066055b27c",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "perdita di carico causa perdita accidentale dalle 03:31 del 6 dicembre 2026 tra Svincolo Palma Campania e Allacciamento A16 Napoli-Canosa in direzione Caserta",
-   "tipo": "altro",
-   "quando": "2026-12-06T02:33:00Z",
-   "lat": 40.8455,
-   "lon": 14.54639,
-   "da": "Palma Campania",
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "2603fcf11a0ce8cd",
@@ -484,20 +502,6 @@
    "testo": "mezzi spargisale in azione tra 8,345 km dopo Incrocio S.Angelo In Vado e 4,569 km prima di Incrocio Calmazzo - SS3 E Raccordo Fano-Fossombrone",
    "tipo": "altro",
    "quando": "2026-12-05T23:01:00Z"
-  },
-  {
-   "id": "3a3b8cdfc1e1c8a0",
-   "strada": "A1 Firenze-Roma",
-   "testo": "mezzi spargisale in azione dalle 23:59 del 5 dicembre 2026 tra Svincolo Valdarno e Svincolo Fabro",
-   "tipo": "altro",
-   "quando": "2026-12-05T23:00:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 99.5
   },
   {
    "id": "4bdb2c1f4a6ae5ca",
@@ -4882,27 +4886,6 @@
    "dirlat": 44.2472592,
    "dirlon": 7.5206967,
    "dir": "Monte Bianco"
-  },
-  {
-   "id": "aspi854282",
-   "strada": "A13 Bologna-Padova (Autostrade)",
-   "testo": "cantiere tra Altedo - Ferrara Sud (dal km 32.0 al km 33.7) in direzione Padova: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 05/12 22:00 al 06/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-05T21:00+00:00",
-   "fine": "2026-12-06T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.7794687250172,
-   "lon": 11.5484088867902,
-   "da": "Altedo - Ferrara Sud",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.7942743190133,
-   "lon2": 11.5528562391494,
-   "km": 1.7,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "aspi1009217",
