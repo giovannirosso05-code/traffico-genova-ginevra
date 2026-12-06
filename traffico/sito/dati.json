@@ -1,19 +1,170 @@
 {
- "aggiornato": "2026-12-06T17:53+00:00",
+ "aggiornato": "2026-12-06T18:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (237 cantieri)",
+  "Autostrade (cantieri)": "ok (238 cantieri)",
   "Francia": "ok (337 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "c5c517afe7e94ca7",
+   "id": "9ccdd1d0e3c57751",
+   "strada": "A5 Raccordo A4",
+   "testo": "veicolo in avaria a Svincolo Albiano in direzione Allacciamento A4 Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:08:00Z",
+   "lat": 45.42316,
+   "lon": 7.94813,
+   "da": "Albiano",
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "4962b67a0fb8a028",
+   "strada": "SS131d-CN Dir/Centr. Nuorese",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 7,807 km dopo Incrocio Staz. Oniferi/Incrocio SS129 TraSvincolo Sarda e 373 m prima di Incrocio Ponte Marreri",
+   "tipo": "code",
+   "quando": "2026-12-06T18:07:00Z",
+   "lat2": 40.3675262,
+   "lon2": 9.3863576,
+   "a": "Ponte Marreri",
+   "indicativo": true
+  },
+  {
+   "id": "b37ea0aadefd6d58",
+   "strada": "A19 Palermo-Catania",
+   "testo": "traffico rallentato causa incidente a Svincolo Gerbini in direzione Palermo",
+   "tipo": "incidente",
+   "quando": "2026-12-06T18:07:00Z",
+   "lat": 37.49279,
+   "lon": 14.82074,
+   "da": "Gerbini",
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
+  {
+   "id": "c3ccfa06849989c1",
+   "strada": "SS7 Via Appia",
+   "testo": "incidente a Incrocio Matera",
+   "tipo": "incidente",
+   "quando": "2026-12-06T18:07:00Z",
+   "lat": 41.08709,
+   "lon": 15.59638,
+   "da": "Matera"
+  },
+  {
+   "id": "60a3488ac80a1028",
+   "strada": "SS4 Via Salaria",
+   "testo": "corsia chiusa causa incidente a Incrocio Acquasanta Terme in direzione Incrocio Piazza Fiume",
+   "tipo": "chiusura",
+   "quando": "2026-12-06T18:07:00Z"
+  },
+  {
+   "id": "4f13d5303ef24ac6",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 19:03 del 6 dicembre 2026 tra Svincolo Capannori e Svincolo Lucca in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:07:00Z",
+   "lat": 43.82223,
+   "lon": 10.60021,
+   "da": "Capannori",
+   "lat2": 43.8353,
+   "lon2": 10.47368,
+   "a": "Lucca",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "103ada48ccd02bd2",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 19:05 del 6 dicembre 2026 tra Svincolo Lucca e Svincolo Capannori in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:06:00Z",
+   "lat": 43.8353,
+   "lon": 10.47368,
+   "da": "Lucca",
+   "lat2": 43.82223,
+   "lon2": 10.60021,
+   "a": "Capannori",
+   "km": 12.3,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "4ccf96ebad02f78c",
+   "strada": "SS389 Di Budduso  E Del Correboi",
+   "testo": "SS389 Di Budduso E Del Correboi traffico rallentato causa mezzi spargisale in azione tra 1,048 km dopo Incrocio Budduso - SS389 Dir/A e 77,27 km prima di Incrocio Staz. Villagrande",
+   "tipo": "code",
+   "quando": "2026-12-06T18:05:00Z"
+  },
+  {
+   "id": "24649387adb079c4",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 18:16 del 6 dicembre 2026 tra Svincolo Pomigliano D arco e Allacciamento A1 Milano-Napoli in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:04:00Z",
+   "lat": 40.90195,
+   "lon": 14.40066,
+   "da": "Pomigliano D arco",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "352c746851f935df",
+   "strada": "A25 Torano-Pescara",
+   "testo": "vento forte dalle 15:31 del 6 dicembre 2026 tra Svincolo Celano e Svincolo Bussi-Popoli",
+   "tipo": "meteo",
+   "quando": "2026-12-06T18:02:00Z",
+   "lat": 42.06133,
+   "lon": 13.55816,
+   "da": "Celano",
+   "lat2": 42.19734,
+   "lon2": 13.85764,
+   "a": "Bussi-Popoli",
+   "km": 34.8
+  },
+  {
+   "id": "e08bc02580f982ac",
+   "strada": "SS84 Frentana",
+   "testo": "mezzi spargisale in azione tra 280 m dopo Incrocio Valico Della Forchetta e 10,19 km prima di Incrocio Casoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:01:00Z"
+  },
+  {
+   "id": "fbae9f9d6e31e917",
+   "strada": "SS10 Padana Inferiore",
+   "testo": "mezzi spargisale in azione tra 4,67 km dopo Incrocio Alessandria e 4,843 km prima di Incrocio S.Giuliano",
+   "tipo": "altro",
+   "quando": "2026-12-06T17:55:00Z",
+   "lat": 44.92421,
+   "lon": 8.69971,
+   "da": "Alessandria",
+   "lat2": 45.0705789,
+   "lon2": 9.9935058,
+   "a": "S.Giuliano",
+   "indicativo": true,
+   "km": 123.6
+  },
+  {
+   "id": "14617dc1d3dc4bb0",
+   "strada": "SS336 Dell aeroporto Della Malpensa",
+   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Gallarate - SS341 Gallaratese in direzione Incrocio Casello Busto Arsizio A8 Milano-Varese",
+   "tipo": "code",
+   "quando": "2026-12-06T17:55:00Z"
+  },
+  {
+   "id": "d2c49ae4338faca8",
    "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 18:51 alle 19:36 del 6 dicembre 2026 tra Svincolo Piacenza Nord e Allacciamento Piacenza sud in direzione Bologna",
+   "testo": "personale su strada causa lavori dalle 18:54 alle 19:39 del 6 dicembre 2026 tra Svincolo Piacenza Nord e Allacciamento Piacenza sud in direzione Bologna",
    "tipo": "lavori",
-   "quando": "2026-12-06T17:52:00Z",
+   "quando": "2026-12-06T17:55:00Z",
    "lat": 45.03488,
    "lon": 9.13096,
    "da": "Piacenza Nord",
@@ -24,6 +175,13 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
+  },
+  {
+   "id": "114fac9678b966a0",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "code causa veicolo in fiamme a Allacciamento 14: Allacciamento A24 Roma-Teramo in direzione Casilina",
+   "tipo": "code",
+   "quando": "2026-12-06T17:53:00Z"
   },
   {
    "id": "44928052fff333a3",
@@ -96,23 +254,6 @@
    "dir": "Genova"
   },
   {
-   "id": "48bf1604a18ee1e5",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa traffico intenso dalle 18:46 del 6 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
-   "tipo": "code",
-   "quando": "2026-12-06T17:48:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 13.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "6f844f3fe57f24b9",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 18:44 del 6 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Ponzano Romano-Soratte in direzione Roma",
@@ -128,19 +269,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "d64800fdc02c8274",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 18:41 del 6 dicembre 2026 tra Svincolo Marotta-Mondolfo e Allacciamento Fano - Raccordo Per Fossombrone in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-06T17:48:00Z",
-   "lat": 43.76419,
-   "lon": 13.1277,
-   "da": "Marotta-Mondolfo",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "05285ecb0bec274a",
@@ -239,13 +367,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "5a80c65e109eccf5",
-   "strada": "SS4 Via Salaria",
-   "testo": "traffico bloccato causa incidente a Incrocio Acquasanta Terme in direzione Incrocio Piazza Fiume",
-   "tipo": "incidente",
-   "quando": "2026-12-06T17:37:00Z"
   },
   {
    "id": "6cabef6ec0d1476d",
@@ -374,16 +495,6 @@
    "quando": "2026-12-06T17:23:00Z"
   },
   {
-   "id": "61c46dbbfae84e2b",
-   "strada": "SS101 Salentina Di Gallipoli",
-   "testo": "tratto chiuso causa incidente a Incrocio Lequile in direzione Inn. SS 274 Gallipoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T17:20:00Z",
-   "lat": 40.31552,
-   "lon": 18.14255,
-   "da": "Lequile"
-  },
-  {
    "id": "763f78d3974d0d7a",
    "strada": "SS418 Spoletina",
    "testo": "mezzi spargisale in azione tra Incrocio Acquasparta - SS3 Bis Tiberina e Incrocio S.Giovanni Di Baiano",
@@ -403,19 +514,6 @@
    "lat": 44.65823,
    "lon": 10.86015,
    "da": "Modena Nord"
-  },
-  {
-   "id": "24649387adb079c4",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 18:16 del 6 dicembre 2026 tra Svincolo Pomigliano D arco e Allacciamento A1 Milano-Napoli in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-06T17:18:00Z",
-   "lat": 40.90195,
-   "lon": 14.40066,
-   "da": "Pomigliano D arco",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "f177c80b42895449",
@@ -440,13 +538,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "793e4682125984ef",
-   "strada": "SS434 Transpolesana",
-   "testo": "mezzi spargisale in azione tra 383 m dopo Incrocio Opioli E Vangadizza e 70 m prima di Incrocio Rovigo Sud - SS16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-12-06T17:15:00Z"
   },
   {
    "id": "23bf27f4a60fd704",
@@ -519,13 +610,6 @@
    "indicativo": true
   },
   {
-   "id": "b8a3618bb80d0fb2",
-   "strada": "Genova Corso Maurizio Quadrio",
-   "testo": "traffico rallentato causa traffico intenso a Corso Maurizio Quadrio",
-   "tipo": "code",
-   "quando": "2026-12-06T17:00:00Z"
-  },
-  {
    "id": "80c76a1f2d435cb8",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "mezzi spargisale in azione dalle 17:57 del 6 dicembre 2026 tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato",
@@ -551,19 +635,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "a5897d03a4b13de6",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria a Svincolo Berceto in direzione Parma",
-   "tipo": "altro",
-   "quando": "2026-12-06T16:44:00Z",
-   "lat": 44.50691,
-   "lon": 9.9492,
-   "da": "Berceto",
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
   },
   {
    "id": "bd52c2c72e0e052c",
@@ -693,13 +764,6 @@
    "quando": "2026-12-06T16:15:00Z"
   },
   {
-   "id": "ae639615cf26e1e8",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
-   "tipo": "altro",
-   "quando": "2026-12-06T16:13:00Z"
-  },
-  {
    "id": "0e51224c2913f51d",
    "strada": "SS107 Silana Crotonese",
    "testo": "mezzi spargisale in azione tra 12,103 km dopo Incrocio Cosenza e 2,954 km prima di Incrocio Cerenzia",
@@ -720,27 +784,6 @@
    "testo": "code causa traffico intenso a Svincolo SP208 Carugate: Brugherio Nord in direzione Svincolo Lecco",
    "tipo": "code",
    "quando": "2026-12-06T16:00:00Z"
-  },
-  {
-   "id": "c5719dedf418e269",
-   "strada": "SS49 Della Pusteria",
-   "testo": "traffico bloccato causa incidente a Incrocio Rio Pusteria",
-   "tipo": "incidente",
-   "quando": "2026-12-06T15:45:00Z",
-   "lat": 46.8339065,
-   "lon": 11.6656657,
-   "da": "Rio Pusteria",
-   "indicativo": true
-  },
-  {
-   "id": "94e59d4f9023b440",
-   "strada": "SS7 Via Appia",
-   "testo": "tratto chiuso causa incidente a Incrocio Matera",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T15:41:00Z",
-   "lat": 41.08709,
-   "lon": 15.59638,
-   "da": "Matera"
   },
   {
    "id": "3f52a262a9e052b9",
@@ -779,13 +822,6 @@
    "lon2": 9.13096,
    "a": "Piacenza Nord",
    "km": 44.7
-  },
-  {
-   "id": "450877425d32a699",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 16:00 del 6 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-06T15:01:00Z"
   },
   {
    "id": "ea36515cafa1e1f9",
@@ -840,20 +876,6 @@
    "quando": "2026-12-06T14:37:00Z"
   },
   {
-   "id": "47b88771c2ebdb99",
-   "strada": "A25 Torano-Pescara",
-   "testo": "vento forte dalle 15:31 del 6 dicembre 2026 tra Svincolo Celano e Svincolo Pescina",
-   "tipo": "meteo",
-   "quando": "2026-12-06T14:32:00Z",
-   "lat": 42.06133,
-   "lon": 13.55816,
-   "da": "Celano",
-   "lat2": 42.04025,
-   "lon2": 13.6581,
-   "a": "Pescina",
-   "km": 10.3
-  },
-  {
    "id": "453446b9c5280bdd",
    "strada": "A15 Parma-La Spezia",
    "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
@@ -906,21 +928,6 @@
    "lat": 43.51246,
    "lon": 10.33356,
    "da": "Montenero"
-  },
-  {
-   "id": "5717eeaaa712e287",
-   "strada": "SS11 Padana Superiore",
-   "testo": "mezzi spargisale in azione tra 1,553 km dopo Incrocio Settimo Torinese e 42,901 km prima di Incrocio Borgo Vercelli",
-   "tipo": "altro",
-   "quando": "2026-12-06T12:21:00Z",
-   "lat": 45.15257,
-   "lon": 7.77003,
-   "da": "Settimo Torinese",
-   "lat2": 45.349435,
-   "lon2": 8.053102,
-   "a": "Borgo Vercelli",
-   "indicativo": true,
-   "km": 37.4
   },
   {
    "id": "c50a2c95e3535120",
@@ -5492,6 +5499,27 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
+  },
+  {
+   "id": "aspi968556",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Basso Lodigiano - Bivio A1/Fine Complanare Piacenza (dal km 49.9 al km 56.876) in direzione Napoli: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 06/12 18:00 al 07/12 05:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-06T17:00+00:00",
+   "fine": "2026-12-07T04:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 45.1040206096756,
+   "lon": 9.69403583289842,
+   "da": "Basso Lodigiano - Bivio A1/Fine Complanare Piacenza",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.0582904158727,
+   "lon2": 9.74143405006956,
+   "km": 7.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi84559800",
