@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T05:54+00:00",
+ "aggiornato": "2026-12-06T06:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,92 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "66475ca529f32e28",
+   "strada": "TG-PR Tangenziale Di Parma (ss9)",
+   "testo": "lavori di manutenzione a Svincolo Via Moletolo in direzione Svincolo SS9 Via Emilia (direzione Re)",
+   "tipo": "lavori",
+   "quando": "2026-12-06T06:01:00Z",
+   "lat": 44.8318815,
+   "lon": 10.3195226,
+   "da": "Via Moletolo",
+   "indicativo": true
+  },
+  {
+   "id": "75e2354b7569ea36",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 07:00 alle 07:45 del 6 dicembre 2026 tra Svincolo Modena Sud e Svincolo Modena Nord in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-06T06:01:00Z",
+   "lat": 44.57894,
+   "lon": 10.98035,
+   "da": "Modena Sud",
+   "lat2": 44.65823,
+   "lon2": 10.86015,
+   "a": "Modena Nord",
+   "km": 15.6,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "99a40ddef9ea6bea",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 06:59 alle 07:44 del 6 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-06T06:01:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "lat2": 44.57894,
+   "lon2": 10.98035,
+   "a": "Modena Sud",
+   "km": 15.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "b1a536c9cf139d3c",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicoli lenti dalle 06:57 del 6 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2026-12-06T05:59:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 19.8,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "145df1c4fb65e479",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "incidente dalle 05:42 del 6 dicembre 2026 tra Svincolo Cesena Nord e Svincolo Forli in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-06T05:58:00Z",
+   "lat": 44.188,
+   "lon": 12.22421,
+   "da": "Cesena Nord",
+   "lat2": 44.2508,
+   "lon2": 12.09554,
+   "a": "Forli",
+   "km": 14.9,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "323b969c8cc0b9c3",
+   "strada": "Prevalle Via Don Bonsignori",
+   "testo": "incidente a Via Don Bonsignori",
+   "tipo": "incidente",
+   "quando": "2026-12-06T05:57:00Z"
+  },
   {
    "id": "244d909a5c0d2973",
    "strada": "SS33 Del Sempione",
@@ -112,13 +198,6 @@
    "dirlat": 46.2805407,
    "dirlon": 12.0789137,
    "dir": "Belluno"
-  },
-  {
-   "id": "5eb60484e20b037c",
-   "strada": "A90-GRA Aurelia-Salaria",
-   "testo": "incidente a Svincolo 7: Castel Giubileo in direzione Salaria",
-   "tipo": "incidente",
-   "quando": "2026-12-06T05:33:00Z"
   },
   {
    "id": "489eded3dcd7bfb9",
@@ -301,23 +380,6 @@
    "km": 14.1
   },
   {
-   "id": "145df1c4fb65e479",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "incidente dalle 05:42 del 6 dicembre 2026 tra Svincolo Cesena Nord e Svincolo Forli in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-06T05:06:00Z",
-   "lat": 44.188,
-   "lon": 12.22421,
-   "da": "Cesena Nord",
-   "lat2": 44.2508,
-   "lon2": 12.09554,
-   "a": "Forli",
-   "km": 14.9,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "ff1a0f27a6f4ae76",
    "strada": "SS128 Centrale Sarda",
    "testo": "traffico rallentato causa mezzi spargisale in azione tra 7,534 km dopo Incrocio Isili e 4,364 km prima di Incrocio Tiana",
@@ -389,20 +451,6 @@
    "a": "Monte Castello",
    "indicativo": true,
    "km": 16.0
-  },
-  {
-   "id": "4dc4cb30390c037c",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia a banchi tra Svincolo Felizzano e Svincolo Alessandria Est",
-   "tipo": "meteo",
-   "quando": "2026-12-06T04:43:00Z",
-   "lat": 44.90881,
-   "lon": 8.40392,
-   "da": "Felizzano",
-   "lat2": 44.92421,
-   "lon2": 8.69971,
-   "a": "Alessandria Est",
-   "km": 28.0
   },
   {
    "id": "01ede0284e2dbed7",
@@ -599,38 +647,6 @@
    "dir": "SS274 Salentina Di Patu"
   },
   {
-   "id": "aa697fd873708a53",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 04:27 del 6 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T03:29:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "978bb183609d69c9",
-   "strada": "SS64 Porrettana",
-   "testo": "mezzi spargisale in azione tra 200 m dopo Incrocio Pistoia e 232 m prima di Incrocio Ponte Della Venturina - SS632 Pracchia",
-   "tipo": "altro",
-   "quando": "2026-12-06T03:25:00Z",
-   "lat": 43.91443,
-   "lon": 10.91479,
-   "da": "Pistoia",
-   "lat2": 44.1285958,
-   "lon2": 10.9907273,
-   "a": "Ponte Della Venturina - SS632 Pracchia",
-   "indicativo": true,
-   "km": 29.5
-  },
-  {
    "id": "1410fa9a6085381c",
    "strada": "A14 Pescara-Bari",
    "testo": "vento forte dalle 04:21 del 6 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Poggio Imperiale",
@@ -668,17 +684,6 @@
    "lat": 46.50919,
    "lon": 13.32345,
    "da": "Pontebba"
-  },
-  {
-   "id": "4e507719a845de29",
-   "strada": "SS33 Del Sempione",
-   "testo": "mezzi spargisale in azione tra 1,004 km dopo Incrocio Feriolo - SS33 Racc Del Sempione e 503 m prima di Incrocio Masera - SS337 Della Val Vigezzo",
-   "tipo": "altro",
-   "quando": "2026-12-06T03:11:00Z",
-   "lat2": 46.1292726,
-   "lon2": 8.3371575,
-   "a": "Masera - SS337 Della Val Vigezzo",
-   "indicativo": true
   },
   {
    "id": "05fed79dfd7bbae3",
@@ -730,17 +735,6 @@
    "testo": "mezzi spargisale in azione tra 92 m dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 178 m prima di Incrocio Cortina D ampezzo - SS51racc Via Olimpia",
    "tipo": "altro",
    "quando": "2026-12-06T02:27:00Z"
-  },
-  {
-   "id": "340f81ba46d4925b",
-   "strada": "SS650 Di Fondo Valle Trigno",
-   "testo": "mezzi spargisale in azione tra Incrocio Isernia - SS17 Dell app. Abr. E App. Sann. e 1,161 km prima di Incrocio S.Giovanni Lipioni",
-   "tipo": "altro",
-   "quando": "2026-12-06T02:23:00Z",
-   "lat2": 41.8428544,
-   "lon2": 14.5617344,
-   "a": "S.Giovanni Lipioni",
-   "indicativo": true
   },
   {
    "id": "1920b99c9c031474",
@@ -1111,6 +1105,13 @@
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Lecco ramo per SP13 Monza",
    "tipo": "chiusura",
    "quando": "2026-12-05T11:50:00Z"
+  },
+  {
+   "id": "9e802f32c6563aa1",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 8 alle 06:00 del 9 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1 ramo da Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:48:00Z"
   },
   {
    "id": "aspi551157",
