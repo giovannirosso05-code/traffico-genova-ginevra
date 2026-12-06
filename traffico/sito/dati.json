@@ -1,13 +1,107 @@
 {
- "aggiornato": "2026-12-05T23:53+00:00",
+ "aggiornato": "2026-12-06T00:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (245 cantieri)",
+  "Autostrade (cantieri)": "ok (243 cantieri)",
   "Francia": "ok (313 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9e34179823ed3e9c",
+   "strada": "SS502 Di Cingoli",
+   "testo": "mezzi spargisale in azione tra 4,516 km dopo Incrocio Cingoli e 5,493 km prima di Incrocio Borgiano - SS77 Della Val Di Chienti",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:07:00Z",
+   "lat": 43.48788,
+   "lon": 13.21974,
+   "da": "Cingoli"
+  },
+  {
+   "id": "0c63720d123be4f7",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "area di servizio chiusa causa tratto chiuso dalle 01:04 alle 04:00 del 6 dicembre 2026 a Area di servizio Riviera in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-06T00:05:00Z",
+   "lat": 44.27515,
+   "lon": 9.42086,
+   "da": "Riviera",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "b2f186eb78488be3",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "tratto chiuso causa trasporto eccezionale dalle 01:03 alle 04:00 del 6 dicembre 2026 tra Svincolo Sestri Levante e Svincolo Chiavari in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-06T00:04:00Z",
+   "lat": 44.27368,
+   "lon": 9.42238,
+   "da": "Sestri Levante",
+   "lat2": 44.32817,
+   "lon2": 9.31866,
+   "a": "Chiavari",
+   "km": 12.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "b5c4b16ab3cc94e2",
+   "strada": "A1 Roma-Napoli",
+   "testo": "incidente dalle 01:01 del 6 dicembre 2026 tra Svincolo Caserta Nord e Allacciamento A30 Caserta-Salerno in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-06T00:02:00Z",
+   "lat": 41.07892,
+   "lon": 14.29545,
+   "da": "Caserta Nord",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "674bd8611703c8d9",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 01:00 del 6 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:01:00Z",
+   "lat": 40.93162,
+   "lon": 14.05343,
+   "da": "Asse Mediano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "d4db8931bd1efecb",
+   "strada": "SS6 Via Casilina",
+   "testo": "incidente a Incrocio Labico",
+   "tipo": "incidente",
+   "quando": "2026-12-05T23:59:00Z",
+   "lat": 41.789519,
+   "lon": 12.880888,
+   "da": "Labico",
+   "indicativo": true
+  },
+  {
+   "id": "650dbaaeb5f93068",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 00:58 del 6 dicembre 2026 tra Svincolo Teramo Est e Svincolo Teramo Ovest in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-05T23:59:00Z",
+   "lat": 42.6639,
+   "lon": 13.7281,
+   "da": "Teramo Est",
+   "lat2": 42.65952,
+   "lon2": 13.7237,
+   "a": "Teramo Ovest",
+   "km": 0.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "2782037db2ef053e",
    "strada": "A30 Caserta-Salerno",
@@ -44,23 +138,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "4b0ff61e23b04730",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 00:35 alle 01:20 del 6 dicembre 2026 tra Svincolo Deiva Marina e Svincolo Sestri Levante in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-05T23:39:00Z",
-   "lat": 44.2435,
-   "lon": 9.54622,
-   "da": "Deiva Marina",
-   "lat2": 44.27368,
-   "lon2": 9.42238,
-   "a": "Sestri Levante",
-   "km": 12.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "97a583236155b14f",
@@ -111,23 +188,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "04772feda42ee36b",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "code causa incidente dalle 00:23 del 6 dicembre 2026 tra Svincolo Montecatini e Svincolo Pistoia in direzione Firenze",
-   "tipo": "incidente",
-   "quando": "2026-12-05T23:24:00Z",
-   "lat": 43.87653,
-   "lon": 10.79764,
-   "da": "Montecatini",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "7549a704572bf25f",
    "strada": "A1 Diramazione Roma Sud",
    "testo": "mezzi spargisale in azione dalle 00:21 del 6 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
@@ -172,23 +232,6 @@
    "lon2": 14.0671779,
    "a": "Roccaraso - SS84 Frentana",
    "indicativo": true
-  },
-  {
-   "id": "4f0722d3b0a26ecd",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 00:09 del 6 dicembre 2026 tra Svincolo Montecatini e Svincolo Chiesina Uzzanese in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-05T23:11:00Z",
-   "lat": 43.87653,
-   "lon": 10.79764,
-   "da": "Montecatini",
-   "lat2": 43.84222,
-   "lon2": 10.71857,
-   "a": "Chiesina Uzzanese",
-   "km": 8.9,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "9b6fa910542f8971",
@@ -377,36 +420,11 @@
    "dir": "Teramo"
   },
   {
-   "id": "95d9e77aeabd116f",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "mezzi spargisale in azione tra 3,735 km dopo Incrocio SP80 e 15,201 km prima di Incrocio Verona Nord - SS11 Padana Superiore",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:35:00Z"
-  },
-  {
    "id": "95e093a7ea2e6da9",
    "strada": "SS67 Tosco Romagnola",
    "testo": "mezzi spargisale in azione tra Incrocio Fornacette - SS67 Bis Tosco Romagnola e 29,724 km prima di Incrocio Sieci",
    "tipo": "altro",
    "quando": "2026-12-05T22:27:00Z"
-  },
-  {
-   "id": "b8c37171cbc38270",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 23:23 del 5 alle 00:08 del 6 dicembre 2026 tra Svincolo Asse Supporto e Barriera Di Napoli Nord in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-05T22:24:00Z",
-   "lat": 40.953738,
-   "lon": 14.4888929,
-   "da": "Asse Supporto",
-   "lat2": 41.02763,
-   "lon2": 14.32127,
-   "a": "Napoli Nord",
-   "indicativo": true,
-   "km": 19.6,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "3c5613da4cfdd41f",
@@ -565,13 +583,6 @@
    "da": "Termo"
   },
   {
-   "id": "0015f2b9cb98024e",
-   "strada": "SS330 Di Buonviaggio",
-   "testo": "mezzi spargisale in azione tra 7 m dopo Rotatoria La Spezia - SS1 Aurelia e 2,118 km prima di Incrocio Albiano Magra",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:33:00Z"
-  },
-  {
    "id": "71364a99e9b4148e",
    "strada": "A91 Autostrada Aeroporto Di Fiumicino",
    "testo": "mezzi spargisale in azione tra Svincolo Via Isacco Newton e Svincolo Aeroporto Di Fiumicino",
@@ -700,16 +711,6 @@
    "testo": "mezzi spargisale in azione tra 1,44 km dopo Incrocio Mestre - SS14 Bis Di Mestre e Incrocio S.Dona Di Piave",
    "tipo": "altro",
    "quando": "2026-12-05T21:07:00Z"
-  },
-  {
-   "id": "0c565728037d863d",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "mezzi spargisale in azione tra 745 m dopo Svincolo Castiglione Del Lago e Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:07:00Z",
-   "lat": 43.18993,
-   "lon": 12.01606,
-   "da": "Castiglione Del Lago"
   },
   {
    "id": "7ec4b66a2d84439b",
@@ -913,21 +914,6 @@
    "dir": "Incrocio Padova"
   },
   {
-   "id": "9afdb952805da18a",
-   "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
-   "testo": "mezzi spargisale in azione tra 2,032 km dopo Incrocio Capodacqua e 8,537 km prima di Incrocio Piedipaterno - SS395",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:19:00Z",
-   "lat": 42.74031,
-   "lon": 13.24159,
-   "da": "Capodacqua",
-   "lat2": 42.7679828,
-   "lon2": 12.8614022,
-   "a": "Piedipaterno - SS395",
-   "indicativo": true,
-   "km": 37.4
-  },
-  {
    "id": "4024c444a5244541",
    "strada": "SS263 Di Val Di Foro E Di Bocca Di Valle",
    "testo": "mezzi spargisale in azione tra 8,072 km dopo Incrocio Miglianico/Ripa Teatina e Incrocio Torre Del Colle - SS539 Di Manoppello",
@@ -964,21 +950,6 @@
    "lon2": 12.5246626,
    "a": "Cittaducale",
    "indicativo": true
-  },
-  {
-   "id": "94d69ece21c19d69",
-   "strada": "SS471 Di Leonessa",
-   "testo": "mezzi spargisale in azione tra Incrocio Cascia - SS320 Di Cascia e 2,477 km prima di Incrocio Gizzi",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:11:00Z",
-   "lat": 42.721741,
-   "lon": 13.0210506,
-   "da": "Cascia - SS320 Di Cascia",
-   "lat2": 42.5996705,
-   "lon2": 12.9527815,
-   "a": "Gizzi",
-   "indicativo": true,
-   "km": 17.6
   },
   {
    "id": "c6d1ccbe88329f4b",
@@ -1144,6 +1115,21 @@
    "quando": "2026-12-05T16:05:00Z"
   },
   {
+   "id": "bb474afd3ec3522d",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "tratto chiuso causa lavori di manutenzione dalle 10:00 del 10 alle 07:00 del 18 dicembre 2026 tra Incrocio Bard e Incrocio Arnaz",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T16:02:00Z",
+   "lat": 45.6145812,
+   "lon": 7.7493232,
+   "da": "Bard",
+   "lat2": 45.6440929,
+   "lon2": 7.7458311,
+   "a": "Arnaz",
+   "indicativo": true,
+   "km": 4.0
+  },
+  {
    "id": "ada13f8f048a08b1",
    "strada": "SS26 Della Valle D aosta",
    "testo": "senso unico alternato causa lavori dalle 08:30 del 2 alle 16:45 del 18 dicembre 2026 a Incrocio Bard",
@@ -1153,6 +1139,23 @@
    "lon": 7.7493232,
    "da": "Bard",
    "indicativo": true
+  },
+  {
+   "id": "6c8d3947faf3fb25",
+   "strada": "A29 Diramazione Alcamo-Trapani",
+   "testo": "corsia chiusa causa fondo stradale dissestato tra 3,055 km prima di Svincolo Dattilo e 3,3 km dopo Svincolo Fulgatore in direzione Diramazione Alcamo",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T15:49:00Z",
+   "lat": 37.96165,
+   "lon": 12.64053,
+   "da": "Dattilo",
+   "lat2": 37.93793,
+   "lon2": 12.7079,
+   "a": "Fulgatore",
+   "km": 7.8,
+   "dirlat": 37.9785665,
+   "dirlon": 12.9158108,
+   "dir": "Diramazione Alcamo"
   },
   {
    "id": "aspi551157",
@@ -4608,27 +4611,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi1010371",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra C.C. A12 Tronco 1-Cdt A12  - Sestri Levante (dal km 49.3 al km 48.7) in direzione Genova: corsia unica (transito te), limite 60 km/h · dal 05/12 23:59 al 06/12 04:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-05T22:59+00:00",
-   "fine": "2026-12-06T03:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.274994770284,
-   "lon": 9.42080844133154,
-   "da": "C.C. A12 Tronco 1-Cdt A12  - Sestri Levante",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.2754328888124,
-   "lon2": 9.42029210183348,
-   "km": 0.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi826443",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Forli' - Faenza (dal km 76.28 al km 72.5) in direzione Autostrada Milano-Napoli: flesso a 3 corsie (ispezione opera d'arte), limite 60 km/h · dal 23/12/2024 10:28 al 31/12 22:00",
@@ -5101,27 +5083,6 @@
    "lat2": 42.8225967783994,
    "lon2": 12.0389100763025,
    "km": 3.1,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "aspi754144",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Pomigliano - Villa Literno - Barriera Di Napoli Nord (dal km 742.0 al km 740.0) in direzione Milano: corsia unica (transito te), limite 60 km/h · dal 05/12 20:00 al 06/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-05T19:00+00:00",
-   "fine": "2026-12-06T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0098461488545,
-   "lon": 14.3231481134869,
-   "da": "Pomigliano - Villa Literno - Barriera Di Napoli Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0273607123716,
-   "lon2": 14.3223368629201,
-   "km": 2.0,
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
