@@ -1,19 +1,48 @@
 {
- "aggiornato": "2026-12-06T04:08+00:00",
+ "aggiornato": "2026-12-06T04:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (233 cantieri)",
+  "Autostrade (cantieri)": "ok (234 cantieri)",
   "Francia": "ok (332 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
+   "id": "48012b25da789316",
+   "strada": "SS108 Bis Silana Di Cariati",
+   "testo": "ghiaccio tra 1,774 km dopo Incrocio Colosimi e 150 m prima di Incrocio Garga - SS107 Silana Crotonese",
+   "tipo": "altro",
+   "quando": "2026-12-06T04:21:00Z",
+   "lat": 39.119091,
+   "lon": 16.399698,
+   "da": "Colosimi",
+   "lat2": 39.2846539,
+   "lon2": 16.6415301,
+   "a": "Garga - SS107 Silana Crotonese",
+   "indicativo": true,
+   "km": 33.4
+  },
+  {
+   "id": "ae639615cf26e1e8",
+   "strada": "SS52 Carnica",
+   "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
+   "tipo": "altro",
+   "quando": "2026-12-06T04:17:00Z"
+  },
+  {
+   "id": "ae639615cf26e1e8",
+   "strada": "SS52 Carnica",
+   "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
+   "tipo": "altro",
+   "quando": "2026-12-06T04:13:00Z"
+  },
+  {
    "id": "2032e48653abf235",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 05:07 del 6 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
    "tipo": "altro",
-   "quando": "2026-12-06T04:08:00Z",
+   "quando": "2026-12-06T04:09:00Z",
    "lat": 42.27501,
    "lon": 12.54327,
    "da": "Ponzano Romano-Soratte",
@@ -24,21 +53,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "5c88953e34a08815",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 05:04 alle 05:49 del 6 dicembre 2026 tra Svincolo Nocera Pagani e Svincolo Mercato S.Severino",
-   "tipo": "lavori",
-   "quando": "2026-12-06T04:06:00Z",
-   "lat": 40.78479,
-   "lon": 14.61874,
-   "da": "Nocera Pagani",
-   "lat2": 40.7831498,
-   "lon2": 14.7557301,
-   "a": "Mercato S.Severino",
-   "indicativo": true,
-   "km": 13.8
   },
   {
    "id": "75852d6287aaa83e",
@@ -68,41 +82,11 @@
    "dir": "Roma"
   },
   {
-   "id": "67de05fb81310101",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 04:58 del 6 dicembre 2026 a Svincolo Corso Malta in direzione da Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-12-06T03:59:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta",
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "da Pozzuoli"
-  },
-  {
    "id": "f161533ff5582d2a",
    "strada": "A5 Torino-Courmayeur",
    "testo": "mezzi spargisale in azione dalle 04:55 del 6 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
    "tipo": "altro",
    "quando": "2026-12-06T03:56:00Z"
-  },
-  {
-   "id": "8c2fab6e95d417ef",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "malore dalle 04:54 del 6 dicembre 2026 tra Svincolo Romagnano Sesia-Ghemme e Svincolo Borgomanero in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-06T03:55:00Z",
-   "lat": 45.60347,
-   "lon": 8.40368,
-   "da": "Romagnano Sesia-Ghemme",
-   "lat2": 45.65862,
-   "lon2": 8.49195,
-   "a": "Borgomanero",
-   "km": 11.0,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "1d474a382dcaca86",
@@ -204,23 +188,6 @@
    "testo": "mezzi spargisale in azione tra 214 m dopo Incrocio Lucca - SS12 Var e 124 m prima di Incrocio La Lima - SS66 Pistoiese",
    "tipo": "altro",
    "quando": "2026-12-06T03:39:00Z"
-  },
-  {
-   "id": "d999c0e8a955d17f",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 04:35 del 6 dicembre 2026 tra Svincolo Romagnano Sesia-Ghemme e Svincolo Borgomanero in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-06T03:37:00Z",
-   "lat": 45.60347,
-   "lon": 8.40368,
-   "da": "Romagnano Sesia-Ghemme",
-   "lat2": 45.65862,
-   "lon2": 8.49195,
-   "a": "Borgomanero",
-   "km": 11.0,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "0d0b8b2ea47cc0bb",
@@ -391,36 +358,6 @@
    "a": "Albenga"
   },
   {
-   "id": "9be1b0a4372a4a7b",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 03:52 del 6 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-06T02:54:00Z",
-   "lat": 41.54494,
-   "lon": 13.48605,
-   "da": "Ceprano",
-   "lat2": 41.5008,
-   "lon2": 13.67471,
-   "a": "Pontecorvo",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "9200b0e638808037",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 03:49 del 6 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Valle Del Salto in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-06T02:52:00Z",
-   "lat2": 42.17292,
-   "lon2": 13.28013,
-   "a": "Valle Del Salto",
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "1f962c28ef1c01e8",
    "strada": "SS24 Del Monginevro",
    "testo": "mezzi spargisale in azione tra 1,767 km dopo Incrocio Salbertrand e 540 m prima di Incrocio Colle Di Monginevro/Confine Con La Francia",
@@ -429,13 +366,6 @@
    "lat": 45.05835,
    "lon": 6.86612,
    "da": "Salbertrand"
-  },
-  {
-   "id": "2473c03186af68b1",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "incidente a Incrocio Paola - SS18 Racc/Ter Tirrena Inferiore",
-   "tipo": "incidente",
-   "quando": "2026-12-06T02:51:00Z"
   },
   {
    "id": "41c9e91f2ab37b9c",
@@ -463,20 +393,6 @@
    "testo": "mezzi spargisale in azione tra 92 m dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 178 m prima di Incrocio Cortina D ampezzo - SS51racc Via Olimpia",
    "tipo": "altro",
    "quando": "2026-12-06T02:27:00Z"
-  },
-  {
-   "id": "d3a4d2d58617750c",
-   "strada": "A24 Roma-Teramo",
-   "testo": "mezzi spargisale in azione dalle 03:13 del 6 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo Colledara-San Gabriele",
-   "tipo": "altro",
-   "quando": "2026-12-06T02:27:00Z",
-   "lat": 42.17292,
-   "lon": 13.28013,
-   "da": "Valle Del Salto",
-   "lat2": 42.5303,
-   "lon2": 13.65995,
-   "a": "Colledara-San Gabriele",
-   "km": 60.6
   },
   {
    "id": "340f81ba46d4925b",
@@ -769,21 +685,6 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
-  },
-  {
-   "id": "3b561fd3a3f05d5a",
-   "strada": "A7 Milano-Genova",
-   "testo": "mezzi spargisale in azione dalle 23:00 del 5 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Genova Bolzaneto",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:01:00Z",
-   "lat": 44.7255798,
-   "lon": 8.8547001,
-   "da": "Serravalle Scrivia",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "indicativo": true,
-   "km": 34.5
   },
   {
    "id": "f79c3d07395a64ee",
@@ -1133,6 +1034,54 @@
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 8 alle 06:00 del 9 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1 ramo da Carnate",
    "tipo": "chiusura",
    "quando": "2026-12-05T11:48:00Z"
+  },
+  {
+   "id": "e10f5f2d0293c501",
+   "strada": "TG-UD Tangenziale di Udine",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 14 alle 05:00 del 15 dicembre 2026 tra Incrocio SS13 e Zona Industriale Tavagnacco in direzione SUD - Venezia",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:47:00Z"
+  },
+  {
+   "id": "216d7eb9b64223d2",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 8 alle 06:00 del 9 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1 ramo per Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:47:00Z"
+  },
+  {
+   "id": "413710fd6f7abc33",
+   "strada": "TG-UD Tangenziale di Udine",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 10 alle 05:00 del 11 dicembre 2026 tra Incrocio SS13 e Zona Industriale Tavagnacco in direzione NORD- Tarvisio",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:44:00Z"
+  },
+  {
+   "id": "fd5f2a7b7a651e74",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 7 alle 06:00 del 8 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco ramo da Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:43:00Z"
+  },
+  {
+   "id": "fac9802741e9e4a6",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 7 alle 06:00 del 8 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:41:00Z"
+  },
+  {
+   "id": "e6c065a862d525ab",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 9 alle 05:00 del 11 dicembre 2026 tra Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana e Svincolo C.A.M.M.: Monlue in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:36:00Z",
+   "lat2": 45.4494219,
+   "lon2": 9.2587212,
+   "a": "C.A.M.M.: Monlue",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi551157",
@@ -5245,6 +5194,27 @@
    "dir": "Entrambe"
   },
   {
+   "id": "aspi35927",
+   "strada": "A12 Genova-Roma (Autostrade)",
+   "testo": "cantiere tra Collesalvetti/Sgc Fi-Pi-Li - Livorno - Raccordo Per Livorno (dal km 176.5 al km 175.1) in direzione Genova: corsia unica (altre cause), limite 60 km/h · dal 06/12 08:00 al 06/12 17:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-06T07:00+00:00",
+   "fine": "2026-12-06T16:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 43.620462992388,
+   "lon": 10.4274302346175,
+   "da": "Collesalvetti/Sgc Fi-Pi-Li - Livorno - Raccordo Per Livorno",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.6209865333324,
+   "lon2": 10.4108373371218,
+   "km": 1.4,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
    "id": "aspi540262",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Rioveggio - Pian Del Voglio (dal km 225.0 al km 226.15) in direzione Napoli: corsia unica (consolidamento scarpata), limite 60 km/h · dal 06/02/2026 21:05 al 30/12 18:00",
@@ -5341,27 +5311,6 @@
    "dir": "Genova Voltri"
   },
   {
-   "id": "aspi751705",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Mercato San Severino - Nocera Pagani (dal km 51.0 al km 42.7) in direzione Caserta: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 05/12 20:00 al 06/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-05T19:00+00:00",
-   "fine": "2026-12-06T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.7707215865317,
-   "lon": 14.7419344712737,
-   "da": "Mercato San Severino - Nocera Pagani",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7747663255499,
-   "lon2": 14.6492661682974,
-   "km": 8.3,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "aspi956339",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra All. Tang. Est Mi-Racc. P.Le Corvetto - Allacc. A1 Milano-Napoli (dal km 1.7 al km 0.367) in direzione Autostrada Milano-Napoli: flesso a 3 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 29/09 05:00 al 15/02 05:00",
@@ -5420,6 +5369,27 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
+  },
+  {
+   "id": "aspi75169700",
+   "strada": "A30 Caserta-Salerno (Autostrade)",
+   "testo": "cantiere tra Nocera Pagani - Mercato San Severino (dal km 43.86 al km 49.1) in direzione Salerno: riduzione a 2 corsie (viadotto o ponte giunti), limite 40 km/h · dal 26/11 22:00 al 18/12 10:00",
+   "tipo": "lavori",
+   "inizio": "2026-11-26T21:00+00:00",
+   "fine": "2026-12-18T09:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 40.7721434865634,
+   "lon": 14.6616201517751,
+   "da": "Nocera Pagani - Mercato San Severino",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 40.7724082140071,
+   "lon2": 14.7194050114089,
+   "km": 5.2,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
   },
   {
    "id": "aspi100527300",
