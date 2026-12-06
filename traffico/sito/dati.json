@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T02:38+00:00",
+ "aggiornato": "2026-12-06T02:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,73 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "704a88b3bc34bd2f",
+   "strada": "SS9 Via Emilia",
+   "testo": "traffico rallentato causa pulizia del manto stradale a Incrocio Melegnano - Sp39 Bis in direzione Incrocio Milano - SS11/SS33/SS35/SS233",
+   "tipo": "code",
+   "quando": "2026-12-06T02:53:00Z"
+  },
+  {
+   "id": "9200b0e638808037",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 03:49 del 6 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Valle Del Salto in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-06T02:52:00Z",
+   "lat2": 42.17292,
+   "lon2": 13.28013,
+   "a": "Valle Del Salto",
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "1f962c28ef1c01e8",
+   "strada": "SS24 Del Monginevro",
+   "testo": "mezzi spargisale in azione tra 1,767 km dopo Incrocio Salbertrand e 540 m prima di Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "altro",
+   "quando": "2026-12-06T02:51:00Z",
+   "lat": 45.05835,
+   "lon": 6.86612,
+   "da": "Salbertrand"
+  },
+  {
+   "id": "2473c03186af68b1",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "incidente a Incrocio Paola - SS18 Racc/Ter Tirrena Inferiore",
+   "tipo": "incidente",
+   "quando": "2026-12-06T02:51:00Z"
+  },
+  {
+   "id": "e2b37cedefa0b58b",
+   "strada": "A55 Tangenziale Nord Di Torino",
+   "testo": "veicolo in avaria a Svincolo Savonera in direzione Allacciamento A32 Torino-Bardonecchia",
+   "tipo": "altro",
+   "quando": "2026-12-06T02:47:00Z",
+   "lat": 45.1063,
+   "lon": 7.60488,
+   "da": "Savonera",
+   "dirlat": 45.078339,
+   "dirlon": 6.703205,
+   "dir": "Bardonecchia"
+  },
+  {
+   "id": "180805d7f4457957",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "perdita di carico dalle 03:38 del 6 dicembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-06T02:40:00Z",
+   "lat": 44.37668,
+   "lon": 9.14547,
+   "da": "Recco",
+   "lat2": 44.39564,
+   "lon2": 9.01026,
+   "a": "Genova Nervi",
+   "km": 13.1,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
   {
    "id": "57a0ca066055b27c",
    "strada": "A30 Caserta-Salerno",
@@ -113,23 +180,6 @@
    "a": "Guardialfiera"
   },
   {
-   "id": "83f59751b5a6d51b",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 02:22 del 6 dicembre 2026 tra Svincolo Caianello e Svincolo San Vittore in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-06T02:06:00Z",
-   "lat": 41.30548,
-   "lon": 14.08971,
-   "da": "Caianello",
-   "lat2": 41.43389,
-   "lon2": 13.89468,
-   "a": "San Vittore",
-   "km": 26.0,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "feb9ff6a5aef19ae",
    "strada": "SS309 Romea",
    "testo": "mezzi spargisale in azione tra Incrocio Ravenna - SS309Diramazione Romea e 4,396 km prima di Incrocio S.Giuseppe",
@@ -223,23 +273,6 @@
    "lat": 44.7632379,
    "lon": 8.647828,
    "da": "Predosa-Bettole"
-  },
-  {
-   "id": "8e7e779103805842",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada causa lavori dalle 02:55 alle 03:40 del 6 dicembre 2026 tra Svincolo Altedo e Svincolo Ferrara Sud in direzione Padova",
-   "tipo": "lavori",
-   "quando": "2026-12-06T01:56:00Z",
-   "lat": 44.69033,
-   "lon": 11.48172,
-   "da": "Altedo",
-   "lat2": 44.79482,
-   "lon2": 11.55278,
-   "a": "Ferrara Sud",
-   "km": 15.5,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "58801374d07f6fe1",
@@ -631,20 +664,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "c6d1ccbe88329f4b",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 21:02 del 5 dicembre 2026 tra Svincolo Forli e Svincolo Pesaro-Urbino",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:07:00Z",
-   "lat": 44.2508,
-   "lon": 12.09554,
-   "da": "Forli",
-   "lat2": 43.89912,
-   "lon2": 12.84169,
-   "a": "Pesaro-Urbino",
-   "km": 85.5
   },
   {
    "id": "d67ec09998344234",
@@ -1055,31 +1074,6 @@
    "testo": "chiusura notturna, chiusura nodo causa lavori dalle 22:00 del 9 alle 05:00 del 10 dicembre 2026 a Allacciamento Tangenziale Ovest Di Milano in direzione A1 provenendo da Venezia",
    "tipo": "chiusura",
    "quando": "2026-12-05T11:10:00Z",
-   "lat": 45.502787,
-   "lon": 9.066088,
-   "da": "Tangenziale Ovest Di Milano",
-   "indicativo": true
-  },
-  {
-   "id": "3e873b97d20a3c2c",
-   "strada": "A21 Torino-Brescia",
-   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 22:00 del 11 alle 06:00 del 12 dicembre 2026 a Allacciamento A7 Milano-Genova in direzione Genova provenendo da Piacenza",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T11:07:00Z"
-  },
-  {
-   "id": "3be088b42d8adf64",
-   "strada": "A7 Milano-Genova",
-   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 22:00 del 11 alle 06:00 del 12 dicembre 2026 a Allacciamento A21 Torino-Piacenza-Brescia in direzione Piacenza e Torino provenendo da Milano",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T11:03:00Z"
-  },
-  {
-   "id": "b9d23c131781a994",
-   "strada": "A7 Milano-Genova",
-   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 23:00 del 10 alle 03:00 del 11 dicembre 2026 a Allacciamento Tangenziale Ovest Di Milano in direzione A8 provenendo da Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T10:58:00Z",
    "lat": 45.502787,
    "lon": 9.066088,
    "da": "Tangenziale Ovest Di Milano",
