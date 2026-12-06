@@ -1,13 +1,88 @@
 {
- "aggiornato": "2026-12-06T00:08+00:00",
+ "aggiornato": "2026-12-06T00:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (243 cantieri)",
+  "Autostrade (cantieri)": "ok (240 cantieri)",
   "Francia": "ok (313 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "650dbaaeb5f93068",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 00:58 del 6 dicembre 2026 tra Svincolo Teramo Est e Svincolo Teramo Ovest in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:22:00Z",
+   "lat": 42.6639,
+   "lon": 13.7281,
+   "da": "Teramo Est",
+   "lat2": 42.65952,
+   "lon2": 13.7237,
+   "a": "Teramo Ovest",
+   "km": 0.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "674bd8611703c8d9",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 01:00 del 6 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:21:00Z",
+   "lat": 40.93162,
+   "lon": 14.05343,
+   "da": "Asse Mediano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "981731b9604c3f1c",
+   "strada": "SS106 Jonica",
+   "testo": "perdita di liquido sull asfalto tra 3,927 km prima di Incrocio Le Castella e 253 m dopo Rotatoria Steccato - SS109 Della Piccola Sila in direzione Incrocio Reggio Calabria - SS18 Tirrena Inferiore",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:19:00Z"
+  },
+  {
+   "id": "f26fe0ddd9ca3400",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "incidente a Svincolo 11: Via Nomentana in direzione Casilina",
+   "tipo": "incidente",
+   "quando": "2026-12-06T00:15:00Z"
+  },
+  {
+   "id": "c07236144f7f206d",
+   "strada": "SS17ter Ter Dell appennino Abruzzese",
+   "testo": "mezzi spargisale in azione tra Incrocio Bazzano - SS17 Dell appennino Abruzzese e Incrocio S.Veronica - SS17 Bis",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:15:00Z",
+   "lat": 42.3383724,
+   "lon": 13.4437673,
+   "da": "Bazzano - SS17 Dell appennino Abruzzese"
+  },
+  {
+   "id": "e64f3ede0fb59d31",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 4,177 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e Incrocio Navelli - SS153 Della Valle Del Tirino",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:11:00Z",
+   "lat2": 42.2422111,
+   "lon2": 13.7370477,
+   "a": "Navelli - SS153 Della Valle Del Tirino"
+  },
+  {
+   "id": "1c575e3e7c16810e",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 1,84 km dopo Incrocio Rocca Di Corno e 173 m prima di Incrocio Casello L aquila Ovest A24 Rm-Te - SS80",
+   "tipo": "altro",
+   "quando": "2026-12-06T00:09:00Z",
+   "lat": 42.3484296,
+   "lon": 13.3955102,
+   "da": "Rocca Di Corno",
+   "indicativo": true
+  },
   {
    "id": "9e34179823ed3e9c",
    "strada": "SS502 Di Cingoli",
@@ -62,19 +137,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "674bd8611703c8d9",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 01:00 del 6 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-06T00:01:00Z",
-   "lat": 40.93162,
-   "lon": 14.05343,
-   "da": "Asse Mediano",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "d4db8931bd1efecb",
    "strada": "SS6 Via Casilina",
    "testo": "incidente a Incrocio Labico",
@@ -84,23 +146,6 @@
    "lon": 12.880888,
    "da": "Labico",
    "indicativo": true
-  },
-  {
-   "id": "650dbaaeb5f93068",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 00:58 del 6 dicembre 2026 tra Svincolo Teramo Est e Svincolo Teramo Ovest in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-05T23:59:00Z",
-   "lat": 42.6639,
-   "lon": 13.7281,
-   "da": "Teramo Est",
-   "lat2": 42.65952,
-   "lon2": 13.7237,
-   "a": "Teramo Ovest",
-   "km": 0.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "2782037db2ef053e",
@@ -154,23 +199,6 @@
    "km": 119.8
   },
   {
-   "id": "700594c0ba50d0e6",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 00:22 del 6 dicembre 2026 tra Svincolo Boara e Svincolo Monselice in direzione Padova",
-   "tipo": "altro",
-   "quando": "2026-12-05T23:34:00Z",
-   "lat": 45.11573,
-   "lon": 11.76611,
-   "da": "Boara",
-   "lat2": 45.23592,
-   "lon2": 11.77464,
-   "a": "Monselice",
-   "km": 16.1,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
    "id": "1af7557f56b75b22",
    "strada": "A14 Bologna-Ancona",
    "testo": "veicolo fermo o in avaria dalle 00:21 del 6 dicembre 2026 tra Svincolo Cesena Nord e Svincolo Forli in direzione Bologna",
@@ -204,23 +232,6 @@
    "lon": 14.0274076,
    "da": "S.Eufemia A Maiella",
    "indicativo": true
-  },
-  {
-   "id": "605e48c400a158b3",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "incidente dalle 00:04 del 6 dicembre 2026 tra Svincolo Montecatini e Svincolo Pistoia in direzione Firenze",
-   "tipo": "incidente",
-   "quando": "2026-12-05T23:15:00Z",
-   "lat": 43.87653,
-   "lon": 10.79764,
-   "da": "Montecatini",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "382a3abba441880c",
@@ -326,23 +337,6 @@
    "km": 716.1
   },
   {
-   "id": "279454af99b63ccc",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 23:56 del 5 dicembre 2026 tra Svincolo Tivoli e Svincolo Castel Madama in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:58:00Z",
-   "lat": 41.92609,
-   "lon": 12.76793,
-   "da": "Tivoli",
-   "lat2": 41.95638,
-   "lon2": 12.86561,
-   "a": "Castel Madama",
-   "km": 10.5,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "43c2090c01f7d4ee",
    "strada": "A1 Milano-Bologna",
    "testo": "mezzi spargisale in azione dalle 15:26 del 5 dicembre 2026 tra Allacciamento Piacenza sud e Svincolo Terre di Canossa - Campegine",
@@ -355,23 +349,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 78.0
-  },
-  {
-   "id": "d9668f7ef7c0bd5c",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "veicolo fermo o in avaria dalle 23:51 del 5 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Fadalto-Lago Di S.Croce in direzione Belluno",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:53:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord",
-   "lat2": 46.0740572,
-   "lon2": 12.3397433,
-   "a": "Fadalto-Lago Di S.Croce",
-   "km": 9.2,
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
   },
   {
    "id": "e56f0c8dcc90cc0c",
@@ -532,23 +509,6 @@
    "quando": "2026-12-05T22:01:00Z"
   },
   {
-   "id": "57e84911f0ef7546",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 22:50 del 5 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:52:00Z",
-   "lat": 42.01929,
-   "lon": 12.9174,
-   "da": "Vicovaro-Mandela",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 16.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "735a9232ed120d2d",
    "strada": "SS7 Via Appia",
    "testo": "mezzi spargisale in azione tra 1,246 km dopo Incrocio Frattocchie - SS207 Nettunense e 17,764 km prima di Incrocio Casamare - SS430",
@@ -595,21 +555,6 @@
    "lon2": 12.30533,
    "a": "Aeroporto Di Fiumicino",
    "km": 15.0
-  },
-  {
-   "id": "0fedbd8b37a071ff",
-   "strada": "SS81 Piceno Aprutina",
-   "testo": "mezzi spargisale in azione tra 979 m dopo Incrocio Villa Vomano - SS150 Valle Del Vomano e 13,433 km prima di Incrocio Penne",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:23:00Z",
-   "lat": 42.6151391,
-   "lon": 13.7682129,
-   "da": "Villa Vomano - SS150 Valle Del Vomano",
-   "lat2": 42.9854982,
-   "lon2": 13.7985333,
-   "a": "Penne",
-   "indicativo": true,
-   "km": 49.5
   },
   {
    "id": "f03c47be786e2c16",
@@ -755,20 +700,6 @@
    "lat": 41.6187,
    "lon": 13.31508,
    "da": "Frosinone"
-  },
-  {
-   "id": "442c6ef2ef13c223",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 21:54 del 5 dicembre 2026 tra Svincolo Cattolica e Svincolo Senigallia",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:55:00Z",
-   "lat": 43.95238,
-   "lon": 12.72535,
-   "da": "Cattolica",
-   "lat2": 43.70285,
-   "lon2": 13.21112,
-   "a": "Senigallia",
-   "km": 57.4
   },
   {
    "id": "dcab4c5d766460ff",
@@ -1156,6 +1087,30 @@
    "dirlat": 37.9785665,
    "dirlon": 12.9158108,
    "dir": "Diramazione Alcamo"
+  },
+  {
+   "id": "5259839a7a8e6861",
+   "strada": "SS14 Della Venezia Giulia",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 26 gennaio alle 23:59 del 31 dicembre 2026 tra Incrocio Campalto e Incrocio Latisana",
+   "tipo": "lavori",
+   "quando": "2026-12-05T15:42:00Z",
+   "lat": 45.40739,
+   "lon": 11.0793,
+   "da": "Campalto",
+   "lat2": 45.81705,
+   "lon2": 13.01191,
+   "a": "Latisana",
+   "km": 188.5
+  },
+  {
+   "id": "ea930dce64ffaab4",
+   "strada": "SS14 Della Venezia Giulia",
+   "testo": "chiusura per veicoli con peso superiore a 44 tonnellate causa modifica della disciplina del traffico dalle 00:01 del 15 maggio 2025 alle 23:59 del 13 maggio 2027 tra Incrocio Variante Di Fossalta Di Portogruaro e Incrocio Latisana",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T15:41:00Z",
+   "lat2": 45.81705,
+   "lon2": 13.01191,
+   "a": "Latisana"
   },
   {
    "id": "aspi551157",
@@ -5313,27 +5268,6 @@
    "km": 1.2
   },
   {
-   "id": "aspi1010472",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Uscita Bolzaneto - Allac. A12 Genova-Rosignano (dal km 126.0 al km 128.5) in direzione Genova: corsia unica (barriera antirumore), limite 60 km/h · dal 05/12 22:00 al 06/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-05T21:00+00:00",
-   "fine": "2026-12-06T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4663022792983,
-   "lon": 8.90668616371275,
-   "da": "Uscita Bolzaneto - Allac. A12 Genova-Rosignano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4489824116811,
-   "lon2": 8.89621772874512,
-   "km": 2.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi973457",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
    "testo": "cantiere tra Borgomanero - Allac. Diramaz. Gallarate-Gattico (dal km 159.4 al km 159.95) in direzione Gravellona Toce: riduzione a 3 corsie (barriera di sicurezza), limite 90 km/h · dal 22/04/2026 20:00 al 22/07/2027 18:00",
@@ -5436,27 +5370,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi237553",
-   "strada": "A27 Venezia - Belluno (Autostrade)",
-   "testo": "cantiere tra Barriera Di Belluno - Cadola-Svincolo Di Belluno (dal km 75.2 al km 76.9) in direzione Ss51 Alemagna: corsia unica (galleria lavaggio), limite 60 km/h · dal 06/12 00:00 al 06/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-05T23:00+00:00",
-   "fine": "2026-12-06T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.1472444820924,
-   "lon": 12.317993036785,
-   "da": "Barriera Di Belluno - Cadola-Svincolo Di Belluno",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.1620529813973,
-   "lon2": 12.3135383555206,
-   "km": 1.7,
-   "dirlat": 46.5678708,
-   "dirlon": 12.1202361,
-   "dir": "Ss51 Alemagna"
-  },
-  {
    "id": "aspi556774",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Loreto-Porto Recanati - Ancona Sud (dal km 245.3 al km 242.0) in direzione Autostrada Milano-Napoli: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 05/12 23:00 al 06/12 05:00",
@@ -5491,27 +5404,6 @@
    "lat2": 42.1634797580843,
    "lon2": 11.7892065697385,
    "km": 3.6
-  },
-  {
-   "id": "aspi237551",
-   "strada": "A27 Venezia - Belluno (Autostrade)",
-   "testo": "cantiere tra Barriera Di Belluno - Cadola-Svincolo Di Belluno (dal km 75.2 al km 76.9) in direzione Ss51 Alemagna: corsia unica (galleria lavaggio), limite 60 km/h · dal 06/12 00:00 al 06/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-05T23:00+00:00",
-   "fine": "2026-12-06T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.1472444820924,
-   "lon": 12.317993036785,
-   "da": "Barriera Di Belluno - Cadola-Svincolo Di Belluno",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.1620529813973,
-   "lon2": 12.3135383555206,
-   "km": 1.7,
-   "dirlat": 46.5678708,
-   "dirlon": 12.1202361,
-   "dir": "Ss51 Alemagna"
   },
   {
    "id": "aspi535597",
