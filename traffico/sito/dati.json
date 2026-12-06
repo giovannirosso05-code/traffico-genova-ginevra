@@ -1,13 +1,26 @@
 {
- "aggiornato": "2026-12-06T00:53+00:00",
+ "aggiornato": "2026-12-06T01:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (240 cantieri)",
-  "Francia": "ok (307 eventi)",
+  "Francia": "ok (303 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "46a406970b0eae59",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 01:53 del 6 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Allacciamento Diramazione Roma Sud in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T01:02:00Z",
+   "lat2": 41.80258,
+   "lon2": 12.82107,
+   "a": "Roma Sud",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "be9146012b20f2d8",
    "strada": "A1 Milano-Bologna",
@@ -58,13 +71,6 @@
    "dirlat": 45.6260662,
    "dirlon": 11.8835439,
    "dir": "Incrocio Padova"
-  },
-  {
-   "id": "992d4849238c56c9",
-   "strada": "SS39 Del Passo Di Aprica",
-   "testo": "traffico rallentato causa pulizia del manto stradale a Incrocio Motta - SS550 Di Villa Di Tirano in direzione Incrocio Edolo - SS42 Del Tonale E Della Mendola",
-   "tipo": "code",
-   "quando": "2026-12-06T00:27:00Z"
   },
   {
    "id": "c237721879f10ebd",
@@ -244,23 +250,6 @@
    "indicativo": true
   },
   {
-   "id": "e9c79996e11edf04",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "veicolo fermo o in avaria dalle 00:06 del 6 dicembre 2026 tra Svincolo Torrimpietra e Svincolo Cerveteri-Ladispoli in direzione S.s. 1 Aurelia",
-   "tipo": "altro",
-   "quando": "2026-12-05T23:07:00Z",
-   "lat": 41.92074,
-   "lon": 12.20253,
-   "da": "Torrimpietra",
-   "lat2": 41.98084,
-   "lon2": 12.08261,
-   "a": "Cerveteri-Ladispoli",
-   "km": 14.4,
-   "dirlat": 44.1125891,
-   "dirlon": 8.244297,
-   "dir": "S.s. 1 Aurelia"
-  },
-  {
    "id": "5e18f33b9988faf7",
    "strada": "SS18 Tirrena Inferiore",
    "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
@@ -414,13 +403,6 @@
    "lon": 8.839608,
    "da": "Induno Olona",
    "indicativo": true
-  },
-  {
-   "id": "95de58b15ba24971",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 23:02 del 5 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:03:00Z"
   },
   {
    "id": "85fc5b026bd133b4",
@@ -605,17 +587,6 @@
    "testo": "mezzi spargisale in azione tra 6,78 km dopo Incrocio Madonna Della Neve - SS155 E SS156 e 1,076 km prima di Incrocio S.Pietro Infine - SS6 Diramazione Via Casilina",
    "tipo": "meteo",
    "quando": "2026-12-05T21:11:00Z"
-  },
-  {
-   "id": "763f78d3974d0d7a",
-   "strada": "SS418 Spoletina",
-   "testo": "mezzi spargisale in azione tra Incrocio Acquasparta - SS3 Bis Tiberina e Incrocio S.Giovanni Di Baiano",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:07:00Z",
-   "lat2": 42.7304699,
-   "lon2": 12.6775786,
-   "a": "S.Giovanni Di Baiano",
-   "indicativo": true
   },
   {
    "id": "0c9a36f0bbbc4112",
@@ -807,17 +778,6 @@
    "lat2": 45.98222,
    "lon2": 11.67696,
    "a": "Martincelli"
-  },
-  {
-   "id": "77078abf0de0e634",
-   "strada": "SS4 Via Salaria",
-   "testo": "mezzi spargisale in azione tra 25 m dopo Incrocio Maglianello e 2,28 km prima di Incrocio Cittaducale",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:11:00Z",
-   "lat2": 41.8820063,
-   "lon2": 12.5246626,
-   "a": "Cittaducale",
-   "indicativo": true
   },
   {
    "id": "c6d1ccbe88329f4b",
@@ -1097,6 +1057,67 @@
    "testo": "fondo stradale dissestato tra Incrocio Lago Di Patria - SS7 Quater Via Domiziana e 250 m prima di Incrocio Masseria - Sgc Nola-Domitio - SS162 Dir",
    "tipo": "altro",
    "quando": "2026-12-05T13:15:00Z"
+  },
+  {
+   "id": "154ed48781227751",
+   "strada": "A1 Firenze-Roma",
+   "testo": "pedoni dalle 14:12 del 5 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-05T13:13:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 16.0,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "ebeebe00ddfc8a33",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 12,95 km prima di Svincolo Pontremoli e 6,69 km dopo Svincolo Berceto in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-05T13:05:00Z",
+   "lat": 44.35359,
+   "lon": 9.89669,
+   "da": "Pontremoli",
+   "lat2": 44.50691,
+   "lon2": 9.9492,
+   "a": "Berceto",
+   "km": 21.1,
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "10d8dd5e45f789c1",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "vento forte dalle 05:38 del 4 dicembre 2026 tra Svincolo Carnia e Svincolo Dogana Di Coccau-Confine Di Stato",
+   "tipo": "meteo",
+   "quando": "2026-12-05T12:33:00Z",
+   "lat": 46.36698,
+   "lon": 13.08116,
+   "da": "Carnia"
+  },
+  {
+   "id": "b6e3b2db8593a6b5",
+   "strada": "A21 Torino-Brescia",
+   "testo": "lavori tra 8,12 km prima di Svincolo Alessandria Est e 898 m dopo Svincolo Alessandria Ovest in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-05T12:30:00Z",
+   "lat": 44.92421,
+   "lon": 8.69971,
+   "da": "Alessandria Est",
+   "lat2": 44.93857,
+   "lon2": 8.58071,
+   "a": "Alessandria Ovest",
+   "km": 11.4,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
   },
   {
    "id": "aspi551157",
@@ -9725,21 +9746,6 @@
    "lon2": 4.12223
   },
   {
-   "id": "54f2864fe823647f",
-   "strada": "N7 (Francia)",
-   "testo": "lavori dalle 23:37 del 5 dicembre 2026 alle 02:00 del 6 dicembre 2026 · Da 3908 m a est di Le Coteau fino a 650 m a ovest dell’Hôpital-sur-Rhins · AURA_DIRCE/District Moulins/CEI Roanne",
-   "tipo": "lavori",
-   "quando": "2026-12-05T23:43:33.491+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-05T23:37:00+01:00",
-   "fine": "2026-12-06T02:00:00+01:00",
-   "lat": 45.97868,
-   "lon": 4.12212,
-   "paese": "Francia",
-   "lat2": 46.00385,
-   "lon2": 4.10963
-  },
-  {
    "id": "219ab5b6fec5d790",
    "strada": "N24 (Francia)",
    "testo": "incidente dalle 23:56 del 5 dicembre 2026 · 2284 m a ovest di Paimpont - Brocéliande · Fuori dalle corsie di marcia · Direzione Rennes (da Lorient)",
@@ -9763,32 +9769,6 @@
    "fine": "",
    "lat": 49.84865,
    "lon": 1.08688,
-   "paese": "Francia"
-  },
-  {
-   "id": "281cf09a160b0e3f",
-   "strada": "N7 (Francia)",
-   "testo": "segnalazione dalle 21:58 del 5 dicembre 2026 alle 02:00 del 6 dicembre 2026 · 5283 m a ovest dell’Hôpital-sur-Rhins · AURA_DIRCE/District Moulins/CEI Roanne · Animal écrasé signalé (Sanglier)",
-   "tipo": "altro",
-   "quando": "2026-12-06T00:05:43.240+01:00",
-   "corsie": "",
-   "inizio": "2026-12-05T21:58:00+01:00",
-   "fine": "2026-12-06T02:00:00+01:00",
-   "lat": 46.01765,
-   "lon": 4.10248,
-   "paese": "Francia"
-  },
-  {
-   "id": "b9b0375b707b796f",
-   "strada": "N7 (Francia)",
-   "testo": "lavori dalle 23:39 del 5 dicembre 2026 alle 02:00 del 6 dicembre 2026 · 5283 m a ovest dell’Hôpital-sur-Rhins · AURA_DIRCE/District Moulins/CEI Roanne",
-   "tipo": "lavori",
-   "quando": "2026-12-06T00:05:43.240+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-05T23:39:00+01:00",
-   "fine": "2026-12-06T02:00:00+01:00",
-   "lat": 46.01765,
-   "lon": 4.10248,
    "paese": "Francia"
   },
   {
@@ -9828,21 +9808,6 @@
    "corsie": "corsie ridotte",
    "inizio": "2023-11-02T06:30:00+01:00",
    "fine": "2026-12-31T18:00:00+01:00",
-   "lat": 47.38409,
-   "lon": 2.92292,
-   "paese": "Francia",
-   "lat2": 47.39845,
-   "lon2": 2.93746
-  },
-  {
-   "id": "e5a06bffaf40b4df",
-   "strada": "A77 (Francia)",
-   "testo": "segnalazione dalle 00:29 del 6 dicembre 2026 alle 02:00 del 6 dicembre 2026 · Da 2178 m a sud di Cosne centro fino a 163 m a nord di Cosne-Cours-sur-Loire Sud · Direzione Nevers (da Paris)",
-   "tipo": "altro",
-   "quando": "2026-12-06T00:33:18.856+01:00",
-   "corsie": "",
-   "inizio": "2026-12-06T00:29:00+01:00",
-   "fine": "2026-12-06T02:00:00+01:00",
    "lat": 47.38409,
    "lon": 2.92292,
    "paese": "Francia",
