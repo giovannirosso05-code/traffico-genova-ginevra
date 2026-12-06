@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T05:39+00:00",
+ "aggiornato": "2026-12-06T05:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,14 +9,78 @@
  },
  "eventi": [
   {
-   "id": "a69c418e1a252597",
-   "strada": "SS73 Senese Aretina",
-   "testo": "mezzi spargisale in azione tra 7,081 km dopo Incrocio Arezzo Est - SS71 Umb. Cas. Romagnola e 17,463 km prima di Incrocio Le Ville",
+   "id": "244d909a5c0d2973",
+   "strada": "SS33 Del Sempione",
+   "testo": "incidente a Incrocio Meina",
+   "tipo": "incidente",
+   "quando": "2026-12-06T05:53:00Z",
+   "lat": 45.77683,
+   "lon": 8.50401,
+   "da": "Meina"
+  },
+  {
+   "id": "3ce3674a7dbd8957",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Castelvetro e Svincolo Manerbio",
+   "tipo": "meteo",
+   "quando": "2026-12-06T05:51:00Z",
+   "lat": 45.08742,
+   "lon": 9.99619,
+   "da": "Castelvetro",
+   "lat2": 45.36253,
+   "lon2": 10.16828,
+   "a": "Manerbio",
+   "km": 40.1
+  },
+  {
+   "id": "903f8afd28309928",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 06:50 del 6 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
    "tipo": "altro",
-   "quando": "2026-12-06T05:35:00Z",
-   "lat2": 43.4843611,
-   "lon2": 12.0759952,
-   "a": "Le Ville",
+   "quando": "2026-12-06T05:51:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.66408,
+   "lon2": 11.45984,
+   "a": "Incisa - Reggello",
+   "km": 18.4,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "f97e2cc1ee7c835a",
+   "strada": "A13 Bologna-Padova",
+   "testo": "incidente dalle 06:26 del 6 dicembre 2026 a Svincolo Ferrara Sud in direzione da Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-06T05:48:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "dirlat": 41.913637,
+   "dirlon": 12.5208131,
+   "dir": "da Bologna"
+  },
+  {
+   "id": "e3e433cf2e0b8031",
+   "strada": "A35 BreBeMi",
+   "testo": "forte gelo tra Svincolo Chiari Ovest e Allacciamento A58",
+   "tipo": "altro",
+   "quando": "2026-12-06T05:47:00Z",
+   "lat": 45.5143,
+   "lon": 9.91484,
+   "da": "Chiari Ovest"
+  },
+  {
+   "id": "bb4da50bb62f601a",
+   "strada": "SS256 Muccese",
+   "testo": "mezzi spargisale in azione tra Incrocio Muccia - SS77 Della Val Di Chienti e 2,963 km prima di Incrocio Castelraimondo - SS361 Semptempedana",
+   "tipo": "altro",
+   "quando": "2026-12-06T05:39:00Z",
+   "lat": 43.0769059,
+   "lon": 13.0570779,
+   "da": "Muccia - SS77 Della Val Di Chienti",
    "indicativo": true
   },
   {
@@ -48,13 +112,6 @@
    "dirlat": 46.2805407,
    "dirlon": 12.0789137,
    "dir": "Belluno"
-  },
-  {
-   "id": "4d2a96fa02fbf226",
-   "strada": "Roma Via della Tenuta Redicioli",
-   "testo": "incidente traffico rallentato a Via Casale Redicicoli",
-   "tipo": "incidente",
-   "quando": "2026-12-06T05:34:00Z"
   },
   {
    "id": "5eb60484e20b037c",
@@ -105,23 +162,6 @@
    "dir": "Varese"
   },
   {
-   "id": "a7e501aef069e2eb",
-   "strada": "A13 Bologna-Padova",
-   "testo": "incidente dalle 06:16 del 6 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Ferrara Nord in direzione Padova",
-   "tipo": "incidente",
-   "quando": "2026-12-06T05:30:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "lat2": 44.86831,
-   "lon2": 11.56993,
-   "a": "Ferrara Nord",
-   "km": 9.9,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
    "id": "3e8ab23934146e3a",
    "strada": "SS5 Via Tiburtina Valeria",
    "testo": "mezzi spargisale in azione tra 741 m dopo Incrocio Cerchio - SS83 Marsicana e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
@@ -134,19 +174,6 @@
    "testo": "mezzi spargisale in azione tra Svincolo SS64 - SS66 e 80 m prima di Svincolo SP1-Stazione",
    "tipo": "altro",
    "quando": "2026-12-06T05:29:00Z"
-  },
-  {
-   "id": "f97e2cc1ee7c835a",
-   "strada": "A13 Bologna-Padova",
-   "testo": "incidente dalle 06:26 del 6 dicembre 2026 a Svincolo Ferrara Sud in direzione da Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-06T05:28:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "dirlat": 41.913637,
-   "dirlon": 12.5208131,
-   "dir": "da Bologna"
   },
   {
    "id": "fd5f8af046f19f11",
@@ -404,20 +431,6 @@
    "lon2": 16.5412221,
    "a": "Villaggio Racise",
    "indicativo": true
-  },
-  {
-   "id": "89e1ef8a99197909",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Cremona e Svincolo Manerbio",
-   "tipo": "meteo",
-   "quando": "2026-12-06T04:27:00Z",
-   "lat": 45.14423,
-   "lon": 10.07207,
-   "da": "Cremona",
-   "lat2": 45.36253,
-   "lon2": 10.16828,
-   "a": "Manerbio",
-   "km": 30.5
   },
   {
    "id": "8a8a6a86416fbadf",
@@ -751,21 +764,6 @@
    "indicativo": true
   },
   {
-   "id": "7eb47715f0f57f29",
-   "strada": "SS711 NSA277 Tangenziale Ovest di Campobasso",
-   "testo": "mezzi spargisale in azione tra Svincolo San Vito - SS87 e Svincolo Santa Maria de Foras",
-   "tipo": "altro",
-   "quando": "2026-12-06T02:03:00Z",
-   "lat": 39.443245,
-   "lon": 9.540751,
-   "da": "San Vito - SS87",
-   "lat2": 41.5638562,
-   "lon2": 14.6302137,
-   "a": "Santa Maria de Foras",
-   "indicativo": true,
-   "km": 588.7
-  },
-  {
    "id": "cfb249619753038f",
    "strada": "SS67 Tosco Romagnola",
    "testo": "mezzi spargisale in azione tra 3,667 km dopo Incrocio Ravenna - SS16 Adriatica e Incrocio Marina Di Ravenna",
@@ -778,17 +776,6 @@
    "testo": "mezzi spargisale in azione tra 10 m dopo Incrocio Casello Forli A14 Bologna-Taranto e 110 m prima di Incrocio Ravenna - SS16 Adriatica",
    "tipo": "altro",
    "quando": "2026-12-06T01:59:00Z"
-  },
-  {
-   "id": "4dd0707b71cc0919",
-   "strada": "SS87 Sannitica",
-   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
-   "tipo": "altro",
-   "quando": "2026-12-06T01:59:00Z",
-   "lat": 41.4139375,
-   "lon": 14.6572772,
-   "da": "Staz. Di Sepino",
-   "indicativo": true
   },
   {
    "id": "9de831b517dde142",
@@ -1117,6 +1104,13 @@
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Lecco ramo da SP13 Agrate",
    "tipo": "chiusura",
    "quando": "2026-12-05T11:52:00Z"
+  },
+  {
+   "id": "bf186335caf46ac4",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Lecco ramo per SP13 Monza",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:50:00Z"
   },
   {
    "id": "aspi551157",
