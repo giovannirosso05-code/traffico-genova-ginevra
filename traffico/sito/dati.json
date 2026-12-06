@@ -1,13 +1,88 @@
 {
- "aggiornato": "2026-12-06T19:38+00:00",
+ "aggiornato": "2026-12-06T19:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (242 cantieri)",
-  "Francia": "ok (325 eventi)",
+  "Francia": "ok (324 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "1f1f86440072a867",
+   "strada": "A1 Raccordo Sasso Marconi-SS64",
+   "testo": "veicolo fermo o in avaria dalle 20:47 del 6 dicembre 2026 tra Svincolo Strada Provinciale 325 e Svincolo Sasso Marconi - SS64 in direzione Strada Statale 64",
+   "tipo": "altro",
+   "quando": "2026-12-06T19:49:00Z",
+   "lat": 44.2719216,
+   "lon": 10.9384704,
+   "da": "Strada Provinciale 325",
+   "lat2": 44.4488095,
+   "lon2": 11.2722551,
+   "a": "Sasso Marconi - SS64",
+   "indicativo": true,
+   "km": 39.6,
+   "dirlat": 45.6244702,
+   "dirlon": 13.821307,
+   "dir": "Strada Statale 64"
+  },
+  {
+   "id": "7d0a307dd4d77af1",
+   "strada": "A55 Tangenziale Nord Di Torino",
+   "testo": "veicolo in avaria a Svincolo Pianezza-Collegno - SS24 Del Monginevro in direzione Torino Nord - A5 To-Aosta",
+   "tipo": "altro",
+   "quando": "2026-12-06T19:48:00Z"
+  },
+  {
+   "id": "d81a9c963397c8d0",
+   "strada": "SS527 Bustese",
+   "testo": "mezzi spargisale in azione tra 30,517 km dopo Incrocio Saronno e Incrocio Oleggio/Incrocio SS32 Ticinese",
+   "tipo": "altro",
+   "quando": "2026-12-06T19:45:00Z",
+   "lat": 45.62344,
+   "lon": 9.01334,
+   "da": "Saronno"
+  },
+  {
+   "id": "50637b9531469e0b",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 20:43 alle 21:28 del 6 dicembre 2026 tra Svincolo Santa Maria Capua Vetere e Allacciamento A30 Caserta-Salerno in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-06T19:45:00Z",
+   "lat": 41.1059,
+   "lon": 14.25332,
+   "da": "Santa Maria Capua Vetere",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "e2c5a7a8e43eae88",
+   "strada": "SS19 Delle Calabrie",
+   "testo": "mezzi spargisale in azione tra 3,291 km dopo Incrocio Trinita e 7,43 km prima di Incrocio Lagonegro Nord - SS585 Fondo Valle Del Noce",
+   "tipo": "altro",
+   "quando": "2026-12-06T19:43:00Z",
+   "lat": 40.66881,
+   "lon": 8.66516,
+   "da": "Trinita"
+  },
+  {
+   "id": "45e78cc406b78b70",
+   "strada": "SS64 Porrettana",
+   "testo": "traffico rallentato causa materiali dispersi a Incrocio Altedo",
+   "tipo": "code",
+   "quando": "2026-12-06T19:43:00Z",
+   "lat": 44.68506,
+   "lon": 11.47763,
+   "da": "Altedo"
+  },
+  {
+   "id": "a129cdf013c25896",
+   "strada": "SS162 Della Valle Caudina",
+   "testo": "veicolo in avaria a Incrocio Quagliano in direzione Incrocio Arienzo - SS7 Appia",
+   "tipo": "altro",
+   "quando": "2026-12-06T19:43:00Z"
+  },
   {
    "id": "62c787c356d11013",
    "strada": "SS64 Porrettana",
@@ -100,23 +175,6 @@
    "lat2": 45.83922,
    "lon2": 9.04488,
    "a": "Lago di Como"
-  },
-  {
-   "id": "9b140e31710f1592",
-   "strada": "A13 Bologna-Padova",
-   "testo": "perdita di carico dalle 20:20 del 6 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Altedo in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-06T19:22:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "lat2": 44.69033,
-   "lon2": 11.48172,
-   "a": "Altedo",
-   "km": 15.5,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "5cafab1f2ac4b3b5",
@@ -242,19 +300,6 @@
    "dir": "Torino"
   },
   {
-   "id": "5ed2e084a7886510",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "materiali dispersi a Svincolo Santena in direzione Svincolo Santena - A21 Torino-Brescia",
-   "tipo": "altro",
-   "quando": "2026-12-06T18:57:00Z",
-   "lat": 44.9595,
-   "lon": 7.77723,
-   "da": "Santena",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
-  },
-  {
    "id": "c065da1a8ca67214",
    "strada": "SS116 Randazzo - Capo D orlando",
    "testo": "perdita di liquido sull asfalto a Incrocio Castell umberto in direzione Randazzo",
@@ -267,23 +312,6 @@
    "dirlat": 37.8779338,
    "dirlon": 14.9462478,
    "dir": "Randazzo"
-  },
-  {
-   "id": "3b2c84cc5586e26b",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 19:41 del 6 dicembre 2026 tra Svincolo Fabro e Svincolo Chiusi-Chianciano in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T18:52:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 43.00708,
-   "lon2": 11.91386,
-   "a": "Chiusi-Chianciano",
-   "km": 19.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "a8ef01fe695abd97",
@@ -346,31 +374,11 @@
    "indicativo": true
   },
   {
-   "id": "f2189b0b7d9b0728",
-   "strada": "A90-GRA Salaria-Casilina",
-   "testo": "traffico rallentato causa veicolo in fiamme a Allacciamento 14: Allacciamento A24 Roma-Teramo in direzione Casilina",
-   "tipo": "code",
-   "quando": "2026-12-06T18:39:00Z"
-  },
-  {
    "id": "00b09e10534831f8",
    "strada": "SS19 Delle Calabrie",
    "testo": "mezzi spargisale in azione tra 3,565 km dopo Incrocio Serre - SS488 Di Rocca D aspide e 1,338 km prima di Incrocio Sala Consilina - A3",
    "tipo": "altro",
    "quando": "2026-12-06T18:31:00Z"
-  },
-  {
-   "id": "649872d77f7b1042",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 19:20 del 6 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Canosa in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-06T18:21:00Z",
-   "lat2": 41.24041,
-   "lon2": 16.10341,
-   "a": "Canosa",
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "489eded3dcd7bfb9",
@@ -755,16 +763,6 @@
    "dir": "Tarvisio"
   },
   {
-   "id": "22b00b0bab7634bb",
-   "strada": "Tangenziale Est (RM)",
-   "testo": "traffico rallentato causa riduzione di carreggiata a Incrocio Uscita Corso di Francia in direzione Incrocio Piazzale degli Eroi",
-   "tipo": "code",
-   "quando": "2026-12-06T11:20:00Z",
-   "lat": 45.07154,
-   "lon": 7.54604,
-   "da": "Corso di Francia"
-  },
-  {
    "id": "8b90d0715e908794",
    "strada": "Roma Via Emilio Morosini",
    "testo": "manifestazione dalle 09:00 alle 14:00 del 10 dicembre 2026 a Viale di Trastevere",
@@ -1133,13 +1131,6 @@
    "lat": 46.36329,
    "lon": 13.07496,
    "da": "Tolmezzo"
-  },
-  {
-   "id": "16d25c85d45484da",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 23:00 del 9 alle 05:00 del 10 dicembre 2026 a Allacciamento A1 Milano-Napoli in direzione Milano provenendo da A8",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T14:47:00Z"
   },
   {
    "id": "aspi551157",
@@ -9960,19 +9951,6 @@
    "fine": "",
    "lat": 43.75038,
    "lon": 1.64345,
-   "paese": "Francia"
-  },
-  {
-   "id": "05fe641a5b665484",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 18:39 del 6 dicembre 2026 alle 20:38 del 6 dicembre 2026 · Incidente di traffico tra deux vl",
-   "tipo": "incidente",
-   "quando": "2026-12-06T18:39:49.330+01:00",
-   "corsie": "",
-   "inizio": "2026-12-06T18:39:47.346000+01:00",
-   "fine": "2026-12-06T20:38:58.925000+01:00",
-   "lat": 45.46129,
-   "lon": 6.56942,
    "paese": "Francia"
   },
   {
