@@ -1,13 +1,104 @@
 {
- "aggiornato": "2026-12-06T18:38+00:00",
+ "aggiornato": "2026-12-06T18:46+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (240 cantieri)",
+  "Autostrade (cantieri)": "ok (239 cantieri)",
   "Francia": "ok (332 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "b34e7ed445644d93",
+   "strada": "SS131d-CN Dir/Centr. Nuorese",
+   "testo": "traffico rallentato a Incrocio Loiri-Porto San Paolo in direzione Incrocio SS131 Di C. Felice",
+   "tipo": "code",
+   "quando": "2026-12-06T18:43:00Z",
+   "lat": 40.8763052,
+   "lon": 9.6294901,
+   "da": "Loiri-Porto San Paolo",
+   "indicativo": true
+  },
+  {
+   "id": "108f3243a73e7bb5",
+   "strada": "SS1 Via Aurelia",
+   "testo": "mezzi spargisale in azione tra 1,305 km dopo Livorno Zona Industriale e 130 m prima di Incrocio Ortonovo",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:43:00Z",
+   "lat2": 41.9131997,
+   "lon2": 12.4063783,
+   "a": "Ortonovo",
+   "indicativo": true
+  },
+  {
+   "id": "0f89f404b428feb3",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "mezzi spargisale in azione tra 4,619 km dopo Incrocio Valsavignone e 8,02 km prima di Incrocio Quarto",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:41:00Z",
+   "lat2": 43.8905,
+   "lon2": 12.0747,
+   "a": "Quarto"
+  },
+  {
+   "id": "29144af38a8a0572",
+   "strada": "SS62 Della Cisa",
+   "testo": "mezzi spargisale in azione tra 264 m dopo Incrocio Passo Della Cisa e 1,302 km prima di Incrocio Gaiano",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:41:00Z"
+  },
+  {
+   "id": "3b2c84cc5586e26b",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 19:41 del 6 dicembre 2026 tra Svincolo Fabro e Svincolo Chiusi-Chianciano in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-06T18:41:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 43.00708,
+   "lon2": 11.91386,
+   "a": "Chiusi-Chianciano",
+   "km": 19.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "ba8b2c6883cee895",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "traffico rallentato causa incidente a Incrocio Villefranche",
+   "tipo": "incidente",
+   "quando": "2026-12-06T18:39:00Z",
+   "lat": 45.7400916,
+   "lon": 7.4167988,
+   "da": "Villefranche",
+   "indicativo": true
+  },
+  {
+   "id": "f2189b0b7d9b0728",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "traffico rallentato causa veicolo in fiamme a Allacciamento 14: Allacciamento A24 Roma-Teramo in direzione Casilina",
+   "tipo": "code",
+   "quando": "2026-12-06T18:39:00Z"
+  },
+  {
+   "id": "6d1bf528fd00abf0",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 19:38 del 6 dicembre 2026 tra Svincolo Celle Ligure e Svincolo Albisola in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:39:00Z",
+   "lat": 44.34923,
+   "lon": 8.55365,
+   "da": "Celle Ligure",
+   "lat2": 44.33489,
+   "lon2": 8.50747,
+   "a": "Albisola",
+   "km": 4.8,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
   {
    "id": "cdd94f8e64d63b50",
    "strada": "A14 Bologna-Ancona",
@@ -42,23 +133,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "61e4832477e9e85e",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico rallentato causa traffico intenso dalle 19:27 del 6 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Firenze Sud in direzione Firenze",
-   "tipo": "code",
-   "quando": "2026-12-06T18:34:00Z",
-   "lat": 43.66408,
-   "lon": 11.45984,
-   "da": "Incisa - Reggello",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 19.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "e6c00db231f43b0b",
@@ -115,23 +189,6 @@
    "testo": "incidente traffico rallentato a Via di Porta Pertusa",
    "tipo": "incidente",
    "quando": "2026-12-06T18:25:00Z"
-  },
-  {
-   "id": "7445fad6312681ed",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code a tratti per 1 km causa lavori tra 2,632 km prima di Svincolo Finale Ligure e 6,645 km dopo Svincolo Spotorno in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-06T18:23:00Z",
-   "lat": 44.18492,
-   "lon": 8.3035,
-   "da": "Finale Ligure",
-   "lat2": 44.22812,
-   "lon2": 8.39258,
-   "a": "Spotorno",
-   "km": 10.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "589f5d6b11489717",
@@ -426,26 +483,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "114fac9678b966a0",
-   "strada": "A90-GRA Salaria-Casilina",
-   "testo": "code causa veicolo in fiamme a Allacciamento 14: Allacciamento A24 Roma-Teramo in direzione Casilina",
-   "tipo": "code",
-   "quando": "2026-12-06T17:53:00Z"
-  },
-  {
-   "id": "44928052fff333a3",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "code causa lavori dalle 18:10 del 6 dicembre 2026 tra Svincolo SS33 Del Sempione e Svincolo Baveno in direzione Genova Voltri",
-   "tipo": "lavori",
-   "quando": "2026-12-06T17:51:00Z",
-   "lat2": 45.91456,
-   "lon2": 8.48516,
-   "a": "Baveno",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "f4ce3ce3713c5719",
    "strada": "A16 Napoli-Canosa",
    "testo": "veicolo fermo o in avaria dalle 18:07 del 6 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
@@ -457,23 +494,6 @@
    "dirlat": 44.5535604,
    "dirlon": 10.4119138,
    "dir": "Canosa"
-  },
-  {
-   "id": "567151c3d90df9d1",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "veicolo fermo o in avaria dalle 18:46 del 6 dicembre 2026 tra Svincolo San Cesareo e Svincolo Monteporzio in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-06T17:50:00Z",
-   "lat": 41.81896,
-   "lon": 12.76885,
-   "da": "San Cesareo",
-   "lat2": 41.82751,
-   "lon2": 12.70923,
-   "a": "Monteporzio",
-   "km": 6.0,
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
   },
   {
    "id": "8ad866e55270801d",
@@ -533,58 +553,11 @@
    "dir": "da Genova"
   },
   {
-   "id": "1a7950a731d72418",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 18:31 del 6 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-06T17:39:00Z",
-   "lat": 42.44882,
-   "lon": 12.34699,
-   "da": "Orte",
-   "lat2": 42.38209,
-   "lon2": 12.47111,
-   "a": "Magliano Sabina",
-   "km": 15.1,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "6cabef6ec0d1476d",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "veicolo fermo o in avaria dalle 18:32 del 6 dicembre 2026 tra Svincolo San Cesareo e Svincolo Monteporzio in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-06T17:36:00Z",
-   "lat": 41.81896,
-   "lon": 12.76885,
-   "da": "San Cesareo",
-   "lat2": 41.82751,
-   "lon2": 12.70923,
-   "a": "Monteporzio",
-   "km": 6.0,
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
-  },
-  {
    "id": "60167766d29ff7d2",
    "strada": "SS42 Del Tonale E Della Mendola",
    "testo": "traffico rallentato causa mezzi spargisale in azione tra 275 m dopo Incrocio Edolo - SS39 Del Passo Di Aprica e 846 m prima di Incrocio Passo Del Tonale",
    "tipo": "code",
    "quando": "2026-12-06T17:35:00Z"
-  },
-  {
-   "id": "3b54a0a1abb24fc1",
-   "strada": "A33 Asti - Cuneo",
-   "testo": "incidente causa imprecisate a Svincolo Cherasco in direzione Asti",
-   "tipo": "incidente",
-   "quando": "2026-12-06T17:33:00Z",
-   "lat": 44.66324,
-   "lon": 7.87805,
-   "da": "Cherasco",
-   "dirlat": 44.8260126,
-   "dirlon": 8.2026863,
-   "dir": "Asti"
   },
   {
    "id": "2d2082f4cc98295f",
@@ -636,13 +609,6 @@
    "dirlat": 45.7795805,
    "dirlon": 10.425873,
    "dir": "Brescia"
-  },
-  {
-   "id": "33b578da26b74d7f",
-   "strada": "SS318 Di Valfabbrica",
-   "testo": "corsia chiusa causa veicolo in avaria a Incrocio Ponte Valleceppi - Sgc Orte Ra E SS3 Bis in direzione Incrocio Ponte Valleceppi - Sgc Orte Ra E SS3 Bis",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T17:23:00Z"
   },
   {
    "id": "aa466356463ca3da",
@@ -1148,6 +1114,23 @@
    "testo": "cerimonia pubblica dalle 11:00 alle 13:30 del 8 dicembre 2026 a Piazza San Pietro",
    "tipo": "altro",
    "quando": "2026-12-06T07:39:00Z"
+  },
+  {
+   "id": "c290f6da941c48b1",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicoli lenti dalle 08:23 del 6 dicembre 2026 tra Svincolo Camaldoli e Svincolo Vomero in direzione Pozzuoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T07:25:00Z",
+   "lat": 40.8562,
+   "lon": 14.22056,
+   "da": "Camaldoli",
+   "lat2": 40.84622,
+   "lon2": 14.21609,
+   "a": "Vomero",
+   "km": 1.4,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
   },
   {
    "id": "aspi551157",
@@ -4528,6 +4511,27 @@
    "km": 3.1
   },
   {
+   "id": "aspi964441",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Basso Lodigiano - Bivio A1/Fine Complanare Piacenza (dal km 49.77 al km 56.876) in direzione Napoli: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 23/09 04:58 al 31/12 05:01",
+   "tipo": "lavori",
+   "inizio": "2026-09-23T02:58+00:00",
+   "fine": "2026-12-31T04:01+00:00",
+   "corsie": "flesso a 2 corsie",
+   "lat": 45.1040206096756,
+   "lon": 9.69403583289842,
+   "da": "Basso Lodigiano - Bivio A1/Fine Complanare Piacenza",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.0582904158727,
+   "lon2": 9.74143405006956,
+   "km": 7.1,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
    "id": "aspi388730",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Entrata Orte in direzione Napoli: corsia unica (altre cause), limite 60 km/h · dal 19/05/2021 10:16 al 16/12 22:00",
@@ -5062,27 +5066,6 @@
    "dir": "Monte Bianco"
   },
   {
-   "id": "aspi967882",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Basso Lodigiano - Bivio A1/Fine Complanare Piacenza (dal km 49.9 al km 56.876) in direzione Napoli: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 06/12 21:00 al 07/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-06T20:00+00:00",
-   "fine": "2026-12-07T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.1040206096756,
-   "lon": 9.69403583289842,
-   "da": "Basso Lodigiano - Bivio A1/Fine Complanare Piacenza",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.0582904158727,
-   "lon2": 9.74143405006956,
-   "km": 7.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "aspi1000497",
    "strada": "A10 Genova-Ventimiglia (Autostrade)",
    "testo": "cantiere tra Allac. A26 Ge Pra'-Gravellona T. - Arenzano (dal km 13.3 al km 18.2) in direzione Ventimiglia: riduzione a 2 corsie (galleria altri interventi), limite 90 km/h · dal 12/10 12:00 al 19/12 06:00",
@@ -5522,27 +5505,6 @@
    "dirlat": 43.3879184,
    "dirlon": 10.4381133,
    "dir": "Rosignano"
-  },
-  {
-   "id": "aspi968556",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Basso Lodigiano - Bivio A1/Fine Complanare Piacenza (dal km 49.9 al km 56.876) in direzione Napoli: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 06/12 18:00 al 07/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-06T17:00+00:00",
-   "fine": "2026-12-07T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.1040206096756,
-   "lon": 9.69403583289842,
-   "da": "Basso Lodigiano - Bivio A1/Fine Complanare Piacenza",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.0582904158727,
-   "lon2": 9.74143405006956,
-   "km": 7.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi84559800",
