@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T08:37+00:00",
+ "aggiornato": "2026-12-06T08:52+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,101 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "6c1fcabe5729f1f3",
+   "strada": "A4 Milano-Brescia",
+   "testo": "code causa traffico intenso dalle 09:49 del 6 dicembre 2026 a Svincolo Bergamo in direzione da Milano",
+   "tipo": "code",
+   "quando": "2026-12-06T08:50:00Z",
+   "lat": 45.73836,
+   "lon": 9.75989,
+   "da": "Bergamo",
+   "dirlat": 45.4641669,
+   "dirlon": 9.1916121,
+   "dir": "da Milano"
+  },
+  {
+   "id": "91080a20884cb3b0",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 09:25 del 6 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-06T08:50:00Z",
+   "lat": 41.16377,
+   "lon": 14.17859,
+   "da": "Capua",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 20.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "5b8099b72fee3cac",
+   "strada": "Perugia Viale Benedetto Bonfigli",
+   "testo": "segnalazione ostacolo a Viale Benedetto Bonfigli",
+   "tipo": "altro",
+   "quando": "2026-12-06T08:47:00Z"
+  },
+  {
+   "id": "cf044d2a0f64e48c",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 09:39 del 6 dicembre 2026 tra Svincolo San Severo e Svincolo Foggia in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-06T08:40:00Z",
+   "lat": 41.69199,
+   "lon": 15.40778,
+   "da": "San Severo",
+   "lat2": 41.5033,
+   "lon2": 15.56694,
+   "a": "Foggia",
+   "km": 29.8,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "57ff5c45029fbfa5",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 09:37 del 6 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-06T08:40:00Z",
+   "lat": 41.16377,
+   "lon": 14.17859,
+   "da": "Capua",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 20.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "5f97c589fb206f4e",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Castelvetro e Svincolo Pontevico Robecco",
+   "tipo": "meteo",
+   "quando": "2026-12-06T08:38:00Z",
+   "lat": 45.08742,
+   "lon": 9.99619,
+   "da": "Castelvetro",
+   "lat2": 45.26936,
+   "lon2": 10.12846,
+   "a": "Pontevico Robecco",
+   "km": 27.3
+  },
+  {
+   "id": "1c8d853e92ceb474",
+   "strada": "SS78 Picena",
+   "testo": "mezzi spargisale in azione tra Incrocio Sforzacosta - SS77 Della Val Di Chienti e 2,728 km prima di Incrocio Valico Di Rustici",
+   "tipo": "altro",
+   "quando": "2026-12-06T08:37:00Z",
+   "lat": 43.2419255,
+   "lon": 13.4142211,
+   "da": "Sforzacosta - SS77 Della Val Di Chienti"
+  },
   {
    "id": "9f89c40677c1ddd9",
    "strada": "A1 Roma-Napoli",
@@ -65,57 +160,6 @@
    "dir": "Svizzera"
   },
   {
-   "id": "e883cd7628440220",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 09:25 alle 10:10 del 6 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Porto Sant Elpidio in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-06T08:27:00Z",
-   "lat": 43.1576009,
-   "lon": 13.8014971,
-   "da": "Fermo-Porto S.Giorgio",
-   "lat2": 43.23204,
-   "lon2": 13.76063,
-   "a": "Porto Sant Elpidio",
-   "km": 10.7,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "91080a20884cb3b0",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 09:25 del 6 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-06T08:26:00Z",
-   "lat": 41.16377,
-   "lon": 14.17859,
-   "da": "Capua",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 20.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "7839f74283c4c65c",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 09:23 alle 10:08 del 6 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Porto Sant Elpidio in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-06T08:25:00Z",
-   "lat": 43.1576009,
-   "lon": 13.8014971,
-   "da": "Fermo-Porto S.Giorgio",
-   "lat2": 43.23204,
-   "lon2": 13.76063,
-   "a": "Porto Sant Elpidio",
-   "km": 10.7,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "34cf388cf864747d",
    "strada": "A1 Roma-Napoli",
    "testo": "personale su strada causa lavori dalle 09:23 del 6 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
@@ -161,33 +205,6 @@
    "quando": "2026-12-06T08:16:00Z"
   },
   {
-   "id": "3d607c93cdb66d47",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "personale su strada dalle 09:15 del 6 dicembre 2026 a Svincolo Prato Est",
-   "tipo": "altro",
-   "quando": "2026-12-06T08:16:00Z",
-   "lat": 43.85342,
-   "lon": 11.11794,
-   "da": "Prato Est"
-  },
-  {
-   "id": "9ffa95e5682f3a33",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo in panne tra Svincolo Tortona e Allacciamento Diramazione Predosa-Bettole in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-06T08:16:00Z",
-   "lat": 44.90977,
-   "lon": 8.8437,
-   "da": "Tortona",
-   "lat2": 44.7632379,
-   "lon2": 8.647828,
-   "a": "Predosa-Bettole",
-   "km": 26.9,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "8e62459a6da582ea",
    "strada": "Genova Via Augusto Pedullà",
    "testo": "ghiaccio a Via Augusto Pedullà",
@@ -209,19 +226,6 @@
    "quando": "2026-12-06T08:12:00Z"
   },
   {
-   "id": "42a0162b0539a02a",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "incidente in uscita a Svincolo Brugnato-Borghetto Vara in direzione Rosignano",
-   "tipo": "incidente",
-   "quando": "2026-12-06T08:10:00Z",
-   "lat": 44.22992,
-   "lon": 9.72454,
-   "da": "Brugnato-Borghetto Vara",
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
-  },
-  {
    "id": "3264a9598bf0a470",
    "strada": "Roma Via Cristoforo Colombo",
    "testo": "chiusura notturna, galleria chiusa causa lavori dalle 22:00 del 7 alle 06:00 del 18 dicembre 2026 tra Circonvallazione Ostiense e Via Cristoforo Colombo in direzione centro",
@@ -240,24 +244,6 @@
    "dir": "centro"
   },
   {
-   "id": "43b3bc29b10e8da4",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "incidente dalle 09:05 del 6 dicembre 2026 tra Svincolo San Miniato Basso e Svincolo Santa Croce Sull arno in direzione Livorno",
-   "tipo": "incidente",
-   "quando": "2026-12-06T08:06:00Z",
-   "lat": 43.6928368,
-   "lon": 10.8430038,
-   "da": "San Miniato Basso",
-   "lat2": 43.69245,
-   "lon2": 10.78633,
-   "a": "Santa Croce Sull arno",
-   "indicativo": true,
-   "km": 5.5,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
    "id": "91323637260fc17c",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "veicolo fermo o in avaria dalle 09:01 del 6 dicembre 2026 tra Svincolo Malborghetto-Valbruna e Svincolo Tarvisio Sud in direzione Tarvisio",
@@ -273,24 +259,6 @@
    "dirlat": 46.5052624,
    "dirlon": 13.5783734,
    "dir": "Tarvisio"
-  },
-  {
-   "id": "ea22c5423fa7f2d5",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 08:55 del 6 dicembre 2026 tra Svincolo Pescara-Villanova e Svincolo Chieti-Pescara-Raccordo Ch-Pe in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-06T07:57:00Z",
-   "lat": 42.4055626,
-   "lon": 14.1405521,
-   "da": "Pescara-Villanova",
-   "lat2": 42.4280234,
-   "lon2": 14.1766397,
-   "a": "Chieti-Pescara-Raccordo Ch-Pe",
-   "indicativo": true,
-   "km": 4.6,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "cf5673e1a7db6bd2",
@@ -566,20 +534,6 @@
    "lat": 45.77683,
    "lon": 8.50401,
    "da": "Meina"
-  },
-  {
-   "id": "3ce3674a7dbd8957",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Castelvetro e Svincolo Manerbio",
-   "tipo": "meteo",
-   "quando": "2026-12-06T05:51:00Z",
-   "lat": 45.08742,
-   "lon": 9.99619,
-   "da": "Castelvetro",
-   "lat2": 45.36253,
-   "lon2": 10.16828,
-   "a": "Manerbio",
-   "km": 40.1
   },
   {
    "id": "bb4da50bb62f601a",
@@ -1132,6 +1086,20 @@
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 8 alle 06:00 del 9 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1 ramo da Carnate",
    "tipo": "chiusura",
    "quando": "2026-12-05T11:48:00Z"
+  },
+  {
+   "id": "e10f5f2d0293c501",
+   "strada": "TG-UD Tangenziale di Udine",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 14 alle 05:00 del 15 dicembre 2026 tra Incrocio SS13 e Zona Industriale Tavagnacco in direzione SUD - Venezia",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:47:00Z"
+  },
+  {
+   "id": "216d7eb9b64223d2",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 8 alle 06:00 del 9 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1 ramo per Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:47:00Z"
   },
   {
    "id": "aspi551157",
