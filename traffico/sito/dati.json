@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T01:08+00:00",
+ "aggiornato": "2026-12-06T01:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,53 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "018092e6b3cf99a3",
+   "strada": "A25 Torano-Pescara",
+   "testo": "mezzi spargisale in azione dalle 02:18 del 6 dicembre 2026 tra Svincolo Sulmona-Pratola Peligna e Svincolo Scafa-Alanno in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-06T01:19:00Z",
+   "lat": 42.10791,
+   "lon": 13.86504,
+   "da": "Sulmona-Pratola Peligna",
+   "lat2": 42.27483,
+   "lon2": 14.01393,
+   "a": "Scafa-Alanno",
+   "km": 26.7,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "f49c2d855e64a9dd",
+   "strada": "A8 Milano-Varese",
+   "testo": "veicoli scortati per maltempo causa incidente dalle 02:14 del 6 dicembre 2026 tra Svincolo Fiera Milano e Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-06T01:16:00Z",
+   "lat": 45.53374,
+   "lon": 9.08694,
+   "da": "Fiera Milano",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "fefc54868220e65d",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 02:10 alle 02:55 del 6 dicembre 2026 tra Svincolo Loreto-Porto Recanati e Svincolo Ancona Sud in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-06T01:11:00Z",
+   "lat": 43.43227,
+   "lon": 13.64533,
+   "da": "Loreto-Porto Recanati",
+   "lat2": 43.52657,
+   "lon2": 13.51987,
+   "a": "Ancona Sud",
+   "km": 17.5,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
   {
    "id": "46a406970b0eae59",
    "strada": "A1 Roma-Napoli",
@@ -60,19 +107,6 @@
    "quando": "2026-12-06T00:39:00Z"
   },
   {
-   "id": "4b2a81b9ef0372c4",
-   "strada": "SS16 Adriatica",
-   "testo": "carichi dispersi a Incrocio Trani-Sant angelo in direzione Incrocio Padova",
-   "tipo": "altro",
-   "quando": "2026-12-06T00:39:00Z",
-   "lat": 41.27138,
-   "lon": 16.40372,
-   "da": "Trani-Sant angelo",
-   "dirlat": 45.6260662,
-   "dirlon": 11.8835439,
-   "dir": "Incrocio Padova"
-  },
-  {
    "id": "c237721879f10ebd",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,224 km prima di Incrocio Rionero Sannitico - SS652",
@@ -102,13 +136,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "f26fe0ddd9ca3400",
-   "strada": "A90-GRA Salaria-Casilina",
-   "testo": "incidente a Svincolo 11: Via Nomentana in direzione Casilina",
-   "tipo": "incidente",
-   "quando": "2026-12-06T00:15:00Z"
   },
   {
    "id": "c07236144f7f206d",
@@ -182,17 +209,6 @@
    "dir": "Genova"
   },
   {
-   "id": "d4db8931bd1efecb",
-   "strada": "SS6 Via Casilina",
-   "testo": "incidente a Incrocio Labico",
-   "tipo": "incidente",
-   "quando": "2026-12-05T23:59:00Z",
-   "lat": 41.789519,
-   "lon": 12.880888,
-   "da": "Labico",
-   "indicativo": true
-  },
-  {
    "id": "09cd4de341d25a6e",
    "strada": "SS456 Del Turchino",
    "testo": "mezzi spargisale in azione tra 16,13 km dopo Incrocio Castel Boglione e 242 m prima di Incrocio Gnocchetto",
@@ -260,17 +276,6 @@
    "da": "Maratea"
   },
   {
-   "id": "ecb2dc1ba07bff16",
-   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
-   "testo": "tratto chiuso tra 6,465 km dopo Incrocio Limone e 22,679 km prima di Incrocio Fanghetto/Confine Con La Francia",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T23:03:00Z",
-   "lat": 45.5745375,
-   "lon": 10.4550721,
-   "da": "Limone",
-   "indicativo": true
-  },
-  {
    "id": "9c35643dd67b89f3",
    "strada": "SS87 Sannitica",
    "testo": "mezzi spargisale in azione tra 13,503 km dopo Incrocio S.Vito - SS87 Var Ovest Di Campobasso e Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore",
@@ -297,35 +302,6 @@
    "lon2": 12.01636,
    "a": "Fabro",
    "km": 99.5
-  },
-  {
-   "id": "8a37ce2abe72354e",
-   "strada": "SS361 Septempedana",
-   "testo": "mezzi spargisale in azione tra 3,375 km dopo Incrocio Montecassiano e 3,82 km prima di Incrocio Bagnara",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:59:00Z",
-   "lat": 43.3638315,
-   "lon": 13.4357088,
-   "da": "Montecassiano",
-   "lat2": 38.31438,
-   "lon2": 15.84254,
-   "a": "Bagnara",
-   "indicativo": true,
-   "km": 716.1
-  },
-  {
-   "id": "e56f0c8dcc90cc0c",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "mezzi spargisale in azione dalle 23:50 del 5 dicembre 2026 tra Svincolo Pistoia e Barriera Di Pisa Nord",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:51:00Z",
-   "lat": 43.91443,
-   "lon": 10.91479,
-   "da": "Pistoia",
-   "lat2": 43.83494,
-   "lon2": 10.47361,
-   "a": "Pisa Nord",
-   "km": 43.7
   },
   {
    "id": "4bdb2c1f4a6ae5ca",
@@ -465,13 +441,6 @@
    "quando": "2026-12-05T22:01:00Z"
   },
   {
-   "id": "735a9232ed120d2d",
-   "strada": "SS7 Via Appia",
-   "testo": "mezzi spargisale in azione tra 1,246 km dopo Incrocio Frattocchie - SS207 Nettunense e 17,764 km prima di Incrocio Casamare - SS430",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:45:00Z"
-  },
-  {
    "id": "f79c3d07395a64ee",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "ripristino incidente causa incidente dalle 10:09 del 5 dicembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Udine Nord in direzione autostrada Torino-Trieste",
@@ -487,30 +456,6 @@
    "dirlat": 45.6496485,
    "dirlon": 13.7772781,
    "dir": "Trieste"
-  },
-  {
-   "id": "34bac48b5b869d07",
-   "strada": "SS1 Via Aurelia",
-   "testo": "mezzi spargisale in azione tra 13,2 km dopo Incrocio Termo e 760 m prima di Incrocio Passo Del Bracco",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:35:00Z",
-   "lat": 41.7294045,
-   "lon": 12.2908052,
-   "da": "Termo"
-  },
-  {
-   "id": "71364a99e9b4148e",
-   "strada": "A91 Autostrada Aeroporto Di Fiumicino",
-   "testo": "mezzi spargisale in azione tra Svincolo Via Isacco Newton e Svincolo Aeroporto Di Fiumicino",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:29:00Z",
-   "lat": 41.8396557,
-   "lon": 12.4519989,
-   "da": "Via Isacco Newton",
-   "lat2": 41.81385,
-   "lon2": 12.30533,
-   "a": "Aeroporto Di Fiumicino",
-   "km": 15.0
   },
   {
    "id": "f03c47be786e2c16",
@@ -547,13 +492,6 @@
    "dir": "Milano"
   },
   {
-   "id": "4603324f6f4fac96",
-   "strada": "SS29 Del Colle Di Cadibona",
-   "testo": "mezzi spargisale in azione tra Incrocio Piana Crixia - SS30 Di Val Bormida e 47 m prima di Incrocio S.Giuseppe Di Cairo Montenotte",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:15:00Z"
-  },
-  {
    "id": "fa50d00ea9d674ca",
    "strada": "A13 Bologna-Padova",
    "testo": "tratto chiuso causa lavori dalle 22:11 del 5 alle 06:00 del 6 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Ferrara Nord in direzione Padova",
@@ -569,38 +507,6 @@
    "dirlat": 45.391408,
    "dirlon": 11.8058487,
    "dir": "Padova"
-  },
-  {
-   "id": "654984114c1e17dd",
-   "strada": "SS434 Transpolesana",
-   "testo": "mezzi spargisale in azione tra 3,033 km dopo Incrocio S.Pietro - SS10 Padana Inferiore e Incrocio Rovigo Sud - SS16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:11:00Z",
-   "lat": 45.1874265,
-   "lon": 11.2829991,
-   "da": "S.Pietro - SS10 Padana Inferiore",
-   "indicativo": true
-  },
-  {
-   "id": "8176efecfa8ecf4d",
-   "strada": "SS6 Via Casilina",
-   "testo": "mezzi spargisale in azione tra 6,78 km dopo Incrocio Madonna Della Neve - SS155 E SS156 e 1,076 km prima di Incrocio S.Pietro Infine - SS6 Diramazione Via Casilina",
-   "tipo": "meteo",
-   "quando": "2026-12-05T21:11:00Z"
-  },
-  {
-   "id": "0c9a36f0bbbc4112",
-   "strada": "SS16 Adriatica",
-   "testo": "mezzi spargisale in azione tra 682 m dopo Incrocio Pineta Zadina e 5,459 km prima di Incrocio Casello Cattolica A14 Bologna-Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:07:00Z"
-  },
-  {
-   "id": "e6b86850598b89b4",
-   "strada": "SS14 Della Venezia Giulia",
-   "testo": "mezzi spargisale in azione tra 1,44 km dopo Incrocio Mestre - SS14 Bis Di Mestre e Incrocio S.Dona Di Piave",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:07:00Z"
   },
   {
    "id": "7ec4b66a2d84439b",
@@ -620,133 +526,6 @@
    "dir": "Milano"
   },
   {
-   "id": "7f9824819b0b5501",
-   "strada": "SS1 Via Aurelia",
-   "testo": "mezzi spargisale in azione tra Incrocio Via di Acquafredda e Incrocio Aurelia A12 Roma - Civitavecchia",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:05:00Z",
-   "lat": 41.88531,
-   "lon": 12.39007,
-   "da": "Via di Acquafredda"
-  },
-  {
-   "id": "2c60ee804608b1b9",
-   "strada": "SS72 Di San Marino",
-   "testo": "mezzi spargisale in azione tra Incrocio Rimini - SS16 Adriatica e Incrocio Falciano/Confine Con La Repubblica Di S.Marino",
-   "tipo": "altro",
-   "quando": "2026-12-05T21:03:00Z"
-  },
-  {
-   "id": "32e403a0d2110ec0",
-   "strada": "SS146 Di Chianciano",
-   "testo": "mezzi spargisale in azione tra Incrocio Staz. Chiusi - SS71 Umbro Casen. Rom. e Incrocio S.Quirico D orcia - SS2 Cassia",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T20:49:00Z",
-   "lat2": 43.0614154,
-   "lon2": 11.6021541,
-   "a": "S.Quirico D orcia - SS2 Cassia"
-  },
-  {
-   "id": "4b6b3780c75ddb18",
-   "strada": "SS336 Dell aeroporto Della Malpensa",
-   "testo": "mezzi spargisale in azione tra Incrocio Casello Busto Arsizio A8 Milano-Varese e 4,934 km prima di Incrocio SS232",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:47:00Z"
-  },
-  {
-   "id": "75d4070ddd0310f0",
-   "strada": "SS629 Del Lago Di Monate",
-   "testo": "mezzi spargisale in azione tra Incrocio Vergiate - SS33 Del Sempione e Incrocio Gemonio",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:47:00Z",
-   "lat2": 45.8792168,
-   "lon2": 8.6753972,
-   "a": "Gemonio",
-   "indicativo": true
-  },
-  {
-   "id": "df9131b3c340c628",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "mezzi spargisale in azione tra 10 km dopo Incrocio S.Giustino Umbro - SS3 Bis Tiberina e 7,955 km prima di Incrocio Lamoli",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:45:00Z"
-  },
-  {
-   "id": "8ef1b90e3edad86e",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "mezzi spargisale in azione tra 106,96 km dopo Incrocio Paestum e 2,928 km prima di Incrocio Acquafredda Di Maratea",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:45:00Z",
-   "lat": 40.42403,
-   "lon": 15.0184,
-   "da": "Paestum",
-   "lat2": 40.0352297,
-   "lon2": 15.6734133,
-   "a": "Acquafredda Di Maratea",
-   "indicativo": true,
-   "km": 84.5
-  },
-  {
-   "id": "91396740ec6ae7db",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "carreggiata chiusa causa lavori tra 1,104 km dopo Svincolo Perugia Ovest-Ferro Di Cavallo e 1,673 km prima di Svincolo Perugia Est-Piscille in direzione Perugia",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T20:43:00Z"
-  },
-  {
-   "id": "ebb481b9ddbf7a72",
-   "strada": "TG-SI Tangenziale Di Siena",
-   "testo": "mezzi spargisale in azione tra Svincolo Siena Nord-Raccordo Fi-Si-SS222-SS2 e Svincolo SS223/SS2/SS73 Raccordo Si-Bettolle",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:41:00Z"
-  },
-  {
-   "id": "6703293f6a202e72",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "corsia chiusa causa lavori di manutenzione tra 4,483 km prima di Incrocio Nibionno - SS342 Briantea e 2,44 km dopo Incrocio Verano Brianza in direzione Incrocio Monza - SS527 Bustese",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T20:41:00Z",
-   "lat": 45.7485492,
-   "lon": 9.2622934,
-   "da": "Nibionno - SS342 Briantea",
-   "lat2": 45.6805,
-   "lon2": 9.21723,
-   "a": "Verano Brianza",
-   "indicativo": true,
-   "km": 10.0,
-   "dirlat": 45.602631,
-   "dirlon": 8.8117939,
-   "dir": "SS527 Bustese"
-  },
-  {
-   "id": "eaf1b5318cc54d6e",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "mezzi spargisale in azione tra Svincolo SS327-Raccordo Siena-Bettolle e 4,813 km prima di Svincolo Tuoro",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:35:00Z",
-   "lat2": 43.19746,
-   "lon2": 12.07962,
-   "a": "Tuoro"
-  },
-  {
-   "id": "00664df576f1be5a",
-   "strada": "SS715 NSA3 - Raccordo Siena-Bettolle",
-   "testo": "mezzi spargisale in azione tra Svincolo Ruffolo e Svincolo Bettolle-A1-Raccordo Bettolle-Pg-SS327",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:33:00Z",
-   "lat": 43.3021665,
-   "lon": 11.3748672,
-   "da": "Ruffolo",
-   "indicativo": true
-  },
-  {
-   "id": "25c6c3f2ff5a3c1d",
-   "strada": "SS71 Umbro Casentinese Romagnola",
-   "testo": "mezzi spargisale in azione tra 186 m dopo Incrocio Castiglione Lago/Svincolo Raccordo Bettolle-Pg e 103,449 km prima di Incrocio Bagno Di Romagna - SS3 Bis Tiberina",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:31:00Z"
-  },
-  {
    "id": "7e4e0006f6d4959d",
    "strada": "A1 Firenze-Roma",
    "testo": "ripristino incidente causa incidente dalle 18:58 del 5 dicembre 2026 a Area di servizio Mascherone in direzione Firenze",
@@ -758,26 +537,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "5ed2910eafce7cb1",
-   "strada": "SS131 Carlo Felice",
-   "testo": "corsia chiusa causa lavori di manutenzione tra 63 m dopo Incrocio Sestu e 16 m prima di Incrocio Villasanta - SS293 Di Giba E SS197 in direzione Incrocio Porto Torres",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T20:15:00Z",
-   "lat": 39.26562,
-   "lon": 9.12934,
-   "da": "Sestu"
-  },
-  {
-   "id": "c68328d3cfec1e2c",
-   "strada": "SS47 Della Valsugana",
-   "testo": "mezzi spargisale in azione tra Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
-   "tipo": "altro",
-   "quando": "2026-12-05T20:11:00Z",
-   "lat2": 45.98222,
-   "lon2": 11.67696,
-   "a": "Martincelli"
   },
   {
    "id": "c6d1ccbe88329f4b",
@@ -792,13 +551,6 @@
    "lon2": 12.84169,
    "a": "Pesaro-Urbino",
    "km": 85.5
-  },
-  {
-   "id": "bf6d373d6866eb0e",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "incidente a Svincolo Altilia-Grimaldi in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "incidente",
-   "quando": "2026-12-05T20:05:00Z"
   },
   {
    "id": "d67ec09998344234",
@@ -819,16 +571,6 @@
    "lat2": 44.50584,
    "lon2": 8.70467,
    "a": "Masone"
-  },
-  {
-   "id": "7a762da8a389add9",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "mezzi spargisale in azione dalle 18:02 del 5 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Svincolo Vittorio Veneto Nord",
-   "tipo": "altro",
-   "quando": "2026-12-05T19:42:00Z",
-   "lat2": 46.01662,
-   "lon2": 12.28511,
-   "a": "Vittorio Veneto Nord"
   },
   {
    "id": "0b1fd5d3308ee542",
@@ -882,17 +624,6 @@
    "a": "Piazza Eugenio Biffi",
    "indicativo": true,
    "km": 0.3
-  },
-  {
-   "id": "9fcd87338d1eb2d7",
-   "strada": "SS640 Di Porto Empedocle",
-   "testo": "non funzionante impianto di illuminazione tunnel a Incrocio Agrigento - SS122 Agrigentina",
-   "tipo": "altro",
-   "quando": "2026-12-05T16:41:00Z",
-   "lat": 37.315587,
-   "lon": 13.6037286,
-   "da": "Agrigento - SS122 Agrigentina",
-   "indicativo": true
   },
   {
    "id": "1f81b81e1925b6fe",
@@ -957,23 +688,6 @@
    "lon": 7.7493232,
    "da": "Bard",
    "indicativo": true
-  },
-  {
-   "id": "6c8d3947faf3fb25",
-   "strada": "A29 Diramazione Alcamo-Trapani",
-   "testo": "corsia chiusa causa fondo stradale dissestato tra 3,055 km prima di Svincolo Dattilo e 3,3 km dopo Svincolo Fulgatore in direzione Diramazione Alcamo",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T15:49:00Z",
-   "lat": 37.96165,
-   "lon": 12.64053,
-   "da": "Dattilo",
-   "lat2": 37.93793,
-   "lon2": 12.7079,
-   "a": "Fulgatore",
-   "km": 7.8,
-   "dirlat": 37.9785665,
-   "dirlon": 12.9158108,
-   "dir": "Diramazione Alcamo"
   },
   {
    "id": "5259839a7a8e6861",
@@ -1052,13 +766,6 @@
    "km": 269.7
   },
   {
-   "id": "612dba8a89824fbd",
-   "strada": "SS162 Della Valle Caudina",
-   "testo": "fondo stradale dissestato tra Incrocio Lago Di Patria - SS7 Quater Via Domiziana e 250 m prima di Incrocio Masseria - Sgc Nola-Domitio - SS162 Dir",
-   "tipo": "altro",
-   "quando": "2026-12-05T13:15:00Z"
-  },
-  {
    "id": "154ed48781227751",
    "strada": "A1 Firenze-Roma",
    "testo": "pedoni dalle 14:12 del 5 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
@@ -1118,6 +825,301 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
+  },
+  {
+   "id": "de7a73b836562986",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 00:00 alle 05:00 del 11 dicembre 2026 tra Allacciamento Tangenziale Est Di Milano e Svincolo Sesto S.Giovanni Sud: Cologno M. in direzione A8",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T12:03:00Z",
+   "lat": 45.34132,
+   "lon": 9.32065,
+   "da": "Tangenziale Est Di Milano"
+  },
+  {
+   "id": "54fe43092443091c",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 12 dicembre 2026 a Svincolo SS36 Del Lago Di Como: Lecco-Monza in direzione A8 ramo per Lecco-Monza Villa Reale e per Milano V.le Zara",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T12:00:00Z"
+  },
+  {
+   "id": "4e525b93c7b9d6b8",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 12 dicembre 2026 a Svincolo SS36 Del Lago Di Como: Lecco-Monza in direzione A8 ramo da S.S.36 Monza/Mi - V.le Zara",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:59:00Z"
+  },
+  {
+   "id": "8840a17643e05868",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 00:00 alle 05:00 del 11 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione Lecco rami da MI-Via Palmanova e Vimodrone",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:57:00Z"
+  },
+  {
+   "id": "d0fcc5a02634e593",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 00:00 alle 05:00 del 10 dicembre 2026 a Allacciamento A4 Torino-Trieste in direzione Torino e Venezia provenendo da A1",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:54:00Z"
+  },
+  {
+   "id": "e9f2f0d48528a663",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Lecco ramo da SP13 Agrate",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:52:00Z"
+  },
+  {
+   "id": "bf186335caf46ac4",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Lecco ramo per SP13 Monza",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:50:00Z"
+  },
+  {
+   "id": "9e802f32c6563aa1",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 8 alle 06:00 del 9 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1 ramo da Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:48:00Z"
+  },
+  {
+   "id": "e10f5f2d0293c501",
+   "strada": "TG-UD Tangenziale di Udine",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 14 alle 05:00 del 15 dicembre 2026 tra Incrocio SS13 e Zona Industriale Tavagnacco in direzione SUD - Venezia",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:47:00Z"
+  },
+  {
+   "id": "216d7eb9b64223d2",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 8 alle 06:00 del 9 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione A1 ramo per Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:47:00Z"
+  },
+  {
+   "id": "413710fd6f7abc33",
+   "strada": "TG-UD Tangenziale di Udine",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 10 alle 05:00 del 11 dicembre 2026 tra Incrocio SS13 e Zona Industriale Tavagnacco in direzione NORD- Tarvisio",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:44:00Z"
+  },
+  {
+   "id": "fd5f2a7b7a651e74",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 7 alle 06:00 del 8 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco ramo da Usmate",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:43:00Z"
+  },
+  {
+   "id": "fac9802741e9e4a6",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 7 alle 06:00 del 8 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Carnate",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:41:00Z"
+  },
+  {
+   "id": "e6c065a862d525ab",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 9 alle 05:00 del 11 dicembre 2026 tra Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana e Svincolo C.A.M.M.: Monlue in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:36:00Z",
+   "lat2": 45.4494219,
+   "lon2": 9.2587212,
+   "a": "C.A.M.M.: Monlue",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "59e04affab82f2a7",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 02:00 alle 05:00 del 10 dicembre 2026 a Allacciamento A7 Milano-Genova in direzione Genova provenendo da A1",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:24:00Z"
+  },
+  {
+   "id": "3d1fa39074799ad5",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 23:00 del 9 alle 03:00 del 10 dicembre 2026 a Allacciamento A7 Milano-Genova in direzione Milano provenendo da A8",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:18:00Z"
+  },
+  {
+   "id": "48b4fbed24f97f62",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 10 alle 05:00 del 11 dicembre 2026 a Svincolo SP59 Vigevanese Vecchia: Trezzano in direzione A1 Ramo per S.P.59 Corsico-Gaggiano",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:14:00Z"
+  },
+  {
+   "id": "2173d70f987bf1fa",
+   "strada": "Roma Via Alessio Baldovinetti",
+   "testo": "lavori di rifacimento del manto stradale, riduzione di carreggiata dalle 21:00 del 7 alle 06:00 del 20 dicembre 2026 tra Viale del Tintoretto e Via Paolo Di Dono",
+   "tipo": "lavori",
+   "quando": "2026-12-05T11:14:00Z",
+   "lat": 41.8379681,
+   "lon": 12.4816112,
+   "da": "Viale del Tintoretto",
+   "lat2": 41.8298805,
+   "lon2": 12.4922565,
+   "a": "Via Paolo Di Dono",
+   "indicativo": true,
+   "km": 1.5
+  },
+  {
+   "id": "234ee7d12b1dd21f",
+   "strada": "A4 Torino-Milano",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 22:00 del 9 alle 05:00 del 10 dicembre 2026 a Allacciamento Tangenziale Ovest Di Milano in direzione A1 provenendo da Venezia",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:10:00Z",
+   "lat": 45.502787,
+   "lon": 9.066088,
+   "da": "Tangenziale Ovest Di Milano",
+   "indicativo": true
+  },
+  {
+   "id": "3e873b97d20a3c2c",
+   "strada": "A21 Torino-Brescia",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 22:00 del 11 alle 06:00 del 12 dicembre 2026 a Allacciamento A7 Milano-Genova in direzione Genova provenendo da Piacenza",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:07:00Z"
+  },
+  {
+   "id": "3be088b42d8adf64",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 22:00 del 11 alle 06:00 del 12 dicembre 2026 a Allacciamento A21 Torino-Piacenza-Brescia in direzione Piacenza e Torino provenendo da Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T11:03:00Z"
+  },
+  {
+   "id": "b9d23c131781a994",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 23:00 del 10 alle 03:00 del 11 dicembre 2026 a Allacciamento Tangenziale Ovest Di Milano in direzione A8 provenendo da Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T10:58:00Z",
+   "lat": 45.502787,
+   "lon": 9.066088,
+   "da": "Tangenziale Ovest Di Milano",
+   "indicativo": true
+  },
+  {
+   "id": "894ac863bfd09685",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 02:00 alle 05:00 del 10 dicembre 2026 a Allacciamento Tangenziale Ovest Di Milano in direzione A1 provenendo da Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T10:55:00Z",
+   "lat": 45.502787,
+   "lon": 9.066088,
+   "da": "Tangenziale Ovest Di Milano",
+   "indicativo": true
+  },
+  {
+   "id": "fbff72caf5331a37",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 21:00 del 9 alle 05:00 del 10 dicembre 2026 a Allacciamento Diramazione Predosa-Bettole in direzione A26 provenendo da Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T10:51:00Z",
+   "lat": 44.7632379,
+   "lon": 8.647828,
+   "da": "Predosa-Bettole"
+  },
+  {
+   "id": "2c9b8d70b210c8c2",
+   "strada": "A20 Messina-Palermo",
+   "testo": "chiusura notturna, uscita chiusa causa scambio di carreggiata dalle 22:30 del 7 alle 06:00 del 12 dicembre 2026 a Svincolo Cefalu in direzione Palermo",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T08:46:00Z",
+   "lat": 38.0245,
+   "lon": 13.97264,
+   "da": "Cefalu",
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
+  {
+   "id": "5b3003eb48909294",
+   "strada": "A20 Messina-Palermo",
+   "testo": "scambio di carreggiata causa lavori dalle 22:30 del 7 alle 06:00 del 12 dicembre 2026 tra Svincolo Castelbuono e Svincolo Cefalu in direzione Palermo",
+   "tipo": "lavori",
+   "quando": "2026-12-05T08:45:00Z",
+   "lat": 38.01207,
+   "lon": 14.11599,
+   "da": "Castelbuono",
+   "lat2": 38.0245,
+   "lon2": 13.97264,
+   "a": "Cefalu",
+   "km": 15.2,
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
+  {
+   "id": "e17b4b61c79c7cb1",
+   "strada": "SS11Dir Raccordo Falchera-SS11(diram. Per Mi)",
+   "testo": "lavori a Barriera Di Falchera in direzione Raccordo Falchera",
+   "tipo": "lavori",
+   "quando": "2026-12-05T08:05:00Z",
+   "lat": 45.13325,
+   "lon": 7.70833,
+   "da": "Falchera",
+   "dirlat": 45.1296069,
+   "dirlon": 7.6947842,
+   "dir": "Raccordo Falchera"
+  },
+  {
+   "id": "a2cc3f6aff82aba1",
+   "strada": "A8 Milano-Varese",
+   "testo": "impianto di distribuzione carburante chiuso causa guasto impianto dalle 09:01 del 5 dicembre 2026 a Area di servizio Brughiera in direzione Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T08:03:00Z",
+   "lat": 45.76015,
+   "lon": 8.80975,
+   "da": "Brughiera",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "89ea6821dc15d8f3",
+   "strada": "A13 Bologna-Padova",
+   "testo": "impianto di distribuzione carburante chiuso dalle 06:31 del 5 dicembre 2026 a Area di servizio Castel Bentivoglio in direzione Bologna",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T05:33:00Z",
+   "lat": 44.62201,
+   "lon": 11.41944,
+   "da": "Castel Bentivoglio",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "755e036ff04c7f6a",
+   "strada": "A58 Teem Tangenziale Esterna",
+   "testo": "entrata chiusa dalle 22:00 del 7 alle 06:00 del 8 dicembre 2026 a Svincolo Gessate in direzione Allacciamento A4 - Torino - Trieste",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T05:19:00Z",
+   "lat": 45.54772,
+   "lon": 9.41548,
+   "da": "Gessate",
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "5f916d3cef82e32f",
+   "strada": "A58 Teem Tangenziale Esterna",
+   "testo": "entrata chiusa dalle 22:00 del 7 alle 06:00 del 8 dicembre 2026 a Svincolo Pozzuolo - Martesana in direzione Svincolo A1 - Milano - Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T05:19:00Z",
+   "lat": 45.51411,
+   "lon": 9.42787,
+   "da": "Pozzuolo - Martesana",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi551157",
