@@ -1,13 +1,78 @@
 {
- "aggiornato": "2026-12-06T22:39+00:00",
+ "aggiornato": "2026-12-06T22:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (240 cantieri)",
+  "Autostrade (cantieri)": "ok (238 cantieri)",
   "Francia": "ok (312 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "bb0201b126f00144",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 23:45 del 6 dicembre 2026 tra Svincolo Vallata e Svincolo Grottaminarda in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T22:51:00Z",
+   "lat": 41.06067,
+   "lon": 15.28744,
+   "da": "Vallata",
+   "lat2": 41.06379,
+   "lon2": 15.0608,
+   "a": "Grottaminarda",
+   "km": 22.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "23883638b57f95f0",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 23:48 del 6 dicembre 2026 a Svincolo Bologna San Lazzaro",
+   "tipo": "altro",
+   "quando": "2026-12-06T22:50:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro"
+  },
+  {
+   "id": "c1cd209ea97484d8",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "perdita di carico dalle 23:35 del 6 dicembre 2026 tra Svincolo Ginestra Fiorentina e Svincolo Lastra A Signa in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-06T22:50:00Z",
+   "lat": 43.71198,
+   "lon": 11.05685,
+   "da": "Ginestra Fiorentina",
+   "lat2": 43.7694,
+   "lon2": 11.1266,
+   "a": "Lastra A Signa",
+   "km": 10.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "93777a37e5e9d18f",
+   "strada": "A1 Bologna-Firenze",
+   "testo": "mezzi spargisale in azione dalle 23:44 del 6 dicembre 2026 tra Svincolo Sasso Marconi e Svincolo Barberino di Mugello",
+   "tipo": "altro",
+   "quando": "2026-12-06T22:46:00Z",
+   "lat": 44.35801,
+   "lon": 11.26224,
+   "da": "Sasso Marconi",
+   "lat2": 43.98346,
+   "lon2": 11.21441,
+   "a": "Barberino di Mugello",
+   "km": 50.2
+  },
+  {
+   "id": "e955c97d68415782",
+   "strada": "SS299 Di Alagna",
+   "testo": "mezzi spargisale in azione tra 5,1 km dopo Incrocio Romagnano Sesia - SS142 Biellese e Incrocio Grignasco",
+   "tipo": "altro",
+   "quando": "2026-12-06T22:39:00Z"
+  },
   {
    "id": "956f57e8bac1b6ec",
    "strada": "A11 Firenze-Pisa",
@@ -24,23 +89,6 @@
    "dirlat": 43.4714722,
    "dirlon": 10.6797912,
    "dir": "Pisa"
-  },
-  {
-   "id": "c1cd209ea97484d8",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "perdita di carico dalle 23:35 del 6 dicembre 2026 tra Svincolo Ginestra Fiorentina e Svincolo Lastra A Signa in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-06T22:36:00Z",
-   "lat": 43.71198,
-   "lon": 11.05685,
-   "da": "Ginestra Fiorentina",
-   "lat2": 43.7694,
-   "lon2": 11.1266,
-   "a": "Lastra A Signa",
-   "km": 10.2,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "5858bd81a693cb3b",
@@ -109,24 +157,6 @@
    "testo": "mezzi spargisale in azione tra Incrocio Campagnola - SS32 Ticinese e Incrocio Borgomanero - SS142 Biellese",
    "tipo": "altro",
    "quando": "2026-12-06T22:19:00Z"
-  },
-  {
-   "id": "1793935bf47fc26a",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "veicolo fermo o in avaria dalle 23:14 del 6 dicembre 2026 tra Svincolo 4 Aeroporto Bologna Borgo Panigale e Svincolo 5 Bologna Quartiere Lame in direzione autostrada Bologna-Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-06T22:17:00Z",
-   "lat": 44.5279219,
-   "lon": 11.2868595,
-   "da": "4 Aeroporto Bologna Borgo Panigale",
-   "lat2": 44.5204686,
-   "lon2": 11.3228727,
-   "a": "5 Bologna Quartiere Lame",
-   "indicativo": true,
-   "km": 3.6,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "d210ed6418303e49",
@@ -744,13 +774,6 @@
    "da": "Corsico"
   },
   {
-   "id": "962bfc17da73a94a",
-   "strada": "SS680-E78 SGC Grosseto-Fano",
-   "testo": "mezzi spargisale in azione tra Svincolo Lucignano-Sp19 Dei Procacci e Svincolo S.Zeno - SS73 Senese Aretina",
-   "tipo": "altro",
-   "quando": "2026-12-06T20:07:00Z"
-  },
-  {
    "id": "bce680e20ee7db40",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "tratto chiuso causa lavori dalle 21:04 del 6 alle 04:00 del 7 dicembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Carnia in direzione Tarvisio",
@@ -768,28 +791,6 @@
    "dir": "Tarvisio"
   },
   {
-   "id": "60204844bc40798c",
-   "strada": "SS679 Raccordo Autostra del Arezzo Battifolle - NSA5",
-   "testo": "mezzi spargisale in azione tra Incrocio Arezzo e Incrocio A1 - Uscita Arezzo",
-   "tipo": "altro",
-   "quando": "2026-12-06T20:03:00Z",
-   "lat": 43.5171442,
-   "lon": 11.7639282,
-   "da": "Arezzo",
-   "indicativo": true
-  },
-  {
-   "id": "11721dc671ef548f",
-   "strada": "SS73 Senese Aretina",
-   "testo": "mezzi spargisale in azione tra Incrocio Colonna Di Grillo - Raccordo Si-Bettolle e 23,353 km prima di Incrocio Le Ville",
-   "tipo": "altro",
-   "quando": "2026-12-06T20:01:00Z",
-   "lat2": 43.4843611,
-   "lon2": 12.0759952,
-   "a": "Le Ville",
-   "indicativo": true
-  },
-  {
    "id": "ed6bee6c5d7ae36e",
    "strada": "SS33 Del Sempione",
    "testo": "traffico rallentato causa mezzi spargisale in azione tra 259 m dopo Incrocio Variante Di Rho e 3,546 km prima di Incrocio Vergiate - SS394 Verbano Orientale",
@@ -805,21 +806,6 @@
    "lat2": 45.71596,
    "lon2": 8.8089,
    "a": "Solbiate Arno"
-  },
-  {
-   "id": "ae30658678760fa8",
-   "strada": "SS9 Via Emilia",
-   "testo": "mezzi spargisale in azione tra 10,992 km dopo Incrocio Forlimpopoli e 1,004 km prima di Incrocio Idice",
-   "tipo": "altro",
-   "quando": "2026-12-06T19:59:00Z",
-   "lat": 41.7946103,
-   "lon": 12.4060507,
-   "da": "Forlimpopoli",
-   "lat2": 44.47616,
-   "lon2": 11.45827,
-   "a": "Idice",
-   "indicativo": true,
-   "km": 369.5
   },
   {
    "id": "c68328d3cfec1e2c",
@@ -1160,6 +1146,13 @@
    "lat": 41.08162,
    "lon": 15.3585,
    "da": "Lacedonia"
+  },
+  {
+   "id": "30282725b78db0bf",
+   "strada": "Roma Piazza dei Santi Apostoli",
+   "testo": "manifestazione dalle 10:00 alle 15:00 del 10 dicembre 2026 a Piazza dei Santi Apostoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T10:02:00Z"
   },
   {
    "id": "aspi551157",
@@ -4828,27 +4821,6 @@
    "dir": "Confine Di Stato"
   },
   {
-   "id": "aspi1009152",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Genova Bolzaneto - Ronco Scrivia (dal km 116.7 al km 109.4) in direzione Milano: deviazione a 1 corsia (galleria altri interventi), limite 40 km/h · dal 06/12 23:00 al 07/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-06T22:00+00:00",
-   "fine": "2026-12-07T05:00+00:00",
-   "corsie": "deviazione a 1 corsia",
-   "lat": 44.5298162944,
-   "lon": 8.94008274344474,
-   "da": "Genova Bolzaneto - Ronco Scrivia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.5804762062678,
-   "lon2": 8.94250392457016,
-   "km": 7.3,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi843799",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Ravenna - Allac. A14 Bologna-Taranto (dal km 4.291 al km 2.327) in direzione Autostrada Bologna-Taranto: deviazione a 1 corsia (viadotto o ponte impalcato), limite 40 km/h · dal 22/09 04:00 al 31/12 22:00",
@@ -5576,27 +5548,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi100915200",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Ronco Scrivia - Genova Bolzaneto (dal km 109.6 al km 113.9) in direzione Genova: corsia unica (galleria altri interventi), limite 40 km/h · dal 06/12 23:00 al 07/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-06T22:00+00:00",
-   "fine": "2026-12-07T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.5815596351711,
-   "lon": 8.94222672288893,
-   "da": "Ronco Scrivia - Genova Bolzaneto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.549615704961,
-   "lon2": 8.94453598875216,
-   "km": 4.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi100527300",
