@@ -1,13 +1,91 @@
 {
- "aggiornato": "2026-12-06T03:38+00:00",
+ "aggiornato": "2026-12-06T03:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (237 cantieri)",
+  "Autostrade (cantieri)": "ok (235 cantieri)",
   "Francia": "ok (332 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "33653d4f2db8bffb",
+   "strada": "R06 Raccordo Bettolle-Perugia",
+   "testo": "veicolo in avaria a Svincolo Perugia Centro-Prepo in direzione Perugia",
+   "tipo": "altro",
+   "quando": "2026-12-06T03:51:00Z"
+  },
+  {
+   "id": "dde7d880cd594118",
+   "strada": "SS52 Carnica",
+   "testo": "mezzi spargisale in azione tra Incrocio Passo Mauria e 250 m prima di Incrocio Lozzo Di Cadore - SS51 Bis Di Alemagna",
+   "tipo": "altro",
+   "quando": "2026-12-06T03:49:00Z"
+  },
+  {
+   "id": "99c58817deec72c9",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 7,112 km dopo Incrocio S.Vito Di Cadore e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
+   "tipo": "altro",
+   "quando": "2026-12-06T03:49:00Z"
+  },
+  {
+   "id": "fbae9f9d6e31e917",
+   "strada": "SS10 Padana Inferiore",
+   "testo": "mezzi spargisale in azione tra 4,67 km dopo Incrocio Alessandria e 4,843 km prima di Incrocio S.Giuliano",
+   "tipo": "altro",
+   "quando": "2026-12-06T03:49:00Z",
+   "lat": 44.92421,
+   "lon": 8.69971,
+   "da": "Alessandria",
+   "lat2": 45.0705789,
+   "lon2": 9.9935058,
+   "a": "S.Giuliano",
+   "indicativo": true,
+   "km": 123.6
+  },
+  {
+   "id": "8b5efc23e37081fe",
+   "strada": "SS120 Dell etna E Delle Madonie",
+   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Troina - SS575 Di Troina e 482 m prima di Incrocio Cesaro - SS289 Di Cesaro",
+   "tipo": "altro",
+   "quando": "2026-12-06T03:47:00Z",
+   "lat": 37.7301646,
+   "lon": 14.7062325,
+   "da": "Troina - SS575 Di Troina",
+   "lat2": 37.8435587,
+   "lon2": 14.7126757,
+   "a": "Cesaro - SS289 Di Cesaro",
+   "indicativo": true,
+   "km": 15.1
+  },
+  {
+   "id": "bc1498efd22f9f7a",
+   "strada": "SS67 Tosco Romagnola",
+   "testo": "mezzi spargisale in azione tra 26,339 km dopo Incrocio Porto Di Mezzo e 2,876 km prima di Incrocio Cavallino - SS9 Ter Del Rabbi in direzione Incrocio Marina Di Ravenna",
+   "tipo": "altro",
+   "quando": "2026-12-06T03:45:00Z"
+  },
+  {
+   "id": "3d9322758cc755d4",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 04:42 alle 05:27 del 6 dicembre 2026 tra Svincolo Santa Maria Capua Vetere e Allacciamento A30 Caserta-Salerno in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-06T03:43:00Z",
+   "lat": 41.1059,
+   "lon": 14.25332,
+   "da": "Santa Maria Capua Vetere",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "c0aac59e17ec9bef",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 214 m dopo Incrocio Lucca - SS12 Var e 124 m prima di Incrocio La Lima - SS66 Pistoiese",
+   "tipo": "altro",
+   "quando": "2026-12-06T03:39:00Z"
+  },
   {
    "id": "d999c0e8a955d17f",
    "strada": "A26 Genova-Gravellona Toce",
@@ -38,13 +116,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "968650565cc466d2",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "corsia chiusa causa veicolo in avaria a Svincolo Perugia Centro-Prepo in direzione Perugia",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T03:35:00Z"
   },
   {
    "id": "b7ab498d37c923b6",
@@ -275,13 +346,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "704a88b3bc34bd2f",
-   "strada": "SS9 Via Emilia",
-   "testo": "traffico rallentato causa pulizia del manto stradale a Incrocio Melegnano - Sp39 Bis in direzione Incrocio Milano - SS11/SS33/SS35/SS233",
-   "tipo": "code",
-   "quando": "2026-12-06T02:53:00Z"
-  },
-  {
    "id": "9200b0e638808037",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 03:49 del 6 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Valle Del Salto in direzione Teramo",
@@ -310,24 +374,6 @@
    "testo": "incidente a Incrocio Paola - SS18 Racc/Ter Tirrena Inferiore",
    "tipo": "incidente",
    "quando": "2026-12-06T02:51:00Z"
-  },
-  {
-   "id": "2603fcf11a0ce8cd",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 03:30 alle 04:15 del 6 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-06T02:32:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 41.9983273,
-   "lon2": 14.9939366,
-   "a": "Termoli-Molise",
-   "indicativo": true,
-   "km": 23.5,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "41c9e91f2ab37b9c",
@@ -560,16 +606,6 @@
    "lon": 13.3955102,
    "da": "Rocca Di Corno",
    "indicativo": true
-  },
-  {
-   "id": "9e34179823ed3e9c",
-   "strada": "SS502 Di Cingoli",
-   "testo": "mezzi spargisale in azione tra 4,516 km dopo Incrocio Cingoli e 5,493 km prima di Incrocio Borgiano - SS77 Della Val Di Chienti",
-   "tipo": "altro",
-   "quando": "2026-12-06T00:07:00Z",
-   "lat": 43.48788,
-   "lon": 13.21974,
-   "da": "Cingoli"
   },
   {
    "id": "09cd4de341d25a6e",
@@ -1070,48 +1106,6 @@
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 7 alle 06:00 del 8 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Carnate",
    "tipo": "chiusura",
    "quando": "2026-12-05T11:41:00Z"
-  },
-  {
-   "id": "e6c065a862d525ab",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 9 alle 05:00 del 11 dicembre 2026 tra Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana e Svincolo C.A.M.M.: Monlue in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T11:36:00Z",
-   "lat2": 45.4494219,
-   "lon2": 9.2587212,
-   "a": "C.A.M.M.: Monlue",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "59e04affab82f2a7",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 02:00 alle 05:00 del 10 dicembre 2026 a Allacciamento A7 Milano-Genova in direzione Genova provenendo da A1",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T11:24:00Z"
-  },
-  {
-   "id": "3d1fa39074799ad5",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 23:00 del 9 alle 03:00 del 10 dicembre 2026 a Allacciamento A7 Milano-Genova in direzione Milano provenendo da A8",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T11:18:00Z"
-  },
-  {
-   "id": "2173d70f987bf1fa",
-   "strada": "Roma Via Alessio Baldovinetti",
-   "testo": "lavori di rifacimento del manto stradale, riduzione di carreggiata dalle 21:00 del 7 alle 06:00 del 20 dicembre 2026 tra Viale del Tintoretto e Via Paolo Di Dono",
-   "tipo": "lavori",
-   "quando": "2026-12-05T11:14:00Z",
-   "lat": 41.8379681,
-   "lon": 12.4816112,
-   "da": "Viale del Tintoretto",
-   "lat2": 41.8298805,
-   "lon2": 12.4922565,
-   "a": "Via Paolo Di Dono",
-   "indicativo": true,
-   "km": 1.5
   },
   {
    "id": "aspi551157",
@@ -4819,27 +4813,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi556123",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Vasto Sud - Termoli-Molise (dal km 472.8 al km 474.7) in direzione Taranto: corsia unica (cavalcavia), limite 60 km/h · dal 05/12 22:00 al 06/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-05T21:00+00:00",
-   "fine": "2026-12-06T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.9957547012702,
-   "lon": 14.9801121844582,
-   "da": "Vasto Sud - Termoli-Molise",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.9834650413748,
-   "lon2": 14.9899136616499,
-   "km": 1.9,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "aspi843799",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Ravenna - Allac. A14 Bologna-Taranto (dal km 4.291 al km 2.327) in direzione Autostrada Bologna-Taranto: deviazione a 1 corsia (viadotto o ponte impalcato), limite 40 km/h · dal 22/09 04:00 al 31/12 22:00",
@@ -5285,27 +5258,6 @@
    "dirlat": 45.3222859,
    "dirlon": 8.4063736,
    "dir": "Entrambe"
-  },
-  {
-   "id": "aspi1010864",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Allac. A10 Genova-Ventimiglia - Uscita Bolzaneto (dal km 129.5 al km 127.0) in direzione Milano: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 05/12 12:13 al 06/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-05T11:13+00:00",
-   "fine": "2026-12-06T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4398298590387,
-   "lon": 8.90287233473298,
-   "da": "Allac. A10 Genova-Ventimiglia - Uscita Bolzaneto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4580594078691,
-   "lon2": 8.90448065012075,
-   "km": 2.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi540262",
