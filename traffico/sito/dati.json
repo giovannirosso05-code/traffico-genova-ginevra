@@ -1,13 +1,226 @@
 {
- "aggiornato": "2026-12-06T18:08+00:00",
+ "aggiornato": "2026-12-06T18:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (238 cantieri)",
+  "Autostrade (cantieri)": "ok (240 cantieri)",
   "Francia": "ok (337 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "7445fad6312681ed",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "code a tratti per 1 km causa lavori tra 2,632 km prima di Svincolo Finale Ligure e 6,645 km dopo Svincolo Spotorno in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-06T18:23:00Z",
+   "lat": 44.18492,
+   "lon": 8.3035,
+   "da": "Finale Ligure",
+   "lat2": 44.22812,
+   "lon2": 8.39258,
+   "a": "Spotorno",
+   "km": 10.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "863fc98a06c4c5d8",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "veicolo fermo o in avaria dalle 19:21 del 6 dicembre 2026 tra Svincolo Lastra A Signa e Svincolo Firenze Scandicci in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:22:00Z",
+   "lat": 43.7694,
+   "lon": 11.1266,
+   "da": "Lastra A Signa",
+   "lat2": 43.77747,
+   "lon2": 11.16126,
+   "a": "Firenze Scandicci",
+   "km": 3.5,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "589f5d6b11489717",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "veicolo in panne tra Svincolo Sesto S.Giovanni Sud: Cologno M. e Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:22:00Z"
+  },
+  {
+   "id": "649872d77f7b1042",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 19:20 del 6 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Canosa in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:21:00Z",
+   "lat2": 41.24041,
+   "lon2": 16.10341,
+   "a": "Canosa",
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "dbca81471a06f1db",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "veicolo in panne tra Svincolo SP131 Nova Milanese e Svincolo SP151 Cinisello B.Nord: Zona Industriale in direzione Allacciamento Tangenziale Est Di Milano",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:21:00Z"
+  },
+  {
+   "id": "489eded3dcd7bfb9",
+   "strada": "SS83 Marsicana",
+   "testo": "mezzi spargisale in azione tra 839 m dopo Incrocio Gioia Dei Marsi e 1,22 km prima di Incrocio Alfedena",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:19:00Z",
+   "lat": 42.3550585,
+   "lon": 13.3901736,
+   "da": "Gioia Dei Marsi",
+   "indicativo": true
+  },
+  {
+   "id": "9ae417314a60999a",
+   "strada": "SS439 Sarzanese Valdera",
+   "testo": "mezzi spargisale in azione tra 354 m dopo Incrocio Saline Di Volterra - SS68 Di Val Cecina e 90 m prima di Incrocio SP158 in direzione Incrocio SP158",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:19:00Z",
+   "lat": 43.3599225,
+   "lon": 10.8093892,
+   "da": "Saline Di Volterra - SS68 Di Val Cecina",
+   "indicativo": true
+  },
+  {
+   "id": "70e8c27b42fef3f8",
+   "strada": "SS54 Del Friuli",
+   "testo": "mezzi spargisale in azione tra 1,065 km dopo Incrocio Pulfero e 87 m prima di Incrocio Valico Di Stupizza - Confine Con La Slovenia",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:19:00Z",
+   "lat": 46.1792746,
+   "lon": 13.4779928,
+   "da": "Pulfero",
+   "indicativo": true
+  },
+  {
+   "id": "971c4ea0a6ef8d2e",
+   "strada": "SS7 Via Appia",
+   "testo": "lavori di manutenzione a Incrocio Matera in direzione Incrocio P.zza Re di Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-06T18:19:00Z",
+   "lat": 41.08709,
+   "lon": 15.59638,
+   "da": "Matera",
+   "dirlat": 44.3154755,
+   "dirlon": 9.3296032,
+   "dir": "Incrocio P.zza Re di Roma"
+  },
+  {
+   "id": "2ff874dcbb84105f",
+   "strada": "A7 Milano-Genova",
+   "testo": "code causa traffico intenso dalle 19:16 del 6 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
+   "tipo": "code",
+   "quando": "2026-12-06T18:17:00Z",
+   "lat": 44.47016,
+   "lon": 8.90954,
+   "da": "Genova Bolzaneto",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "km": 13.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "07e6079772784ce6",
+   "strada": "Roma Via Gregorio VII",
+   "testo": "incidente traffico rallentato a Largo Cardinal Agostino Galamini",
+   "tipo": "incidente",
+   "quando": "2026-12-06T18:17:00Z"
+  },
+  {
+   "id": "789208878c16d141",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "mezzi spargisale in azione tra 146 m dopo Incrocio Bagno Di Romagna e 202 m prima di Incrocio Monte Castello",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:15:00Z",
+   "lat": 43.84729,
+   "lon": 11.97544,
+   "da": "Bagno Di Romagna",
+   "lat2": 43.809959,
+   "lon2": 12.1339077,
+   "a": "Monte Castello",
+   "indicativo": true,
+   "km": 16.0
+  },
+  {
+   "id": "7658688eb1d2324a",
+   "strada": "SS398 Via Val Di Cornia",
+   "testo": "mezzi spargisale in azione tra Incrocio Monterotondo Maritt. - SS439 Sarzanese Val. e Incrocio Montegemoli",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:15:00Z",
+   "lat2": 43.3328859,
+   "lon2": 10.7921024,
+   "a": "Montegemoli",
+   "indicativo": true
+  },
+  {
+   "id": "9c89c5e2a3e82461",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo in avaria a Svincolo Verres in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:13:00Z",
+   "lat": 45.66566,
+   "lon": 7.68527,
+   "da": "Verres",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "3ab7f87269487219",
+   "strada": "Roma Via Cassia",
+   "testo": "incidente traffico rallentato tra Ponte Milvio e Via Castel Sant Elia in direzione Via Castel Sant Elia",
+   "tipo": "incidente",
+   "quando": "2026-12-06T18:12:00Z",
+   "lat": 41.93877,
+   "lon": 12.45813,
+   "da": "Ponte Milvio",
+   "lat2": 41.9403255,
+   "lon2": 12.4665683,
+   "a": "Via Castel Sant Elia",
+   "indicativo": true,
+   "km": 0.9,
+   "dirlat": 41.9403255,
+   "dirlon": 12.4665683,
+   "dir": "Via Castel Sant Elia"
+  },
+  {
+   "id": "d374a5295d5d82c5",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:11:00Z"
+  },
+  {
+   "id": "e3512d6206f2b344",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 19:10 del 6 dicembre 2026 tra Svincolo Genova Voltri e Svincolo Genova Pegli in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-06T18:11:00Z",
+   "lat": 44.40726,
+   "lon": 8.9338624,
+   "da": "Genova Voltri",
+   "lat2": 44.42974,
+   "lon2": 8.8215,
+   "a": "Genova Pegli",
+   "indicativo": true,
+   "km": 11.1,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
   {
    "id": "9ccdd1d0e3c57751",
    "strada": "A5 Raccordo A4",
@@ -104,19 +317,6 @@
    "quando": "2026-12-06T18:05:00Z"
   },
   {
-   "id": "24649387adb079c4",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 18:16 del 6 dicembre 2026 tra Svincolo Pomigliano D arco e Allacciamento A1 Milano-Napoli in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-06T18:04:00Z",
-   "lat": 40.90195,
-   "lon": 14.40066,
-   "da": "Pomigliano D arco",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "352c746851f935df",
    "strada": "A25 Torano-Pescara",
    "testo": "vento forte dalle 15:31 del 6 dicembre 2026 tra Svincolo Celano e Svincolo Bussi-Popoli",
@@ -151,13 +351,6 @@
    "a": "S.Giuliano",
    "indicativo": true,
    "km": 123.6
-  },
-  {
-   "id": "14617dc1d3dc4bb0",
-   "strada": "SS336 Dell aeroporto Della Malpensa",
-   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Gallarate - SS341 Gallaratese in direzione Incrocio Casello Busto Arsizio A8 Milano-Varese",
-   "tipo": "code",
-   "quando": "2026-12-06T17:55:00Z"
   },
   {
    "id": "d2c49ae4338faca8",
@@ -235,23 +428,6 @@
    "lat2": 38.94562,
    "lon2": 16.18858,
    "a": "Lamezia"
-  },
-  {
-   "id": "57d6a4810df80415",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code a tratti per 2 km causa lavori tra 1,632 km prima di Svincolo Finale Ligure e 6,645 km dopo Svincolo Spotorno in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-06T17:49:00Z",
-   "lat": 44.18492,
-   "lon": 8.3035,
-   "da": "Finale Ligure",
-   "lat2": 44.22812,
-   "lon2": 8.39258,
-   "a": "Spotorno",
-   "km": 10.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "6f844f3fe57f24b9",
@@ -391,13 +567,6 @@
    "testo": "traffico rallentato causa mezzi spargisale in azione tra 275 m dopo Incrocio Edolo - SS39 Del Passo Di Aprica e 846 m prima di Incrocio Passo Del Tonale",
    "tipo": "code",
    "quando": "2026-12-06T17:35:00Z"
-  },
-  {
-   "id": "b0417f75b9d124a2",
-   "strada": "Perugia Strada Tuderte",
-   "testo": "incidente a Strada Tuderte",
-   "tipo": "incidente",
-   "quando": "2026-12-06T17:34:00Z"
   },
   {
    "id": "3b54a0a1abb24fc1",
@@ -582,23 +751,6 @@
    "indicativo": true
   },
   {
-   "id": "94992cb3daee28d6",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "code causa incidente dalle 18:04 del 6 dicembre 2026 tra Svincolo Vallata e Svincolo Grottaminarda in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-06T17:06:00Z",
-   "lat": 41.06067,
-   "lon": 15.28744,
-   "da": "Vallata",
-   "lat2": 41.06379,
-   "lon2": 15.0608,
-   "a": "Grottaminarda",
-   "km": 22.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "d0cd837217d27457",
    "strada": "SS614 Della Maielletta",
    "testo": "mezzi spargisale in azione tra Incrocio Pretoro - SS539 Di Manoppello e Incrocio Blokhaus",
@@ -635,13 +787,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "bd52c2c72e0e052c",
-   "strada": "Perugia Via Vincenzo Maniconi",
-   "testo": "incidente a Via Vincenzo Maniconi",
-   "tipo": "incidente",
-   "quando": "2026-12-06T16:43:00Z"
   },
   {
    "id": "8672f4ec5a17be10",
@@ -730,24 +875,6 @@
    "testo": "mezzi spargisale in azione tra 214 m dopo Incrocio Lucca - SS12 Var e 124 m prima di Incrocio La Lima - SS66 Pistoiese",
    "tipo": "altro",
    "quando": "2026-12-06T16:31:00Z"
-  },
-  {
-   "id": "ea4e8e67aa3c293f",
-   "strada": "A7 Milano-Genova",
-   "testo": "code per 1 km causa traffico intenso tra Barriera Di Milano e Allacciamento Tangenziale Ovest Di Milano in direzione Milano",
-   "tipo": "code",
-   "quando": "2026-12-06T16:16:00Z",
-   "lat": 44.51821,
-   "lon": 11.28293,
-   "da": "Milano",
-   "lat2": 45.502787,
-   "lon2": 9.066088,
-   "a": "Tangenziale Ovest Di Milano",
-   "indicativo": true,
-   "km": 247.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "c50a2c95e3535120",
@@ -1045,125 +1172,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "05d37d903d73c31b",
-   "strada": "Roma Via Ignazio Giorgi",
-   "testo": "strada chiusa causa evento commerciale dalle 00:07 del 8 dicembre 2026 tra Piazza Mariano Armellini e Via Felice Grossi-Gondi",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T08:33:00Z",
-   "lat": 41.918164,
-   "lon": 12.5224318,
-   "da": "Piazza Mariano Armellini",
-   "lat2": 41.9202032,
-   "lon2": 12.5246374,
-   "a": "Via Felice Grossi-Gondi",
-   "indicativo": true,
-   "km": 0.3
-  },
-  {
-   "id": "01205a6ed1f9c977",
-   "strada": "Roma Piazza San Pietro",
-   "testo": "cerimonia pubblica dalle 18:00 alle 19:30 del 7 dicembre 2026 a Piazza San Pietro",
-   "tipo": "altro",
-   "quando": "2026-12-06T08:18:00Z"
-  },
-  {
-   "id": "e5e3a688e5cf89b1",
-   "strada": "Roma Piazza del Popolo",
-   "testo": "strada chiusa causa cerimonia pubblica dalle 15:00 alle 20:45 del 8 dicembre 2026 a Piazza del Popolo",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T08:12:00Z"
-  },
-  {
-   "id": "3264a9598bf0a470",
-   "strada": "Roma Via Cristoforo Colombo",
-   "testo": "chiusura notturna, galleria chiusa causa lavori dalle 22:00 del 7 alle 06:00 del 18 dicembre 2026 tra Circonvallazione Ostiense e Via Cristoforo Colombo in direzione centro",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T08:09:00Z",
-   "lat": 41.8671201,
-   "lon": 12.4888384,
-   "da": "Circonvallazione Ostiense",
-   "lat2": 41.8163635,
-   "lon2": 12.4618273,
-   "a": "Via Cristoforo Colombo",
-   "indicativo": true,
-   "km": 7.3,
-   "dirlat": 45.5259397,
-   "dirlon": 11.1327204,
-   "dir": "centro"
-  },
-  {
-   "id": "116c976d66e717c0",
-   "strada": "Roma Via di Santa Cornelia",
-   "testo": "strada chiusa causa lavori di rifacimento del manto stradale dalle 08:30 del 7 alle 16:30 del 16 dicembre 2026 a Via di Santa Cornelia",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T07:43:00Z"
-  },
-  {
-   "id": "f87e5fd5210f5d6c",
-   "strada": "Roma Piazza San Pietro",
-   "testo": "cerimonia pubblica dalle 11:00 alle 13:30 del 8 dicembre 2026 a Piazza San Pietro",
-   "tipo": "altro",
-   "quando": "2026-12-06T07:39:00Z"
-  },
-  {
-   "id": "c290f6da941c48b1",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicoli lenti dalle 08:23 del 6 dicembre 2026 tra Svincolo Camaldoli e Svincolo Vomero in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-12-06T07:25:00Z",
-   "lat": 40.8562,
-   "lon": 14.22056,
-   "da": "Camaldoli",
-   "lat2": 40.84622,
-   "lon2": 14.21609,
-   "a": "Vomero",
-   "km": 1.4,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
-  },
-  {
-   "id": "ada222dc85af40bf",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 04:59 del 6 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Vicovaro-Mandela in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-06T07:22:00Z",
-   "lat": 42.08735,
-   "lon": 13.05826,
-   "da": "Carsoli-Oricola",
-   "lat2": 42.01929,
-   "lon2": 12.9174,
-   "a": "Vicovaro-Mandela",
-   "km": 16.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "9ae45bccc4150503",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "vento forte dalle 20:52 del 5 dicembre 2026 tra Svincolo Genova Voltri e Allacciamento A10 - A06 al Km 45",
-   "tipo": "meteo",
-   "quando": "2026-12-06T06:28:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "indicativo": true
-  },
-  {
-   "id": "3c5613da4cfdd41f",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo in fiamme dalle 22:44 del 5 dicembre 2026 tra Svincolo Centro Direzionale e Allacciamento A3 Napoli-Salerno in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:21:00Z",
-   "lat": 40.86983,
-   "lon": 14.32124,
-   "da": "Centro Direzionale",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi551157",
@@ -4655,6 +4663,24 @@
    "dir": "Taranto"
   },
   {
+   "id": "aspi237659",
+   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
+   "testo": "cantiere tra Gemona-Osoppo - Udine Nord (dal km 37.0 al km 34.3) in direzione Autostrada Torino-Trieste: corsia unica (pavimentazione risanamento), limite 60 km/h · dal 06/12 22:00 al 07/12 10:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-06T21:00+00:00",
+   "fine": "2026-12-07T09:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 46.1865305887387,
+   "lon": 13.118863084022,
+   "da": "Gemona-Osoppo - Udine Nord",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 46.1730713797445,
+   "lon2": 13.1455640249697,
+   "km": 2.7
+  },
+  {
    "id": "aspi237657",
    "strada": "A23 Palmanova-Tarvisio (Autostrade)",
    "testo": "cantiere tra Udine Nord - Gemona-Osoppo (dal km 28.6 al km 32.0) in direzione Confine Di Stato: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 05/12 08:50 al 07/12 15:40",
@@ -5499,6 +5525,27 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
+  },
+  {
+   "id": "aspi1009095",
+   "strada": "A12 Genova-Roma (Autostrade)",
+   "testo": "cantiere tra Genova Est - Genova Nervi (dal km 9.3 al km 10.5) in direzione Rosignano: corsia unica (galleria lavaggio), limite 60 km/h · dal 06/12 22:00 al 07/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-06T21:00+00:00",
+   "fine": "2026-12-07T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.4109852981386,
+   "lon": 8.99215598200064,
+   "da": "Genova Est - Genova Nervi",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.4029010028138,
+   "lon2": 9.00163335557181,
+   "km": 1.2,
+   "dirlat": 43.3879184,
+   "dirlon": 10.4381133,
+   "dir": "Rosignano"
   },
   {
    "id": "aspi968556",
