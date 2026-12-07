@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T00:43+00:00",
+ "aggiornato": "2026-12-07T00:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,55 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8d1d85d771b2942e",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "rampa di accesso chiusa causa perdita di carico dalle 01:34 del 7 dicembre 2026 a Svincolo Candela",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T00:53:00Z",
+   "lat": 41.15044,
+   "lon": 15.52224,
+   "da": "Candela"
+  },
+  {
+   "id": "a138cf92a341515e",
+   "strada": "A4 Torino-Milano",
+   "testo": "materiali dispersi a Svincolo Marcallo inizio Mesero in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-07T00:49:00Z"
+  },
+  {
+   "id": "4ef5634b44e61738",
+   "strada": "SS653 Della Valle Del Sinni",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 255 m dopo Incrocio Lauria Nord A3 Salerno-Reggio C. e 3,405 km prima di Incrocio Pantano - SS92 Dell app. Merid.Le",
+   "tipo": "code",
+   "quando": "2026-12-07T00:49:00Z"
+  },
+  {
+   "id": "66bf22d17915640a",
+   "strada": "SS212 Della Val Fortore",
+   "testo": "mezzi spargisale in azione tra 664 m dopo Incrocio Jelsi - SS17 Del app. Appulo Sannitico e Incrocio SS645 Fondo Valle Tappino",
+   "tipo": "altro",
+   "quando": "2026-12-07T00:49:00Z"
+  },
+  {
+   "id": "300b04c82126ec59",
+   "strada": "SS665 Massese",
+   "testo": "mezzi spargisale in azione tra 3,582 km dopo Incrocio Passo Di Lagastrello - SS665Diramazione Massese e 328 m prima di Incrocio Aulla - SS62 Della Cisa in direzione Incrocio Aulla - SS62 Della Cisa",
+   "tipo": "altro",
+   "quando": "2026-12-07T00:47:00Z"
+  },
+  {
+   "id": "21b2bfd3bc82e5aa",
+   "strada": "SS598 Di Fondo Valle D agri",
+   "testo": "mezzi spargisale in azione tra Incrocio Atena Lucana A3 Sa-Rc - SS95 Di Brienza e 80 m prima di Incrocio S.Martino D agri",
+   "tipo": "altro",
+   "quando": "2026-12-07T00:47:00Z",
+   "lat2": 40.2397458,
+   "lon2": 16.0530431,
+   "a": "S.Martino D agri",
+   "indicativo": true
+  },
   {
    "id": "4dd0707b71cc0919",
    "strada": "SS87 Sannitica",
@@ -35,16 +84,6 @@
    "dirlat": 46.5052624,
    "dirlon": 13.5783734,
    "dir": "Tarvisio"
-  },
-  {
-   "id": "8d1d85d771b2942e",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "rampa di accesso chiusa causa perdita di carico dalle 01:34 del 7 dicembre 2026 a Svincolo Candela",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T00:35:00Z",
-   "lat": 41.15044,
-   "lon": 15.52224,
-   "da": "Candela"
   },
   {
    "id": "fdff09fd8fa3312f",
@@ -1129,54 +1168,6 @@
    "lat": 46.36698,
    "lon": 13.08116,
    "da": "Carnia"
-  },
-  {
-   "id": "b6e3b2db8593a6b5",
-   "strada": "A21 Torino-Brescia",
-   "testo": "lavori tra 8,12 km prima di Svincolo Alessandria Est e 898 m dopo Svincolo Alessandria Ovest in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2026-12-05T12:30:00Z",
-   "lat": 44.92421,
-   "lon": 8.69971,
-   "da": "Alessandria Est",
-   "lat2": 44.93857,
-   "lon2": 8.58071,
-   "a": "Alessandria Ovest",
-   "km": 11.4,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "de7a73b836562986",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 00:00 alle 05:00 del 11 dicembre 2026 tra Allacciamento Tangenziale Est Di Milano e Svincolo Sesto S.Giovanni Sud: Cologno M. in direzione A8",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T12:03:00Z",
-   "lat": 45.34132,
-   "lon": 9.32065,
-   "da": "Tangenziale Est Di Milano"
-  },
-  {
-   "id": "54fe43092443091c",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 12 dicembre 2026 a Svincolo SS36 Del Lago Di Como: Lecco-Monza in direzione A8 ramo per Lecco-Monza Villa Reale e per Milano V.le Zara",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T12:00:00Z"
-  },
-  {
-   "id": "4e525b93c7b9d6b8",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 9 alle 06:00 del 12 dicembre 2026 a Svincolo SS36 Del Lago Di Como: Lecco-Monza in direzione A8 ramo da S.S.36 Monza/Mi - V.le Zara",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T11:59:00Z"
-  },
-  {
-   "id": "8840a17643e05868",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 00:00 alle 05:00 del 11 dicembre 2026 a Svincolo Gobba: Treviglio-Vimodrone in direzione Lecco rami da MI-Via Palmanova e Vimodrone",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T11:57:00Z"
   },
   {
    "id": "aspi551157",
@@ -4709,10 +4700,10 @@
   {
    "id": "aspi237657",
    "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra Udine Nord - Gemona-Osoppo (dal km 28.6 al km 32.0) in direzione Confine Di Stato: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 05/12 08:50 al 07/12 15:40",
+   "testo": "cantiere tra Udine Nord - Gemona-Osoppo (dal km 28.6 al km 32.0) in direzione Confine Di Stato: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 05/12 08:50 al 09/12 09:00",
    "tipo": "lavori",
    "inizio": "2026-12-05T07:50+00:00",
-   "fine": "2026-12-07T14:40+00:00",
+   "fine": "2026-12-09T08:00+00:00",
    "corsie": "corsia unica",
    "lat": 46.1342128152312,
    "lon": 13.1861629292388,
