@@ -1,13 +1,214 @@
 {
- "aggiornato": "2026-12-07T05:40+00:00",
+ "aggiornato": "2026-12-07T05:55+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (254 cantieri)",
+  "Autostrade (cantieri)": "ok (253 cantieri)",
   "Francia": "ok (366 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "2e640c1eeb76234b",
+   "strada": "SS122 Agrigentina",
+   "testo": "lavori di manutenzione tra 10,804 km dopo Incrocio Agrigento/Incrocio SS640 Di Porto Empedocle e 3,577 km prima di Incrocio Sella Monello - SS410 Di Naro in direzione Incrocio Benesiti - SS117 Bis Centrale Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-07T05:53:00Z"
+  },
+  {
+   "id": "06ac9d89059cdfc0",
+   "strada": "SS115 Sud Occidentale Sicula",
+   "testo": "lavori di manutenzione tra 11,254 km dopo Incrocio Montallegro e 3,952 km prima di Incrocio Siculiana in direzione Incrocio Siracusa - SS114 Or.Sicula E SS124 Siracusana",
+   "tipo": "lavori",
+   "quando": "2026-12-07T05:51:00Z"
+  },
+  {
+   "id": "bccb0ccfdce3a53a",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "corsia chiusa causa lavori di manutenzione tra 9,942 km prima di Incrocio Bellano e 5,96 km dopo Incrocio Abbadia Lariana in direzione Incrocio Monza - SS527 Bustese",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T05:51:00Z",
+   "lat": 46.03769,
+   "lon": 9.31014,
+   "da": "Bellano",
+   "lat2": 45.89414,
+   "lon2": 9.35024,
+   "a": "Abbadia Lariana",
+   "km": 19.5,
+   "dirlat": 45.602631,
+   "dirlon": 8.8117939,
+   "dir": "SS527 Bustese"
+  },
+  {
+   "id": "5f97c589fb206f4e",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Castelvetro e Svincolo Pontevico Robecco",
+   "tipo": "meteo",
+   "quando": "2026-12-07T05:51:00Z",
+   "lat": 45.08742,
+   "lon": 9.99619,
+   "da": "Castelvetro",
+   "lat2": 45.26936,
+   "lon2": 10.12846,
+   "a": "Pontevico Robecco",
+   "km": 27.3
+  },
+  {
+   "id": "28bc350b32709f5a",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 06:49 del 7 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Bologna San Lazzaro in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-07T05:51:00Z",
+   "lat": 43.3197151,
+   "lon": 13.1301735,
+   "da": "Castel S.Pietro",
+   "lat2": 44.48067,
+   "lon2": 11.43326,
+   "a": "Bologna San Lazzaro",
+   "indicativo": true,
+   "km": 225.0,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "eb364f4195ce45ab",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 2,65 km prima di Svincolo Borgotaro e 15,9 km dopo Svincolo Fornovo in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-07T05:51:00Z",
+   "lat": 44.57116,
+   "lon": 9.95151,
+   "da": "Borgotaro",
+   "lat2": 44.69476,
+   "lon2": 10.08696,
+   "a": "Fornovo",
+   "km": 20.9,
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "573bc9c745fa6f13",
+   "strada": "A8 Milano-Varese",
+   "testo": "veicolo fermo o in avaria dalle 06:45 del 7 dicembre 2026 tra Svincolo Fiera Milano e Barriera Di Milano Nord in direzione Varese",
+   "tipo": "altro",
+   "quando": "2026-12-07T05:50:00Z",
+   "lat": 45.53374,
+   "lon": 9.08694,
+   "da": "Fiera Milano",
+   "lat2": 45.54892,
+   "lon2": 9.06039,
+   "a": "Milano Nord",
+   "km": 3.2,
+   "dirlat": 45.8399103,
+   "dirlon": 8.754179,
+   "dir": "Varese"
+  },
+  {
+   "id": "2cb07afe1e015ca7",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa tratto chiuso dalle 02:31 del 7 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T05:48:00Z",
+   "lat": 43.74045,
+   "lon": 11.28486,
+   "da": "Firenze Sud",
+   "lat2": 43.66408,
+   "lon2": 11.45984,
+   "a": "Incisa - Reggello",
+   "km": 19.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "c16a6239f9ca0f39",
+   "strada": "SS131 Carlo Felice",
+   "testo": "corsia chiusa causa lavori di manutenzione tra 2,347 km dopo Incrocio Variante Di Nuraminis e 2,452 km prima di Incrocio Variante Di Serrenti",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T05:47:00Z"
+  },
+  {
+   "id": "a73d8474d5d9d8ed",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa lavori dalle 06:45 alle 07:30 del 7 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
+   "tipo": "lavori",
+   "quando": "2026-12-07T05:47:00Z",
+   "lat": 44.50584,
+   "lon": 8.70467,
+   "da": "Masone",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "d4452c8b4ca64ca8",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 06:33 del 7 dicembre 2026 a Svincolo Cormano",
+   "tipo": "incidente",
+   "quando": "2026-12-07T05:46:00Z",
+   "lat": 45.5381,
+   "lon": 9.16661,
+   "da": "Cormano"
+  },
+  {
+   "id": "d013cbd2fa847523",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "traffico rallentato causa lavori di manutenzione tra 2,823 km dopo Incrocio Variante Di Ponte Barizzo e 5,16 km prima di Incrocio Paestum",
+   "tipo": "lavori",
+   "quando": "2026-12-07T05:43:00Z",
+   "lat2": 40.42403,
+   "lon2": 15.0184,
+   "a": "Paestum"
+  },
+  {
+   "id": "cc38fb3f51e3af4f",
+   "strada": "SS3 Via Flaminia",
+   "testo": "corsia chiusa causa lavori tra 4,428 km dopo Incrocio Pontericcioli - SS452 Della Contessa e 4,564 km prima di Incrocio Cagli in direzione Incrocio Fano - SS16 Adriatica",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T05:43:00Z",
+   "lat2": 43.55242,
+   "lon2": 12.64354,
+   "a": "Cagli",
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "97824bcc568205c7",
+   "strada": "A14 Bari-Taranto",
+   "testo": "personale su strada causa lavori dalle 06:40 alle 07:25 del 7 dicembre 2026 tra Svincolo Acquaviva Delle Fonti e Svincolo Bari Sud in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-07T05:43:00Z",
+   "lat": 40.89296,
+   "lon": 16.87404,
+   "da": "Acquaviva Delle Fonti",
+   "lat2": 41.06264,
+   "lon2": 16.8331,
+   "a": "Bari Sud",
+   "km": 23.0,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "e8d4c3f07e7da909",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "corsia chiusa causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T05:41:00Z",
+   "lat": 39.94201,
+   "lon": 15.76738,
+   "da": "Maratea"
+  },
+  {
+   "id": "031e2b6c08663586",
+   "strada": "A14 Raccordo Tangenziale Di Bari",
+   "testo": "pioggia dalle 06:40 del 7 dicembre 2026 tra Svincolo Bari Nord - Allacciamento A14 Bo-Ta e Svincolo SS16-Tangenziale Di Bari",
+   "tipo": "meteo",
+   "quando": "2026-12-07T05:41:00Z"
+  },
   {
    "id": "4a9145fe22bbf77f",
    "strada": "SS67 Tosco Romagnola",
@@ -101,16 +302,6 @@
    "da": "Susa"
   },
   {
-   "id": "d4452c8b4ca64ca8",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 06:33 del 7 dicembre 2026 a Svincolo Cormano",
-   "tipo": "incidente",
-   "quando": "2026-12-07T05:34:00Z",
-   "lat": 45.5381,
-   "lon": 9.16661,
-   "da": "Cormano"
-  },
-  {
    "id": "89cfaf16f06b6a9c",
    "strada": "A3 Raccordo SS106 Ter",
    "testo": "lavori di manutenzione a Svincolo Via Lia",
@@ -119,53 +310,6 @@
    "lat": 38.12789,
    "lon": 15.65966,
    "da": "Via Lia"
-  },
-  {
-   "id": "f02ea5c87b65505c",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 06:28 del 7 dicembre 2026 tra Svincolo Lastra A Signa e Svincolo Ginestra Fiorentina in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-07T05:29:00Z",
-   "lat": 43.7694,
-   "lon": 11.1266,
-   "da": "Lastra A Signa",
-   "lat2": 43.71198,
-   "lon2": 11.05685,
-   "a": "Ginestra Fiorentina",
-   "km": 10.2,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
-   "id": "5e4b7a91e004a635",
-   "strada": "A14 Pescara-Bari",
-   "testo": "traffico rallentato causa trasporto eccezionale dalle 06:08 del 7 dicembre 2026 tra Svincolo Pescara Ovest-Chieti e Svincolo Pescara Sud-Francavilla in direzione Bari",
-   "tipo": "code",
-   "quando": "2026-12-07T05:26:00Z",
-   "lat": 42.39754,
-   "lon": 14.16859,
-   "da": "Pescara Ovest-Chieti",
-   "lat2": 42.39452,
-   "lon2": 14.28882,
-   "a": "Pescara Sud-Francavilla",
-   "km": 11.9,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "dcc39e9d268b7bf5",
-   "strada": "A8 Milano-Varese",
-   "testo": "impianto di distribuzione carburante chiuso causa guasto impianto dalle 06:19 del 7 dicembre 2026 a Area di servizio Brughiera in direzione Milano",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T05:21:00Z",
-   "lat": 45.76015,
-   "lon": 8.80975,
-   "da": "Brughiera",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "fbae9f9d6e31e917",
@@ -188,37 +332,6 @@
    "testo": "mezzi spargisale in azione tra 26,339 km dopo Incrocio Porto Di Mezzo e 120 m prima di Incrocio Dicomano - SS551 Traversa Del Mugello",
    "tipo": "altro",
    "quando": "2026-12-07T05:19:00Z"
-  },
-  {
-   "id": "13773d09c39dca2e",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Cremona e Svincolo Pontevico Robecco",
-   "tipo": "meteo",
-   "quando": "2026-12-07T05:18:00Z",
-   "lat": 45.14423,
-   "lon": 10.07207,
-   "da": "Cremona",
-   "lat2": 45.26936,
-   "lon2": 10.12846,
-   "a": "Pontevico Robecco",
-   "km": 17.5
-  },
-  {
-   "id": "58a05f1877328b4d",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 06:15 del 7 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-07T05:18:00Z",
-   "lat": 41.16377,
-   "lon": 14.17859,
-   "da": "Capua",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 20.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "704e9d08587de147",
@@ -296,23 +409,6 @@
    "a": "Ponte Della Venturina - SS632 Pracchia",
    "indicativo": true,
    "km": 29.5
-  },
-  {
-   "id": "896b471bf77616b7",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "personale su strada causa lavori dalle 06:03 alle 06:48 del 7 dicembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Udine Nord in direzione autostrada Torino-Trieste",
-   "tipo": "lavori",
-   "quando": "2026-12-07T05:04:00Z",
-   "lat": 46.25239,
-   "lon": 13.10112,
-   "da": "Gemona-Osoppo",
-   "lat2": 46.11451,
-   "lon2": 13.20508,
-   "a": "Udine Nord",
-   "km": 20.8,
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
   },
   {
    "id": "fcd2fd67613574c2",
@@ -574,23 +670,6 @@
    "quando": "2026-12-07T04:25:00Z"
   },
   {
-   "id": "ca0e0d5d4f434d4c",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 05:18 alle 06:03 del 7 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-07T04:22:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "e3f464dc3d8db46d",
    "strada": "A14 Pescara-Bari",
    "testo": "perdita di carico causa perdita accidentale dalle 05:20 del 7 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Vasto Nord-Casalbordino in direzione Pescara",
@@ -709,13 +788,6 @@
    "quando": "2026-12-07T03:57:00Z"
   },
   {
-   "id": "018649c98410f83d",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 8,112 km dopo Incrocio S.Vito Di Cadore e Incrocio Carbonin - SS48 Bis Delle Dolomiti",
-   "tipo": "altro",
-   "quando": "2026-12-07T03:51:00Z"
-  },
-  {
    "id": "d7b9267ac1382560",
    "strada": "SS616 Di Pedivigliano",
    "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS108 Bis Silana Di Cariati e Incrocio Altilia-Grimaldi A3 Sa-Rc",
@@ -772,17 +844,6 @@
    "a": "Mores"
   },
   {
-   "id": "28ae4b5cb6d74135",
-   "strada": "SS260 Picente",
-   "testo": "mezzi spargisale in azione tra 3,278 km dopo Incrocio Aringo e Incrocio Ponte Scandarello - SS4 Salaria",
-   "tipo": "altro",
-   "quando": "2026-12-07T03:43:00Z",
-   "lat": 42.5553606,
-   "lon": 13.2671757,
-   "da": "Aringo",
-   "indicativo": true
-  },
-  {
    "id": "f80c48a253f20d9c",
    "strada": "SS299 Di Alagna",
    "testo": "mezzi spargisale in azione tra 2 km dopo Incrocio Novara - SS11 Padana Superiore e 664 m prima di Incrocio Romagnano Sesia A26 Ge-Gravellona Toce",
@@ -813,13 +874,6 @@
    "testo": "mezzi spargisale in azione dalle 03:57 del 7 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
    "tipo": "altro",
    "quando": "2026-12-07T02:58:00Z"
-  },
-  {
-   "id": "c87dbb8a6f73e401",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 92 m dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 1,914 km prima di Incrocio Peaio",
-   "tipo": "altro",
-   "quando": "2026-12-07T02:47:00Z"
   },
   {
    "id": "0d00d10773377791",
@@ -924,75 +978,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "b57a35dc7684fa2c",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "problemi in area di servizio causa interruzione energia elettrica dalle 02:57 del 7 dicembre 2026 a Area di servizio Agogna in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-07T02:01:00Z",
-   "lat": 45.66055,
-   "lon": 8.50127,
-   "da": "Agogna",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "b57a35dc7684fa2c",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "problemi in area di servizio causa interruzione energia elettrica dalle 02:57 del 7 dicembre 2026 a Area di servizio Agogna in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-07T02:01:00Z",
-   "lat": 45.66055,
-   "lon": 8.50127,
-   "da": "Agogna",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "b57a35dc7684fa2c",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "problemi in area di servizio causa interruzione energia elettrica dalle 02:57 del 7 dicembre 2026 a Area di servizio Agogna in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-07T02:01:00Z",
-   "lat": 45.66055,
-   "lon": 8.50127,
-   "da": "Agogna",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "b57a35dc7684fa2c",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "problemi in area di servizio causa interruzione energia elettrica dalle 02:57 del 7 dicembre 2026 a Area di servizio Agogna in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-07T02:01:00Z",
-   "lat": 45.66055,
-   "lon": 8.50127,
-   "da": "Agogna",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "2cb07afe1e015ca7",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa tratto chiuso dalle 02:31 del 7 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T02:01:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "002e36f1f1728224",
    "strada": "SS658 S.S.V. Melfi-Potenza",
    "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio St. Vaglio Basilicata - SS7 E SS407 Basentana e 5,063 km prima di Incrocio Melfi - SS401",
@@ -1002,32 +987,6 @@
    "lon2": 15.6391909,
    "a": "Melfi - SS401",
    "indicativo": true
-  },
-  {
-   "id": "b57a35dc7684fa2c",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "problemi in area di servizio causa interruzione energia elettrica dalle 02:57 del 7 dicembre 2026 a Area di servizio Agogna in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-07T01:59:00Z",
-   "lat": 45.66055,
-   "lon": 8.50127,
-   "da": "Agogna",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "ed1c47128fd50a4d",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "impianto di distribuzione carburante chiuso causa interruzione energia elettrica dalle 02:57 del 7 dicembre 2026 a Area di servizio Agogna in direzione Genova Voltri",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T01:59:00Z",
-   "lat": 45.66055,
-   "lon": 8.50127,
-   "da": "Agogna",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "0323ae4b507abcd6",
@@ -1157,19 +1116,6 @@
    "km": 116.1
   },
   {
-   "id": "e22496affb1d2ec3",
-   "strada": "A13 Bologna-Padova",
-   "testo": "impianto di distribuzione carburante chiuso causa guasto impianto dalle 10:09 del 23 novembre 2026 a Area di servizio Castel Bentivoglio in direzione Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T22:10:00Z",
-   "lat": 44.62201,
-   "lon": 11.41944,
-   "da": "Castel Bentivoglio",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "352c746851f935df",
    "strada": "A25 Torano-Pescara",
    "testo": "vento forte dalle 15:31 del 6 dicembre 2026 tra Svincolo Celano e Svincolo Bussi-Popoli",
@@ -1192,6 +1138,32 @@
    "lat2": 38.94562,
    "lon2": 16.18858,
    "a": "Lamezia"
+  },
+  {
+   "id": "8672f4ec5a17be10",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 756 m prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-06T16:40:00Z",
+   "lat2": 44.34516,
+   "lon2": 8.32298,
+   "a": "Altare",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "d4e6a35322929248",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 7,55 km dopo Svincolo Altare e 1,684 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-06T16:40:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
   },
   {
    "id": "aafcf52212413cfa",
@@ -1218,6 +1190,20 @@
    "dirlat": 44.2334238,
    "dirlon": 8.2525727,
    "dir": "Savona"
+  },
+  {
+   "id": "5d982558673f27ab",
+   "strada": "A14 Pescara-Bari",
+   "testo": "perdita di carico dalle 15:52 del 6 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-06T14:53:00Z",
+   "lat": 42.5237485,
+   "lon": 14.1328701,
+   "da": "Pescara N. Citta S.Angelo",
+   "indicativo": true,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
   },
   {
    "id": "aspi551157",
@@ -4749,24 +4735,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi237659",
-   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra Gemona-Osoppo - Udine Nord (dal km 37.0 al km 34.1) in direzione Autostrada Torino-Trieste: corsia unica (pavimentazione risanamento), limite 60 km/h · dal 06/12 22:00 al 07/12 10:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-06T21:00+00:00",
-   "fine": "2026-12-07T09:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.1865305887387,
-   "lon": 13.118863084022,
-   "da": "Gemona-Osoppo - Udine Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.1730713797445,
-   "lon2": 13.1455640249697,
-   "km": 2.9
   },
   {
    "id": "aspi237657",
