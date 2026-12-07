@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T02:40+00:00",
+ "aggiornato": "2026-12-07T02:55+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,82 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9331f45cec1e8fe1",
+   "strada": "SS24 Del Monginevro",
+   "testo": "mezzi spargisale in azione tra 7,882 km dopo Incrocio Chiomonte e 540 m prima di Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "altro",
+   "quando": "2026-12-07T02:51:00Z",
+   "lat": 45.119542,
+   "lon": 6.985306,
+   "da": "Chiomonte",
+   "indicativo": true
+  },
+  {
+   "id": "d8443c17fb06a693",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "traffico rallentato causa incidente a Incrocio Quarto in direzione Incrocio Ravenna",
+   "tipo": "incidente",
+   "quando": "2026-12-07T02:51:00Z",
+   "lat": 43.8905,
+   "lon": 12.0747,
+   "da": "Quarto"
+  },
+  {
+   "id": "c87dbb8a6f73e401",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 92 m dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 1,914 km prima di Incrocio Peaio",
+   "tipo": "altro",
+   "quando": "2026-12-07T02:47:00Z"
+  },
+  {
+   "id": "9eecbcf77cc2483e",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "personale su strada causa lavori dalle 03:44 alle 04:29 del 7 dicembre 2026 tra Svincolo Udine Nord e Svincolo Gemona-Osoppo in direzione Tarvisio",
+   "tipo": "lavori",
+   "quando": "2026-12-07T02:45:00Z",
+   "lat": 46.11451,
+   "lon": 13.20508,
+   "da": "Udine Nord",
+   "lat2": 46.25239,
+   "lon2": 13.10112,
+   "a": "Gemona-Osoppo",
+   "km": 20.8,
+   "dirlat": 46.5052624,
+   "dirlon": 13.5783734,
+   "dir": "Tarvisio"
+  },
+  {
+   "id": "d02249e14348d086",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 03:02 del 7 dicembre 2026 a Svincolo Entrata Courmayeur Sud in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-07T02:44:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "0f5f77878b9d3184",
+   "strada": "SS16 Adriatica",
+   "testo": "incidente a Incrocio Stanghella",
+   "tipo": "incidente",
+   "quando": "2026-12-07T02:43:00Z",
+   "lat": 45.1497457,
+   "lon": 11.77688,
+   "da": "Stanghella",
+   "indicativo": true
+  },
+  {
+   "id": "2e979f556e2e0a27",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "ghiaccio tra 3,735 km dopo Incrocio SP80 e 14 km prima di Incrocio Verona Nord - SS11 Padana Superiore",
+   "tipo": "altro",
+   "quando": "2026-12-07T02:43:00Z"
+  },
   {
    "id": "6bbd345ed402d423",
    "strada": "A5 Torino-Courmayeur",
@@ -103,19 +179,6 @@
    "lon2": 12.219426,
    "a": "S.Giuseppe",
    "indicativo": true
-  },
-  {
-   "id": "d02249e14348d086",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 03:02 del 7 dicembre 2026 a Svincolo Entrata Courmayeur Sud in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-07T02:16:00Z",
-   "lat": 45.77933,
-   "lon": 6.97314,
-   "da": "Courmayeur Sud",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "e07c00b98f772fcd",
@@ -782,13 +845,6 @@
    "km": 6.9
   },
   {
-   "id": "91fbdfe0491da69e",
-   "strada": "A13 Raccordo Porto Garibaldi",
-   "testo": "mezzi spargisale in azione dalle 22:03 del 6 dicembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo Ferrara-SS 16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-12-06T21:04:00Z"
-  },
-  {
    "id": "41c5eb5de7c3f906",
    "strada": "A13 Bologna-Padova",
    "testo": "mezzi spargisale in azione dalle 22:03 del 6 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
@@ -808,23 +864,6 @@
    "lon2": 9.00385,
    "a": "Gropello Cairoli",
    "km": 232.6
-  },
-  {
-   "id": "bce680e20ee7db40",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "tratto chiuso causa lavori dalle 21:04 del 6 alle 04:00 del 7 dicembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Carnia in direzione Tarvisio",
-   "tipo": "chiusura",
-   "quando": "2026-12-06T20:06:00Z",
-   "lat": 46.25239,
-   "lon": 13.10112,
-   "da": "Gemona-Osoppo",
-   "lat2": 46.36698,
-   "lon2": 13.08116,
-   "a": "Carnia",
-   "km": 15.4,
-   "dirlat": 46.5052624,
-   "dirlon": 13.5783734,
-   "dir": "Tarvisio"
   },
   {
    "id": "352c746851f935df",
@@ -1133,60 +1172,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "3c5613da4cfdd41f",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo in fiamme dalle 22:44 del 5 dicembre 2026 tra Svincolo Centro Direzionale e Allacciamento A3 Napoli-Salerno in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:21:00Z",
-   "lat": 40.86983,
-   "lon": 14.32124,
-   "da": "Centro Direzionale",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "f20d6a49f17d141c",
-   "strada": "A25 Torano-Pescara",
-   "testo": "perdita di carico dalle 23:00 del 5 dicembre 2026 tra Svincolo Scafa-Alanno e Svincolo Casauria-Torre De Passeri in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-05T22:01:00Z",
-   "lat": 42.27483,
-   "lon": 14.01393,
-   "da": "Scafa-Alanno",
-   "lat2": 42.2349,
-   "lon2": 13.92111,
-   "a": "Casauria-Torre De Passeri",
-   "km": 10.6,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
-   "id": "f19553d8b36c8f47",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "vento forte dalle 20:52 del 5 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone",
-   "tipo": "meteo",
-   "quando": "2026-12-05T19:53:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone"
-  },
-  {
-   "id": "bdde08771c0edf5b",
-   "strada": "S10 Strada Grande Comunicazione Jonio-Tirreno",
-   "testo": "tratto chiuso, chiusura notturna causa lavori dalle 22:00 del 23 novembre 2026 alle 05:00 del 18 dicembre 2026 tra Svincolo Polistena e Svincolo Mammola",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T17:24:00Z",
-   "lat": 38.41785,
-   "lon": 16.07978,
-   "da": "Polistena",
-   "lat2": 38.3579,
-   "lon2": 16.23222,
-   "a": "Mammola",
-   "km": 17.8
   },
   {
    "id": "aspi551157",
