@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T07:56+00:00",
+ "aggiornato": "2026-12-07T07:57+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,23 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "7c9f189ef6c0b115",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 08:54 del 7 dicembre 2026 tra Svincolo Cava De Tirreni e Barriera Di Nocera Inferiore in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-07T07:56:00Z",
+   "lat": 40.71496,
+   "lon": 14.7025,
+   "da": "Cava De Tirreni",
+   "lat2": 40.7373,
+   "lon2": 14.64041,
+   "a": "Nocera Inferiore",
+   "km": 7.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "1b9b5b7dc7a82508",
    "strada": "A26 Genova-Gravellona Toce",
@@ -20,32 +37,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "f348d75202f6d0fc",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa rimozione ostacolo dalle 08:52 del 7 dicembre 2026 a Svincolo Grottammare in direzione da Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-07T07:53:00Z",
-   "lat": 42.9823,
-   "lon": 13.8621,
-   "da": "Grottammare",
-   "dirlat": 40.6137857,
-   "dirlon": 15.0704184,
-   "dir": "da Pescara"
-  },
-  {
-   "id": "f348d75202f6d0fc",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa rimozione ostacolo dalle 08:52 del 7 dicembre 2026 a Svincolo Grottammare in direzione da Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-07T07:53:00Z",
-   "lat": 42.9823,
-   "lon": 13.8621,
-   "da": "Grottammare",
-   "dirlat": 40.6137857,
-   "dirlon": 15.0704184,
-   "dir": "da Pescara"
   },
   {
    "id": "1a1b8053a2a59c02",
@@ -239,19 +230,6 @@
    "da": "Ferrara Nord"
   },
   {
-   "id": "668d2e8183a17d77",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "perdita di carico causa perdita accidentale dalle 08:40 del 7 dicembre 2026 a Svincolo Grottammare in direzione da Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-07T07:42:00Z",
-   "lat": 42.9823,
-   "lon": 13.8621,
-   "da": "Grottammare",
-   "dirlat": 40.6137857,
-   "dirlon": 15.0704184,
-   "dir": "da Pescara"
-  },
-  {
    "id": "a4057e28c33dbac4",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "personale su strada causa lavori dalle 08:40 alle 09:18 del 7 dicembre 2026 tra Svincolo Agnano e Svincolo Vomero in direzione allacciamento diramazione Capodichino",
@@ -372,40 +350,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "9c95450180d5290b",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa rimozione ostacolo dalle 08:36 del 7 dicembre 2026 tra Svincolo Canosa e Svincolo Andria-Barletta in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-07T07:37:00Z",
-   "lat": 41.24041,
-   "lon": 16.10341,
-   "da": "Canosa",
-   "lat2": 41.25478,
-   "lon2": 16.2882,
-   "a": "Andria-Barletta",
-   "km": 18.6,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "9f297fef731a914f",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "perdita di carico causa perdita accidentale dalle 08:35 del 7 dicembre 2026 tra Svincolo San Benedetto Del Tronto e Svincolo Grottammare in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-07T07:37:00Z",
-   "lat": 42.89536,
-   "lon": 13.89621,
-   "da": "San Benedetto Del Tronto",
-   "lat2": 42.9823,
-   "lon2": 13.8621,
-   "a": "Grottammare",
-   "km": 12.1,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "250d48d79090d426",
@@ -598,23 +542,6 @@
    "testo": "transito temporaneamente sospeso causa corsa podistica dalle 09:00 alle 10:00 del 8 dicembre 2026 a Via del Santellone",
    "tipo": "altro",
    "quando": "2026-12-07T07:31:00Z"
-  },
-  {
-   "id": "c4e3863b3104e7d9",
-   "strada": "A24 Roma-Teramo",
-   "testo": "perdita di carico dalle 08:29 del 7 dicembre 2026 tra Svincolo Tornimparte e Svincolo L aquila Ovest in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-07T07:30:00Z",
-   "lat": 42.25046,
-   "lon": 13.32116,
-   "da": "Tornimparte",
-   "lat2": 42.35923,
-   "lon2": 13.36226,
-   "a": "L aquila Ovest",
-   "km": 15.1,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "dde08939d16a2dd2",
@@ -1026,23 +953,6 @@
    "dir": "Palermo"
   },
   {
-   "id": "89e503b0b4b6bc1a",
-   "strada": "A14 Pescara-Bari",
-   "testo": "perdita di carico dalle 08:00 del 7 dicembre 2026 tra Svincolo Canosa e Svincolo Andria-Barletta in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-07T07:02:00Z",
-   "lat": 41.24041,
-   "lon": 16.10341,
-   "da": "Canosa",
-   "lat2": 41.25478,
-   "lon2": 16.2882,
-   "a": "Andria-Barletta",
-   "km": 18.6,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "22dfd0315f40446a",
    "strada": "SS424 Della Val Cesano",
    "testo": "corsia chiusa causa lavori di manutenzione tra 2,506 km dopo Incrocio Pergola e 5,381 km prima di Incrocio Passo Di S.Savino in direzione Incrocio Cagli - SS3 Flaminia",
@@ -1227,6 +1137,45 @@
    "testo": "rottura nelle condutture d acqua a Via Pontida",
    "tipo": "altro",
    "quando": "2026-12-07T06:47:00Z"
+  },
+  {
+   "id": "713e8b7b9e2d5dc1",
+   "strada": "Bologna Via Giuseppe Giusti",
+   "testo": "rottura nelle condutture d acqua a Via Giuseppe Giusti",
+   "tipo": "altro",
+   "quando": "2026-12-07T06:46:00Z"
+  },
+  {
+   "id": "c8c3f245bb2d3905",
+   "strada": "SS116 Randazzo - Capo D orlando",
+   "testo": "traffico rallentato causa lavori di manutenzione tra 9,182 km dopo Incrocio Naso e 263 m prima di Incrocio Capo D orlando/Incrocio SS113 Sett. Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-07T06:45:00Z",
+   "lat": 38.1221178,
+   "lon": 14.7889805,
+   "da": "Naso",
+   "indicativo": true
+  },
+  {
+   "id": "4e3e469660ab6702",
+   "strada": "Genova Via Innocenzo IV",
+   "testo": "incidente a Via Innocenzo IV",
+   "tipo": "incidente",
+   "quando": "2026-12-07T06:45:00Z"
+  },
+  {
+   "id": "1685394dc1b4af6d",
+   "strada": "Bologna Via Cherubino Ghirardacci",
+   "testo": "rottura nelle condutture d acqua a Via Ernesto Masi",
+   "tipo": "altro",
+   "quando": "2026-12-07T06:44:00Z"
+  },
+  {
+   "id": "1b0ea79e125a91ee",
+   "strada": "SS7 Via Appia",
+   "testo": "traffico rallentato causa materiali dispersi a Incrocio Grottaglie - Raccordo Taranto-Grottaglie in direzione Incrocio P.zza Re di Roma",
+   "tipo": "code",
+   "quando": "2026-12-07T06:43:00Z"
   },
   {
    "id": "aspi551157",
