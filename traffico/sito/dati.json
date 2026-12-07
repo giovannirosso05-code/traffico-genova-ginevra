@@ -1,19 +1,205 @@
 {
- "aggiornato": "2026-12-07T12:57+00:00",
+ "aggiornato": "2026-12-07T13:12+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (239 cantieri)",
-  "Francia": "ok (484 eventi)",
+  "Francia": "ok (482 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "14e0ae0e79dff3b1",
+   "strada": "SS64 Porrettana",
+   "testo": "corsia chiusa causa veicolo in avaria a Incrocio Casoni in direzione Incrocio Pistoia",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T13:11:00Z",
+   "lat": 44.5183528,
+   "lon": 11.3568726,
+   "da": "Casoni",
+   "indicativo": true,
+   "dirlat": 44.0207344,
+   "dirlon": 10.926412,
+   "dir": "Incrocio Pistoia"
+  },
+  {
+   "id": "c60eddb75fc3a4f4",
+   "strada": "Genova Via Alessandro Vallebona",
+   "testo": "traffico rallentato a Via Alessandro Vallebona",
+   "tipo": "code",
+   "quando": "2026-12-07T13:11:00Z"
+  },
+  {
+   "id": "0c3f9f8827a53d57",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 14:08 del 7 dicembre 2026 tra Svincolo Cormano e Svincolo Sesto San Giovanni-Viale Zara in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-07T13:10:00Z",
+   "lat": 45.5381,
+   "lon": 9.16661,
+   "da": "Cormano",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "66d0136c26639386",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada dalle 14:09 del 7 dicembre 2026 tra Svincolo Porto Sant Elpidio e Svincolo Fermo-Porto S.Giorgio in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-07T13:10:00Z",
+   "lat": 43.23204,
+   "lon": 13.76063,
+   "da": "Porto Sant Elpidio",
+   "lat2": 43.1576009,
+   "lon2": 13.8014971,
+   "a": "Fermo-Porto S.Giorgio",
+   "km": 10.7,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "c17c044320420ae0",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 14:07 del 7 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-07T13:08:00Z",
+   "lat": 40.93162,
+   "lon": 14.05343,
+   "da": "Asse Mediano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "dedaa4279b474fac",
+   "strada": "Genova Via 5 Maggio",
+   "testo": "incidente a Via 5 Maggio",
+   "tipo": "incidente",
+   "quando": "2026-12-07T13:04:00Z"
+  },
+  {
+   "id": "a8be0fc7e24c7113",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "divieto di circolazione dei mezzi pesanti , tratto chiuso dalle 06:00 del 9 alle 18:00 del 12 dicembre 2026 tra Incrocio San Gemini Nord e Incrocio Montecastrilli",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T13:04:00Z",
+   "lat": 42.61856,
+   "lon": 12.55347,
+   "da": "San Gemini Nord",
+   "lat2": 42.65733,
+   "lon2": 12.53798,
+   "a": "Montecastrilli",
+   "km": 5.4
+  },
+  {
+   "id": "96de873171db2404",
+   "strada": "A7 Milano-Genova",
+   "testo": "code causa veicolo fermo o in avaria dalle 13:32 del 7 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
+   "tipo": "code",
+   "quando": "2026-12-07T13:03:00Z",
+   "lat": 44.47016,
+   "lon": 8.90954,
+   "da": "Genova Bolzaneto",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "km": 13.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "bc68411bed675774",
+   "strada": "A26 Diramazione Predosa-Bettole",
+   "testo": "veicolo fermo o in avaria dalle 13:55 del 7 dicembre 2026 tra Svincolo Novi Ligure e Allacciamento A26 Ge Voltri-Gravellona T. in direzione A26 Genova Voltri-Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-07T13:02:00Z",
+   "lat": 44.79256,
+   "lon": 8.7352,
+   "da": "Novi Ligure",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "27b21a91949c5240",
+   "strada": "R06 Raccordo Bettolle-Perugia",
+   "testo": "veicolo in avaria a Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra in direzione Raccordo Bettolle",
+   "tipo": "altro",
+   "quando": "2026-12-07T13:01:00Z"
+  },
+  {
+   "id": "78a1ef1581afb8c6",
+   "strada": "SS647 Fondo Valle Del Biferno",
+   "testo": "tratto chiuso a Incrocio Larino E Guglionesi",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T12:59:00Z",
+   "lat": 41.8376049,
+   "lon": 14.9072359,
+   "da": "Larino E Guglionesi",
+   "indicativo": true
+  },
+  {
+   "id": "88d2bf9ce2207ce1",
+   "strada": "SS240 Di Loppio e Val Di Ledro",
+   "testo": "traffico rallentato causa incidente a Incrocio Linfano - SS249 Gardesana Orientale",
+   "tipo": "incidente",
+   "quando": "2026-12-07T12:58:00Z"
+  },
+  {
+   "id": "5c473a661afc7e6a",
+   "strada": "SS623 Del Passo Brasa",
+   "testo": "ghiaccio tra 7,802 km dopo Incrocio Guiglia e 4,429 km prima di Incrocio Castel D aiano",
+   "tipo": "altro",
+   "quando": "2026-12-07T12:57:00Z",
+   "lat": 44.4281931,
+   "lon": 10.9569048,
+   "da": "Guiglia",
+   "lat2": 44.275859,
+   "lon2": 10.999408,
+   "a": "Castel D aiano",
+   "indicativo": true,
+   "km": 20.7
+  },
+  {
+   "id": "f81ac96e5991f445",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "perdita di carico dalle 13:56 del 7 dicembre 2026 tra Svincolo Montopoli In Val D arno e Svincolo Santa Croce Sull arno in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-07T12:57:00Z",
+   "lat": 43.6702986,
+   "lon": 10.7608316,
+   "da": "Montopoli In Val D arno",
+   "lat2": 43.69245,
+   "lon2": 10.78633,
+   "a": "Santa Croce Sull arno",
+   "indicativo": true,
+   "km": 3.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "5acdd7bfd8dd6dee",
+   "strada": "A4 Milano-Brescia",
+   "testo": "perdita di carico causa perdita accidentale dalle 13:56 del 7 dicembre 2026 tra Svincolo Cormano e Svincolo Sesto San Giovanni-Viale Zara in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-07T12:57:00Z",
+   "lat": 45.5381,
+   "lon": 9.16661,
+   "da": "Cormano",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
   {
    "id": "7e2f43e2991609ab",
    "strada": "A14 Bologna-Ancona",
    "testo": "veicolo fermo o in avaria dalle 13:55 del 7 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
    "tipo": "altro",
-   "quando": "2026-12-07T12:56:00Z",
+   "quando": "2026-12-07T12:57:00Z",
    "lat": 44.48067,
    "lon": 11.43326,
    "da": "Bologna San Lazzaro",
@@ -25,6 +211,23 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
+  },
+  {
+   "id": "af8538608aacbc56",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "personale su strada dalle 13:56 del 7 dicembre 2026 tra Svincolo Tarvisio Sud e Svincolo Tarvisio Nord in direzione Tarvisio",
+   "tipo": "altro",
+   "quando": "2026-12-07T12:57:00Z",
+   "lat": 46.5049131,
+   "lon": 13.512443,
+   "da": "Tarvisio Sud",
+   "lat2": 46.5056987,
+   "lon2": 13.6000521,
+   "a": "Tarvisio Nord",
+   "km": 8.0,
+   "dirlat": 46.5052624,
+   "dirlon": 13.5783734,
+   "dir": "Tarvisio"
   },
   {
    "id": "a5486b5bdd43641a",
@@ -109,13 +312,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "c903ad25c0e65da2",
-   "strada": "SS131 Carlo Felice",
-   "testo": "materiali dispersi a Incrocio Florinas",
-   "tipo": "altro",
-   "quando": "2026-12-07T12:45:00Z"
   },
   {
    "id": "0dd12d52e18ba834",
@@ -240,40 +436,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "4df1e94949e0fdab",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "perdita di carico dalle 13:32 del 7 dicembre 2026 tra Svincolo Carpugnino e Svincolo Meina in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-07T12:35:00Z",
-   "lat": 45.85493,
-   "lon": 8.53647,
-   "da": "Carpugnino",
-   "lat2": 45.77517,
-   "lon2": 8.49979,
-   "a": "Meina",
-   "km": 11.2,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "96de873171db2404",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa veicolo fermo o in avaria dalle 13:32 del 7 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
-   "tipo": "code",
-   "quando": "2026-12-07T12:34:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 13.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "ef10f16c4f9dd97f",
@@ -410,19 +572,6 @@
    "dir": "Genova"
   },
   {
-   "id": "13a23375af4d7a4b",
-   "strada": "A13 Bologna-Padova",
-   "testo": "traffico rallentato causa veicolo fermo o in avaria dalle 13:19 del 7 dicembre 2026 tra Svincolo Occhiobello e Svincolo Rovigo Sud - Villa Marzana in direzione Padova",
-   "tipo": "code",
-   "quando": "2026-12-07T12:20:00Z",
-   "lat": 44.92331,
-   "lon": 11.59147,
-   "da": "Occhiobello",
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
    "id": "10ef1400c900d358",
    "strada": "Genova Via Walter Fillak",
    "testo": "incidente a Via Walter Fillak",
@@ -462,23 +611,6 @@
    "indicativo": true
   },
   {
-   "id": "c53f2c16d3c0266e",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 13:05 del 7 dicembre 2026 tra Svincolo Colleferro e Svincolo Anagni - Fiuggi in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-07T12:13:00Z",
-   "lat": 41.74908,
-   "lon": 12.99594,
-   "da": "Colleferro",
-   "lat2": 41.72172,
-   "lon2": 13.11652,
-   "a": "Anagni - Fiuggi",
-   "km": 12.5,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "d4bfb780324e79da",
    "strada": "Vicenza Via Santa Bertilla",
    "testo": "fondo stradale dissestato, guidare con attenzione a Via Santa Bertilla",
@@ -501,20 +633,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "71f812a3853de80c",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "traffico rallentato causa veicolo in avaria a Svincolo S.Ippolito in direzione Incrocio S.Giustino Umbro - SS3 Bis Tiberina",
-   "tipo": "code",
-   "quando": "2026-12-07T12:05:00Z",
-   "lat": 43.6218595,
-   "lon": 13.1558983,
-   "da": "S.Ippolito",
-   "indicativo": true,
-   "dirlat": 43.4655849,
-   "dirlon": 12.227559,
-   "dir": "SS3 Bis Tiberina"
   },
   {
    "id": "c9defccb5515ca95",
@@ -578,13 +696,6 @@
    "quando": "2026-12-07T11:49:00Z"
   },
   {
-   "id": "44c7b99532c7c6ce",
-   "strada": "Roma Piazza Venezia",
-   "testo": "incidente traffico rallentato a Via dei Fori Imperiali",
-   "tipo": "incidente",
-   "quando": "2026-12-07T11:48:00Z"
-  },
-  {
    "id": "77d711eda5cf2b9d",
    "strada": "A4 Brescia-Padova",
    "testo": "code a tratti causa traffico intenso tra Allacciamento Interconnessione A21 e Svincolo Sirmione in direzione Padova",
@@ -607,21 +718,6 @@
    "testo": "incidente traffico rallentato a Via Nizza",
    "tipo": "incidente",
    "quando": "2026-12-07T11:46:00Z"
-  },
-  {
-   "id": "08095b8c8c9080a6",
-   "strada": "SS623 Del Passo Brasa",
-   "testo": "ghiaccio tra 7,802 km dopo Incrocio Guiglia e 3,927 km prima di Incrocio Zocca",
-   "tipo": "altro",
-   "quando": "2026-12-07T11:45:00Z",
-   "lat": 44.4281931,
-   "lon": 10.9569048,
-   "da": "Guiglia",
-   "lat2": 44.3462404,
-   "lon2": 10.9938171,
-   "a": "Zocca",
-   "indicativo": true,
-   "km": 11.5
   },
   {
    "id": "5676759ee7d28381",
@@ -653,19 +749,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "e6e165300f988bc9",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 12:18 del 7 dicembre 2026 tra Svincolo Occhiobello e Svincolo Rovigo Sud - Villa Marzana in direzione Padova",
-   "tipo": "altro",
-   "quando": "2026-12-07T11:37:00Z",
-   "lat": 44.92331,
-   "lon": 11.59147,
-   "da": "Occhiobello",
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "d796f18a7c977133",
@@ -712,13 +795,6 @@
    "a": "Via Goffredo Mameli",
    "indicativo": true,
    "km": 0.1
-  },
-  {
-   "id": "425aa53c8ac2799a",
-   "strada": "A4 Torino-Milano",
-   "testo": "code a tratti causa fiera a Allacciamento Nodo di Pero in direzione Torino",
-   "tipo": "code",
-   "quando": "2026-12-07T11:27:00Z"
   },
   {
    "id": "16f8ec97ca2a47d7",
@@ -850,13 +926,6 @@
    "km": 0.1
   },
   {
-   "id": "55f99de4e7e79a52",
-   "strada": "Roma Via Siculiana",
-   "testo": "incidente traffico rallentato a Via Pettineo",
-   "tipo": "incidente",
-   "quando": "2026-12-07T11:09:00Z"
-  },
-  {
    "id": "1370343977c409cf",
    "strada": "SS589 Dei Laghi Di Avigliana",
    "testo": "senso unico alternato causa lavori dalle 07:00 del 10 alle 18:00 del 11 dicembre 2026 tra Incrocio Avigliana - SS25 Del Moncenisio e Incrocio Trana",
@@ -930,13 +999,6 @@
    "indicativo": true
   },
   {
-   "id": "baf895e6f272664f",
-   "strada": "Roma Via Attilio Gritti",
-   "testo": "incidente traffico rallentato a Via Giacomo Peroni",
-   "tipo": "incidente",
-   "quando": "2026-12-07T10:57:00Z"
-  },
-  {
    "id": "47dd5dfbd3d50f48",
    "strada": "SS337 Della Val Vigezzo",
    "testo": "senso unico alternato causa lavori dalle 07:00 del 14 alle 17:00 del 22 dicembre 2026 tra Incrocio Masera e Incrocio Druogno",
@@ -980,13 +1042,6 @@
    "a": "Piazza Borgo Dora",
    "indicativo": true,
    "km": 0.4
-  },
-  {
-   "id": "ea31cadb4a64bf64",
-   "strada": "Genova Via Guido Poli",
-   "testo": "incidente a Via Guido Poli",
-   "tipo": "incidente",
-   "quando": "2026-12-07T10:45:00Z"
   },
   {
    "id": "5b5d81e789962cf7",
@@ -1158,30 +1213,6 @@
    "dir": "Catania"
   },
   {
-   "id": "a01417c0ada2e7f3",
-   "strada": "SS336 Dell aeroporto Della Malpensa",
-   "testo": "corsia chiusa causa veicolo in avaria a Incrocio Gallarate - SS341 Gallaratese in direzione Incrocio SS232",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T10:21:00Z"
-  },
-  {
-   "id": "5038dcadcfcbac14",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa lavori dalle 10:56 del 7 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-07T10:19:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 13.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "502d6684a3705e7f",
    "strada": "SP104 Strada Provinciale 104 delle Quadrate",
    "testo": "senso unico alternato causa lavori dalle 07:30 del 9 alle 17:30 del 14 dicembre 2026 tra SP83 e Strada Provinciale 71 Fersina - Avisio",
@@ -1191,19 +1222,6 @@
    "lon2": 11.2070696,
    "a": "Strada Provinciale 71 Fersina - Avisio",
    "indicativo": true
-  },
-  {
-   "id": "f4f34c43437f5cc0",
-   "strada": "SS16 Adriatica",
-   "testo": "lavori di manutenzione tra 671 m prima di Incrocio Molfetta-Sp112 Terlizzi-Molfetta e 1,705 km dopo Molfetta-Zona Industriale in direzione Incrocio Padova",
-   "tipo": "lavori",
-   "quando": "2026-12-07T10:09:00Z",
-   "lat2": 41.20799,
-   "lon2": 16.55901,
-   "a": "Molfetta-Zona Industriale",
-   "dirlat": 45.6260662,
-   "dirlon": 11.8835439,
-   "dir": "Incrocio Padova"
   },
   {
    "id": "5e802019d343063f",
@@ -10682,36 +10700,6 @@
    "paese": "Francia",
    "lat2": 47.56841,
    "lon2": -1.63354
-  },
-  {
-   "id": "29aaecc1773822c9",
-   "strada": "N164 (Francia)",
-   "testo": "lavori dalle 09:31 del 7 dicembre 2026 alle 14:00 del 7 dicembre 2026 · Da 3619 m a ovest di Le Moustoir fino a 4782 m a est di Pont-Triffen · Direzione Chateaulin (da Rennes)",
-   "tipo": "lavori",
-   "quando": "2026-12-07T09:35:53.073+01:00",
-   "corsie": "",
-   "inizio": "2026-12-07T09:31:55.032000+01:00",
-   "fine": "2026-12-07T14:00:00+01:00",
-   "lat": 48.24474,
-   "lon": -3.65669,
-   "paese": "Francia",
-   "lat2": 48.25954,
-   "lon2": -3.58139
-  },
-  {
-   "id": "e0923396d89f08d2",
-   "strada": "N164 (Francia)",
-   "testo": "lavori dalle 09:31 del 7 dicembre 2026 alle 14:00 del 7 dicembre 2026 · Da 3619 m a ovest di Le Moustoir fino a 4782 m a est di Pont-Triffen · Direzione Chateaulin (da Rennes)",
-   "tipo": "lavori",
-   "quando": "2026-12-07T09:35:53.073+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-07T09:31:55.032000+01:00",
-   "fine": "2026-12-07T14:00:00+01:00",
-   "lat": 48.24474,
-   "lon": -3.65669,
-   "paese": "Francia",
-   "lat2": 48.25954,
-   "lon2": -3.58139
   },
   {
    "id": "9d695e87662e7cdd",
