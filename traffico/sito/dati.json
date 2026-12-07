@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T01:24+00:00",
+ "aggiornato": "2026-12-07T01:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,84 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "fe08e015b663e8b5",
+   "strada": "SS94 Del Varco Di Pietrastretta",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Balvano Raccordo Sicignano-Potenza e Incrocio Valico Del Marmo",
+   "tipo": "code",
+   "quando": "2026-12-07T01:39:00Z",
+   "lat": 40.6174535,
+   "lon": 15.5722121,
+   "da": "Balvano Raccordo Sicignano-Potenza"
+  },
+  {
+   "id": "f1d1039855d4b2c6",
+   "strada": "SS50 Del Grappa E Del Passo Rolle",
+   "testo": "mezzi spargisale in azione tra 7,353 km dopo Incrocio S.Giustina Bellunese e 8,091 km prima di Incrocio Arten - SS141 Strada Cadorna",
+   "tipo": "altro",
+   "quando": "2026-12-07T01:35:00Z"
+  },
+  {
+   "id": "b82f0606e618d572",
+   "strada": "A1 Milano-Bologna",
+   "testo": "perdita di carico dalle 02:32 del 7 dicembre 2026 tra Allacciamento Fiorenzuola e Svincolo Fidenza in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-07T01:33:00Z",
+   "lat": 44.95754,
+   "lon": 9.91092,
+   "da": "Fiorenzuola",
+   "lat2": 44.88795,
+   "lon2": 10.09872,
+   "a": "Fidenza",
+   "km": 20.0,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "290b4a4950152cd8",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 22:17 del 6 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo SS33 Del Sempione",
+   "tipo": "altro",
+   "quando": "2026-12-07T01:33:00Z",
+   "lat": 44.7632379,
+   "lon": 8.647828,
+   "da": "Predosa-Bettole"
+  },
+  {
+   "id": "1a8a8d42d4a13b96",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa incidente dalle 02:32 del 7 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
+   "tipo": "incidente",
+   "quando": "2026-12-07T01:33:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.66408,
+   "lon2": 11.45984,
+   "a": "Incisa - Reggello",
+   "km": 18.4,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "893d0284fb712e56",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa incidente dalle 02:31 del 7 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Valdarno in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-07T01:32:00Z",
+   "lat": 43.74045,
+   "lon": 11.28486,
+   "da": "Firenze Sud",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 37.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "5affc41a1a52b517",
    "strada": "A1 Firenze-Roma",
@@ -111,21 +189,6 @@
    "lon2": 8.69971,
    "a": "Alessandria Est",
    "km": 28.0
-  },
-  {
-   "id": "b7238546680bca76",
-   "strada": "A7 Milano-Genova",
-   "testo": "mezzi spargisale in azione dalle 22:17 del 6 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Busalla",
-   "tipo": "altro",
-   "quando": "2026-12-07T00:58:00Z",
-   "lat": 44.7255798,
-   "lon": 8.8547001,
-   "da": "Serravalle Scrivia",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "indicativo": true,
-   "km": 22.9
   },
   {
    "id": "a138cf92a341515e",
@@ -274,17 +337,6 @@
    "km": 103.3
   },
   {
-   "id": "f80c48a253f20d9c",
-   "strada": "SS299 Di Alagna",
-   "testo": "mezzi spargisale in azione tra 2 km dopo Incrocio Novara - SS11 Padana Superiore e 664 m prima di Incrocio Romagnano Sesia A26 Ge-Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-07T00:19:00Z",
-   "lat": 45.4398773,
-   "lon": 8.6758677,
-   "da": "Novara - SS11 Padana Superiore",
-   "indicativo": true
-  },
-  {
    "id": "0b1fd5d3308ee542",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "obbligo catene a bordo o pneumatici da neve dalle 00:00 del 15 novembre 2026 alle 23:59 del 15 aprile 2027 tra Svincolo Cosenza e Svincolo S.Mango D aquino",
@@ -348,20 +400,6 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
-  },
-  {
-   "id": "93296d029a7536c6",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "mezzi spargisale in azione dalle 21:31 del 6 dicembre 2026 tra Svincolo Firenze e Svincolo Empoli Ovest",
-   "tipo": "altro",
-   "quando": "2026-12-07T00:02:00Z",
-   "lat": 43.77877,
-   "lon": 10.33924,
-   "da": "Firenze",
-   "lat2": 43.70695,
-   "lon2": 10.89284,
-   "a": "Empoli Ovest",
-   "km": 54.2
   },
   {
    "id": "d30d52fc0ccad147",
@@ -507,13 +545,6 @@
    "quando": "2026-12-06T21:19:00Z"
   },
   {
-   "id": "01e7f9137508ec63",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:17 del 6 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo SS33 Del Sempione",
-   "tipo": "altro",
-   "quando": "2026-12-06T21:18:00Z"
-  },
-  {
    "id": "7dd45ccf7b18d111",
    "strada": "A14 Bari-Taranto",
    "testo": "pioggia dalle 22:14 del 6 dicembre 2026 tra Svincolo Trani e Svincolo Gioia Del Colle",
@@ -642,20 +673,6 @@
    "dirlat": 46.5052624,
    "dirlon": 13.5783734,
    "dir": "Tarvisio"
-  },
-  {
-   "id": "1257844dceb51d7e",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 20:04 del 6 dicembre 2026 tra Svincolo Piacenza Nord e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-12-06T19:11:00Z",
-   "lat": 45.03488,
-   "lon": 9.13096,
-   "da": "Piacenza Nord",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 132.6
   },
   {
    "id": "352c746851f935df",
@@ -1167,13 +1184,6 @@
    "lat": 46.36329,
    "lon": 13.07496,
    "da": "Tolmezzo"
-  },
-  {
-   "id": "16d25c85d45484da",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 23:00 del 9 alle 05:00 del 10 dicembre 2026 a Allacciamento A1 Milano-Napoli in direzione Milano provenendo da A8",
-   "tipo": "chiusura",
-   "quando": "2026-12-05T14:47:00Z"
   },
   {
    "id": "aspi551157",
