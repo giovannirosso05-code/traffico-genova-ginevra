@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T00:54+00:00",
+ "aggiornato": "2026-12-07T01:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,14 +9,33 @@
  },
  "eventi": [
   {
-   "id": "8d1d85d771b2942e",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "rampa di accesso chiusa causa perdita di carico dalle 01:34 del 7 dicembre 2026 a Svincolo Candela",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T00:53:00Z",
-   "lat": 41.15044,
-   "lon": 15.52224,
-   "da": "Candela"
+   "id": "4dc4cb30390c037c",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Felizzano e Svincolo Alessandria Est",
+   "tipo": "meteo",
+   "quando": "2026-12-07T01:03:00Z",
+   "lat": 44.90881,
+   "lon": 8.40392,
+   "da": "Felizzano",
+   "lat2": 44.92421,
+   "lon2": 8.69971,
+   "a": "Alessandria Est",
+   "km": 28.0
+  },
+  {
+   "id": "b7238546680bca76",
+   "strada": "A7 Milano-Genova",
+   "testo": "mezzi spargisale in azione dalle 22:17 del 6 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Busalla",
+   "tipo": "altro",
+   "quando": "2026-12-07T00:58:00Z",
+   "lat": 44.7255798,
+   "lon": 8.8547001,
+   "da": "Serravalle Scrivia",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "indicativo": true,
+   "km": 22.9
   },
   {
    "id": "a138cf92a341515e",
@@ -142,16 +161,6 @@
    "a": "Stanghella",
    "indicativo": true,
    "km": 8.2
-  },
-  {
-   "id": "2dd382cdc55e177a",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "perdita di carico dalle 01:25 del 7 dicembre 2026 a Svincolo Candela",
-   "tipo": "altro",
-   "quando": "2026-12-07T00:27:00Z",
-   "lat": 41.15044,
-   "lon": 15.52224,
-   "da": "Candela"
   },
   {
    "id": "6849f7ba08e2d8ac",
@@ -393,17 +402,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "345fac60c09290b6",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "mezzi spargisale in azione dalle 22:46 del 6 dicembre 2026 tra Barriera Di Ugovizza-Tarvisio e Svincolo Dogana Di Coccau-Confine Di Stato",
-   "tipo": "altro",
-   "quando": "2026-12-06T21:48:00Z",
-   "lat": 46.502968,
-   "lon": 13.4951477,
-   "da": "Ugovizza-Tarvisio",
-   "indicativo": true
-  },
-  {
    "id": "f1b6fa4a6754ee18",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia a banchi tra Svincolo Cremona e Svincolo Manerbio",
@@ -447,21 +445,6 @@
    "testo": "mezzi spargisale in azione dalle 22:17 del 6 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo SS33 Del Sempione",
    "tipo": "altro",
    "quando": "2026-12-06T21:18:00Z"
-  },
-  {
-   "id": "a96f9929cc7baa11",
-   "strada": "A7 Milano-Genova",
-   "testo": "mezzi spargisale in azione dalle 22:17 del 6 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Genova Bolzaneto",
-   "tipo": "altro",
-   "quando": "2026-12-06T21:18:00Z",
-   "lat": 44.7255798,
-   "lon": 8.8547001,
-   "da": "Serravalle Scrivia",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "indicativo": true,
-   "km": 34.5
   },
   {
    "id": "7dd45ccf7b18d111",
@@ -1168,6 +1151,33 @@
    "lat": 46.36698,
    "lon": 13.08116,
    "da": "Carnia"
+  },
+  {
+   "id": "b6e3b2db8593a6b5",
+   "strada": "A21 Torino-Brescia",
+   "testo": "lavori tra 8,12 km prima di Svincolo Alessandria Est e 898 m dopo Svincolo Alessandria Ovest in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-05T12:30:00Z",
+   "lat": 44.92421,
+   "lon": 8.69971,
+   "da": "Alessandria Est",
+   "lat2": 44.93857,
+   "lon2": 8.58071,
+   "a": "Alessandria Ovest",
+   "km": 11.4,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "de7a73b836562986",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 00:00 alle 05:00 del 11 dicembre 2026 tra Allacciamento Tangenziale Est Di Milano e Svincolo Sesto S.Giovanni Sud: Cologno M. in direzione A8",
+   "tipo": "chiusura",
+   "quando": "2026-12-05T12:03:00Z",
+   "lat": 45.34132,
+   "lon": 9.32065,
+   "da": "Tangenziale Est Di Milano"
   },
   {
    "id": "aspi551157",
