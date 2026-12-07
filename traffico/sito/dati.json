@@ -1,13 +1,348 @@
 {
- "aggiornato": "2026-12-07T08:42+00:00",
+ "aggiornato": "2026-12-07T08:57+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (245 cantieri)",
+  "Autostrade (cantieri)": "ok (247 cantieri)",
   "Francia": "ok (462 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "36b0fa981a9d9c8a",
+   "strada": "A4 Torino-Milano",
+   "testo": "veicolo in avaria in entrata a Svincolo Rho in direzione 1",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:56:00Z",
+   "lat": 45.50812,
+   "lon": 9.02329,
+   "da": "Rho"
+  },
+  {
+   "id": "d43e891e1bfa333d",
+   "strada": "A4 Torino-Milano",
+   "testo": "code a tratti causa fiera tra Svincolo Pero - Diramazione Molino Dorino e Allacciamento Nodo di Pero in direzione Torino",
+   "tipo": "code",
+   "quando": "2026-12-07T08:56:00Z"
+  },
+  {
+   "id": "33ee5528007c2169",
+   "strada": "Verona Via Ponte Florio",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 08:00 alle 11:30 del 8 dicembre 2026 tra Via Antonio da Legnago e Contrada Campagnola",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:55:00Z",
+   "lat": 45.4483452,
+   "lon": 11.037831,
+   "da": "Via Antonio da Legnago",
+   "lat2": 45.468516,
+   "lon2": 11.0423781,
+   "a": "Contrada Campagnola",
+   "indicativo": true,
+   "km": 2.7
+  },
+  {
+   "id": "100c1cef4a20c547",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "code per 1 km causa traffico intenso tra Allacciamento A4 Torino-Trieste: V.Le Certosa e Svincolo SS33 Del Sempione: Rho-Pero in direzione Allacciamento A8 Milano-Varese",
+   "tipo": "code",
+   "quando": "2026-12-07T08:55:00Z"
+  },
+  {
+   "id": "69bb133464fd16fc",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 09:51 del 7 dicembre 2026 tra Svincolo Orvieto e Svincolo Chiusi-Chianciano in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T08:53:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 43.00708,
+   "lon2": 11.91386,
+   "a": "Chiusi-Chianciano",
+   "km": 45.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "1612bac7b6f5603e",
+   "strada": "Verona Via Antonio da Legnago",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 08:00 alle 11:30 del 8 dicembre 2026 tra Via San Michele e Via Ponte Florio",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:53:00Z",
+   "lat": 45.4420276,
+   "lon": 11.0447828,
+   "da": "Via San Michele",
+   "lat2": 45.4535091,
+   "lon2": 11.0494689,
+   "a": "Via Ponte Florio",
+   "indicativo": true,
+   "km": 1.6
+  },
+  {
+   "id": "b86211ca2d1589dd",
+   "strada": "Genova Via Giorgio Perlasca",
+   "testo": "veicolo in avaria possibili rallentamenti a Via Giorgio Perlasca",
+   "tipo": "code",
+   "quando": "2026-12-07T08:52:00Z"
+  },
+  {
+   "id": "80e7b11c7790cc4c",
+   "strada": "SP128(TO) di Pessione",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 23 novembre alle 23:59 del 18 dicembre 2026 tra Incrocio Poirino e Incrocio SP120-Localita Pessione",
+   "tipo": "lavori",
+   "quando": "2026-12-07T08:52:00Z",
+   "lat": 44.920845,
+   "lon": 7.846928,
+   "da": "Poirino",
+   "indicativo": true
+  },
+  {
+   "id": "948a47782e3c426f",
+   "strada": "Verona Via San Michele",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 08:00 alle 11:30 del 8 dicembre 2026 tra Via Banchette e Via Antonio da Legnago",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:51:00Z"
+  },
+  {
+   "id": "697e15b2f74b8da4",
+   "strada": "A19 Palermo-Catania",
+   "testo": "traffico rallentato causa veicolo in avaria a Svincolo Enna in direzione Catania",
+   "tipo": "code",
+   "quando": "2026-12-07T08:51:00Z",
+   "lat": 37.57858,
+   "lon": 14.29783,
+   "da": "Enna",
+   "dirlat": 37.5023612,
+   "dirlon": 15.0873718,
+   "dir": "Catania"
+  },
+  {
+   "id": "1fbb4af44de300a2",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 09:48 del 7 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:51:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 15.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "5790745ddcf79ca9",
+   "strada": "SS131 Carlo Felice",
+   "testo": "corsia chiusa a Incrocio Variante Di Nuraminis in direzione Incrocio Cagliari",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T08:49:00Z"
+  },
+  {
+   "id": "179f1a130482d3bf",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada dalle 09:46 del 7 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Ferrara Sud in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:48:00Z",
+   "lat2": 44.79482,
+   "lon2": 11.55278,
+   "a": "Ferrara Sud",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "3dcd3bfa6a9f726e",
+   "strada": "SS263 Di Val Di Foro E Di Bocca Di Valle",
+   "testo": "corsia chiusa tra 872 m dopo Incrocio Miglianico/Ripa Teatina e 8,489 km prima di Incrocio Vacri in direzione Incrocio Corpi Santi - SS84 Frentana",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T08:47:00Z",
+   "lat2": 42.2977539,
+   "lon2": 14.2328169,
+   "a": "Vacri",
+   "indicativo": true,
+   "dirlat": 42.2302372,
+   "dirlon": 14.4007951,
+   "dir": "SS84 Frentana"
+  },
+  {
+   "id": "54c3f5292363c029",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 09:45 del 7 dicembre 2026 tra Svincolo Castel S.Pietro e Allacciamento Diramazione Per Ravenna in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:47:00Z",
+   "lat": 43.3197151,
+   "lon": 13.1301735,
+   "da": "Castel S.Pietro",
+   "lat2": 44.4107202,
+   "lon2": 12.1078116,
+   "a": "Per Ravenna",
+   "indicativo": true,
+   "km": 175.7,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "1bf182024634a318",
+   "strada": "A25 Torano-Pescara",
+   "testo": "personale su strada causa rimozione ostacolo dalle 09:45 del 7 dicembre 2026 tra Svincolo Bussi-Popoli e Svincolo Casauria-Torre De Passeri in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:47:00Z",
+   "lat": 42.19734,
+   "lon": 13.85764,
+   "da": "Bussi-Popoli",
+   "lat2": 42.2349,
+   "lon2": 13.92111,
+   "a": "Casauria-Torre De Passeri",
+   "km": 8.0,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "c929b48857899a2c",
+   "strada": "A25 Torano-Pescara",
+   "testo": "perdita di carico dalle 09:44 del 7 dicembre 2026 tra Svincolo Bussi-Popoli e Svincolo Casauria-Torre De Passeri in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:46:00Z",
+   "lat": 42.19734,
+   "lon": 13.85764,
+   "da": "Bussi-Popoli",
+   "lat2": 42.2349,
+   "lon2": 13.92111,
+   "a": "Casauria-Torre De Passeri",
+   "km": 8.0,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "26ea4950fc2b6514",
+   "strada": "A4 Milano-Brescia",
+   "testo": "code causa traffico intenso dalle 09:44 del 7 dicembre 2026 a Svincolo Bergamo in direzione da Milano",
+   "tipo": "code",
+   "quando": "2026-12-07T08:46:00Z",
+   "lat": 45.73836,
+   "lon": 9.75989,
+   "da": "Bergamo",
+   "dirlat": 45.4641669,
+   "dirlon": 9.1916121,
+   "dir": "da Milano"
+  },
+  {
+   "id": "6cd5b396fe5e43bc",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada dalle 09:44 del 7 dicembre 2026 tra Svincolo Pedaso e Svincolo Grottammare in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:46:00Z",
+   "lat": 43.0948,
+   "lon": 13.83754,
+   "da": "Pedaso",
+   "lat2": 42.9823,
+   "lon2": 13.8621,
+   "a": "Grottammare",
+   "km": 15.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "64f5c68dae081e94",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 09:42 del 7 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Altedo in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:45:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.69033,
+   "lon2": 11.48172,
+   "a": "Altedo",
+   "km": 15.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "48cf7528e721238d",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 09:29 del 7 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Fadalto-Lago Di S.Croce in direzione Belluno",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:45:00Z",
+   "lat": 46.01662,
+   "lon": 12.28511,
+   "da": "Vittorio Veneto Nord",
+   "lat2": 46.0740572,
+   "lon2": 12.3397433,
+   "a": "Fadalto-Lago Di S.Croce",
+   "km": 9.2,
+   "dirlat": 46.2805407,
+   "dirlon": 12.0789137,
+   "dir": "Belluno"
+  },
+  {
+   "id": "04f01d0b7f0c0bff",
+   "strada": "Verona Via Banchette",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 08:00 alle 11:30 del 8 dicembre 2026 tra Via Montelungo e Via San Michele",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:44:00Z",
+   "lat2": 44.880373,
+   "lon2": 7.322774,
+   "a": "Via San Michele",
+   "indicativo": true
+  },
+  {
+   "id": "aed731046b76c4c9",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "personale su strada causa rimozione ostacolo dalle 09:42 del 7 dicembre 2026 a Svincolo Pozzuoli-Via Campana in direzione allacciamento diramazione Capodichino",
+   "tipo": "altro",
+   "quando": "2026-12-07T08:44:00Z",
+   "lat": 40.83934,
+   "lon": 14.11447,
+   "da": "Pozzuoli-Via Campana"
+  },
+  {
+   "id": "8e66848015424928",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 09:41 alle 10:26 del 7 dicembre 2026 tra Svincolo Livorno - Raccordo Per Livorno e Svincolo Collesalvetti/Sgc Fi-Pi-Li in direzione Rosignano",
+   "tipo": "lavori",
+   "quando": "2026-12-07T08:43:00Z"
+  },
+  {
+   "id": "e3ea0520306f631f",
+   "strada": "SP115 Via Valle Miglioretti",
+   "testo": "senso unico alternato causa lavori dalle 07:30 del 7 alle 19:00 del 31 dicembre 2026 a Via Tetti Broglia",
+   "tipo": "lavori",
+   "quando": "2026-12-07T08:42:00Z"
+  },
+  {
+   "id": "e5c13f44d4f40397",
+   "strada": "SS16 Adriatica",
+   "testo": "traffico rallentato a Incrocio Bari (tangenziale) in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
+   "tipo": "code",
+   "quando": "2026-12-07T08:41:00Z"
+  },
+  {
+   "id": "d2e9a79debdc1148",
+   "strada": "A4 Diramazione Opicina-Fernetti",
+   "testo": "code causa regolazione del traffico a Svincolo Fernetti-Confine Con La Slovenia in direzione Fernetti",
+   "tipo": "code",
+   "quando": "2026-12-07T08:41:00Z"
+  },
+  {
+   "id": "89742c76df622901",
+   "strada": "SS129 Bis Trasversale Sarda",
+   "testo": "corsia chiusa tra 2,818 km dopo Incrocio Suini/Incrocio SS292 Nord Occidentale Sarda e 2,824 km prima di Incrocio Bosa",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T08:41:00Z",
+   "lat2": 40.29813,
+   "lon2": 8.77816,
+   "a": "Bosa"
+  },
   {
    "id": "c78dd4061c944473",
    "strada": "A4 Torino-Milano",
@@ -29,13 +364,6 @@
    "quando": "2026-12-07T08:40:00Z"
   },
   {
-   "id": "9a0e368f27dbc9bb",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa traffico intenso dalle 09:37 del 7 dicembre 2026 tra Allacciamento A12 Genova-Rosignano e Allacciamento A10 Genova-Ventimiglia in direzione Genova",
-   "tipo": "code",
-   "quando": "2026-12-07T08:40:00Z"
-  },
-  {
    "id": "602d43df8205bfcd",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 09:35 del 7 dicembre 2026 tra Svincolo L aquila Ovest e Svincolo L aquila Est in direzione Teramo",
@@ -51,32 +379,6 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
-  },
-  {
-   "id": "8ce1881fd33a9d0d",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "veicolo fermo o in avaria dalle 09:36 del 7 dicembre 2026 tra Svincolo Senigallia e Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-07T08:38:00Z",
-   "lat": 43.70285,
-   "lon": 13.21112,
-   "da": "Senigallia",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "44ea1ed279940c19",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "traffico rallentato dalle 09:36 del 7 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo A1 Firenze Scandicci in direzione Firenze",
-   "tipo": "code",
-   "quando": "2026-12-07T08:38:00Z",
-   "lat": 43.77747,
-   "lon": 11.16126,
-   "da": "Firenze Scandicci",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "c509a5cde30934dd",
@@ -100,24 +402,10 @@
    "quando": "2026-12-07T08:37:00Z"
   },
   {
-   "id": "898866c800a75d19",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "animali morti a Svincolo Perugia Est-Piscille in direzione Perugia",
-   "tipo": "altro",
-   "quando": "2026-12-07T08:37:00Z"
-  },
-  {
    "id": "4feb049d0b95e710",
    "strada": "SP123 Via San Felice",
    "testo": "senso unico alternato causa lavori dalle 07:30 del 7 alle 19:00 del 31 dicembre 2026 tra Strada Chieri Pecetto e Via San Felice, 76 e 78",
    "tipo": "lavori",
-   "quando": "2026-12-07T08:36:00Z"
-  },
-  {
-   "id": "68a4d97087204ebb",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "code causa traffico intenso a Svincolo SS33 Del Sempione: Rho-Pero in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "code",
    "quando": "2026-12-07T08:36:00Z"
   },
   {
@@ -176,23 +464,6 @@
    "quando": "2026-12-07T08:33:00Z"
   },
   {
-   "id": "3046e00106429005",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "personale su strada dalle 09:32 del 7 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-07T08:33:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
    "id": "b7741007d0fc7951",
    "strada": "SP124(TO) di Pecetto",
    "testo": "senso unico alternato causa lavori dalle 07:30 del 7 alle 19:00 del 31 dicembre 2026 tra Incrocio Eremo e Incrocio Pecetto Torinese",
@@ -226,30 +497,6 @@
    "testo": "incidente a Via Aldo Moro",
    "tipo": "incidente",
    "quando": "2026-12-07T08:31:00Z"
-  },
-  {
-   "id": "48cf7528e721238d",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "veicolo fermo o in avaria dalle 09:29 del 7 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Fadalto-Lago Di S.Croce in direzione Belluno",
-   "tipo": "altro",
-   "quando": "2026-12-07T08:31:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord",
-   "lat2": 46.0740572,
-   "lon2": 12.3397433,
-   "a": "Fadalto-Lago Di S.Croce",
-   "km": 9.2,
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
-  },
-  {
-   "id": "c1964b837f51dec3",
-   "strada": "SS16 Adriatica",
-   "testo": "traffico rallentato a Aeroporto in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
-   "tipo": "code",
-   "quando": "2026-12-07T08:29:00Z"
   },
   {
    "id": "c88e240845acd210",
@@ -323,30 +570,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "223987327c3b8ee1",
-   "strada": "A4 Torino-Milano",
-   "testo": "code a tratti causa fiera a Allacciamento Nodo di Pero in direzione MI- PERO",
-   "tipo": "code",
-   "quando": "2026-12-07T08:23:00Z"
-  },
-  {
-   "id": "e074547c88d474b9",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada dalle 09:22 del 7 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Pedaso in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-07T08:23:00Z",
-   "lat": 43.1576009,
-   "lon": 13.8014971,
-   "da": "Fermo-Porto S.Giorgio",
-   "lat2": 43.0948,
-   "lon2": 13.83754,
-   "a": "Pedaso",
-   "km": 9.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "748b2821e3f10550",
@@ -450,23 +673,6 @@
    "dir": "Roma"
   },
   {
-   "id": "9df387faba46f497",
-   "strada": "A24 Roma-Teramo",
-   "testo": "perdita di carico dalle 09:07 del 7 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo Tornimparte in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-07T08:10:00Z",
-   "lat": 42.17292,
-   "lon": 13.28013,
-   "da": "Valle Del Salto",
-   "lat2": 42.25046,
-   "lon2": 13.32116,
-   "a": "Tornimparte",
-   "km": 11.1,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "783bda866cdf5b30",
    "strada": "A16 Napoli-Canosa",
    "testo": "veicolo fermo o in avaria dalle 09:09 del 7 dicembre 2026 a Svincolo Cerignola",
@@ -542,19 +748,6 @@
    "testo": "manifestazione dalle 08:00 del 7 dicembre 2026 a Largo della Libertà",
    "tipo": "altro",
    "quando": "2026-12-07T08:05:00Z"
-  },
-  {
-   "id": "ff93c86b529e451b",
-   "strada": "A21 Torino-Brescia",
-   "testo": "pedoni a Svincolo Asti Ovest in direzione Brescia",
-   "tipo": "altro",
-   "quando": "2026-12-07T08:04:00Z",
-   "lat": 44.90985,
-   "lon": 8.17856,
-   "da": "Asti Ovest",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "e314d0cf6330e6b1",
@@ -954,24 +1147,6 @@
    "indicativo": true
   },
   {
-   "id": "79b4bf81ef73a109",
-   "strada": "SS620 Del Passo Di Lavaze",
-   "testo": "senso unico alternato causa lavori dalle 08:00 del 9 alle 17:00 del 11 dicembre 2026 tra Incrocio Ponte Nova - SS241 Di Val D ega e Incrocio Novale",
-   "tipo": "lavori",
-   "quando": "2026-12-07T07:32:00Z",
-   "lat2": 46.38721,
-   "lon2": 11.4960546,
-   "a": "Novale",
-   "indicativo": true
-  },
-  {
-   "id": "f853db424c2052bd",
-   "strada": "Brescia Via del Santellone",
-   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 09:00 alle 10:00 del 8 dicembre 2026 a Via Badia",
-   "tipo": "altro",
-   "quando": "2026-12-07T07:32:00Z"
-  },
-  {
    "id": "3a992fb5c06c1110",
    "strada": "Brescia Via Badia",
    "testo": "transito temporaneamente sospeso causa corsa podistica dalle 09:00 alle 10:00 del 8 dicembre 2026 tra Via Fortunato Canevali e Via del Santellone",
@@ -979,166 +1154,11 @@
    "quando": "2026-12-07T07:32:00Z"
   },
   {
-   "id": "8fefc23a9969d2aa",
-   "strada": "SS28 Del Colle Di Nava",
-   "testo": "lavori di manutenzione tra 831 m dopo Incrocio Colle Di Nava e 212 m prima di Incrocio Cosio Di Arroscia B.",
-   "tipo": "lavori",
-   "quando": "2026-12-07T07:31:00Z",
-   "lat": 44.0849042,
-   "lon": 7.8728783,
-   "da": "Colle Di Nava",
-   "lat2": 44.0771225,
-   "lon2": 7.8330076,
-   "a": "Cosio Di Arroscia B",
-   "indicativo": true,
-   "km": 4.0
-  },
-  {
-   "id": "cf871218cf6eb53d",
-   "strada": "Brescia Via Badia",
-   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 09:00 alle 10:00 del 8 dicembre 2026 a Via del Santellone",
-   "tipo": "altro",
-   "quando": "2026-12-07T07:31:00Z"
-  },
-  {
-   "id": "dde08939d16a2dd2",
-   "strada": "A29 Palermo-Mazara Del Vallo",
-   "testo": "lavori di manutenzione tra 934 m prima di Svincolo Partinico e 4,512 km dopo Svincolo Terrasini in direzione Palermo",
-   "tipo": "lavori",
-   "quando": "2026-12-07T07:29:00Z",
-   "lat": 38.07313,
-   "lon": 13.08953,
-   "da": "Partinico",
-   "lat2": 38.13614,
-   "lon2": 13.07876,
-   "a": "Terrasini",
-   "km": 8.5,
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
-  },
-  {
-   "id": "21b26e928a46229a",
-   "strada": "SS407 Basentana",
-   "testo": "corsia chiusa causa lavori di manutenzione tra 5,368 km prima di Incrocio Brindisi Montagna e 3,712 km dopo Svincolo Melfi - SS658 in direzione Incrocio Staz. Di Vaglio Basilicata - SS7 Appia",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T07:29:00Z",
-   "lat": 40.61373,
-   "lon": 15.95296,
-   "da": "Brindisi Montagna",
-   "dirlat": 41.2904769,
-   "dirlon": 13.5323082,
-   "dir": "SS7 Appia"
-  },
-  {
-   "id": "fee1fbe38e4c44dd",
-   "strada": "SS188 Centro Occidentale Sicula",
-   "testo": "lavori di manutenzione tra 200 m dopo Incrocio Partanna e 5,04 km prima di Incrocio Giuliana in direzione Incrocio Lercara Friddi",
-   "tipo": "lavori",
-   "quando": "2026-12-07T07:29:00Z",
-   "lat": 37.727841,
-   "lon": 12.88854,
-   "da": "Partanna",
-   "indicativo": true
-  },
-  {
    "id": "65ec4b28e5dd103a",
    "strada": "SS16 Adriatica",
    "testo": "chiusura complanare causa lavori dalle 06:00 del 10 dicembre 2026 alle 16:00 del 26 febbraio 2027 nella fascia oraria 6-16 tra Incrocio Bisceglie-Sp85 Bisceglie-Corato e Incrocio Bisceglie-Sp85 Bisceglie-Ruvo in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
    "tipo": "chiusura",
    "quando": "2026-12-07T07:29:00Z"
-  },
-  {
-   "id": "8e48f8d34faf84a3",
-   "strada": "SS35 Dei Giovi",
-   "testo": "corsia chiusa a Incrocio Ronco Scrivia",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T07:27:00Z",
-   "lat": 44.60227,
-   "lon": 8.95115,
-   "da": "Ronco Scrivia"
-  },
-  {
-   "id": "8da845a96ab974ce",
-   "strada": "SS1 Via Aurelia",
-   "testo": "lavori di manutenzione tra 3,33 km dopo Incrocio Padivarma e 1,401 km prima di Incrocio Borghetto Di Vara",
-   "tipo": "lavori",
-   "quando": "2026-12-07T07:25:00Z",
-   "lat2": 44.22992,
-   "lon2": 9.72454,
-   "a": "Borghetto Di Vara"
-  },
-  {
-   "id": "b03caba45e335039",
-   "strada": "SS117 Centrale Sicula",
-   "testo": "lavori di manutenzione tra 3,686 km dopo Incrocio Villadoro e 12,956 km prima di Incrocio Leonforte - SS121 Catanese in direzione Incrocio Leonforte - SS121 Catanese",
-   "tipo": "lavori",
-   "quando": "2026-12-07T07:25:00Z"
-  },
-  {
-   "id": "cd100a08e385d9b7",
-   "strada": "SP198 Via Sant Ambrogio",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 18:30 del 22 dicembre 2026 a Via Don Oreste Caramello",
-   "tipo": "lavori",
-   "quando": "2026-12-07T07:25:00Z"
-  },
-  {
-   "id": "87e48a4f1821bfb8",
-   "strada": "Brescia Via Badia",
-   "testo": "strada chiusa causa manifestazione dalle 08:45 alle 09:15 del 8 dicembre 2026 tra Via Fortunato Canevali e Via del Santellone",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T07:24:00Z"
-  },
-  {
-   "id": "455e63abd09262b9",
-   "strada": "SS106 Jonica",
-   "testo": "traffico rallentato causa lavori di manutenzione tra 4,288 km dopo Incrocio Staz. Mandatoriccio - SS383 Di Mandatoriccio e 7,006 km prima di Incrocio Mirto Crosia - SS531 Di Cropalati",
-   "tipo": "lavori",
-   "quando": "2026-12-07T07:23:00Z"
-  },
-  {
-   "id": "f7c65bb0ec5af13d",
-   "strada": "SS2 Via Cassia",
-   "testo": "corsia chiusa causa lavori di manutenzione a Incrocio Baccano in direzione Incrocio Firenze - SS67 Tosco Romagnola",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T07:23:00Z",
-   "lat": 42.12998,
-   "lon": 12.35758,
-   "da": "Baccano",
-   "dirlat": 43.9352638,
-   "dirlon": 11.6373709,
-   "dir": "SS67 Tosco Romagnola"
-  },
-  {
-   "id": "9dcc5e846daae427",
-   "strada": "A90-GRA Aurelia-Salaria",
-   "testo": "corsia chiusa causa lavori di manutenzione tra 2,703 km prima di Svincolo 4: Ospedale S.Andrea e 485 m dopo Svincolo 3: SS2 Via Cassia in direzione Aurelia",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T07:23:00Z",
-   "lat2": 42.6502801,
-   "lon2": 11.9666253,
-   "a": "3: SS2 Via Cassia",
-   "indicativo": true,
-   "dirlat": 45.5994306,
-   "dirlon": 11.9423149,
-   "dir": "Aurelia"
-  },
-  {
-   "id": "100d7b69720ce95a",
-   "strada": "A19 Palermo-Catania",
-   "testo": "corsia chiusa causa lavori di manutenzione tra 3,707 km prima di Svincolo Termini Imerese e 1,593 km dopo Svincolo Trabia in direzione Palermo",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T07:21:00Z",
-   "lat": 37.97394,
-   "lon": 13.69227,
-   "da": "Termini Imerese",
-   "lat2": 38.0012,
-   "lon2": 13.63468,
-   "a": "Trabia",
-   "km": 7.1,
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
   },
   {
    "id": "aspi551157",
@@ -5317,6 +5337,25 @@
    "dir": "Genova"
   },
   {
+   "id": "aspi560489",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Roncobilaccio - Loc.Aglio Km 255 (dal km 253.4 al km 253.5) in direzione Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 07/12 08:00 al 08/12 17:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-07T07:00+00:00",
+   "fine": "2026-12-08T16:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.0454421156193,
+   "lon": 11.2310595044111,
+   "da": "Roncobilaccio - Loc.Aglio Km 255",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "km": 0.1,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
    "id": "aspi494718",
    "strada": "A12 Genova-Roma (Autostrade)",
    "testo": "cantiere tra Svincolo Ss.1 Aurelia - Svincolo Di Civitavecchia Nord (dal km 65.302 al km 63.5) in direzione Roma: deviazione a 1 corsia (cavalcavia), limite 40 km/h · dal 29/11 22:00 al 13/12 22:00",
@@ -5573,6 +5612,27 @@
    "dirlat": 44.428369,
    "dirlon": 8.7586939,
    "dir": "Genova Voltri"
+  },
+  {
+   "id": "aspi36041",
+   "strada": "A12 Genova-Roma (Autostrade)",
+   "testo": "cantiere tra Livorno - Raccordo Per Livorno - Collesalvetti/Sgc Fi-Pi-Li (dal km 173.8 al km 174.8) in direzione Rosignano: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 07/12 09:29 al 07/12 17:29",
+   "tipo": "lavori",
+   "inizio": "2026-12-07T08:29+00:00",
+   "fine": "2026-12-07T16:29+00:00",
+   "corsie": "corsia unica",
+   "lat": 43.6169503044357,
+   "lon": 10.3984209553171,
+   "da": "Livorno - Raccordo Per Livorno - Collesalvetti/Sgc Fi-Pi-Li",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.6198124101811,
+   "lon2": 10.4067542655342,
+   "km": 1.0,
+   "dirlat": 43.3879184,
+   "dirlon": 10.4381133,
+   "dir": "Rosignano"
   },
   {
    "id": "aspi956339",
