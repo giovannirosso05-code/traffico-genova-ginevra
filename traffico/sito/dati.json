@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T02:25+00:00",
+ "aggiornato": "2026-12-07T02:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,70 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "6bbd345ed402d423",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "incidente a Svincolo Chatillon-Saint Vincent in direzione Courmayeur",
+   "tipo": "incidente",
+   "quando": "2026-12-07T02:34:00Z",
+   "lat": 45.74757,
+   "lon": 7.62028,
+   "da": "Chatillon-Saint Vincent",
+   "dirlat": 45.8316548,
+   "dirlon": 6.9461565,
+   "dir": "Courmayeur"
+  },
+  {
+   "id": "ad8375db9c8545ed",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "pedoni a Svincolo Verres in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-07T02:34:00Z",
+   "lat": 45.66566,
+   "lon": 7.68527,
+   "da": "Verres",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "8497ba814f8820a9",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 03:28 del 7 dicembre 2026 tra Svincolo Santa Maria Capua Vetere e Allacciamento A30 Caserta-Salerno in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-07T02:33:00Z",
+   "lat": 41.1059,
+   "lon": 14.25332,
+   "da": "Santa Maria Capua Vetere",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "32ae0706669106ed",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "mezzi spargisale in azione tra 1,301 km dopo Incrocio Prata Camportaccio e 19 m prima di Incrocio Passo Dello Spluga/Confine Con La Svizzera",
+   "tipo": "altro",
+   "quando": "2026-12-07T02:31:00Z",
+   "lat": 46.2867018,
+   "lon": 9.4263366,
+   "da": "Prata Camportaccio",
+   "indicativo": true
+  },
+  {
+   "id": "54c06d134bc230bb",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 17,97 km dopo Incrocio S.Giuliano Terme - SS12 Radd Diramazione Lucchese e 4,036 km prima di Incrocio Popiglio",
+   "tipo": "code",
+   "quando": "2026-12-07T02:29:00Z"
+  },
+  {
+   "id": "a26d234fd735645c",
+   "strada": "SS37 Del Maloja",
+   "testo": "mezzi spargisale in azione tra Incrocio Chiavenna - SS36 Lago Di Como E Dello Spluga e Incrocio Castasegna/Confine Con La Svizzera",
+   "tipo": "altro",
+   "quando": "2026-12-07T02:27:00Z"
+  },
   {
    "id": "0d00d10773377791",
    "strada": "SS16 Adriatica",
@@ -139,23 +203,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "bd7dc60cb6709f07",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "pedoni tra Svincolo Chatillon-Saint Vincent e Svincolo Verres in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-07T02:02:00Z",
-   "lat": 45.74757,
-   "lon": 7.62028,
-   "da": "Chatillon-Saint Vincent",
-   "lat2": 45.66566,
-   "lon2": 7.68527,
-   "a": "Verres",
-   "km": 12.5,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "b57a35dc7684fa2c",
@@ -350,23 +397,6 @@
    "km": 18.4
   },
   {
-   "id": "175bd981ba4d1565",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 02:17 del 7 dicembre 2026 tra Svincolo Vallata e Svincolo Grottaminarda in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-07T01:21:00Z",
-   "lat": 41.06067,
-   "lon": 15.28744,
-   "da": "Vallata",
-   "lat2": 41.06379,
-   "lon2": 15.0608,
-   "a": "Grottaminarda",
-   "km": 22.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "c32822cf4e947870",
    "strada": "A30 Caserta-Salerno",
    "testo": "vento forte dalle 02:18 del 7 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento Salerno - Raccordo Salerno-Avellino",
@@ -393,13 +423,6 @@
    "dirlat": 42.262098,
    "dirlon": 14.5002315,
    "dir": "SS16 Adriatica"
-  },
-  {
-   "id": "c6cdf0e72baf12d5",
-   "strada": "SS42 Del Tonale E Della Mendola",
-   "testo": "mezzi spargisale in azione tra 275 m dopo Incrocio Edolo - SS39 Del Passo Di Aprica e 846 m prima di Incrocio Passo Del Tonale",
-   "tipo": "altro",
-   "quando": "2026-12-07T01:17:00Z"
   },
   {
    "id": "50b2e325305f64c1",
@@ -477,19 +500,6 @@
    "dirlat": 46.5052624,
    "dirlon": 13.5783734,
    "dir": "Tarvisio"
-  },
-  {
-   "id": "fdff09fd8fa3312f",
-   "strada": "A1 Milano-Bologna",
-   "testo": "malore dalle 01:34 del 7 dicembre 2026 a Area di servizio Secchia in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-07T00:35:00Z",
-   "lat": 44.66438,
-   "lon": 10.85306,
-   "da": "Secchia",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "8b5d635894a8e8e5",
@@ -1177,28 +1187,6 @@
    "lon2": 16.23222,
    "a": "Mammola",
    "km": 17.8
-  },
-  {
-   "id": "5f0a8825907ec70a",
-   "strada": "Roma Circonvallazione Ostiense",
-   "testo": "riduzione di carreggiata causa lavori dalle 21:00 del 12 alle 06:00 del 20 dicembre 2026 tra Via Padre Reginaldo Giuliani e Piazza Eugenio Biffi",
-   "tipo": "lavori",
-   "quando": "2026-12-05T16:57:00Z",
-   "lat": 41.8662675,
-   "lon": 12.4931374,
-   "da": "Via Padre Reginaldo Giuliani",
-   "lat2": 41.8666319,
-   "lon2": 12.4903681,
-   "a": "Piazza Eugenio Biffi",
-   "indicativo": true,
-   "km": 0.3
-  },
-  {
-   "id": "1f81b81e1925b6fe",
-   "strada": "Roma Via Molise",
-   "testo": "manifestazione dalle 09:00 alle 14:00 del 9 dicembre 2026 a Via Molise",
-   "tipo": "altro",
-   "quando": "2026-12-05T16:30:00Z"
   },
   {
    "id": "aspi551157",
