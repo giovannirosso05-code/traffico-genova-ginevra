@@ -1,19 +1,347 @@
 {
- "aggiornato": "2026-12-07T17:57+00:00",
+ "aggiornato": "2026-12-07T18:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (271 cantieri)",
+  "Autostrade (cantieri)": "ok (270 cantieri)",
   "Francia": "ok (442 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
+   "id": "ed478c633498af90",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "pedoni a Svincolo Via Mecenate: Ponte Lambro",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:12:00Z",
+   "lat": 45.4418416,
+   "lon": 9.2576927,
+   "da": "Via Mecenate: Ponte Lambro"
+  },
+  {
+   "id": "00bfd2f53d2b9556",
+   "strada": "SS653 Della Valle Del Sinni",
+   "testo": "mezzi spargisale in azione tra Incrocio Lauria Nord A3 Salerno-Reggio C. e 2,679 km prima di Incrocio S.Severino Lucano",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:11:00Z",
+   "lat2": 40.020607,
+   "lon2": 16.137882,
+   "a": "S.Severino Lucano",
+   "indicativo": true
+  },
+  {
+   "id": "94d69ece21c19d69",
+   "strada": "SS471 Di Leonessa",
+   "testo": "mezzi spargisale in azione tra Incrocio Cascia - SS320 Di Cascia e 2,477 km prima di Incrocio Gizzi",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:11:00Z",
+   "lat": 42.721741,
+   "lon": 13.0210506,
+   "da": "Cascia - SS320 Di Cascia",
+   "lat2": 42.5996705,
+   "lon2": 12.9527815,
+   "a": "Gizzi",
+   "indicativo": true,
+   "km": 17.6
+  },
+  {
+   "id": "23ac324f5f509cb9",
+   "strada": "Roma Via Ardeatina",
+   "testo": "senso unico alternato causa lavori dalle 16:20 del 13 marzo 2026 tra Via della Fotografia e Via di Grotta Perfetta",
+   "tipo": "lavori",
+   "quando": "2026-12-07T18:11:00Z"
+  },
+  {
+   "id": "4d9aed522fc59173",
+   "strada": "Bologna Via Caduti di Amola",
+   "testo": "fondo stradale dissestato a Via Caduti di Amola",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:10:00Z"
+  },
+  {
+   "id": "79d53c47c173be75",
+   "strada": "A1 Raccordo Tangenziale Est Di Milano",
+   "testo": "veicolo fermo o in avaria dalle 19:04 del 7 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Tangenziale Est Mi-Raccordo P.Le Corvetto in direzione tangenziale Est di Milano",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:10:00Z"
+  },
+  {
+   "id": "f727cb0efd144e53",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 19:04 del 7 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Bologna Fiera in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:10:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro",
+   "lat2": 44.51482,
+   "lon2": 11.37741,
+   "a": "Bologna Fiera",
+   "km": 7.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "480412de9534150e",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 19:03 del 7 dicembre 2026 a Svincolo Bergamo",
+   "tipo": "incidente",
+   "quando": "2026-12-07T18:10:00Z",
+   "lat": 45.73836,
+   "lon": 9.75989,
+   "da": "Bergamo"
+  },
+  {
+   "id": "8fb37506cf387cd2",
+   "strada": "A55 Tangenziale Nord Di Torino",
+   "testo": "traffico rallentato con code a tratti tra Allacciamento Interconnessione Tangenziale Sud e Svincolo Pianezza-Collegno - SS24 Del Monginevro in direzione Torino Nord - A5 To-Aosta",
+   "tipo": "code",
+   "quando": "2026-12-07T18:09:00Z"
+  },
+  {
+   "id": "be1a0fde7f68f0f1",
+   "strada": "A55 Tangenziale Sud Di Torino",
+   "testo": "traffico rallentato con code a tratti tra Svincolo Autoporto S.I.T.O. e Allacciamento Interconnessione Tangenziale Nord in direzione Allacciamento Interconnessione Tangenziale Nord",
+   "tipo": "code",
+   "quando": "2026-12-07T18:09:00Z"
+  },
+  {
+   "id": "1ba4e03c819defcc",
+   "strada": "A55 Tangenziale Nord Di Torino",
+   "testo": "incidente a Svincolo Pianezza-Collegno - SS24 Del Monginevro in direzione Torino Nord - A5 To-Aosta",
+   "tipo": "incidente",
+   "quando": "2026-12-07T18:09:00Z"
+  },
+  {
+   "id": "7cc902f2eed77be8",
+   "strada": "SS11Dir Raccordo Falchera-SS11(diram. Per Mi)",
+   "testo": "pedoni a Allacciamento A4 Torino-Trieste in direzione Raccordo Falchera",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:09:00Z"
+  },
+  {
+   "id": "3e8ab23934146e3a",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 741 m dopo Incrocio Cerchio - SS83 Marsicana e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:09:00Z"
+  },
+  {
+   "id": "789208878c16d141",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "mezzi spargisale in azione tra 146 m dopo Incrocio Bagno Di Romagna e 202 m prima di Incrocio Monte Castello",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:09:00Z",
+   "lat": 43.84729,
+   "lon": 11.97544,
+   "da": "Bagno Di Romagna",
+   "lat2": 43.809959,
+   "lon2": 12.1339077,
+   "a": "Monte Castello",
+   "indicativo": true,
+   "km": 16.0
+  },
+  {
+   "id": "76d3fade59297883",
+   "strada": "A4 Torino-Milano",
+   "testo": "code a tratti per 2 km tra 1,6 km dopo Svincolo Chivasso Est e Barriera Di Rondissone in direzione Milano",
+   "tipo": "code",
+   "quando": "2026-12-07T18:09:00Z",
+   "lat": 45.22417,
+   "lon": 7.92465,
+   "da": "Chivasso Est",
+   "lat2": 45.23852,
+   "lon2": 7.96116,
+   "a": "Rondissone",
+   "km": 3.9,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "cf9d5af9039feb0d",
+   "strada": "A4 Torino-Milano",
+   "testo": "tratto chiuso causa recupero mezzi tra Barriera Di Rondissone e Svincolo Borgo D ale in direzione Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T18:09:00Z",
+   "lat": 45.23852,
+   "lon": 7.96116,
+   "da": "Rondissone",
+   "lat2": 45.32866,
+   "lon2": 8.08051,
+   "a": "Borgo D ale",
+   "km": 16.4,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "959ead20bea07a37",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada dalle 19:07 del 7 dicembre 2026 tra Svincolo Pedaso e Svincolo Grottammare in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:09:00Z",
+   "lat": 43.0948,
+   "lon": 13.83754,
+   "da": "Pedaso",
+   "lat2": 42.9823,
+   "lon2": 13.8621,
+   "a": "Grottammare",
+   "km": 15.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "1bb6357139d833e9",
+   "strada": "SS10 Padana Inferiore",
+   "testo": "code causa incidente a Incrocio Curtatone",
+   "tipo": "incidente",
+   "quando": "2026-12-07T18:07:00Z",
+   "lat": 45.3628685,
+   "lon": 9.6764049,
+   "da": "Curtatone",
+   "indicativo": true
+  },
+  {
+   "id": "20dde8674b587ac8",
+   "strada": "SS63 Del Valico Del Cerreto",
+   "testo": "corsia chiusa tra 6,011 km dopo Incrocio Fivizzano e 12,076 km prima di Incrocio Valico Del Cerreto in direzione Incrocio Gualtieri - SS62 Della Cisa",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T18:07:00Z",
+   "lat": 44.23835,
+   "lon": 10.12599,
+   "da": "Fivizzano",
+   "lat2": 44.3074062,
+   "lon2": 10.2247601,
+   "a": "Valico Del Cerreto",
+   "indicativo": true,
+   "km": 13.2,
+   "dirlat": 44.4671182,
+   "dirlon": 9.9204001,
+   "dir": "SS62 Della Cisa"
+  },
+  {
+   "id": "113a4439e01afdf9",
+   "strada": "A25 Torano-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 19:03 del 7 dicembre 2026 a Svincolo Bussi-Popoli in direzione da Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:05:00Z",
+   "lat": 42.19734,
+   "lon": 13.85764,
+   "da": "Bussi-Popoli",
+   "dirlat": 40.6137857,
+   "dirlon": 15.0704184,
+   "dir": "da Pescara"
+  },
+  {
+   "id": "e7e1e4f7f3989e98",
+   "strada": "A25 Torano-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 19:02 del 7 dicembre 2026 tra Svincolo Sulmona-Pratola Peligna e Svincolo Cocullo in direzione autostrada Roma-Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:04:00Z",
+   "lat": 42.10791,
+   "lon": 13.86504,
+   "da": "Sulmona-Pratola Peligna",
+   "lat2": 42.02332,
+   "lon2": 13.78707,
+   "a": "Cocullo",
+   "km": 13.7,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "39747ff4952574d8",
+   "strada": "R00 Raccordo Siena-Firenze",
+   "testo": "traffico rallentato causa veicolo in avaria a Svincolo Firenze Certosa-A1 Milano-Napoli in direzione Firenze",
+   "tipo": "code",
+   "quando": "2026-12-07T18:03:00Z"
+  },
+  {
+   "id": "77078abf0de0e634",
+   "strada": "SS4 Via Salaria",
+   "testo": "mezzi spargisale in azione tra 25 m dopo Incrocio Maglianello e 2,28 km prima di Incrocio Cittaducale",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:03:00Z",
+   "lat2": 41.8820063,
+   "lon2": 12.5246626,
+   "a": "Cittaducale",
+   "indicativo": true
+  },
+  {
+   "id": "3e2abd1c974597d9",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "veicolo fermo o in avaria dalle 19:01 del 7 dicembre 2026 tra Svincolo Torrimpietra e Barriera Di Roma Ovest in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:03:00Z",
+   "lat": 41.92074,
+   "lon": 12.20253,
+   "da": "Torrimpietra",
+   "lat2": 41.89123,
+   "lon2": 12.2267,
+   "a": "Roma Ovest",
+   "km": 4.6,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "6ae03d2768cdf62a",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 19:01 del 7 dicembre 2026 tra Svincolo Ovada e Svincolo Masone in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:03:00Z",
+   "lat": 44.63081,
+   "lon": 8.66101,
+   "da": "Ovada",
+   "lat2": 44.50584,
+   "lon2": 8.70467,
+   "a": "Masone",
+   "km": 17.2,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "2dff36933af1f571",
+   "strada": "Genova Via Carlo Barabino",
+   "testo": "incidente a Via Carlo Barabino",
+   "tipo": "incidente",
+   "quando": "2026-12-07T18:00:00Z"
+  },
+  {
+   "id": "f097c3a58fa8da0c",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 18:57 del 7 dicembre 2026 a Svincolo Altedo",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:00:00Z",
+   "lat": 44.69033,
+   "lon": 11.48172,
+   "da": "Altedo"
+  },
+  {
+   "id": "d99dafc2fd0a5c78",
+   "strada": "SS309 Romea",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 9 alle 17:00 del 18 dicembre 2026 tra Incrocio Bellocchio e Incrocio Mesola",
+   "tipo": "lavori",
+   "quando": "2026-12-07T18:00:00Z",
+   "lat": 44.6115862,
+   "lon": 12.2437891,
+   "da": "Bellocchio",
+   "lat2": 44.8793726,
+   "lon2": 12.2271876,
+   "a": "Mesola",
+   "indicativo": true,
+   "km": 35.8
+  },
+  {
    "id": "952bdc0bf070b71b",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "veicolo fermo o in avaria dalle 18:55 del 7 dicembre 2026 tra Svincolo Carnia e Svincolo Pontebba in direzione Tarvisio",
    "tipo": "altro",
-   "quando": "2026-12-07T17:56:00Z",
+   "quando": "2026-12-07T17:58:00Z",
    "lat": 46.36698,
    "lon": 13.08116,
    "da": "Carnia",
@@ -24,6 +352,38 @@
    "dirlat": 46.5052624,
    "dirlon": 13.5783734,
    "dir": "Tarvisio"
+  },
+  {
+   "id": "04c917efcf018b6c",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "traffico rallentato causa traffico intenso tra Allacciamento A4 Torino-Trieste: V.Le Certosa e Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "code",
+   "quando": "2026-12-07T17:57:00Z"
+  },
+  {
+   "id": "a47cea6d91fddea1",
+   "strada": "SS292 Nord Occidentale Sarda",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 18,743 km dopo Incrocio Padria - SS292Diramazione Nord Occ.Le Sarda e 3,117 km prima di Incrocio Sennariolo",
+   "tipo": "code",
+   "quando": "2026-12-07T17:57:00Z",
+   "lat2": 40.2126731,
+   "lon2": 8.5551782,
+   "a": "Sennariolo",
+   "indicativo": true
+  },
+  {
+   "id": "785a4b3f1937005e",
+   "strada": "SS309 Romea",
+   "testo": "incidente a Incrocio Marghera/Incrocio SS11 Padana Superiore",
+   "tipo": "incidente",
+   "quando": "2026-12-07T17:57:00Z"
+  },
+  {
+   "id": "c3c2672c96f40251",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 3,735 km dopo Incrocio SP80 e 15,2 km prima di Incrocio Verona Nord - SS11 Padana Superiore",
+   "tipo": "altro",
+   "quando": "2026-12-07T17:57:00Z"
   },
   {
    "id": "e082aba49d5695f2",
@@ -38,23 +398,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "1d15486901bfaec6",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 18:52 del 7 dicembre 2026 tra Svincolo Zona Ospedaliera e Svincolo Camaldoli in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-12-07T17:54:00Z",
-   "lat": 40.86186,
-   "lon": 14.23335,
-   "da": "Zona Ospedaliera",
-   "lat2": 40.8562,
-   "lon2": 14.22056,
-   "a": "Camaldoli",
-   "km": 1.5,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "c5bb4bcf5634caa2",
@@ -72,38 +415,11 @@
    "km": 32.9
   },
   {
-   "id": "26626120cc1a9cb7",
-   "strada": "A14 Ramo Casalecchio",
-   "testo": "veicolo fermo o in avaria dalle 18:47 del 7 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Bologna Casalecchio in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-07T17:53:00Z",
-   "lat2": 44.48958,
-   "lon2": 11.26905,
-   "a": "Bologna Casalecchio",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "41697260f74b5f63",
    "strada": "Genova Via Antonio Burlando",
    "testo": "animali sulla strada a Via Antonio Burlando",
    "tipo": "altro",
    "quando": "2026-12-07T17:53:00Z"
-  },
-  {
-   "id": "1ba4e03c819defcc",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "incidente a Svincolo Pianezza-Collegno - SS24 Del Monginevro in direzione Torino Nord - A5 To-Aosta",
-   "tipo": "incidente",
-   "quando": "2026-12-07T17:52:00Z"
-  },
-  {
-   "id": "be1a0fde7f68f0f1",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "traffico rallentato con code a tratti tra Svincolo Autoporto S.I.T.O. e Allacciamento Interconnessione Tangenziale Nord in direzione Allacciamento Interconnessione Tangenziale Nord",
-   "tipo": "code",
-   "quando": "2026-12-07T17:52:00Z"
   },
   {
    "id": "dbdbf34da9ee49f9",
@@ -117,20 +433,6 @@
    "dirlat": 45.6496485,
    "dirlon": 13.7772781,
    "dir": "Trieste"
-  },
-  {
-   "id": "533a655ce0c70be2",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "traffico rallentato con code a tratti tra Svincolo Pianezza-Collegno - SS24 Del Monginevro e Allacciamento Interconnessione Tangenziale Sud in direzione Allacciamento A32 Torino-Bardonecchia",
-   "tipo": "code",
-   "quando": "2026-12-07T17:52:00Z"
-  },
-  {
-   "id": "8fb37506cf387cd2",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "traffico rallentato con code a tratti tra Allacciamento Interconnessione Tangenziale Sud e Svincolo Pianezza-Collegno - SS24 Del Monginevro in direzione Torino Nord - A5 To-Aosta",
-   "tipo": "code",
-   "quando": "2026-12-07T17:52:00Z"
   },
   {
    "id": "c0b425fa7a49b7c0",
@@ -266,23 +568,6 @@
    "indicativo": true
   },
   {
-   "id": "1b6ca3fa6a14185b",
-   "strada": "A7 Milano-Genova",
-   "testo": "incidente tra Svincolo Milano e Svincolo Assago in direzione Genova",
-   "tipo": "incidente",
-   "quando": "2026-12-07T17:46:00Z",
-   "lat": 44.51821,
-   "lon": 11.28293,
-   "da": "Milano",
-   "lat2": 45.40611,
-   "lon2": 9.14749,
-   "a": "Assago",
-   "km": 233.8,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "85fac0c256a77610",
    "strada": "TG-CT Tangenziale Di Catania",
    "testo": "code tra 918 m prima di Svincolo S.Giovanni Galermo e Svincolo Catania Centro-S.Gregorio-A18 Diramazione in direzione Svincolo Catania Centro-S.Gregorio-A18 Diramazione",
@@ -295,13 +580,6 @@
    "dirlat": 41.1641518,
    "dirlon": 15.296459,
    "dir": "A18 Diramazione"
-  },
-  {
-   "id": "bccc30ab75d5505d",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "veicolo in avaria a Svincolo SP3 Brugherio: Cologno M. Nord in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-07T17:45:00Z"
   },
   {
    "id": "946c737d943d7f99",
@@ -348,20 +626,6 @@
    "testo": "veicolo fermo o in avaria dalle 18:37 del 7 dicembre 2026 a Svincolo Napoli Centro-Via G.Ferraris in direzione Napoli",
    "tipo": "altro",
    "quando": "2026-12-07T17:39:00Z"
-  },
-  {
-   "id": "581d38e5be7904d7",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "perdita di carico causa perdita accidentale dalle 18:32 del 7 dicembre 2026 tra Svincolo 4 Aeroporto Bologna Borgo Panigale e Svincolo 3 Allacciamento Ramo Verde-Via Emilia in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-07T17:38:00Z",
-   "lat": 44.5279219,
-   "lon": 11.2868595,
-   "da": "4 Aeroporto Bologna Borgo Panigale",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "0c7a352a58cb2118",
@@ -480,13 +744,6 @@
    "quando": "2026-12-07T17:29:00Z"
   },
   {
-   "id": "76c6b9ee52593fc0",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "code causa traffico intenso a Svincolo SS36 Del Lago Di Como: Lecco-Monza in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "code",
-   "quando": "2026-12-07T17:26:00Z"
-  },
-  {
    "id": "69615a921256ceea",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "code causa traffico intenso a Svincolo SP208 Carugate: Brugherio Nord in direzione Svincolo Lecco",
@@ -561,16 +818,6 @@
    "testo": "incidente a SP62",
    "tipo": "incidente",
    "quando": "2026-12-07T17:20:00Z"
-  },
-  {
-   "id": "40ad597e629cb307",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 18:10 del 7 dicembre 2026 a Svincolo Corso Malta",
-   "tipo": "altro",
-   "quando": "2026-12-07T17:20:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta"
   },
   {
    "id": "05fed79dfd7bbae3",
@@ -718,16 +965,6 @@
    "km": 28.7
   },
   {
-   "id": "1906049681d0c55f",
-   "strada": "A6 Torino-Savona",
-   "testo": "incidente in uscita causa imprecisate a Svincolo Carmagnola",
-   "tipo": "incidente",
-   "quando": "2026-12-07T17:03:00Z",
-   "lat": 44.84998,
-   "lon": 7.74906,
-   "da": "Carmagnola"
-  },
-  {
    "id": "c50a44bd61cbcee2",
    "strada": "A15 Parma-La Spezia",
    "testo": "lavori tra 850 m prima di Svincolo Pontremoli e 21,1 km dopo Svincolo Berceto in direzione Parma",
@@ -758,23 +995,6 @@
    "a": "Magliano De Marsi",
    "indicativo": true,
    "km": 64.2
-  },
-  {
-   "id": "d0d5fca9043fcb35",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "code causa traffico intenso dalle 16:03 del 7 dicembre 2026 tra Barriera Napoli Est e Svincolo Corso Malta in direzione Pozzuoli",
-   "tipo": "code",
-   "quando": "2026-12-07T16:58:00Z",
-   "lat": 40.91634,
-   "lon": 14.47086,
-   "da": "Napoli Est",
-   "lat2": 40.87229,
-   "lon2": 14.28002,
-   "a": "Corso Malta",
-   "km": 20.1,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "9a06cb1e8e380ee9",
@@ -852,40 +1072,6 @@
    "quando": "2026-12-07T16:48:00Z"
   },
   {
-   "id": "76d3fade59297883",
-   "strada": "A4 Torino-Milano",
-   "testo": "code a tratti per 2 km tra 1,6 km dopo Svincolo Chivasso Est e Barriera Di Rondissone in direzione Milano",
-   "tipo": "code",
-   "quando": "2026-12-07T16:45:00Z",
-   "lat": 45.22417,
-   "lon": 7.92465,
-   "da": "Chivasso Est",
-   "lat2": 45.23852,
-   "lon2": 7.96116,
-   "a": "Rondissone",
-   "km": 3.9,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "cf9d5af9039feb0d",
-   "strada": "A4 Torino-Milano",
-   "testo": "tratto chiuso causa recupero mezzi tra Barriera Di Rondissone e Svincolo Borgo D ale in direzione Milano",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T16:45:00Z",
-   "lat": 45.23852,
-   "lon": 7.96116,
-   "da": "Rondissone",
-   "lat2": 45.32866,
-   "lon2": 8.08051,
-   "a": "Borgo D ale",
-   "km": 16.4,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "85828f2d197e9d5c",
    "strada": "SS50 Del Grappa E Del Passo Rolle",
    "testo": "code causa incidente a Incrocio Imer in direzione Incrocio Predazzo - SS48 Delle Dolomiti",
@@ -932,207 +1118,6 @@
    "dirlat": 45.6496485,
    "dirlon": 13.7772781,
    "dir": "Trieste"
-  },
-  {
-   "id": "099f7fd4e61e3eaf",
-   "strada": "SS1 Via Aurelia",
-   "testo": "lavori di manutenzione tra 5,32 km dopo Incrocio Fonteblanda e 6,91 km prima di Incrocio Santa Maria Di Rispescia in direzione Incrocio Ponte S.Luigi/Allacciamento A10 Genova-Ventimiglia",
-   "tipo": "lavori",
-   "quando": "2026-12-07T16:41:00Z",
-   "lat": 42.57307,
-   "lon": 11.16731,
-   "da": "Fonteblanda",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
-   "id": "c92b0e62ff714652",
-   "strada": "A19 Palermo-Catania",
-   "testo": "traffico rallentato tra 151 m prima di Svincolo Altavilla Milicia e 2,84 km dopo Svincolo Bagheria in direzione Palermo",
-   "tipo": "code",
-   "quando": "2026-12-07T16:37:00Z",
-   "lat": 38.04249,
-   "lon": 13.55726,
-   "da": "Altavilla Milicia",
-   "lat2": 38.06554,
-   "lon2": 13.51079,
-   "a": "Bagheria",
-   "km": 5.8,
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
-  },
-  {
-   "id": "efab09ba3aa91d42",
-   "strada": "SS452 Della Contessa",
-   "testo": "mezzi spargisale in azione tra Incrocio Madonna Del Ponte - SS219 Di Gubbio E Di P. e 2,485 km prima di Incrocio Pontericcioli - SS3 Flaminia",
-   "tipo": "altro",
-   "quando": "2026-12-07T16:37:00Z"
-  },
-  {
-   "id": "fbeb6b51e5883b7c",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "code causa traffico intenso dalle 17:33 del 7 dicembre 2026 a Svincolo Corso Malta in direzione Pozzuoli",
-   "tipo": "code",
-   "quando": "2026-12-07T16:35:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta",
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
-  },
-  {
-   "id": "855caa068fa3c52c",
-   "strada": "SS63 Del Valico Del Cerreto",
-   "testo": "senso unico alternato causa lavori dalle 22:00 del 9 alle 06:00 del 10 dicembre 2026 tra Incrocio Magonfia e Incrocio Casina",
-   "tipo": "lavori",
-   "quando": "2026-12-07T16:34:00Z",
-   "lat": 44.4512929,
-   "lon": 10.4558362,
-   "da": "Magonfia",
-   "lat2": 44.50985,
-   "lon2": 10.49326,
-   "a": "Casina",
-   "indicativo": true,
-   "km": 8.6
-  },
-  {
-   "id": "1f000ed645d25c05",
-   "strada": "SS7 Via Appia",
-   "testo": "senso unico alternato dalle 06:00 del 14 alle 18:00 del 21 dicembre 2026 tra Incrocio Pontinia e Incrocio Sabaudia",
-   "tipo": "altro",
-   "quando": "2026-12-07T16:32:00Z",
-   "lat": 41.4084557,
-   "lon": 13.0443366,
-   "da": "Pontinia",
-   "lat2": 41.3015672,
-   "lon2": 13.0258726,
-   "a": "Sabaudia",
-   "indicativo": true,
-   "km": 14.4
-  },
-  {
-   "id": "a3f785946fa04604",
-   "strada": "SS78 Picena",
-   "testo": "traffico rallentato causa pulizia del manto stradale a Incrocio Taverna Piccinini - SS4 Salaria",
-   "tipo": "code",
-   "quando": "2026-12-07T16:29:00Z"
-  },
-  {
-   "id": "6678c7f90cfb0441",
-   "strada": "SS3 Via Flaminia",
-   "testo": "mezzi spargisale in azione tra 2,42 km dopo Incrocio Spoleto - SS395 Passo Cerro/SS418 Spoletina e 14,835 km prima di Incrocio Gualdo Tadino",
-   "tipo": "altro",
-   "quando": "2026-12-07T16:29:00Z",
-   "lat2": 43.2328,
-   "lon2": 12.75475,
-   "a": "Gualdo Tadino"
-  },
-  {
-   "id": "c2a103e8f52c6158",
-   "strada": "Gadesco-Pieve Delmona Via Enrico Berlinguer",
-   "testo": "incidente a Via Enrico Berlinguer",
-   "tipo": "incidente",
-   "quando": "2026-12-07T16:28:00Z"
-  },
-  {
-   "id": "9f665a5faa64c92b",
-   "strada": "SS286 Di Castelbuono",
-   "testo": "mezzi spargisale in azione tra 380 m prima di Incrocio Geraci - SS120 Dell etna E Delle Madonie e 8,485 km dopo Incrocio Castelbuono in direzione Incrocio Staz. Di Castelbuono - SS113 Sett. Sicula",
-   "tipo": "altro",
-   "quando": "2026-12-07T16:27:00Z",
-   "lat2": 38.01077,
-   "lon2": 14.10991,
-   "a": "Castelbuono",
-   "dirlat": 38.243761,
-   "dirlon": 15.4484135,
-   "dir": "SS113 Sett. Sicula"
-  },
-  {
-   "id": "b26bdcdccea59b6e",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "corsia chiusa a Incrocio Fiumalbo in direzione Incrocio Pisa - SS1 Aurelia",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T16:25:00Z"
-  },
-  {
-   "id": "d28a1291cbaabc56",
-   "strada": "SS120 Dell etna E Delle Madonie",
-   "testo": "mezzi spargisale in azione tra 3,552 km dopo Incrocio Sperlinga-SP20 e 440 m prima di Incrocio Troina - SS575 Di Troina in direzione Incrocio Fiumefreddo - SS114 Orientale Sicula",
-   "tipo": "altro",
-   "quando": "2026-12-07T16:25:00Z",
-   "lat": 37.6668457,
-   "lon": 15.1662692,
-   "da": "Sperlinga-SP20",
-   "lat2": 37.7301646,
-   "lon2": 14.7062325,
-   "a": "Troina - SS575 Di Troina",
-   "indicativo": true,
-   "km": 49.3,
-   "dirlat": 37.3578659,
-   "dirlon": 15.0819966,
-   "dir": "SS114 Orientale Sicula"
-  },
-  {
-   "id": "a85c816aa8870bac",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 17:20 del 7 dicembre 2026 tra Allacciamento A21 Torino-Piacenza-Brescia e Svincolo Casale Monferrato Sud in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-07T16:24:00Z",
-   "lat2": 45.12879,
-   "lon2": 8.48688,
-   "a": "Casale Monferrato Sud",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
-   "id": "402b5537d72ae7a6",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 17:18 del 7 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Allacciamento Diramazione Roma Sud in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-07T16:23:00Z",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "22be49ced736cf98",
-   "strada": "SS309 Romea",
-   "testo": "mezzi spargisale in azione tra 1,668 km dopo Incrocio Mesola e 1,164 km prima di Incrocio Confine Province Di Padova E Venezia",
-   "tipo": "altro",
-   "quando": "2026-12-07T16:17:00Z",
-   "lat": 44.8793726,
-   "lon": 12.2271876,
-   "da": "Mesola",
-   "indicativo": true
-  },
-  {
-   "id": "91b44b06087cbf23",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "traffico rallentato causa traffico intenso tra Svincolo SP131 Nova Milanese e Svincolo Monza-S.Alessandro in direzione Allacciamento Tangenziale Est Di Milano",
-   "tipo": "code",
-   "quando": "2026-12-07T16:17:00Z",
-   "lat2": 45.5895331,
-   "lon2": 9.268338,
-   "a": "Monza-S.Alessandro",
-   "indicativo": true
-  },
-  {
-   "id": "c237721879f10ebd",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,224 km prima di Incrocio Rionero Sannitico - SS652",
-   "tipo": "altro",
-   "quando": "2026-12-07T16:13:00Z",
-   "lat2": 41.716479,
-   "lon2": 14.1253519,
-   "a": "Rionero Sannitico - SS652",
-   "indicativo": true
   },
   {
    "id": "aspi551157",
@@ -2542,7 +2527,7 @@
   {
    "id": "aspi559266",
    "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Roncobilaccio - All.A1/Vdv Sud (dal km 244.39 al km 240.866) in direzione Milano: corsia unica · dal 25/01 09:00 al 06/05/2027 20:00",
+   "testo": "cantiere tra Roncobilaccio - All.A1/Vdv Sud (dal km 244.39 al km 240.866) in direzione Milano: corsia unica · dal 25/01 09:00 al 06/05 20:00",
    "tipo": "lavori",
    "inizio": "2027-01-25T08:00+00:00",
    "fine": "2027-05-06T18:00+00:00",
@@ -6054,27 +6039,6 @@
    "dirlat": 41.2035193,
    "dirlon": 14.1168624,
    "dir": "Caserta"
-  },
-  {
-   "id": "aspi36043",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Rosignano Svincolo - Collesalvetti/Sgc Fi-Pi-Li (dal km 201.0 al km 199.0) in direzione Genova: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 07/12 17:34 al 08/12 01:34",
-   "tipo": "lavori",
-   "inizio": "2026-12-07T16:34+00:00",
-   "fine": "2026-12-08T00:34+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.4189420085286,
-   "lon": 10.491785263094,
-   "da": "Rosignano Svincolo - Collesalvetti/Sgc Fi-Pi-Li",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.4362217097718,
-   "lon2": 10.4864796531259,
-   "km": 2.0,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi751709",
