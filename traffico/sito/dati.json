@@ -1,13 +1,97 @@
 {
- "aggiornato": "2026-12-08T01:54+00:00",
+ "aggiornato": "2026-12-08T02:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (261 cantieri)",
+  "Autostrade (cantieri)": "ok (260 cantieri)",
   "Francia": "ok (375 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9886832fd12e5a04",
+   "strada": "SS658 S.S.V. Melfi-Potenza",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio St. Vaglio Basilicata - SS7 E SS407 Basentana e 631 m prima di Incrocio Rapolla/SS93 Appulo-Lucana",
+   "tipo": "code",
+   "quando": "2026-12-08T02:07:00Z",
+   "lat2": 41.0091261,
+   "lon2": 15.7416733,
+   "a": "Rapolla/SS93 Appulo-Lucana",
+   "indicativo": true
+  },
+  {
+   "id": "ba1266ec0e3926bf",
+   "strada": "SS200 Dell anglona",
+   "testo": "incidente a Incrocio Castelsardo - SS134 Di Castelsardo",
+   "tipo": "incidente",
+   "quando": "2026-12-08T02:05:00Z",
+   "lat": 40.9141419,
+   "lon": 8.7121327,
+   "da": "Castelsardo - SS134 Di Castelsardo",
+   "indicativo": true
+  },
+  {
+   "id": "718fb58967362e8a",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "veicolo fermo o in avaria dalle 03:01 del 8 dicembre 2026 tra Svincolo A12 Genova Rosignano e Svincolo Centro Intermodale Est in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-08T02:03:00Z",
+   "lat2": 45.48543,
+   "lon2": 9.29642,
+   "a": "Centro Intermodale Est",
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "924b73725485ec69",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 03:00 del 8 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-08T02:02:00Z",
+   "lat": 42.38209,
+   "lon": 12.47111,
+   "da": "Magliano Sabina",
+   "lat2": 42.44882,
+   "lon2": 12.34699,
+   "a": "Orte",
+   "km": 15.1,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "9b571fd09d43378b",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 02:56 del 8 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-08T01:58:00Z",
+   "lat": 42.38209,
+   "lon": 12.47111,
+   "da": "Magliano Sabina",
+   "lat2": 42.44882,
+   "lon2": 12.34699,
+   "a": "Orte",
+   "km": 15.1,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "ec5a23b9345ac600",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 22:33 del 7 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Allacciamento Diramazione Stroppiana-Santhia",
+   "tipo": "altro",
+   "quando": "2026-12-08T01:56:00Z",
+   "lat": 44.7632379,
+   "lon": 8.647828,
+   "da": "Predosa-Bettole",
+   "lat2": 45.2544918,
+   "lon2": 8.443617,
+   "a": "Stroppiana-Santhia",
+   "indicativo": true,
+   "km": 68.3
+  },
   {
    "id": "6660fcd26024f099",
    "strada": "SS94dir Diramazione Balvano - SS7",
@@ -123,16 +207,6 @@
    "dirlat": 42.262098,
    "dirlon": 14.5002315,
    "dir": "SS16 Adriatica"
-  },
-  {
-   "id": "3461db080ce14bb0",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:33 del 7 dicembre 2026 tra Svincolo Ovada e Svincolo SS33 Del Sempione",
-   "tipo": "altro",
-   "quando": "2026-12-08T01:33:00Z",
-   "lat": 44.63081,
-   "lon": 8.66101,
-   "da": "Ovada"
   },
   {
    "id": "f5bed05c4c64e921",
@@ -366,17 +440,6 @@
    "testo": "senso unico alternato causa lavori dalle 00:00 del 9 alle 23:59 del 31 dicembre 2026 tra SP107 e SP107",
    "tipo": "lavori",
    "quando": "2026-12-08T00:20:00Z"
-  },
-  {
-   "id": "6834b503d8548545",
-   "strada": "SS200 Dell anglona",
-   "testo": "traffico rallentato causa incidente a Incrocio Castelsardo - SS134 Di Castelsardo",
-   "tipo": "incidente",
-   "quando": "2026-12-08T00:19:00Z",
-   "lat": 40.9141419,
-   "lon": 8.7121327,
-   "da": "Castelsardo - SS134 Di Castelsardo",
-   "indicativo": true
   },
   {
    "id": "be6c126001513179",
@@ -791,23 +854,6 @@
    "da": "Campagna"
   },
   {
-   "id": "b0c0c495fdbb75ac",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 23:00 del 7 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-07T22:02:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "a1a7edff5f300ad4",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "lavori tra 4,666 km prima di Svincolo Pietra Ligure e 2,804 km dopo Svincolo Orco Feglino in direzione Genova",
@@ -841,30 +887,6 @@
    "lon2": 10.3609273,
    "a": "Bagni Di Bormio",
    "indicativo": true
-  },
-  {
-   "id": "de6d5daa184ecd82",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 22:35 del 7 dicembre 2026 tra Svincolo Sesto Calende-Vergiate e Allacciamento A26 Ge Voltri-Gravellona T.",
-   "tipo": "altro",
-   "quando": "2026-12-07T21:37:00Z",
-   "lat": 45.71817,
-   "lon": 8.66785,
-   "da": "Sesto Calende-Vergiate"
-  },
-  {
-   "id": "5298e3af29496d06",
-   "strada": "A26 Diramazione Stroppiana-Santhia",
-   "testo": "mezzi spargisale in azione dalle 22:34 del 7 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5",
-   "tipo": "altro",
-   "quando": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "b3c169516d4be9b5",
-   "strada": "A26 Diramazione Predosa-Bettole",
-   "testo": "mezzi spargisale in azione dalle 22:34 del 7 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
-   "tipo": "altro",
-   "quando": "2026-12-07T21:36:00Z"
   },
   {
    "id": "c23d6888a0fe2b1b",
@@ -4952,27 +4974,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aspi1010421",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Genova Aeroporto - Genova Pegli (dal km 3.6 al km 5.3) in direzione Ventimiglia: corsia unica (barriera antirumore), limite 60 km/h · dal 07/12 22:00 al 08/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-07T21:00+00:00",
-   "fine": "2026-12-08T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4302068567189,
-   "lon": 8.85296887613458,
-   "da": "Genova Aeroporto - Genova Pegli",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4295705760478,
-   "lon2": 8.83284221247456,
-   "km": 1.7,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "aspi15098",
