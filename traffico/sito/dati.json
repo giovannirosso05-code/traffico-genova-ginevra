@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T22:40+00:00",
+ "aggiornato": "2026-12-08T22:56+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,22 +9,35 @@
  },
  "eventi": [
   {
-   "id": "976bfb428cfcb211",
+   "id": "62ca229fcbd408e8",
    "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 23:38 del 8 dicembre 2026 tra Allacciamento Piazzale Corvetto e Allacciamento Milano-Tangenziale Est in direzione Milano",
+   "testo": "veicolo fermo o in avaria dalle 23:38 del 8 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Allacciamento Piazzale Corvetto in direzione Bologna",
    "tipo": "altro",
-   "quando": "2026-12-08T22:40:00Z",
-   "lat": 45.4450954,
-   "lon": 9.2235656,
-   "da": "Piazzale Corvetto",
-   "lat2": 45.33764,
-   "lon2": 9.33496,
-   "a": "Milano-Tangenziale Est",
+   "quando": "2026-12-08T22:52:00Z",
+   "lat": 45.33764,
+   "lon": 9.33496,
+   "da": "Milano-Tangenziale Est",
+   "lat2": 45.4450954,
+   "lon2": 9.2235656,
+   "a": "Piazzale Corvetto",
    "indicativo": true,
    "km": 17.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "52ceb5a3c447a6e4",
+   "strada": "A1 Roma-Napoli",
+   "testo": "code causa tratto chiuso dalle 23:40 del 8 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Asse Mediano in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T22:42:00Z",
+   "lat2": 40.93162,
+   "lon2": 14.05343,
+   "a": "Asse Mediano",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
   },
   {
    "id": "53bb80ce8cc493a4",
@@ -38,24 +51,6 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
-  },
-  {
-   "id": "2ba1b5ac22df5426",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "incidente dalle 22:43 del 8 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 4 Aeroporto Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-08T22:38:00Z",
-   "lat": 44.5204686,
-   "lon": 11.3228727,
-   "da": "5 Bologna Quartiere Lame",
-   "lat2": 44.5279219,
-   "lon2": 11.2868595,
-   "a": "4 Aeroporto Bologna Borgo Panigale",
-   "indicativo": true,
-   "km": 3.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "95ddbf810145f682",
@@ -102,83 +97,11 @@
    "dir": "Teramo"
   },
   {
-   "id": "2cc90971fb944488",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 23:27 del 8 dicembre 2026 tra Svincolo Ferentino e Svincolo Anagni - Fiuggi in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:28:00Z",
-   "lat": 41.64453,
-   "lon": 13.25583,
-   "da": "Ferentino",
-   "lat2": 41.72172,
-   "lon2": 13.11652,
-   "a": "Anagni - Fiuggi",
-   "km": 17.3,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "f4e406296525e323",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "veicoli scortati per maltempo causa incidente dalle 23:17 del 8 dicembre 2026 tra Svincolo 9 San Donato e Svincolo 4 Aeroporto Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-08T22:19:00Z",
-   "lat": 44.4920228,
-   "lon": 11.3737911,
-   "da": "9 San Donato",
-   "lat2": 44.5279219,
-   "lon2": 11.2868595,
-   "a": "4 Aeroporto Bologna Borgo Panigale",
-   "indicativo": true,
-   "km": 9.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "df125e87f8072922",
-   "strada": "A4 Milano-Brescia",
-   "testo": "perdita di carico dalle 23:05 del 8 dicembre 2026 tra Svincolo Ponte Oglio e Svincolo Grumello in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:14:00Z",
-   "lat": 45.62469,
-   "lon": 9.89266,
-   "da": "Ponte Oglio",
-   "lat2": 45.63374,
-   "lon2": 9.85177,
-   "a": "Grumello",
-   "km": 4.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "59d47222b9ea093b",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "mezzi spargisale in azione tra 31 m dopo Svincolo Rogliano-Grimaldi e 9,437 km prima di Svincolo Falerna-Lamezia Terme",
    "tipo": "altro",
    "quando": "2026-12-08T22:11:00Z"
-  },
-  {
-   "id": "bd7acfc82100a3cb",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 23:07 del 8 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Palma Campania in direzione Salerno",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:11:00Z",
-   "lat2": 40.8455,
-   "lon2": 14.54639,
-   "a": "Palma Campania",
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
-   "id": "b3a56a91a0e48692",
-   "strada": "SS9 Via Emilia",
-   "testo": "mezzi spargisale in azione tra 31 m dopo Incrocio Piacenza - SS10 Padana Inferiore e 3,497 km prima di Incrocio Variante Di Guardamiglio",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:09:00Z"
   },
   {
    "id": "ff48bdeb39f5e439",
@@ -329,20 +252,6 @@
    "dir": "Varese"
   },
   {
-   "id": "5d81374c5f2aae37",
-   "strada": "A14 Bari-Taranto",
-   "testo": "mezzi spargisale in azione dalle 21:01 del 8 dicembre 2026 tra Svincolo Gioia Del Colle e Svincolo Mottola-Castellaneta",
-   "tipo": "altro",
-   "quando": "2026-12-08T21:42:00Z",
-   "lat": 40.80151,
-   "lon": 16.94111,
-   "da": "Gioia Del Colle",
-   "lat2": 40.68281,
-   "lon2": 16.95251,
-   "a": "Mottola-Castellaneta",
-   "km": 15.9
-  },
-  {
    "id": "29e276e26b733b76",
    "strada": "SS3 Via Flaminia",
    "testo": "mezzi spargisale in azione tra Incrocio Via Cassia e 11,56 km prima di Incrocio Ponte Sanguinaro - SS3 Ter",
@@ -362,21 +271,6 @@
    "lat": 45.23852,
    "lon": 7.96116,
    "da": "Rondissone"
-  },
-  {
-   "id": "495f14a28123786c",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "mezzi spargisale in azione tra 964 m dopo Incrocio S.Giustino e 201 m prima di Incrocio Canili",
-   "tipo": "altro",
-   "quando": "2026-12-08T21:25:00Z",
-   "lat": 44.4108103,
-   "lon": 12.2182662,
-   "da": "S.Giustino",
-   "lat2": 43.76382,
-   "lon2": 12.03692,
-   "a": "Canili",
-   "indicativo": true,
-   "km": 88.1
   },
   {
    "id": "0d8679c53c87bd64",
@@ -584,23 +478,6 @@
    "quando": "2026-12-08T20:45:00Z"
   },
   {
-   "id": "ad48d966b2ed980d",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 21:43 del 8 dicembre 2026 tra Svincolo Valmontone e Allacciamento Diramazione Roma Sud in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:44:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "km": 11.6,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "98dba5fdf1f09393",
    "strada": "TG-BO Tangenziale Di Bologna",
    "testo": "mezzi spargisale in azione dalle 21:42 del 8 dicembre 2026 tra Svincolo Bologna Casalecchio e Svincolo 13 SS9 Via Emilia",
@@ -767,13 +644,6 @@
    "dir": "Milano"
   },
   {
-   "id": "0cf0331c76ddabc9",
-   "strada": "SS1 Via Aurelia",
-   "testo": "corsia chiusa causa incidente a Incrocio Sarzana - SS446 Di Fosdinovo",
-   "tipo": "chiusura",
-   "quando": "2026-12-08T19:49:00Z"
-  },
-  {
    "id": "4e292e7fcafe06db",
    "strada": "SS4 Via Salaria",
    "testo": "mezzi spargisale in azione tra 141 m dopo Incrocio Santa Rufina e 2,631 km prima di Incrocio Santa Croce",
@@ -828,26 +698,6 @@
    "a": "S.Agata Sui Due Golfi",
    "indicativo": true,
    "km": 3.7
-  },
-  {
-   "id": "47f7478a2f339a03",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 20:06 del 8 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
-   "tipo": "altro",
-   "quando": "2026-12-08T19:18:00Z",
-   "lat2": 45.70075,
-   "lon2": 8.60839,
-   "a": "Castelletto Ticino"
-  },
-  {
-   "id": "9821430e5cd961f1",
-   "strada": "A8 Milano-Varese",
-   "testo": "mezzi spargisale in azione dalle 20:06 del 8 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
-   "tipo": "altro",
-   "quando": "2026-12-08T19:17:00Z",
-   "lat2": 45.64977,
-   "lon2": 8.84437,
-   "a": "Varese"
   },
   {
    "id": "d6b60296787674e9",
@@ -1047,13 +897,6 @@
    "dir": "Parma"
   },
   {
-   "id": "00b09e10534831f8",
-   "strada": "SS19 Delle Calabrie",
-   "testo": "mezzi spargisale in azione tra 3,565 km dopo Incrocio Serre - SS488 Di Rocca D aspide e 1,338 km prima di Incrocio Sala Consilina - A3",
-   "tipo": "altro",
-   "quando": "2026-12-08T17:47:00Z"
-  },
-  {
    "id": "ce27347702efed9f",
    "strada": "SS131d-CN Dir/Centr. Nuorese",
    "testo": "riduzione di carreggiata causa lavori dalle 00:01 del 10 alle 23:55 del 14 dicembre 2026 tra Incrocio Lula - Sp38 e Incrocio Ponte Marreri in direzione Nuoro",
@@ -1179,6 +1022,148 @@
    "testo": "mezzi spargisale in azione tra 74 m dopo Incrocio Bussi Sul Tirino - SS153 Della Valle Del Tirino e Incrocio Villareia - Raccordo Chieti-Pescara",
    "tipo": "altro",
    "quando": "2026-12-08T17:13:00Z"
+  },
+  {
+   "id": "ee6901c8348bfddf",
+   "strada": "SS4 Via Salaria",
+   "testo": "mezzi spargisale in azione tra 2,043 km dopo Incrocio Picciame Di Posta e 4,633 km prima di Incrocio Arquata Del Tronto",
+   "tipo": "altro",
+   "quando": "2026-12-08T17:09:00Z",
+   "lat2": 41.9404555,
+   "lon2": 12.585901,
+   "a": "Arquata Del Tronto",
+   "indicativo": true
+  },
+  {
+   "id": "560a42674c469d50",
+   "strada": "SS652 Di Fondo Valle Sangro",
+   "testo": "mezzi spargisale in azione tra 211 m dopo Incrocio Rionero Sannitico - SS17 e 2,357 km prima di Incrocio Quadri",
+   "tipo": "altro",
+   "quando": "2026-12-08T17:07:00Z",
+   "lat": 41.717726,
+   "lon": 14.1243377,
+   "da": "Rionero Sannitico - SS17",
+   "lat2": 41.91699,
+   "lon2": 14.2906,
+   "a": "Quadri",
+   "indicativo": true,
+   "km": 31.3
+  },
+  {
+   "id": "ae4ead18e0fb3d53",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 3,592 km dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 666 m prima di Incrocio Vodo Di Cadore",
+   "tipo": "altro",
+   "quando": "2026-12-08T17:07:00Z"
+  },
+  {
+   "id": "29144af38a8a0572",
+   "strada": "SS62 Della Cisa",
+   "testo": "mezzi spargisale in azione tra 264 m dopo Incrocio Passo Della Cisa e 1,302 km prima di Incrocio Gaiano",
+   "tipo": "altro",
+   "quando": "2026-12-08T17:01:00Z"
+  },
+  {
+   "id": "2445ee2f065cae18",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 8,6 km prima di Svincolo Pontremoli e 12,8 km dopo Svincolo Berceto in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-08T16:29:00Z",
+   "lat": 44.35359,
+   "lon": 9.89669,
+   "da": "Pontremoli",
+   "lat2": 44.50691,
+   "lon2": 9.9492,
+   "a": "Berceto",
+   "km": 21.1,
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "301fe3382cf3068f",
+   "strada": "Roma Piazzale dello Stadio Olimpico",
+   "testo": "partita di calcio dalle 19:30 alle 23:30 del 8 dicembre 2026 a Piazzale dello Stadio Olimpico",
+   "tipo": "altro",
+   "quando": "2026-12-08T16:20:00Z"
+  },
+  {
+   "id": "2ae571fdcf874d7f",
+   "strada": "A58 Teem Tangenziale Esterna",
+   "testo": "chiusura nodo causa lavori dalle 22:00 del 10 alle 05:00 del 11 dicembre 2026 a Svincolo A1 - Milano - Napoli in direzione Svincolo A1 - Milano - Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T14:46:00Z"
+  },
+  {
+   "id": "50226bec3df0c68f",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 14:00 alle 18:00 del 10 dicembre 2026 tra Allacciamento Salerno-Avellino e Area di servizio Salerno in direzione Nord",
+   "tipo": "lavori",
+   "quando": "2026-12-08T12:27:00Z",
+   "lat2": 40.68532,
+   "lon2": 14.76141,
+   "a": "Salerno",
+   "dirlat": 46.0487586,
+   "dirlon": 10.0613499,
+   "dir": "Nord"
+  },
+  {
+   "id": "cbbcba6f4c02f3b4",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori in uscita a Svincolo Aulla in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-08T12:18:00Z",
+   "lat": 44.2201,
+   "lon": 9.95831,
+   "da": "Aulla",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "0f4fcc8b4603b834",
+   "strada": "A1 Firenze-Roma",
+   "testo": "animali sulla strada dalle 10:52 del 8 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-08T10:41:00Z",
+   "lat": 42.44882,
+   "lon": 12.34699,
+   "da": "Orte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 15.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "444083245407f3af",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "impianto di distribuzione carburante chiuso dalle 10:15 del 8 dicembre 2026 a Area di servizio Bevano in direzione Ancona",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T09:17:00Z",
+   "lat": 44.21532,
+   "lon": 12.18021,
+   "da": "Bevano",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "8c072e8e266d2350",
+   "strada": "Roma Via Nola",
+   "testo": "strada chiusa causa lavori dalle 07:00 del 4 dicembre 2026 tra Viale Carlo Felice e Viale Castrense",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T08:07:00Z",
+   "lat": 41.8871671,
+   "lon": 12.5116755,
+   "da": "Viale Carlo Felice",
+   "lat2": 41.8873605,
+   "lon2": 12.5166155,
+   "a": "Viale Castrense",
+   "indicativo": true,
+   "km": 0.5
   },
   {
    "id": "aspi551157",
