@@ -1,13 +1,190 @@
 {
- "aggiornato": "2026-12-08T13:09+00:00",
+ "aggiornato": "2026-12-08T13:24+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (236 cantieri)",
-  "Francia": "ok (473 eventi)",
+  "Autostrade (cantieri)": "ok (237 cantieri)",
+  "Francia": "ok (470 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "bdc38228e034d4ca",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 14:14 del 8 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-12-08T13:23:00Z",
+   "lat": 44.50584,
+   "lon": 8.70467,
+   "da": "Masone",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "7a5aba2a50a7fbdd",
+   "strada": "A1 Firenze-Roma",
+   "testo": "traffico rallentato causa traffico intenso dalle 14:21 del 8 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
+   "tipo": "code",
+   "quando": "2026-12-08T13:23:00Z",
+   "lat": 43.74045,
+   "lon": 11.28486,
+   "da": "Firenze Sud",
+   "lat2": 43.66408,
+   "lon2": 11.45984,
+   "a": "Incisa - Reggello",
+   "km": 19.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "ab40b484bdb70f49",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "code causa incidente dalle 14:21 del 8 dicembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-12-08T13:23:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "1d3cb5448489d5eb",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "incidente dalle 14:10 del 8 dicembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-12-08T13:22:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "e7570f90a04e5477",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "code causa traffico intenso dalle 14:18 del 8 dicembre 2026 tra Svincolo Arenzano e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Genova",
+   "tipo": "code",
+   "quando": "2026-12-08T13:19:00Z",
+   "lat": 44.40006,
+   "lon": 8.66522,
+   "da": "Arenzano",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "67cb5b1f78051cce",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "code a tratti causa traffico intenso tra Incrocio Calliano - SS350 Di Folgaria E Val D astico e Incrocio Rovereto - SS46 Del Pasubio in direzione Incrocio Pisa - SS1 Aurelia",
+   "tipo": "code",
+   "quando": "2026-12-08T13:17:00Z",
+   "lat2": 45.740158,
+   "lon2": 11.2616181,
+   "a": "Rovereto - SS46 Del Pasubio",
+   "indicativo": true,
+   "dirlat": 42.1383604,
+   "dirlon": 11.7819199,
+   "dir": "SS1 Aurelia"
+  },
+  {
+   "id": "0d8589f282e13f2c",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "controllo velocità dalle 14:15 del 8 dicembre 2026 tra Svincolo Rosignano Marittimo e Svincolo Collesalvetti/Sgc Fi-Pi-Li in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-08T13:17:00Z",
+   "lat": 43.39538,
+   "lon": 10.46829,
+   "da": "Rosignano Marittimo",
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "70d1513c67c09f03",
+   "strada": "Genova Via Federico Vinelli",
+   "testo": "incidente a Via Federico Vinelli",
+   "tipo": "incidente",
+   "quando": "2026-12-08T13:17:00Z"
+  },
+  {
+   "id": "a6c49ac5630295cf",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 13:37 del 8 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-08T13:16:00Z",
+   "lat": 42.01929,
+   "lon": 12.9174,
+   "da": "Vicovaro-Mandela",
+   "lat2": 42.08735,
+   "lon2": 13.05826,
+   "a": "Carsoli-Oricola",
+   "km": 16.7,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "a7799fdd4a96f1d9",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 14:14 del 8 dicembre 2026 tra Svincolo Treviso Sud e Svincolo Treviso Nord in direzione Belluno",
+   "tipo": "altro",
+   "quando": "2026-12-08T13:16:00Z",
+   "lat": 45.64841,
+   "lon": 12.31645,
+   "da": "Treviso Sud",
+   "lat2": 45.72494,
+   "lon2": 12.28581,
+   "a": "Treviso Nord",
+   "km": 10.6,
+   "dirlat": 46.2805407,
+   "dirlon": 12.0789137,
+   "dir": "Belluno"
+  },
+  {
+   "id": "3cf480fffee3b442",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "pedoni dalle 14:12 del 8 dicembre 2026 tra Svincolo Lavagna e Svincolo Sestri Levante",
+   "tipo": "altro",
+   "quando": "2026-12-08T13:14:00Z",
+   "lat": 44.31637,
+   "lon": 9.3529,
+   "da": "Lavagna",
+   "lat2": 44.27368,
+   "lon2": 9.42238,
+   "a": "Sestri Levante",
+   "km": 8.7
+  },
+  {
+   "id": "96c34f5196726e93",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 13:48 del 8 dicembre 2026 tra Allacciamento A12 - Lucca e Allacciamento A12 - Pisa in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-08T13:10:00Z"
+  },
+  {
+   "id": "7b39e8faaf94c1cf",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "incidente a Incrocio Oggiono in direzione Incrocio Passo Dello Spluga/Confine Con La Svizzera",
+   "tipo": "incidente",
+   "quando": "2026-12-08T13:09:00Z",
+   "lat": 45.7912762,
+   "lon": 9.3451413,
+   "da": "Oggiono",
+   "indicativo": true
+  },
   {
    "id": "6a19b066f5763b62",
    "strada": "SS12 Dell abetone E Del Brennero",
@@ -63,13 +240,6 @@
    "dir": "Trieste"
   },
   {
-   "id": "3644b886806e215b",
-   "strada": "Perugia Via Messina",
-   "testo": "incidente a Via Concetto Marchesi",
-   "tipo": "incidente",
-   "quando": "2026-12-08T12:52:00Z"
-  },
-  {
    "id": "ee9dc7fcf8cc81b2",
    "strada": "Tangenziale Est (RM)",
    "testo": "strada riaperta al traffico tra Incrocio Uscita Via Nomentana e Incrocio Piazzale della Stazione Tiburtina",
@@ -82,27 +252,6 @@
    "lon2": 12.52802,
    "a": "Piazzale della Stazione Tiburtina",
    "km": 2.0
-  },
-  {
-   "id": "209dd08eb2aa6416",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 13:40 del 8 dicembre 2026 tra Svincolo Camaldoli e Svincolo Zona Ospedaliera in direzione allacciamento diramazione Capodichino",
-   "tipo": "altro",
-   "quando": "2026-12-08T12:51:00Z",
-   "lat": 40.8562,
-   "lon": 14.22056,
-   "da": "Camaldoli",
-   "lat2": 40.86186,
-   "lon2": 14.23335,
-   "a": "Zona Ospedaliera",
-   "km": 1.5
-  },
-  {
-   "id": "96c34f5196726e93",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 13:48 del 8 dicembre 2026 tra Allacciamento A12 - Lucca e Allacciamento A12 - Pisa in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-08T12:49:00Z"
   },
   {
    "id": "a19f51071086e41e",
@@ -179,23 +328,6 @@
    "dir": "Milano"
   },
   {
-   "id": "a6c49ac5630295cf",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 13:37 del 8 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-08T12:40:00Z",
-   "lat": 42.01929,
-   "lon": 12.9174,
-   "da": "Vicovaro-Mandela",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 16.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "4d95f34bb8ebb548",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 13:36 del 8 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
@@ -213,41 +345,11 @@
    "dir": "Roma"
   },
   {
-   "id": "c703a4b33df04a80",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 13:37 del 8 dicembre 2026 tra Svincolo Piacenza Nord e Svincolo Casalpusterlengo - Ospedaletto Lodigiano in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-08T12:39:00Z",
-   "lat": 45.03488,
-   "lon": 9.13096,
-   "da": "Piacenza Nord",
-   "lat2": 45.1799711,
-   "lon2": 9.5793471,
-   "a": "Casalpusterlengo - Ospedaletto Lodigiano",
-   "km": 46.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "49619241a32af11b",
    "strada": "Genova Via Ospedale di San Raffaele",
    "testo": "allagamento, guidare con attenzione a Via Ospedale di San Raffaele",
    "tipo": "altro",
    "quando": "2026-12-08T12:35:00Z"
-  },
-  {
-   "id": "72abea048e146d23",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "veicolo in panne tra Svincolo Via Mecenate: Ponte Lambro e Svincolo Paullo: SS415 Paullese-SS10 Padana Inferiore in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T12:35:00Z",
-   "lat": 45.4418416,
-   "lon": 9.2576927,
-   "da": "Via Mecenate: Ponte Lambro",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "8ed53aeb3699ee0b",
@@ -271,20 +373,6 @@
    "quando": "2026-12-08T12:33:00Z"
   },
   {
-   "id": "d7062f48f69f3432",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "code a tratti causa traffico intenso tra Incrocio Mattarello - Uscita 1 Tang. di TN e Incrocio Posta Vecchia in direzione Incrocio Pisa - SS1 Aurelia",
-   "tipo": "code",
-   "quando": "2026-12-08T12:27:00Z",
-   "lat2": 45.9486632,
-   "lon2": 11.1095605,
-   "a": "Posta Vecchia",
-   "indicativo": true,
-   "dirlat": 42.1383604,
-   "dirlon": 11.7819199,
-   "dir": "SS1 Aurelia"
-  },
-  {
    "id": "50226bec3df0c68f",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 14:00 alle 18:00 del 10 dicembre 2026 tra Allacciamento Salerno-Avellino e Area di servizio Salerno in direzione Nord",
@@ -296,20 +384,6 @@
    "dirlat": 46.0487586,
    "dirlon": 10.0613499,
    "dir": "Nord"
-  },
-  {
-   "id": "3f05bca259513af5",
-   "strada": "SS612 Della Val Di Cembra",
-   "testo": "code causa incidente a Incrocio Mosana in direzione Trento",
-   "tipo": "incidente",
-   "quando": "2026-12-08T12:26:00Z",
-   "lat": 46.154375,
-   "lon": 11.1371532,
-   "da": "Mosana",
-   "indicativo": true,
-   "dirlat": 46.1029536,
-   "dirlon": 11.1297425,
-   "dir": "Trento"
   },
   {
    "id": "ed748069dd3f6353",
@@ -366,19 +440,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "c2bc12515a6196ad",
-   "strada": "A14 Bari-Taranto",
-   "testo": "veicolo fermo o in avaria dalle 13:18 del 8 dicembre 2026 a Svincolo Gioia Del Colle in direzione da Bari",
-   "tipo": "altro",
-   "quando": "2026-12-08T12:19:00Z",
-   "lat": 40.80151,
-   "lon": 16.94111,
-   "da": "Gioia Del Colle",
-   "dirlat": 42.4185593,
-   "dirlon": 12.2340471,
-   "dir": "da Bari"
   },
   {
    "id": "cbbcba6f4c02f3b4",
@@ -460,23 +521,6 @@
    "dirlat": 46.1315823,
    "dirlon": 9.288798,
    "dir": "SS36 Del Lago Di Como"
-  },
-  {
-   "id": "a8b711e86abeb2a8",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "veicolo fermo o in avaria dalle 12:29 del 8 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Fadalto-Lago Di S.Croce in direzione Belluno",
-   "tipo": "altro",
-   "quando": "2026-12-08T11:32:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord",
-   "lat2": 46.0740572,
-   "lon2": 12.3397433,
-   "a": "Fadalto-Lago Di S.Croce",
-   "km": 9.2,
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
   },
   {
    "id": "e1db1dc6e9d73b07",
@@ -569,13 +613,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "2369b5ed94969108",
-   "strada": "Genova Via Carlo Camozzini",
-   "testo": "incidente a Via ai Cantieri",
-   "tipo": "incidente",
-   "quando": "2026-12-08T10:41:00Z"
   },
   {
    "id": "eb1f7d3c10610938",
@@ -784,23 +821,6 @@
    "testo": "lavori di manutenzione a Incrocio Salere",
    "tipo": "lavori",
    "quando": "2026-12-08T06:59:00Z"
-  },
-  {
-   "id": "c0f5f3b28b8a8fd7",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada dalle 07:46 del 8 dicembre 2026 tra Svincolo Modena Sud e Svincolo Modena Nord in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-08T06:47:00Z",
-   "lat": 44.57894,
-   "lon": 10.98035,
-   "da": "Modena Sud",
-   "lat2": 44.65823,
-   "lon2": 10.86015,
-   "a": "Modena Nord",
-   "km": 15.6,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "1b448e76319eced7",
@@ -1221,13 +1241,6 @@
    "testo": "strada chiusa causa manifestazione dalle 09:00 del 9 alle 13:00 del 11 dicembre 2026 a Corso Casale",
    "tipo": "chiusura",
    "quando": "2026-12-07T14:35:00Z"
-  },
-  {
-   "id": "c2cab1b8aadd4ed9",
-   "strada": "Torino Via Murazzi del Po",
-   "testo": "strada chiusa causa manifestazione dalle 14:30 del 9 alle 19:00 del 11 dicembre 2026 a Giardino Ferdinando Buscaglione",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T14:33:00Z"
   },
   {
    "id": "aspi551157",
@@ -5243,6 +5256,27 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
+  },
+  {
+   "id": "aspi560487",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Roncobilaccio - Loc.Aglio Km 255 (dal km 253.4 al km 253.6) in direzione Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 08/12 17:00 al 10/12 17:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-08T16:00+00:00",
+   "fine": "2026-12-10T16:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.0454421156193,
+   "lon": 11.2310595044111,
+   "da": "Roncobilaccio - Loc.Aglio Km 255",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.0443393954514,
+   "lon2": 11.2313692668773,
+   "km": 0.2,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi15080",
@@ -10676,36 +10710,6 @@
    "lon2": 3.19265
   },
   {
-   "id": "dab0442d765a7f8f",
-   "strada": "N165 (Francia)",
-   "testo": "lavori dalle 09:20 del 8 dicembre 2026 alle 14:19 del 8 dicembre 2026 · Da 1253 m a ovest di Prinquiau - i Quatre Vents fino a 3366 m a est di Pontchâteau est · Fuori dalle corsie di marcia · Direzione Brest (da Nantes)",
-   "tipo": "lavori",
-   "quando": "2026-12-08T09:21:19.975+01:00",
-   "corsie": "",
-   "inizio": "2026-12-08T09:20:48.248000+01:00",
-   "fine": "2026-12-08T14:19:58.750000+01:00",
-   "lat": 47.40803,
-   "lon": -2.01504,
-   "paese": "Francia",
-   "lat2": 47.40095,
-   "lon2": -2.00698
-  },
-  {
-   "id": "4cc490db5352b079",
-   "strada": "N165 (Francia)",
-   "testo": "lavori dalle 09:21 del 8 dicembre 2026 alle 14:20 del 8 dicembre 2026 · Da 1253 m a ovest di Prinquiau - i Quatre Vents fino a 3366 m a est di Pontchâteau est · Fuori dalle corsie di marcia · Direzione Brest (da Nantes)",
-   "tipo": "lavori",
-   "quando": "2026-12-08T09:21:19.975+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-08T09:21:15.108000+01:00",
-   "fine": "2026-12-08T14:20:56.134000+01:00",
-   "lat": 47.40803,
-   "lon": -2.01504,
-   "paese": "Francia",
-   "lat2": 47.40095,
-   "lon2": -2.00698
-  },
-  {
    "id": "119126794a95ff22",
    "strada": "N31 (Francia)",
    "testo": "lavori dalle 09:22 del 8 dicembre 2026 · Da 2853 m a ovest di Gournay est fino a 24 m a est di Rond-Point Saint-Paul",
@@ -12273,19 +12277,6 @@
    "fine": "",
    "lat": 43.4392,
    "lon": 5.25054,
-   "paese": "Francia"
-  },
-  {
-   "id": "23c868180bebfbfa",
-   "strada": "N19 (Francia)",
-   "testo": "segnalazione dalle 13:01 del 8 dicembre 2026 alle 14:15 del 8 dicembre 2026 · Planche signalée su la carreggiata. Prudence · 2123 m a est di Couthenans · Direzione Paris (da Delle - Suisse)",
-   "tipo": "altro",
-   "quando": "2026-12-08T13:04:24.465+01:00",
-   "corsie": "",
-   "inizio": "2026-12-08T13:01:00+01:00",
-   "fine": "2026-12-08T14:15:00+01:00",
-   "lat": 47.58811,
-   "lon": 6.73513,
    "paese": "Francia"
   },
   {
