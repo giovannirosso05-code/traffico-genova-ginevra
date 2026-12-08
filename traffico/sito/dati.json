@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T06:08+00:00",
+ "aggiornato": "2026-12-08T06:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,55 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a5fe3d53a3ca7f6e",
+   "strada": "Bologna Via Speranza",
+   "testo": "incidente a Via Speranza",
+   "tipo": "incidente",
+   "quando": "2026-12-08T06:22:00Z"
+  },
+  {
+   "id": "e5b2bb2749c798fb",
+   "strada": "SS439 Sarzanese Valdera",
+   "testo": "traffico rallentato causa pulizia del manto stradale a Incrocio Pomarance",
+   "tipo": "code",
+   "quando": "2026-12-08T06:17:00Z",
+   "lat": 43.3340704,
+   "lon": 10.8562393,
+   "da": "Pomarance",
+   "indicativo": true
+  },
+  {
+   "id": "b3a56a91a0e48692",
+   "strada": "SS9 Via Emilia",
+   "testo": "mezzi spargisale in azione tra 31 m dopo Incrocio Piacenza - SS10 Padana Inferiore e 3,497 km prima di Incrocio Variante Di Guardamiglio",
+   "tipo": "altro",
+   "quando": "2026-12-08T06:15:00Z"
+  },
+  {
+   "id": "cab73cc553db2311",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "code causa operazioni doganali dalle 07:11 del 8 dicembre 2026 tra Svincolo Como Monte Olimpino e Svincolo Lago di Como in direzione Svizzera",
+   "tipo": "code",
+   "quando": "2026-12-08T06:12:00Z",
+   "lat": 45.82569,
+   "lon": 9.0454,
+   "da": "Como Monte Olimpino",
+   "lat2": 45.83922,
+   "lon2": 9.04488,
+   "a": "Lago di Como",
+   "km": 1.8,
+   "dirlat": 44.1590056,
+   "dirlon": 11.075407,
+   "dir": "Svizzera"
+  },
+  {
+   "id": "90f771dc1f78a39b",
+   "strada": "SS131d-CN Dir/Centr. Nuorese",
+   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Siniscola Nord - SS125 Orientale Sarda in direzione Incrocio Olbia - SS597",
+   "tipo": "code",
+   "quando": "2026-12-08T06:11:00Z"
+  },
   {
    "id": "3dc30b9dd67c0304",
    "strada": "A1 Milano-Bologna",
@@ -195,13 +244,6 @@
    "dirlat": 43.0609009,
    "dirlon": 11.6022184,
    "dir": "Svincolo S.R. 23"
-  },
-  {
-   "id": "0b650adf33fa5320",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "veicolo in avaria a Allacciamento Interscambio Drosso in direzione Svincolo Santena - A21 Torino-Brescia",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:02:00Z"
   },
   {
    "id": "890e181c63bf9e88",
@@ -395,20 +437,6 @@
    "testo": "nebbia tra Allacciamento Interscambio Diramazione per Moncalieri e Svincolo La Loggia-SS20 Del Colle Di Tenda",
    "tipo": "meteo",
    "quando": "2026-12-08T01:24:00Z"
-  },
-  {
-   "id": "1cde52878782e120",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "mezzi spargisale in azione dalle 02:13 del 8 dicembre 2026 tra Svincolo Lavoria e Svincolo Livorno Centro",
-   "tipo": "lavori",
-   "quando": "2026-12-08T01:14:00Z",
-   "lat": 43.62565,
-   "lon": 10.52835,
-   "da": "Lavoria",
-   "lat2": 43.56273,
-   "lon2": 10.346,
-   "a": "Livorno Centro",
-   "km": 19.5
   },
   {
    "id": "a0f9ebc78d92ed0d",
@@ -1153,43 +1181,6 @@
    "testo": "senso unico alternato causa lavori dalle 09:00 del 9 alle 17:00 del 10 dicembre 2026 tra Incrocio Tortona - SS211 Della Lomellina e Incrocio Casello Tortona A7 Milano-Genova",
    "tipo": "lavori",
    "quando": "2026-12-07T11:14:00Z"
-  },
-  {
-   "id": "414677d1c93a7827",
-   "strada": "Torino Via Goffredo Mameli",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 20 dicembre 2026 tra Via Bernardino Lanino e Via Borgo Dora",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T11:12:00Z"
-  },
-  {
-   "id": "9cb95c0594673dd3",
-   "strada": "Torino Via Bernardino Lanino",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 20 dicembre 2026 tra Via San Giuseppe Benedetto Cottolengo e Via Goffredo Mameli",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T11:11:00Z",
-   "lat": 45.5713268,
-   "lon": 9.1464108,
-   "da": "Via San Giuseppe Benedetto Cottolengo",
-   "lat2": 45.4621977,
-   "lon2": 9.2134613,
-   "a": "Via Goffredo Mameli",
-   "indicativo": true,
-   "km": 15.9
-  },
-  {
-   "id": "1370343977c409cf",
-   "strada": "SS589 Dei Laghi Di Avigliana",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 10 alle 18:00 del 11 dicembre 2026 tra Incrocio Avigliana - SS25 Del Moncenisio e Incrocio Trana",
-   "tipo": "lavori",
-   "quando": "2026-12-07T11:09:00Z",
-   "lat": 45.0898008,
-   "lon": 7.3895743,
-   "da": "Avigliana - SS25 Del Moncenisio",
-   "lat2": 45.039044,
-   "lon2": 7.421817,
-   "a": "Trana",
-   "indicativo": true,
-   "km": 7.4
   },
   {
    "id": "aspi551157",
