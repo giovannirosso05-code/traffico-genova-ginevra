@@ -1,19 +1,51 @@
 {
- "aggiornato": "2026-12-08T23:40+00:00",
+ "aggiornato": "2026-12-08T23:55+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (258 cantieri)",
+  "Autostrade (cantieri)": "ok (259 cantieri)",
   "Francia": "ok (384 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "5d020718b16ab1d1",
+   "id": "7fee06731720081a",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "corsia chiusa tra 7,618 km dopo Incrocio Bellano e 4,453 km prima di Incrocio Colico/Trivio Fuentes/S.Agata/SS38",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T23:53:00Z",
+   "lat": 46.03769,
+   "lon": 9.31014,
+   "da": "Bellano",
+   "lat2": 46.141461,
+   "lon2": 9.4114177,
+   "a": "Colico/Trivio Fuentes/S.Agata/SS38",
+   "indicativo": true,
+   "km": 16.7
+  },
+  {
+   "id": "b8c6ca8406bfbe05",
    "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "1 km con traffico bloccato causa incidente tra Svincolo Lambrate: Melzo - Dogana Segrate e Svincolo Gobba: Treviglio-Vimodrone in direzione Svincolo Lecco",
+   "testo": "code per 1 km causa incidente tra Svincolo Lambrate: Melzo - Dogana Segrate e Svincolo Gobba: Treviglio-Vimodrone in direzione Svincolo Lecco",
    "tipo": "incidente",
-   "quando": "2026-12-08T23:32:00Z"
+   "quando": "2026-12-08T23:45:00Z"
+  },
+  {
+   "id": "219a404f7961446d",
+   "strada": "A8 Milano-Varese",
+   "testo": "veicolo fermo o in avaria dalle 00:18 del 9 dicembre 2026 tra Barriera Di Milano Nord e Svincolo Fiera Milano in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-08T23:45:00Z",
+   "lat": 45.54892,
+   "lon": 9.06039,
+   "da": "Milano Nord",
+   "lat2": 45.53374,
+   "lon2": 9.08694,
+   "a": "Fiera Milano",
+   "km": 3.2,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "5519ad4b030f9367",
@@ -43,19 +75,6 @@
    "da": "La Spezia"
   },
   {
-   "id": "4cec47eaebff8cb3",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 23:57 del 8 dicembre 2026 tra Svincolo Caserta Nord e Allacciamento A30 Caserta-Salerno in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T23:29:00Z",
-   "lat": 41.07892,
-   "lon": 14.29545,
-   "da": "Caserta Nord",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "3a1579ed8f9baae6",
    "strada": "SS303 Del Formicoso",
    "testo": "mezzi spargisale in azione tra Incrocio Passo Mirabella - SS90 Delle Puglie e Incrocio Borgo L.Taverne - SS425 Di S. A. Dei Lombardi",
@@ -75,23 +94,6 @@
    "lon2": 13.92111,
    "a": "Casauria-Torre De Passeri",
    "km": 8.0
-  },
-  {
-   "id": "219a404f7961446d",
-   "strada": "A8 Milano-Varese",
-   "testo": "veicolo fermo o in avaria dalle 00:18 del 9 dicembre 2026 tra Barriera Di Milano Nord e Svincolo Fiera Milano in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-08T23:19:00Z",
-   "lat": 45.54892,
-   "lon": 9.06039,
-   "da": "Milano Nord",
-   "lat2": 45.53374,
-   "lon2": 9.08694,
-   "a": "Fiera Milano",
-   "km": 3.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "f38dd446cdef5e08",
@@ -185,24 +187,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "62ca229fcbd408e8",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 23:38 del 8 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Allacciamento Piazzale Corvetto in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-08T23:08:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 45.4450954,
-   "lon2": 9.2235656,
-   "a": "Piazzale Corvetto",
-   "indicativo": true,
-   "km": 17.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "6f91c36b8fb44752",
@@ -322,21 +306,6 @@
    "dir": "Roma"
   },
   {
-   "id": "079a23641db11071",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "mezzi spargisale in azione tra 12,23 km dopo Area di servizio Sala Consilina e 9,312 km prima di Svincolo Mormanno-Scalea",
-   "tipo": "altro",
-   "quando": "2026-12-08T21:57:00Z",
-   "lat": 40.41763,
-   "lon": 15.5605,
-   "da": "Sala Consilina",
-   "lat2": 39.8960862,
-   "lon2": 15.9835258,
-   "a": "Mormanno-Scalea",
-   "indicativo": true,
-   "km": 81.9
-  },
-  {
    "id": "970a4f2eef29d7f5",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "mezzi spargisale in azione tra 5 m dopo Svincolo Lauria Sud e 7,609 km prima di Area di servizio Frascineto",
@@ -349,13 +318,6 @@
    "lon2": 16.25635,
    "a": "Frascineto",
    "km": 44.6
-  },
-  {
-   "id": "4d4716949bf93261",
-   "strada": "R18 Raccordo Per Benevento",
-   "testo": "mezzi spargisale in azione tra Svincolo Benevento-A16 Napoli-Canosa-Castello Del Lago e Svincolo Benevento Sud - SS7 Appia",
-   "tipo": "meteo",
-   "quando": "2026-12-08T21:53:00Z"
   },
   {
    "id": "bf7392f2cb7ba731",
@@ -659,16 +621,6 @@
    "lon2": 10.1541791,
    "a": "Passo Dell aprica",
    "indicativo": true
-  },
-  {
-   "id": "5173182f30e58c6b",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "mezzi spargisale in azione dalle 17:45 del 8 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Svincolo Vittorio Veneto Nord",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:09:00Z",
-   "lat2": 46.01662,
-   "lon2": 12.28511,
-   "a": "Vittorio Veneto Nord"
   },
   {
    "id": "4665ecd462238cec",
@@ -1185,6 +1137,62 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
+  },
+  {
+   "id": "444083245407f3af",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "impianto di distribuzione carburante chiuso dalle 10:15 del 8 dicembre 2026 a Area di servizio Bevano in direzione Ancona",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T09:17:00Z",
+   "lat": 44.21532,
+   "lon": 12.18021,
+   "da": "Bevano",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "8c072e8e266d2350",
+   "strada": "Roma Via Nola",
+   "testo": "strada chiusa causa lavori dalle 07:00 del 4 dicembre 2026 tra Viale Carlo Felice e Viale Castrense",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T08:07:00Z",
+   "lat": 41.8871671,
+   "lon": 12.5116755,
+   "da": "Viale Carlo Felice",
+   "lat2": 41.8873605,
+   "lon2": 12.5166155,
+   "a": "Viale Castrense",
+   "indicativo": true,
+   "km": 0.5
+  },
+  {
+   "id": "5b3b82e77712a6e9",
+   "strada": "Roma Via Federico Patetta",
+   "testo": "strada chiusa causa lavori dalle 00:01 del 7 alle 23:59 del 14 dicembre 2026 tra Via Ettore Stampini e Via Nostra Signora di Lourdes",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T08:01:00Z",
+   "lat": 41.9041122,
+   "lon": 12.4357721,
+   "da": "Via Ettore Stampini",
+   "lat2": 41.9027145,
+   "lon2": 12.429655,
+   "a": "Via Nostra Signora di Lourdes",
+   "indicativo": true,
+   "km": 0.6
+  },
+  {
+   "id": "453446b9c5280bdd",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
+   "tipo": "lavori",
+   "quando": "2026-12-08T07:00:00Z",
+   "lat2": 44.82158,
+   "lon2": 10.20626,
+   "a": "Parma Ovest",
+   "dirlat": 44.238366,
+   "dirlon": 9.6912326,
+   "dir": "La Spezia"
   },
   {
    "id": "aspi551157",
@@ -5795,6 +5803,27 @@
    "dir": "Entrambe"
   },
   {
+   "id": "aspi1009920",
+   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
+   "testo": "cantiere tra Ovada - Masone (dal km 20.05 al km 17.16) in direzione Genova Voltri: deviazione a 1 corsia (transito te), limite 40 km/h · dal 08/12 23:00 al 09/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-08T22:00+00:00",
+   "fine": "2026-12-09T05:00+00:00",
+   "corsie": "deviazione a 1 corsia",
+   "lat": 44.5465328799268,
+   "lon": 8.67278134197445,
+   "da": "Ovada - Masone",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.5322265450284,
+   "lon2": 8.69707093340837,
+   "km": 2.9,
+   "dirlat": 44.428369,
+   "dirlon": 8.7586939,
+   "dir": "Genova Voltri"
+  },
+  {
    "id": "aspi540262",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Rioveggio - Pian Del Voglio (dal km 225.0 al km 226.15) in direzione Napoli: corsia unica (consolidamento scarpata), limite 60 km/h · dal 06/02/2026 21:05 al 30/12 18:00",
@@ -5993,27 +6022,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "aspi100527300",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Masone - Ovada (dal km 17.16 al km 20.0) in direzione Gravellona Toce: riduzione a 2 corsie (viadotto o ponte giunti), limite 40 km/h · dal 09/11 22:00 al 23/03 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-11-09T21:00+00:00",
-   "fine": "2027-03-23T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.5320129913233,
-   "lon": 8.69727103044297,
-   "da": "Masone - Ovada",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.546487282395,
-   "lon2": 8.67322184389958,
-   "km": 2.8,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
    "id": "aspi100136000",
    "strada": "A12 Genova-Roma (Autostrade)",
    "testo": "cantiere tra C.C. A12 Tronco 1-Cdt A12  - Lavagna (dal km 48.5 al km 47.25) in direzione Genova: corsia unica (galleria altri interventi), limite 40 km/h · dal 12/10 04:00 al 25/03 21:00",
@@ -6033,6 +6041,27 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "aspi100992000",
+   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
+   "testo": "cantiere tra Masone - Ovada (dal km 17.16 al km 20.0) in direzione Gravellona Toce: riduzione a 2 corsie (transito te), limite 40 km/h · dal 08/12 23:00 al 09/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-08T22:00+00:00",
+   "fine": "2026-12-09T05:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 44.5320129913233,
+   "lon": 8.69727103044297,
+   "da": "Masone - Ovada",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.546487282395,
+   "lon2": 8.67322184389958,
+   "km": 2.8,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
   },
   {
    "id": "aspi3592000",
