@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T07:38+00:00",
+ "aggiornato": "2026-12-08T07:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,11 +9,74 @@
  },
  "eventi": [
   {
+   "id": "e0dc598dbe54a111",
+   "strada": "SS131 Carlo Felice",
+   "testo": "traffico rallentato causa lavori di manutenzione tra 3,039 km dopo Incrocio Variante Di Serrenti e 5,61 km prima di Incrocio Villanouvaforru",
+   "tipo": "lavori",
+   "quando": "2026-12-08T07:53:00Z"
+  },
+  {
+   "id": "02de119d10891aa6",
+   "strada": "SS194 Ragusana",
+   "testo": "traffico rallentato a Incrocio Lentini Sud in direzione Incrocio Primosole - SS114 Orientale Sicula",
+   "tipo": "code",
+   "quando": "2026-12-08T07:51:00Z",
+   "lat": 37.284685,
+   "lon": 14.9987779,
+   "da": "Lentini Sud",
+   "indicativo": true,
+   "dirlat": 37.3578659,
+   "dirlon": 15.0819966,
+   "dir": "SS114 Orientale Sicula"
+  },
+  {
+   "id": "c1b954be018d873e",
+   "strada": "A13 Bologna-Padova",
+   "testo": "perdita di carico causa perdita accidentale dalle 08:45 del 8 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Altedo in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-08T07:47:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.69033,
+   "lon2": 11.48172,
+   "a": "Altedo",
+   "km": 15.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "7bfe16780ef83e48",
+   "strada": "SS145 Sorrentina",
+   "testo": "lavori di manutenzione a Incrocio S.Agata Sui Due Golfi",
+   "tipo": "lavori",
+   "quando": "2026-12-08T07:43:00Z",
+   "lat": 40.6083753,
+   "lon": 14.3733561,
+   "da": "S.Agata Sui Due Golfi",
+   "indicativo": true
+  },
+  {
+   "id": "9237e3aba87b32c3",
+   "strada": "SS131d-CN Dir/Centr. Nuorese",
+   "testo": "corsia chiusa causa veicolo in avaria a Incrocio Siniscola Nord - SS125 Orientale Sarda in direzione Incrocio Olbia - SS597",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T07:43:00Z"
+  },
+  {
+   "id": "75236237b3425446",
+   "strada": "SS598 Di Fondo Valle D agri",
+   "testo": "mezzi spargisale in azione tra Incrocio Atena Lucana A3 Sa-Rc - SS95 Di Brienza e 10,876 km prima di Incrocio Missanello - SS92 Dell app. Merid.Le",
+   "tipo": "altro",
+   "quando": "2026-12-08T07:41:00Z"
+  },
+  {
    "id": "b0cb63c45f665843",
    "strada": "A13 Bologna-Padova",
    "testo": "incidente dalle 08:37 del 8 dicembre 2026 tra Svincolo Altedo e Svincolo Ferrara Sud in direzione Padova",
    "tipo": "incidente",
-   "quando": "2026-12-08T07:38:00Z",
+   "quando": "2026-12-08T07:40:00Z",
    "lat": 44.69033,
    "lon": 11.48172,
    "da": "Altedo",
@@ -24,6 +87,19 @@
    "dirlat": 45.391408,
    "dirlon": 11.8058487,
    "dir": "Padova"
+  },
+  {
+   "id": "f8f2f09ad3085fef",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 08:11 del 8 dicembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Treviso Nord in direzione Venezia",
+   "tipo": "altro",
+   "quando": "2026-12-08T07:39:00Z",
+   "lat2": 45.72494,
+   "lon2": 12.28581,
+   "a": "Treviso Nord",
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
   },
   {
    "id": "bd102471684189a0",
@@ -65,19 +141,6 @@
    "lat2": 45.42316,
    "lon2": 7.94813,
    "a": "Albiano"
-  },
-  {
-   "id": "a561e5c6123abe40",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 08:31 del 8 dicembre 2026 tra Svincolo Marotta-Mondolfo e Allacciamento Fano - Raccordo Per Fossombrone in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-08T07:32:00Z",
-   "lat": 43.76419,
-   "lon": 13.1277,
-   "da": "Marotta-Mondolfo",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "df431b5e4a037b94",
@@ -162,36 +225,6 @@
    "dir": "Incrocio Napoli"
   },
   {
-   "id": "4b8e45d68940837d",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 08:13 del 8 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Bologna Fiera in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T07:15:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 44.51482,
-   "lon2": 11.37741,
-   "a": "Bologna Fiera",
-   "km": 7.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "f8f2f09ad3085fef",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "veicolo fermo o in avaria dalle 08:11 del 8 dicembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Treviso Nord in direzione Venezia",
-   "tipo": "altro",
-   "quando": "2026-12-08T07:13:00Z",
-   "lat2": 45.72494,
-   "lon2": 12.28581,
-   "a": "Treviso Nord",
-   "dirlat": 45.4371908,
-   "dirlon": 12.3345898,
-   "dir": "Venezia"
-  },
-  {
    "id": "87458dbe8b3c913b",
    "strada": "A1 Roma-Napoli",
    "testo": "personale su strada causa lavori dalle 08:08 del 8 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
@@ -214,13 +247,6 @@
    "testo": "incidente possibili rallentamenti a Via dell Archeologia",
    "tipo": "incidente",
    "quando": "2026-12-08T07:08:00Z"
-  },
-  {
-   "id": "75236237b3425446",
-   "strada": "SS598 Di Fondo Valle D agri",
-   "testo": "mezzi spargisale in azione tra Incrocio Atena Lucana A3 Sa-Rc - SS95 Di Brienza e 10,876 km prima di Incrocio Missanello - SS92 Dell app. Merid.Le",
-   "tipo": "altro",
-   "quando": "2026-12-08T07:07:00Z"
   },
   {
    "id": "1100a1d712740b77",
@@ -352,26 +378,6 @@
    "indicativo": true
   },
   {
-   "id": "90f771dc1f78a39b",
-   "strada": "SS131d-CN Dir/Centr. Nuorese",
-   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Siniscola Nord - SS125 Orientale Sarda in direzione Incrocio Olbia - SS597",
-   "tipo": "code",
-   "quando": "2026-12-08T06:11:00Z"
-  },
-  {
-   "id": "59783a0ffa180022",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 06:28 del 8 dicembre 2026 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Entrata Courmayeur Sud in direzione Monte Bianco",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:57:00Z",
-   "lat2": 45.77933,
-   "lon2": 6.97314,
-   "a": "Courmayeur Sud",
-   "dirlat": 44.2472592,
-   "dirlon": 7.5206967,
-   "dir": "Monte Bianco"
-  },
-  {
    "id": "a230c5253eb4e376",
    "strada": "A13 Bologna-Padova",
    "testo": "nebbia dalle 06:38 del 8 dicembre 2026 tra Svincolo Monselice e Allacciamento A4 Torino-Trieste",
@@ -403,23 +409,6 @@
    "lat2": 40.29813,
    "lon2": 8.77816,
    "a": "Bosa"
-  },
-  {
-   "id": "4ae82d32b2a8b67a",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 06:19 del 8 dicembre 2026 tra Svincolo L aquila Ovest e Svincolo Tornimparte in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:20:00Z",
-   "lat": 42.35923,
-   "lon": 13.36226,
-   "da": "L aquila Ovest",
-   "lat2": 42.25046,
-   "lon2": 13.32116,
-   "a": "Tornimparte",
-   "km": 15.1,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "890e181c63bf9e88",
