@@ -1,19 +1,77 @@
 {
- "aggiornato": "2026-12-08T21:25+00:00",
+ "aggiornato": "2026-12-08T21:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (263 cantieri)",
+  "Autostrade (cantieri)": "ok (262 cantieri)",
   "Francia": "ok (398 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "a60567d52f643dd6",
-   "strada": "SS67 Tosco Romagnola",
-   "testo": "mezzi spargisale in azione tra 13,429 km dopo Incrocio Terra Del Sole e 110 m prima di Incrocio Ravenna - SS16 Adriatica",
+   "id": "29e276e26b733b76",
+   "strada": "SS3 Via Flaminia",
+   "testo": "mezzi spargisale in azione tra Incrocio Via Cassia e 11,56 km prima di Incrocio Ponte Sanguinaro - SS3 Ter",
    "tipo": "altro",
-   "quando": "2026-12-08T21:25:00Z"
+   "quando": "2026-12-08T21:37:00Z",
+   "lat": 42.1408137,
+   "lon": 12.3515249,
+   "da": "Via Cassia",
+   "indicativo": true
+  },
+  {
+   "id": "91a345ce29ddfc94",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "veicolo in avaria tra Svincolo Via Mecenate: Ponte Lambro e Svincolo Paullo: SS415 Paullese-SS10 Padana Inferiore in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-08T21:37:00Z",
+   "lat": 45.4418416,
+   "lon": 9.2576927,
+   "da": "Via Mecenate: Ponte Lambro",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "5aadb45999b45a13",
+   "strada": "A7 Milano-Genova",
+   "testo": "personale su strada causa lavori dalle 22:31 alle 23:15 del 8 dicembre 2026 tra Svincolo Ronco Scrivia e Svincolo Genova Bolzaneto",
+   "tipo": "lavori",
+   "quando": "2026-12-08T21:32:00Z",
+   "lat": 44.60227,
+   "lon": 8.95115,
+   "da": "Ronco Scrivia",
+   "lat2": 44.47016,
+   "lon2": 8.90954,
+   "a": "Genova Bolzaneto",
+   "km": 18.1
+  },
+  {
+   "id": "7e3cdd6d7e5c8bfa",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 22:29 del 8 dicembre 2026 tra Svincolo Piacenza Nord e Svincolo Casalpusterlengo - Ospedaletto Lodigiano in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-08T21:31:00Z",
+   "lat": 45.03488,
+   "lon": 9.13096,
+   "da": "Piacenza Nord",
+   "lat2": 45.1799711,
+   "lon2": 9.5793471,
+   "a": "Casalpusterlengo - Ospedaletto Lodigiano",
+   "km": 46.5,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "1f92eda73e001c70",
+   "strada": "A4 Torino-Milano",
+   "testo": "veicolo in avaria in uscita a Barriera Di Rondissone in direzione 36",
+   "tipo": "altro",
+   "quando": "2026-12-08T21:29:00Z",
+   "lat": 45.23852,
+   "lon": 7.96116,
+   "da": "Rondissone"
   },
   {
    "id": "495f14a28123786c",
@@ -35,7 +93,7 @@
    "strada": "A16 Napoli-Canosa",
    "testo": "veicolo fermo o in avaria dalle 22:22 del 8 dicembre 2026 tra Svincolo Pomigliano D arco e Barriera Di Napoli Est in direzione Canosa",
    "tipo": "altro",
-   "quando": "2026-12-08T21:23:00Z",
+   "quando": "2026-12-08T21:25:00Z",
    "lat": 40.90195,
    "lon": 14.40066,
    "da": "Pomigliano D arco",
@@ -175,31 +233,11 @@
    "dir": "Firenze"
   },
   {
-   "id": "b5a9f0c3eaebcce9",
-   "strada": "A13 Bologna-Padova",
-   "testo": "perdita di carico dalle 22:01 del 8 dicembre 2026 tra Svincolo Rovigo e Svincolo Rovigo Sud - Villa Marzana in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-08T21:02:00Z",
-   "lat": 45.08004,
-   "lon": 11.74027,
-   "da": "Rovigo",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "0a336182148ef330",
    "strada": "SS231 Di S.Vittoria",
    "testo": "mezzi spargisale in azione tra 1,995 km dopo Incrocio Guarene e Incrocio Bra - SS661 Delle Langhe",
    "tipo": "altro",
    "quando": "2026-12-08T20:57:00Z"
-  },
-  {
-   "id": "c4950e05843ddc07",
-   "strada": "SS3 Via Flaminia",
-   "testo": "mezzi spargisale in azione tra 1,908 km dopo Incrocio Casello Magliano Sabina A1 Milano-Napoli e 10,889 km prima di Incrocio Colle Licino - Raccordo Terni-Orte",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:51:00Z"
   },
   {
    "id": "6818375e560c69e1",
@@ -499,23 +537,6 @@
    "dir": "Genova"
   },
   {
-   "id": "441da1af4ba28cd5",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 20:56 del 8 dicembre 2026 tra Svincolo Molfetta e Svincolo Trani in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:20:00Z",
-   "lat": 41.17653,
-   "lon": 16.57049,
-   "da": "Molfetta",
-   "lat2": 41.21921,
-   "lon2": 16.41196,
-   "a": "Trani",
-   "km": 16.9,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "1b3c5ecb8afb9618",
    "strada": "SS39 Del Passo Di Aprica",
    "testo": "mezzi spargisale in azione tra Incrocio Tresenda - SS38 Dello Stelvio e 85 m prima di Incrocio Passo Dell aprica",
@@ -559,19 +580,6 @@
    "lat2": 46.01662,
    "lon2": 12.28511,
    "a": "Vittorio Veneto Nord"
-  },
-  {
-   "id": "981a0ad0dff2089e",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "veicolo in avaria a Incrocio Carate Brianza in direzione Incrocio Monza - SS527 Bustese",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:03:00Z",
-   "lat": 45.66869,
-   "lon": 9.2214,
-   "da": "Carate Brianza",
-   "dirlat": 45.602631,
-   "dirlon": 8.8117939,
-   "dir": "SS527 Bustese"
   },
   {
    "id": "4665ecd462238cec",
@@ -890,13 +898,6 @@
    "da": "Ancona Centro"
   },
   {
-   "id": "05fed79dfd7bbae3",
-   "strada": "SS13 Pontebbana",
-   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
-   "tipo": "altro",
-   "quando": "2026-12-08T18:43:00Z"
-  },
-  {
    "id": "afb350611c20bdb8",
    "strada": "SS77 Della Val Di Chienti",
    "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 9 alle 18:00 del 11 dicembre 2026 tra Incrocio Valico Di Colfiorito e Incrocio Colfiorito in direzione Incrocio Civitanova Marche",
@@ -905,13 +906,6 @@
    "lat2": 43.02485,
    "lon2": 12.90345,
    "a": "Colfiorito"
-  },
-  {
-   "id": "05285ecb0bec274a",
-   "strada": "SS35 Dei Giovi",
-   "testo": "mezzi spargisale in azione tra 388 m dopo Incrocio Pietrabissarra e 176 m prima di Incrocio Serravalle - SS35 Bis Dei Giovi",
-   "tipo": "altro",
-   "quando": "2026-12-08T18:39:00Z"
   },
   {
    "id": "600702aa927a7250",
@@ -1177,11 +1171,33 @@
    "indicativo": true
   },
   {
+   "id": "560a42674c469d50",
+   "strada": "SS652 Di Fondo Valle Sangro",
+   "testo": "mezzi spargisale in azione tra 211 m dopo Incrocio Rionero Sannitico - SS17 e 2,357 km prima di Incrocio Quadri",
+   "tipo": "altro",
+   "quando": "2026-12-08T17:07:00Z",
+   "lat": 41.717726,
+   "lon": 14.1243377,
+   "da": "Rionero Sannitico - SS17",
+   "lat2": 41.91699,
+   "lon2": 14.2906,
+   "a": "Quadri",
+   "indicativo": true,
+   "km": 31.3
+  },
+  {
    "id": "ae4ead18e0fb3d53",
    "strada": "SS51 Di Alemagna",
    "testo": "mezzi spargisale in azione tra 3,592 km dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 666 m prima di Incrocio Vodo Di Cadore",
    "tipo": "altro",
    "quando": "2026-12-08T17:07:00Z"
+  },
+  {
+   "id": "29144af38a8a0572",
+   "strada": "SS62 Della Cisa",
+   "testo": "mezzi spargisale in azione tra 264 m dopo Incrocio Passo Della Cisa e 1,302 km prima di Incrocio Gaiano",
+   "tipo": "altro",
+   "quando": "2026-12-08T17:01:00Z"
   },
   {
    "id": "aspi551157",
@@ -5036,6 +5052,27 @@
    "dir": "Gravellona Toce"
   },
   {
+   "id": "aspi754178",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Capua - Caianello (dal km 710.3 al km 708.2) in direzione Milano: riduzione a 2 corsie (pavimentazione risanamento), limite 90 km/h · dal 06/12 08:46 al 09/12 10:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-06T07:46+00:00",
+   "fine": "2026-12-09T09:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 41.2226346595197,
+   "lon": 14.0974625886882,
+   "da": "Capua - Caianello",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 41.2379152559952,
+   "lon2": 14.0925881965568,
+   "km": 2.1,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
    "id": "aspi1001171",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
    "testo": "cantiere tra Allac. A10 Genova-Ventimiglia - Masone (dal km 1.0 al km 1.8) in direzione Gravellona Toce: riduzione a 2 corsie (barriera di sicurezza), limite 90 km/h · dal 20/10 22:00 al 31/03 06:00",
@@ -5523,27 +5560,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "aspi1010214",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Recco - Genova Est (dal km 12.4 al km 6.0) in direzione Genova: deviazione a 1 corsia (galleria altri interventi), limite 40 km/h · dal 08/12 23:59 al 09/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-08T22:59+00:00",
-   "fine": "2026-12-09T05:00+00:00",
-   "corsie": "deviazione a 1 corsia",
-   "lat": 44.3948187122879,
-   "lon": 9.01943054262218,
-   "da": "Recco - Genova Est",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4319616988775,
-   "lon2": 8.9623101645582,
-   "km": 6.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi957209",
@@ -6051,27 +6067,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aspi101021400",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Genova Est - Recco (dal km 7.65 al km 10.5) in direzione Rosignano: corsia unica (galleria altri interventi), limite 40 km/h · dal 08/12 23:59 al 09/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-08T22:59+00:00",
-   "fine": "2026-12-09T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4222192993201,
-   "lon": 8.9775630972468,
-   "da": "Genova Est - Recco",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4029010028138,
-   "lon2": 9.00163335557181,
-   "km": 2.8,
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
   },
   {
    "id": "aspi100527300",
