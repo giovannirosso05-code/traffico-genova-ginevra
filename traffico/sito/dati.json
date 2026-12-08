@@ -1,13 +1,78 @@
 {
- "aggiornato": "2026-12-08T02:53+00:00",
+ "aggiornato": "2026-12-08T03:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (254 cantieri)",
+  "Autostrade (cantieri)": "ok (250 cantieri)",
   "Francia": "ok (362 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "1dd65b6f31f4ea8d",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "mezzi spargisale in azione tra 405 m dopo Incrocio Pescate - SS583 Lariana e 9 m prima di Incrocio Piantedo - SS340 Diramazione Regina",
+   "tipo": "altro",
+   "quando": "2026-12-08T03:07:00Z"
+  },
+  {
+   "id": "21276cda9cf560a5",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 04:03 del 8 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-08T03:04:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "05fed79dfd7bbae3",
+   "strada": "SS13 Pontebbana",
+   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
+   "tipo": "altro",
+   "quando": "2026-12-08T02:59:00Z"
+  },
+  {
+   "id": "70aa99d17547379d",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "incidente dalle 03:30 del 8 dicembre 2026 tra Svincolo Agnano e Barriera Napoli Ovest in direzione Pozzuoli",
+   "tipo": "incidente",
+   "quando": "2026-12-08T02:55:00Z",
+   "lat": 40.8397,
+   "lon": 14.16648,
+   "da": "Agnano",
+   "lat2": 40.8721065,
+   "lon2": 14.2810645,
+   "a": "Napoli Ovest",
+   "km": 12.3,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "924b73725485ec69",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 03:00 del 8 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-08T02:54:00Z",
+   "lat": 42.38209,
+   "lon": 12.47111,
+   "da": "Magliano Sabina",
+   "lat2": 42.44882,
+   "lon2": 12.34699,
+   "a": "Orte",
+   "km": 15.1,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "2b23a6ad08c1a52c",
    "strada": "A10 Genova-Ventimiglia",
@@ -137,41 +202,6 @@
    "km": 28.4
   },
   {
-   "id": "76e5063f57c668ab",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 03:30 alle 04:15 del 8 dicembre 2026 tra Svincolo Vignole Borbera e Svincolo Serravalle Scrivia in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-08T02:32:00Z",
-   "lat": 44.7099475,
-   "lon": 8.8912621,
-   "da": "Vignole Borbera",
-   "lat2": 44.7255798,
-   "lon2": 8.8547001,
-   "a": "Serravalle Scrivia",
-   "indicativo": true,
-   "km": 4.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "70aa99d17547379d",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "incidente dalle 03:30 del 8 dicembre 2026 tra Svincolo Agnano e Barriera Napoli Ovest in direzione Pozzuoli",
-   "tipo": "incidente",
-   "quando": "2026-12-08T02:32:00Z",
-   "lat": 40.8397,
-   "lon": 14.16648,
-   "da": "Agnano",
-   "lat2": 40.8721065,
-   "lon2": 14.2810645,
-   "a": "Napoli Ovest",
-   "km": 12.3,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
-  },
-  {
    "id": "52cc2b9ab426a306",
    "strada": "A12 Genova-Rosignano",
    "testo": "personale su strada causa lavori dalle 03:30 alle 04:15 del 8 dicembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
@@ -206,23 +236,6 @@
    "dir": "Genova"
   },
   {
-   "id": "924b73725485ec69",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 03:00 del 8 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-08T02:10:00Z",
-   "lat": 42.38209,
-   "lon": 12.47111,
-   "da": "Magliano Sabina",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 15.1,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "84032e50dfb69150",
    "strada": "A14 Bologna-Ancona",
    "testo": "mezzi spargisale in azione dalle 20:58 del 7 dicembre 2026 tra Svincolo Faenza e Svincolo Rimini Nord",
@@ -245,17 +258,6 @@
    "lat2": 41.0091261,
    "lon2": 15.7416733,
    "a": "Rapolla/SS93 Appulo-Lucana",
-   "indicativo": true
-  },
-  {
-   "id": "ba1266ec0e3926bf",
-   "strada": "SS200 Dell anglona",
-   "testo": "incidente a Incrocio Castelsardo - SS134 Di Castelsardo",
-   "tipo": "incidente",
-   "quando": "2026-12-08T02:05:00Z",
-   "lat": 40.9141419,
-   "lon": 8.7121327,
-   "da": "Castelsardo - SS134 Di Castelsardo",
    "indicativo": true
   },
   {
@@ -746,19 +748,6 @@
    "quando": "2026-12-07T22:53:00Z"
   },
   {
-   "id": "6705d8c859529055",
-   "strada": "A1 Roma-Napoli",
-   "testo": "perdita di carico causa perdita accidentale dalle 23:51 del 7 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Allacciamento Diramazione Roma Sud in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-07T22:52:00Z",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "10ca56b0c772cc38",
    "strada": "SP27",
    "testo": "senso unico alternato causa lavori dalle 08:00 del 9 alle 17:00 del 31 dicembre 2026 tra Via della Valle e Via Dante",
@@ -876,13 +865,6 @@
    "quando": "2026-12-07T22:01:00Z"
   },
   {
-   "id": "c23d6888a0fe2b1b",
-   "strada": "SS340 Regina",
-   "testo": "mezzi spargisale in azione tra 864 m dopo Incrocio Griante e Incrocio Valsolda/Confine Con La Svizzera",
-   "tipo": "altro",
-   "quando": "2026-12-07T21:31:00Z"
-  },
-  {
    "id": "d44edbeabf0c5733",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:16 del 7 alle 06:00 del 8 dicembre 2026 a Svincolo Usmate-Velate Sud: Carnate-Paderno in direzione Lecco Ramo per Carnate",
@@ -966,20 +948,6 @@
    "quando": "2026-12-07T21:01:00Z"
   },
   {
-   "id": "4667fe91485f8323",
-   "strada": "SS100 Di Gioia Del Colle",
-   "testo": "incidente a Incrocio S.Francesco in direzione Incrocio Staz. Palagiano - SS7 Appia",
-   "tipo": "incidente",
-   "quando": "2026-12-07T20:57:00Z",
-   "lat": 41.1222581,
-   "lon": 16.8695214,
-   "da": "S.Francesco",
-   "indicativo": true,
-   "dirlat": 41.2904769,
-   "dirlon": 13.5323082,
-   "dir": "SS7 Appia"
-  },
-  {
    "id": "b245c6fe7d59cff4",
    "strada": "SS85 Venafrana",
    "testo": "mezzi spargisale in azione tra Incrocio Staz. Di Vairano - SS6 Casilina - SS608 e 12,278 km prima di Incrocio Venafro",
@@ -998,21 +966,6 @@
    "quando": "2026-12-07T20:27:00Z"
   },
   {
-   "id": "4b1d693fa5158bb1",
-   "strada": "SS67bis Bis Tosco Romagnola",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Fornacette - SS67 Tosco Romagnola e Incrocio Stagno - SS1 Aurelia",
-   "tipo": "code",
-   "quando": "2026-12-07T20:25:00Z",
-   "lat": 43.6705951,
-   "lon": 10.5808576,
-   "da": "Fornacette - SS67 Tosco Romagnola",
-   "lat2": 43.5844016,
-   "lon2": 10.3449722,
-   "a": "Stagno - SS1 Aurelia",
-   "indicativo": true,
-   "km": 25.5
-  },
-  {
    "id": "3ff394c91c833a7d",
    "strada": "SS6 Via Casilina",
    "testo": "mezzi spargisale in azione tra 1,724 km dopo Incrocio Taverna - SS430 Valle Del Garigliano e Incrocio Capua - A1 Milano-Napoli - SS7 Via Appia",
@@ -1027,85 +980,11 @@
    "quando": "2026-12-07T20:21:00Z"
   },
   {
-   "id": "b8ae4ebc9d64fdad",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "carreggiata chiusa causa lavori tra 1,004 km dopo Svincolo Perugia Ovest-Ferro Di Cavallo e 1,558 km prima di Svincolo Perugia Centro-Prepo in direzione Perugia",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T20:19:00Z"
-  },
-  {
    "id": "6f22b2f8736c36ec",
    "strada": "SS578 Salto Cicolana",
    "testo": "mezzi spargisale in azione tra 5,832 km dopo Incrocio Casello Valle Del Salto A24 Roma-Teramo e 170 m prima di Incrocio Cappelle - SS5 Tiburtina Valeria",
    "tipo": "altro",
    "quando": "2026-12-07T20:15:00Z"
-  },
-  {
-   "id": "4bf171bb5c325454",
-   "strada": "SS72 Di San Marino",
-   "testo": "mezzi spargisale in azione tra Incrocio Rimini - SS16 Adriatica e 654 m prima di Incrocio Falciano/Confine Con La Repubblica Di S.Marino",
-   "tipo": "altro",
-   "quando": "2026-12-07T20:03:00Z"
-  },
-  {
-   "id": "2bf8c188d89ba1b3",
-   "strada": "SS16 Adriatica",
-   "testo": "mezzi spargisale in azione tra 1,845 km dopo Incrocio Pinarella - SS71 Bis Umbro Casent. Rom. e 1,845 km prima di Incrocio Cattolica",
-   "tipo": "altro",
-   "quando": "2026-12-07T20:01:00Z",
-   "lat2": 43.95238,
-   "lon2": 12.72535,
-   "a": "Cattolica"
-  },
-  {
-   "id": "ab4826f78256d49c",
-   "strada": "SS258 Marecchia",
-   "testo": "mezzi spargisale in azione tra 43 m dopo Incrocio Pietracuta e 621 m prima di Incrocio S.Andrea Ansea Di Rimini",
-   "tipo": "altro",
-   "quando": "2026-12-07T19:59:00Z",
-   "lat": 43.953122,
-   "lon": 12.3712099,
-   "da": "Pietracuta",
-   "indicativo": true
-  },
-  {
-   "id": "8f0acfae0d36ce05",
-   "strada": "SS67 Tosco Romagnola",
-   "testo": "mezzi spargisale in azione tra 13,429 km dopo Incrocio Terra Del Sole e 610 m prima di Incrocio Ravenna - SS16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-12-07T19:57:00Z"
-  },
-  {
-   "id": "1ea92d76c1031e97",
-   "strada": "SS309dir Diramazione Romea",
-   "testo": "mezzi spargisale in azione tra Incrocio Ravenna - SS309 Romea e Incrocio Ravenna/Allacciamento A14 Diramazione Per Ravenna - SS16",
-   "tipo": "altro",
-   "quando": "2026-12-07T19:55:00Z",
-   "lat": 44.5628007,
-   "lon": 12.2491564,
-   "da": "Ravenna - SS309 Romea",
-   "indicativo": true
-  },
-  {
-   "id": "feb9ff6a5aef19ae",
-   "strada": "SS309 Romea",
-   "testo": "mezzi spargisale in azione tra Incrocio Ravenna - SS309Diramazione Romea e 4,396 km prima di Incrocio S.Giuseppe",
-   "tipo": "altro",
-   "quando": "2026-12-07T19:55:00Z",
-   "lat2": 44.7217829,
-   "lon2": 12.219426,
-   "a": "S.Giuseppe",
-   "indicativo": true
-  },
-  {
-   "id": "c68328d3cfec1e2c",
-   "strada": "SS47 Della Valsugana",
-   "testo": "mezzi spargisale in azione tra Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
-   "tipo": "altro",
-   "quando": "2026-12-07T19:53:00Z",
-   "lat2": 45.98222,
-   "lon2": 11.67696,
-   "a": "Martincelli"
   },
   {
    "id": "cfb249619753038f",
@@ -1127,6 +1006,130 @@
    "testo": "mezzi spargisale in azione tra 453 m dopo Incrocio SS16 Adriatica A14dir - SS309 Diramazione Romea e 4,993 km prima di Mirabilandia",
    "tipo": "altro",
    "quando": "2026-12-07T19:41:00Z"
+  },
+  {
+   "id": "fc09a2e9742ae0d5",
+   "strada": "A19 Palermo-Catania",
+   "testo": "mezzi spargisale in azione tra 16,035 km dopo Svincolo Scillato e 177 m prima di Svincolo Mulinello",
+   "tipo": "altro",
+   "quando": "2026-12-07T19:35:00Z",
+   "lat": 37.84764,
+   "lon": 13.91485,
+   "da": "Scillato",
+   "lat2": 37.56432,
+   "lon2": 14.39709,
+   "a": "Mulinello",
+   "km": 63.4
+  },
+  {
+   "id": "cc39fa5ea17243c9",
+   "strada": "SS71 Umbro Casentinese Romagnola",
+   "testo": "mezzi spargisale in azione tra 104,062 km dopo Incrocio Castiglione Lago/Svincolo Raccordo Bettolle-Pg e Incrocio Borello",
+   "tipo": "altro",
+   "quando": "2026-12-07T19:15:00Z",
+   "lat2": 44.06635,
+   "lon2": 12.18477,
+   "a": "Borello"
+  },
+  {
+   "id": "27dbaba7af3ee3c3",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "corsia chiusa causa lavori a Incrocio La Berzigala in direzione Incrocio Passo Del Brennero/Confine Con L austria",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T19:01:00Z"
+  },
+  {
+   "id": "4b99a6bcee27917b",
+   "strada": "SS7 Via Appia",
+   "testo": "senso unico alternato causa lavori dalle 06:00 del 14 alle 18:00 del 21 dicembre 2026 tra Incrocio Pontinia e Incrocio Sabaudia",
+   "tipo": "lavori",
+   "quando": "2026-12-07T19:01:00Z",
+   "lat": 41.4084557,
+   "lon": 13.0443366,
+   "da": "Pontinia",
+   "lat2": 41.3015672,
+   "lon2": 13.0258726,
+   "a": "Sabaudia",
+   "indicativo": true,
+   "km": 14.4
+  },
+  {
+   "id": "dca357a487fb9cc2",
+   "strada": "SS3 Via Flaminia",
+   "testo": "tratto chiuso causa lavori tra 4,428 km dopo Incrocio Pontericcioli - SS452 Della Contessa e 4,564 km prima di Incrocio Cagli in direzione Incrocio Fano - SS16 Adriatica",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T18:55:00Z",
+   "lat2": 43.55242,
+   "lon2": 12.64354,
+   "a": "Cagli",
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "b515125f2772d210",
+   "strada": "SS398 Via Val Di Cornia",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Monterotondo Maritt. - SS439 Sarzanese Val. e 400 m prima di Incrocio Montegemoli",
+   "tipo": "code",
+   "quando": "2026-12-07T18:49:00Z",
+   "lat2": 43.3328859,
+   "lon2": 10.7921024,
+   "a": "Montegemoli",
+   "indicativo": true
+  },
+  {
+   "id": "94559f6407bd97f2",
+   "strada": "SS439 Sarzanese Valdera",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 354 m dopo Incrocio Saline Di Volterra - SS68 Di Val Cecina e 90 m prima di Incrocio SP158",
+   "tipo": "code",
+   "quando": "2026-12-07T18:43:00Z",
+   "lat": 43.3599225,
+   "lon": 10.8093892,
+   "da": "Saline Di Volterra - SS68 Di Val Cecina",
+   "indicativo": true
+  },
+  {
+   "id": "9fb6b9fdc927ea4a",
+   "strada": "A4 Diramazione Opicina-Fernetti",
+   "testo": "regolazione del traffico a Svincolo Fernetti-Confine Con La Slovenia in direzione Fernetti",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:27:00Z"
+  },
+  {
+   "id": "868e4d95a3e72550",
+   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
+   "testo": "mezzi spargisale in azione tra 23,381 km dopo Incrocio Colle Di Tenda/Confine Con La Francia e Incrocio Ventimiglia - SS1 Aurelia",
+   "tipo": "altro",
+   "quando": "2026-12-07T18:23:00Z",
+   "lat2": 43.7932524,
+   "lon2": 7.5785824,
+   "a": "Ventimiglia - SS1 Aurelia",
+   "indicativo": true
+  },
+  {
+   "id": "23ac324f5f509cb9",
+   "strada": "Roma Via Ardeatina",
+   "testo": "senso unico alternato causa lavori dalle 16:20 del 13 marzo 2026 tra Via della Fotografia e Via di Grotta Perfetta",
+   "tipo": "lavori",
+   "quando": "2026-12-07T18:11:00Z"
+  },
+  {
+   "id": "20dde8674b587ac8",
+   "strada": "SS63 Del Valico Del Cerreto",
+   "testo": "corsia chiusa tra 6,011 km dopo Incrocio Fivizzano e 12,076 km prima di Incrocio Valico Del Cerreto in direzione Incrocio Gualtieri - SS62 Della Cisa",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T18:07:00Z",
+   "lat": 44.23835,
+   "lon": 10.12599,
+   "da": "Fivizzano",
+   "lat2": 44.3074062,
+   "lon2": 10.2247601,
+   "a": "Valico Del Cerreto",
+   "indicativo": true,
+   "km": 13.2,
+   "dirlat": 44.4671182,
+   "dirlon": 9.9204001,
+   "dir": "SS62 Della Cisa"
   },
   {
    "id": "aspi551157",
@@ -4681,27 +4684,6 @@
    "dir": "Confine Di Stato"
   },
   {
-   "id": "aspi1010529",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Albisola - Celle Ligure (dal km 34.3 al km 33.4) in direzione Genova: riduzione a 2 corsie (barriera antirumore), limite 90 km/h · dal 07/12 21:00 al 08/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-07T20:00+00:00",
-   "fine": "2026-12-08T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.340205049362,
-   "lon": 8.53649432797638,
-   "da": "Albisola - Celle Ligure",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.344233464076,
-   "lon2": 8.54024467076925,
-   "km": 0.9,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi831359",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Sasso Marconi - Sasso Marconi Nord (dal km 210.1 al km 206.0) in direzione Milano: riduzione a 2 corsie (galleria altri interventi), limite 90 km/h · dal 14/05/2026 21:00 al 31/12/2028 21:00",
@@ -4796,27 +4778,6 @@
    "dirlat": 45.3222859,
    "dirlon": 8.4063736,
    "dir": "Entrambe"
-  },
-  {
-   "id": "aspi1010531",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Albisola - Celle Ligure (dal km 33.88 al km 33.4) in direzione Genova: corsia unica (barriera antirumore), limite 60 km/h · dal 07/12 21:00 al 08/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-07T20:00+00:00",
-   "fine": "2026-12-08T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3420428355828,
-   "lon": 8.53821049913956,
-   "da": "Albisola - Celle Ligure",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.344233464076,
-   "lon2": 8.54024467076925,
-   "km": 0.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi1010255",
@@ -5459,27 +5420,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi1009631",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Arenzano - Allac. A26 Ge Pra'-Gravellona T. (dal km 18.1 al km 15.7) in direzione Genova: bretella con 1 corsia deviata (galleria altri interventi), limite 40 km/h · dal 07/12 23:00 al 08/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-07T22:00+00:00",
-   "fine": "2026-12-08T05:00+00:00",
-   "corsie": "bretella con 1 corsia deviata",
-   "lat": 44.4103942575354,
-   "lon": 8.691443893206,
-   "da": "Arenzano - Allac. A26 Ge Pra'-Gravellona T.",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4196304535203,
-   "lon2": 8.71596604005151,
-   "km": 2.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi1009633",
    "strada": "A10 Genova-Ventimiglia (Autostrade)",
    "testo": "cantiere tra Allac. A26 Ge Pra'-Gravellona T. - Arenzano (dal km 14.7 al km 18.2) in direzione Ventimiglia: corsia unica (galleria altri interventi), limite 60 km/h · dal 07/12 22:00 al 08/12 06:00",
@@ -5838,27 +5778,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi100963100",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Allac. A26 Ge Pra'-Gravellona T. - Arenzano (dal km 15.7 al km 18.1) in direzione Ventimiglia: riduzione a 2 corsie (galleria altri interventi), limite 40 km/h · dal 07/12 23:00 al 08/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-07T22:00+00:00",
-   "fine": "2026-12-08T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.4203725814018,
-   "lon": 8.71600298775916,
-   "da": "Allac. A26 Ge Pra'-Gravellona T. - Arenzano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4103073952755,
-   "lon2": 8.69040687759287,
-   "km": 2.4,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "aspi100527300",
