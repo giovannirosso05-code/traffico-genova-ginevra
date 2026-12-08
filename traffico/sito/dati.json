@@ -1,33 +1,59 @@
 {
- "aggiornato": "2026-12-08T10:09+00:00",
+ "aggiornato": "2026-12-08T10:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (235 cantieri)",
-  "Francia": "ok (485 eventi)",
+  "Francia": "ok (483 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "3ac1b763226da352",
-   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
-   "testo": "code dalle 12:01 del 8 dicembre 2026 a Svincolo Piazzale Lato Francese in direzione Courmayeur",
-   "tipo": "code",
-   "quando": "2026-12-08T10:08:00Z"
+   "id": "c2c666aafa5cefca",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "incidente dalle 11:20 del 8 dicembre 2026 a Svincolo San Cesareo",
+   "tipo": "incidente",
+   "quando": "2026-12-08T10:23:00Z",
+   "lat": 41.81896,
+   "lon": 12.76885,
+   "da": "San Cesareo"
   },
   {
-   "id": "57707b58aa6685b9",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "veicolo in panne a Svincolo SS33 Del Sempione: Rho-Pero in direzione Allacciamento A1 Milano-Napoli",
+   "id": "11a8e1c5a29b4c4d",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo fermo o in avaria dalle 11:21 del 8 dicembre 2026 a Svincolo Ronco Scrivia in direzione da Genova",
    "tipo": "altro",
-   "quando": "2026-12-08T10:06:00Z"
+   "quando": "2026-12-08T10:22:00Z",
+   "lat": 44.60227,
+   "lon": 8.95115,
+   "da": "Ronco Scrivia",
+   "dirlat": 41.8994358,
+   "dirlon": 12.4918271,
+   "dir": "da Genova"
+  },
+  {
+   "id": "32b7d16a2738f3fa",
+   "strada": "Tangenziale Est (RM)",
+   "testo": "traffico rallentato causa riduzione di carreggiata tra Incrocio Uscita Corso di Francia e Incrocio Galleria Giovanni XXIII in direzione Incrocio Piazzale degli Eroi",
+   "tipo": "code",
+   "quando": "2026-12-08T10:22:00Z",
+   "lat": 45.07154,
+   "lon": 7.54604,
+   "da": "Corso di Francia"
+  },
+  {
+   "id": "24d92e35ab1ddb55",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 11:19 del 8 dicembre 2026 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-08T10:21:00Z"
   },
   {
    "id": "8bfe0edb725927c3",
    "strada": "A7 Milano-Genova",
    "testo": "code causa incidente dalle 11:04 del 8 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
    "tipo": "incidente",
-   "quando": "2026-12-08T10:06:00Z",
+   "quando": "2026-12-08T10:21:00Z",
    "lat": 44.47016,
    "lon": 8.90954,
    "da": "Genova Bolzaneto",
@@ -38,6 +64,153 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
+  },
+  {
+   "id": "e4d9b58f44c8558a",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 11:15 del 8 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Vicovaro-Mandela in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-08T10:20:00Z",
+   "lat": 42.08735,
+   "lon": 13.05826,
+   "da": "Carsoli-Oricola",
+   "lat2": 42.01929,
+   "lon2": 12.9174,
+   "a": "Vicovaro-Mandela",
+   "km": 16.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "13e3c7e8b044d730",
+   "strada": "SS131 Carlo Felice",
+   "testo": "carreggiata chiusa causa incidente a Incrocio Bonnanaro - SS128 Bis Centrale Sarda in direzione Incrocio Cagliari",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T10:19:00Z"
+  },
+  {
+   "id": "2f7fd7ab207313ba",
+   "strada": "A55 Tangenziale Sud Di Torino",
+   "testo": "veicolo in avaria a Allacciamento Interconnessione Tangenziale Nord in direzione Allacciamento Interconnessione Tangenziale Nord",
+   "tipo": "altro",
+   "quando": "2026-12-08T10:19:00Z"
+  },
+  {
+   "id": "f663734164b8da35",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "pedoni dalle 11:17 del 8 dicembre 2026 a Svincolo Vomero",
+   "tipo": "altro",
+   "quando": "2026-12-08T10:19:00Z",
+   "lat": 40.84622,
+   "lon": 14.21609,
+   "da": "Vomero"
+  },
+  {
+   "id": "869f5b4815cc5d5b",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicolo fermo o in avaria dalle 11:14 del 8 dicembre 2026 tra Svincolo Sestri Levante e Svincolo Lavagna in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-08T10:17:00Z",
+   "lat": 44.27368,
+   "lon": 9.42238,
+   "da": "Sestri Levante",
+   "lat2": 44.31637,
+   "lon2": 9.3529,
+   "a": "Lavagna",
+   "km": 8.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "20f8f576846dae83",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "code a tratti tra 9,42 km prima di Svincolo Chatillon-Saint Vincent e 8,24 km dopo Svincolo Pont Saint Martin in direzione Torino",
+   "tipo": "code",
+   "quando": "2026-12-08T10:17:00Z",
+   "lat": 45.74757,
+   "lon": 7.62028,
+   "da": "Chatillon-Saint Vincent",
+   "lat2": 45.59538,
+   "lon2": 7.78505,
+   "a": "Pont Saint Martin",
+   "km": 25.5,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "5935be980e2dc79b",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo in avaria a Svincolo Pont Saint Martin in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-08T10:17:00Z",
+   "lat": 45.59538,
+   "lon": 7.78505,
+   "da": "Pont Saint Martin",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "82dbff407ba164d8",
+   "strada": "A1 Firenze-Roma",
+   "testo": "perdita di carico causa perdita accidentale dalle 11:13 del 8 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-08T10:16:00Z",
+   "lat": 42.16898,
+   "lon": 12.61242,
+   "da": "Roma Nord",
+   "lat2": 42.27501,
+   "lon2": 12.54327,
+   "a": "Ponzano Romano-Soratte",
+   "km": 15.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "24aad91508317a7d",
+   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
+   "testo": "code dalle 12:08 del 8 dicembre 2026 a Svincolo Piazzale Lato Francese in direzione Courmayeur",
+   "tipo": "code",
+   "quando": "2026-12-08T10:16:00Z"
+  },
+  {
+   "id": "c614704cb047f34a",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 10:59 del 8 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-08T10:15:00Z",
+   "lat": 42.44882,
+   "lon": 12.34699,
+   "da": "Orte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 15.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "91c070a51b6275c6",
+   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
+   "testo": "vento forte tra 6,465 km dopo Incrocio Limone e 22,679 km prima di Incrocio Fanghetto/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2026-12-08T10:09:00Z",
+   "lat": 45.5745375,
+   "lon": 10.4550721,
+   "da": "Limone",
+   "indicativo": true
+  },
+  {
+   "id": "57707b58aa6685b9",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "veicolo in panne a Svincolo SS33 Del Sempione: Rho-Pero in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-08T10:06:00Z"
   },
   {
    "id": "3aec12b5a1b5b9cc",
@@ -98,23 +271,6 @@
    "dir": "Roma"
   },
   {
-   "id": "a4f679357e1d9e06",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 11:00 del 8 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Vicovaro-Mandela in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-08T10:04:00Z",
-   "lat": 42.08735,
-   "lon": 13.05826,
-   "da": "Carsoli-Oricola",
-   "lat2": 42.01929,
-   "lon2": 12.9174,
-   "a": "Vicovaro-Mandela",
-   "km": 16.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "894b44d1e3f23a85",
    "strada": "A1 Firenze-Roma",
    "testo": "code causa incidente dalle 10:52 del 8 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
@@ -169,36 +325,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "c614704cb047f34a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 10:59 del 8 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-08T10:00:00Z",
-   "lat": 42.44882,
-   "lon": 12.34699,
-   "da": "Orte",
-   "lat2": 42.38209,
-   "lon2": 12.47111,
-   "a": "Magliano Sabina",
-   "km": 15.1,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "12bb11485feb0e7a",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 10:59 del 8 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Asse Mediano in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-08T10:00:00Z",
-   "lat2": 40.93162,
-   "lon2": 14.05343,
-   "a": "Asse Mediano",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "a3bba618298cc445",
    "strada": "A1 Roma-Napoli",
    "testo": "code causa incidente dalle 10:59 del 8 dicembre 2026 tra Svincolo Ferentino e Svincolo Anagni - Fiuggi in direzione Roma",
@@ -214,36 +340,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "b6d1fcff110e09ac",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "traffico rallentato con code a tratti tra 50 m prima di Svincolo Verres e 8,24 km dopo Svincolo Pont Saint Martin in direzione Torino",
-   "tipo": "code",
-   "quando": "2026-12-08T10:00:00Z",
-   "lat": 45.66566,
-   "lon": 7.68527,
-   "da": "Verres",
-   "lat2": 45.59538,
-   "lon2": 7.78505,
-   "a": "Pont Saint Martin",
-   "km": 13.2,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "5935be980e2dc79b",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo in avaria a Svincolo Pont Saint Martin in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-08T10:00:00Z",
-   "lat": 45.59538,
-   "lon": 7.78505,
-   "da": "Pont Saint Martin",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "9bd2c3a6401df122",
@@ -304,23 +400,6 @@
    "quando": "2026-12-08T09:56:00Z"
   },
   {
-   "id": "2b190190f5cd8043",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 10:40 del 8 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Vicovaro-Mandela in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-08T09:55:00Z",
-   "lat": 42.08735,
-   "lon": 13.05826,
-   "da": "Carsoli-Oricola",
-   "lat2": 42.01929,
-   "lon2": 12.9174,
-   "a": "Vicovaro-Mandela",
-   "km": 16.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "357c06aad0428035",
    "strada": "A16 Napoli-Canosa",
    "testo": "veicolo fermo o in avaria dalle 10:48 del 8 dicembre 2026 tra Svincolo Avellino Ovest e Svincolo Baiano in direzione Napoli",
@@ -343,20 +422,6 @@
    "testo": "incidente a Via Bissinico",
    "tipo": "incidente",
    "quando": "2026-12-08T09:54:00Z"
-  },
-  {
-   "id": "712a00eca1d9dbd6",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Colico/Trivio Fuentes/S.Agata/SS38 in direzione Incrocio Monza - SS527 Bustese",
-   "tipo": "code",
-   "quando": "2026-12-08T09:53:00Z",
-   "lat": 46.141461,
-   "lon": 9.4114177,
-   "da": "Colico/Trivio Fuentes/S.Agata/SS38",
-   "indicativo": true,
-   "dirlat": 45.602631,
-   "dirlon": 8.8117939,
-   "dir": "SS527 Bustese"
   },
   {
    "id": "028405297f66dd4b",
@@ -391,30 +456,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "13e3c7e8b044d730",
-   "strada": "SS131 Carlo Felice",
-   "testo": "carreggiata chiusa causa incidente a Incrocio Bonnanaro - SS128 Bis Centrale Sarda in direzione Incrocio Cagliari",
-   "tipo": "chiusura",
-   "quando": "2026-12-08T09:41:00Z"
-  },
-  {
-   "id": "5a060c835c059357",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 10:40 del 8 dicembre 2026 tra Svincolo Valdarno e Svincolo Arezzo in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-08T09:41:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.42591,
-   "lon2": 11.95163,
-   "a": "Arezzo",
-   "km": 41.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "ced6037890fbc6da",
@@ -468,23 +509,6 @@
    "a": "Via Ruggero di Lauria",
    "indicativo": true,
    "km": 4.3
-  },
-  {
-   "id": "a6d226e62fd5d4e1",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 10:19 del 8 dicembre 2026 tra Svincolo Torre Annunziata Nord e Svincolo Torre Del Greco in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T09:21:00Z",
-   "lat": 40.7673495,
-   "lon": 14.4272407,
-   "da": "Torre Annunziata Nord",
-   "lat2": 40.78607,
-   "lon2": 14.38558,
-   "a": "Torre Del Greco",
-   "km": 4.9,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "02de119d10891aa6",
@@ -732,13 +756,6 @@
    "dirlat": 40.8638067,
    "dirlon": 14.0822484,
    "dir": "Incrocio Napoli"
-  },
-  {
-   "id": "2eaef724043a6ace",
-   "strada": "Roma Via Pietro Anderloni",
-   "testo": "incidente possibili rallentamenti a Via dell Archeologia",
-   "tipo": "incidente",
-   "quando": "2026-12-08T07:08:00Z"
   },
   {
    "id": "1100a1d712740b77",
@@ -1178,47 +1195,6 @@
    "lon2": 13.3955102,
    "a": "Rocca Di Corno",
    "indicativo": true
-  },
-  {
-   "id": "2635978266b6ead6",
-   "strada": "Brescia Via Giuseppe Verdi",
-   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 10 dicembre 2026 tra Via IV Novembre e Via Dante",
-   "tipo": "altro",
-   "quando": "2026-12-07T15:10:00Z",
-   "lat": 41.7048437,
-   "lon": 15.96413,
-   "da": "Via IV Novembre",
-   "lat2": 37.30654,
-   "lon2": 13.57553,
-   "a": "Via Dante",
-   "indicativo": true,
-   "km": 636.2
-  },
-  {
-   "id": "983a82e1e1f5f7f0",
-   "strada": "Brescia Via IV Novembre",
-   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 10 dicembre 2026 tra Via Dieci Giornate e Via Giuseppe Verdi",
-   "tipo": "altro",
-   "quando": "2026-12-07T15:08:00Z",
-   "lat2": 41.9376688,
-   "lon2": 12.7054587,
-   "a": "Via Giuseppe Verdi",
-   "indicativo": true
-  },
-  {
-   "id": "5e2bc76942235793",
-   "strada": "Brescia Via Dieci Giornate",
-   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 10 dicembre 2026 tra Via Trieste e Via IV Novembre",
-   "tipo": "altro",
-   "quando": "2026-12-07T15:06:00Z",
-   "lat": 45.5375252,
-   "lon": 10.2239366,
-   "da": "Via Trieste",
-   "lat2": 45.4878901,
-   "lon2": 10.2423346,
-   "a": "Via IV Novembre",
-   "indicativo": true,
-   "km": 6.8
   },
   {
    "id": "aspi551157",
@@ -11254,36 +11230,6 @@
    "paese": "Francia",
    "lat2": 45.6294,
    "lon2": 3.19265
-  },
-  {
-   "id": "9f3c1ba17f71509e",
-   "strada": "N165 (Francia)",
-   "testo": "lavori dalle 09:19 del 8 dicembre 2026 alle 11:18 del 8 dicembre 2026 · Da 466 m a ovest di Malville - La Croix Blanche fino a 3780 m a est di Savenay - La Moëre · Direzione Brest (da Nantes)",
-   "tipo": "lavori",
-   "quando": "2026-12-08T09:19:52.377+01:00",
-   "corsie": "",
-   "inizio": "2026-12-08T09:19:32.484000+01:00",
-   "fine": "2026-12-08T11:18:35.232000+01:00",
-   "lat": 47.35265,
-   "lon": -1.88356,
-   "paese": "Francia",
-   "lat2": 47.34893,
-   "lon2": -1.87128
-  },
-  {
-   "id": "a52e48372c85dfdc",
-   "strada": "N165 (Francia)",
-   "testo": "lavori dalle 09:19 del 8 dicembre 2026 alle 11:19 del 8 dicembre 2026 · Da 466 m a ovest di Malville - La Croix Blanche fino a 3780 m a est di Savenay - La Moëre · Direzione Brest (da Nantes)",
-   "tipo": "lavori",
-   "quando": "2026-12-08T09:19:52.377+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-08T09:19:48.370000+01:00",
-   "fine": "2026-12-08T11:19:34.662000+01:00",
-   "lat": 47.35265,
-   "lon": -1.88356,
-   "paese": "Francia",
-   "lat2": 47.34893,
-   "lon2": -1.87128
   },
   {
    "id": "b6044c545b49450d",
