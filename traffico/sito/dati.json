@@ -1,13 +1,60 @@
 {
- "aggiornato": "2026-12-08T23:25+00:00",
+ "aggiornato": "2026-12-08T23:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (257 cantieri)",
+  "Autostrade (cantieri)": "ok (258 cantieri)",
   "Francia": "ok (384 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5d020718b16ab1d1",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "1 km con traffico bloccato causa incidente tra Svincolo Lambrate: Melzo - Dogana Segrate e Svincolo Gobba: Treviglio-Vimodrone in direzione Svincolo Lecco",
+   "tipo": "incidente",
+   "quando": "2026-12-08T23:32:00Z"
+  },
+  {
+   "id": "5519ad4b030f9367",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 00:29 del 9 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-08T23:31:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 42.71551,
+   "lon2": 12.14887,
+   "a": "Orvieto",
+   "km": 25.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "49e9df850b87c7c9",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "animali morti tra Barriera Di La Spezia e Svincolo La Spezia Porto est -Via Valdilocchi-Interc.Lerici",
+   "tipo": "altro",
+   "quando": "2026-12-08T23:30:00Z",
+   "lat": 44.12162,
+   "lon": 9.80949,
+   "da": "La Spezia"
+  },
+  {
+   "id": "4cec47eaebff8cb3",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 23:57 del 8 dicembre 2026 tra Svincolo Caserta Nord e Allacciamento A30 Caserta-Salerno in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-08T23:29:00Z",
+   "lat": 41.07892,
+   "lon": 14.29545,
+   "da": "Caserta Nord",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "3a1579ed8f9baae6",
    "strada": "SS303 Del Formicoso",
@@ -76,23 +123,6 @@
    "lon2": 14.24429,
    "a": "Capodimonte",
    "km": 2.8
-  },
-  {
-   "id": "3ef198c348fa5c10",
-   "strada": "A4 Milano-Brescia",
-   "testo": "pedoni dalle 00:14 del 9 dicembre 2026 tra Svincolo Seriate e Svincolo Bergamo in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-08T23:15:00Z",
-   "lat": 45.65439,
-   "lon": 9.75478,
-   "da": "Seriate",
-   "lat2": 45.73836,
-   "lon2": 9.75989,
-   "a": "Bergamo",
-   "km": 11.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "fbf274c3e11bc512",
@@ -175,23 +205,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "b4d805ada571379f",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 00:01 del 9 dicembre 2026 tra Svincolo Nocera Pagani e Svincolo Sarno in direzione Caserta",
-   "tipo": "altro",
-   "quando": "2026-12-08T23:04:00Z",
-   "lat": 40.78479,
-   "lon": 14.61874,
-   "da": "Nocera Pagani",
-   "lat2": 40.80951,
-   "lon2": 14.59563,
-   "a": "Sarno",
-   "km": 4.0,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "6f91c36b8fb44752",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "incidente dalle 23:58 del 8 dicembre 2026 tra Svincolo Zona Ospedaliera e Svincolo Capodimonte in direzione allacciamento diramazione Capodichino",
@@ -204,32 +217,6 @@
    "lon2": 14.24429,
    "a": "Capodimonte",
    "km": 1.3
-  },
-  {
-   "id": "4cec47eaebff8cb3",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 23:57 del 8 dicembre 2026 tra Svincolo Caserta Nord e Allacciamento A30 Caserta-Salerno in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:58:00Z",
-   "lat": 41.07892,
-   "lon": 14.29545,
-   "da": "Caserta Nord",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "52ceb5a3c447a6e4",
-   "strada": "A1 Roma-Napoli",
-   "testo": "code causa tratto chiuso dalle 23:40 del 8 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Asse Mediano in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2026-12-08T22:58:00Z",
-   "lat2": 40.93162,
-   "lon2": 14.05343,
-   "a": "Asse Mediano",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "047ba94ca4ee73a0",
@@ -335,20 +322,6 @@
    "dir": "Roma"
   },
   {
-   "id": "65cc4bb21256b677",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "incidente causa imprecisate a Svincolo Candiolo in direzione Svincolo S.R. 23",
-   "tipo": "incidente",
-   "quando": "2026-12-08T22:02:00Z",
-   "lat": 44.959244,
-   "lon": 7.601722,
-   "da": "Candiolo",
-   "indicativo": true,
-   "dirlat": 43.0609009,
-   "dirlon": 11.6022184,
-   "dir": "Svincolo S.R. 23"
-  },
-  {
    "id": "079a23641db11071",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "mezzi spargisale in azione tra 12,23 km dopo Area di servizio Sala Consilina e 9,312 km prima di Svincolo Mormanno-Scalea",
@@ -420,19 +393,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "08a9baa6a8e2ab0e",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "personale su strada causa lavori dalle 22:36 alle 23:21 del 8 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Castelletto Ticino in direzione autostrada Milano-Varese",
-   "tipo": "lavori",
-   "quando": "2026-12-08T21:42:00Z",
-   "lat2": 45.70075,
-   "lon2": 8.60839,
-   "a": "Castelletto Ticino",
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
   },
   {
    "id": "29e276e26b733b76",
@@ -690,23 +650,6 @@
    "km": 70.2
   },
   {
-   "id": "7c80064ae8aaab5a",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa lavori dalle 21:33 alle 22:18 del 8 dicembre 2026 tra Svincolo Ovada e Svincolo Masone in direzione Genova Voltri",
-   "tipo": "lavori",
-   "quando": "2026-12-08T20:36:00Z",
-   "lat": 44.63081,
-   "lon": 8.66101,
-   "da": "Ovada",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "km": 17.2,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "1b3c5ecb8afb9618",
    "strada": "SS39 Del Passo Di Aprica",
    "testo": "mezzi spargisale in azione tra Incrocio Tresenda - SS38 Dello Stelvio e 85 m prima di Incrocio Passo Dell aprica",
@@ -716,30 +659,6 @@
    "lon2": 10.1541791,
    "a": "Passo Dell aprica",
    "indicativo": true
-  },
-  {
-   "id": "c4d83d78ab9fe6c0",
-   "strada": "SS16 Adriatica",
-   "testo": "mezzi spargisale in azione tra 407 m dopo Incrocio S.Maria Maddalena e 9,779 km prima di Incrocio Glorie",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:09:00Z",
-   "lat": 45.1019745,
-   "lon": 12.0598777,
-   "da": "S.Maria Maddalena",
-   "indicativo": true
-  },
-  {
-   "id": "274816934ab72eeb",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo in avaria a Svincolo Versilia in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:09:00Z",
-   "lat": 43.95547,
-   "lon": 10.2006,
-   "da": "Versilia",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "5173182f30e58c6b",
@@ -1199,6 +1118,73 @@
    "testo": "mezzi spargisale in azione tra 264 m dopo Incrocio Passo Della Cisa e 1,302 km prima di Incrocio Gaiano",
    "tipo": "altro",
    "quando": "2026-12-08T17:01:00Z"
+  },
+  {
+   "id": "2445ee2f065cae18",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 8,6 km prima di Svincolo Pontremoli e 12,8 km dopo Svincolo Berceto in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-08T16:29:00Z",
+   "lat": 44.35359,
+   "lon": 9.89669,
+   "da": "Pontremoli",
+   "lat2": 44.50691,
+   "lon2": 9.9492,
+   "a": "Berceto",
+   "km": 21.1,
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "2ae571fdcf874d7f",
+   "strada": "A58 Teem Tangenziale Esterna",
+   "testo": "chiusura nodo causa lavori dalle 22:00 del 10 alle 05:00 del 11 dicembre 2026 a Svincolo A1 - Milano - Napoli in direzione Svincolo A1 - Milano - Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T14:46:00Z"
+  },
+  {
+   "id": "50226bec3df0c68f",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 14:00 alle 18:00 del 10 dicembre 2026 tra Allacciamento Salerno-Avellino e Area di servizio Salerno in direzione Nord",
+   "tipo": "lavori",
+   "quando": "2026-12-08T12:27:00Z",
+   "lat2": 40.68532,
+   "lon2": 14.76141,
+   "a": "Salerno",
+   "dirlat": 46.0487586,
+   "dirlon": 10.0613499,
+   "dir": "Nord"
+  },
+  {
+   "id": "cbbcba6f4c02f3b4",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori in uscita a Svincolo Aulla in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-08T12:18:00Z",
+   "lat": 44.2201,
+   "lon": 9.95831,
+   "da": "Aulla",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "0f4fcc8b4603b834",
+   "strada": "A1 Firenze-Roma",
+   "testo": "animali sulla strada dalle 10:52 del 8 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-08T10:41:00Z",
+   "lat": 42.44882,
+   "lon": 12.34699,
+   "da": "Orte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 15.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
   },
   {
    "id": "aspi551157",
@@ -4805,6 +4791,27 @@
    "dirlat": 45.3222859,
    "dirlon": 8.4063736,
    "dir": "Entrambe"
+  },
+  {
+   "id": "aspi237669",
+   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
+   "testo": "cantiere tra C.C. A23 Tronco 9-Alto Adriatico - Udine Nord (dal km 24.1 al km 25.8) in direzione Confine Di Stato: corsia unica (altre cause), limite 60 km/h · dal 09/12 00:14 al 09/12 08:14",
+   "tipo": "lavori",
+   "inizio": "2026-12-08T23:14+00:00",
+   "fine": "2026-12-09T07:14+00:00",
+   "corsie": "corsia unica",
+   "lat": 46.1028439244905,
+   "lon": 13.2009616638383,
+   "da": "C.C. A23 Tronco 9-Alto Adriatico - Udine Nord",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 46.1112962994996,
+   "lon2": 13.2043374913535,
+   "km": 1.7,
+   "dirlat": 45.9263785,
+   "dirlon": 9.0368772,
+   "dir": "Confine Di Stato"
   },
   {
    "id": "aspi1010255",
