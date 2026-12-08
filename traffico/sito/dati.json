@@ -1,13 +1,44 @@
 {
- "aggiornato": "2026-12-08T02:08+00:00",
+ "aggiornato": "2026-12-08T02:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (260 cantieri)",
+  "Autostrade (cantieri)": "ok (259 cantieri)",
   "Francia": "ok (375 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "924b73725485ec69",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 03:00 del 8 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-08T02:10:00Z",
+   "lat": 42.38209,
+   "lon": 12.47111,
+   "da": "Magliano Sabina",
+   "lat2": 42.44882,
+   "lon2": 12.34699,
+   "a": "Orte",
+   "km": 15.1,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "84032e50dfb69150",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "mezzi spargisale in azione dalle 20:58 del 7 dicembre 2026 tra Svincolo Faenza e Svincolo Rimini Nord",
+   "tipo": "altro",
+   "quando": "2026-12-08T02:08:00Z",
+   "lat": 44.32394,
+   "lon": 11.90469,
+   "da": "Faenza",
+   "lat2": 44.08676,
+   "lon2": 12.46875,
+   "a": "Rimini Nord",
+   "km": 62.6
+  },
   {
    "id": "9886832fd12e5a04",
    "strada": "SS658 S.S.V. Melfi-Potenza",
@@ -42,23 +73,6 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
-  },
-  {
-   "id": "924b73725485ec69",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 03:00 del 8 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-08T02:02:00Z",
-   "lat": 42.38209,
-   "lon": 12.47111,
-   "da": "Magliano Sabina",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 15.1,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "9b571fd09d43378b",
@@ -147,23 +161,6 @@
    "lat2": 45.29168,
    "lon2": 8.38656,
    "a": "Vercelli Ovest"
-  },
-  {
-   "id": "2b303720a4ada54a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "perdita di carico dalle 02:37 del 8 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-08T01:38:00Z",
-   "lat": 42.38209,
-   "lon": 12.47111,
-   "da": "Magliano Sabina",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 15.1,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "6ce924458e201440",
@@ -272,19 +269,6 @@
    "dirlat": 45.8399103,
    "dirlon": 8.754179,
    "dir": "Varese"
-  },
-  {
-   "id": "9e6675a9a4225bf2",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 02:22 del 8 dicembre 2026 a Svincolo Fermo-Porto S.Giorgio in direzione da Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-08T01:25:00Z",
-   "lat": 43.1576009,
-   "lon": 13.8014971,
-   "da": "Fermo-Porto S.Giorgio",
-   "dirlat": 43.6187776,
-   "dirlon": 13.5079218,
-   "dir": "da Ancona"
   },
   {
    "id": "5044f23989f33713",
@@ -498,16 +482,6 @@
    "testo": "tratto chiuso causa lavori dalle 07:00 del 14 alle 18:00 del 15 dicembre 2026 tra Incrocio Cavareno - SS43 Dir/A Della Val Di Non e Incrocio Sarnonico - SS42 Del Tonale E Della Mendola",
    "tipo": "chiusura",
    "quando": "2026-12-07T23:53:00Z"
-  },
-  {
-   "id": "2011369102cc16a9",
-   "strada": "SS362 Jesina",
-   "testo": "mezzi spargisale in azione tra Incrocio Jesi - SS76 Della Val D esino e Incrocio Villa Potenza - SS361 Septempedana",
-   "tipo": "altro",
-   "quando": "2026-12-07T23:51:00Z",
-   "lat": 43.5101034,
-   "lon": 13.2659207,
-   "da": "Jesi - SS76 Della Val D esino"
   },
   {
    "id": "70b06f091dc66464",
@@ -754,26 +728,6 @@
    "a": "Via Dante",
    "indicativo": true,
    "km": 1113.0
-  },
-  {
-   "id": "a57537ee77b23f54",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 23:45 del 7 alle 00:30 del 8 dicembre 2026 a Svincolo Lacedonia",
-   "tipo": "lavori",
-   "quando": "2026-12-07T22:46:00Z",
-   "lat": 41.08162,
-   "lon": 15.3585,
-   "da": "Lacedonia"
-  },
-  {
-   "id": "a57537ee77b23f54",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 23:45 del 7 alle 00:30 del 8 dicembre 2026 a Svincolo Lacedonia",
-   "tipo": "lavori",
-   "quando": "2026-12-07T22:46:00Z",
-   "lat": 41.08162,
-   "lon": 15.3585,
-   "da": "Lacedonia"
   },
   {
    "id": "e70a5f6f26a7480e",
@@ -1078,20 +1032,6 @@
    "quando": "2026-12-07T20:15:00Z"
   },
   {
-   "id": "0ff28217fd89e60f",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 20:58 del 7 dicembre 2026 tra Svincolo Faenza e Svincolo Pesaro-Urbino",
-   "tipo": "altro",
-   "quando": "2026-12-07T20:15:00Z",
-   "lat": 44.32394,
-   "lon": 11.90469,
-   "da": "Faenza",
-   "lat2": 43.89912,
-   "lon2": 12.84169,
-   "a": "Pesaro-Urbino",
-   "km": 106.2
-  },
-  {
    "id": "4bf171bb5c325454",
    "strada": "SS72 Di San Marino",
    "testo": "mezzi spargisale in azione tra Incrocio Rimini - SS16 Adriatica e 654 m prima di Incrocio Falciano/Confine Con La Repubblica Di S.Marino",
@@ -1125,6 +1065,52 @@
    "testo": "mezzi spargisale in azione tra 13,429 km dopo Incrocio Terra Del Sole e 610 m prima di Incrocio Ravenna - SS16 Adriatica",
    "tipo": "altro",
    "quando": "2026-12-07T19:57:00Z"
+  },
+  {
+   "id": "1ea92d76c1031e97",
+   "strada": "SS309dir Diramazione Romea",
+   "testo": "mezzi spargisale in azione tra Incrocio Ravenna - SS309 Romea e Incrocio Ravenna/Allacciamento A14 Diramazione Per Ravenna - SS16",
+   "tipo": "altro",
+   "quando": "2026-12-07T19:55:00Z",
+   "lat": 44.5628007,
+   "lon": 12.2491564,
+   "da": "Ravenna - SS309 Romea",
+   "indicativo": true
+  },
+  {
+   "id": "feb9ff6a5aef19ae",
+   "strada": "SS309 Romea",
+   "testo": "mezzi spargisale in azione tra Incrocio Ravenna - SS309Diramazione Romea e 4,396 km prima di Incrocio S.Giuseppe",
+   "tipo": "altro",
+   "quando": "2026-12-07T19:55:00Z",
+   "lat2": 44.7217829,
+   "lon2": 12.219426,
+   "a": "S.Giuseppe",
+   "indicativo": true
+  },
+  {
+   "id": "c68328d3cfec1e2c",
+   "strada": "SS47 Della Valsugana",
+   "testo": "mezzi spargisale in azione tra Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
+   "tipo": "altro",
+   "quando": "2026-12-07T19:53:00Z",
+   "lat2": 45.98222,
+   "lon2": 11.67696,
+   "a": "Martincelli"
+  },
+  {
+   "id": "cfb249619753038f",
+   "strada": "SS67 Tosco Romagnola",
+   "testo": "mezzi spargisale in azione tra 3,667 km dopo Incrocio Ravenna - SS16 Adriatica e Incrocio Marina Di Ravenna",
+   "tipo": "altro",
+   "quando": "2026-12-07T19:47:00Z"
+  },
+  {
+   "id": "c9fec695097ae6e7",
+   "strada": "SS131 Carlo Felice",
+   "testo": "riduzione di carreggiata causa lavori dalle 08:30 alle 17:30 del 12 dicembre 2026 tra Incrocio Bonnanaro - SS128 Bis Centrale Sarda e Incrocio Florinas",
+   "tipo": "lavori",
+   "quando": "2026-12-07T19:43:00Z"
   },
   {
    "id": "aspi551157",
@@ -4562,24 +4548,6 @@
    "km": 3.8
   },
   {
-   "id": "aspi1010092",
-   "strada": "A8 Milano-Varese (Autostrade)",
-   "testo": "cantiere tra Castelletto Ticino - Allac. A26 Ge Pra'-Gravellona T. (dal km 20.5 al km 21.6) in direzione Autostrada Dei Trafori: corsia unica (galleria altri interventi), limite 60 km/h · dal 07/12 21:30 al 08/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-07T20:30+00:00",
-   "fine": "2026-12-08T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.7056435707795,
-   "lon": 8.57458112364701,
-   "da": "Castelletto Ticino - Allac. A26 Ge Pra'-Gravellona T.",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.7084079303515,
-   "lon2": 8.56168395182411,
-   "km": 1.1
-  },
-  {
    "id": "aspi237655",
    "strada": "A23 Palmanova-Tarvisio (Autostrade)",
    "testo": "cantiere tra Gemona-Osoppo - Udine Nord (dal km 36.6 al km 29.9) in direzione Autostrada Torino-Trieste: flesso a 2 corsie (ripristino urgente x incidente), limite 60 km/h · dal 05/12 10:06 al 09/12 09:00",
@@ -5498,7 +5466,7 @@
   {
    "id": "aspi15080",
    "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
-   "testo": "cantiere tra Courmayeur Sud - Svincolo Aosta Ovest-Aymavilles (dal km 132.2 al km 120.075) in direzione Torino: corsia unica (altre cause), limite 60 km/h · dal 04/12 05:00 al 23/12 18:00",
+   "testo": "cantiere tra Courmayeur Sud - Svincolo Aosta Ovest-Aymavilles (dal km 132.2 al km 125.485) in direzione Torino: corsia unica (altre cause), limite 60 km/h · dal 04/12 05:00 al 23/12 18:00",
    "tipo": "lavori",
    "inizio": "2026-12-04T04:00+00:00",
    "fine": "2026-12-23T17:00+00:00",
@@ -5509,9 +5477,9 @@
    "paese": "Italia",
    "fonte": "Autostrade per l'Italia",
    "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.6987173656692,
-   "lon2": 7.15552733060228,
-   "km": 12.1,
+   "lat2": 45.72422289442,
+   "lon2": 7.10023865603019,
+   "km": 6.7,
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
