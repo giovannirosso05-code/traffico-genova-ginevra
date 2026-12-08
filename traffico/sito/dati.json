@@ -1,19 +1,126 @@
 {
- "aggiornato": "2026-12-08T07:08+00:00",
+ "aggiornato": "2026-12-08T07:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (234 cantieri)",
+  "Autostrade (cantieri)": "ok (235 cantieri)",
   "Francia": "ok (386 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "0b04a21855e7cb25",
+   "strada": "SS652 Di Fondo Valle Sangro",
+   "testo": "corsia chiusa causa lavori tra 750 m dopo Incrocio Ateleta e 5,227 km prima di Incrocio Quadri",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T07:23:00Z",
+   "lat": 41.85209,
+   "lon": 14.20198,
+   "da": "Ateleta",
+   "lat2": 41.91699,
+   "lon2": 14.2906,
+   "a": "Quadri",
+   "km": 12.3
+  },
+  {
+   "id": "a7bc142bd4dcf170",
+   "strada": "SS225 Della Fontanabuona",
+   "testo": "corsia chiusa a Incrocio Cicagna",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T07:23:00Z",
+   "lat": 44.4093233,
+   "lon": 9.2355333,
+   "da": "Cicagna",
+   "indicativo": true
+  },
+  {
+   "id": "e395f8d428fa57dc",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "lavori di manutenzione tra 7,221 km prima di Incrocio Belvedere Marittimo/Svincolo SS105 Di Castrovillari e 1,155 km dopo Incrocio Scalea - SS504 Di Mormanno in direzione Incrocio Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-08T07:19:00Z",
+   "lat2": 39.8960862,
+   "lon2": 15.9835258,
+   "a": "Scalea - SS504 Di Mormanno",
+   "indicativo": true,
+   "dirlat": 40.8638067,
+   "dirlon": 14.0822484,
+   "dir": "Incrocio Napoli"
+  },
+  {
+   "id": "4b8e45d68940837d",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 08:13 del 8 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Bologna Fiera in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-08T07:15:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro",
+   "lat2": 44.51482,
+   "lon2": 11.37741,
+   "a": "Bologna Fiera",
+   "km": 7.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "f8f2f09ad3085fef",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 08:11 del 8 dicembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Treviso Nord in direzione Venezia",
+   "tipo": "altro",
+   "quando": "2026-12-08T07:13:00Z",
+   "lat2": 45.72494,
+   "lon2": 12.28581,
+   "a": "Treviso Nord",
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "70a381478a7a9097",
+   "strada": "SS6 Via Casilina",
+   "testo": "incidente a Incrocio Segni Scalo",
+   "tipo": "incidente",
+   "quando": "2026-12-08T07:11:00Z"
+  },
+  {
+   "id": "87458dbe8b3c913b",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 08:08 del 8 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-08T07:10:00Z",
+   "lat": 41.16377,
+   "lon": 14.17859,
+   "da": "Capua",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 20.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "2eaef724043a6ace",
+   "strada": "Roma Via Pietro Anderloni",
+   "testo": "incidente possibili rallentamenti a Via dell Archeologia",
+   "tipo": "incidente",
+   "quando": "2026-12-08T07:08:00Z"
+  },
   {
    "id": "75236237b3425446",
    "strada": "SS598 Di Fondo Valle D agri",
    "testo": "mezzi spargisale in azione tra Incrocio Atena Lucana A3 Sa-Rc - SS95 Di Brienza e 10,876 km prima di Incrocio Missanello - SS92 Dell app. Merid.Le",
    "tipo": "altro",
    "quando": "2026-12-08T07:07:00Z"
+  },
+  {
+   "id": "3e8881a14287e81d",
+   "strada": "SS77VAR DELLA VAL DI CHIENTI",
+   "testo": "tratto chiuso causa incidente tra km 33+700 e km 33+700",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T07:05:00Z"
   },
   {
    "id": "1100a1d712740b77",
@@ -60,19 +167,6 @@
    "quando": "2026-12-08T06:59:00Z"
   },
   {
-   "id": "646efbf4f0935afa",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "materiali dispersi a Svincolo Andora in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-08T06:59:00Z",
-   "lat": 43.97532,
-   "lon": 8.14103,
-   "da": "Andora",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "f7bdb06c285b0cc7",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "veicolo fermo o in avaria dalle 07:52 del 8 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Alessandria Sud in direzione Gravellona Toce",
@@ -90,13 +184,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "19d9e65bee3750e9",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 07:51 alle 08:36 del 8 dicembre 2026 tra Svincolo Livorno - Raccordo Per Livorno e Svincolo Collesalvetti/Sgc Fi-Pi-Li in direzione Rosignano",
-   "tipo": "lavori",
-   "quando": "2026-12-08T06:53:00Z"
-  },
-  {
    "id": "c0f5f3b28b8a8fd7",
    "strada": "A1 Milano-Bologna",
    "testo": "personale su strada dalle 07:46 del 8 dicembre 2026 tra Svincolo Modena Sud e Svincolo Modena Nord in direzione Milano",
@@ -112,23 +199,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "023697871e6b270b",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 07:38 del 8 dicembre 2026 tra Svincolo Grottaminarda e Svincolo Vallata in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-08T06:45:00Z",
-   "lat": 41.06379,
-   "lon": 15.0608,
-   "da": "Grottaminarda",
-   "lat2": 41.06067,
-   "lon2": 15.28744,
-   "a": "Vallata",
-   "km": 22.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "1b448e76319eced7",
@@ -353,13 +423,6 @@
    "lon2": 13.92111,
    "a": "Casauria-Torre De Passeri",
    "km": 8.0
-  },
-  {
-   "id": "6b9cc97a74cbbe47",
-   "strada": "A26 Diramazione Stroppiana-Santhia",
-   "testo": "nebbia dalle 02:37 del 8 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5",
-   "tipo": "meteo",
-   "quando": "2026-12-08T03:44:00Z"
   },
   {
    "id": "a13a61bea5f1ae1a",
@@ -1093,73 +1156,6 @@
    "testo": "senso unico alternato causa lavori dalle 09:00 del 9 alle 17:00 del 10 dicembre 2026 tra Incrocio Tortona - SS211 Della Lomellina e Incrocio Casello Tortona A7 Milano-Genova",
    "tipo": "lavori",
    "quando": "2026-12-07T11:14:00Z"
-  },
-  {
-   "id": "414677d1c93a7827",
-   "strada": "Torino Via Goffredo Mameli",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 20 dicembre 2026 tra Via Bernardino Lanino e Via Borgo Dora",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T11:12:00Z"
-  },
-  {
-   "id": "9cb95c0594673dd3",
-   "strada": "Torino Via Bernardino Lanino",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 20 dicembre 2026 tra Via San Giuseppe Benedetto Cottolengo e Via Goffredo Mameli",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T11:11:00Z",
-   "lat": 45.5713268,
-   "lon": 9.1464108,
-   "da": "Via San Giuseppe Benedetto Cottolengo",
-   "lat2": 45.4621977,
-   "lon2": 9.2134613,
-   "a": "Via Goffredo Mameli",
-   "indicativo": true,
-   "km": 15.9
-  },
-  {
-   "id": "0afa06a3bd013dde",
-   "strada": "Torino Via del Canale Molassi",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 8 dicembre 2026 tra Via Vittorio Andreis e Via Goffredo Mameli",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T11:09:00Z",
-   "lat": 45.0792798,
-   "lon": 7.6843398,
-   "da": "Via Vittorio Andreis",
-   "lat2": 45.0786622,
-   "lon2": 7.683584,
-   "a": "Via Goffredo Mameli",
-   "indicativo": true,
-   "km": 0.1
-  },
-  {
-   "id": "1370343977c409cf",
-   "strada": "SS589 Dei Laghi Di Avigliana",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 10 alle 18:00 del 11 dicembre 2026 tra Incrocio Avigliana - SS25 Del Moncenisio e Incrocio Trana",
-   "tipo": "lavori",
-   "quando": "2026-12-07T11:09:00Z",
-   "lat": 45.0898008,
-   "lon": 7.3895743,
-   "da": "Avigliana - SS25 Del Moncenisio",
-   "lat2": 45.039044,
-   "lon2": 7.421817,
-   "a": "Trana",
-   "indicativo": true,
-   "km": 7.4
-  },
-  {
-   "id": "10ac6584e358a70d",
-   "strada": "SS117 Bis Centrale Sicula",
-   "testo": "senso unico alternato causa lavori dalle 08:00 del 9 alle 16:00 del 24 dicembre 2026 tra Incrocio S. Anna e Incrocio Benesiti - SS122 Agrigentina",
-   "tipo": "lavori",
-   "quando": "2026-12-07T11:03:00Z",
-   "lat": 44.9894673,
-   "lon": 9.8362756,
-   "da": "S. Anna",
-   "lat2": 37.5089944,
-   "lon2": 14.2163193,
-   "a": "Benesiti - SS122 Agrigentina",
-   "indicativo": true,
-   "km": 1090.2
   },
   {
    "id": "aspi551157",
@@ -4907,6 +4903,27 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
+  },
+  {
+   "id": "aspi754178",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Capua - Caianello (dal km 710.3 al km 708.2) in direzione Milano: riduzione a 2 corsie (pavimentazione risanamento), limite 90 km/h · dal 06/12 08:46 al 08/12 22:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-06T07:46+00:00",
+   "fine": "2026-12-08T21:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 41.2226346595197,
+   "lon": 14.0974625886882,
+   "da": "Capua - Caianello",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 41.2379152559952,
+   "lon2": 14.0925881965568,
+   "km": 2.1,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi1001171",
