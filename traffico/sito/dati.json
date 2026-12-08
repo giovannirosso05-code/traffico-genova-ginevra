@@ -1,13 +1,132 @@
 {
- "aggiornato": "2026-12-08T11:39+00:00",
+ "aggiornato": "2026-12-08T11:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (235 cantieri)",
+  "Autostrade (cantieri)": "ok (236 cantieri)",
   "Francia": "ok (478 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "67ea8d92a7e83185",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "animali morti a Incrocio Policastro Bussentino - SS562 in direzione Incrocio Reggio Calabria - SS106 Jonica",
+   "tipo": "altro",
+   "quando": "2026-12-08T11:53:00Z"
+  },
+  {
+   "id": "ac29357b46de3c18",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 12:51 del 8 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Nord in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-08T11:53:00Z",
+   "lat": 41.97093,
+   "lon": 12.69643,
+   "da": "Guidonia - Montecelio",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 27.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "e422f89a7a2823f0",
+   "strada": "SS38 Dello Stelvio",
+   "testo": "code tra 581 m prima di Incrocio Lovero e 6,454 km dopo Incrocio S.Pietro Di Berbenno in direzione Incrocio Trivio Di Fuentes - SS36 Del Lago Di Como",
+   "tipo": "code",
+   "quando": "2026-12-08T11:51:00Z",
+   "lat": 46.236,
+   "lon": 10.22807,
+   "da": "Lovero",
+   "dirlat": 46.1315823,
+   "dirlon": 9.288798,
+   "dir": "SS36 Del Lago Di Como"
+  },
+  {
+   "id": "cf1c6ba9666680c6",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "corsia chiusa causa lavori di manutenzione tra 5,998 km dopo Svincolo Contursi e 8,843 km prima di Svincolo Petina in direzione Svincolo A2 Raccordo di Reggio Calabria",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T11:49:00Z",
+   "lat": 40.6273,
+   "lon": 15.23634,
+   "da": "Contursi",
+   "lat2": 40.55544,
+   "lon2": 15.39552,
+   "a": "Petina",
+   "km": 18.8
+  },
+  {
+   "id": "baccd9d2d80ef951",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 12:47 del 8 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Ponzano Romano-Soratte in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-08T11:49:00Z",
+   "lat": 42.38209,
+   "lon": 12.47111,
+   "da": "Magliano Sabina",
+   "lat2": 42.27501,
+   "lon2": 12.54327,
+   "a": "Ponzano Romano-Soratte",
+   "km": 16.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "4523c4460bceb5ee",
+   "strada": "Genova Via De Marini",
+   "testo": "incidente traffico rallentato a Via De Marini",
+   "tipo": "incidente",
+   "quando": "2026-12-08T11:49:00Z"
+  },
+  {
+   "id": "48bfda0651a9c7d1",
+   "strada": "A1 Roma-Napoli",
+   "testo": "code a tratti causa traffico intenso dalle 12:33 del 8 dicembre 2026 tra Svincolo Ferentino e Svincolo Colleferro in direzione Roma",
+   "tipo": "code",
+   "quando": "2026-12-08T11:48:00Z",
+   "lat": 41.64453,
+   "lon": 13.25583,
+   "da": "Ferentino",
+   "lat2": 41.74908,
+   "lon2": 12.99594,
+   "a": "Colleferro",
+   "km": 29.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "748d9ed3f0d4bcd3",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "incidente dalle 12:23 del 8 dicembre 2026 tra Svincolo Capodimonte e Svincolo Corso Malta in direzione allacciamento diramazione Capodichino",
+   "tipo": "incidente",
+   "quando": "2026-12-08T11:42:00Z",
+   "lat": 40.86684,
+   "lon": 14.24429,
+   "da": "Capodimonte",
+   "lat2": 40.87229,
+   "lon2": 14.28002,
+   "a": "Corso Malta",
+   "km": 3.7
+  },
+  {
+   "id": "1f4a70c640ec37ef",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "code causa traffico intenso dalle 12:37 del 8 dicembre 2026 a Svincolo Corso Malta in direzione Pozzuoli",
+   "tipo": "code",
+   "quando": "2026-12-08T11:39:00Z",
+   "lat": 40.87229,
+   "lon": 14.28002,
+   "da": "Corso Malta",
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
   {
    "id": "2761ebf4adbe9f4e",
    "strada": "A56 Tangenziale Di Napoli",
@@ -43,23 +162,6 @@
    "dir": "Roma"
   },
   {
-   "id": "f61e20c2c7e340bc",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa veicolo fermo o in avaria dalle 12:26 del 8 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
-   "tipo": "code",
-   "quando": "2026-12-08T11:37:00Z",
-   "lat": 42.27501,
-   "lon": 12.54327,
-   "da": "Ponzano Romano-Soratte",
-   "lat2": 42.16898,
-   "lon2": 12.61242,
-   "a": "Roma Nord",
-   "km": 15.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "18a516f2d76b300d",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "code a tratti causa traffico intenso tra Incrocio Ora e Incrocio Salorno in direzione Incrocio Pisa - SS1 Aurelia",
@@ -76,23 +178,6 @@
    "dirlat": 42.1383604,
    "dirlon": 11.7819199,
    "dir": "SS1 Aurelia"
-  },
-  {
-   "id": "07e2683778ba376f",
-   "strada": "A1 Roma-Napoli",
-   "testo": "code a tratti causa traffico intenso dalle 12:33 del 8 dicembre 2026 tra Svincolo Ferentino e Svincolo Valmontone in direzione Roma",
-   "tipo": "code",
-   "quando": "2026-12-08T11:35:00Z",
-   "lat": 41.64453,
-   "lon": 13.25583,
-   "da": "Ferentino",
-   "lat2": 41.76583,
-   "lon2": 12.92644,
-   "a": "Valmontone",
-   "km": 36.6,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "ffb66acee29a2492",
@@ -184,20 +269,6 @@
    "dir": "Torino"
   },
   {
-   "id": "748d9ed3f0d4bcd3",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "incidente dalle 12:23 del 8 dicembre 2026 tra Svincolo Capodimonte e Svincolo Corso Malta in direzione allacciamento diramazione Capodichino",
-   "tipo": "incidente",
-   "quando": "2026-12-08T11:25:00Z",
-   "lat": 40.86684,
-   "lon": 14.24429,
-   "da": "Capodimonte",
-   "lat2": 40.87229,
-   "lon2": 14.28002,
-   "a": "Corso Malta",
-   "km": 3.7
-  },
-  {
    "id": "fd5af6ef403810c7",
    "strada": "Tangenziale Est (RM)",
    "testo": "galleria chiusa causa incidente tra Incrocio Uscita Via Nomentana e Incrocio Piazzale della Stazione Tiburtina in direzione Incrocio Viale Castrense/Via Nola-Inizio Tangenziale",
@@ -274,19 +345,6 @@
    "quando": "2026-12-08T11:13:00Z"
   },
   {
-   "id": "49d0fa2b275670fd",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo in avaria a Svincolo Deiva Marina in direzione Rosignano",
-   "tipo": "altro",
-   "quando": "2026-12-08T11:12:00Z",
-   "lat": 44.2435,
-   "lon": 9.54622,
-   "da": "Deiva Marina",
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
-  },
-  {
    "id": "ded9c2ab3366ef02",
    "strada": "A1 Firenze-Roma",
    "testo": "code causa traffico intenso dalle 12:10 del 8 dicembre 2026 a Svincolo Arezzo",
@@ -330,40 +388,6 @@
    "quando": "2026-12-08T11:11:00Z"
   },
   {
-   "id": "8bfe0edb725927c3",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa incidente dalle 11:04 del 8 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-08T11:10:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 13.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "d53b064549eaff08",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 12:07 del 8 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-08T11:09:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 18.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "1d76d70b56fa9699",
    "strada": "SS11Dir Raccordo Falchera-SS11(diram. Per Mi)",
    "testo": "lavori a Allacciamento A4 Torino-Trieste in direzione Raccordo Falchera",
@@ -393,23 +417,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "8c8f6634ea530a6e",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 12:05 del 8 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-08T11:06:00Z",
-   "lat": 42.01929,
-   "lon": 12.9174,
-   "da": "Vicovaro-Mandela",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 16.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "5e82fd516143dfc0",
@@ -528,31 +535,11 @@
    "dir": "Genova"
   },
   {
-   "id": "612a92a0a030e7df",
-   "strada": "A21 Torino-Brescia",
-   "testo": "traffico rallentato con code a tratti causa traffico intenso a Svincolo Asti Ovest in direzione Brescia",
-   "tipo": "code",
-   "quando": "2026-12-08T10:36:00Z",
-   "lat": 44.90985,
-   "lon": 8.17856,
-   "da": "Asti Ovest",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
-  },
-  {
    "id": "1b0d404fded1ddd9",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "code a tratti causa traffico intenso tra Incrocio Prato Isarco e Incrocio Casello Bolzano Nord A22 Brennero-Modena in direzione Incrocio Pisa - SS1 Aurelia",
    "tipo": "code",
    "quando": "2026-12-08T10:36:00Z"
-  },
-  {
-   "id": "96734cf4c9f67fc3",
-   "strada": "Bologna Via Stalingrado",
-   "testo": "fondo stradale dissestato, guidare con attenzione a Via Alfredo Calzoni",
-   "tipo": "altro",
-   "quando": "2026-12-08T10:34:00Z"
   },
   {
    "id": "e983c34b263c94e6",
@@ -577,19 +564,6 @@
    "dirlat": 46.2254158,
    "dirlon": 11.1620732,
    "dir": "SS12 Dell abetone E Del Brennero"
-  },
-  {
-   "id": "5e8c47bfb50bd95f",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo fermo o in avaria dalle 11:28 del 8 dicembre 2026 a Svincolo Isola Del Cantone in direzione da Milano",
-   "tipo": "altro",
-   "quando": "2026-12-08T10:29:00Z",
-   "lat": 44.64092,
-   "lon": 8.95535,
-   "da": "Isola Del Cantone",
-   "dirlat": 45.4641669,
-   "dirlon": 9.1916121,
-   "dir": "da Milano"
   },
   {
    "id": "32b7d16a2738f3fa",
@@ -620,19 +594,6 @@
    "indicativo": true
   },
   {
-   "id": "617e5c606eb40f19",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo in avaria in entrata a Svincolo Arma Di Taggia in direzione In Entrata",
-   "tipo": "altro",
-   "quando": "2026-12-08T10:02:00Z",
-   "lat": 43.85035,
-   "lon": 7.83905,
-   "da": "Arma Di Taggia",
-   "dirlat": 43.6691766,
-   "dirlon": 11.4151849,
-   "dir": "In Entrata"
-  },
-  {
    "id": "25aa54d7d5eb5c8c",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "veicolo fermo o in avaria dalle 10:45 del 8 dicembre 2026 tra Svincolo Casale Monferrato Sud e Svincolo Casale Monferrato Nord in direzione Gravellona Toce",
@@ -655,13 +616,6 @@
    "testo": "incidente a Via Bissinico",
    "tipo": "incidente",
    "quando": "2026-12-08T09:54:00Z"
-  },
-  {
-   "id": "ced6037890fbc6da",
-   "strada": "Genova Via Terralba",
-   "testo": "incidente traffico rallentato a Via Terralba",
-   "tipo": "incidente",
-   "quando": "2026-12-08T09:41:00Z"
   },
   {
    "id": "ed15b8bf50431b4e",
@@ -726,19 +680,6 @@
    "a": "Cittadella",
    "indicativo": true,
    "km": 692.5
-  },
-  {
-   "id": "2c7fde2532b6a52b",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "controllo velocità dalle 09:11 del 8 dicembre 2026 tra Svincolo Pesaro-Urbino e Allacciamento Fano - Raccordo Per Fossombrone in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-08T08:12:00Z",
-   "lat": 43.89912,
-   "lon": 12.84169,
-   "da": "Pesaro-Urbino",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "8c072e8e266d2350",
@@ -1213,6 +1154,58 @@
    "dirlat": 44.6952006,
    "dirlon": 10.0979869,
    "dir": "Parma"
+  },
+  {
+   "id": "d7ae6b798b63d5fc",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 1,284 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-07T15:38:00Z",
+   "lat2": 44.34516,
+   "lon2": 8.32298,
+   "a": "Altare",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "7d5debd6fc7369a6",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 6,4 km dopo Svincolo Altare e 1,584 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-07T15:38:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "fa1c249cf071c8b5",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 9 dicembre 2026 alle 23:59 del 24 febbraio 2027 tra Incrocio Antrodoco - SS4 Salaria e Incrocio Rocca Di Corno",
+   "tipo": "lavori",
+   "quando": "2026-12-07T15:18:00Z",
+   "lat2": 42.3484296,
+   "lon2": 13.3955102,
+   "a": "Rocca Di Corno",
+   "indicativo": true
+  },
+  {
+   "id": "2635978266b6ead6",
+   "strada": "Brescia Via Giuseppe Verdi",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 10 dicembre 2026 tra Via IV Novembre e Via Dante",
+   "tipo": "altro",
+   "quando": "2026-12-07T15:10:00Z",
+   "lat": 41.7048437,
+   "lon": 15.96413,
+   "da": "Via IV Novembre",
+   "lat2": 37.30654,
+   "lon2": 13.57553,
+   "a": "Via Dante",
+   "indicativo": true,
+   "km": 636.2
   },
   {
    "id": "aspi551157",
@@ -5546,6 +5539,27 @@
    "dirlat": 40.4194416,
    "dirlon": 15.3106085,
    "dir": "Salerno"
+  },
+  {
+   "id": "aspi95720700",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Basso Lodigiano - Allacciamento A1 A21 Fiorenzuola (dal km 51.9 al km 56.62) in direzione Napoli: riduzione a 2 corsie (viadotto o ponte impalcato), limite 40 km/h · dal 23/09 05:00 al 15/12 05:00",
+   "tipo": "lavori",
+   "inizio": "2026-09-23T03:00+00:00",
+   "fine": "2026-12-15T04:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 45.0891558648231,
+   "lon": 9.71001233698882,
+   "da": "Basso Lodigiano - Allacciamento A1 A21 Fiorenzuola",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.0582904158727,
+   "lon2": 9.74143405006956,
+   "km": 4.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi100527300",
