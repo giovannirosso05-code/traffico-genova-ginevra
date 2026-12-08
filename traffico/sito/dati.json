@@ -1,13 +1,87 @@
 {
- "aggiornato": "2026-12-08T05:53+00:00",
+ "aggiornato": "2026-12-08T06:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (236 cantieri)",
+  "Autostrade (cantieri)": "ok (234 cantieri)",
   "Francia": "ok (361 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "3dc30b9dd67c0304",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 07:05 del 8 dicembre 2026 tra Svincolo Reggio Emilia e Svincolo Terre di Canossa - Campegine in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-08T06:07:00Z",
+   "lat": 44.72938,
+   "lon": 10.62759,
+   "da": "Reggio Emilia",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "km": 15.0,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "03647a73ab1e1a05",
+   "strada": "A1 Firenze-Roma",
+   "testo": "malore dalle 07:04 del 8 dicembre 2026 a Svincolo Valdarno",
+   "tipo": "altro",
+   "quando": "2026-12-08T06:05:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno"
+  },
+  {
+   "id": "25537ed475dd4d8b",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "perdita di carico dalle 06:57 del 8 dicembre 2026 tra Svincolo Varazze e Svincolo Celle Ligure in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-08T05:59:00Z",
+   "lat": 44.36659,
+   "lon": 8.60075,
+   "da": "Varazze",
+   "lat2": 44.34923,
+   "lon2": 8.55365,
+   "a": "Celle Ligure",
+   "km": 5.1,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "59783a0ffa180022",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 06:28 del 8 dicembre 2026 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Entrata Courmayeur Sud in direzione Monte Bianco",
+   "tipo": "altro",
+   "quando": "2026-12-08T05:57:00Z",
+   "lat2": 45.77933,
+   "lon2": 6.97314,
+   "a": "Courmayeur Sud",
+   "dirlat": 44.2472592,
+   "dirlon": 7.5206967,
+   "dir": "Monte Bianco"
+  },
+  {
+   "id": "4a9145fe22bbf77f",
+   "strada": "SS67 Tosco Romagnola",
+   "testo": "mezzi spargisale in azione tra 2,276 km dopo Incrocio Sieci e 3,469 km prima di Incrocio S.Benedetto In Alpe",
+   "tipo": "altro",
+   "quando": "2026-12-08T05:55:00Z"
+  },
+  {
+   "id": "a230c5253eb4e376",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia dalle 06:38 del 8 dicembre 2026 tra Svincolo Monselice e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-08T05:55:00Z",
+   "lat": 45.23592,
+   "lon": 11.77464,
+   "da": "Monselice"
+  },
   {
    "id": "5d8348778e12fc4d",
    "strada": "A4 Torino-Milano",
@@ -30,23 +104,6 @@
    "km": 55.9
   },
   {
-   "id": "597d888c2cc16c17",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "pedoni dalle 06:47 del 8 dicembre 2026 tra Svincolo Fino Mornasco e Svincolo Lomazzo in direzione Lainate",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:48:00Z",
-   "lat": 45.74583,
-   "lon": 9.0356,
-   "da": "Fino Mornasco",
-   "lat2": 45.69141,
-   "lon2": 9.01773,
-   "a": "Lomazzo",
-   "km": 7.4,
-   "dirlat": 45.57093,
-   "dirlon": 9.0270637,
-   "dir": "Lainate"
-  },
-  {
    "id": "1a8eedbbdac75b3f",
    "strada": "SS65 Della Futa",
    "testo": "mezzi spargisale in azione tra 1,271 km dopo Incrocio SP37-Colle Barucci e 3,565 km prima di Incrocio Monghidoro",
@@ -56,21 +113,6 @@
    "lon2": 11.3187467,
    "a": "Monghidoro",
    "indicativo": true
-  },
-  {
-   "id": "eade93db6fb25a3e",
-   "strada": "SS63 Del Valico Del Cerreto",
-   "testo": "mezzi spargisale in azione tra 500 m dopo Incrocio Aulla - SS62 Della Cisa e 76 m prima di Incrocio Valico Del Cerreto",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:41:00Z",
-   "lat": 44.3728584,
-   "lon": 9.8868203,
-   "da": "Aulla - SS62 Della Cisa",
-   "lat2": 44.3074062,
-   "lon2": 10.2247601,
-   "a": "Valico Del Cerreto",
-   "indicativo": true,
-   "km": 33.4
   },
   {
    "id": "14a7227816d05436",
@@ -99,44 +141,6 @@
    "lat": 39.94201,
    "lon": 15.76738,
    "da": "Maratea"
-  },
-  {
-   "id": "b0b35affcdca094b",
-   "strada": "A13 Raccordo Porto Garibaldi",
-   "testo": "mezzi spargisale in azione tra Svincolo Ferrara-SS 16 Adriatica e Svincolo A8 - Porto Garibaldi",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:35:00Z"
-  },
-  {
-   "id": "59783a0ffa180022",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 06:28 del 8 dicembre 2026 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Entrata Courmayeur Sud in direzione Monte Bianco",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:30:00Z",
-   "lat2": 45.77933,
-   "lon2": 6.97314,
-   "a": "Courmayeur Sud",
-   "dirlat": 44.2472592,
-   "dirlon": 7.5206967,
-   "dir": "Monte Bianco"
-  },
-  {
-   "id": "c1015bd0d6b161f7",
-   "strada": "SS453 Della Valle Arroscia",
-   "testo": "mezzi spargisale in azione tra Incrocio Pieve Di Teco - SS28 Del Colle Di Nava e Incrocio Casello Albenga A10 Genova-Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:27:00Z",
-   "lat": 44.0556722,
-   "lon": 7.9048768,
-   "da": "Pieve Di Teco - SS28 Del Colle Di Nava",
-   "indicativo": true
-  },
-  {
-   "id": "814b078131a268a3",
-   "strada": "SS582 Del Colle Di S.Bernardo",
-   "testo": "mezzi spargisale in azione tra 9,241 km dopo Incrocio Passo Colle Di S.Bernardo e 50 m prima di Incrocio Leca - SS453 Della Valle Arroscia",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:27:00Z"
   },
   {
    "id": "30a2c342bd34c7b8",
@@ -193,42 +197,6 @@
    "dir": "Svincolo S.R. 23"
   },
   {
-   "id": "650ba018dd82df00",
-   "strada": "SS369 Appula Fortorina",
-   "testo": "mezzi spargisale in azione tra 7,301 km dopo Incrocio Volturara Appula - SS17 Dell app. Abb. e 8,368 km prima di Incrocio Foiano Di Val Fortore",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:05:00Z",
-   "lat2": 41.351825,
-   "lon2": 14.97734,
-   "a": "Foiano Di Val Fortore",
-   "indicativo": true
-  },
-  {
-   "id": "1927481147969f50",
-   "strada": "SS660 Di Acri",
-   "testo": "mezzi spargisale in azione tra 3 km dopo Incrocio Luzzi - SS559 Di Luzzi e 420 m prima di Incrocio Acri",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:05:00Z",
-   "lat": 39.4423088,
-   "lon": 16.3406314,
-   "da": "Luzzi - SS559 Di Luzzi",
-   "lat2": 39.493005,
-   "lon2": 16.3849498,
-   "a": "Acri",
-   "indicativo": true,
-   "km": 8.2
-  },
-  {
-   "id": "cc39fa5ea17243c9",
-   "strada": "SS71 Umbro Casentinese Romagnola",
-   "testo": "mezzi spargisale in azione tra 104,062 km dopo Incrocio Castiglione Lago/Svincolo Raccordo Bettolle-Pg e Incrocio Borello",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:03:00Z",
-   "lat2": 44.06635,
-   "lon2": 12.18477,
-   "a": "Borello"
-  },
-  {
    "id": "0b650adf33fa5320",
    "strada": "A55 Tangenziale Sud Di Torino",
    "testo": "veicolo in avaria a Allacciamento Interscambio Drosso in direzione Svincolo Santena - A21 Torino-Brescia",
@@ -241,31 +209,6 @@
    "testo": "incidente a Incrocio Variante Di Mottola in direzione Incrocio Staz. Palagiano - SS7 Appia",
    "tipo": "incidente",
    "quando": "2026-12-08T05:01:00Z"
-  },
-  {
-   "id": "c0981f47498ce3f1",
-   "strada": "SS586 Della Valle Dell aveto",
-   "testo": "mezzi spargisale in azione tra 155 m dopo Incrocio Rezzoaglio - SS654 Di Val Nure e 56 m prima di Incrocio Passo Della Forcella",
-   "tipo": "altro",
-   "quando": "2026-12-08T05:01:00Z",
-   "lat": 44.5256586,
-   "lon": 9.3906373,
-   "da": "Rezzoaglio - SS654 Di Val Nure",
-   "lat2": 44.4626101,
-   "lon2": 9.3354468,
-   "a": "Passo Della Forcella",
-   "indicativo": true,
-   "km": 9.9
-  },
-  {
-   "id": "0f89f404b428feb3",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "mezzi spargisale in azione tra 4,619 km dopo Incrocio Valsavignone e 8,02 km prima di Incrocio Quarto",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:59:00Z",
-   "lat2": 43.8905,
-   "lon2": 12.0747,
-   "a": "Quarto"
   },
   {
    "id": "a6e10271a45afa29",
@@ -298,32 +241,6 @@
    "dir": "Palermo"
   },
   {
-   "id": "2fab2bf83fca440a",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "mezzi spargisale in azione tra 3,51 km dopo Incrocio Campodolcino e 415 m prima di Incrocio Montespluga",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:49:00Z",
-   "lat": 46.4043271,
-   "lon": 9.3497395,
-   "da": "Campodolcino",
-   "lat2": 46.4892372,
-   "lon2": 9.3365387,
-   "a": "Montespluga",
-   "indicativo": true,
-   "km": 11.4
-  },
-  {
-   "id": "715d431004a34c1f",
-   "strada": "SS108 Bis Silana Di Cariati",
-   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e 650 m prima di Incrocio Garga - SS107 Silana Crotonese",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:43:00Z",
-   "lat2": 39.2846539,
-   "lon2": 16.6415301,
-   "a": "Garga - SS107 Silana Crotonese",
-   "indicativo": true
-  },
-  {
    "id": "f29d78f0a22c3216",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "veicolo fermo o in avaria dalle 05:25 del 8 dicembre 2026 tra Svincolo Pontebba e Svincolo Carnia in direzione autostrada Torino-Trieste",
@@ -341,13 +258,6 @@
    "dir": "Trieste"
   },
   {
-   "id": "9c38e7c794fe7d87",
-   "strada": "SS19 Delle Calabrie",
-   "testo": "mezzi spargisale in azione tra 7,683 km dopo Incrocio Carpanzano e 6,926 km prima di Incrocio Soveria Mannelli",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:37:00Z"
-  },
-  {
    "id": "385bb3d3c7be47b1",
    "strada": "A24 Roma-Teramo",
    "testo": "mezzi spargisale in azione dalle 05:35 del 8 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo Colledara-San Gabriele",
@@ -362,63 +272,6 @@
    "km": 60.6
   },
   {
-   "id": "baa9ad6f8adb02a7",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "mezzi spargisale in azione tra 4,747 km dopo Incrocio Colico/Trivio Fuentes/S.Agata/SS38 e 1,861 km prima di Incrocio S.Giacomo Filippo",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:35:00Z",
-   "lat": 46.141461,
-   "lon": 9.4114177,
-   "da": "Colico/Trivio Fuentes/S.Agata/SS38",
-   "lat2": 46.3491328,
-   "lon2": 9.3457013,
-   "a": "S.Giacomo Filippo",
-   "indicativo": true,
-   "km": 28.4
-  },
-  {
-   "id": "52c35becbb022031",
-   "strada": "SS27 Del Gran San Bernardo",
-   "testo": "mezzi spargisale in azione tra 1,89 km dopo Incrocio Variney - Raccordo G.S. Bernardo e 13,91 km prima di Incrocio Gran S.Bernardo/Confine Con La Svizzera",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:33:00Z"
-  },
-  {
-   "id": "26798c9662f4cb30",
-   "strada": "SS177 Silana Di Rossano",
-   "testo": "mezzi spargisale in azione tra Incrocio Camigliatello Silano - SS107 Silana Crotonese e 10,037 km prima di Incrocio Puntadura",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:25:00Z",
-   "lat": 39.3386375,
-   "lon": 16.455775,
-   "da": "Camigliatello Silano - SS107 Silana Crotonese"
-  },
-  {
-   "id": "489eded3dcd7bfb9",
-   "strada": "SS83 Marsicana",
-   "testo": "mezzi spargisale in azione tra 839 m dopo Incrocio Gioia Dei Marsi e 1,22 km prima di Incrocio Alfedena",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:13:00Z",
-   "lat": 42.3550585,
-   "lon": 13.3901736,
-   "da": "Gioia Dei Marsi",
-   "indicativo": true
-  },
-  {
-   "id": "935b4a468b3e649b",
-   "strada": "SS42 Del Tonale E Della Mendola",
-   "testo": "mezzi spargisale in azione tra 75 m dopo Incrocio Edolo - SS39 Del Passo Di Aprica e 46 m prima di Incrocio Passo Del Tonale",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:11:00Z"
-  },
-  {
-   "id": "d374a5295d5d82c5",
-   "strada": "SS5 Via Tiburtina Valeria",
-   "testo": "mezzi spargisale in azione tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:07:00Z"
-  },
-  {
    "id": "758448b543585808",
    "strada": "A4 Brescia-Padova",
    "testo": "nebbia tra Svincolo Grisignano e Svincolo Padova Ovest",
@@ -431,35 +284,6 @@
    "lon2": 11.86037,
    "a": "Padova Ovest",
    "km": 15.3
-  },
-  {
-   "id": "fbae9f9d6e31e917",
-   "strada": "SS10 Padana Inferiore",
-   "testo": "mezzi spargisale in azione tra 4,67 km dopo Incrocio Alessandria e 4,843 km prima di Incrocio S.Giuliano",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:03:00Z",
-   "lat": 44.92421,
-   "lon": 8.69971,
-   "da": "Alessandria",
-   "lat2": 45.0705789,
-   "lon2": 9.9935058,
-   "a": "S.Giuliano",
-   "indicativo": true,
-   "km": 123.6
-  },
-  {
-   "id": "07a6abe43521d09c",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra 1,064 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:59:00Z"
-  },
-  {
-   "id": "e54bca4a7f953772",
-   "strada": "SS169 Di Genzano",
-   "testo": "mezzi spargisale in azione tra Incrocio S.Nicola D avigliano - SS93 - SS658 e 890 m prima di Incrocio Oppido Lucano - SS96 Bis Barese",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:59:00Z"
   },
   {
    "id": "001c9fa4e7f96479",
@@ -497,36 +321,11 @@
    "km": 22.3
   },
   {
-   "id": "060dbba8a6114b24",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 1,203 km dopo Incrocio Variante Di Castello Lavazzo e 330 m prima di Incrocio Tai Di Cadore",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:51:00Z"
-  },
-  {
    "id": "6b9cc97a74cbbe47",
    "strada": "A26 Diramazione Stroppiana-Santhia",
    "testo": "nebbia dalle 02:37 del 8 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5",
    "tipo": "meteo",
    "quando": "2026-12-08T03:44:00Z"
-  },
-  {
-   "id": "a99bbe2e774b7a06",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "mezzi spargisale in azione tra 1,755 km dopo Incrocio Canavaccio e Svincolo SP92 - Fano",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:43:00Z",
-   "lat": 43.6954709,
-   "lon": 12.6992415,
-   "da": "Canavaccio",
-   "indicativo": true
-  },
-  {
-   "id": "99c58817deec72c9",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 7,112 km dopo Incrocio S.Vito Di Cadore e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:43:00Z"
   },
   {
    "id": "72055c132e4b8e05",
@@ -537,64 +336,6 @@
    "lat2": 45.2544918,
    "lon2": 8.443617,
    "a": "Stroppiana-Santhia",
-   "indicativo": true
-  },
-  {
-   "id": "d4647602fe6c4849",
-   "strada": "SS575 Di Troina",
-   "testo": "mezzi spargisale in azione tra Incrocio Troina - SS120 Dell etna E Delle Madonie e 1,778 km prima di Incrocio Ciapulla",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:39:00Z"
-  },
-  {
-   "id": "dde7d880cd594118",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra Incrocio Passo Mauria e 250 m prima di Incrocio Lozzo Di Cadore - SS51 Bis Di Alemagna",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:37:00Z"
-  },
-  {
-   "id": "bdfb34deee482812",
-   "strada": "SS120 Dell etna E Delle Madonie",
-   "testo": "mezzi spargisale in azione tra 25,986 km prima di Incrocio Randazzo - SS284 Occidentale Etnea e 1 m dopo Incrocio Troina - SS575 Di Troina in direzione Incrocio Staz. Di Cerda - SS113 Settentrionale Sicula",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:35:00Z",
-   "lat": 37.8574651,
-   "lon": 14.9221096,
-   "da": "Randazzo - SS284 Occidentale Etnea",
-   "lat2": 37.7301646,
-   "lon2": 14.7062325,
-   "a": "Troina - SS575 Di Troina",
-   "indicativo": true,
-   "km": 28.4,
-   "dirlat": 38.2141801,
-   "dirlon": 15.5054992,
-   "dir": "SS113 Settentrionale Sicula"
-  },
-  {
-   "id": "5004a76b6889b6d2",
-   "strada": "SS652 Di Fondo Valle Sangro",
-   "testo": "mezzi spargisale in azione tra 211 m dopo Incrocio Rionero Sannitico - SS17 e 2,557 km prima di Incrocio Quadri",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:31:00Z",
-   "lat": 41.717726,
-   "lon": 14.1243377,
-   "da": "Rionero Sannitico - SS17",
-   "lat2": 41.91699,
-   "lon2": 14.2906,
-   "a": "Quadri",
-   "indicativo": true,
-   "km": 31.3
-  },
-  {
-   "id": "707c0b29bcf71524",
-   "strada": "SS33 Del Sempione",
-   "testo": "mezzi spargisale in azione tra 154 m dopo Incrocio Feriolo - SS33 Racc Del Sempione e 1,003 km prima di Incrocio Masera - SS337 Della Val Vigezzo",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:31:00Z",
-   "lat2": 46.1292726,
-   "lon2": 8.3371575,
-   "a": "Masera - SS337 Della Val Vigezzo",
    "indicativo": true
   },
   {
@@ -617,42 +358,6 @@
    "dirlat": 44.4580704,
    "dirlon": 7.5581367,
    "dir": "Cuneo"
-  },
-  {
-   "id": "21b2bfd3bc82e5aa",
-   "strada": "SS598 Di Fondo Valle D agri",
-   "testo": "mezzi spargisale in azione tra Incrocio Atena Lucana A3 Sa-Rc - SS95 Di Brienza e 80 m prima di Incrocio S.Martino D agri",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:15:00Z",
-   "lat2": 40.2397458,
-   "lon2": 16.0530431,
-   "a": "S.Martino D agri",
-   "indicativo": true
-  },
-  {
-   "id": "01272926da4eddd8",
-   "strada": "SS116 Randazzo - Capo D orlando",
-   "testo": "mezzi spargisale in azione tra Incrocio Randazzo - SS120 Dell etna E Delle Madonie e 11,468 km prima di Incrocio Castell umberto",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:09:00Z",
-   "lat2": 38.0843696,
-   "lon2": 14.8071222,
-   "a": "Castell umberto",
-   "indicativo": true
-  },
-  {
-   "id": "1dd65b6f31f4ea8d",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "mezzi spargisale in azione tra 405 m dopo Incrocio Pescate - SS583 Lariana e 9 m prima di Incrocio Piantedo - SS340 Diramazione Regina",
-   "tipo": "altro",
-   "quando": "2026-12-08T03:07:00Z"
-  },
-  {
-   "id": "05fed79dfd7bbae3",
-   "strada": "SS13 Pontebbana",
-   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
-   "tipo": "altro",
-   "quando": "2026-12-08T02:59:00Z"
   },
   {
    "id": "924b73725485ec69",
@@ -857,17 +562,6 @@
    "testo": "regolazione del traffico a Svincolo Fernetti-Confine Con La Slovenia in direzione Fernetti",
    "tipo": "altro",
    "quando": "2026-12-07T18:27:00Z"
-  },
-  {
-   "id": "868e4d95a3e72550",
-   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
-   "testo": "mezzi spargisale in azione tra 23,381 km dopo Incrocio Colle Di Tenda/Confine Con La Francia e Incrocio Ventimiglia - SS1 Aurelia",
-   "tipo": "altro",
-   "quando": "2026-12-07T18:23:00Z",
-   "lat2": 43.7932524,
-   "lon2": 7.5785824,
-   "a": "Ventimiglia - SS1 Aurelia",
-   "indicativo": true
   },
   {
    "id": "23ac324f5f509cb9",
@@ -1124,6 +818,378 @@
    "testo": "strada chiusa causa manifestazione dalle 14:30 del 9 alle 19:00 del 11 dicembre 2026 a Via Murazzi del Po",
    "tipo": "chiusura",
    "quando": "2026-12-07T14:31:00Z"
+  },
+  {
+   "id": "413266acb99c6a0f",
+   "strada": "Torino Via Maresciallo Gaetano Giardino",
+   "testo": "strada chiusa causa manifestazione dalle 12:00 del 9 alle 13:00 del 11 dicembre 2026 tra Via Vittorio Amedeo Gioanetti e Via Bezzecca",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:28:00Z",
+   "lat": 45.0599367,
+   "lon": 7.6988207,
+   "da": "Via Vittorio Amedeo Gioanetti",
+   "lat2": 45.0573534,
+   "lon2": 7.6973124,
+   "a": "Via Bezzecca",
+   "indicativo": true,
+   "km": 0.4
+  },
+  {
+   "id": "0141b40844e6fb61",
+   "strada": "Torino Lungo Po Armando Diaz",
+   "testo": "strada chiusa causa manifestazione dalle 11:30 del 9 alle 12:00 del 11 dicembre 2026 tra Via Giovanni Giolitti e Piazza Vittorio Veneto",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:26:00Z",
+   "lat": 45.0635877,
+   "lon": 7.6917682,
+   "da": "Via Giovanni Giolitti",
+   "lat2": 45.0651446,
+   "lon2": 7.6948871,
+   "a": "Piazza Vittorio Veneto",
+   "indicativo": true,
+   "km": 0.4
+  },
+  {
+   "id": "ca36afcf7cc6fff2",
+   "strada": "Torino Piazza Carlo Emanuele II",
+   "testo": "strada chiusa causa manifestazione dalle 10:00 del 9 alle 11:00 del 11 dicembre 2026 tra Via Accademia Albertina e Via Santa Croce",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:15:00Z",
+   "lat": 45.0669001,
+   "lon": 7.6893474,
+   "da": "Via Accademia Albertina",
+   "lat2": 45.065568,
+   "lon2": 7.6893452,
+   "a": "Via Santa Croce",
+   "indicativo": true,
+   "km": 0.2
+  },
+  {
+   "id": "f12dfff048406997",
+   "strada": "Torino Via Camillo Benso Conte di Cavour",
+   "testo": "strada chiusa causa manifestazione dalle 08:30 del 9 alle 10:00 del 11 dicembre 2026 tra Via San Francesco da Paola e Via Accademia Albertina",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:14:00Z"
+  },
+  {
+   "id": "aa7d1dab5bafb7e3",
+   "strada": "Torino Via San Francesco da Paola",
+   "testo": "strada chiusa causa manifestazione dalle 08:30 del 9 alle 10:00 del 11 dicembre 2026 tra Via Giovanni Giolitti e Via Camillo Benso Conte di Cavour",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:12:00Z",
+   "lat": 45.0635877,
+   "lon": 7.6917682,
+   "da": "Via Giovanni Giolitti",
+   "lat2": 45.0647207,
+   "lon2": 7.6845221,
+   "a": "Via Camillo Benso Conte di Cavour",
+   "indicativo": true,
+   "km": 0.7
+  },
+  {
+   "id": "3080724c08de8b2a",
+   "strada": "Torino Via Giovanni Giolitti",
+   "testo": "strada chiusa causa manifestazione dalle 08:30 del 9 alle 10:00 del 11 dicembre 2026 tra Via Accademia Albertina e Via San Francesco da Paola",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:09:00Z",
+   "lat": 41.8464076,
+   "lon": 12.4900733,
+   "da": "Via Accademia Albertina",
+   "indicativo": true
+  },
+  {
+   "id": "7d24b15c9cc1f8df",
+   "strada": "Torino Via Accademia Albertina",
+   "testo": "strada chiusa causa manifestazione dalle 08:30 del 9 alle 10:00 del 11 dicembre 2026 tra Via Camillo Benso Conte di Cavour e Via Giovanni Giolitti",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:08:00Z",
+   "lat": 45.0647207,
+   "lon": 7.6845221,
+   "da": "Via Camillo Benso Conte di Cavour",
+   "lat2": 45.0635877,
+   "lon2": 7.6917682,
+   "a": "Via Giovanni Giolitti",
+   "indicativo": true,
+   "km": 0.7
+  },
+  {
+   "id": "5304faceadf0f1ec",
+   "strada": "Torino Corso Mediterraneo",
+   "testo": "strada chiusa causa manifestazione dalle 07:00 del 9 alle 08:00 del 11 dicembre 2026 tra Corso Peschiera e Corso Carlo e Nello Rosselli",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:06:00Z",
+   "lat": 45.0660621,
+   "lon": 7.6463024,
+   "da": "Corso Peschiera",
+   "lat2": 45.0559576,
+   "lon2": 7.6432413,
+   "a": "Corso Carlo e Nello Rosselli",
+   "indicativo": true,
+   "km": 1.4
+  },
+  {
+   "id": "2e64a568c5fa8d63",
+   "strada": "Torino Corso Inghilterra",
+   "testo": "strada chiusa causa manifestazione dalle 05:00 del 9 alle 07:00 del 11 dicembre 2026 tra Corso Vittorio Emanuele II e Corso Regina Margherita",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:04:00Z",
+   "lat": 45.0604386,
+   "lon": 7.6856859,
+   "da": "Corso Vittorio Emanuele II",
+   "lat2": 45.0869674,
+   "lon2": 7.6524948,
+   "a": "Corso Regina Margherita",
+   "indicativo": true,
+   "km": 4.7
+  },
+  {
+   "id": "cb101d34f6502a71",
+   "strada": "Roma Viale Giorgio De Chirico",
+   "testo": "strada chiusa causa accertamenti tecnici tra Via Prenestina e Via Collatina",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T13:44:00Z",
+   "lat": 41.89187,
+   "lon": 12.5204,
+   "da": "Via Prenestina",
+   "lat2": 41.9005441,
+   "lon2": 12.566987,
+   "a": "Via Collatina",
+   "indicativo": true,
+   "km": 4.8
+  },
+  {
+   "id": "47ac151a4b4caab4",
+   "strada": "Prato Piazza San Francesco",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 22:00 del 27 dicembre 2026 tra Via Santa Trinità e Via Ricasoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T13:44:00Z",
+   "lat2": 42.7591544,
+   "lon2": 11.1142636,
+   "a": "Via Ricasoli",
+   "indicativo": true
+  },
+  {
+   "id": "6186914d46f7b69a",
+   "strada": "Prato Piazza San Francesco",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 del 18 alle 22:00 del 20 dicembre 2026 tra Via Santa Trinità e Via Ricasoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T13:19:00Z",
+   "lat2": 42.7591544,
+   "lon2": 11.1142636,
+   "a": "Via Ricasoli",
+   "indicativo": true
+  },
+  {
+   "id": "7da19fb449662176",
+   "strada": "Prato Piazza San Francesco",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 22:00 del 8 dicembre 2026 tra Via Santa Trinità e Via Ricasoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T13:13:00Z",
+   "lat2": 42.7591544,
+   "lon2": 11.1142636,
+   "a": "Via Ricasoli",
+   "indicativo": true
+  },
+  {
+   "id": "a8be0fc7e24c7113",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "divieto di circolazione dei mezzi pesanti , tratto chiuso dalle 06:00 del 9 alle 18:00 del 12 dicembre 2026 tra Incrocio San Gemini Nord e Incrocio Montecastrilli",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T13:04:00Z",
+   "lat": 42.61856,
+   "lon": 12.55347,
+   "da": "San Gemini Nord",
+   "lat2": 42.65733,
+   "lon2": 12.53798,
+   "a": "Montecastrilli",
+   "km": 5.4
+  },
+  {
+   "id": "2fb73a19b306c251",
+   "strada": "SS240 Di Loppio e Val Di Ledro",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 7 alle 18:00 del 18 dicembre 2026 tra Incrocio Biacesa di Ledro - SP234 e Incrocio Molina di Ledro",
+   "tipo": "lavori",
+   "quando": "2026-12-07T12:48:00Z",
+   "lat": 45.8637236,
+   "lon": 10.816207,
+   "da": "Biacesa di Ledro - SP234",
+   "lat2": 45.8713221,
+   "lon2": 10.7755719,
+   "a": "Molina di Ledro",
+   "indicativo": true,
+   "km": 3.9
+  },
+  {
+   "id": "790cf6da5c94ba9a",
+   "strada": "SS43 Della Val Di Non",
+   "testo": "tratto chiuso causa lavori dalle 08:30 del 9 alle 16:40 del 11 dicembre 2026 tra Incrocio Taio Nord e Incrocio Taio Sud",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T12:41:00Z",
+   "lat": 46.3205899,
+   "lon": 11.0668144,
+   "da": "Taio Nord",
+   "lat2": 46.3205899,
+   "lon2": 11.0668144,
+   "a": "Taio Sud",
+   "indicativo": true,
+   "km": 0.0
+  },
+  {
+   "id": "69e6406c7b10074c",
+   "strada": "SS360 Arceviese",
+   "testo": "senso unico alternato causa lavori dalle 06:00 del 29 ottobre 2026 alle 10:00 del 17 dicembre 2026 tra Incrocio Serra De Conti e Incrocio Piticchio",
+   "tipo": "lavori",
+   "quando": "2026-12-07T12:29:00Z",
+   "lat": 43.5433614,
+   "lon": 13.0333622,
+   "da": "Serra De Conti",
+   "lat2": 43.5389753,
+   "lon2": 12.973024,
+   "a": "Piticchio",
+   "indicativo": true,
+   "km": 5.9
+  },
+  {
+   "id": "1fdac11511df0636",
+   "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
+   "testo": "divieto di circolazione dei mezzi con peso superiore a 3,5 tonnellate causa lavori dalle 18:00 del 3 alle 23:59 del 17 dicembre 2026 tra Incrocio SS4-Arquata del Tronto e Rotatoria SP477",
+   "tipo": "lavori",
+   "quando": "2026-12-07T12:28:00Z"
+  },
+  {
+   "id": "5ea457867471540b",
+   "strada": "SS16 Adriatica",
+   "testo": "chiusura per veicoli con peso superiore a 44 tonnellate causa lavori dalle 00:01 del 30 novembre alle 23:59 del 17 dicembre 2026 tra Incrocio Variante Di Mola Di Bari e Incrocio Rutigliano-SP111 in direzione Brindisi",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T12:28:00Z"
+  },
+  {
+   "id": "b9be23573571f3a4",
+   "strada": "SS11 Padana Superiore",
+   "testo": "divieto di circolazione dei mezzi pesanti causa lavori dalle 00:00 del 7 dicembre 2025 alle 23:59 del 17 dicembre 2026 tra Incrocio Verona Nord - SS12 Abetone E Brennero e Incrocio Casello Verona Nord A22 Brennero-Modena",
+   "tipo": "lavori",
+   "quando": "2026-12-07T12:27:00Z"
+  },
+  {
+   "id": "99c778469815bdf9",
+   "strada": "SS118 Corleonese-Agrigentina",
+   "testo": "tratto chiuso causa lavori dalle 07:00 del 11 settembre 2025 alle 23:59 del 17 dicembre 2026 tra Incrocio Corleone e Incrocio Corleone - SS188dir/C Centro Occ. Sicula",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T12:27:00Z"
+  },
+  {
+   "id": "c9defccb5515ca95",
+   "strada": "SS129 Bis Trasversale Sarda",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 8 alle 18:30 del 23 dicembre 2026 tra Incrocio Suini/Incrocio SS292 Nord Occidentale Sarda e Incrocio Bosa",
+   "tipo": "lavori",
+   "quando": "2026-12-07T12:00:00Z",
+   "lat2": 40.29813,
+   "lon2": 8.77816,
+   "a": "Bosa"
+  },
+  {
+   "id": "4da17bbd0f21f163",
+   "strada": "Torino Via del Canale Molassi",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 20 dicembre 2026 tra Via Vittorio Andreis e Via Goffredo Mameli",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T11:29:00Z",
+   "lat": 45.0792798,
+   "lon": 7.6843398,
+   "da": "Via Vittorio Andreis",
+   "lat2": 45.0786622,
+   "lon2": 7.683584,
+   "a": "Via Goffredo Mameli",
+   "indicativo": true,
+   "km": 0.1
+  },
+  {
+   "id": "fbfd881bc5569ba0",
+   "strada": "Torino Via Vittorio Andreis",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 20 dicembre 2026 tra Via Borgo Dora e Via Goffredo Mameli",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T11:18:00Z",
+   "lat": 45.0800596,
+   "lon": 7.6838718,
+   "da": "Via Borgo Dora",
+   "lat2": 45.0786622,
+   "lon2": 7.683584,
+   "a": "Via Goffredo Mameli",
+   "indicativo": true,
+   "km": 0.2
+  },
+  {
+   "id": "04d14af496b3e21c",
+   "strada": "Torino Piazza Borgo Dora",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 20 dicembre 2026 tra Ponte Carpanini e Via Vittorio Andreis",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T11:16:00Z",
+   "lat": 45.0822312,
+   "lon": 7.6849821,
+   "da": "Ponte Carpanini",
+   "lat2": 45.0792798,
+   "lon2": 7.6843398,
+   "a": "Via Vittorio Andreis",
+   "indicativo": true,
+   "km": 0.4
+  },
+  {
+   "id": "f7050771c89c35cf",
+   "strada": "Torino Via Borgo Dora",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 20 dicembre 2026 tra Via Goffredo Mameli e Piazza Borgo Dora",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T11:14:00Z",
+   "lat": 45.0786622,
+   "lon": 7.683584,
+   "da": "Via Goffredo Mameli",
+   "lat2": 45.0814887,
+   "lon2": 7.6845649,
+   "a": "Piazza Borgo Dora",
+   "indicativo": true,
+   "km": 0.4
+  },
+  {
+   "id": "f49873577366597e",
+   "strada": "SS10 Padana Inferiore",
+   "testo": "senso unico alternato causa lavori dalle 09:00 del 9 alle 17:00 del 10 dicembre 2026 tra Incrocio Tortona - SS211 Della Lomellina e Incrocio Casello Tortona A7 Milano-Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-07T11:14:00Z"
+  },
+  {
+   "id": "414677d1c93a7827",
+   "strada": "Torino Via Goffredo Mameli",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 20 dicembre 2026 tra Via Bernardino Lanino e Via Borgo Dora",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T11:12:00Z"
+  },
+  {
+   "id": "9cb95c0594673dd3",
+   "strada": "Torino Via Bernardino Lanino",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 17:00 del 20 dicembre 2026 tra Via San Giuseppe Benedetto Cottolengo e Via Goffredo Mameli",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T11:11:00Z",
+   "lat": 45.5713268,
+   "lon": 9.1464108,
+   "da": "Via San Giuseppe Benedetto Cottolengo",
+   "lat2": 45.4621977,
+   "lon2": 9.2134613,
+   "a": "Via Goffredo Mameli",
+   "indicativo": true,
+   "km": 15.9
+  },
+  {
+   "id": "1370343977c409cf",
+   "strada": "SS589 Dei Laghi Di Avigliana",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 10 alle 18:00 del 11 dicembre 2026 tra Incrocio Avigliana - SS25 Del Moncenisio e Incrocio Trana",
+   "tipo": "lavori",
+   "quando": "2026-12-07T11:09:00Z",
+   "lat": 45.0898008,
+   "lon": 7.3895743,
+   "da": "Avigliana - SS25 Del Moncenisio",
+   "lat2": 45.039044,
+   "lon2": 7.421817,
+   "a": "Trana",
+   "indicativo": true,
+   "km": 7.4
   },
   {
    "id": "aspi551157",
@@ -4753,27 +4819,6 @@
    "dir": "Genova Voltri"
   },
   {
-   "id": "aspi560518",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Firenze Sud - Incisa - Reggello (dal km 319.0 al km 319.9) in direzione Napoli: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 07/12 04:00 al 08/12 12:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-07T03:00+00:00",
-   "fine": "2026-12-08T11:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.6718258103618,
-   "lon": 11.4554455963884,
-   "da": "Firenze Sud - Incisa - Reggello",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.6640924849735,
-   "lon2": 11.4597040837981,
-   "km": 0.9,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "aspi843799",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Ravenna - Allac. A14 Bologna-Taranto (dal km 4.291 al km 2.327) in direzione Autostrada Bologna-Taranto: deviazione a 1 corsia (viadotto o ponte impalcato), limite 40 km/h · dal 22/09 04:00 al 31/12 22:00",
@@ -5361,27 +5406,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi751707",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Mercato San Severino - Nocera Pagani (dal km 51.0 al km 42.7) in direzione Caserta: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 07/12 20:00 al 08/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-07T19:00+00:00",
-   "fine": "2026-12-08T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.7707215865317,
-   "lon": 14.7419344712737,
-   "da": "Mercato San Severino - Nocera Pagani",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7747663255499,
-   "lon2": 14.6492661682974,
-   "km": 8.3,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "aspi961583",
