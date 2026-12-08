@@ -1,13 +1,305 @@
 {
- "aggiornato": "2026-12-08T14:40+00:00",
+ "aggiornato": "2026-12-08T14:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (237 cantieri)",
+  "Autostrade (cantieri)": "ok (238 cantieri)",
   "Francia": "ok (490 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "952d82fade090081",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 15:51 del 8 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-08T14:53:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "bf7bf4244fead9ff",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 15:21 del 8 dicembre 2026 tra Svincolo Bergamo e Svincolo Dalmine in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-08T14:53:00Z",
+   "lat": 45.73836,
+   "lon": 9.75989,
+   "da": "Bergamo",
+   "lat2": 45.6476,
+   "lon2": 9.62611,
+   "a": "Dalmine",
+   "km": 17.4,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "24701c6b15ba4880",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "personale su strada dalle 15:51 del 8 dicembre 2026 tra Svincolo Pontedera Est e Svincolo Gello - Allacciamento Diramazione per Pisa in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-08T14:52:00Z",
+   "lat": 43.6634536,
+   "lon": 10.6354851,
+   "da": "Pontedera Est",
+   "indicativo": true,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "e8af2f8efbac127c",
+   "strada": "Bologna Via delle Lame",
+   "testo": "allagamento, guidare con attenzione a Via delle Lame",
+   "tipo": "altro",
+   "quando": "2026-12-08T14:50:00Z"
+  },
+  {
+   "id": "545e244d48d6f657",
+   "strada": "A4 Torino-Milano",
+   "testo": "code a tratti causa traffico intenso tra 3,689 km dopo Svincolo Santhia e 4,55 km prima di Svincolo Carisio in direzione Milano",
+   "tipo": "code",
+   "quando": "2026-12-08T14:48:00Z",
+   "lat": 45.38551,
+   "lon": 8.14222,
+   "da": "Santhia",
+   "lat2": 45.43945,
+   "lon2": 8.24006,
+   "a": "Carisio",
+   "km": 11.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "aefab083cc3d69b5",
+   "strada": "A4 Milano-Brescia",
+   "testo": "traffico rallentato causa traffico intenso dalle 15:47 del 8 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A8(milano V.Le Certosa) e Svincolo Sesto San Giovanni-Viale Zara in direzione Brescia",
+   "tipo": "code",
+   "quando": "2026-12-08T14:48:00Z"
+  },
+  {
+   "id": "115e1b4b3bea13f4",
+   "strada": "A4 Milano-Brescia",
+   "testo": "code causa incidente dalle 15:22 del 8 dicembre 2026 tra Svincolo Seriate e Svincolo Dalmine in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-08T14:48:00Z",
+   "lat": 45.65439,
+   "lon": 9.75478,
+   "da": "Seriate",
+   "lat2": 45.6476,
+   "lon2": 9.62611,
+   "a": "Dalmine",
+   "km": 12.0,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "5627e63f908fd76c",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "code a tratti per 3 km tra 4,85 km prima di Allacciamento A12 Genova-Rosignano e 1,35 km dopo Svincolo Aulla in direzione Parma",
+   "tipo": "code",
+   "quando": "2026-12-08T14:48:00Z",
+   "lat2": 44.2201,
+   "lon2": 9.95831,
+   "a": "Aulla",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "dbfc03a7a0c06e14",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "code a tratti per 1 km tra 4,35 km prima di Svincolo Pontremoli e 18,05 km dopo Svincolo Berceto in direzione Parma",
+   "tipo": "code",
+   "quando": "2026-12-08T14:48:00Z",
+   "lat": 44.35359,
+   "lon": 9.89669,
+   "da": "Pontremoli",
+   "lat2": 44.50691,
+   "lon2": 9.9492,
+   "a": "Berceto",
+   "km": 21.1,
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "2e1ed9e120efadb3",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 8,75 km prima di Allacciamento A12 Genova-Rosignano e 16,2 km dopo Svincolo Pontremoli in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-08T14:48:00Z",
+   "lat2": 44.35359,
+   "lon2": 9.89669,
+   "a": "Pontremoli",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "fef9c0724d10cef9",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "veicolo fermo o in avaria dalle 15:43 del 8 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 4 Aeroporto Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-08T14:47:00Z",
+   "lat": 44.5204686,
+   "lon": 11.3228727,
+   "da": "5 Bologna Quartiere Lame",
+   "lat2": 44.5279219,
+   "lon2": 11.2868595,
+   "a": "4 Aeroporto Bologna Borgo Panigale",
+   "indicativo": true,
+   "km": 3.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "f10f4fe92ab8d489",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 15:46 del 8 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Pedaso in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-08T14:47:00Z",
+   "lat": 43.1576009,
+   "lon": 13.8014971,
+   "da": "Fermo-Porto S.Giorgio",
+   "lat2": 43.0948,
+   "lon2": 13.83754,
+   "a": "Pedaso",
+   "km": 9.1,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "2ae571fdcf874d7f",
+   "strada": "A58 Teem Tangenziale Esterna",
+   "testo": "chiusura nodo causa lavori dalle 22:00 del 10 alle 05:00 del 11 dicembre 2026 a Svincolo A1 - Milano - Napoli in direzione Svincolo A1 - Milano - Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T14:46:00Z"
+  },
+  {
+   "id": "251dbd18c5c092e0",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 15:41 del 8 dicembre 2026 tra Svincolo Centro Direzionale e Allacciamento A3 Napoli-Salerno in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-08T14:44:00Z",
+   "lat": 40.86983,
+   "lon": 14.32124,
+   "da": "Centro Direzionale",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "27220ba2a3ac2b5a",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "personale su strada causa ripristino incidente dalle 15:41 del 8 dicembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-12-08T14:43:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "a13c878ddedfb140",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 15:41 del 8 dicembre 2026 tra Svincolo Cerignola Est e Allacciamento A16 Napoli-Canosa in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-08T14:43:00Z",
+   "lat": 41.3248,
+   "lon": 15.893,
+   "da": "Cerignola Est",
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "d623288c750a9230",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "ripristino incidente causa incidente dalle 15:40 del 8 dicembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-12-08T14:42:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "16b7fba59c86f445",
+   "strada": "SS591 Cremasca",
+   "testo": "incidente a Incrocio Bergamo - SS42 E SS671 Della Val Seriana",
+   "tipo": "incidente",
+   "quando": "2026-12-08T14:41:00Z"
+  },
+  {
+   "id": "1612bfeaba03aa92",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "veicolo fermo o in avaria dalle 15:38 del 8 dicembre 2026 tra Svincolo Settebagni e Svincolo Castelnuovo di Porto in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-08T14:40:00Z",
+   "lat": 42.01824,
+   "lon": 12.52988,
+   "da": "Settebagni",
+   "lat2": 42.0931,
+   "lon2": 12.5725,
+   "a": "Castelnuovo di Porto",
+   "km": 10.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "9b135e065b81fa05",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "code a tratti causa traffico intenso a Svincolo SP208 Carugate: Brugherio Nord in direzione Svincolo Lecco",
+   "tipo": "code",
+   "quando": "2026-12-08T14:40:00Z"
+  },
+  {
+   "id": "47bf3a1dab88a225",
+   "strada": "SP17(VA) del Buon Cammino",
+   "testo": "incidente a Incrocio SP34-Mornago",
+   "tipo": "incidente",
+   "quando": "2026-12-08T14:40:00Z"
+  },
+  {
+   "id": "de910a628d5784ed",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 15:35 del 8 dicembre 2026 tra Svincolo Pesaro-Urbino e Allacciamento Fano - Raccordo Per Fossombrone in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-08T14:39:00Z",
+   "lat": 43.89912,
+   "lon": 12.84169,
+   "da": "Pesaro-Urbino",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
   {
    "id": "bcea4f008bf0e039",
    "strada": "A24 Tratto Urbano",
@@ -22,19 +314,6 @@
    "dir": "tangenziale"
   },
   {
-   "id": "de910a628d5784ed",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 15:35 del 8 dicembre 2026 tra Svincolo Pesaro-Urbino e Allacciamento Fano - Raccordo Per Fossombrone in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-08T14:36:00Z",
-   "lat": 43.89912,
-   "lon": 12.84169,
-   "da": "Pesaro-Urbino",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "1c8df07e69a93674",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "pedoni dalle 15:35 del 8 dicembre 2026 a Barriera Napoli Est in direzione allacciamento diramazione Capodichino",
@@ -43,13 +322,6 @@
    "lat": 40.91634,
    "lon": 14.47086,
    "da": "Napoli Est"
-  },
-  {
-   "id": "16b7fba59c86f445",
-   "strada": "SS591 Cremasca",
-   "testo": "incidente a Incrocio Bergamo - SS42 E SS671 Della Val Seriana",
-   "tipo": "incidente",
-   "quando": "2026-12-08T14:35:00Z"
   },
   {
    "id": "3589007192c0f281",
@@ -72,13 +344,6 @@
    "quando": "2026-12-08T14:35:00Z"
   },
   {
-   "id": "47bf3a1dab88a225",
-   "strada": "SP17(VA) del Buon Cammino",
-   "testo": "incidente a Incrocio SP34-Mornago",
-   "tipo": "incidente",
-   "quando": "2026-12-08T14:34:00Z"
-  },
-  {
    "id": "b58a94c986f0cd4b",
    "strada": "A12 Genova-Rosignano",
    "testo": "code a tratti per 1 km tra 9,47 km prima di Svincolo Deiva Marina e 1,169 km dopo Svincolo Sestri Levante in direzione Genova",
@@ -94,23 +359,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "bf7bf4244fead9ff",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 15:21 del 8 dicembre 2026 tra Svincolo Bergamo e Svincolo Dalmine in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-08T14:33:00Z",
-   "lat": 45.73836,
-   "lon": 9.75989,
-   "da": "Bergamo",
-   "lat2": 45.6476,
-   "lon2": 9.62611,
-   "a": "Dalmine",
-   "km": 17.4,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "2b2ca40d45062af5",
@@ -181,24 +429,6 @@
    "dir": "Roma"
   },
   {
-   "id": "30c0c52b426fad68",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "perdita di carico dalle 15:27 del 8 dicembre 2026 tra Svincolo Baveno e Svincolo Gravellona Toce-SS34 Lago Maggiore in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-08T14:28:00Z",
-   "lat": 45.91456,
-   "lon": 8.48516,
-   "da": "Baveno",
-   "lat2": 45.9340701,
-   "lon2": 8.4404364,
-   "a": "Gravellona Toce-SS34 Lago Maggiore",
-   "indicativo": true,
-   "km": 4.9,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
    "id": "f3613a367a76e654",
    "strada": "A5 Torino-Courmayeur",
    "testo": "code a tratti causa traffico intenso tra 6,05 km prima di Svincolo Verres e Svincolo Quincinetto in direzione Torino",
@@ -221,23 +451,6 @@
    "testo": "incidente traffico rallentato a Via dei Platani",
    "tipo": "incidente",
    "quando": "2026-12-08T14:26:00Z"
-  },
-  {
-   "id": "d6a5c6bcc8d2958b",
-   "strada": "A4 Milano-Brescia",
-   "testo": "code causa incidente dalle 15:22 del 8 dicembre 2026 tra Svincolo Bergamo e Svincolo Dalmine in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-08T14:24:00Z",
-   "lat": 45.73836,
-   "lon": 9.75989,
-   "da": "Bergamo",
-   "lat2": 45.6476,
-   "lon2": 9.62611,
-   "a": "Dalmine",
-   "km": 17.4,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "40a6050992b4b7ed",
@@ -274,23 +487,6 @@
    "dir": "Genova"
   },
   {
-   "id": "d0544d43ad7d2315",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 15:16 del 8 dicembre 2026 tra Svincolo Pedaso e Svincolo Grottammare in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-08T14:18:00Z",
-   "lat": 43.0948,
-   "lon": 13.83754,
-   "da": "Pedaso",
-   "lat2": 42.9823,
-   "lon2": 13.8621,
-   "a": "Grottammare",
-   "km": 15.2,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "bffb6bc85e80dbfd",
    "strada": "A50 Tangenziale Ovest Di Milano",
    "testo": "veicolo in panne tra Svincolo SS11 Padana Superiore E SS33: Molino Dorino e Allacciamento A4 Torino-Trieste: V.Le Certosa in direzione Allacciamento A8 Milano-Varese",
@@ -322,72 +518,11 @@
    "dir": "Milano"
   },
   {
-   "id": "73dacd88a9ee4af6",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "code a tratti per 2 km tra 5,85 km prima di Allacciamento A12 Genova-Rosignano e 1,35 km dopo Svincolo Aulla in direzione Parma",
-   "tipo": "code",
-   "quando": "2026-12-08T14:15:00Z",
-   "lat2": 44.2201,
-   "lon2": 9.95831,
-   "a": "Aulla",
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
-  },
-  {
-   "id": "be4e1d0c47e4d7e5",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "traffico rallentato con code a tratti tra 4,35 km prima di Svincolo Pontremoli e 18,05 km dopo Svincolo Berceto in direzione Parma",
-   "tipo": "code",
-   "quando": "2026-12-08T14:15:00Z",
-   "lat": 44.35359,
-   "lon": 9.89669,
-   "da": "Pontremoli",
-   "lat2": 44.50691,
-   "lon2": 9.9492,
-   "a": "Berceto",
-   "km": 21.1,
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
-  },
-  {
-   "id": "2e1ed9e120efadb3",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "lavori tra 8,75 km prima di Allacciamento A12 Genova-Rosignano e 16,2 km dopo Svincolo Pontremoli in direzione Parma",
-   "tipo": "lavori",
-   "quando": "2026-12-08T14:15:00Z",
-   "lat2": 44.35359,
-   "lon2": 9.89669,
-   "a": "Pontremoli",
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
-  },
-  {
    "id": "2182e23657fe086b",
    "strada": "A13 Bologna-Padova",
    "testo": "veicolo fermo o in avaria dalle 15:11 del 8 dicembre 2026 a Svincolo Rovigo Sud - Villa Marzana",
    "tipo": "altro",
    "quando": "2026-12-08T14:14:00Z"
-  },
-  {
-   "id": "e637ea36714d83dd",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "veicolo fermo o in avaria dalle 15:08 del 8 dicembre 2026 tra Svincolo 4 Aeroporto Bologna Borgo Panigale e Svincolo 5 Bologna Quartiere Lame in direzione autostrada Bologna-Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-08T14:14:00Z",
-   "lat": 44.5279219,
-   "lon": 11.2868595,
-   "da": "4 Aeroporto Bologna Borgo Panigale",
-   "lat2": 44.5204686,
-   "lon2": 11.3228727,
-   "a": "5 Bologna Quartiere Lame",
-   "indicativo": true,
-   "km": 3.6,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "ce411e34258c818f",
@@ -435,19 +570,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "bca4eb61fff1df7a",
-   "strada": "A14 Bari-Taranto",
-   "testo": "veicolo fermo o in avaria dalle 14:57 del 8 dicembre 2026 a Svincolo Bari Sud in direzione da Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-08T14:12:00Z",
-   "lat": 41.06264,
-   "lon": 16.8331,
-   "da": "Bari Sud",
-   "dirlat": 40.6137857,
-   "dirlon": 15.0704184,
-   "dir": "da Pescara"
   },
   {
    "id": "40a45b3634587342",
@@ -504,23 +626,6 @@
    "lat": 46.07942,
    "lon": 11.11246,
    "da": "Riva Del Garda"
-  },
-  {
-   "id": "d344f94ff05cad4b",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 15:05 del 8 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-08T14:06:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 18.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "d580556fc1d0f3e9",
@@ -641,30 +746,6 @@
    "dirlat": 43.1070321,
    "dirlon": 12.4029962,
    "dir": "Perugia"
-  },
-  {
-   "id": "5e845eb18ab138ef",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 14:24 del 8 dicembre 2026 tra Svincolo Forli e Svincolo Cesena Nord in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-08T13:26:00Z",
-   "lat": 44.2508,
-   "lon": 12.09554,
-   "da": "Forli",
-   "lat2": 44.188,
-   "lon2": 12.22421,
-   "a": "Cesena Nord",
-   "km": 14.9,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "176230afc2ab56b8",
-   "strada": "Bologna Piazza di Porta Castiglione",
-   "testo": "impianto semaforico non funzionante correttamente, guidare con attenzione a Piazza di Porta Castiglione in direzione Viale Gozzadini",
-   "tipo": "altro",
-   "quando": "2026-12-08T13:24:00Z"
   },
   {
    "id": "7a5aba2a50a7fbdd",
@@ -860,13 +941,6 @@
    "dir": "SS527 Bustese"
   },
   {
-   "id": "65e940e3a562100f",
-   "strada": "Genova Via De Mari",
-   "testo": "incidente traffico rallentato a Via De Mari",
-   "tipo": "incidente",
-   "quando": "2026-12-08T11:58:00Z"
-  },
-  {
    "id": "e422f89a7a2823f0",
    "strada": "SS38 Dello Stelvio",
    "testo": "code tra 581 m prima di Incrocio Lovero e 6,454 km dopo Incrocio S.Pietro Di Berbenno in direzione Incrocio Trivio Di Fuentes - SS36 Del Lago Di Como",
@@ -897,13 +971,6 @@
    "dir": "Torino"
   },
   {
-   "id": "409f2d9364c32028",
-   "strada": "Bologna Via 21 Aprile 1945",
-   "testo": "allagamento a Via 21 Aprile 1945",
-   "tipo": "altro",
-   "quando": "2026-12-08T11:14:00Z"
-  },
-  {
    "id": "1d76d70b56fa9699",
    "strada": "SS11Dir Raccordo Falchera-SS11(diram. Per Mi)",
    "testo": "lavori a Allacciamento A4 Torino-Trieste in direzione Raccordo Falchera",
@@ -929,13 +996,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "03ba456b56e04dfb",
-   "strada": "Bologna Via Cavaioni",
-   "testo": "traffico congestionato causa traffico intenso a Via di Casaglia",
-   "tipo": "altro",
-   "quando": "2026-12-08T10:54:00Z"
   },
   {
    "id": "0f4fcc8b4603b834",
@@ -1201,55 +1261,6 @@
    "dirlat": 38.1112268,
    "dirlon": 13.3524434,
    "dir": "Palermo"
-  },
-  {
-   "id": "00668e676c3eb0c8",
-   "strada": "A20 Messina-Palermo",
-   "testo": "chiusura notturna, uscita chiusa causa scambio di carreggiata dalle 22:30 del 8 alle 06:00 del 12 dicembre 2026 a Svincolo Cefalu in direzione Palermo",
-   "tipo": "chiusura",
-   "quando": "2026-12-08T04:54:00Z",
-   "lat": 38.0245,
-   "lon": 13.97264,
-   "da": "Cefalu",
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
-  },
-  {
-   "id": "001c9fa4e7f96479",
-   "strada": "T4-TRF Fre Traforo Del Frejus",
-   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 04:30 del 9 alle 05:15 del 10 dicembre 2026 tra Galleria Inzio Traforo - versante Francese e Galleria Inzio Traforo - versante Italiano in direzione Barriera di Bardonecchia",
-   "tipo": "chiusura",
-   "quando": "2026-12-08T03:59:00Z"
-  },
-  {
-   "id": "a13a61bea5f1ae1a",
-   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
-   "testo": "riduzione di carreggiata causa lavori dalle 05:00 del 10 alle 19:00 del 23 dicembre 2026 tra Incrocio Borgo S.Dalmazzo - SS21 Della Maddalena e Incrocio Cuneo - SS22 Di Val Macra in direzione Cuneo",
-   "tipo": "lavori",
-   "quando": "2026-12-08T03:23:00Z",
-   "lat": 44.3340598,
-   "lon": 7.4513588,
-   "da": "Borgo S.Dalmazzo - SS21 Della Maddalena",
-   "indicativo": true,
-   "dirlat": 44.4580704,
-   "dirlon": 7.5581367,
-   "dir": "Cuneo"
-  },
-  {
-   "id": "a0f9ebc78d92ed0d",
-   "strada": "SP24(TN) SS43dir-Sanzeno-SS43dir-Sarnonico",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 9 alle 23:59 del 18 dicembre 2026 tra Incrocio Dambel e Incrocio Seio",
-   "tipo": "lavori",
-   "quando": "2026-12-08T00:47:00Z",
-   "lat": 46.4032047,
-   "lon": 11.0948128,
-   "da": "Dambel",
-   "lat2": 46.4184759,
-   "lon2": 11.1263087,
-   "a": "Seio",
-   "indicativo": true,
-   "km": 3.5
   },
   {
    "id": "aspi551157",
@@ -5367,6 +5378,27 @@
    "lat2": 40.8402044641508,
    "lon2": 14.1082913549843,
    "km": 1.2
+  },
+  {
+   "id": "aspi560550",
+   "strada": "A11 Firenze-Pisa Nord (Autostrade)",
+   "testo": "cantiere tra Pistoia - Montecatini (dal km 36.0 al km 37.0) in direzione Pisa: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 08/12 15:38 al 08/12 23:38",
+   "tipo": "lavori",
+   "inizio": "2026-12-08T14:38+00:00",
+   "fine": "2026-12-08T22:38+00:00",
+   "corsie": "corsia unica",
+   "lat": 43.8882104051695,
+   "lon": 10.8210631962645,
+   "da": "Pistoia - Montecatini",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.8808777403485,
+   "lon2": 10.8134525546423,
+   "km": 1.0,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
   },
   {
    "id": "aspi973457",
