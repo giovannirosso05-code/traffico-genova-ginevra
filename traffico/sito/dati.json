@@ -1,13 +1,123 @@
 {
- "aggiornato": "2026-12-08T22:25+00:00",
+ "aggiornato": "2026-12-08T22:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (261 cantieri)",
+  "Autostrade (cantieri)": "ok (259 cantieri)",
   "Francia": "ok (389 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "976bfb428cfcb211",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 23:38 del 8 dicembre 2026 tra Allacciamento Piazzale Corvetto e Allacciamento Milano-Tangenziale Est in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-08T22:40:00Z",
+   "lat": 45.4450954,
+   "lon": 9.2235656,
+   "da": "Piazzale Corvetto",
+   "lat2": 45.33764,
+   "lon2": 9.33496,
+   "a": "Milano-Tangenziale Est",
+   "indicativo": true,
+   "km": 17.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "53bb80ce8cc493a4",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 23:37 del 8 alle 00:22 del 9 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Genova Est in direzione Livorno",
+   "tipo": "lavori",
+   "quando": "2026-12-08T22:38:00Z",
+   "lat2": 44.43707,
+   "lon2": 8.94385,
+   "a": "Genova Est",
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "2ba1b5ac22df5426",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "incidente dalle 22:43 del 8 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 4 Aeroporto Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-08T22:38:00Z",
+   "lat": 44.5204686,
+   "lon": 11.3228727,
+   "da": "5 Bologna Quartiere Lame",
+   "lat2": 44.5279219,
+   "lon2": 11.2868595,
+   "a": "4 Aeroporto Bologna Borgo Panigale",
+   "indicativo": true,
+   "km": 3.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "95ddbf810145f682",
+   "strada": "A1 Firenze-Roma",
+   "testo": "mezzi spargisale in azione dalle 22:42 del 8 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo Fabro",
+   "tipo": "altro",
+   "quando": "2026-12-08T22:35:00Z",
+   "lat": 43.77666,
+   "lon": 11.1617,
+   "da": "Firenze Scandicci",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 145.7
+  },
+  {
+   "id": "fb1c585e37cf6163",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada dalle 23:33 del 8 dicembre 2026 tra Svincolo Atri-Pineto e Allacciamento A25 Torano-Pescara in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-08T22:34:00Z",
+   "lat": 42.6059,
+   "lon": 14.05046,
+   "da": "Atri-Pineto",
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "03f9c6e5b55c1405",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 23:30 del 8 dicembre 2026 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-08T22:33:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 42.01929,
+   "lon2": 12.9174,
+   "a": "Vicovaro-Mandela",
+   "km": 9.8,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "2cc90971fb944488",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 23:27 del 8 dicembre 2026 tra Svincolo Ferentino e Svincolo Anagni - Fiuggi in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-08T22:28:00Z",
+   "lat": 41.64453,
+   "lon": 13.25583,
+   "da": "Ferentino",
+   "lat2": 41.72172,
+   "lon2": 13.11652,
+   "a": "Anagni - Fiuggi",
+   "km": 17.3,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "f4e406296525e323",
    "strada": "TG-BO Tangenziale Di Bologna",
@@ -42,24 +152,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "2ba1b5ac22df5426",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "incidente dalle 22:43 del 8 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 4 Aeroporto Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-08T22:12:00Z",
-   "lat": 44.5204686,
-   "lon": 11.3228727,
-   "da": "5 Bologna Quartiere Lame",
-   "lat2": 44.5279219,
-   "lon2": 11.2868595,
-   "a": "4 Aeroporto Bologna Borgo Panigale",
-   "indicativo": true,
-   "km": 3.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "59d47222b9ea093b",
@@ -151,19 +243,6 @@
    "dir": "Svincolo S.R. 23"
   },
   {
-   "id": "b3578e5e3b8f7b47",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 22:49 del 8 dicembre 2026 tra Allacciamento A21 Torino-Brescia e Allacciamento Piacenza sud in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:02:00Z",
-   "lat2": 45.04483,
-   "lon2": 9.7504,
-   "a": "Piacenza sud",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "079a23641db11071",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "mezzi spargisale in azione tra 12,23 km dopo Area di servizio Sala Consilina e 9,312 km prima di Svincolo Mormanno-Scalea",
@@ -237,20 +316,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "efc2016c05fba3c9",
-   "strada": "A1 Firenze-Roma",
-   "testo": "mezzi spargisale in azione dalle 22:42 del 8 dicembre 2026 tra Svincolo Valdarno e Svincolo Fabro",
-   "tipo": "altro",
-   "quando": "2026-12-08T21:44:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 99.5
-  },
-  {
    "id": "08a9baa6a8e2ab0e",
    "strada": "A8 Diramazione Per Gallarate-Gattico",
    "testo": "personale su strada causa lavori dalle 22:36 alle 23:21 del 8 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Castelletto Ticino in direzione autostrada Milano-Varese",
@@ -287,33 +352,6 @@
    "lon": 12.3515249,
    "da": "Via Cassia",
    "indicativo": true
-  },
-  {
-   "id": "91a345ce29ddfc94",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "veicolo in avaria tra Svincolo Via Mecenate: Ponte Lambro e Svincolo Paullo: SS415 Paullese-SS10 Padana Inferiore in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T21:37:00Z",
-   "lat": 45.4418416,
-   "lon": 9.2576927,
-   "da": "Via Mecenate: Ponte Lambro",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "5aadb45999b45a13",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 22:31 alle 23:15 del 8 dicembre 2026 tra Svincolo Ronco Scrivia e Svincolo Genova Bolzaneto",
-   "tipo": "lavori",
-   "quando": "2026-12-08T21:32:00Z",
-   "lat": 44.60227,
-   "lon": 8.95115,
-   "da": "Ronco Scrivia",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "km": 18.1
   },
   {
    "id": "1f92eda73e001c70",
@@ -763,16 +801,6 @@
    "dir": "SS36 Del Lago Di Como"
   },
   {
-   "id": "cc39fa5ea17243c9",
-   "strada": "SS71 Umbro Casentinese Romagnola",
-   "testo": "mezzi spargisale in azione tra 104,062 km dopo Incrocio Castiglione Lago/Svincolo Raccordo Bettolle-Pg e Incrocio Borello",
-   "tipo": "altro",
-   "quando": "2026-12-08T19:33:00Z",
-   "lat2": 44.06635,
-   "lon2": 12.18477,
-   "a": "Borello"
-  },
-  {
    "id": "64117cd2da32e2dc",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
    "testo": "code tra 1,953 km prima di Incrocio Colico/Trivio Fuentes/S.Agata/SS38 e 405 m dopo Incrocio Pescate - SS583 Lariana in direzione Incrocio Monza - SS527 Bustese",
@@ -785,31 +813,6 @@
    "dirlat": 45.602631,
    "dirlon": 8.8117939,
    "dir": "SS527 Bustese"
-  },
-  {
-   "id": "0f89f404b428feb3",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "mezzi spargisale in azione tra 4,619 km dopo Incrocio Valsavignone e 8,02 km prima di Incrocio Quarto",
-   "tipo": "altro",
-   "quando": "2026-12-08T19:29:00Z",
-   "lat2": 43.8905,
-   "lon2": 12.0747,
-   "a": "Quarto"
-  },
-  {
-   "id": "789208878c16d141",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "mezzi spargisale in azione tra 146 m dopo Incrocio Bagno Di Romagna e 202 m prima di Incrocio Monte Castello",
-   "tipo": "altro",
-   "quando": "2026-12-08T19:21:00Z",
-   "lat": 43.84729,
-   "lon": 11.97544,
-   "da": "Bagno Di Romagna",
-   "lat2": 43.809959,
-   "lon2": 12.1339077,
-   "a": "Monte Castello",
-   "indicativo": true,
-   "km": 16.0
   },
   {
    "id": "f54f27e69eaffcb3",
@@ -859,34 +862,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 131.5
-  },
-  {
-   "id": "34c46b943bbe007f",
-   "strada": "SS10 Padana Inferiore",
-   "testo": "traffico rallentato causa incidente a Incrocio Castel S.Giovanni in direzione Incrocio Torino",
-   "tipo": "incidente",
-   "quando": "2026-12-08T19:05:00Z",
-   "lat": 45.0590671,
-   "lon": 9.4341783,
-   "da": "Castel S.Giovanni",
-   "indicativo": true,
-   "dirlat": 45.4833526,
-   "dirlon": 12.2422779,
-   "dir": "Incrocio Torino"
-  },
-  {
-   "id": "2ef334958c1f7850",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "mezzi spargisale in azione tra 2,489 km dopo Incrocio Sarsina Nord e 5,884 km prima di Incrocio Casemurate",
-   "tipo": "altro",
-   "quando": "2026-12-08T19:03:00Z",
-   "lat": 43.93553,
-   "lon": 12.18045,
-   "da": "Sarsina Nord",
-   "lat2": 44.24285,
-   "lon2": 12.21835,
-   "a": "Casemurate",
-   "km": 41.2
   },
   {
    "id": "73400a122ca9671f",
@@ -1175,6 +1150,35 @@
    "lon": 14.1445229,
    "da": "Pretoro - SS539 Di Manoppello",
    "indicativo": true
+  },
+  {
+   "id": "c56679fea334c417",
+   "strada": "SP43(BZ) Passo Furcia",
+   "testo": "tratto chiuso causa lavori dalle 08:00 alle 16:00 del 9 dicembre 2026 tra Incrocio SP61-Valdaora di Mezzo e Incrocio Casola",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T17:20:00Z",
+   "lat2": 46.7478735,
+   "lon2": 12.0118835,
+   "a": "Casola",
+   "indicativo": true
+  },
+  {
+   "id": "fde6289248d4c606",
+   "strada": "SS649dir Diramazione Di Fondo Valle Alento",
+   "testo": "mezzi spargisale in azione tra Incrocio Chieti Est - SS649 Di Fondo Valle Alento e Incrocio Chieti - SS81 Piceno Aprutina",
+   "tipo": "altro",
+   "quando": "2026-12-08T17:17:00Z",
+   "lat2": 42.2016245,
+   "lon2": 14.2012709,
+   "a": "Chieti - SS81 Piceno Aprutina",
+   "indicativo": true
+  },
+  {
+   "id": "0fc817d10651fe94",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 74 m dopo Incrocio Bussi Sul Tirino - SS153 Della Valle Del Tirino e Incrocio Villareia - Raccordo Chieti-Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-08T17:13:00Z"
   },
   {
    "id": "aspi551157",
@@ -5212,27 +5216,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi1010443",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Genova Bolzaneto - Ronco Scrivia (dal km 116.7 al km 109.4) in direzione Milano: corsia unica (galleria altri interventi), limite 40 km/h · dal 08/12 23:00 al 09/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-08T22:00+00:00",
-   "fine": "2026-12-09T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.5298162944,
-   "lon": 8.94008274344474,
-   "da": "Genova Bolzaneto - Ronco Scrivia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.5804762062678,
-   "lon2": 8.94250392457016,
-   "km": 7.3,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi237614",
    "strada": "A23 Palmanova-Tarvisio (Autostrade)",
    "testo": "cantiere tra Barriera Di Ugovizza-Tarvisio - Carnia (dal km 93.5 al km 88.0) in direzione Autostrada Torino-Trieste: corsia unica (galleria impianto elettrico), limite 60 km/h · dal 09/12 00:00 al 09/12 23:00",
@@ -6002,27 +5985,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi101044300",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Ronco Scrivia - Genova Bolzaneto (dal km 109.6 al km 113.9) in direzione Genova: corsia unica (galleria altri interventi), limite 40 km/h · dal 08/12 23:00 al 09/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-08T22:00+00:00",
-   "fine": "2026-12-09T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.5815596351711,
-   "lon": 8.94222672288893,
-   "da": "Ronco Scrivia - Genova Bolzaneto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.549615704961,
-   "lon2": 8.94453598875216,
-   "km": 4.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi100527300",
