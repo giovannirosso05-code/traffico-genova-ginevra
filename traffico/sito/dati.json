@@ -1,19 +1,146 @@
 {
- "aggiornato": "2026-12-08T08:53+00:00",
+ "aggiornato": "2026-12-08T09:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (235 cantieri)",
-  "Francia": "ok (476 eventi)",
+  "Francia": "ok (475 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "561e2589107b9147",
-   "strada": "SS131 Carlo Felice",
-   "testo": "incidente a Incrocio Florinas in direzione Incrocio Cagliari",
+   "id": "dee49248fc94742c",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "perdita di carico dalle 10:06 del 8 dicembre 2026 tra Svincolo Firenze Viadotto Indiano e Svincolo A1 Firenze Scandicci in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-08T09:08:00Z"
+  },
+  {
+   "id": "d67cbc3d32b1c91f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 08:59 del 8 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
    "tipo": "incidente",
-   "quando": "2026-12-08T08:53:00Z"
+   "quando": "2026-12-08T09:08:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 42.71551,
+   "lon2": 12.14887,
+   "a": "Orvieto",
+   "km": 25.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "e3fd7636c2715946",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "materiali dispersi a Svincolo Sanremo Ovest in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-08T09:08:00Z",
+   "lat": 43.8170397,
+   "lon": 7.7750646,
+   "da": "Sanremo Ovest",
+   "indicativo": true,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "af17f9618f429c5b",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "code a tratti per 2 km tra 1,532 km prima di Svincolo Finale Ligure e 6,645 km dopo Svincolo Spotorno in direzione Genova",
+   "tipo": "code",
+   "quando": "2026-12-08T09:08:00Z",
+   "lat": 44.18492,
+   "lon": 8.3035,
+   "da": "Finale Ligure",
+   "lat2": 44.22812,
+   "lon2": 8.39258,
+   "a": "Spotorno",
+   "km": 10.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "562759a1471ea069",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 10:05 del 8 dicembre 2026 tra Svincolo Ortona e Svincolo Pescara Sud-Francavilla in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-08T09:07:00Z",
+   "lat": 42.32894,
+   "lon": 14.38399,
+   "da": "Ortona",
+   "lat2": 42.39452,
+   "lon2": 14.28882,
+   "a": "Pescara Sud-Francavilla",
+   "km": 12.8,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "b9a99b145a0df1f5",
+   "strada": "Bologna Piazza Malpighi",
+   "testo": "manifestazione dalle 08:00 del 8 dicembre 2026 a Piazza Malpighi",
+   "tipo": "altro",
+   "quando": "2026-12-08T09:05:00Z"
+  },
+  {
+   "id": "42b95d8e1b87b48c",
+   "strada": "SS53 Postumia",
+   "testo": "ghiaccio tra 2,815 km dopo Incrocio Fontaniva e 504 m prima di Incrocio Cittadella",
+   "tipo": "altro",
+   "quando": "2026-12-08T09:03:00Z",
+   "lat": 45.9609853,
+   "lon": 12.8069311,
+   "da": "Fontaniva",
+   "lat2": 40.88838,
+   "lon2": 14.31705,
+   "a": "Cittadella",
+   "indicativo": true,
+   "km": 692.5
+  },
+  {
+   "id": "14e6a342724af340",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 09:54 del 8 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-08T09:02:00Z",
+   "lat": 40.93162,
+   "lon": 14.05343,
+   "da": "Asse Mediano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "f5eba11b6044abe0",
+   "strada": "SS131 Carlo Felice",
+   "testo": "carreggiata chiusa causa incidente a Incrocio Florinas in direzione Incrocio Cagliari",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T08:57:00Z"
+  },
+  {
+   "id": "b4f7f348a6a3458d",
+   "strada": "SS3 Via Flaminia",
+   "testo": "fondo stradale dissestato a Incrocio Variante Di Spoleto",
+   "tipo": "altro",
+   "quando": "2026-12-08T08:55:00Z"
+  },
+  {
+   "id": "d3ecda25d02499c7",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo in panne tra Allacciamento Bereguardo - Allacciamento Raccordo Bereguardo-Pv e Svincolo Binasco in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-08T08:53:00Z",
+   "lat2": 45.3386,
+   "lon2": 9.09763,
+   "a": "Binasco",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "4ce2d80b56f02347",
@@ -51,49 +178,6 @@
    "indicativo": true
   },
   {
-   "id": "69cf7f48ec8bdc53",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 09:15 del 8 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T08:47:00Z",
-   "lat": 40.93162,
-   "lon": 14.05343,
-   "da": "Asse Mediano",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "03fe97ab8a944b21",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "veicolo fermo o in avaria dalle 09:45 del 8 dicembre 2026 tra Svincolo Rimini Nord e Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-08T08:46:00Z",
-   "lat": 44.08676,
-   "lon": 12.46875,
-   "da": "Rimini Nord",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "d67cbc3d32b1c91f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 08:59 del 8 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-08T08:38:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 25.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "96a4e9d133183ca4",
    "strada": "A14 Pescara-Bari",
    "testo": "personale su strada causa lavori dalle 09:34 alle 10:19 del 8 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Cerignola Est in direzione Pescara",
@@ -119,16 +203,6 @@
    "dirlat": 46.2254158,
    "dirlon": 11.1620732,
    "dir": "SS12 Dell abetone E Del Brennero"
-  },
-  {
-   "id": "5f3d5d27d747aeef",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 09:33 del 8 dicembre 2026 a Svincolo Nola",
-   "tipo": "altro",
-   "quando": "2026-12-08T08:35:00Z",
-   "lat": 40.93571,
-   "lon": 14.49396,
-   "da": "Nola"
   },
   {
    "id": "6968ad8a7007010d",
@@ -176,19 +250,6 @@
    "quando": "2026-12-08T08:29:00Z"
   },
   {
-   "id": "23b9b47eb7c150a7",
-   "strada": "A6 Torino-Savona",
-   "testo": "veicolo in avaria a Svincolo Fossano in direzione Savona",
-   "tipo": "altro",
-   "quando": "2026-12-08T08:28:00Z",
-   "lat": 44.53687,
-   "lon": 7.78883,
-   "da": "Fossano",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
    "id": "3f2c678a9972f94b",
    "strada": "A14 Ancona-Pescara",
    "testo": "personale su strada causa lavori dalle 09:26 alle 10:11 del 8 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Svincolo Atri-Pineto in direzione Ancona",
@@ -205,40 +266,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "0cdf07383128dd49",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code a tratti per 1 km tra 2,632 km prima di Svincolo Finale Ligure e 6,645 km dopo Svincolo Spotorno in direzione Genova",
-   "tipo": "code",
-   "quando": "2026-12-08T08:23:00Z",
-   "lat": 44.18492,
-   "lon": 8.3035,
-   "da": "Finale Ligure",
-   "lat2": 44.22812,
-   "lon2": 8.39258,
-   "a": "Spotorno",
-   "km": 10.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "9b3a655b80485905",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa incidente dalle 09:17 del 8 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-08T08:18:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 25.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "2c7fde2532b6a52b",
@@ -537,13 +564,6 @@
    "lon2": 11.63285,
    "a": "Longare - Montegaldella",
    "km": 50.6
-  },
-  {
-   "id": "442dac849034b301",
-   "strada": "Bologna Piazza Malpighi",
-   "testo": "manifestazione a Piazza Malpighi",
-   "tipo": "altro",
-   "quando": "2026-12-08T06:24:00Z"
   },
   {
    "id": "30a2c342bd34c7b8",
@@ -1147,28 +1167,6 @@
    "testo": "strada chiusa causa manifestazione dalle 06:00 alle 22:00 del 27 dicembre 2026 tra Via Santa Trinità e Via Ricasoli",
    "tipo": "chiusura",
    "quando": "2026-12-07T13:44:00Z",
-   "lat2": 42.7591544,
-   "lon2": 11.1142636,
-   "a": "Via Ricasoli",
-   "indicativo": true
-  },
-  {
-   "id": "6186914d46f7b69a",
-   "strada": "Prato Piazza San Francesco",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 del 18 alle 22:00 del 20 dicembre 2026 tra Via Santa Trinità e Via Ricasoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T13:19:00Z",
-   "lat2": 42.7591544,
-   "lon2": 11.1142636,
-   "a": "Via Ricasoli",
-   "indicativo": true
-  },
-  {
-   "id": "7da19fb449662176",
-   "strada": "Prato Piazza San Francesco",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 22:00 del 8 dicembre 2026 tra Via Santa Trinità e Via Ricasoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-07T13:13:00Z",
    "lat2": 42.7591544,
    "lon2": 11.1142636,
    "a": "Via Ricasoli",
@@ -10707,19 +10705,6 @@
    "fine": "",
    "lat": 45.41001,
    "lon": -0.17823,
-   "paese": "Francia"
-  },
-  {
-   "id": "aad0ea8efe1d17c4",
-   "strada": "N82 (Francia)",
-   "testo": "incidente dalle 08:15 del 8 dicembre 2026 alle 10:00 del 8 dicembre 2026 · 2466 m a nord di Neulise nord · AURA_DIRCE/District Moulins/CEI Roanne · Direzione Balbigny (da Roanne sud (N7))",
-   "tipo": "incidente",
-   "quando": "2026-12-08T08:19:51.070+01:00",
-   "corsie": "",
-   "inizio": "2026-12-08T08:15:00+01:00",
-   "fine": "2026-12-08T10:00:00+01:00",
-   "lat": 45.93071,
-   "lon": 4.15523,
    "paese": "Francia"
   },
   {
