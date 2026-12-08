@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T05:38+00:00",
+ "aggiornato": "2026-12-08T05:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,70 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5d8348778e12fc4d",
+   "strada": "A4 Torino-Milano",
+   "testo": "animali morti a Svincolo SS11 - Abbadia di Stura in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-08T05:52:00Z"
+  },
+  {
+   "id": "f5ef26b290ad9afe",
+   "strada": "A1 Roma-Napoli",
+   "testo": "nebbia dalle 00:32 del 8 dicembre 2026 tra Svincolo Colleferro e Svincolo Ceprano",
+   "tipo": "meteo",
+   "quando": "2026-12-08T05:50:00Z",
+   "lat": 41.74908,
+   "lon": 12.99594,
+   "da": "Colleferro",
+   "lat2": 41.54494,
+   "lon2": 13.48605,
+   "a": "Ceprano",
+   "km": 55.9
+  },
+  {
+   "id": "597d888c2cc16c17",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "pedoni dalle 06:47 del 8 dicembre 2026 tra Svincolo Fino Mornasco e Svincolo Lomazzo in direzione Lainate",
+   "tipo": "altro",
+   "quando": "2026-12-08T05:48:00Z",
+   "lat": 45.74583,
+   "lon": 9.0356,
+   "da": "Fino Mornasco",
+   "lat2": 45.69141,
+   "lon2": 9.01773,
+   "a": "Lomazzo",
+   "km": 7.4,
+   "dirlat": 45.57093,
+   "dirlon": 9.0270637,
+   "dir": "Lainate"
+  },
+  {
+   "id": "1a8eedbbdac75b3f",
+   "strada": "SS65 Della Futa",
+   "testo": "mezzi spargisale in azione tra 1,271 km dopo Incrocio SP37-Colle Barucci e 3,565 km prima di Incrocio Monghidoro",
+   "tipo": "altro",
+   "quando": "2026-12-08T05:47:00Z",
+   "lat2": 44.2198594,
+   "lon2": 11.3187467,
+   "a": "Monghidoro",
+   "indicativo": true
+  },
+  {
+   "id": "eade93db6fb25a3e",
+   "strada": "SS63 Del Valico Del Cerreto",
+   "testo": "mezzi spargisale in azione tra 500 m dopo Incrocio Aulla - SS62 Della Cisa e 76 m prima di Incrocio Valico Del Cerreto",
+   "tipo": "altro",
+   "quando": "2026-12-08T05:41:00Z",
+   "lat": 44.3728584,
+   "lon": 9.8868203,
+   "da": "Aulla - SS62 Della Cisa",
+   "lat2": 44.3074062,
+   "lon2": 10.2247601,
+   "a": "Valico Del Cerreto",
+   "indicativo": true,
+   "km": 33.4
+  },
   {
    "id": "14a7227816d05436",
    "strada": "A23 Palmanova-Tarvisio",
@@ -204,23 +268,6 @@
    "a": "Quarto"
   },
   {
-   "id": "c65e7d84a413e6d0",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 05:58 alle 06:42 del 8 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-08T04:59:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "a6e10271a45afa29",
    "strada": "A20 Messina-Palermo",
    "testo": "scambio di carreggiata causa lavori dalle 22:30 del 8 alle 06:00 del 12 dicembre 2026 tra Svincolo Castelbuono e Svincolo Cefalu in direzione Palermo",
@@ -315,13 +362,6 @@
    "km": 60.6
   },
   {
-   "id": "eff6a6a1a650ab6a",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "veicolo in avaria tra Allacciamento A4 Torino-Trieste: V.Le Certosa e Svincolo SS11 Padana Superiore E SS33: Molino Dorino in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:36:00Z"
-  },
-  {
    "id": "baa9ad6f8adb02a7",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
    "testo": "mezzi spargisale in azione tra 4,747 km dopo Incrocio Colico/Trivio Fuentes/S.Agata/SS38 e 1,861 km prima di Incrocio S.Giacomo Filippo",
@@ -342,20 +382,6 @@
    "testo": "mezzi spargisale in azione tra 1,89 km dopo Incrocio Variney - Raccordo G.S. Bernardo e 13,91 km prima di Incrocio Gran S.Bernardo/Confine Con La Svizzera",
    "tipo": "altro",
    "quando": "2026-12-08T04:33:00Z"
-  },
-  {
-   "id": "ba433abed126441c",
-   "strada": "A24 Roma-Teramo",
-   "testo": "mezzi spargisale in azione dalle 05:27 del 8 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Valle Del Salto",
-   "tipo": "altro",
-   "quando": "2026-12-08T04:28:00Z",
-   "lat": 42.08735,
-   "lon": 13.05826,
-   "da": "Carsoli-Oricola",
-   "lat2": 42.17292,
-   "lon2": 13.28013,
-   "a": "Valle Del Salto",
-   "km": 24.7
   },
   {
    "id": "26798c9662f4cb30",
@@ -485,17 +511,6 @@
    "quando": "2026-12-08T03:44:00Z"
   },
   {
-   "id": "d2ba5b7885b84fc7",
-   "strada": "SS388 Del Tirso E Del Mandrolisai",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra 12,178 km dopo Incrocio Fordongianus e 666 m prima di Incrocio Ponte Tittiri - SS128 Centrale Sarda",
-   "tipo": "code",
-   "quando": "2026-12-08T03:43:00Z",
-   "lat": 39.994549,
-   "lon": 8.809828,
-   "da": "Fordongianus",
-   "indicativo": true
-  },
-  {
    "id": "a99bbe2e774b7a06",
    "strada": "SS73 Bis Di Bocca Trabaria",
    "testo": "mezzi spargisale in azione tra 1,755 km dopo Incrocio Canavaccio e Svincolo SP92 - Fano",
@@ -514,21 +529,6 @@
    "quando": "2026-12-08T03:43:00Z"
   },
   {
-   "id": "6473c85d70a91c9c",
-   "strada": "SS442 Di Laconi E Di Uras",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Laconi - SS128 Centrale Sarda e 5,555 km prima di Incrocio Senis",
-   "tipo": "code",
-   "quando": "2026-12-08T03:43:00Z",
-   "lat": 39.8736674,
-   "lon": 9.0587259,
-   "da": "Laconi - SS128 Centrale Sarda",
-   "lat2": 39.8296864,
-   "lon2": 8.9333111,
-   "a": "Senis",
-   "indicativo": true,
-   "km": 14.1
-  },
-  {
    "id": "72055c132e4b8e05",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "nebbia dalle 02:02 del 8 dicembre 2026 tra Allacciamento A21 Torino-Piacenza-Brescia e Allacciamento Diramazione Stroppiana-Santhia",
@@ -538,16 +538,6 @@
    "lon2": 8.443617,
    "a": "Stroppiana-Santhia",
    "indicativo": true
-  },
-  {
-   "id": "ff1a0f27a6f4ae76",
-   "strada": "SS128 Centrale Sarda",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra 7,534 km dopo Incrocio Isili e 4,364 km prima di Incrocio Tiana",
-   "tipo": "code",
-   "quando": "2026-12-08T03:41:00Z",
-   "lat": 39.39682,
-   "lon": 9.03742,
-   "da": "Isili"
   },
   {
    "id": "d4647602fe6c4849",
@@ -582,16 +572,6 @@
    "dir": "SS113 Settentrionale Sicula"
   },
   {
-   "id": "bb5d17433d954c64",
-   "strada": "SS128 Bis Centrale Sarda",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Casa Cantoniera Di Tirso - SS129 TraSvincolo Le Sarda e 1,309 km prima di Incrocio Mores",
-   "tipo": "code",
-   "quando": "2026-12-08T03:35:00Z",
-   "lat2": 40.54015,
-   "lon2": 8.78297,
-   "a": "Mores"
-  },
-  {
    "id": "5004a76b6889b6d2",
    "strada": "SS652 Di Fondo Valle Sangro",
    "testo": "mezzi spargisale in azione tra 211 m dopo Incrocio Rionero Sannitico - SS17 e 2,557 km prima di Incrocio Quadri",
@@ -616,23 +596,6 @@
    "lon2": 8.3371575,
    "a": "Masera - SS337 Della Val Vigezzo",
    "indicativo": true
-  },
-  {
-   "id": "0390d7f369e58739",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 04:28 alle 05:13 del 8 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-08T03:29:00Z",
-   "lat": 42.27501,
-   "lon": 12.54327,
-   "da": "Ponzano Romano-Soratte",
-   "lat2": 42.16898,
-   "lon2": 12.61242,
-   "a": "Roma Nord",
-   "km": 15.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "260ad57b5984b2cf",
@@ -707,17 +670,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "9886832fd12e5a04",
-   "strada": "SS658 S.S.V. Melfi-Potenza",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio St. Vaglio Basilicata - SS7 E SS407 Basentana e 631 m prima di Incrocio Rapolla/SS93 Appulo-Lucana",
-   "tipo": "code",
-   "quando": "2026-12-08T02:07:00Z",
-   "lat2": 41.0091261,
-   "lon2": 15.7416733,
-   "a": "Rapolla/SS93 Appulo-Lucana",
-   "indicativo": true
   },
   {
    "id": "be61861883018c65",
@@ -808,20 +760,6 @@
    "quando": "2026-12-08T00:20:00Z"
   },
   {
-   "id": "822dae75a111816a",
-   "strada": "A1 Roma-Napoli",
-   "testo": "nebbia dalle 00:32 del 8 dicembre 2026 tra Svincolo Valmontone e Svincolo Ceprano",
-   "tipo": "meteo",
-   "quando": "2026-12-08T00:15:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 63.1
-  },
-  {
    "id": "fb71494139468bb9",
    "strada": "SS43dir Diramazione Della Val Di Non",
    "testo": "tratto chiuso causa lavori dalle 07:00 del 14 alle 18:00 del 15 dicembre 2026 tra Incrocio Cavareno - SS43 Dir/A Della Val Di Non e Incrocio Sarnonico - SS42 Del Tonale E Della Mendola",
@@ -863,16 +801,6 @@
    "testo": "tratto chiuso causa lavori dalle 08:00 del 9 alle 17:00 del 23 dicembre 2026 tra SP36 e SP36",
    "tipo": "chiusura",
    "quando": "2026-12-07T22:39:00Z"
-  },
-  {
-   "id": "6cd4905993057316",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "non funzionante impianto di illuminazione tunnel tra 4,281 km dopo Area di servizio Campagna e 6,013 km prima di Allacciamento Sicignano-Potenza",
-   "tipo": "altro",
-   "quando": "2026-12-07T22:09:00Z",
-   "lat": 40.60731,
-   "lon": 15.12212,
-   "da": "Campagna"
   },
   {
    "id": "f43eed7e6daa3f0f",
@@ -922,28 +850,6 @@
    "dirlat": 42.262098,
    "dirlon": 14.5002315,
    "dir": "SS16 Adriatica"
-  },
-  {
-   "id": "b515125f2772d210",
-   "strada": "SS398 Via Val Di Cornia",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Monterotondo Maritt. - SS439 Sarzanese Val. e 400 m prima di Incrocio Montegemoli",
-   "tipo": "code",
-   "quando": "2026-12-07T18:49:00Z",
-   "lat2": 43.3328859,
-   "lon2": 10.7921024,
-   "a": "Montegemoli",
-   "indicativo": true
-  },
-  {
-   "id": "94559f6407bd97f2",
-   "strada": "SS439 Sarzanese Valdera",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra 354 m dopo Incrocio Saline Di Volterra - SS68 Di Val Cecina e 90 m prima di Incrocio SP158",
-   "tipo": "code",
-   "quando": "2026-12-07T18:43:00Z",
-   "lat": 43.3599225,
-   "lon": 10.8093892,
-   "da": "Saline Di Volterra - SS68 Di Val Cecina",
-   "indicativo": true
   },
   {
    "id": "9fb6b9fdc927ea4a",
@@ -1130,6 +1036,94 @@
    "lon2": 13.3955102,
    "a": "Rocca Di Corno",
    "indicativo": true
+  },
+  {
+   "id": "2635978266b6ead6",
+   "strada": "Brescia Via Giuseppe Verdi",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 10 dicembre 2026 tra Via IV Novembre e Via Dante",
+   "tipo": "altro",
+   "quando": "2026-12-07T15:10:00Z",
+   "lat": 41.7048437,
+   "lon": 15.96413,
+   "da": "Via IV Novembre",
+   "lat2": 37.30654,
+   "lon2": 13.57553,
+   "a": "Via Dante",
+   "indicativo": true,
+   "km": 636.2
+  },
+  {
+   "id": "983a82e1e1f5f7f0",
+   "strada": "Brescia Via IV Novembre",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 10 dicembre 2026 tra Via Dieci Giornate e Via Giuseppe Verdi",
+   "tipo": "altro",
+   "quando": "2026-12-07T15:08:00Z",
+   "lat2": 41.9376688,
+   "lon2": 12.7054587,
+   "a": "Via Giuseppe Verdi",
+   "indicativo": true
+  },
+  {
+   "id": "5e2bc76942235793",
+   "strada": "Brescia Via Dieci Giornate",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 10 dicembre 2026 tra Via Trieste e Via IV Novembre",
+   "tipo": "altro",
+   "quando": "2026-12-07T15:06:00Z",
+   "lat": 45.5375252,
+   "lon": 10.2239366,
+   "da": "Via Trieste",
+   "lat2": 45.4878901,
+   "lon2": 10.2423346,
+   "a": "Via IV Novembre",
+   "indicativo": true,
+   "km": 6.8
+  },
+  {
+   "id": "5786f6a5eb962fa8",
+   "strada": "Brescia Via Trieste",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 10 dicembre 2026 tra Piazza Paolo VI e Via Dieci Giornate",
+   "tipo": "altro",
+   "quando": "2026-12-07T15:04:00Z",
+   "lat": 45.8602643,
+   "lon": 8.7931797,
+   "da": "Piazza Paolo VI",
+   "indicativo": true
+  },
+  {
+   "id": "a304daf842fe43e2",
+   "strada": "Brescia Piazza Paolo VI",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 10 dicembre 2026 tra Via Cardinale Querini e Via Trieste",
+   "tipo": "altro",
+   "quando": "2026-12-07T15:02:00Z",
+   "lat": 45.5388739,
+   "lon": 10.2220278,
+   "da": "Via Cardinale Querini",
+   "lat2": 45.5375252,
+   "lon2": 10.2239366,
+   "a": "Via Trieste",
+   "indicativo": true,
+   "km": 0.3
+  },
+  {
+   "id": "64fea8a911da0106",
+   "strada": "Torino Strada del Meisino",
+   "testo": "strada chiusa causa manifestazione dalle 09:00 del 9 alle 13:00 del 11 dicembre 2026 a Corso Casale",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:35:00Z"
+  },
+  {
+   "id": "c2cab1b8aadd4ed9",
+   "strada": "Torino Via Murazzi del Po",
+   "testo": "strada chiusa causa manifestazione dalle 14:30 del 9 alle 19:00 del 11 dicembre 2026 a Giardino Ferdinando Buscaglione",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:33:00Z"
+  },
+  {
+   "id": "9b7c53c8ed703869",
+   "strada": "Torino Giardino Ferdinando Buscaglione",
+   "testo": "strada chiusa causa manifestazione dalle 14:30 del 9 alle 19:00 del 11 dicembre 2026 a Via Murazzi del Po",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T14:31:00Z"
   },
   {
    "id": "aspi551157",
