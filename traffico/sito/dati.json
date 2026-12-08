@@ -1,19 +1,75 @@
 {
- "aggiornato": "2026-12-08T22:56+00:00",
+ "aggiornato": "2026-12-08T23:10+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (259 cantieri)",
-  "Francia": "ok (389 eventi)",
+  "Francia": "ok (388 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "7d5debd6fc7369a6",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 6,4 km dopo Svincolo Altare e 1,584 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-08T23:10:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "8672f4ec5a17be10",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 756 m prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-08T23:10:00Z",
+   "lat2": 44.34516,
+   "lon2": 8.32298,
+   "a": "Altare",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "2a75f6d328d27c05",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada dalle 23:33 del 8 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Atri-Pineto in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-08T23:10:00Z",
+   "lat2": 42.60722,
+   "lon2": 14.04496,
+   "a": "Atri-Pineto",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "5ddb41221fea3bd0",
+   "strada": "A25 Torano-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 00:07 del 9 dicembre 2026 tra Svincolo Bussi-Popoli e Svincolo Casauria-Torre De Passeri in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-08T23:08:00Z",
+   "lat": 42.19734,
+   "lon": 13.85764,
+   "da": "Bussi-Popoli",
+   "lat2": 42.2349,
+   "lon2": 13.92111,
+   "a": "Casauria-Torre De Passeri",
+   "km": 8.0,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
   {
    "id": "62ca229fcbd408e8",
    "strada": "A1 Milano-Bologna",
    "testo": "veicolo fermo o in avaria dalle 23:38 del 8 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Allacciamento Piazzale Corvetto in direzione Bologna",
    "tipo": "altro",
-   "quando": "2026-12-08T22:52:00Z",
+   "quando": "2026-12-08T23:08:00Z",
    "lat": 45.33764,
    "lon": 9.33496,
    "da": "Milano-Tangenziale Est",
@@ -27,17 +83,86 @@
    "dir": "Bologna"
   },
   {
+   "id": "044f3274352258ad",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "traffico rallentato causa incidente dalle 00:03 del 9 dicembre 2026 tra Svincolo Camaldoli e Svincolo Capodimonte in direzione allacciamento diramazione Capodichino",
+   "tipo": "incidente",
+   "quando": "2026-12-08T23:04:00Z",
+   "lat": 40.8562,
+   "lon": 14.22056,
+   "da": "Camaldoli",
+   "lat2": 40.86684,
+   "lon2": 14.24429,
+   "a": "Capodimonte",
+   "km": 2.8
+  },
+  {
+   "id": "b4d805ada571379f",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 00:01 del 9 dicembre 2026 tra Svincolo Nocera Pagani e Svincolo Sarno in direzione Caserta",
+   "tipo": "altro",
+   "quando": "2026-12-08T23:04:00Z",
+   "lat": 40.78479,
+   "lon": 14.61874,
+   "da": "Nocera Pagani",
+   "lat2": 40.80951,
+   "lon2": 14.59563,
+   "a": "Sarno",
+   "km": 4.0,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "6f91c36b8fb44752",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "incidente dalle 23:58 del 8 dicembre 2026 tra Svincolo Zona Ospedaliera e Svincolo Capodimonte in direzione allacciamento diramazione Capodichino",
+   "tipo": "incidente",
+   "quando": "2026-12-08T22:59:00Z",
+   "lat": 40.86186,
+   "lon": 14.23335,
+   "da": "Zona Ospedaliera",
+   "lat2": 40.86684,
+   "lon2": 14.24429,
+   "a": "Capodimonte",
+   "km": 1.3
+  },
+  {
+   "id": "4cec47eaebff8cb3",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 23:57 del 8 dicembre 2026 tra Svincolo Caserta Nord e Allacciamento A30 Caserta-Salerno in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-08T22:58:00Z",
+   "lat": 41.07892,
+   "lon": 14.29545,
+   "da": "Caserta Nord",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
    "id": "52ceb5a3c447a6e4",
    "strada": "A1 Roma-Napoli",
    "testo": "code causa tratto chiuso dalle 23:40 del 8 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Asse Mediano in direzione Roma",
    "tipo": "chiusura",
-   "quando": "2026-12-08T22:42:00Z",
+   "quando": "2026-12-08T22:58:00Z",
    "lat2": 40.93162,
    "lon2": 14.05343,
    "a": "Asse Mediano",
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
+  },
+  {
+   "id": "047ba94ca4ee73a0",
+   "strada": "SS361 Septempedana",
+   "testo": "mezzi spargisale in azione tra 3,375 km dopo Incrocio Montecassiano e 469 m prima di Incrocio Valico Del Cornello",
+   "tipo": "altro",
+   "quando": "2026-12-08T22:57:00Z",
+   "lat": 43.3638315,
+   "lon": 13.4357088,
+   "da": "Montecassiano",
+   "indicativo": true
   },
   {
    "id": "53bb80ce8cc493a4",
@@ -67,19 +192,6 @@
    "km": 145.7
   },
   {
-   "id": "fb1c585e37cf6163",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada dalle 23:33 del 8 dicembre 2026 tra Svincolo Atri-Pineto e Allacciamento A25 Torano-Pescara in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:34:00Z",
-   "lat": 42.6059,
-   "lon": 14.05046,
-   "da": "Atri-Pineto",
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "03f9c6e5b55c1405",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 23:30 del 8 dicembre 2026 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela in direzione Teramo",
@@ -95,13 +207,6 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
-  },
-  {
-   "id": "59d47222b9ea093b",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "mezzi spargisale in azione tra 31 m dopo Svincolo Rogliano-Grimaldi e 9,437 km prima di Svincolo Falerna-Lamezia Terme",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:11:00Z"
   },
   {
    "id": "ff48bdeb39f5e439",
@@ -263,16 +368,6 @@
    "indicativo": true
   },
   {
-   "id": "1f92eda73e001c70",
-   "strada": "A4 Torino-Milano",
-   "testo": "veicolo in avaria in uscita a Barriera Di Rondissone in direzione 36",
-   "tipo": "altro",
-   "quando": "2026-12-08T21:29:00Z",
-   "lat": 45.23852,
-   "lon": 7.96116,
-   "da": "Rondissone"
-  },
-  {
    "id": "0d8679c53c87bd64",
    "strada": "A1 Firenze-Roma",
    "testo": "mezzi spargisale in azione dalle 22:19 del 8 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Orte",
@@ -355,20 +450,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "0a336182148ef330",
-   "strada": "SS231 Di S.Vittoria",
-   "testo": "mezzi spargisale in azione tra 1,995 km dopo Incrocio Guarene e Incrocio Bra - SS661 Delle Langhe",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:57:00Z"
-  },
-  {
-   "id": "6818375e560c69e1",
-   "strada": "SS52 Carnica",
-   "testo": "senso unico alternato causa lavori di rifacimento del manto stradale dalle 06:00 del 27 aprile 2026 alle 23:55 del 8 dicembre 2026 tra Incrocio S.Nicolo Di Comelico e Incrocio Candide E Casamazzagno",
-   "tipo": "lavori",
-   "quando": "2026-12-08T20:51:00Z"
   },
   {
    "id": "b1fed114a3d8477c",
@@ -948,28 +1029,6 @@
    "quando": "2026-12-08T17:39:00Z"
   },
   {
-   "id": "fbf274c3e11bc512",
-   "strada": "SS487 Di Caramanico Terme",
-   "testo": "mezzi spargisale in azione tra 8,659 km dopo Incrocio S.Eufemia A Maiella e Incrocio Variante Di Sulmona",
-   "tipo": "altro",
-   "quando": "2026-12-08T17:31:00Z",
-   "lat": 42.1257347,
-   "lon": 14.0274076,
-   "da": "S.Eufemia A Maiella",
-   "indicativo": true
-  },
-  {
-   "id": "384876b77c560e2a",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 1,149 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
-   "tipo": "altro",
-   "quando": "2026-12-08T17:29:00Z",
-   "lat2": 41.8621848,
-   "lon2": 14.0671779,
-   "a": "Roccaraso - SS84 Frentana",
-   "indicativo": true
-  },
-  {
    "id": "61212962ce09415d",
    "strada": "SS151 Della Valle Del Tavo",
    "testo": "mezzi spargisale in azione tra Incrocio Penne - SS81 Picena Aprutina e 4 m prima di Incrocio Cappelle Sul Tavo - SS16 Bis Adriatica",
@@ -1136,34 +1195,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "444083245407f3af",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "impianto di distribuzione carburante chiuso dalle 10:15 del 8 dicembre 2026 a Area di servizio Bevano in direzione Ancona",
-   "tipo": "chiusura",
-   "quando": "2026-12-08T09:17:00Z",
-   "lat": 44.21532,
-   "lon": 12.18021,
-   "da": "Bevano",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "8c072e8e266d2350",
-   "strada": "Roma Via Nola",
-   "testo": "strada chiusa causa lavori dalle 07:00 del 4 dicembre 2026 tra Viale Carlo Felice e Viale Castrense",
-   "tipo": "chiusura",
-   "quando": "2026-12-08T08:07:00Z",
-   "lat": 41.8871671,
-   "lon": 12.5116755,
-   "da": "Viale Carlo Felice",
-   "lat2": 41.8873605,
-   "lon2": 12.5166155,
-   "a": "Viale Castrense",
-   "indicativo": true,
-   "km": 0.5
   },
   {
    "id": "aspi551157",
@@ -10364,21 +10395,6 @@
    "paese": "Francia",
    "lat2": 46.35199,
    "lon2": 0.18883
-  },
-  {
-   "id": "35d0e96176637bad",
-   "strada": "N12 (Francia)",
-   "testo": "lavori dalle 09:57 del 7 dicembre 2026 alle 00:00 del 9 dicembre 2026 · Da 16504 m a ovest di Ernée fino a 1767 m a est di Fougères Rocade sud-est",
-   "tipo": "lavori",
-   "quando": "2026-12-08T17:39:30.830+01:00",
-   "corsie": "",
-   "inizio": "2026-12-07T09:57:48.213000+01:00",
-   "fine": "2026-12-09T00:00:00+01:00",
-   "lat": 48.33697,
-   "lon": -1.14793,
-   "paese": "Francia",
-   "lat2": 48.33639,
-   "lon2": -1.14538
   },
   {
    "id": "f879a405f4fb71b1",
