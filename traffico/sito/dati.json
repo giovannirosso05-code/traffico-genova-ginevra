@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T08:38+00:00",
+ "aggiornato": "2026-12-08T08:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,74 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "561e2589107b9147",
+   "strada": "SS131 Carlo Felice",
+   "testo": "incidente a Incrocio Florinas in direzione Incrocio Cagliari",
+   "tipo": "incidente",
+   "quando": "2026-12-08T08:53:00Z"
+  },
+  {
+   "id": "4ce2d80b56f02347",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 09:45 del 8 dicembre 2026 tra Svincolo Altopascio e Svincolo Capannori in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-08T08:48:00Z",
+   "lat": 43.82479,
+   "lon": 10.69117,
+   "da": "Altopascio",
+   "lat2": 43.82223,
+   "lon2": 10.60021,
+   "a": "Capannori",
+   "km": 8.8,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "b87a4200e4494b9a",
+   "strada": "Mezzanino Frazione Tornello",
+   "testo": "incidente a Frazione Tornello",
+   "tipo": "incidente",
+   "quando": "2026-12-08T08:48:00Z"
+  },
+  {
+   "id": "e9c751ab1abb3c65",
+   "strada": "SS95 Variante Di Brienza",
+   "testo": "traffico rallentato causa incidente a Incrocio S.Angelo Le Fratte",
+   "tipo": "incidente",
+   "quando": "2026-12-08T08:47:00Z",
+   "lat": 40.54542,
+   "lon": 15.5596,
+   "da": "S.Angelo Le Fratte",
+   "indicativo": true
+  },
+  {
+   "id": "69cf7f48ec8bdc53",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 09:15 del 8 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-08T08:47:00Z",
+   "lat": 40.93162,
+   "lon": 14.05343,
+   "da": "Asse Mediano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "03fe97ab8a944b21",
+   "strada": "Cerchia Dei Bastioni(MI)",
+   "testo": "veicolo fermo o in avaria dalle 09:45 del 8 dicembre 2026 tra Svincolo Rimini Nord e Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-08T08:46:00Z",
+   "lat": 44.08676,
+   "lon": 12.46875,
+   "da": "Rimini Nord",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
   {
    "id": "d67cbc3d32b1c91f",
    "strada": "A1 Firenze-Roma",
@@ -39,23 +107,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "1192dcf7e3f2bd66",
-   "strada": "A1 Firenze-Roma",
-   "testo": "perdita di carico dalle 09:35 del 8 dicembre 2026 tra Svincolo Valdarno e Svincolo Arezzo in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-08T08:36:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.42591,
-   "lon2": 11.95163,
-   "a": "Arezzo",
-   "km": 41.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "d5e53ed3f440f15d",
    "strada": "SS49 Della Pusteria",
    "testo": "code a tratti causa traffico intenso tra Incrocio S.Lorenzo Di Sebato - SS244 Di Val Badia e Incrocio Bressanone - SS12 Dell abetone E Del Brennero in direzione Incrocio Bressanone - SS12 Dell abetone E Del Brennero",
@@ -68,13 +119,6 @@
    "dirlat": 46.2254158,
    "dirlon": 11.1620732,
    "dir": "SS12 Dell abetone E Del Brennero"
-  },
-  {
-   "id": "f5eba11b6044abe0",
-   "strada": "SS131 Carlo Felice",
-   "testo": "carreggiata chiusa causa incidente a Incrocio Florinas in direzione Incrocio Cagliari",
-   "tipo": "chiusura",
-   "quando": "2026-12-08T08:35:00Z"
   },
   {
    "id": "5f3d5d27d747aeef",
@@ -180,32 +224,6 @@
    "dir": "Genova"
   },
   {
-   "id": "5dbee777215748ee",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 09:22 del 8 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Allacciamento Diramazione Roma Sud in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T08:23:00Z",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "69cf7f48ec8bdc53",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 09:15 del 8 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T08:21:00Z",
-   "lat": 40.93162,
-   "lon": 14.05343,
-   "da": "Asse Mediano",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "9b3a655b80485905",
    "strada": "A1 Firenze-Roma",
    "testo": "code causa incidente dalle 09:17 del 8 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
@@ -221,23 +239,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "43266b79a2e5c178",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 09:15 alle 10:00 del 8 dicembre 2026 tra Svincolo Marotta-Mondolfo e Svincolo Senigallia in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-08T08:17:00Z",
-   "lat": 43.76419,
-   "lon": 13.1277,
-   "da": "Marotta-Mondolfo",
-   "lat2": 43.70285,
-   "lon2": 13.21112,
-   "a": "Senigallia",
-   "km": 11.5,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "2c7fde2532b6a52b",
@@ -279,23 +280,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "fa7308e4441958fc",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 08:32 del 8 dicembre 2026 tra Svincolo Frosinone e Svincolo Ceprano in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T08:05:00Z",
-   "lat": 41.6187,
-   "lon": 13.31508,
-   "da": "Frosinone",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "5b3b82e77712a6e9",
