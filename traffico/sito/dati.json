@@ -1,29 +1,63 @@
 {
- "aggiornato": "2026-12-09T04:26+00:00",
+ "aggiornato": "2026-12-09T04:41+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (272 cantieri)",
+  "Autostrade (cantieri)": "ok (270 cantieri)",
   "Francia": "ok (327 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "7050c6cf27a2067c",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 05:23 del 9 dicembre 2026 tra Svincolo Cattolica e Svincolo Riccione in direzione Bologna",
+   "id": "23c012bdfdc9e212",
+   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
+   "testo": "code dalle 06:32 del 9 dicembre 2026 a Svincolo Piazzale Lato Francese in direzione Courmayeur",
+   "tipo": "code",
+   "quando": "2026-12-09T04:37:00Z"
+  },
+  {
+   "id": "24f98b7993d0d7ad",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 05:35 del 9 dicembre 2026 tra Svincolo Sarno e Svincolo Palma Campania in direzione Caserta",
    "tipo": "altro",
-   "quando": "2026-12-09T04:24:00Z",
-   "lat": 43.95238,
-   "lon": 12.72535,
-   "da": "Cattolica",
-   "lat2": 43.98734,
-   "lon2": 12.6355,
-   "a": "Riccione",
-   "km": 9.8,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
+   "quando": "2026-12-09T04:36:00Z",
+   "lat": 40.80951,
+   "lon": 14.59563,
+   "da": "Sarno",
+   "lat2": 40.8455,
+   "lon2": 14.54639,
+   "a": "Palma Campania",
+   "km": 6.9,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "91ddf51365df8468",
+   "strada": "SS4 Via Salaria",
+   "testo": "mezzi spargisale in azione tra 2,112 km dopo Incrocio Santa Maria - Sp26/A Per Montelibretti e 3,295 km prima di Incrocio Rieti - Raccordo Rieti-Terni",
+   "tipo": "altro",
+   "quando": "2026-12-09T04:33:00Z"
+  },
+  {
+   "id": "e05be9b5bd2103d1",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 04:34 del 9 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Asse Mediano in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-09T04:32:00Z",
+   "lat2": 40.93162,
+   "lon2": 14.05343,
+   "a": "Asse Mediano",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "3d0ee2e6144e2808",
+   "strada": "T4-TRF Fre Traforo Del Frejus",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 04:30 alle 05:15 del 10 dicembre 2026 tra Galleria Inzio Traforo - versante Italiano e Galleria Inzio Traforo - versante Francese",
+   "tipo": "chiusura",
+   "quando": "2026-12-09T04:28:00Z"
   },
   {
    "id": "29434fedaedd6e14",
@@ -94,13 +128,6 @@
    "lon": 10.9229598,
    "da": "Tangenziale Sud di Verona - A4",
    "indicativo": true
-  },
-  {
-   "id": "2044aa9766301146",
-   "strada": "T4-TRF Fre Traforo Del Frejus",
-   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 04:30 del 9 alle 05:31 del 10 dicembre 2026 tra Galleria Inzio Traforo - versante Italiano e Galleria Inzio Traforo - versante Francese in direzione Svincolo Autoporto Freney - Modan Replat",
-   "tipo": "chiusura",
-   "quando": "2026-12-09T04:14:00Z"
   },
   {
    "id": "bcfcf60403e321a1",
@@ -210,27 +237,6 @@
    "lon": 8.809828,
    "da": "Fordongianus",
    "indicativo": true
-  },
-  {
-   "id": "67ff256176b534cd",
-   "strada": "SS4 Via Salaria",
-   "testo": "materiali dispersi tra 2,112 km dopo Incrocio Santa Maria - Sp26/A Per Montelibretti e 3,295 km prima di Incrocio Rieti - Raccordo Rieti-Terni",
-   "tipo": "altro",
-   "quando": "2026-12-09T04:07:00Z"
-  },
-  {
-   "id": "d52177e9003586cf",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "perdita di carico dalle 05:06 del 9 dicembre 2026 tra Svincolo Pontedera Ovest-Ponsacco e Svincolo Pontedera Est in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-09T04:07:00Z",
-   "lat2": 43.6634536,
-   "lon2": 10.6354851,
-   "a": "Pontedera Est",
-   "indicativo": true,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "ff1a0f27a6f4ae76",
@@ -345,43 +351,6 @@
    "dirlat": 38.1112268,
    "dirlon": 13.3524434,
    "dir": "Palermo"
-  },
-  {
-   "id": "f53f512479a26a73",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 04:34 alle 05:19 del 9 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Asse Mediano in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-09T03:35:00Z",
-   "lat2": 40.93162,
-   "lon2": 14.05343,
-   "a": "Asse Mediano",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "b0856dc83e55d8f6",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "personale su strada causa lavori dalle 04:26 alle 05:11 del 9 dicembre 2026 tra Svincolo Albisola e Svincolo Celle Ligure in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-09T03:27:00Z",
-   "lat": 44.33489,
-   "lon": 8.50747,
-   "da": "Albisola",
-   "lat2": 44.34923,
-   "lon2": 8.55365,
-   "a": "Celle Ligure",
-   "km": 4.8,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "ae639615cf26e1e8",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
-   "tipo": "altro",
-   "quando": "2026-12-09T03:19:00Z"
   },
   {
    "id": "978bb183609d69c9",
@@ -517,20 +486,6 @@
    "lon": 12.2491564,
    "da": "Ravenna - SS309 Romea",
    "indicativo": true
-  },
-  {
-   "id": "5fbcdd78177ba4ec",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 21:34 del 8 dicembre 2026 tra Svincolo Imola e Svincolo Forli",
-   "tipo": "altro",
-   "quando": "2026-12-09T02:04:00Z",
-   "lat": 44.37922,
-   "lon": 11.74643,
-   "da": "Imola",
-   "lat2": 44.2508,
-   "lon2": 12.09554,
-   "a": "Forli",
-   "km": 37.5
   },
   {
    "id": "04c1b4ab6ef297c5",
@@ -1146,6 +1101,39 @@
    "lon2": 9.9492,
    "a": "Berceto",
    "km": 21.1,
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "2ae571fdcf874d7f",
+   "strada": "A58 Teem Tangenziale Esterna",
+   "testo": "chiusura nodo causa lavori dalle 22:00 del 10 alle 05:00 del 11 dicembre 2026 a Svincolo A1 - Milano - Napoli in direzione Svincolo A1 - Milano - Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T14:46:00Z"
+  },
+  {
+   "id": "50226bec3df0c68f",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 14:00 alle 18:00 del 10 dicembre 2026 tra Allacciamento Salerno-Avellino e Area di servizio Salerno in direzione Nord",
+   "tipo": "lavori",
+   "quando": "2026-12-08T12:27:00Z",
+   "lat2": 40.68532,
+   "lon2": 14.76141,
+   "a": "Salerno",
+   "dirlat": 46.0487586,
+   "dirlon": 10.0613499,
+   "dir": "Nord"
+  },
+  {
+   "id": "cbbcba6f4c02f3b4",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori in uscita a Svincolo Aulla in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-08T12:18:00Z",
+   "lat": 44.2201,
+   "lon": 9.95831,
+   "da": "Aulla",
    "dirlat": 44.6952006,
    "dirlon": 10.0979869,
    "dir": "Parma"
@@ -4790,27 +4778,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi1009745",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Albisola - Celle Ligure (dal km 34.2 al km 33.0) in direzione Genova: riduzione a 2 corsie (viadotto o ponte giunti), limite 90 km/h · dal 08/12 22:00 al 09/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-08T21:00+00:00",
-   "fine": "2026-12-09T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.340205049362,
-   "lon": 8.53649432797638,
-   "da": "Albisola - Celle Ligure",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.347786616333,
-   "lon2": 8.54579293680601,
-   "km": 1.2,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi237578",
    "strada": "A23 Palmanova-Tarvisio (Autostrade)",
    "testo": "cantiere tra Carnia - Gemona-Osoppo (dal km 46.9 al km 45.7) in direzione Autostrada Torino-Trieste: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 09/12 08:00 al 09/12 18:00",
@@ -5840,27 +5807,6 @@
    "km": 1.2
   },
   {
-   "id": "aspi560552",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Galleria Colle - Bivio A1/Variante Di Valico (dal km 269.6 al km 266.5) in direzione Milano: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 08/12 23:00 al 09/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-08T22:00+00:00",
-   "fine": "2026-12-09T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.9192574653504,
-   "lon": 11.2063202572193,
-   "da": "Galleria Colle - Bivio A1/Variante Di Valico",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.9414146544547,
-   "lon2": 11.2207116004476,
-   "km": 3.1,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi973457",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
    "testo": "cantiere tra Borgomanero - Allac. Diramaz. Gallarate-Gattico (dal km 159.4 al km 159.95) in direzione Gravellona Toce: riduzione a 3 corsie (barriera di sicurezza), limite 90 km/h · dal 22/04/2026 20:00 al 22/07/2027 18:00",
@@ -5997,27 +5943,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi751709",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Mercato San Severino - Nocera Pagani (dal km 51.0 al km 42.7) in direzione Caserta: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 08/12 20:00 al 09/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-08T19:00+00:00",
-   "fine": "2026-12-09T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.7707215865317,
-   "lon": 14.7419344712737,
-   "da": "Mercato San Severino - Nocera Pagani",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7747663255499,
-   "lon2": 14.6492661682974,
-   "km": 8.3,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "aspi961583",
@@ -6255,6 +6180,27 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
+  },
+  {
+   "id": "aspi75169700",
+   "strada": "A30 Caserta-Salerno (Autostrade)",
+   "testo": "cantiere tra Nocera Pagani - Mercato San Severino (dal km 43.86 al km 49.1) in direzione Salerno: riduzione a 2 corsie (viadotto o ponte giunti), limite 40 km/h · dal 26/11 22:00 al 18/12 10:00",
+   "tipo": "lavori",
+   "inizio": "2026-11-26T21:00+00:00",
+   "fine": "2026-12-18T09:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 40.7721434865634,
+   "lon": 14.6616201517751,
+   "da": "Nocera Pagani - Mercato San Severino",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 40.7724082140071,
+   "lon2": 14.7194050114089,
+   "km": 5.2,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
   },
   {
    "id": "aspi53559700",
