@@ -1,29 +1,118 @@
 {
- "aggiornato": "2026-12-09T01:56+00:00",
+ "aggiornato": "2026-12-09T02:11+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (248 cantieri)",
+  "Autostrade (cantieri)": "ok (247 cantieri)",
   "Francia": "ok (332 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "9d9b27681c8af8d9",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 02:54 del 9 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
+   "id": "f0f66f447f708f94",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "incidente dalle 02:36 del 9 dicembre 2026 tra Svincolo Grottammare e Svincolo San Benedetto Del Tronto in direzione Pescara",
+   "tipo": "incidente",
+   "quando": "2026-12-09T02:08:00Z",
+   "lat": 42.9823,
+   "lon": 13.8621,
+   "da": "Grottammare",
+   "lat2": 42.89536,
+   "lon2": 13.89621,
+   "a": "San Benedetto Del Tronto",
+   "km": 12.1,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "a69eca429c20cc1f",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "personale su strada causa lavori dalle 03:04 alle 03:49 del 9 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Castelletto Ticino in direzione autostrada Milano-Varese",
+   "tipo": "lavori",
+   "quando": "2026-12-09T02:06:00Z",
+   "lat2": 45.70075,
+   "lon2": 8.60839,
+   "a": "Castelletto Ticino",
+   "dirlat": 45.8399103,
+   "dirlon": 8.754179,
+   "dir": "Varese"
+  },
+  {
+   "id": "5fbcdd78177ba4ec",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "mezzi spargisale in azione dalle 21:34 del 8 dicembre 2026 tra Svincolo Imola e Svincolo Forli",
    "tipo": "altro",
-   "quando": "2026-12-09T01:55:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 13.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
+   "quando": "2026-12-09T02:04:00Z",
+   "lat": 44.37922,
+   "lon": 11.74643,
+   "da": "Imola",
+   "lat2": 44.2508,
+   "lon2": 12.09554,
+   "a": "Forli",
+   "km": 37.5
+  },
+  {
+   "id": "04c1b4ab6ef297c5",
+   "strada": "SS16 Adriatica",
+   "testo": "mezzi spargisale in azione tra 11,527 km dopo Incrocio Voltana e 4,993 km prima di Mirabilandia",
+   "tipo": "altro",
+   "quando": "2026-12-09T02:03:00Z"
+  },
+  {
+   "id": "6eebfc284672af4e",
+   "strada": "T4-TRF Fre Traforo Del Frejus",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:30 alle 23:15 del 9 dicembre 2026 tra Galleria Inzio Traforo - versante Francese e Galleria Inzio Traforo - versante Italiano in direzione Barriera di Bardonecchia",
+   "tipo": "chiusura",
+   "quando": "2026-12-09T02:03:00Z"
+  },
+  {
+   "id": "e284b761b4697284",
+   "strada": "T4-TRF Fre Traforo Del Frejus",
+   "testo": "chiusura notturna, galleria chiusa causa lavori tra Galleria Inzio Traforo - versante Francese e Galleria Inzio Traforo - versante Italiano in direzione Galleria Inzio Traforo - versante Italiano",
+   "tipo": "chiusura",
+   "quando": "2026-12-09T02:02:00Z"
+  },
+  {
+   "id": "8d84b951ab067902",
+   "strada": "SS67 Tosco Romagnola",
+   "testo": "mezzi spargisale in azione tra Incrocio Casello Forli A14 Bologna-Taranto e Incrocio Marina Di Ravenna",
+   "tipo": "altro",
+   "quando": "2026-12-09T01:59:00Z"
+  },
+  {
+   "id": "9507d33021e8766a",
+   "strada": "SS94 Del Varco Di Pietrastretta",
+   "testo": "mezzi spargisale in azione tra Incrocio Balvano Raccordo Sicignano-Potenza e Incrocio Valico Del Marmo",
+   "tipo": "altro",
+   "quando": "2026-12-09T01:59:00Z",
+   "lat": 40.6174535,
+   "lon": 15.5722121,
+   "da": "Balvano Raccordo Sicignano-Potenza"
+  },
+  {
+   "id": "feb9ff6a5aef19ae",
+   "strada": "SS309 Romea",
+   "testo": "mezzi spargisale in azione tra Incrocio Ravenna - SS309Diramazione Romea e 4,396 km prima di Incrocio S.Giuseppe",
+   "tipo": "altro",
+   "quando": "2026-12-09T01:57:00Z",
+   "lat2": 44.7217829,
+   "lon2": 12.219426,
+   "a": "S.Giuseppe",
+   "indicativo": true
+  },
+  {
+   "id": "9a5a06ec73ad1c41",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 02:55 alle 03:40 del 9 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Genova Est in direzione Livorno",
+   "tipo": "lavori",
+   "quando": "2026-12-09T01:57:00Z",
+   "lat2": 44.43707,
+   "lon2": 8.94385,
+   "a": "Genova Est",
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
   },
   {
    "id": "5f9f4c00ad5b0664",
@@ -41,17 +130,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "2a501ebc04adb44a",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "nebbia dalle 02:49 del 9 dicembre 2026 tra Allacciamento A21 Torino-Piacenza-Brescia e Allacciamento Diramazione Stroppiana-Santhia",
-   "tipo": "meteo",
-   "quando": "2026-12-09T01:51:00Z",
-   "lat2": 45.2544918,
-   "lon2": 8.443617,
-   "a": "Stroppiana-Santhia",
-   "indicativo": true
   },
   {
    "id": "21015d3e413cd586",
@@ -92,41 +170,11 @@
    "quando": "2026-12-09T01:41:00Z"
   },
   {
-   "id": "f0f66f447f708f94",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "incidente dalle 02:36 del 9 dicembre 2026 tra Svincolo Grottammare e Svincolo San Benedetto Del Tronto in direzione Pescara",
-   "tipo": "incidente",
-   "quando": "2026-12-09T01:38:00Z",
-   "lat": 42.9823,
-   "lon": 13.8621,
-   "da": "Grottammare",
-   "lat2": 42.89536,
-   "lon2": 13.89621,
-   "a": "San Benedetto Del Tronto",
-   "km": 12.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "d6081a6627928ff1",
    "strada": "SS106 Jonica",
    "testo": "incidente a Incrocio Lido Azzurro in direzione Incrocio Reggio Calabria - SS18 Tirrena Inferiore",
    "tipo": "incidente",
    "quando": "2026-12-09T01:35:00Z"
-  },
-  {
-   "id": "d95369632d2eebff",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicoli lenti dalle 02:33 del 9 dicembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Avellino Ovest in direzione Napoli",
-   "tipo": "meteo",
-   "quando": "2026-12-09T01:35:00Z",
-   "lat2": 40.91423,
-   "lon2": 14.74741,
-   "a": "Avellino Ovest",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "da5c702ec612d66b",
@@ -377,23 +425,6 @@
    "km": 52.6
   },
   {
-   "id": "3c55a6636ee28554",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "personale su strada causa lavori dalle 01:23 alle 02:08 del 9 dicembre 2026 tra Svincolo Como Centro e Svincolo Como Monte Olimpino in direzione Svizzera",
-   "tipo": "lavori",
-   "quando": "2026-12-09T00:24:00Z",
-   "lat": 45.7799,
-   "lon": 9.05094,
-   "da": "Como Centro",
-   "lat2": 45.82569,
-   "lon2": 9.0454,
-   "a": "Como Monte Olimpino",
-   "km": 6.1,
-   "dirlat": 44.1590056,
-   "dirlon": 11.075407,
-   "dir": "Svizzera"
-  },
-  {
    "id": "d61ad11800100618",
    "strada": "SS87 Sannitica",
    "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e 149 m prima di Incrocio Larino - SS480 Di Ururi",
@@ -547,23 +578,6 @@
    "indicativo": true
   },
   {
-   "id": "03f9c6e5b55c1405",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 23:30 del 8 dicembre 2026 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:33:00Z",
-   "lat": 41.95638,
-   "lon": 12.86561,
-   "da": "Castel Madama",
-   "lat2": 42.01929,
-   "lon2": 12.9174,
-   "a": "Vicovaro-Mandela",
-   "km": 9.8,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "d10ee616388e0b91",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "tratto chiuso causa trasporto eccezionale dalle 23:04 del 8 alle 06:00 del 9 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Ovada in direzione Gravellona Toce",
@@ -692,40 +706,11 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "b1fed114a3d8477c",
-   "strada": "A14 Diramazione Per Ravenna",
-   "testo": "mezzi spargisale in azione dalle 21:35 del 8 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:51:00Z"
-  },
-  {
    "id": "6aefa6fb36c8449f",
    "strada": "A13 Bologna-Padova",
    "testo": "mezzi spargisale in azione dalle 21:30 del 8 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
    "tipo": "altro",
    "quando": "2026-12-08T20:48:00Z"
-  },
-  {
-   "id": "47eab5df296f00d9",
-   "strada": "A14 Ramo Casalecchio",
-   "testo": "mezzi spargisale in azione dalle 21:39 del 8 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A14 Bologna-Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:48:00Z"
-  },
-  {
-   "id": "37bb2b8fc945e2da",
-   "strada": "A1 Raccordo Sasso Marconi-SS64",
-   "testo": "mezzi spargisale in azione dalle 21:40 del 8 dicembre 2026 tra Svincolo Sasso Marconi - SS325 e Svincolo Sasso Marconi - SS64",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:48:00Z",
-   "lat": 44.3508128,
-   "lon": 11.2674111,
-   "da": "Sasso Marconi - SS325",
-   "lat2": 44.4488095,
-   "lon2": 11.2722551,
-   "a": "Sasso Marconi - SS64",
-   "indicativo": true,
-   "km": 13.1
   },
   {
    "id": "767a20f7c87a039e",
@@ -735,30 +720,6 @@
    "quando": "2026-12-08T20:48:00Z"
   },
   {
-   "id": "a4c0b640e466f870",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 21:39 del 8 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Bologna San Lazzaro",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:47:00Z",
-   "lat2": 44.48067,
-   "lon2": 11.43326,
-   "a": "Bologna San Lazzaro"
-  },
-  {
-   "id": "40475797e5889be8",
-   "strada": "R01 Ramo Verde Tangenziale Di Bologna",
-   "testo": "mezzi spargisale in azione dalle 21:43 del 8 dicembre 2026 tra Svincolo Bologna Borgo Panigale e Allacciamento Tangenziale Di Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:47:00Z",
-   "lat": 44.52535,
-   "lon": 11.24702,
-   "da": "Bologna Borgo Panigale",
-   "lat2": 44.48599,
-   "lon2": 11.26376,
-   "a": "Tangenziale Di Bologna",
-   "km": 5.5
-  },
-  {
    "id": "e60a451b6b7698dd",
    "strada": "A16 Napoli-Canosa",
    "testo": "problemi in area di servizio dalle 21:46 del 8 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
@@ -772,13 +733,6 @@
    "dir": "Canosa"
   },
   {
-   "id": "1fbd02026ccfde2c",
-   "strada": "A13 Raccordo Tangenziale Di Bologna",
-   "testo": "mezzi spargisale in azione dalle 21:44 del 8 dicembre 2026 tra Svincolo TNG Di Bologna e Svincolo Bologna Arcoveggio-A13 Bo-Pd",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:47:00Z"
-  },
-  {
    "id": "e60a451b6b7698dd",
    "strada": "A16 Napoli-Canosa",
    "testo": "problemi in area di servizio dalle 21:46 del 8 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
@@ -790,35 +744,6 @@
    "dirlat": 44.5535604,
    "dirlon": 10.4119138,
    "dir": "Canosa"
-  },
-  {
-   "id": "98dba5fdf1f09393",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "mezzi spargisale in azione dalle 21:42 del 8 dicembre 2026 tra Svincolo Bologna Casalecchio e Svincolo 13 SS9 Via Emilia",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:43:00Z",
-   "lat": 44.48958,
-   "lon": 11.26905,
-   "da": "Bologna Casalecchio",
-   "lat2": 44.5333726,
-   "lon2": 11.2302935,
-   "a": "13 SS9 Via Emilia",
-   "indicativo": true,
-   "km": 6.9
-  },
-  {
-   "id": "7a534e0571e388cd",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 21:34 del 8 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Forli",
-   "tipo": "altro",
-   "quando": "2026-12-08T20:36:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 44.2508,
-   "lon2": 12.09554,
-   "a": "Forli",
-   "km": 70.2
   },
   {
    "id": "4665ecd462238cec",
@@ -1239,6 +1164,41 @@
    "lon2": 7.7979174,
    "a": "Castiglione Torinese",
    "indicativo": true
+  },
+  {
+   "id": "5d1c81d4e12b2efb",
+   "strada": "SP2 Strada Provinciale 2",
+   "testo": "tratto chiuso causa lavori dalle 21:00 del 9 alle 05:00 del 12 dicembre 2026 tra Via Stura e SP26",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T00:38:00Z",
+   "lat": 45.0497974,
+   "lon": 7.7542599,
+   "da": "Via Stura",
+   "indicativo": true
+  },
+  {
+   "id": "09f43429e9b68116",
+   "strada": "SS240 Di Loppio e Val Di Ledro",
+   "testo": "senso unico alternato causa lavori dalle 09:00 alle 15:00 del 9 dicembre 2026 tra Incrocio Linfano - SS249 Gardesana Orientale e Incrocio Riva del Garda",
+   "tipo": "lavori",
+   "quando": "2026-12-08T00:23:00Z",
+   "lat2": 46.07942,
+   "lon2": 11.11246,
+   "a": "Riva del Garda"
+  },
+  {
+   "id": "a2401e6884f00f0a",
+   "strada": "Verrua Savoia SP107",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 9 alle 23:59 del 31 dicembre 2026 tra SP107 e SP107",
+   "tipo": "lavori",
+   "quando": "2026-12-08T00:20:00Z"
+  },
+  {
+   "id": "fb71494139468bb9",
+   "strada": "SS43dir Diramazione Della Val Di Non",
+   "testo": "tratto chiuso causa lavori dalle 07:00 del 14 alle 18:00 del 15 dicembre 2026 tra Incrocio Cavareno - SS43 Dir/A Della Val Di Non e Incrocio Sarnonico - SS42 Del Tonale E Della Mendola",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T23:53:00Z"
   },
   {
    "id": "aspi551157",
@@ -5007,27 +4967,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi1011010",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Allac. A7 Milano-Genova - Genova Est (dal km 1.4 al km 2.1) in direzione Rosignano: corsia unica (barriera di sicurezza), limite 60 km/h · dal 08/12 23:59 al 09/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-08T22:59+00:00",
-   "fine": "2026-12-09T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4455014707095,
-   "lon": 8.91246758119334,
-   "da": "Allac. A7 Milano-Genova - Genova Est",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4461360028568,
-   "lon2": 8.9185433141596,
-   "km": 0.7,
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
   },
   {
    "id": "aspi754217",
