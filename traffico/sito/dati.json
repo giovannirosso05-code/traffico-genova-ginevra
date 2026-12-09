@@ -1,13 +1,71 @@
 {
- "aggiornato": "2026-12-09T00:56+00:00",
+ "aggiornato": "2026-12-09T01:11+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (249 cantieri)",
-  "Francia": "ok (374 eventi)",
+  "Autostrade (cantieri)": "ok (248 cantieri)",
+  "Francia": "ok (370 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "da5c702ec612d66b",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "perdita di carico dalle 02:04 del 9 dicembre 2026 tra Svincolo Prato Est e Svincolo Prato Ovest in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-09T01:06:00Z",
+   "lat": 43.85342,
+   "lon": 11.11794,
+   "da": "Prato Est",
+   "lat2": 43.87863,
+   "lon2": 11.03288,
+   "a": "Prato Ovest",
+   "km": 8.8,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "ed4fa95a86a82f17",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "tratto chiuso causa lavori dalle 02:01 alle 06:00 del 9 dicembre 2026 tra Svincolo Udine Nord e Svincolo Gemona-Osoppo in direzione Tarvisio",
+   "tipo": "chiusura",
+   "quando": "2026-12-09T01:03:00Z",
+   "lat": 46.11451,
+   "lon": 13.20508,
+   "da": "Udine Nord",
+   "lat2": 46.25239,
+   "lon2": 13.10112,
+   "a": "Gemona-Osoppo",
+   "km": 20.8,
+   "dirlat": 46.5052624,
+   "dirlon": 13.5783734,
+   "dir": "Tarvisio"
+  },
+  {
+   "id": "13c9e9bccf0235ef",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 01:59 alle 02:44 del 9 dicembre 2026 tra Svincolo Genova Est e Svincolo Genova Nervi in direzione Livorno",
+   "tipo": "lavori",
+   "quando": "2026-12-09T01:01:00Z",
+   "lat": 44.43707,
+   "lon": 8.94385,
+   "da": "Genova Est",
+   "lat2": 44.39564,
+   "lon2": 9.01026,
+   "a": "Genova Nervi",
+   "km": 8.4,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "6b06820a238e1892",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "lavori tra Svincolo Lambrate: Melzo - Dogana Segrate e Svincolo Gobba: Treviglio-Vimodrone in direzione Svincolo Lecco",
+   "tipo": "lavori",
+   "quando": "2026-12-09T00:58:00Z"
+  },
   {
    "id": "f358fa34bdd86f8f",
    "strada": "A6 Torino-Savona",
@@ -63,19 +121,6 @@
    "dirlat": 44.5535604,
    "dirlon": 10.4119138,
    "dir": "Canosa"
-  },
-  {
-   "id": "03c57dc469b74cb2",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "segnalazione ostacolo a Svincolo Vimercate Centro: Oreno in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-09T00:52:00Z",
-   "lat": 45.6215817,
-   "lon": 9.360596,
-   "da": "Vimercate Centro: Oreno",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "db351e7dabbe4dc8",
@@ -435,16 +480,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "e2c5a7a8e43eae88",
-   "strada": "SS19 Delle Calabrie",
-   "testo": "mezzi spargisale in azione tra 3,291 km dopo Incrocio Trinita e 7,43 km prima di Incrocio Lagonegro Nord - SS585 Fondo Valle Del Noce",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:05:00Z",
-   "lat": 40.66881,
-   "lon": 8.66516,
-   "da": "Trinita"
   },
   {
    "id": "ca036082c35552b8",
@@ -1145,28 +1180,6 @@
    "lon2": 12.585901,
    "a": "Arquata Del Tronto",
    "indicativo": true
-  },
-  {
-   "id": "560a42674c469d50",
-   "strada": "SS652 Di Fondo Valle Sangro",
-   "testo": "mezzi spargisale in azione tra 211 m dopo Incrocio Rionero Sannitico - SS17 e 2,357 km prima di Incrocio Quadri",
-   "tipo": "altro",
-   "quando": "2026-12-08T17:07:00Z",
-   "lat": 41.717726,
-   "lon": 14.1243377,
-   "da": "Rionero Sannitico - SS17",
-   "lat2": 41.91699,
-   "lon2": 14.2906,
-   "a": "Quadri",
-   "indicativo": true,
-   "km": 31.3
-  },
-  {
-   "id": "ae4ead18e0fb3d53",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 3,592 km dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 666 m prima di Incrocio Vodo Di Cadore",
-   "tipo": "altro",
-   "quando": "2026-12-08T17:07:00Z"
   },
   {
    "id": "aspi551157",
@@ -5414,27 +5427,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi959906",
-   "strada": "A9 Lainate-Como Chiasso (Autostrade)",
-   "testo": "cantiere tra Como Centro - Svincolo Di Como Monte Olimpino (dal km 35.3 al km 39.42) in direzione Svizzera: corsia unica (transito te), limite 60 km/h · dal 08/12 20:00 al 09/12 02:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-08T19:00+00:00",
-   "fine": "2026-12-09T01:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.7950806377044,
-   "lon": 9.04871677027888,
-   "da": "Como Centro - Svincolo Di Como Monte Olimpino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.825669720476,
-   "lon2": 9.04541811972467,
-   "km": 4.1,
-   "dirlat": 44.1590056,
-   "dirlon": 11.075407,
-   "dir": "Svizzera"
-  },
-  {
    "id": "aspi967928",
    "strada": "A8 Milano-Varese (Autostrade)",
    "testo": "cantiere tra Barriera Di Gallarate Nord - Allacciamento A8/A36 (dal km 31.0 al km 28.0) in direzione Milano: riduzione a 2 corsie (barriera antirumore), limite 90 km/h · dal 29/09 20:36 al 30/06/2027 23:59",
@@ -8141,64 +8133,6 @@
    "fine": "",
    "lat": 43.62288,
    "lon": 1.41625,
-   "paese": "Francia"
-  },
-  {
-   "id": "575385da429da6b1",
-   "strada": "N87 (Francia)",
-   "testo": "lavori dalle 21:00 del 8 dicembre 2026 alle 02:00 del 9 dicembre 2026 · Lavori di inspection di un ponte o viadotto · Da 528 m a est di Z.A. del Rondeau fino a 462 m a ovest di Jacques-Duclos · Direzione Grenoble Meylan (A41) (da Grenoble Le Rondeau (A480))",
-   "tipo": "lavori",
-   "quando": "2026-12-04T15:10:40.014+01:00",
-   "corsie": "",
-   "inizio": "2026-12-08T21:00:00+01:00",
-   "fine": "2026-12-09T02:00:00+01:00",
-   "lat": 45.15507,
-   "lon": 5.71419,
-   "paese": "Francia",
-   "lat2": 45.15661,
-   "lon2": 5.71285
-  },
-  {
-   "id": "b81c3476a5b30bf3",
-   "strada": "Strada (Francia)",
-   "testo": "segnalazione dalle 21:00 del 8 dicembre 2026 alle 02:00 del 9 dicembre 2026 · Chiusura di la rampa di entrata su la N87 en provenance di A480-Lyon",
-   "tipo": "altro",
-   "quando": "2026-12-04T15:10:40.014+01:00",
-   "corsie": "",
-   "inizio": "2026-12-08T21:00:00+01:00",
-   "fine": "2026-12-09T02:00:00+01:00",
-   "lat": 45.16318,
-   "lon": 5.70159,
-   "paese": "Francia",
-   "lat2": 45.15858,
-   "lon2": 5.7039
-  },
-  {
-   "id": "bbc413b9ffeb64e5",
-   "strada": "Strada (Francia)",
-   "testo": "lavori dalle 21:00 del 8 dicembre 2026 alle 02:00 del 9 dicembre 2026 · Fuori dalle corsie di marcia",
-   "tipo": "lavori",
-   "quando": "2026-12-04T15:10:40.014+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-08T21:00:00+01:00",
-   "fine": "2026-12-09T02:00:00+01:00",
-   "lat": 45.15858,
-   "lon": 5.7039,
-   "paese": "Francia",
-   "lat2": 45.1554,
-   "lon2": 5.71387
-  },
-  {
-   "id": "68bfe7322c1ea205",
-   "strada": "Strada (Francia)",
-   "testo": "segnalazione dalle 21:00 del 8 dicembre 2026 alle 02:00 del 9 dicembre 2026 · 712 m a ovest di Jacques-Duclos · Fuori dalle corsie di marcia · Su rampa di entrata · Direzione Grenoble Meylan (A41) (da Grenoble Le Rondeau (A480))",
-   "tipo": "altro",
-   "quando": "2026-12-04T15:10:40.014+01:00",
-   "corsie": "",
-   "inizio": "2026-12-08T21:00:00+01:00",
-   "fine": "2026-12-09T02:00:00+01:00",
-   "lat": 45.15806,
-   "lon": 5.7103,
    "paese": "Francia"
   },
   {
