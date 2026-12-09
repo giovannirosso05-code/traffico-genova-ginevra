@@ -1,13 +1,245 @@
 {
- "aggiornato": "2026-12-09T18:40+00:00",
+ "aggiornato": "2026-12-09T18:49+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (510 cantieri)",
+  "Autostrade (cantieri)": "ok (508 cantieri)",
   "Francia": "ok (384 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d7ba8c6f4b80af4e",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 19:43 del 9 dicembre 2026 tra Svincolo Tivoli e Svincolo Castel Madama in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-09T18:48:00Z",
+   "lat": 41.92609,
+   "lon": 12.76793,
+   "da": "Tivoli",
+   "lat2": 41.95638,
+   "lon2": 12.86561,
+   "a": "Castel Madama",
+   "km": 10.5,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "e1de2f502f348cf0",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "pedoni dalle 19:46 del 9 dicembre 2026 a Barriera Di Napoli Est in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-09T18:48:00Z",
+   "lat": 40.91634,
+   "lon": 14.47086,
+   "da": "Napoli Est",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "83109c5abbf75027",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicolo fermo o in avaria dalle 19:46 del 9 dicembre 2026 tra Svincolo Livorno - Raccordo Per Livorno e Svincolo Collesalvetti/Sgc Fi-Pi-Li in direzione Rosignano",
+   "tipo": "altro",
+   "quando": "2026-12-09T18:48:00Z"
+  },
+  {
+   "id": "7bd22424f809cfab",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "lavori tra 7,289 km dopo Svincolo Massa e 2,401 km prima di Svincolo Versilia in direzione Rosignano",
+   "tipo": "lavori",
+   "quando": "2026-12-09T18:47:00Z",
+   "lat": 44.02394,
+   "lon": 10.09836,
+   "da": "Massa",
+   "lat2": 43.95547,
+   "lon2": 10.2006,
+   "a": "Versilia",
+   "km": 13.4,
+   "dirlat": 43.3879184,
+   "dirlon": 10.4381133,
+   "dir": "Rosignano"
+  },
+  {
+   "id": "a8cb451bbcceb538",
+   "strada": "SP75(TN) SP75dir-Grigno-SP78-SP79-Castello Tesino",
+   "testo": "tratto chiuso causa caduta massi a Incrocio SP75dir-Grigno",
+   "tipo": "chiusura",
+   "quando": "2026-12-09T18:46:00Z",
+   "lat": 46.012749,
+   "lon": 11.6509381,
+   "da": "SP75dir-Grigno",
+   "indicativo": true
+  },
+  {
+   "id": "4f568905f6ee0797",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "code causa veicolo fermo o in avaria dalle 18:57 del 9 dicembre 2026 tra Svincolo Empoli Ovest e Svincolo San Miniato Basso in direzione Livorno",
+   "tipo": "code",
+   "quando": "2026-12-09T18:45:00Z",
+   "lat": 43.70695,
+   "lon": 10.89284,
+   "da": "Empoli Ovest",
+   "lat2": 43.6928368,
+   "lon2": 10.8430038,
+   "a": "San Miniato Basso",
+   "indicativo": true,
+   "km": 5.2,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "25fb6eff76385c9d",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 19:44 alle 20:29 del 9 dicembre 2026 tra Svincolo Marotta-Mondolfo e Svincolo Senigallia in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-09T18:45:00Z",
+   "lat": 43.76419,
+   "lon": 13.1277,
+   "da": "Marotta-Mondolfo",
+   "lat2": 43.70285,
+   "lon2": 13.21112,
+   "a": "Senigallia",
+   "km": 11.5,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "221dca5e54caf84a",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 19:43 alle 20:28 del 9 dicembre 2026 tra Svincolo Lanciano e Svincolo Vasto Nord-Casalbordino",
+   "tipo": "lavori",
+   "quando": "2026-12-09T18:45:00Z",
+   "lat": 42.2668,
+   "lon": 14.43697,
+   "da": "Lanciano",
+   "lat2": 42.15779,
+   "lon2": 14.64282,
+   "a": "Vasto Nord-Casalbordino",
+   "km": 25.0
+  },
+  {
+   "id": "d65b54b9030e811d",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "mezzi spargisale in azione dalle 17:15 del 9 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Svincolo Vittorio Veneto Nord",
+   "tipo": "altro",
+   "quando": "2026-12-09T18:45:00Z",
+   "lat2": 46.01662,
+   "lon2": 12.28511,
+   "a": "Vittorio Veneto Nord"
+  },
+  {
+   "id": "2f708fdb40fbfe0b",
+   "strada": "SS276 Dell alto Agri",
+   "testo": "traffico rallentato causa incidente a Incrocio Marsico Nuovo in direzione Incrocio Brienza - SS95 Di Brienza",
+   "tipo": "incidente",
+   "quando": "2026-12-09T18:43:00Z",
+   "lat": 40.4200226,
+   "lon": 15.7342055,
+   "da": "Marsico Nuovo",
+   "indicativo": true,
+   "dirlat": 40.4752659,
+   "dirlon": 15.6284671,
+   "dir": "SS95 Di Brienza"
+  },
+  {
+   "id": "747a68ab2a6f6483",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 19:40 alle 20:24 del 9 dicembre 2026 tra Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio e Svincolo Rimini Nord in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-09T18:42:00Z",
+   "lat2": 44.08676,
+   "lon2": 12.46875,
+   "a": "Rimini Nord",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "d1131244815a2c77",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada dalle 19:39 del 9 dicembre 2026 a Svincolo Rosignano Marittimo in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-09T18:41:00Z",
+   "lat": 43.39538,
+   "lon": 10.46829,
+   "da": "Rosignano Marittimo",
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "2906052a791464ed",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 19:08 del 9 dicembre 2026 tra Svincolo Cormano e Svincolo Sesto San Giovanni-Viale Zara in direzione Brescia",
+   "tipo": "incidente",
+   "quando": "2026-12-09T18:41:00Z",
+   "lat": 45.5381,
+   "lon": 9.16661,
+   "da": "Cormano",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "6ec38e91f2fba1b1",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "pioggia dalle 19:39 del 9 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
+   "tipo": "meteo",
+   "quando": "2026-12-09T18:41:00Z"
+  },
+  {
+   "id": "c410aff89b71619f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 19:38 del 9 dicembre 2026 tra Svincolo Arezzo e Svincolo Valdarno in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-09T18:41:00Z",
+   "lat": 43.42591,
+   "lon": 11.95163,
+   "da": "Arezzo",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 41.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "21a727b30d163cc2",
+   "strada": "A25 Torano-Pescara",
+   "testo": "pioggia dalle 19:38 del 9 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Avezzano",
+   "tipo": "meteo",
+   "quando": "2026-12-09T18:40:00Z",
+   "lat2": 42.05786,
+   "lon2": 13.41163,
+   "a": "Avezzano"
+  },
+  {
+   "id": "ab47d81806e965a4",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 19:38 alle 20:23 del 9 dicembre 2026 tra Svincolo Pedaso e Svincolo San Benedetto Del Tronto",
+   "tipo": "lavori",
+   "quando": "2026-12-09T18:40:00Z",
+   "lat": 43.0948,
+   "lon": 13.83754,
+   "da": "Pedaso",
+   "lat2": 42.89536,
+   "lon2": 13.89621,
+   "a": "San Benedetto Del Tronto",
+   "km": 27.2
+  },
+  {
+   "id": "4d4e53b7e2d1411b",
+   "strada": "A14 Ramo Casalecchio",
+   "testo": "code causa traffico congestionato dalle 18:58 del 9 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
+   "tipo": "code",
+   "quando": "2026-12-09T18:40:00Z"
+  },
   {
    "id": "69ff854396873d1a",
    "strada": "A24 Roma-Teramo",
@@ -24,53 +256,6 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
-  },
-  {
-   "id": "c5b3de322dcbfb94",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "perdita di carico dalle 19:18 del 9 dicembre 2026 tra Svincolo Genova Aeroporto e Svincolo Genova Pegli in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-09T18:38:00Z",
-   "lat": 44.42433,
-   "lon": 8.86752,
-   "da": "Genova Aeroporto",
-   "lat2": 44.42974,
-   "lon2": 8.8215,
-   "a": "Genova Pegli",
-   "km": 4.4,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
-   "id": "bca035c8939f451f",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 18:11 del 9 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Recco in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-09T18:38:00Z",
-   "lat": 44.39564,
-   "lon": 9.01026,
-   "da": "Genova Nervi",
-   "lat2": 44.37668,
-   "lon2": 9.14547,
-   "a": "Recco",
-   "km": 13.1,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
-   "id": "52b0eca96afcac75",
-   "strada": "A14 Ramo Casalecchio",
-   "testo": "veicolo fermo o in avaria dalle 19:30 del 9 dicembre 2026 tra Svincolo Bologna Casalecchio e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-09T18:38:00Z",
-   "lat": 44.48958,
-   "lon": 11.26905,
-   "da": "Bologna Casalecchio",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "e4b3828d6f239e8d",
@@ -151,13 +336,6 @@
    "dir": "Genova"
   },
   {
-   "id": "4d4e53b7e2d1411b",
-   "strada": "A14 Ramo Casalecchio",
-   "testo": "code causa traffico congestionato dalle 18:58 del 9 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
-   "tipo": "code",
-   "quando": "2026-12-09T18:36:00Z"
-  },
-  {
    "id": "3395f8f029ab29c1",
    "strada": "A7 Milano-Genova",
    "testo": "veicolo in avaria tra Allacciamento Diramazione Predosa-Bettole e Svincolo Tortona in direzione Milano",
@@ -173,13 +351,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "af623b221c0066de",
-   "strada": "SS336 Dell aeroporto Della Malpensa",
-   "testo": "traffico rallentato causa incidente a Incrocio Gallarate - SS341 Gallaratese in direzione Incrocio Casello Busto Arsizio A8 Milano-Varese",
-   "tipo": "incidente",
-   "quando": "2026-12-09T18:35:00Z"
   },
   {
    "id": "8c29a4b2dcef2fd2",
@@ -230,19 +401,6 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
-  },
-  {
-   "id": "a735f9341835a5f5",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "code causa viabilità esterna non riceve dalle 19:32 del 9 dicembre 2026 a Svincolo Ginestra Fiorentina in direzione da Firenze",
-   "tipo": "code",
-   "quando": "2026-12-09T18:33:00Z",
-   "lat": 43.71198,
-   "lon": 11.05685,
-   "da": "Ginestra Fiorentina",
-   "dirlat": 41.9271375,
-   "dirlon": 12.7340204,
-   "dir": "da Firenze"
   },
   {
    "id": "631640985a3ae435",
@@ -375,13 +533,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "344f57ba0bd5cc81",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "veicolo in avaria a Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana in direzione Svincolo Lecco",
-   "tipo": "altro",
-   "quando": "2026-12-09T18:30:00Z"
-  },
-  {
    "id": "b9d396a4f0970a46",
    "strada": "A1 Firenze-Roma",
    "testo": "personale su strada dalle 19:28 del 9 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro",
@@ -478,23 +629,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "cc0954edf4c55734",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 19:21 del 9 dicembre 2026 tra Svincolo Bergamo e Svincolo Dalmine in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-09T18:27:00Z",
-   "lat": 45.73836,
-   "lon": 9.75989,
-   "da": "Bergamo",
-   "lat2": 45.6476,
-   "lon2": 9.62611,
-   "a": "Dalmine",
-   "km": 17.4,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aa78230af9103a45",
    "strada": "A14 Bologna-Ancona",
    "testo": "traffico rallentato causa traffico intenso dalle 19:24 del 9 dicembre 2026 tra Allacciamento A13 Bologna-Padova e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
@@ -569,24 +703,6 @@
    "dir": "Aosta"
   },
   {
-   "id": "b105ca8a128595a3",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo fermo o in avaria dalle 19:17 del 9 dicembre 2026 tra Svincolo Genova Pegli e Svincolo Genova Voltri in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-09T18:22:00Z",
-   "lat": 44.42974,
-   "lon": 8.8215,
-   "da": "Genova Pegli",
-   "lat2": 44.40726,
-   "lon2": 8.9338624,
-   "a": "Genova Voltri",
-   "indicativo": true,
-   "km": 11.1,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "48ccf93fa0c0444a",
    "strada": "A14 Bari-Taranto",
    "testo": "veicolo fermo o in avaria dalle 19:19 del 9 dicembre 2026 tra Incrocio SP117 - Buscate-Cuggiono e Svincolo Taranto in direzione Taranto",
@@ -628,13 +744,6 @@
    "dirlat": 45.8399103,
    "dirlon": 8.754179,
    "dir": "Varese"
-  },
-  {
-   "id": "fb5fb1ff3416584d",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "ciclisti sulla strada tra Svincolo SP3 Brugherio: Cologno M. Nord e Svincolo SP113 Cernusco Sul Naviglio in direzione Svincolo Lecco",
-   "tipo": "altro",
-   "quando": "2026-12-09T18:19:00Z"
   },
   {
    "id": "4bad6c2e0b39256d",
@@ -738,23 +847,6 @@
    "indicativo": true
   },
   {
-   "id": "ff204a1b0e1b5487",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 19:13 del 9 dicembre 2026 tra Svincolo Firenze Impruneta e Svincolo Firenze Sud in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-09T18:15:00Z",
-   "lat": 43.72306,
-   "lon": 11.22488,
-   "da": "Firenze Impruneta",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 6.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "c89313a038a0d747",
    "strada": "A14 Pescara-Bari",
    "testo": "personale su strada causa ripristino incidente dalle 19:13 del 9 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Vasto Nord-Casalbordino in direzione Pescara",
@@ -803,19 +895,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "7a9bc814a83b4ba9",
-   "strada": "A7 Milano-Genova",
-   "testo": "incidente a Svincolo Binasco in direzione Genova",
-   "tipo": "incidente",
-   "quando": "2026-12-09T18:14:00Z",
-   "lat": 45.3386,
-   "lon": 9.09763,
-   "da": "Binasco",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "21dc05320d6ceb6f",
    "strada": "SS51 Di Alemagna",
    "testo": "senso unico alternato causa lavori dalle 22:00 del 16 alle 06:00 del 18 dicembre 2026 tra Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e Incrocio Valle Di Cadore",
@@ -853,41 +932,11 @@
    "a": "Pizzo Calabro"
   },
   {
-   "id": "5cf2242ee2ee7a69",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 19:10 del 9 dicembre 2026 tra Svincolo Attigliano e Svincolo Orvieto in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-09T18:11:00Z",
-   "lat": 42.50959,
-   "lon": 12.29278,
-   "da": "Attigliano",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 30.9,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "9de621df6f315460",
    "strada": "SS202 Triestina",
    "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 10 alle 17:00 del 11 dicembre 2026 tra Incrocio Cattinara - SS15 Racc Via Flavia e Incrocio Grandi Motori-St. Dorligo in direzione Incrocio Trieste-Molo Vii",
    "tipo": "lavori",
    "quando": "2026-12-09T18:11:00Z"
-  },
-  {
-   "id": "2906052a791464ed",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 19:08 del 9 dicembre 2026 tra Svincolo Cormano e Svincolo Sesto San Giovanni-Viale Zara in direzione Brescia",
-   "tipo": "incidente",
-   "quando": "2026-12-09T18:10:00Z",
-   "lat": 45.5381,
-   "lon": 9.16661,
-   "da": "Cormano",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "d5ad803d380ef552",
@@ -1038,24 +1087,6 @@
    "quando": "2026-12-09T18:00:00Z"
   },
   {
-   "id": "fdb8df4e87729c10",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "code causa veicolo fermo o in avaria dalle 18:57 del 9 dicembre 2026 tra Svincolo San Miniato Basso e Svincolo Empoli Ovest in direzione Firenze",
-   "tipo": "code",
-   "quando": "2026-12-09T17:58:00Z",
-   "lat": 43.6928368,
-   "lon": 10.8430038,
-   "da": "San Miniato Basso",
-   "lat2": 43.70695,
-   "lon2": 10.89284,
-   "a": "Empoli Ovest",
-   "indicativo": true,
-   "km": 5.2,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "a715c9c78f0e0661",
    "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
    "testo": "veicolo fermo o in avaria dalle 18:56 del 9 dicembre 2026 a Svincolo San Miniato Basso in direzione da Firenze",
@@ -1195,35 +1226,6 @@
    "testo": "senso unico alternato causa lavori di manutenzione dalle 08:00 del 30 novembre 2026 alle 17:00 del 22 dicembre 2026 tra Incrocio Variante Di Castello Lavazzo e Incrocio Variante Di Termine Di Cadore",
    "tipo": "lavori",
    "quando": "2026-12-09T17:49:00Z"
-  },
-  {
-   "id": "3728377f9caf1c38",
-   "strada": "Genova Piazza della Vittoria",
-   "testo": "impianto semaforico non funzionante correttamente a Piazza della Vittoria",
-   "tipo": "altro",
-   "quando": "2026-12-09T17:47:00Z"
-  },
-  {
-   "id": "560a42674c469d50",
-   "strada": "SS652 Di Fondo Valle Sangro",
-   "testo": "mezzi spargisale in azione tra 211 m dopo Incrocio Rionero Sannitico - SS17 e 2,357 km prima di Incrocio Quadri",
-   "tipo": "altro",
-   "quando": "2026-12-09T17:45:00Z",
-   "lat": 41.717726,
-   "lon": 14.1243377,
-   "da": "Rionero Sannitico - SS17",
-   "lat2": 41.91699,
-   "lon2": 14.2906,
-   "a": "Quadri",
-   "indicativo": true,
-   "km": 31.3
-  },
-  {
-   "id": "181527fa52b6715d",
-   "strada": "SS11 Padana Superiore",
-   "testo": "senso unico alternato causa lavori dalle 08:00 del 11 alle 17:00 del 19 dicembre 2026 tra Incrocio Peschiera Del Garda A4 Torino-Trieste e Incrocio Verona Nord - SS12 Abetone E Brennero",
-   "tipo": "lavori",
-   "quando": "2026-12-09T17:45:00Z"
   },
   {
    "id": "aspi551157",
@@ -6939,27 +6941,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi1010943",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Svincolo Di Baveno - Sv.Gravellona Toce-Ss34 Lago Maggiore (dal km 192.5 al km 193.1) in direzione Gravellona Toce: corsia unica (segnaletica verticale), limite 60 km/h · dal 09/12 14:00 al 09/12 20:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-09T13:00+00:00",
-   "fine": "2026-12-09T19:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.9331190824542,
-   "lon": 8.46319216326246,
-   "da": "Svincolo Di Baveno - Sv.Gravellona Toce-Ss34 Lago Maggiore",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.9340409088166,
-   "lon2": 8.45709188562771,
-   "km": 0.6,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
    "id": "aspi754163",
    "strada": "A16 Napoli-Canosa (Autostrade)",
    "testo": "cantiere tra Lacedonia - Lacedonia (dal km 120.8 al km 118.8) in direzione Napoli: corsia unica (viadotto o ponte altre cause), limite 60 km/h · dal 06/12 20:00 al 09/12 20:00",
@@ -6979,27 +6960,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi1010945",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Svincolo Di Baveno - Svincolo Di Carpugnino (dal km 189.2 al km 187.0) in direzione Genova Voltri: corsia unica (segnaletica verticale), limite 60 km/h · dal 09/12 14:00 al 09/12 20:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-09T13:00+00:00",
-   "fine": "2026-12-09T19:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.9111940939554,
-   "lon": 8.48658111861472,
-   "da": "Svincolo Di Baveno - Svincolo Di Carpugnino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.8974262608647,
-   "lon2": 8.50524613751836,
-   "km": 2.2,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
   },
   {
    "id": "aspi754041",
@@ -9356,11 +9316,11 @@
   {
    "id": "aspi556648",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Vasto Nord-Casalbordino - Lanciano (dal km 425.8 al km 421.1) in direzione Autostrada Milano-Napoli: deviazione a 1 corsia (riqualifica spartitraffico), limite 40 km/h · dal 09/12 20:00 al 10/12 07:00",
+   "testo": "cantiere tra Vasto Nord-Casalbordino - Lanciano (dal km 425.8 al km 421.1) in direzione Autostrada Milano-Napoli: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 09/12 20:00 al 10/12 07:00",
    "tipo": "lavori",
    "inizio": "2026-12-09T19:00+00:00",
    "fine": "2026-12-10T06:00+00:00",
-   "corsie": "deviazione a 1 corsia",
+   "corsie": "corsia unica",
    "lat": 42.2045531855687,
    "lon": 14.5353999031926,
    "da": "Vasto Nord-Casalbordino - Lanciano",
@@ -9692,11 +9652,11 @@
   {
    "id": "aspi556856",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Pedaso - San Benedetto Del Tronto (dal km 300.9 al km 307.0) in direzione Taranto: deviazione a 1 corsia (viadotto o ponte giunti), limite 40 km/h · dal 09/12 20:00 al 10/12 06:00",
+   "testo": "cantiere tra Pedaso - San Benedetto Del Tronto (dal km 300.9 al km 307.0) in direzione Taranto: corsia unica (viadotto o ponte giunti), limite 40 km/h · dal 09/12 20:00 al 10/12 06:00",
    "tipo": "lavori",
    "inizio": "2026-12-09T19:00+00:00",
    "fine": "2026-12-10T05:00+00:00",
-   "corsie": "deviazione a 1 corsia",
+   "corsie": "corsia unica",
    "lat": 42.9866653940752,
    "lon": 13.8615944095141,
    "da": "Pedaso - San Benedetto Del Tronto",
