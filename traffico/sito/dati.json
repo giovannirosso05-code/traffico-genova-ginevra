@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T01:26+00:00",
+ "aggiornato": "2026-12-09T01:41+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,114 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f0f66f447f708f94",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "incidente dalle 02:36 del 9 dicembre 2026 tra Svincolo Grottammare e Svincolo San Benedetto Del Tronto in direzione Pescara",
+   "tipo": "incidente",
+   "quando": "2026-12-09T01:38:00Z",
+   "lat": 42.9823,
+   "lon": 13.8621,
+   "da": "Grottammare",
+   "lat2": 42.89536,
+   "lon2": 13.89621,
+   "a": "San Benedetto Del Tronto",
+   "km": 12.1,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "d6081a6627928ff1",
+   "strada": "SS106 Jonica",
+   "testo": "incidente a Incrocio Lido Azzurro in direzione Incrocio Reggio Calabria - SS18 Tirrena Inferiore",
+   "tipo": "incidente",
+   "quando": "2026-12-09T01:35:00Z"
+  },
+  {
+   "id": "d95369632d2eebff",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicoli lenti dalle 02:33 del 9 dicembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Avellino Ovest in direzione Napoli",
+   "tipo": "meteo",
+   "quando": "2026-12-09T01:35:00Z",
+   "lat2": 40.91423,
+   "lon2": 14.74741,
+   "a": "Avellino Ovest",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "da5c702ec612d66b",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "perdita di carico dalle 02:04 del 9 dicembre 2026 tra Svincolo Prato Est e Svincolo Prato Ovest in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-09T01:33:00Z",
+   "lat": 43.85342,
+   "lon": 11.11794,
+   "da": "Prato Est",
+   "lat2": 43.87863,
+   "lon2": 11.03288,
+   "a": "Prato Ovest",
+   "km": 8.8,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "131640aabe0bdb0d",
+   "strada": "SS471 Di Leonessa",
+   "testo": "mezzi spargisale in azione tra 4,124 km dopo Incrocio Monteleone Di Spoleto e Incrocio Posta - SS4 Via Salaria",
+   "tipo": "altro",
+   "quando": "2026-12-09T01:31:00Z",
+   "lat": 42.6510059,
+   "lon": 12.9515599,
+   "da": "Monteleone Di Spoleto",
+   "lat2": 42.5307386,
+   "lon2": 13.1010521,
+   "a": "Posta - SS4 Via Salaria",
+   "indicativo": true,
+   "km": 21.8
+  },
+  {
+   "id": "4e292e7fcafe06db",
+   "strada": "SS4 Via Salaria",
+   "testo": "mezzi spargisale in azione tra 141 m dopo Incrocio Santa Rufina e 2,631 km prima di Incrocio Santa Croce",
+   "tipo": "altro",
+   "quando": "2026-12-09T01:29:00Z",
+   "lat": 42.39363,
+   "lon": 12.92305,
+   "da": "Santa Rufina",
+   "lat2": 41.38907,
+   "lon2": 14.72773,
+   "a": "Santa Croce",
+   "km": 223.8
+  },
+  {
+   "id": "28ae4b5cb6d74135",
+   "strada": "SS260 Picente",
+   "testo": "mezzi spargisale in azione tra 3,278 km dopo Incrocio Aringo e Incrocio Ponte Scandarello - SS4 Salaria",
+   "tipo": "altro",
+   "quando": "2026-12-09T01:27:00Z",
+   "lat": 42.5553606,
+   "lon": 13.2671757,
+   "da": "Aringo",
+   "indicativo": true
+  },
+  {
+   "id": "49aa9f2e3500806a",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 02:25 alle 03:10 del 9 dicembre 2026 tra Svincolo Grottaminarda e Svincolo Lacedonia",
+   "tipo": "lavori",
+   "quando": "2026-12-09T01:26:00Z",
+   "lat": 41.06379,
+   "lon": 15.0608,
+   "da": "Grottaminarda",
+   "lat2": 41.08162,
+   "lon2": 15.3585,
+   "a": "Lacedonia",
+   "km": 30.0
+  },
   {
    "id": "89a38e3af7fd29e7",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
@@ -39,19 +147,6 @@
    "lon2": 13.86504,
    "a": "Sulmona-Pratola Peligna",
    "km": 45.4
-  },
-  {
-   "id": "2e342c4625316205",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 01:18 del 9 dicembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Avellino Est in direzione Napoli",
-   "tipo": "meteo",
-   "quando": "2026-12-09T01:17:00Z",
-   "lat2": 40.94849,
-   "lon2": 14.83345,
-   "a": "Avellino Est",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "5f9f4c00ad5b0664",
@@ -90,23 +185,6 @@
    "testo": "mezzi spargisale in azione tra 1,515 km dopo Incrocio Casello Avellino Est A16 Napoli-Canosa e 528 m prima di Incrocio Bagnoli Irpino",
    "tipo": "altro",
    "quando": "2026-12-09T01:11:00Z"
-  },
-  {
-   "id": "da5c702ec612d66b",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "perdita di carico dalle 02:04 del 9 dicembre 2026 tra Svincolo Prato Est e Svincolo Prato Ovest in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-09T01:06:00Z",
-   "lat": 43.85342,
-   "lon": 11.11794,
-   "da": "Prato Est",
-   "lat2": 43.87863,
-   "lon2": 11.03288,
-   "a": "Prato Ovest",
-   "km": 8.8,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "ed4fa95a86a82f17",
@@ -200,20 +278,6 @@
    "indicativo": true
   },
   {
-   "id": "496d56c238e34678",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 01:37 del 9 dicembre 2026 tra Svincolo Pozzuoli-Via Campana e Barriera Napoli Ovest in direzione allacciamento diramazione Capodichino",
-   "tipo": "altro",
-   "quando": "2026-12-09T00:44:00Z",
-   "lat": 40.83934,
-   "lon": 14.11447,
-   "da": "Pozzuoli-Via Campana",
-   "lat2": 40.8721065,
-   "lon2": 14.2810645,
-   "a": "Napoli Ovest",
-   "km": 17.4
-  },
-  {
    "id": "4dd0707b71cc0919",
    "strada": "SS87 Sannitica",
    "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
@@ -230,20 +294,6 @@
    "testo": "mezzi spargisale in azione dalle 01:30 del 9 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
    "tipo": "altro",
    "quando": "2026-12-09T00:32:00Z"
-  },
-  {
-   "id": "a4538a27a77c6666",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "materiali dispersi a Svincolo Sanremo Ovest in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-09T00:32:00Z",
-   "lat": 43.8170397,
-   "lon": 7.7750646,
-   "da": "Sanremo Ovest",
-   "indicativo": true,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "e446fcdcc3bca67b",
@@ -374,13 +424,6 @@
    "km": 16.7
   },
   {
-   "id": "b8c6ca8406bfbe05",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "code per 1 km causa incidente tra Svincolo Lambrate: Melzo - Dogana Segrate e Svincolo Gobba: Treviglio-Vimodrone in direzione Svincolo Lecco",
-   "tipo": "incidente",
-   "quando": "2026-12-08T23:45:00Z"
-  },
-  {
    "id": "0326ce9bbea219ea",
    "strada": "A25 Torano-Pescara",
    "testo": "vento forte dalle 00:21 del 9 dicembre 2026 tra Svincolo Bussi-Popoli e Svincolo Casauria-Torre De Passeri",
@@ -418,13 +461,6 @@
    "lon": 14.0274076,
    "da": "S.Eufemia A Maiella",
    "indicativo": true
-  },
-  {
-   "id": "5b760953048e6fda",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "incidente tra Svincolo Lambrate: Melzo - Dogana Segrate e Svincolo Gobba: Treviglio-Vimodrone in direzione Svincolo Lecco",
-   "tipo": "incidente",
-   "quando": "2026-12-08T23:11:00Z"
   },
   {
    "id": "6f91c36b8fb44752",
@@ -882,21 +918,6 @@
    "dir": "SS527 Bustese"
   },
   {
-   "id": "f54f27e69eaffcb3",
-   "strada": "SS145 Sorrentina",
-   "testo": "traffico rallentato tra 3,93 km dopo Incrocio Marina Di Puolo e 2,112 km prima di Incrocio S.Agata Sui Due Golfi",
-   "tipo": "code",
-   "quando": "2026-12-08T19:19:00Z",
-   "lat": 40.6263968,
-   "lon": 14.3453687,
-   "da": "Marina Di Puolo",
-   "lat2": 40.6083753,
-   "lon2": 14.3733561,
-   "a": "S.Agata Sui Due Golfi",
-   "indicativo": true,
-   "km": 3.7
-  },
-  {
    "id": "73400a122ca9671f",
    "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
    "testo": "senso unico alternato causa lavori dalle 07:00 del 1 ottobre 2026 alle 18:00 del 16 dicembre 2026 tra Incrocio Pescara del Tronto e Incrocio Capodacqua",
@@ -991,82 +1012,6 @@
    "dir": "Perugia"
   },
   {
-   "id": "ea39045254520b68",
-   "strada": "SS398 Via Val Di Cornia",
-   "testo": "mezzi spargisale in azione tra Incrocio Monterotondo Maritt. - SS439 Sarzanese Val. e 400 m prima di Incrocio Montegemoli",
-   "tipo": "altro",
-   "quando": "2026-12-08T18:29:00Z",
-   "lat2": 43.3328859,
-   "lon2": 10.7921024,
-   "a": "Montegemoli",
-   "indicativo": true
-  },
-  {
-   "id": "f3f138055223185c",
-   "strada": "SS439 Sarzanese Valdera",
-   "testo": "mezzi spargisale in azione tra 354 m dopo Incrocio Saline Di Volterra - SS68 Di Val Cecina e 90 m prima di Incrocio SP158",
-   "tipo": "altro",
-   "quando": "2026-12-08T18:23:00Z",
-   "lat": 43.3599225,
-   "lon": 10.8093892,
-   "da": "Saline Di Volterra - SS68 Di Val Cecina",
-   "indicativo": true
-  },
-  {
-   "id": "489eded3dcd7bfb9",
-   "strada": "SS83 Marsicana",
-   "testo": "mezzi spargisale in azione tra 839 m dopo Incrocio Gioia Dei Marsi e 1,22 km prima di Incrocio Alfedena",
-   "tipo": "altro",
-   "quando": "2026-12-08T18:23:00Z",
-   "lat": 42.3550585,
-   "lon": 13.3901736,
-   "da": "Gioia Dei Marsi",
-   "indicativo": true
-  },
-  {
-   "id": "560a42674c469d50",
-   "strada": "SS652 Di Fondo Valle Sangro",
-   "testo": "mezzi spargisale in azione tra 211 m dopo Incrocio Rionero Sannitico - SS17 e 2,357 km prima di Incrocio Quadri",
-   "tipo": "altro",
-   "quando": "2026-12-08T18:21:00Z",
-   "lat": 41.717726,
-   "lon": 14.1243377,
-   "da": "Rionero Sannitico - SS17",
-   "lat2": 41.91699,
-   "lon2": 14.2906,
-   "a": "Quadri",
-   "indicativo": true,
-   "km": 31.3
-  },
-  {
-   "id": "5a4ee10a329ef3ce",
-   "strada": "SS83 Marsicana",
-   "testo": "mezzi spargisale in azione tra 9,169 km dopo Incrocio Valico Di Forca Barrea e Incrocio Ponte Zittola - SS17 Dell app. Abruzzese",
-   "tipo": "altro",
-   "quando": "2026-12-08T18:19:00Z"
-  },
-  {
-   "id": "d374a5295d5d82c5",
-   "strada": "SS5 Via Tiburtina Valeria",
-   "testo": "mezzi spargisale in azione tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
-   "tipo": "altro",
-   "quando": "2026-12-08T18:17:00Z"
-  },
-  {
-   "id": "302769d6a21a2665",
-   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
-   "testo": "traffico rallentato a Incrocio Limone in direzione Incrocio Moncalieri - SS29 Del Colle Di Cadibona",
-   "tipo": "code",
-   "quando": "2026-12-08T17:55:00Z",
-   "lat": 45.5745375,
-   "lon": 10.4550721,
-   "da": "Limone",
-   "indicativo": true,
-   "dirlat": 42.9528022,
-   "dirlon": 13.8686474,
-   "dir": "SS29 Del Colle Di Cadibona"
-  },
-  {
    "id": "2e1ed9e120efadb3",
    "strada": "A15 Parma-La Spezia",
    "testo": "lavori tra 8,75 km prima di Allacciamento A12 Genova-Rosignano e 16,2 km dopo Svincolo Pontremoli in direzione Parma",
@@ -1131,17 +1076,6 @@
    "quando": "2026-12-08T17:39:00Z"
   },
   {
-   "id": "7680efbf2e38769e",
-   "strada": "SS614 Della Maielletta",
-   "testo": "mezzi spargisale in azione tra Incrocio Pretoro - SS539 Di Manoppello e 600 m prima di Incrocio Blokhaus",
-   "tipo": "altro",
-   "quando": "2026-12-08T17:21:00Z",
-   "lat": 42.2203563,
-   "lon": 14.1445229,
-   "da": "Pretoro - SS539 Di Manoppello",
-   "indicativo": true
-  },
-  {
    "id": "c56679fea334c417",
    "strada": "SP43(BZ) Passo Furcia",
    "testo": "tratto chiuso causa lavori dalle 08:00 alle 16:00 del 9 dicembre 2026 tra Incrocio SP61-Valdaora di Mezzo e Incrocio Casola",
@@ -1153,37 +1087,144 @@
    "indicativo": true
   },
   {
-   "id": "ee6901c8348bfddf",
-   "strada": "SS4 Via Salaria",
-   "testo": "mezzi spargisale in azione tra 2,043 km dopo Incrocio Picciame Di Posta e 4,633 km prima di Incrocio Arquata Del Tronto",
-   "tipo": "altro",
-   "quando": "2026-12-08T17:09:00Z",
-   "lat2": 41.9404555,
-   "lon2": 12.585901,
-   "a": "Arquata Del Tronto",
-   "indicativo": true
+   "id": "2445ee2f065cae18",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 8,6 km prima di Svincolo Pontremoli e 12,8 km dopo Svincolo Berceto in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-08T16:29:00Z",
+   "lat": 44.35359,
+   "lon": 9.89669,
+   "da": "Pontremoli",
+   "lat2": 44.50691,
+   "lon2": 9.9492,
+   "a": "Berceto",
+   "km": 21.1,
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
   },
   {
-   "id": "560a42674c469d50",
-   "strada": "SS652 Di Fondo Valle Sangro",
-   "testo": "mezzi spargisale in azione tra 211 m dopo Incrocio Rionero Sannitico - SS17 e 2,357 km prima di Incrocio Quadri",
+   "id": "2ae571fdcf874d7f",
+   "strada": "A58 Teem Tangenziale Esterna",
+   "testo": "chiusura nodo causa lavori dalle 22:00 del 10 alle 05:00 del 11 dicembre 2026 a Svincolo A1 - Milano - Napoli in direzione Svincolo A1 - Milano - Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T14:46:00Z"
+  },
+  {
+   "id": "50226bec3df0c68f",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 14:00 alle 18:00 del 10 dicembre 2026 tra Allacciamento Salerno-Avellino e Area di servizio Salerno in direzione Nord",
+   "tipo": "lavori",
+   "quando": "2026-12-08T12:27:00Z",
+   "lat2": 40.68532,
+   "lon2": 14.76141,
+   "a": "Salerno",
+   "dirlat": 46.0487586,
+   "dirlon": 10.0613499,
+   "dir": "Nord"
+  },
+  {
+   "id": "cbbcba6f4c02f3b4",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori in uscita a Svincolo Aulla in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-08T12:18:00Z",
+   "lat": 44.2201,
+   "lon": 9.95831,
+   "da": "Aulla",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "0f4fcc8b4603b834",
+   "strada": "A1 Firenze-Roma",
+   "testo": "animali sulla strada dalle 10:52 del 8 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
    "tipo": "altro",
-   "quando": "2026-12-08T17:07:00Z",
-   "lat": 41.717726,
-   "lon": 14.1243377,
-   "da": "Rionero Sannitico - SS17",
-   "lat2": 41.91699,
-   "lon2": 14.2906,
-   "a": "Quadri",
+   "quando": "2026-12-08T10:41:00Z",
+   "lat": 42.44882,
+   "lon": 12.34699,
+   "da": "Orte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 15.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "444083245407f3af",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "impianto di distribuzione carburante chiuso dalle 10:15 del 8 dicembre 2026 a Area di servizio Bevano in direzione Ancona",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T09:17:00Z",
+   "lat": 44.21532,
+   "lon": 12.18021,
+   "da": "Bevano",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "8c072e8e266d2350",
+   "strada": "Roma Via Nola",
+   "testo": "strada chiusa causa lavori dalle 07:00 del 4 dicembre 2026 tra Viale Carlo Felice e Viale Castrense",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T08:07:00Z",
+   "lat": 41.8871671,
+   "lon": 12.5116755,
+   "da": "Viale Carlo Felice",
+   "lat2": 41.8873605,
+   "lon2": 12.5166155,
+   "a": "Viale Castrense",
    "indicativo": true,
-   "km": 31.3
+   "km": 0.5
   },
   {
-   "id": "ae4ead18e0fb3d53",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 3,592 km dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 666 m prima di Incrocio Vodo Di Cadore",
-   "tipo": "altro",
-   "quando": "2026-12-08T17:07:00Z"
+   "id": "5b3b82e77712a6e9",
+   "strada": "Roma Via Federico Patetta",
+   "testo": "strada chiusa causa lavori dalle 00:01 del 7 alle 23:59 del 14 dicembre 2026 tra Via Ettore Stampini e Via Nostra Signora di Lourdes",
+   "tipo": "chiusura",
+   "quando": "2026-12-08T08:01:00Z",
+   "lat": 41.9041122,
+   "lon": 12.4357721,
+   "da": "Via Ettore Stampini",
+   "lat2": 41.9027145,
+   "lon2": 12.429655,
+   "a": "Via Nostra Signora di Lourdes",
+   "indicativo": true,
+   "km": 0.6
+  },
+  {
+   "id": "453446b9c5280bdd",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
+   "tipo": "lavori",
+   "quando": "2026-12-08T07:00:00Z",
+   "lat2": 44.82158,
+   "lon2": 10.20626,
+   "a": "Parma Ovest",
+   "dirlat": 44.238366,
+   "dirlon": 9.6912326,
+   "dir": "La Spezia"
+  },
+  {
+   "id": "a6e10271a45afa29",
+   "strada": "A20 Messina-Palermo",
+   "testo": "scambio di carreggiata causa lavori dalle 22:30 del 8 alle 06:00 del 12 dicembre 2026 tra Svincolo Castelbuono e Svincolo Cefalu in direzione Palermo",
+   "tipo": "lavori",
+   "quando": "2026-12-08T04:55:00Z",
+   "lat": 38.01207,
+   "lon": 14.11599,
+   "da": "Castelbuono",
+   "lat2": 38.0245,
+   "lon2": 13.97264,
+   "a": "Cefalu",
+   "km": 15.2,
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
   },
   {
    "id": "aspi551157",
