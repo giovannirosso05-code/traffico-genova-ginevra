@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T02:26+00:00",
+ "aggiornato": "2026-12-09T02:41+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,46 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "bc1d78db44c6c4aa",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 03:35 del 9 dicembre 2026 a Svincolo Prato Ovest in direzione da Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-09T02:38:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest",
+   "dirlat": 41.8774661,
+   "dirlon": 12.537525,
+   "dir": "da Pisa"
+  },
+  {
+   "id": "0751551c1d8e4a8c",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "segnalazione ostacolo a Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-09T02:36:00Z"
+  },
+  {
+   "id": "7d7c8de49b74679c",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "materiali dispersi al casello a Barriera Di Ventimiglia in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-09T02:32:00Z",
+   "lat": 43.80098,
+   "lon": 7.59639,
+   "da": "Ventimiglia",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "78639624391c998d",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "veicolo in avaria a Svincolo Bagnara Calabra in direzione Allacciamento Fisciano - A30-RA02",
+   "tipo": "altro",
+   "quando": "2026-12-09T02:31:00Z"
+  },
   {
    "id": "f0f66f447f708f94",
    "strada": "A14 Ancona-Pescara",
@@ -50,23 +90,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "092411b66ddb7d71",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code a tratti per 1 km causa carico eccezionale tra 396 m prima di Svincolo Orco Feglino e 5,295 km dopo Svincolo Spotorno in direzione Genova",
-   "tipo": "code",
-   "quando": "2026-12-09T02:16:00Z",
-   "lat": 44.21392,
-   "lon": 8.32199,
-   "da": "Orco Feglino",
-   "lat2": 44.22812,
-   "lon2": 8.39258,
-   "a": "Spotorno",
-   "km": 7.0,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "e708dc9450171d18",
    "strada": "SS658 S.S.V. Melfi-Potenza",
    "testo": "mezzi spargisale in azione tra Incrocio St. Vaglio Basilicata - SS7 E SS407 Basentana e 5,063 km prima di Incrocio Melfi - SS401",
@@ -76,19 +99,6 @@
    "lon2": 15.6391909,
    "a": "Melfi - SS401",
    "indicativo": true
-  },
-  {
-   "id": "879ca32a8e581347",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:42 del 8 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo SS33 Del Sempione in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-09T02:12:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "1ea92d76c1031e97",
@@ -169,19 +179,6 @@
    "lon2": 12.219426,
    "a": "S.Giuseppe",
    "indicativo": true
-  },
-  {
-   "id": "9a5a06ec73ad1c41",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 02:55 alle 03:40 del 9 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Genova Est in direzione Livorno",
-   "tipo": "lavori",
-   "quando": "2026-12-09T01:57:00Z",
-   "lat2": 44.43707,
-   "lon2": 8.94385,
-   "a": "Genova Est",
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "5f9f4c00ad5b0664",
@@ -642,23 +639,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "bf7392f2cb7ba731",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 22:44 del 8 dicembre 2026 tra Svincolo Sesto Calende-Vergiate e Allacciamento A26 Ge Voltri-Gravellona T.",
-   "tipo": "altro",
-   "quando": "2026-12-08T21:46:00Z",
-   "lat": 45.71817,
-   "lon": 8.66785,
-   "da": "Sesto Calende-Vergiate"
-  },
-  {
-   "id": "d0c8d1b25a855f0a",
-   "strada": "A26 Diramazione Stroppiana-Santhia",
-   "testo": "mezzi spargisale in azione dalle 22:43 del 8 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5 in direzione autostrada Torino-Trieste",
-   "tipo": "altro",
-   "quando": "2026-12-08T21:46:00Z"
   },
   {
    "id": "a5187ba60fa42536",
@@ -1207,6 +1187,13 @@
    "testo": "senso unico alternato causa lavori dalle 00:00 del 9 alle 23:59 del 31 dicembre 2026 tra SP107 e SP107",
    "tipo": "lavori",
    "quando": "2026-12-08T00:20:00Z"
+  },
+  {
+   "id": "fb71494139468bb9",
+   "strada": "SS43dir Diramazione Della Val Di Non",
+   "testo": "tratto chiuso causa lavori dalle 07:00 del 14 alle 18:00 del 15 dicembre 2026 tra Incrocio Cavareno - SS43 Dir/A Della Val Di Non e Incrocio Sarnonico - SS42 Del Tonale E Della Mendola",
+   "tipo": "chiusura",
+   "quando": "2026-12-07T23:53:00Z"
   },
   {
    "id": "aspi551157",
