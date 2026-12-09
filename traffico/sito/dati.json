@@ -1,43 +1,73 @@
 {
- "aggiornato": "2026-12-09T23:26+00:00",
+ "aggiornato": "2026-12-09T23:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (433 cantieri)",
-  "Francia": "ok (348 eventi)",
+  "Autostrade (cantieri)": "ok (430 cantieri)",
+  "Francia": "ok (346 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "08c86d9433e7af35",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo contromano dalle 00:23 del 10 dicembre 2026 tra Svincolo Trezzo e Svincolo Dalmine in direzione Brescia",
+   "id": "d565db974bbcae8e",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 00:37 del 10 dicembre 2026 tra Svincolo Ferentino e Svincolo Frosinone in direzione Napoli",
    "tipo": "altro",
-   "quando": "2026-12-09T23:25:00Z",
-   "lat": 45.59785,
-   "lon": 9.50707,
-   "da": "Trezzo",
-   "lat2": 45.6476,
-   "lon2": 9.62611,
-   "a": "Dalmine",
-   "km": 12.9,
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
+   "quando": "2026-12-09T23:39:00Z",
+   "lat": 41.64453,
+   "lon": 13.25583,
+   "da": "Ferentino",
+   "lat2": 41.6187,
+   "lon2": 13.31508,
+   "a": "Frosinone",
+   "km": 6.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
-   "id": "a357552ad4936392",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada causa lavori dalle 00:20 alle 01:05 del 10 dicembre 2026 tra Allacciamento A4 Torino-Trieste e Svincolo Padova Zona Industriale-Interporto in direzione Bologna",
+   "id": "3da2d89af082e556",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 00:33 alle 01:18 del 10 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Guidonia - Montecelio in direzione Napoli",
    "tipo": "lavori",
-   "quando": "2026-12-09T23:22:00Z",
-   "lat2": 45.3848726,
-   "lon2": 11.9305881,
-   "a": "Padova Zona Industriale-Interporto",
-   "indicativo": true,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
+   "quando": "2026-12-09T23:35:00Z",
+   "lat": 42.16898,
+   "lon": 12.61242,
+   "da": "Roma Nord",
+   "lat2": 41.97093,
+   "lon2": 12.69643,
+   "a": "Guidonia - Montecelio",
+   "km": 27.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "f209cd4dc928e37c",
+   "strada": "A13 Raccordo Porto Garibaldi",
+   "testo": "personale su strada causa lavori dalle 00:32 alle 01:17 del 10 dicembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo SS64 Porrettana in direzione Strada Statale 16 Adriatica",
+   "tipo": "lavori",
+   "quando": "2026-12-09T23:34:00Z"
+  },
+  {
+   "id": "00310ab424111836",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 00:31 alle 01:16 del 10 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
+   "tipo": "lavori",
+   "quando": "2026-12-09T23:33:00Z",
+   "lat": 40.94849,
+   "lon": 14.83345,
+   "da": "Avellino Est",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "6f22b2f8736c36ec",
+   "strada": "SS578 Salto Cicolana",
+   "testo": "mezzi spargisale in azione tra 5,832 km dopo Incrocio Casello Valle Del Salto A24 Roma-Teramo e 170 m prima di Incrocio Cappelle - SS5 Tiburtina Valeria",
+   "tipo": "altro",
+   "quando": "2026-12-09T23:31:00Z"
   },
   {
    "id": "c87cc1f89922e50e",
@@ -148,20 +178,6 @@
    "indicativo": true
   },
   {
-   "id": "e776ad0f623d41eb",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 00:10 alle 00:55 del 10 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara N. Citta S.Angelo in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-09T23:13:00Z",
-   "lat2": 42.5237485,
-   "lon2": 14.1328701,
-   "a": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "70f22f2a69bec36f",
    "strada": "A14 Pescara-Bari",
    "testo": "personale su strada causa lavori dalle 00:11 alle 00:56 del 10 dicembre 2026 tra Svincolo Molfetta e Svincolo Trani in direzione Pescara",
@@ -263,19 +279,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "502fe4eb9d1e0de4",
-   "strada": "R00 Raccordo Siena-Firenze",
-   "testo": "animali morti a Svincolo Colle Val D elsa Nord in direzione Raccordo Siena",
-   "tipo": "altro",
-   "quando": "2026-12-09T23:07:00Z",
-   "lat": 43.43791,
-   "lon": 11.14777,
-   "da": "Colle Val D elsa Nord",
-   "dirlat": 43.2403773,
-   "dirlon": 11.7243869,
-   "dir": "Raccordo Siena"
-  },
-  {
    "id": "5e18f33b9988faf7",
    "strada": "SS18 Tirrena Inferiore",
    "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
@@ -347,19 +350,6 @@
    "dir": "Pozzuoli"
   },
   {
-   "id": "0e0e1aed044a0f16",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada causa lavori dalle 00:00 alle 00:45 del 10 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Occhiobello in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-09T23:01:00Z",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "ed103b68ceed573f",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "mezzi spargisale in azione tra 3,814 km dopo Incrocio SP80 e 15,2 km prima di Incrocio Verona Nord - SS11 Padana Superiore",
@@ -378,23 +368,6 @@
    "dirlat": 45.5801845,
    "dirlon": 11.5096396,
    "dir": "tangenziale"
-  },
-  {
-   "id": "d5116d1273fefa52",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 23:53 del 9 alle 00:38 del 10 dicembre 2026 tra Svincolo Valmontone e Allacciamento Diramazione Roma Sud in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-09T22:54:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "km": 11.6,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "8678f85894422a19",
@@ -451,13 +424,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "730cba497a4d3497",
-   "strada": "SS9 Via Emilia",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra 31 m dopo Incrocio Piacenza - SS10 Padana Inferiore e Incrocio S.Giuliano Milanese",
-   "tipo": "code",
-   "quando": "2026-12-09T22:49:00Z"
   },
   {
    "id": "5c185faec87f7a71",
@@ -590,23 +556,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "a8ac3c2bbdbad7fa",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 23:27 del 9 dicembre 2026 tra Svincolo Arezzo e Svincolo Valdarno in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-09T22:28:00Z",
-   "lat": 43.42591,
-   "lon": 11.95163,
-   "da": "Arezzo",
-   "lat2": 43.54707,
-   "lon2": 11.55982,
-   "a": "Valdarno",
-   "km": 41.2,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "a348b5b0faaab018",
@@ -871,24 +820,6 @@
    "dirlat": 40.4194416,
    "dirlon": 15.3106085,
    "dir": "Salerno"
-  },
-  {
-   "id": "162a7bab0b7a740e",
-   "strada": "A7 Milano-Genova",
-   "testo": "perdita di carico dalle 22:57 del 9 dicembre 2026 tra Svincolo Vignole Borbera e Svincolo Isola Del Cantone in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-09T22:00:00Z",
-   "lat": 44.7099475,
-   "lon": 8.8912621,
-   "da": "Vignole Borbera",
-   "lat2": 44.64092,
-   "lon2": 8.95535,
-   "a": "Isola Del Cantone",
-   "indicativo": true,
-   "km": 11.0,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "96f449db92f315b2",
@@ -1344,6 +1275,52 @@
    "dirlat": 43.6187776,
    "dirlon": 13.5079218,
    "dir": "da Ancona"
+  },
+  {
+   "id": "112e6f4f2772b64e",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "rampa di accesso chiusa causa lavori dalle 22:18 del 9 alle 06:00 del 10 dicembre 2026 a Svincolo Cava De Tirreni in direzione Salerno",
+   "tipo": "chiusura",
+   "quando": "2026-12-09T21:20:00Z",
+   "lat": 40.71496,
+   "lon": 14.7025,
+   "da": "Cava De Tirreni",
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "4688a8b0b9821f35",
+   "strada": "A24 Roma-Teramo",
+   "testo": "uscita chiusa causa lavori dalle 22:05 del 9 alle 06:00 del 10 dicembre 2026 a Svincolo Teramo Est",
+   "tipo": "chiusura",
+   "quando": "2026-12-09T21:20:00Z",
+   "lat": 42.6639,
+   "lon": 13.7281,
+   "da": "Teramo Est"
+  },
+  {
+   "id": "b68b6c0eabffaafd",
+   "strada": "A24 Roma-Teramo",
+   "testo": "rampa di accesso chiusa causa lavori dalle 22:05 del 9 alle 06:00 del 10 dicembre 2026 a Svincolo Teramo Est",
+   "tipo": "chiusura",
+   "quando": "2026-12-09T21:19:00Z",
+   "lat": 42.6639,
+   "lon": 13.7281,
+   "da": "Teramo Est"
+  },
+  {
+   "id": "f41caffe3e2d8cc4",
+   "strada": "A4 Torino-Milano",
+   "testo": "lavori in uscita a Svincolo Santhia in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-09T21:18:00Z",
+   "lat": 45.38551,
+   "lon": 8.14222,
+   "da": "Santhia",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi551157",
@@ -5952,24 +5929,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "aspi854327",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Rimini Sud - Valle Rubicone (dal km 118.15 al km 115.5) in direzione Autostrada Milano-Napoli: corsia unica (consolidamento scarpata), limite 60 km/h · dal 09/12 21:00 al 10/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-09T20:00+00:00",
-   "fine": "2026-12-10T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.0810307215624,
-   "lon": 12.475961809591,
-   "da": "Rimini Sud - Valle Rubicone",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.0915562956642,
-   "lon2": 12.4552903482539,
-   "km": 2.7
-  },
-  {
    "id": "aspi854159",
    "strada": "T06 Complanare Di Bologna (Autostrade)",
    "testo": "cantiere tra Sv.10 Zona Industriale Roveri - Sv.6 Castelmaggiore (dal km 17.5 al km 14.0) in direzione Autostrada Milano-Napoli: corsia unica (pali luce), limite 60 km/h · dal 09/12 22:00 al 10/12 05:00",
@@ -7029,25 +6988,7 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi956339",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra All. Tang. Est Mi-Racc. P.Le Corvetto - Allacc. A1 Milano-Napoli (dal km 1.7 al km 0.367) in direzione Autostrada Milano-Napoli: flesso a 3 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 29/09 05:00 al 15/02 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-09-29T03:00+00:00",
-   "fine": "2027-02-15T04:00+00:00",
-   "corsie": "flesso a 3 corsie",
-   "lat": 45.4280055941779,
-   "lon": 9.24661150230663,
-   "da": "All. Tang. Est Mi-Racc. P.Le Corvetto - Allacc. A1 Milano-Napoli",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.4168298639666,
-   "lon2": 9.24883923752382,
-   "km": 1.3
-  },
-  {
-   "id": "aspi557072",
+   "id": "aspi557074",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Ortona - Val Di Sangro (dal km 412.4 al km 415.1) in direzione Taranto: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 09/12 20:00 al 10/12 06:00",
    "tipo": "lavori",
@@ -7066,6 +7007,24 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
+  },
+  {
+   "id": "aspi956339",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra All. Tang. Est Mi-Racc. P.Le Corvetto - Allacc. A1 Milano-Napoli (dal km 1.7 al km 0.367) in direzione Autostrada Milano-Napoli: flesso a 3 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 29/09 05:00 al 15/02 05:00",
+   "tipo": "lavori",
+   "inizio": "2026-09-29T03:00+00:00",
+   "fine": "2027-02-15T04:00+00:00",
+   "corsie": "flesso a 3 corsie",
+   "lat": 45.4280055941779,
+   "lon": 9.24661150230663,
+   "da": "All. Tang. Est Mi-Racc. P.Le Corvetto - Allacc. A1 Milano-Napoli",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.4168298639666,
+   "lon2": 9.24883923752382,
+   "km": 1.3
   },
   {
    "id": "aspi1010873",
@@ -7249,27 +7208,6 @@
    "lat2": 46.391217216685,
    "lon2": 13.1416298558778,
    "km": 6.8
-  },
-  {
-   "id": "aspi560614",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Firenze Sud - Inizio Complanare Impruneta (dal km 300.0 al km 298.5) in direzione Milano: riduzione a 2 corsie (barriera di sicurezza), limite 90 km/h · dal 09/12 21:00 al 10/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-09T20:00+00:00",
-   "fine": "2026-12-10T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 43.7369282406779,
-   "lon": 11.2681324502231,
-   "da": "Firenze Sud - Inizio Complanare Impruneta",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.731229982972,
-   "lon2": 11.2584986610964,
-   "km": 1.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi556516",
@@ -7504,24 +7442,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi337931",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Molfetta - Trani (dal km 652.1 al km 650.2) in direzione Autostrada Milano-Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 09/12 21:00 al 10/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-09T20:00+00:00",
-   "fine": "2026-12-10T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.1770122364558,
-   "lon": 16.5683967956261,
-   "da": "Molfetta - Trani",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.179830407456,
-   "lon2": 16.5534007963801,
-   "km": 1.9
   },
   {
    "id": "aspi337930",
@@ -9035,11 +8955,11 @@
   {
    "id": "aspi1010222",
    "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Recco - Chiavari (dal km 28.3 al km 32.4) in direzione Rosignano: corsia unica (galleria altri interventi), limite 40 km/h · dal 09/12 22:00 al 10/12 06:00",
+   "testo": "cantiere tra Recco - Chiavari (dal km 28.3 al km 32.4) in direzione Rosignano: deviazione a 1 corsia (galleria altri interventi), limite 40 km/h · dal 09/12 22:00 al 10/12 06:00",
    "tipo": "lavori",
    "inizio": "2026-12-09T21:00+00:00",
    "fine": "2026-12-10T05:00+00:00",
-   "corsie": "corsia unica",
+   "corsie": "deviazione a 1 corsia",
    "lat": 44.3588994925596,
    "lon": 9.20890421744494,
    "da": "Recco - Chiavari",
@@ -14724,19 +14644,6 @@
    "lon2": 2.39248
   },
   {
-   "id": "e8f95876bf01eff8",
-   "strada": "N57 (Francia)",
-   "testo": "incidente dalle 23:18 del 9 dicembre 2026 alle 00:30 del 10 dicembre 2026 · Prudence · 1660 m a sud di i Hôpitaux-Vieux · Direzione Metz (da Suisse - Lausanne)",
-   "tipo": "incidente",
-   "quando": "2026-12-09T23:22:23.301+01:00",
-   "corsie": "",
-   "inizio": "2026-12-09T23:18:00+01:00",
-   "fine": "2026-12-10T00:30:00+01:00",
-   "lat": 46.77939,
-   "lon": 6.37604,
-   "paese": "Francia"
-  },
-  {
    "id": "f99bd4292d5b81e9",
    "strada": "N10 (Francia)",
    "testo": "incidente dalle 23:22 del 9 dicembre 2026 · 465 m a nord di Jurignac · Fuori dalle corsie di marcia · Direzione Bordeaux (da Paris)",
@@ -15000,19 +14907,6 @@
    "paese": "Francia",
    "lat2": 48.8866,
    "lon2": 2.25501
-  },
-  {
-   "id": "b3efea47baf7bea8",
-   "strada": "N19 (Francia)",
-   "testo": "incidente dalle 23:21 del 9 dicembre 2026 alle 00:30 del 10 dicembre 2026 · Prudence · 2183 m a est di Lure · Direzione Paris (da Delle - Suisse)",
-   "tipo": "incidente",
-   "quando": "2026-12-10T00:12:24.576+01:00",
-   "corsie": "",
-   "inizio": "2026-12-09T23:21:00+01:00",
-   "fine": "2026-12-10T00:30:00+01:00",
-   "lat": 47.6981,
-   "lon": 6.50129,
-   "paese": "Francia"
   },
   {
    "id": "f8f5d1e4467cc31f",
