@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T00:26+00:00",
+ "aggiornato": "2026-12-09T00:41+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,62 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "573651c678c89d5f",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 01:37 del 9 dicembre 2026 tra Svincolo Fuorigrotta e Svincolo Italia 90 Comune Di Napoli in direzione Pozzuoli",
+   "tipo": "altro",
+   "quando": "2026-12-09T00:39:00Z",
+   "lat": 40.8367,
+   "lon": 14.19873,
+   "da": "Fuorigrotta",
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "6ad2b5d74540ed00",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "mezzi spargisale in azione dalle 01:30 del 9 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2026-12-09T00:32:00Z"
+  },
+  {
+   "id": "a4538a27a77c6666",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "materiali dispersi a Svincolo Sanremo Ovest in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-09T00:32:00Z",
+   "lat": 43.8170397,
+   "lon": 7.7750646,
+   "da": "Sanremo Ovest",
+   "indicativo": true,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "e446fcdcc3bca67b",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 8,845 km dopo Incrocio Molina Aterno - SS261 Subequana e 1,306 km prima di Incrocio Casello Bussi A25 Torano-Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-09T00:29:00Z"
+  },
+  {
+   "id": "f968eb7f719a4f00",
+   "strada": "A25 Torano-Pescara",
+   "testo": "mezzi spargisale in azione dalle 01:25 del 9 dicembre 2026 tra Svincolo Sulmona-Pratola Peligna e Svincolo Chieti-Pescara-Raccordo Ch-Pe",
+   "tipo": "altro",
+   "quando": "2026-12-09T00:26:00Z",
+   "lat": 42.10791,
+   "lon": 13.86504,
+   "da": "Sulmona-Pratola Peligna",
+   "lat2": 42.4280234,
+   "lon2": 14.1766397,
+   "a": "Chieti-Pescara-Raccordo Ch-Pe",
+   "indicativo": true,
+   "km": 52.6
+  },
   {
    "id": "3c55a6636ee28554",
    "strada": "A9 Lainate-Chiasso",
@@ -44,20 +100,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "7868647b754612db",
-   "strada": "A90-GRA Casilina-Appia",
-   "testo": "veicolo in avaria a Svincolo 18: SS6 Via Casilina in direzione Appia",
-   "tipo": "altro",
-   "quando": "2026-12-09T00:11:00Z",
-   "lat": 41.3905563,
-   "lon": 14.0045229,
-   "da": "18: SS6 Via Casilina",
-   "indicativo": true,
-   "dirlat": 41.1229038,
-   "dirlon": 13.9050383,
-   "dir": "Appia"
   },
   {
    "id": "c237721879f10ebd",
@@ -351,13 +393,6 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
-  },
-  {
-   "id": "ff48bdeb39f5e439",
-   "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
-   "testo": "mezzi spargisale in azione tra Incrocio SS4-Arquata del Tronto e 7,408 km prima di Rotatoria SP477",
-   "tipo": "altro",
-   "quando": "2026-12-08T22:07:00Z"
   },
   {
    "id": "d10ee616388e0b91",
@@ -815,20 +850,6 @@
    "km": 3.7
   },
   {
-   "id": "d6b60296787674e9",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 20:05 del 8 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-12-08T19:15:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 131.5
-  },
-  {
    "id": "73400a122ca9671f",
    "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
    "testo": "senso unico alternato causa lavori dalle 07:00 del 1 ottobre 2026 alle 18:00 del 16 dicembre 2026 tra Incrocio Pescara del Tronto e Incrocio Capodacqua",
@@ -1155,30 +1176,6 @@
    "testo": "mezzi spargisale in azione tra 264 m dopo Incrocio Passo Della Cisa e 1,302 km prima di Incrocio Gaiano",
    "tipo": "altro",
    "quando": "2026-12-08T17:01:00Z"
-  },
-  {
-   "id": "2445ee2f065cae18",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "lavori tra 8,6 km prima di Svincolo Pontremoli e 12,8 km dopo Svincolo Berceto in direzione Parma",
-   "tipo": "lavori",
-   "quando": "2026-12-08T16:29:00Z",
-   "lat": 44.35359,
-   "lon": 9.89669,
-   "da": "Pontremoli",
-   "lat2": 44.50691,
-   "lon2": 9.9492,
-   "a": "Berceto",
-   "km": 21.1,
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
-  },
-  {
-   "id": "2ae571fdcf874d7f",
-   "strada": "A58 Teem Tangenziale Esterna",
-   "testo": "chiusura nodo causa lavori dalle 22:00 del 10 alle 05:00 del 11 dicembre 2026 a Svincolo A1 - Milano - Napoli in direzione Svincolo A1 - Milano - Napoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-08T14:46:00Z"
   },
   {
    "id": "aspi551157",
