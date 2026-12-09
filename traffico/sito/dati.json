@@ -1,13 +1,289 @@
 {
- "aggiornato": "2026-12-09T10:57+00:00",
+ "aggiornato": "2026-12-09T11:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (267 cantieri)",
-  "Francia": "ok (498 eventi)",
+  "Autostrade (cantieri)": "ok (268 cantieri)",
+  "Francia": "ok (494 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a1f1f4f256ffd5c1",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 12:06 del 9 dicembre 2026 tra Allacciamento Piacenza sud e Allacciamento A21 Torino-Brescia in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-09T11:08:00Z",
+   "lat": 45.04483,
+   "lon": 9.7504,
+   "da": "Piacenza sud",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "13a3cfd8e270f55a",
+   "strada": "A1 Bologna-Firenze",
+   "testo": "traffico rallentato causa perdita di carico dalle 12:06 del 9 dicembre 2026 tra Svincolo Firenze Scandicci e Allacciamento A11 Firenze-Pisa Nord in direzione Bologna",
+   "tipo": "code",
+   "quando": "2026-12-09T11:08:00Z",
+   "lat": 43.77747,
+   "lon": 11.16126,
+   "da": "Firenze Scandicci",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "62fcc8771ce25794",
+   "strada": "A8 Milano-Varese",
+   "testo": "veicolo fermo o in avaria dalle 12:06 del 9 dicembre 2026 tra Svincolo Castellanza e Svincolo Busto Arsizio in direzione Varese",
+   "tipo": "altro",
+   "quando": "2026-12-09T11:07:00Z",
+   "lat": 45.60763,
+   "lon": 8.93445,
+   "da": "Castellanza",
+   "lat2": 45.63928,
+   "lon2": 8.85913,
+   "a": "Busto Arsizio",
+   "km": 8.2,
+   "dirlat": 45.8399103,
+   "dirlon": 8.754179,
+   "dir": "Varese"
+  },
+  {
+   "id": "b143b446b3125cdc",
+   "strada": "A1 Roma-Napoli",
+   "testo": "code causa traffico congestionato dalle 10:44 del 9 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
+   "tipo": "code",
+   "quando": "2026-12-09T11:07:00Z",
+   "lat": 41.16377,
+   "lon": 14.17859,
+   "da": "Capua",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 20.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "392eae0e5c4a2b9f",
+   "strada": "A1 Roma-Napoli",
+   "testo": "ripristino incidente causa incidente dalle 12:06 del 9 dicembre 2026 tra Svincolo Cassino e Svincolo San Vittore in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-09T11:07:00Z",
+   "lat": 41.45947,
+   "lon": 13.79302,
+   "da": "Cassino",
+   "lat2": 41.43389,
+   "lon2": 13.89468,
+   "a": "San Vittore",
+   "km": 10.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "93abc7ae4abbfeb3",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "code a tratti causa traffico intenso tra Svincolo Monza-S.Alessandro e Svincolo SP151 Cinisello B.Nord: Zona Industriale in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "code",
+   "quando": "2026-12-09T11:07:00Z",
+   "lat": 45.5895331,
+   "lon": 9.268338,
+   "da": "Monza-S.Alessandro",
+   "indicativo": true,
+   "dirlat": 45.5286902,
+   "dirlon": 9.1735008,
+   "dir": "Bruzzano"
+  },
+  {
+   "id": "53b65f2a132a35aa",
+   "strada": "A25 Torano-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 12:05 del 9 dicembre 2026 tra Svincolo Sulmona-Pratola Peligna e Svincolo Cocullo in direzione autostrada Roma-Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-09T11:06:00Z",
+   "lat": 42.10791,
+   "lon": 13.86504,
+   "da": "Sulmona-Pratola Peligna",
+   "lat2": 42.02332,
+   "lon2": 13.78707,
+   "a": "Cocullo",
+   "km": 13.7,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "76e197333d51daf5",
+   "strada": "Brescia Tresanda San Nicola",
+   "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 17 dicembre 2026 tra Via delle Battaglie e Vicolo della Luna",
+   "tipo": "altro",
+   "quando": "2026-12-09T11:05:00Z",
+   "lat": 45.541555,
+   "lon": 10.2162853,
+   "da": "Via delle Battaglie",
+   "lat2": 45.5374964,
+   "lon2": 10.2152976,
+   "a": "Vicolo della Luna",
+   "indicativo": true,
+   "km": 0.5
+  },
+  {
+   "id": "bf9aa83cf7fe446c",
+   "strada": "SS109bis Bis Della Piccola Sila",
+   "testo": "traffico rallentato causa veicolo in fiamme a Incrocio Catanzaro - SS280 Dei Due Mari in direzione Incrocio Cafarda - SS109 E 109 Racc",
+   "tipo": "code",
+   "quando": "2026-12-09T11:05:00Z",
+   "lat": 38.9079679,
+   "lon": 16.322164,
+   "da": "Catanzaro - SS280 Dei Due Mari"
+  },
+  {
+   "id": "8a6d59d2f2345e55",
+   "strada": "A1 Bologna-Firenze",
+   "testo": "perdita di carico dalle 12:03 del 9 dicembre 2026 tra Svincolo Firenze Scandicci e Allacciamento A11 Firenze-Pisa Nord in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-09T11:05:00Z",
+   "lat": 43.77747,
+   "lon": 11.16126,
+   "da": "Firenze Scandicci",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "7165a1a2b034cbd3",
+   "strada": "Bologna Via Mondo",
+   "testo": "fondo stradale dissestato a Via Mondo",
+   "tipo": "altro",
+   "quando": "2026-12-09T11:05:00Z"
+  },
+  {
+   "id": "f60ceb8a81be7fc0",
+   "strada": "Roma Via Cristoforo Colombo",
+   "testo": "incidente traffico rallentato a Via Flavio Domiziano",
+   "tipo": "incidente",
+   "quando": "2026-12-09T11:04:00Z"
+  },
+  {
+   "id": "7d7b8b01b955cd1a",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "personale su strada causa lavori dalle 12:02 alle 12:41 del 9 dicembre 2026 a Svincolo Capodimonte",
+   "tipo": "lavori",
+   "quando": "2026-12-09T11:04:00Z",
+   "lat": 40.86684,
+   "lon": 14.24429,
+   "da": "Capodimonte"
+  },
+  {
+   "id": "dae4770e32a7509d",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 12:03 del 9 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Allacciamento Diramazione Roma Sud in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-09T11:04:00Z",
+   "lat2": 41.80258,
+   "lon2": 12.82107,
+   "a": "Roma Sud",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "20c6c9704333cf1b",
+   "strada": "SS16 Adriatica",
+   "testo": "incidente a Incrocio Carapelle in direzione Incrocio Padova",
+   "tipo": "incidente",
+   "quando": "2026-12-09T11:03:00Z",
+   "lat": 41.36408,
+   "lon": 15.70136,
+   "da": "Carapelle",
+   "dirlat": 45.6260662,
+   "dirlon": 11.8835439,
+   "dir": "Incrocio Padova"
+  },
+  {
+   "id": "aaeb32e63ceab117",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "personale su strada dalle 12:02 del 9 dicembre 2026 tra Svincolo Cerveteri-Ladispoli e Svincolo Civitavecchia Sud",
+   "tipo": "altro",
+   "quando": "2026-12-09T11:03:00Z",
+   "lat": 41.98084,
+   "lon": 12.08261,
+   "da": "Cerveteri-Ladispoli",
+   "lat2": 42.05639,
+   "lon2": 11.82524,
+   "a": "Civitavecchia Sud",
+   "km": 27.4
+  },
+  {
+   "id": "2a2777762ab453dd",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 12:01 alle 12:46 del 9 dicembre 2026 tra Svincolo Canosa e Allacciamento A16 Napoli-Canosa in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-09T11:03:00Z",
+   "lat": 41.24041,
+   "lon": 16.10341,
+   "da": "Canosa",
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "24af5fe7e18ca506",
+   "strada": "A13 Bologna-Padova",
+   "testo": "code causa incidente dalle 10:12 del 9 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Occhiobello in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-09T11:02:00Z",
+   "lat2": 44.92331,
+   "lon2": 11.59147,
+   "a": "Occhiobello",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "5cb39f99a71f7b08",
+   "strada": "A4 Venezia-Trieste",
+   "testo": "code a tratti causa traffico intenso tra 5,421 km prima di Svincolo Latisana e Svincolo S. Stino Di Livenza in direzione Venezia",
+   "tipo": "code",
+   "quando": "2026-12-09T11:00:00Z",
+   "lat": 45.81809,
+   "lon": 13.02285,
+   "da": "Latisana",
+   "lat2": 45.73485,
+   "lon2": 12.68736,
+   "a": "S. Stino Di Livenza",
+   "km": 33.1,
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "a8ce2ed782973b51",
+   "strada": "A1 Bologna-Firenze",
+   "testo": "veicolo fermo o in avaria dalle 11:57 del 9 dicembre 2026 a Svincolo Calenzano-Sesto Fiorentino",
+   "tipo": "altro",
+   "quando": "2026-12-09T10:59:00Z",
+   "lat": 43.8544,
+   "lon": 11.1753,
+   "da": "Calenzano-Sesto Fiorentino"
+  },
+  {
+   "id": "08e2ea86953bdff6",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "perdita di carico dalle 11:57 del 9 dicembre 2026 tra Svincolo Lavoria e Svincolo Gello - Allacciamento Diramazione per Pisa in direzione Firenze",
+   "tipo": "lavori",
+   "quando": "2026-12-09T10:58:00Z",
+   "lat": 43.62565,
+   "lon": 10.52835,
+   "da": "Lavoria",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "aaa22028fb2eed06",
    "strada": "SS16 Adriatica",
@@ -27,36 +303,6 @@
    "indicativo": true
   },
   {
-   "id": "c298fa6ce4b84214",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 11:53 del 9 dicembre 2026 tra Svincolo Lavoria e Svincolo Gello - Allacciamento Diramazione per Pisa in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-09T10:54:00Z",
-   "lat": 43.62565,
-   "lon": 10.52835,
-   "da": "Lavoria",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "f7a5ec10b4cbdcd7",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 11:52 del 9 dicembre 2026 tra Svincolo Varazze e Svincolo Albisola in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-09T10:54:00Z",
-   "lat": 44.36659,
-   "lon": 8.60075,
-   "da": "Varazze",
-   "lat2": 44.33489,
-   "lon2": 8.50747,
-   "a": "Albisola",
-   "km": 9.9,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "b603fd440ed766f8",
    "strada": "A4 Milano-Brescia",
    "testo": "code a tratti causa traffico intenso dalle 11:52 del 9 dicembre 2026 tra Allacciamento Tangenziale Nord Di Milano e Svincolo Viale Monte Ceneri incrocio Viale Certosa in direzione Torino",
@@ -69,19 +315,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "8733c08278b0d0b1",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 11:52 del 9 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Palma Campania in direzione Salerno",
-   "tipo": "altro",
-   "quando": "2026-12-09T10:54:00Z",
-   "lat2": 40.8455,
-   "lon2": 14.54639,
-   "a": "Palma Campania",
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "675e16f0920af4be",
@@ -97,19 +330,6 @@
    "a": "Tresanda San Nicola",
    "indicativo": true,
    "km": 0.3
-  },
-  {
-   "id": "be8238d1a9a7282f",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 11:51 del 9 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-09T10:53:00Z",
-   "lat": 44.50584,
-   "lon": 8.70467,
-   "da": "Masone",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "7e60ab33e12d6277",
@@ -135,19 +355,6 @@
    "testo": "incidente traffico rallentato a Via Ugo Bassi",
    "tipo": "incidente",
    "quando": "2026-12-09T10:53:00Z"
-  },
-  {
-   "id": "41e29b6d8ad7463a",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "perdita di carico dalle 11:51 del 9 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-09T10:52:00Z",
-   "lat": 44.50584,
-   "lon": 8.70467,
-   "da": "Masone",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "00c3f0477ecc260b",
@@ -223,23 +430,6 @@
    "dirlat": 45.8399103,
    "dirlon": 8.754179,
    "dir": "Varese"
-  },
-  {
-   "id": "69b357497c1717fb",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 10:53 del 9 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-09T10:49:00Z",
-   "lat": 41.16377,
-   "lon": 14.17859,
-   "da": "Capua",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 20.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "c64b7dbdfbf61cfd",
@@ -351,37 +541,11 @@
    "km": 0.0
   },
   {
-   "id": "8898b1342050cc70",
-   "strada": "A1 Roma-Napoli",
-   "testo": "perdita di carico causa perdita accidentale dalle 11:39 del 9 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Allacciamento Diramazione Roma Sud in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-09T10:42:00Z",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "4984270de94c10c9",
    "strada": "Genova Via Monte Sei Busi",
    "testo": "incidente a Via Monte Sei Busi",
    "tipo": "incidente",
    "quando": "2026-12-09T10:42:00Z"
-  },
-  {
-   "id": "b59a518970be1499",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "fumo dalle 11:38 del 9 dicembre 2026 tra Svincolo Rosignano Marittimo e Svincolo Collesalvetti/Sgc Fi-Pi-Li in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-09T10:40:00Z",
-   "lat": 43.39538,
-   "lon": 10.46829,
-   "da": "Rosignano Marittimo",
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "4f7b1a1b5fb55aec",
@@ -425,19 +589,6 @@
    "lon": 12.1345098,
    "da": "Viamaggio",
    "indicativo": true
-  },
-  {
-   "id": "24af5fe7e18ca506",
-   "strada": "A13 Bologna-Padova",
-   "testo": "code causa incidente dalle 10:12 del 9 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Occhiobello in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-09T10:38:00Z",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "43ef528412157902",
@@ -557,23 +708,6 @@
    "dir": "Aosta"
   },
   {
-   "id": "1b7e4b337922ae87",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 11:26 del 9 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-09T10:37:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "7274437f9d8950f4",
    "strada": "A1 Bologna-Firenze",
    "testo": "impianto di distribuzione carburante chiuso causa guasto impianto dalle 11:35 del 9 dicembre 2026 a Area di servizio Cantagallo in direzione Bologna",
@@ -678,13 +812,6 @@
    "quando": "2026-12-09T10:33:00Z"
   },
   {
-   "id": "4f86d02c8b8ed6e3",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "veicolo in panne tra Svincolo Settimo Milanese-SS11: S.Siro-Fiera e Svincolo Baggio-Cusago: Via Zurigo-Zona Ind. in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-09T10:33:00Z"
-  },
-  {
    "id": "06ccdf0b04d20eaa",
    "strada": "Genova Piazzale Parenzo",
    "testo": "incidente a Piazzale Parenzo",
@@ -722,19 +849,6 @@
    "dir": "Padova"
   },
   {
-   "id": "bc06e721e6bb9c9e",
-   "strada": "A26 Diramazione Stroppiana-Santhia",
-   "testo": "personale su strada causa lavori dalle 11:28 alle 12:13 del 9 dicembre 2026 tra Svincolo Vercelli Ovest e Allacciamento A26 Ge Voltri-Gravellona T. in direzione A26 Genova Voltri-Gravellona Toce",
-   "tipo": "lavori",
-   "quando": "2026-12-09T10:29:00Z",
-   "lat": 45.29168,
-   "lon": 8.38656,
-   "da": "Vercelli Ovest",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
    "id": "5aa12a713c43431e",
    "strada": "A13 Bologna-Padova",
    "testo": "personale su strada causa lavori dalle 11:27 alle 12:12 del 9 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Occhiobello in direzione Padova",
@@ -769,23 +883,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "359119fae5b0a7db",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicoli scortati per maltempo dalle 11:26 del 9 dicembre 2026 tra Svincolo Rapallo e Svincolo Chiavari in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-09T10:28:00Z",
-   "lat": 44.35961,
-   "lon": 9.20682,
-   "da": "Rapallo",
-   "lat2": 44.32817,
-   "lon2": 9.31866,
-   "a": "Chiavari",
-   "km": 11.5,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
    "id": "e7189010437d2674",
    "strada": "A4 Brescia-Padova",
    "testo": "code a tratti causa incidente precedente tra Svincolo Montecchio e Svincolo Verona Est in direzione Brescia",
@@ -814,23 +911,6 @@
    "dirlat": 41.8577092,
    "dirlon": 12.3767694,
    "dir": "G.r.a"
-  },
-  {
-   "id": "3cfd16ca4ab4df6d",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 11:23 del 9 dicembre 2026 tra Svincolo Valmontone e Allacciamento Diramazione Roma Sud in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-09T10:25:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "km": 11.6,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "8801387ef0fb590d",
@@ -1070,46 +1150,11 @@
    "quando": "2026-12-09T10:16:00Z"
   },
   {
-   "id": "0eb3ef9c0882e575",
-   "strada": "A4 Venezia-Trieste",
-   "testo": "code a tratti causa traffico intenso tra 5,421 km prima di Svincolo Latisana e 6,4 km dopo Svincolo S. Dona Di Piave in direzione Venezia",
-   "tipo": "code",
-   "quando": "2026-12-09T10:15:00Z",
-   "lat": 45.81809,
-   "lon": 13.02285,
-   "da": "Latisana",
-   "lat2": 45.6264384,
-   "lon2": 12.6038371,
-   "a": "S. Dona Di Piave",
-   "indicativo": true,
-   "km": 46.7,
-   "dirlat": 45.4371908,
-   "dirlon": 12.3345898,
-   "dir": "Venezia"
-  },
-  {
    "id": "b899347a4c39a11b",
    "strada": "Genova Via Federico Alizeri",
    "testo": "incidente a Via Federico Alizeri",
    "tipo": "incidente",
    "quando": "2026-12-09T10:14:00Z"
-  },
-  {
-   "id": "35d4b557bfb53be8",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 11:11 del 9 dicembre 2026 tra Svincolo Candela e Svincolo Lacedonia in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-09T10:13:00Z",
-   "lat": 41.15044,
-   "lon": 15.52224,
-   "da": "Candela",
-   "lat2": 41.08162,
-   "lon2": 15.3585,
-   "a": "Lacedonia",
-   "km": 18.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "29521accfad4838a",
@@ -1220,35 +1265,11 @@
    "quando": "2026-12-09T10:02:00Z"
   },
   {
-   "id": "781c772d157094cc",
-   "strada": "A35 BreBeMi",
-   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 11:00 alle 17:00 del 9 dicembre 2026 tra Allacciamento A58 e Svincolo SP19(BS) in direzione Allacciamento SP11 (BS)",
-   "tipo": "lavori",
-   "quando": "2026-12-09T10:01:00Z"
-  },
-  {
    "id": "4912cd4658eb6fe1",
    "strada": "Brescia Via San Faustino",
    "testo": "transito temporaneamente sospeso causa corsa podistica dalle 19:30 alle 22:00 del 17 dicembre 2026 tra Corso Goffredo Mameli e Via Porta Pile",
    "tipo": "altro",
    "quando": "2026-12-09T09:59:00Z"
-  },
-  {
-   "id": "da81b1ff4db8e4ad",
-   "strada": "A1 Roma-Napoli",
-   "testo": "code causa incidente dalle 10:44 del 9 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-09T09:58:00Z",
-   "lat": 41.16377,
-   "lon": 14.17859,
-   "da": "Capua",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 20.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "176820a515f67510",
@@ -1260,30 +1281,6 @@
    "lon": 8.9128981,
    "da": "Corso Giuseppe Garibaldi",
    "indicativo": true
-  },
-  {
-   "id": "1ee34ed55f61fa48",
-   "strada": "SS1 Via Aurelia",
-   "testo": "corsia chiusa causa lavori di manutenzione tra 1,631 km dopo Incrocio Livorno Sud e 947 m prima di Incrocio Collesalvetti in direzione Incrocio Ponte S.Luigi/Allacciamento A10 Genova-Ventimiglia",
-   "tipo": "chiusura",
-   "quando": "2026-12-09T09:55:00Z",
-   "lat": 43.53081,
-   "lon": 10.33333,
-   "da": "Livorno Sud",
-   "lat2": 43.61061,
-   "lon2": 10.44275,
-   "a": "Collesalvetti",
-   "km": 15.0,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
-   "id": "775ed449b1f632ea",
-   "strada": "SS407 Basentana",
-   "testo": "traffico rallentato causa lavori di manutenzione a Incrocio Staz. Di Albano Di Lucania in direzione Incrocio Metaponto - SS106 Jonica",
-   "tipo": "lavori",
-   "quando": "2026-12-09T09:55:00Z"
   },
   {
    "id": "05d0ccd6eefa0468",
@@ -1301,13 +1298,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "70d13784b64fbabb",
-   "strada": "Roma Via Trionfale",
-   "testo": "traffico rallentato causa traffico intenso a Via di Casal del Marmo in direzione Largo Trionfale",
-   "tipo": "code",
-   "quando": "2026-12-09T09:54:00Z"
   },
   {
    "id": "aspi551157",
@@ -5764,6 +5754,24 @@
    "km": 1.1
   },
   {
+   "id": "aspi967808",
+   "strada": "A8 Milano-Varese (Autostrade)",
+   "testo": "cantiere tra Barriera Di Gallarate Ovest - Allac. A8 Milano-Varese (dal km 1.2 al km 0.0) in direzione Autostrada Milano-Varese: corsia unica (barriera antirumore), limite 60 km/h · dal 22/09 04:15 al 30/06/2027 23:59",
+   "tipo": "lavori",
+   "inizio": "2026-09-22T02:15+00:00",
+   "fine": "2027-06-30T21:59+00:00",
+   "corsie": "corsia unica",
+   "lat": 45.6826848996178,
+   "lon": 8.79204991350122,
+   "da": "Barriera Di Gallarate Ovest - Allac. A8 Milano-Varese",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.6751183304071,
+   "lon2": 8.80095839747768,
+   "km": 1.2
+  },
+  {
    "id": "aspi967928",
    "strada": "A8 Milano-Varese (Autostrade)",
    "testo": "cantiere tra Barriera Di Gallarate Nord - Allacciamento A8/A36 (dal km 31.0 al km 28.0) in direzione Milano: riduzione a 2 corsie (barriera antirumore), limite 90 km/h · dal 29/09 20:36 al 30/06/2027 23:59",
@@ -8797,36 +8805,6 @@
    "paese": "Francia"
   },
   {
-   "id": "2dcac07592bdc403",
-   "strada": "A21 (Francia)",
-   "testo": "segnalazione dalle 12:02 del 23 novembre 2026 alle 12:00 del 9 dicembre 2026 · Da 717 m a est di Escaudain fino a 0 m a ovest di Douchy-les-Mines · Direzione Douchy-les-Mines (A2) (da Aix-Noulette (A26))",
-   "tipo": "altro",
-   "quando": "2026-12-07T08:12:38.000+01:00",
-   "corsie": "",
-   "inizio": "2026-11-23T12:02:35+01:00",
-   "fine": "2026-12-09T12:00:00+01:00",
-   "lat": 50.30268,
-   "lon": 3.37332,
-   "paese": "Francia",
-   "lat2": 50.32267,
-   "lon2": 3.3525
-  },
-  {
-   "id": "6016482cac166247",
-   "strada": "A21 (Francia)",
-   "testo": "segnalazione dalle 12:02 del 23 novembre 2026 alle 12:00 del 9 dicembre 2026 · Da 165 m a ovest di Douchy-les-Mines fino a 282 m a est di Denain · Direzione Aix-Noulette (A26) (da Douchy-les-Mines (A2))",
-   "tipo": "altro",
-   "quando": "2026-12-07T08:12:38.000+01:00",
-   "corsie": "",
-   "inizio": "2026-11-23T12:02:35+01:00",
-   "fine": "2026-12-09T12:00:00+01:00",
-   "lat": 50.31704,
-   "lon": 3.36903,
-   "paese": "Francia",
-   "lat2": 50.30398,
-   "lon2": 3.37368
-  },
-  {
    "id": "835eb6289fbd23d4",
    "strada": "N94 (Francia)",
    "testo": "lavori dalle 00:00 del 8 dicembre 2026 alle 23:59 del 11 dicembre 2026 · Lavori di costruzione · Senso unico alternato con semaforo ou manuale, enfouissement di câbles · Da 8161 m a est di Le Cèdre fino a 3585 m a ovest di La Batie-Neuve est",
@@ -10419,36 +10397,6 @@
    "paese": "Francia",
    "lat2": 46.5652,
    "lon2": 1.50467
-  },
-  {
-   "id": "1b6b3538077ac172",
-   "strada": "N164 (Francia)",
-   "testo": "lavori dalle 08:33 del 9 dicembre 2026 alle 12:00 del 9 dicembre 2026 · Da 1999 m a ovest di Lennon - Blaise fino a 3160 m a est di Pleyben",
-   "tipo": "lavori",
-   "quando": "2026-12-09T08:36:17.215+01:00",
-   "corsie": "",
-   "inizio": "2026-12-09T08:33:50.566000+01:00",
-   "fine": "2026-12-09T12:00:00+01:00",
-   "lat": 48.21899,
-   "lon": -3.94207,
-   "paese": "Francia",
-   "lat2": 48.20976,
-   "lon2": -3.9275
-  },
-  {
-   "id": "12b48be5ac5e9093",
-   "strada": "N164 (Francia)",
-   "testo": "lavori dalle 08:33 del 9 dicembre 2026 alle 12:00 del 9 dicembre 2026 · Da 1999 m a ovest di Lennon - Blaise fino a 3160 m a est di Pleyben",
-   "tipo": "lavori",
-   "quando": "2026-12-09T08:36:17.215+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-09T08:33:50.566000+01:00",
-   "fine": "2026-12-09T12:00:00+01:00",
-   "lat": 48.21899,
-   "lon": -3.94207,
-   "paese": "Francia",
-   "lat2": 48.20976,
-   "lon2": -3.9275
   },
   {
    "id": "8d50bf6a3bd41802",
