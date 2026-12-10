@@ -1,13 +1,85 @@
 {
- "aggiornato": "2026-12-10T22:44+00:00",
+ "aggiornato": "2026-12-10T22:59+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (428 cantieri)",
+  "Autostrade (cantieri)": "ok (429 cantieri)",
   "Francia": "ok (347 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f83684c728c6e668",
+   "strada": "A13 Bologna-Padova",
+   "testo": "animali sulla strada dalle 23:55 del 10 dicembre 2026 tra Svincolo Altedo e Svincolo Ferrara Sud in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-10T22:58:00Z",
+   "lat": 44.69033,
+   "lon": 11.48172,
+   "da": "Altedo",
+   "lat2": 44.79482,
+   "lon2": 11.55278,
+   "a": "Ferrara Sud",
+   "km": 15.5,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "6ec825b62248f91f",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "personale su strada causa lavori dalle 23:06 del 10 alle 00:41 del 11 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo Morgex (entrata Direzione Sud) in direzione Monte Bianco",
+   "tipo": "lavori",
+   "quando": "2026-12-10T22:58:00Z"
+  },
+  {
+   "id": "6955a5668d9c9e34",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "tratto chiuso causa trasporto eccezionale dalle 23:55 del 10 alle 06:00 del 11 dicembre 2026 tra Svincolo Livorno Porto e Svincolo SGC Fi-Pi-Li in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-10T22:56:00Z",
+   "lat": 43.5845356,
+   "lon": 10.3238908,
+   "da": "Livorno Porto",
+   "lat2": 43.6713381,
+   "lon2": 10.4814055,
+   "a": "SGC Fi-Pi-Li",
+   "indicativo": true,
+   "km": 19.1,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "3c13b83e5800cddc",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "incidente a Svincolo Eboli in direzione Allacciamento Fisciano - A30-RA02",
+   "tipo": "incidente",
+   "quando": "2026-12-10T22:55:00Z",
+   "lat": 40.60781,
+   "lon": 15.04949,
+   "da": "Eboli"
+  },
+  {
+   "id": "b460242d68205d26",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 2,404 km dopo Incrocio Bellaria e 218 m prima di Incrocio Modena - SS623",
+   "tipo": "altro",
+   "quando": "2026-12-10T22:51:00Z",
+   "lat": 44.1429,
+   "lon": 12.45649,
+   "da": "Bellaria"
+  },
+  {
+   "id": "e576fc29573b9f25",
+   "strada": "A8 Milano-Varese",
+   "testo": "rampa di accesso chiusa causa lavori dalle 23:45 del 10 alle 05:00 del 11 dicembre 2026 a Svincolo Solbiate Arno",
+   "tipo": "chiusura",
+   "quando": "2026-12-10T22:46:00Z",
+   "lat": 45.71596,
+   "lon": 8.8089,
+   "da": "Solbiate Arno"
+  },
   {
    "id": "7e4cfc3ed9b6f457",
    "strada": "SP73(UD) Confine Regionale Localita  Sauris-SS52-Ampezzo",
@@ -260,23 +332,6 @@
    "km": 33.5
   },
   {
-   "id": "e8edcf4dc681c773",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 23:24 del 10 alle 00:09 del 11 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-10T22:26:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 13.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "a1347a3c562bef32",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
    "testo": "corsia chiusa tra 90 m prima di Incrocio Abbadia Lariana e 4,448 km dopo Incrocio Lecco (fine Ponte Kennedy) in direzione Incrocio Monza - SS527 Bustese",
@@ -288,23 +343,6 @@
    "dirlat": 45.602631,
    "dirlon": 8.8117939,
    "dir": "SS527 Bustese"
-  },
-  {
-   "id": "218176a2bb000d4d",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 23:23 del 10 alle 00:08 del 11 dicembre 2026 tra Svincolo Cassino e Svincolo Pontecorvo in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-10T22:25:00Z",
-   "lat": 41.45947,
-   "lon": 13.79302,
-   "da": "Cassino",
-   "lat2": 41.5008,
-   "lon2": 13.67471,
-   "a": "Pontecorvo",
-   "km": 13.0,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "548fe7743fbb1df8",
@@ -392,23 +430,6 @@
    "dirlat": 46.1152451,
    "dirlon": 8.2920459,
    "dir": "Domodossola"
-  },
-  {
-   "id": "5724e0c27cefdeed",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 23:14 alle 23:59 del 10 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Guidonia - Montecelio in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-10T22:15:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 41.97093,
-   "lon2": 12.69643,
-   "a": "Guidonia - Montecelio",
-   "km": 27.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "2f10220c66e7ed38",
@@ -527,13 +548,6 @@
    "dir": "Pozzuoli"
   },
   {
-   "id": "4e3200cc057d717c",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "personale su strada dalle 23:06 alle 23:51 del 10 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo Morgex (entrata Direzione Sud) in direzione Monte Bianco",
-   "tipo": "altro",
-   "quando": "2026-12-10T22:08:00Z"
-  },
-  {
    "id": "f9dd7fa886f08002",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "rampa di accesso chiusa causa lavori dalle 23:06 del 10 alle 06:00 del 11 dicembre 2026 a Svincolo Camaldoli in direzione Pozzuoli",
@@ -633,38 +647,6 @@
    "dirlat": 41.913637,
    "dirlon": 12.5208131,
    "dir": "da Bologna"
-  },
-  {
-   "id": "cac7776f09fc14c9",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "personale su strada causa lavori dalle 23:01 alle 23:46 del 10 dicembre 2026 tra Svincolo 9 San Donato e Svincolo 5 Bologna Quartiere Lame in direzione autostrada Milano-Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-10T22:03:00Z",
-   "lat": 44.4920228,
-   "lon": 11.3737911,
-   "da": "9 San Donato",
-   "lat2": 44.5204686,
-   "lon2": 11.3228727,
-   "a": "5 Bologna Quartiere Lame",
-   "indicativo": true,
-   "km": 6.2,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "ea7f1854b8197e64",
-   "strada": "A1 Bologna-Firenze",
-   "testo": "personale su strada causa lavori dalle 23:02 alle 23:47 del 10 dicembre 2026 tra Svincolo Sasso Marconi e Svincolo Rioveggio",
-   "tipo": "lavori",
-   "quando": "2026-12-10T22:03:00Z",
-   "lat": 44.35801,
-   "lon": 11.26224,
-   "da": "Sasso Marconi",
-   "lat2": 44.27676,
-   "lon2": 11.20171,
-   "a": "Rioveggio",
-   "km": 12.3
   },
   {
    "id": "c48ed684e2fe0ac2",
@@ -817,16 +799,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "80486d9c3b8c0206",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "code causa incidente a Svincolo Eboli in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "incidente",
-   "quando": "2026-12-10T21:51:00Z",
-   "lat": 40.60781,
-   "lon": 15.04949,
-   "da": "Eboli"
-  },
-  {
    "id": "55edcfce83179665",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "area di servizio chiusa causa guasto impianto dalle 22:49 del 10 alle 02:00 del 11 dicembre 2026 a Area di servizio Turchino in direzione Genova Voltri",
@@ -870,19 +842,6 @@
    "lat": 44.2201,
    "lon": 9.95831,
    "da": "Aulla"
-  },
-  {
-   "id": "eadbcf07818074a1",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "personale su strada dalle 22:45 del 10 dicembre 2026 tra Allacciamento A12 - Lucca e Svincolo Capannori in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-10T21:48:00Z",
-   "lat2": 43.82223,
-   "lon2": 10.60021,
-   "a": "Capannori",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "9044fd53c889a94e",
@@ -951,20 +910,6 @@
    "lon": 8.6790472,
    "da": "Cannero",
    "indicativo": true
-  },
-  {
-   "id": "dbfc297ae972f70e",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "personale su strada causa lavori dalle 22:39 alle 23:24 del 10 dicembre 2026 tra Svincolo Pistoia e Svincolo Chiesina Uzzanese",
-   "tipo": "lavori",
-   "quando": "2026-12-10T21:41:00Z",
-   "lat": 43.91443,
-   "lon": 10.91479,
-   "da": "Pistoia",
-   "lat2": 43.84222,
-   "lon2": 10.71857,
-   "a": "Chiesina Uzzanese",
-   "km": 21.2
   },
   {
    "id": "8c4562a6fd1e6bcb",
@@ -1208,20 +1153,6 @@
    "quando": "2026-12-10T21:27:00Z"
   },
   {
-   "id": "98df7ba08a6f5b25",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 18:18 del 10 dicembre 2026 tra Svincolo Piacenza Nord e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-12-10T21:26:00Z",
-   "lat": 45.03488,
-   "lon": 9.13096,
-   "da": "Piacenza Nord",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 132.6
-  },
-  {
    "id": "32a103c46e873224",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "area di servizio chiusa causa tratto chiuso dalle 21:02 del 10 alle 06:00 del 11 dicembre 2026 a Area di servizio Turchino in direzione Gravellona Toce",
@@ -1248,6 +1179,32 @@
    "dir": "Napoli"
   },
   {
+   "id": "f4e5fd6cd6e53bbc",
+   "strada": "A7 Milano-Genova",
+   "testo": "area di servizio chiusa causa tratto chiuso dalle 22:22 del 10 alle 06:00 del 11 dicembre 2026 a Area di servizio Valle Scrivia in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-10T21:23:00Z",
+   "lat": 44.67207,
+   "lon": 8.90559,
+   "da": "Valle Scrivia",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "3ae60b6a7be9366f",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "area di servizio chiusa causa tratto chiuso dalle 22:22 del 10 alle 06:00 del 11 dicembre 2026 a Area di servizio Stura in direzione Gravellona Toce",
+   "tipo": "chiusura",
+   "quando": "2026-12-10T21:23:00Z",
+   "lat": 44.5952,
+   "lon": 8.66693,
+   "da": "Stura",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
    "id": "992bb7673dd6f00e",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "area di servizio chiusa causa tratto chiuso dalle 22:21 del 10 alle 06:00 del 11 dicembre 2026 a Area di servizio Piani D invrea Sud in direzione Genova",
@@ -1272,6 +1229,30 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "08d905c1ca6424a6",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "area di servizio chiusa causa tratto chiuso dalle 22:21 del 10 alle 06:00 del 11 dicembre 2026 a Area di servizio Sant Ilario in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-10T21:22:00Z",
+   "lat": 44.39284,
+   "lon": 9.04663,
+   "da": "Sant Ilario",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "9979beb499a27253",
+   "strada": "Variante Di Lonato",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:00 del 11 alle 06:00 del 12 dicembre 2026 tra Incrocio SP25 e Incrocio Sedena SP78",
+   "tipo": "chiusura",
+   "quando": "2026-12-10T21:20:00Z",
+   "lat2": 45.4895646,
+   "lon2": 10.4690855,
+   "a": "Sedena SP78",
+   "indicativo": true
   },
   {
    "id": "aspi551157",
@@ -5974,6 +5955,27 @@
    "dir": "Taranto"
   },
   {
+   "id": "aspi15110",
+   "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
+   "testo": "cantiere tra C.C. A5 Sav-Rav - Svincolo Morgex (dal km 112.334 al km 114.4) in direzione Monte Bianco: corsia unica (barriera di sicurezza), limite 60 km/h · dal 10/12 21:00 al 12/12 21:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-10T20:00+00:00",
+   "fine": "2026-12-12T20:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 45.7081857562049,
+   "lon": 7.24653458124463,
+   "da": "C.C. A5 Sav-Rav - Svincolo Morgex",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.7022996185316,
+   "lon2": 7.23015876612897,
+   "km": 2.1,
+   "dirlat": 44.2472592,
+   "dirlon": 7.5206967,
+   "dir": "Monte Bianco"
+  },
+  {
    "id": "aspi853749",
    "strada": "T06 Complanare Di Bologna (Autostrade)",
    "testo": "cantiere tra Sv.5 Quartiere Lame - Sv.4Bis Aeroporto Marconi (dal km 12.0 al km 10.5) in direzione Autostrada Milano-Napoli: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 11/12 00:00 al 11/12 05:00",
@@ -6442,6 +6444,27 @@
    "km": 1.1
   },
   {
+   "id": "aspi560716",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Firenze Impruneta - Firenze Scandicci (dal km 292.4 al km 290.5) in direzione Milano: riduzione a 2 corsie (ripristino a seguito incidente), limite 90 km/h · dal 10/12 22:00 al 11/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-10T21:00+00:00",
+   "fine": "2026-12-11T05:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 43.7359664718083,
+   "lon": 11.1866803807303,
+   "da": "Firenze Impruneta - Firenze Scandicci",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.7472500077515,
+   "lon2": 11.1726803005207,
+   "km": 1.9,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
    "id": "aspi1010197",
    "strada": "A12 Genova-Roma (Autostrade)",
    "testo": "cantiere tra Rapallo - Recco (dal km 24.2 al km 22.8) in direzione Genova: corsia unica (pavimentazione risanamento), limite 60 km/h · dal 10/12 21:00 al 11/12 06:00",
@@ -6793,6 +6816,27 @@
    "dir": "Napoli"
   },
   {
+   "id": "aspi1011296",
+   "strada": "A7 Milano-Genova (Autostrade)",
+   "testo": "cantiere tra Genova Bolzaneto - Busalla (dal km 122.4 al km 122.0) in direzione Milano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 10/12 21:00 al 11/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-10T20:00+00:00",
+   "fine": "2026-12-11T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.491806676436,
+   "lon": 8.91768891795888,
+   "da": "Genova Bolzaneto - Busalla",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.4940199745839,
+   "lon2": 8.91746494550065,
+   "km": 0.4,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
    "id": "aspi338322",
    "strada": "A16 Napoli-Canosa (Autostrade)",
    "testo": "cantiere tra Cerignola Ovest - Candela (dal km 142.8 al km 141.7) in direzione Napoli: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 10/12 21:03 al 11/12 05:03",
@@ -7059,27 +7103,6 @@
    "dirlat": 45.8399103,
    "dirlon": 8.754179,
    "dir": "Varese"
-  },
-  {
-   "id": "aspi496075",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Allac. Diramazione Roma Nord - Guidonia Montecelio (dal km 534.0 al km 535.3) in direzione Napoli: riduzione a 2 corsie (barriera di sicurezza), limite 90 km/h · dal 10/12 22:00 al 11/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-10T21:00+00:00",
-   "fine": "2026-12-11T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 42.1378070316334,
-   "lon": 12.6195869693547,
-   "da": "Allac. Diramazione Roma Nord - Guidonia Montecelio",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.1267208646807,
-   "lon2": 12.6169866857212,
-   "km": 1.3,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi496077",
@@ -7539,24 +7562,6 @@
    "lat2": 42.5492652626146,
    "lon2": 14.0989651907825,
    "km": 3.1
-  },
-  {
-   "id": "aspi854749",
-   "strada": "T06 Complanare Di Bologna (Autostrade)",
-   "testo": "cantiere tra Sv.9 San Donato - Sv.5 Quartiere Lame (dal km 16.6 al km 13.0) in direzione Autostrada Milano-Napoli: corsia unica (pali luce), limite 60 km/h · dal 10/12 22:00 al 11/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-10T21:00+00:00",
-   "fine": "2026-12-11T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.514647903745,
-   "lon": 11.377563088229,
-   "da": "Sv.9 San Donato - Sv.5 Quartiere Lame",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.530798586392,
-   "lon2": 11.3413298543069,
-   "km": 3.6
   },
   {
    "id": "aspi1011105",
@@ -8404,11 +8409,11 @@
   {
    "id": "aspi1010217",
    "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Recco - Genova Est (dal km 12.4 al km 6.0) in direzione Genova: corsia unica (galleria altri interventi), limite 40 km/h · dal 10/12 22:00 al 11/12 06:00",
+   "testo": "cantiere tra Recco - Genova Est (dal km 12.4 al km 6.0) in direzione Genova: deviazione a 1 corsia (galleria altri interventi), limite 40 km/h · dal 10/12 22:00 al 11/12 06:00",
    "tipo": "lavori",
    "inizio": "2026-12-10T21:00+00:00",
    "fine": "2026-12-11T05:00+00:00",
-   "corsie": "corsia unica",
+   "corsie": "deviazione a 1 corsia",
    "lat": 44.3948187122879,
    "lon": 9.01943054262218,
    "da": "Recco - Genova Est",
