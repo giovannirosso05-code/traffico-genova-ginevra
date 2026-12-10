@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T07:57+00:00",
+ "aggiornato": "2026-12-10T07:59+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,119 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ef554b092a79b775",
+   "strada": "Besnate Via Vittorio Veneto",
+   "testo": "incidente a Via Vittorio Veneto",
+   "tipo": "incidente",
+   "quando": "2026-12-10T07:58:00Z"
+  },
+  {
+   "id": "230677673d46fbb3",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 08:56 alle 09:41 del 10 dicembre 2026 tra Svincolo Ancona Sud e Svincolo Senigallia in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-10T07:58:00Z",
+   "lat": 43.52877,
+   "lon": 13.50989,
+   "da": "Ancona Sud",
+   "lat2": 43.70285,
+   "lon2": 13.21112,
+   "a": "Senigallia",
+   "km": 37.0,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "f771e08a55ea2947",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "code causa lavori dalle 07:37 del 10 dicembre 2026 tra Svincolo Pedaso e Svincolo Grottammare in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-10T07:58:00Z",
+   "lat": 43.0948,
+   "lon": 13.83754,
+   "da": "Pedaso",
+   "lat2": 42.9823,
+   "lon2": 13.8621,
+   "a": "Grottammare",
+   "km": 15.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "31fb7eaa34aa1976",
+   "strada": "Monza Viale Lombardia",
+   "testo": "incidente a Viale Lombardia",
+   "tipo": "incidente",
+   "quando": "2026-12-10T07:57:00Z"
+  },
+  {
+   "id": "9afc56793d36f17e",
+   "strada": "SS73 Senese Aretina",
+   "testo": "traffico rallentato causa lavori di manutenzione a Incrocio Tegoleto in direzione Incrocio Sansepolcro - SS3 Bis Tiberina",
+   "tipo": "lavori",
+   "quando": "2026-12-10T07:57:00Z",
+   "lat": 43.39192,
+   "lon": 11.79023,
+   "da": "Tegoleto",
+   "dirlat": 43.4655849,
+   "dirlon": 12.227559,
+   "dir": "SS3 Bis Tiberina"
+  },
+  {
+   "id": "14b63375441e3ec0",
+   "strada": "SS106 Jonica",
+   "testo": "traffico rallentato tra 1,411 km prima di Incrocio Badolato Marina e 8,668 km dopo Incrocio Guardavalle Marina in direzione Incrocio Reggio Calabria - SS18 Tirrena Inferiore",
+   "tipo": "code",
+   "quando": "2026-12-10T07:57:00Z",
+   "lat": 38.5920223,
+   "lon": 16.5707794,
+   "da": "Badolato Marina",
+   "indicativo": true,
+   "dirlat": 40.2305702,
+   "dirlon": 15.252,
+   "dir": "SS18 Tirrena Inferiore"
+  },
+  {
+   "id": "bd2e13185a0600b5",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "code dalle 08:55 del 10 dicembre 2026 a Svincolo Santa Croce Sull arno in direzione da Firenze",
+   "tipo": "code",
+   "quando": "2026-12-10T07:57:00Z",
+   "lat": 43.69245,
+   "lon": 10.78633,
+   "da": "Santa Croce Sull arno",
+   "dirlat": 41.9271375,
+   "dirlon": 12.7340204,
+   "dir": "da Firenze"
+  },
+  {
+   "id": "b4722b90cb1e617f",
+   "strada": "A6 Torino-Savona",
+   "testo": "materiali dispersi a Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
+   "tipo": "altro",
+   "quando": "2026-12-10T07:57:00Z"
+  },
+  {
+   "id": "a50626e4eb01390d",
+   "strada": "Messina Via Grazia Cutuli",
+   "testo": "transito temporaneamente sospeso causa processione dalle 16:00 alle 19:00 del 12 dicembre 2026 tra Via Emanuela Loi e Via Comunale Santa Lucia",
+   "tipo": "altro",
+   "quando": "2026-12-10T07:57:00Z",
+   "lat": 41.814247,
+   "lon": 12.5094727,
+   "da": "Via Emanuela Loi",
+   "indicativo": true
+  },
+  {
+   "id": "481034fe98519e9c",
+   "strada": "Bologna Viale Quirico Filopanti",
+   "testo": "olio sulla strada a Viale Quirico Filopanti",
+   "tipo": "altro",
+   "quando": "2026-12-10T07:57:00Z"
+  },
   {
    "id": "24f4385160e0ab44",
    "strada": "A5 Torino-Courmayeur",
@@ -291,23 +404,6 @@
    "km": 62.5
   },
   {
-   "id": "67d4c27172773a89",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "code causa lavori dalle 07:37 del 10 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Grottammare in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-10T07:53:00Z",
-   "lat": 43.1576009,
-   "lon": 13.8014971,
-   "da": "Fermo-Porto S.Giorgio",
-   "lat2": 42.9823,
-   "lon2": 13.8621,
-   "a": "Grottammare",
-   "km": 24.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "4df983d20163bf3e",
    "strada": "Dalmine Via Padre Lazzaroni",
    "testo": "incidente a Via Padre Lazzaroni",
@@ -548,13 +644,6 @@
    "dir": "Torino"
   },
   {
-   "id": "c16e5535a8690cef",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 08:47 del 10 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A8(milano V.Le Certosa) e Svincolo Viale Monte Ceneri incrocio Viale Certosa in direzione Brescia",
-   "tipo": "altro",
-   "quando": "2026-12-10T07:48:00Z"
-  },
-  {
    "id": "de1fbf5f24fa45af",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "uscita chiusa causa incidente tra Svincolo S.Trada e Svincolo A2 Raccordo di Reggio Calabria in direzione Villa San Giovanni",
@@ -584,19 +673,6 @@
    "lat": 38.01786,
    "lon": 13.24755,
    "da": "Giacalone"
-  },
-  {
-   "id": "adda6523e735f80e",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code causa lavori dalle 07:41 del 10 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Varazze in direzione Ventimiglia",
-   "tipo": "lavori",
-   "quando": "2026-12-10T07:47:00Z",
-   "lat2": 44.36659,
-   "lon2": 8.60075,
-   "a": "Varazze",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "e39c0d9ee5050ade",
@@ -1109,19 +1185,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "e0c25090e827ad82",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "veicoli scortati per maltempo dalle 08:16 del 10 dicembre 2026 tra Svincolo Dogana Di Coccau-Confine Di Stato e Svincolo Tarvisio Sud in direzione autostrada Torino-Trieste",
-   "tipo": "altro",
-   "quando": "2026-12-10T07:37:00Z",
-   "lat2": 46.5049131,
-   "lon2": 13.512443,
-   "a": "Tarvisio Sud",
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
    "id": "c4f9c6da75afb8b1",
    "strada": "A13 Bologna-Padova",
    "testo": "incidente dalle 08:29 del 10 dicembre 2026 tra Svincolo Padova Zona Industriale-Interporto e Allacciamento A4 Torino-Trieste in direzione Padova",
@@ -1190,75 +1253,6 @@
    "dirlat": 45.391408,
    "dirlon": 11.8058487,
    "dir": "Padova"
-  },
-  {
-   "id": "0ed3d8fdae418e09",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa traffico intenso dalle 08:33 del 10 dicembre 2026 a Svincolo Firenze Scandicci in direzione da Bologna",
-   "tipo": "code",
-   "quando": "2026-12-10T07:34:00Z",
-   "lat": 43.77666,
-   "lon": 11.1617,
-   "da": "Firenze Scandicci",
-   "dirlat": 41.913637,
-   "dirlon": 12.5208131,
-   "dir": "da Bologna"
-  },
-  {
-   "id": "a05b189f0ba2dc09",
-   "strada": "Roma Via Aurelia",
-   "testo": "traffico rallentato causa traffico intenso a Via di Brava in direzione centro città",
-   "tipo": "code",
-   "quando": "2026-12-10T07:34:00Z"
-  },
-  {
-   "id": "8b57be7836c09102",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "lavori tra 5,09 km prima di Svincolo S. Giorgio Canavese e 6,5 km dopo Svincolo Volpiano in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2026-12-10T07:33:00Z",
-   "lat": 45.334155,
-   "lon": 7.796819,
-   "da": "S. Giorgio Canavese",
-   "lat2": 45.197,
-   "lon2": 7.79256,
-   "a": "Volpiano",
-   "indicativo": true,
-   "km": 18.3,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "99fc95a0a4290e9c",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 08:32 alle 09:17 del 10 dicembre 2026 tra Svincolo Valmontone e Svincolo Anagni - Fiuggi in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-10T07:33:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.72172,
-   "lon2": 13.11652,
-   "a": "Anagni - Fiuggi",
-   "km": 19.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "2c85aeeee95a0a43",
-   "strada": "A12 Diramazione Per Viareggio",
-   "testo": "materiali dispersi a Svincolo A12-A11 in direzione Svincolo A12-A11",
-   "tipo": "altro",
-   "quando": "2026-12-10T07:33:00Z"
-  },
-  {
-   "id": "a73007230b6310ea",
-   "strada": "A11 Diramazione Lucca-Viareggio",
-   "testo": "incidente a Svincolo A11 Firenze-Pisa Nord in direzione Diramazione Lucca",
-   "tipo": "incidente",
-   "quando": "2026-12-10T07:33:00Z"
   },
   {
    "id": "aspi551157",
