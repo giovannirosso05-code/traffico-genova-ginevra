@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T01:26+00:00",
+ "aggiornato": "2026-12-11T01:29+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,40 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "1648fa9409519099",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia dalle 02:27 del 11 dicembre 2026 tra Svincolo Parma e Svincolo Reggio Emilia",
+   "tipo": "meteo",
+   "quando": "2026-12-11T01:29:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "lat2": 44.72938,
+   "lon2": 10.62759,
+   "a": "Reggio Emilia",
+   "km": 31.7
+  },
+  {
+   "id": "561b03f4420facde",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 02:26 del 11 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A16 Napoli-Canosa in direzione Salerno",
+   "tipo": "lavori",
+   "quando": "2026-12-11T01:27:00Z"
+  },
+  {
+   "id": "752c847657739c17",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 02:25 alle 03:10 del 11 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Allacciamento A24 Roma-Teramo in direzione Firenze",
+   "tipo": "lavori",
+   "quando": "2026-12-11T01:27:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "ee4e137a0d29d85a",
    "strada": "SS658 S.S.V. Melfi-Potenza",
@@ -542,23 +576,6 @@
    "km": 150.8
   },
   {
-   "id": "c17e10b403bf6ca0",
-   "strada": "A14 Pescara-Bari",
-   "testo": "mezzi spargisale in azione dalle 22:37 del 10 dicembre 2026 tra Svincolo Roseto Degli Abruzzi e Svincolo Pescara Ovest-Chieti in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-11T00:29:00Z",
-   "lat": 42.64548,
-   "lon": 13.97543,
-   "da": "Roseto Degli Abruzzi",
-   "lat2": 42.39754,
-   "lon2": 14.16859,
-   "a": "Pescara Ovest-Chieti",
-   "km": 38.1,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "071f313643f72c1b",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,839 km dopo Incrocio Rocca Di Corno e 173 m prima di Incrocio Casello L aquila Ovest A24 Rm-Te - SS80",
@@ -896,16 +913,6 @@
    "dirlat": 43.6187776,
    "dirlon": 13.5079218,
    "dir": "da Ancona"
-  },
-  {
-   "id": "716f99556ed72812",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "pioggia tra Svincolo Chatillon-Saint Vincent e Svincolo Aosta Est-Autoporto",
-   "tipo": "meteo",
-   "quando": "2026-12-10T23:32:00Z",
-   "lat": 45.74757,
-   "lon": 7.62028,
-   "da": "Chatillon-Saint Vincent"
   },
   {
    "id": "586f837f1470f766",
@@ -1247,20 +1254,6 @@
    "lat": 45.44606,
    "lon": 7.85007,
    "da": "Ivrea"
-  },
-  {
-   "id": "6e56a136effb86ae",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "personale su strada causa lavori dalle 23:11 alle 23:56 del 10 dicembre 2026 tra Svincolo 4 Aeroporto Bologna Borgo Panigale e Svincolo 7 Bologna Centro-V.Stalingrado in direzione autostrada Bologna-Taranto",
-   "tipo": "lavori",
-   "quando": "2026-12-10T22:13:00Z",
-   "lat": 44.5279219,
-   "lon": 11.2868595,
-   "da": "4 Aeroporto Bologna Borgo Panigale",
-   "indicativo": true,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi551157",
