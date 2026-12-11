@@ -1,19 +1,239 @@
 {
- "aggiornato": "2026-12-11T23:43+00:00",
+ "aggiornato": "2026-12-11T23:58+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (356 cantieri)",
+  "Autostrade (cantieri)": "ok (355 cantieri)",
   "Francia": "ok (258 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "20c164f2309c8560",
+   "id": "927186b85a3b8ed4",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 00:55 del 12 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Ponzano Romano-Soratte in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-11T23:57:00Z",
+   "lat": 42.38209,
+   "lon": 12.47111,
+   "da": "Magliano Sabina",
+   "lat2": 42.27501,
+   "lon2": 12.54327,
+   "a": "Ponzano Romano-Soratte",
+   "km": 16.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "6c52304d07b00998",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "mezzi spargisale in azione dalle 23:02 del 11 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Senigallia in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-11T23:57:00Z",
+   "lat2": 43.70285,
+   "lon2": 13.21112,
+   "a": "Senigallia",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "f2dd45b057787697",
    "strada": "SS16 Adriatica",
-   "testo": "traffico rallentato causa incidente a Incrocio Bari/Svincolo SS96 Barese in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
+   "testo": "incidente a Incrocio Bari/Svincolo SS96 Barese in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
    "tipo": "incidente",
-   "quando": "2026-12-11T23:41:00Z"
+   "quando": "2026-12-11T23:55:00Z"
+  },
+  {
+   "id": "33abbaaf23b07ba3",
+   "strada": "SP159 Via Carso",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 27 novembre alle 23:59 del 29 dicembre 2026 tra Via Aldo Moro e Via Gorizia",
+   "tipo": "lavori",
+   "quando": "2026-12-11T23:54:00Z",
+   "lat": 45.0054554,
+   "lon": 7.8354236,
+   "da": "Via Aldo Moro",
+   "lat2": 45.0404271,
+   "lon2": 7.6397653,
+   "a": "Via Gorizia",
+   "indicativo": true,
+   "km": 19.0
+  },
+  {
+   "id": "f05f67a0451a8a2a",
+   "strada": "A1 Milano-Bologna",
+   "testo": "code causa incidente dalle 00:16 del 12 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-11T23:53:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "km": 16.7,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "c606369a181249eb",
+   "strada": "A1 Roma-Napoli",
+   "testo": "nebbia a banchi dalle 00:48 del 12 dicembre 2026 tra Barriera Di Napoli Nord e Allacciamento A3 Napoli-Salerno",
+   "tipo": "meteo",
+   "quando": "2026-12-11T23:52:00Z",
+   "lat": 41.02763,
+   "lon": 14.32127,
+   "da": "Napoli Nord"
+  },
+  {
+   "id": "1753e42484f8a36e",
+   "strada": "SP4 Via Casirate",
+   "testo": "divieto di circolazione dei mezzi con lunghezza superiore a 8 m causa lavori dalle 00:00 del 30 novembre alle 23:59 del 23 dicembre 2026 tra SP140 e Via Don Francesco Donati",
+   "tipo": "lavori",
+   "quando": "2026-12-11T23:50:00Z",
+   "lat2": 45.4977121,
+   "lon2": 9.5535299,
+   "a": "Via Don Francesco Donati",
+   "indicativo": true
+  },
+  {
+   "id": "d509b55ca8414e57",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 00:47 del 12 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Guidonia - Montecelio in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-11T23:49:00Z",
+   "lat": 42.16898,
+   "lon": 12.61242,
+   "da": "Roma Nord",
+   "lat2": 41.97093,
+   "lon2": 12.69643,
+   "a": "Guidonia - Montecelio",
+   "km": 27.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "8e36f5c011a1f7f9",
+   "strada": "A1 Firenze-Roma",
+   "testo": "nebbia a banchi dalle 20:35 del 11 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Ponzano Romano-Soratte",
+   "tipo": "chiusura",
+   "quando": "2026-12-11T23:48:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 42.27501,
+   "lon2": 12.54327,
+   "a": "Ponzano Romano-Soratte",
+   "km": 115.6
+  },
+  {
+   "id": "b821b1c313b36396",
+   "strada": "A90-GRA Casilina-Appia",
+   "testo": "veicolo in avaria a Svincolo Ciampino in direzione Appia",
+   "tipo": "altro",
+   "quando": "2026-12-11T23:47:00Z"
+  },
+  {
+   "id": "1251803ffed583e2",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "nebbia a banchi dalle 23:13 del 11 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Nocera Pagani",
+   "tipo": "meteo",
+   "quando": "2026-12-11T23:46:00Z",
+   "lat2": 40.78479,
+   "lon2": 14.61874,
+   "a": "Nocera Pagani"
+  },
+  {
+   "id": "f0639e44e4b230e4",
+   "strada": "SP136",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 9 dicembre 2026 alle 18:00 del 30 aprile 2027 tra SP2 e Via Antonio Locatelli",
+   "tipo": "lavori",
+   "quando": "2026-12-11T23:45:00Z"
+  },
+  {
+   "id": "0f935e1827aecb09",
+   "strada": "A1 Milano-Bologna",
+   "testo": "tratto chiuso causa incidente dalle 00:20 del 12 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
+   "tipo": "chiusura",
+   "quando": "2026-12-11T23:44:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "km": 16.7,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "761d1966a33db6e8",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "mezzi spargisale in azione dalle 00:43 del 12 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA in direzione G.r.a.",
+   "tipo": "altro",
+   "quando": "2026-12-11T23:44:00Z"
+  },
+  {
+   "id": "ee9411b88f6513d5",
+   "strada": "Lodovico Il Moro(MI)",
+   "testo": "nebbia a banchi dalle 00:43 del 12 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani",
+   "tipo": "meteo",
+   "quando": "2026-12-11T23:44:00Z"
+  },
+  {
+   "id": "02a50f95dccc954e",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 00:41 alle 01:26 del 12 dicembre 2026 tra Svincolo Pescara Ovest-Chieti e Svincolo Pescara Sud-Francavilla",
+   "tipo": "lavori",
+   "quando": "2026-12-11T23:43:00Z",
+   "lat": 42.39754,
+   "lon": 14.16859,
+   "da": "Pescara Ovest-Chieti",
+   "lat2": 42.39452,
+   "lon2": 14.28882,
+   "a": "Pescara Sud-Francavilla",
+   "km": 11.9
+  },
+  {
+   "id": "bd312dd71646a782",
+   "strada": "A19 Palermo-Catania",
+   "testo": "traffico rallentato causa incidente a Svincolo Trabia in direzione Catania",
+   "tipo": "incidente",
+   "quando": "2026-12-11T23:43:00Z",
+   "lat": 38.0012,
+   "lon": 13.63468,
+   "da": "Trabia",
+   "dirlat": 37.5023612,
+   "dirlon": 15.0873718,
+   "dir": "Catania"
+  },
+  {
+   "id": "a2ca85ed1dfaa8e2",
+   "strada": "A1 Roma-Napoli",
+   "testo": "nebbia a banchi dalle 17:24 del 11 dicembre 2026 tra Svincolo Colleferro e Svincolo Ceprano",
+   "tipo": "meteo",
+   "quando": "2026-12-11T23:42:00Z",
+   "lat": 41.74908,
+   "lon": 12.99594,
+   "da": "Colleferro",
+   "lat2": 41.54494,
+   "lon2": 13.48605,
+   "a": "Ceprano",
+   "km": 55.9
+  },
+  {
+   "id": "a44cb907ddfc067f",
+   "strada": "SS591 Cremasca",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 9 alle 23:59 del 23 dicembre 2026 tra Incrocio Bergamo - SS42 E SS671 Della Val Seriana e Incrocio Zanica",
+   "tipo": "lavori",
+   "quando": "2026-12-11T23:42:00Z",
+   "lat2": 45.64793,
+   "lon2": 9.70658,
+   "a": "Zanica"
   },
   {
    "id": "faa986e9fdd33563",
@@ -29,23 +249,6 @@
    "a": "Via Alessandro Manzoni",
    "indicativo": true,
    "km": 2.1
-  },
-  {
-   "id": "f05f67a0451a8a2a",
-   "strada": "A1 Milano-Bologna",
-   "testo": "code causa incidente dalle 00:16 del 12 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-11T23:39:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 16.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "9a4f28dbdf7712b9",
@@ -123,16 +326,6 @@
    "lon2": 14.2744014,
    "a": "Via Generale Albricci",
    "indicativo": true
-  },
-  {
-   "id": "1251803ffed583e2",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "nebbia a banchi dalle 23:13 del 11 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Nocera Pagani",
-   "tipo": "meteo",
-   "quando": "2026-12-11T23:29:00Z",
-   "lat2": 40.78479,
-   "lon2": 14.61874,
-   "a": "Nocera Pagani"
   },
   {
    "id": "7da0027ec493cea4",
@@ -304,23 +497,6 @@
    "a": "Aeroporto Di Fiumicino"
   },
   {
-   "id": "0f935e1827aecb09",
-   "strada": "A1 Milano-Bologna",
-   "testo": "tratto chiuso causa incidente dalle 00:20 del 12 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-12-11T23:22:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 16.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "382a3abba441880c",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -364,19 +540,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "d376eb3c690ff224",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 00:17 del 12 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Occhiobello in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-11T23:19:00Z",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "373a08782a0738d7",
@@ -524,19 +687,6 @@
    "dir": "tangenziale"
   },
   {
-   "id": "0aa8d141abcf1e12",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "personale su strada causa lavori dalle 00:00 alle 00:45 del 12 dicembre 2026 tra Barriera Di Gallarate Ovest e Allacciamento A8 Milano-Varese in direzione autostrada Milano-Varese",
-   "tipo": "lavori",
-   "quando": "2026-12-11T23:02:00Z",
-   "lat": 45.68846,
-   "lon": 8.77645,
-   "da": "Gallarate Ovest",
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
-  },
-  {
    "id": "742d2f48bb967986",
    "strada": "SS487 Di Caramanico Terme",
    "testo": "mezzi spargisale in azione tra 239 m dopo Incrocio Caramanico Terme e 3,553 km prima di Incrocio Passo S.Leonardo",
@@ -596,23 +746,6 @@
    "a": "Gavarno Rinnovata",
    "indicativo": true,
    "km": 3.4
-  },
-  {
-   "id": "3baca573635f3fdb",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 23:02 del 11 dicembre 2026 tra Svincolo Cattolica e Svincolo Senigallia in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-11T22:49:00Z",
-   "lat": 43.95238,
-   "lon": 12.72535,
-   "da": "Cattolica",
-   "lat2": 43.70285,
-   "lon2": 13.21112,
-   "a": "Senigallia",
-   "km": 57.4,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "7b2e6821b60460c3",
@@ -703,19 +836,6 @@
    "testo": "pulizia del manto stradale a Incrocio Castelfranco Emilia - Est",
    "tipo": "altro",
    "quando": "2026-12-11T22:45:00Z"
-  },
-  {
-   "id": "58a386265b94d61f",
-   "strada": "A4 Milano-Brescia",
-   "testo": "code a tratti causa traffico intenso dalle 23:43 del 11 dicembre 2026 tra Svincolo Viale Monte Ceneri incrocio Viale Certosa e Svincolo Cormano in direzione Brescia",
-   "tipo": "code",
-   "quando": "2026-12-11T22:44:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "8a712d87e2600d87",
@@ -835,27 +955,6 @@
    "lon": 9.5702913,
    "da": "Taleggio",
    "indicativo": true
-  },
-  {
-   "id": "e4ef7ba45a534b0d",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "incidente causa imprecisate a Allacciamento Drosso - Allacciamento Tangenziale Sud Di Torino in direzione Svincolo S.R. 23",
-   "tipo": "incidente",
-   "quando": "2026-12-11T22:26:00Z"
-  },
-  {
-   "id": "bbebf9408f67cd91",
-   "strada": "A1 Roma-Napoli",
-   "testo": "nebbia a banchi dalle 17:24 del 11 dicembre 2026 tra Svincolo Anagni - Fiuggi e Svincolo Ceprano",
-   "tipo": "meteo",
-   "quando": "2026-12-11T22:19:00Z",
-   "lat": 41.72172,
-   "lon": 13.11652,
-   "da": "Anagni - Fiuggi",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 43.8
   },
   {
    "id": "aba93c5680a741cc",
@@ -1221,110 +1320,6 @@
    "lat2": 45.91456,
    "lon2": 8.48516,
    "a": "Baveno"
-  },
-  {
-   "id": "22433faa9dcbed43",
-   "strada": "Siena Via delle Sperandie",
-   "testo": "strada chiusa causa manifestazione dalle 05:30 del 13 alle 08:00 del 14 dicembre 2026 tra Via di San Marco e Strada Massetana",
-   "tipo": "chiusura",
-   "quando": "2026-12-11T21:44:00Z",
-   "lat": 43.311964,
-   "lon": 11.3254632,
-   "da": "Via di San Marco",
-   "lat2": 43.3086009,
-   "lon2": 11.3167975,
-   "a": "Strada Massetana",
-   "indicativo": true,
-   "km": 1.0
-  },
-  {
-   "id": "019d531cbf130977",
-   "strada": "SS146 Di Chianciano",
-   "testo": "mezzi spargisale in azione tra 1 km dopo Incrocio Staz. Chiusi - SS71 Umbro Casen. Rom. e 97 m prima di Incrocio S.Quirico D orcia - SS2 Cassia",
-   "tipo": "chiusura",
-   "quando": "2026-12-11T21:43:00Z",
-   "lat2": 43.0614154,
-   "lon2": 11.6021541,
-   "a": "S.Quirico D orcia - SS2 Cassia"
-  },
-  {
-   "id": "c1604883337bf3ab",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 22:39 del 11 dicembre 2026 tra Svincolo Sesto Calende-Vergiate e Allacciamento A26 Ge Voltri-Gravellona T.",
-   "tipo": "altro",
-   "quando": "2026-12-11T21:40:00Z",
-   "lat": 45.71817,
-   "lon": 8.66785,
-   "da": "Sesto Calende-Vergiate"
-  },
-  {
-   "id": "f954a422b7779ffc",
-   "strada": "A26 Diramazione Stroppiana-Santhia",
-   "testo": "mezzi spargisale in azione dalle 22:39 del 11 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5",
-   "tipo": "altro",
-   "quando": "2026-12-11T21:40:00Z"
-  },
-  {
-   "id": "6c360962a9a7dedf",
-   "strada": "A26 Diramazione Predosa-Bettole",
-   "testo": "mezzi spargisale in azione dalle 22:38 del 11 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
-   "tipo": "altro",
-   "quando": "2026-12-11T21:39:00Z"
-  },
-  {
-   "id": "e5d2cc407e3290ea",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "mezzi spargisale in azione tra 811 m dopo Svincolo A1 e 4,903 km prima di Svincolo Tuoro",
-   "tipo": "altro",
-   "quando": "2026-12-11T21:39:00Z",
-   "lat2": 43.19746,
-   "lon2": 12.07962,
-   "a": "Tuoro"
-  },
-  {
-   "id": "782368fec7a4537d",
-   "strada": "Siena Via delle Cerchia",
-   "testo": "strada chiusa causa manifestazione dalle 05:30 del 13 alle 08:00 del 14 dicembre 2026 tra Pian dei Mantellini e Via delle Sperandie",
-   "tipo": "chiusura",
-   "quando": "2026-12-11T21:39:00Z",
-   "lat": 43.3138895,
-   "lon": 11.3280685,
-   "da": "Pian dei Mantellini",
-   "lat2": 43.3126846,
-   "lon2": 11.3278211,
-   "a": "Via delle Sperandie",
-   "indicativo": true,
-   "km": 0.2
-  },
-  {
-   "id": "4b7e6ca34720b0f3",
-   "strada": "A7 Milano-Genova",
-   "testo": "mezzi spargisale in azione dalle 22:37 del 11 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Genova Bolzaneto",
-   "tipo": "altro",
-   "quando": "2026-12-11T21:38:00Z",
-   "lat": 44.7255798,
-   "lon": 8.8547001,
-   "da": "Serravalle Scrivia",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "indicativo": true,
-   "km": 34.5
-  },
-  {
-   "id": "7f6e7587b6ead19b",
-   "strada": "Siena Via di Vallepiatta",
-   "testo": "strada chiusa causa manifestazione dalle 10:00 del 12 alle 08:00 del 13 dicembre 2026 tra Via del Costone e Via Franciosa",
-   "tipo": "chiusura",
-   "quando": "2026-12-11T21:37:00Z",
-   "lat": 43.3184844,
-   "lon": 11.3273346,
-   "da": "Via del Costone",
-   "lat2": 43.3177287,
-   "lon2": 11.3277972,
-   "a": "Via Franciosa",
-   "indicativo": true,
-   "km": 0.1
   },
   {
    "id": "aspi551157",
@@ -5995,24 +5990,6 @@
    "lat2": 43.8992465588047,
    "lon2": 12.8409659378928,
    "km": 1.5
-  },
-  {
-   "id": "aspi967808",
-   "strada": "A8 Milano-Varese (Autostrade)",
-   "testo": "cantiere tra Barriera Di Gallarate Ovest - Allac. A8 Milano-Varese (dal km 1.2 al km 0.0) in direzione Autostrada Milano-Varese: corsia unica (barriera antirumore), limite 60 km/h · dal 22/09 04:15 al 30/06/2027 23:59",
-   "tipo": "lavori",
-   "inizio": "2026-09-22T02:15+00:00",
-   "fine": "2027-06-30T21:59+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.6826848996178,
-   "lon": 8.79204991350122,
-   "da": "Barriera Di Gallarate Ovest - Allac. A8 Milano-Varese",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.6751183304071,
-   "lon2": 8.80095839747768,
-   "km": 1.2
   },
   {
    "id": "aspi1011387",
