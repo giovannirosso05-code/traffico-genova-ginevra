@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T22:29+00:00",
+ "aggiornato": "2026-12-12T22:44+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,103 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "628ae62c0f5c68d8",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "pedoni dalle 23:21 del 12 dicembre 2026 tra Barriera Napoli Ovest e Svincolo Agnano in direzione allacciamento diramazione Capodichino",
+   "tipo": "altro",
+   "quando": "2026-12-12T22:42:00Z",
+   "lat": 40.8721065,
+   "lon": 14.2810645,
+   "da": "Napoli Ovest",
+   "lat2": 40.8397,
+   "lon2": 14.16648,
+   "a": "Agnano",
+   "km": 12.3
+  },
+  {
+   "id": "5749c00430825c36",
+   "strada": "A55 Tangenziale Nord Di Torino",
+   "testo": "veicolo in avaria a Svincolo Valli Di Lanzo-Borgaro in direzione Torino Nord - A5 To-Aosta",
+   "tipo": "altro",
+   "quando": "2026-12-12T22:39:00Z",
+   "lat": 45.1551662,
+   "lon": 7.6550811,
+   "da": "Valli Di Lanzo-Borgaro",
+   "indicativo": true,
+   "dirlat": 45.7373075,
+   "dirlon": 7.3204025,
+   "dir": "Aosta"
+  },
+  {
+   "id": "e3c5bbad081e2c1f",
+   "strada": "SS10 Padana Inferiore",
+   "testo": "mezzi spargisale in azione tra 1,302 km dopo Incrocio Croce Grossa - SS587 Di Cortemaggiore e 783 m prima di Incrocio Cremona",
+   "tipo": "altro",
+   "quando": "2026-12-12T22:39:00Z",
+   "lat2": 45.13872,
+   "lon2": 10.07075,
+   "a": "Cremona"
+  },
+  {
+   "id": "de439c6656056177",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 23:36 del 12 alle 00:21 del 13 dicembre 2026 tra Svincolo Bologna Borgo Panigale e Allacciamento Ramo Casalecchio",
+   "tipo": "lavori",
+   "quando": "2026-12-12T22:37:00Z",
+   "lat": 44.52535,
+   "lon": 11.24702,
+   "da": "Bologna Borgo Panigale",
+   "lat2": 44.5106595,
+   "lon2": 11.2761027,
+   "a": "Ramo Casalecchio",
+   "indicativo": true,
+   "km": 3.4
+  },
+  {
+   "id": "f9f4ce14c88a016f",
+   "strada": "A14 Pescara-Bari",
+   "testo": "mezzi spargisale in azione dalle 23:20 del 12 dicembre 2026 tra Svincolo Cerignola Est e Svincolo Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-12T22:36:00Z",
+   "lat": 41.3248,
+   "lon": 15.893,
+   "da": "Cerignola Est",
+   "lat2": 41.24041,
+   "lon2": 16.10341,
+   "a": "Canosa",
+   "km": 23.9
+  },
+  {
+   "id": "d0a8da97fd10e41f",
+   "strada": "SS150 Della Valle Del Vomano",
+   "testo": "incidente a Incrocio Villa Maggiore - SS491 Isola Gran Sasso",
+   "tipo": "incidente",
+   "quando": "2026-12-12T22:35:00Z"
+  },
+  {
+   "id": "1b27a6fe4daf581b",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicolo fermo o in avaria dalle 23:33 del 12 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A8(milano V.Le Certosa) e Svincolo Cormano in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-12T22:34:00Z",
+   "lat2": 45.5381,
+   "lon2": 9.16661,
+   "a": "Cormano",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "0164a40557e8fc88",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Castelvetro e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-12T22:33:00Z",
+   "lat": 45.08742,
+   "lon": 9.99619,
+   "da": "Castelvetro"
+  },
   {
    "id": "973f71da6ef356ed",
    "strada": "SS336 Dell aeroporto Della Malpensa",
@@ -38,33 +135,6 @@
    "indicativo": true
   },
   {
-   "id": "b1414ba9876ae19f",
-   "strada": "SS162dir Diramazione Del Centro Direzionale",
-   "testo": "incidente a Incrocio Acerra in direzione Incrocio Acerra",
-   "tipo": "incidente",
-   "quando": "2026-12-12T22:29:00Z",
-   "lat": 40.92993,
-   "lon": 14.28362,
-   "da": "Acerra"
-  },
-  {
-   "id": "f03d39357f02d59d",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicolo fermo o in avaria dalle 23:23 del 12 dicembre 2026 tra Svincolo Empoli Ovest e Svincolo Empoli in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-12T22:27:00Z",
-   "lat": 43.70695,
-   "lon": 10.89284,
-   "da": "Empoli Ovest",
-   "lat2": 43.70819,
-   "lon2": 10.91773,
-   "a": "Empoli",
-   "km": 2.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "fd7bbb3dcdf2ca35",
    "strada": "A14 Pescara-Bari",
    "testo": "animali sulla strada dalle 23:25 del 12 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Canosa",
@@ -73,45 +143,6 @@
    "lat2": 41.24041,
    "lon2": 16.10341,
    "a": "Canosa"
-  },
-  {
-   "id": "11e4b4769db7ae74",
-   "strada": "SS582 Del Colle Di S.Bernardo",
-   "testo": "lavori di manutenzione a Incrocio Zuccarello",
-   "tipo": "lavori",
-   "quando": "2026-12-12T22:27:00Z",
-   "lat": 44.111029,
-   "lon": 8.115849,
-   "da": "Zuccarello",
-   "indicativo": true
-  },
-  {
-   "id": "999dd3c62c155a81",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo contromano dalle 23:21 del 12 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-12T22:25:00Z",
-   "lat": 41.54494,
-   "lon": 13.48605,
-   "da": "Ceprano",
-   "lat2": 41.5008,
-   "lon2": 13.67471,
-   "a": "Pontecorvo",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "11e4b4769db7ae74",
-   "strada": "SS582 Del Colle Di S.Bernardo",
-   "testo": "lavori di manutenzione a Incrocio Zuccarello",
-   "tipo": "lavori",
-   "quando": "2026-12-12T22:25:00Z",
-   "lat": 44.111029,
-   "lon": 8.115849,
-   "da": "Zuccarello",
-   "indicativo": true
   },
   {
    "id": "def2e5e88b50c902",
@@ -150,34 +181,6 @@
    "a": "Magliana",
    "indicativo": true,
    "km": 1.3
-  },
-  {
-   "id": "301df25bd5886447",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "pedoni dalle 23:21 del 12 dicembre 2026 tra Svincolo Pozzuoli-Via Campana e Svincolo Fuorigrotta in direzione allacciamento diramazione Capodichino",
-   "tipo": "altro",
-   "quando": "2026-12-12T22:22:00Z",
-   "lat": 40.83934,
-   "lon": 14.11447,
-   "da": "Pozzuoli-Via Campana",
-   "lat2": 40.8367,
-   "lon2": 14.19873,
-   "a": "Fuorigrotta",
-   "km": 8.5
-  },
-  {
-   "id": "3464e73b29fe2ad4",
-   "strada": "A14 Pescara-Bari",
-   "testo": "mezzi spargisale in azione dalle 23:20 del 12 dicembre 2026 tra Svincolo Foggia e Svincolo Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-12T22:21:00Z",
-   "lat": 41.5033,
-   "lon": 15.56694,
-   "da": "Foggia",
-   "lat2": 41.24041,
-   "lon2": 16.10341,
-   "a": "Canosa",
-   "km": 64.2
   },
   {
    "id": "317c17c4b58680fd",
@@ -300,19 +303,6 @@
    "dir": "Roma"
   },
   {
-   "id": "3df47437c6123ac5",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 23:00 alle 23:45 del 12 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Busalla in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-12T22:02:00Z",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "035a6dd050045b06",
    "strada": "A1 Roma-Napoli",
    "testo": "tratto chiuso causa lavori dalle 22:59 del 12 alle 06:00 del 13 dicembre 2026 tra Svincolo Ferentino e Svincolo Anagni - Fiuggi in direzione Roma",
@@ -397,13 +387,6 @@
    "strada": "SS73 Bis Di Bocca Trabaria",
    "testo": "frana a Incrocio S.Angelo In Vado",
    "tipo": "altro",
-   "quando": "2026-12-12T21:49:00Z"
-  },
-  {
-   "id": "90bfa3f16466c6db",
-   "strada": "T4-TRF Fre Traforo Del Frejus",
-   "testo": "galleria chiusa causa lavori tra Galleria Inzio Traforo - versante Italiano e Galleria Inzio Traforo - versante Francese",
-   "tipo": "chiusura",
    "quando": "2026-12-12T21:49:00Z"
   },
   {
@@ -525,16 +508,6 @@
    "dir": "Bormio"
   },
   {
-   "id": "a7fd759279943175",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 22:24 del 12 dicembre 2026 a Svincolo Sarno",
-   "tipo": "altro",
-   "quando": "2026-12-12T21:29:00Z",
-   "lat": 40.80951,
-   "lon": 14.59563,
-   "da": "Sarno"
-  },
-  {
    "id": "901340e23c616d4d",
    "strada": "A14 Ancona-Pescara",
    "testo": "mezzi spargisale in azione dalle 21:25 del 12 dicembre 2026 tra Svincolo Senigallia e Svincolo Ancona Sud",
@@ -609,13 +582,6 @@
    "dirlat": 43.4714722,
    "dirlon": 10.6797912,
    "dir": "Pisa"
-  },
-  {
-   "id": "6f203fdba7a13b30",
-   "strada": "SS647 Fondo Valle Del Biferno",
-   "testo": "traffico rallentato tra 4,588 km dopo Incrocio Castropignano - SS618 Molesana e 4,274 km prima di Incrocio Montagano - 647d/B Fondo V. Del Biferno",
-   "tipo": "code",
-   "quando": "2026-12-12T21:19:00Z"
   },
   {
    "id": "73902e3de6e9ee23",
@@ -931,23 +897,6 @@
    "quando": "2026-12-12T20:59:00Z"
   },
   {
-   "id": "60c22d9d66293541",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 21:58 alle 22:42 del 12 dicembre 2026 tra Svincolo Atri-Pineto e Svincolo Roseto Degli Abruzzi in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-12T20:59:00Z",
-   "lat": 42.60722,
-   "lon": 14.04496,
-   "da": "Atri-Pineto",
-   "lat2": 42.64946,
-   "lon2": 13.97101,
-   "a": "Roseto Degli Abruzzi",
-   "km": 9.2,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "815a0b75ef45d821",
    "strada": "A16 Napoli-Canosa",
    "testo": "problemi in area di servizio dalle 21:58 del 12 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
@@ -1051,40 +1000,6 @@
    "indicativo": true
   },
   {
-   "id": "e3c5bbad081e2c1f",
-   "strada": "SS10 Padana Inferiore",
-   "testo": "mezzi spargisale in azione tra 1,302 km dopo Incrocio Croce Grossa - SS587 Di Cortemaggiore e 783 m prima di Incrocio Cremona",
-   "tipo": "altro",
-   "quando": "2026-12-12T20:45:00Z",
-   "lat2": 45.13872,
-   "lon2": 10.07075,
-   "a": "Cremona"
-  },
-  {
-   "id": "eed13cf346cd35e9",
-   "strada": "SS7 Via Appia",
-   "testo": "mezzi spargisale in azione tra 19,25 km dopo Incrocio Casello Caserta Nord A1 Milano-Napoli e 5,252 km prima di Incrocio Ponte Sul Fiume Calore - SS90 Delle Puglie",
-   "tipo": "altro",
-   "quando": "2026-12-12T20:43:00Z"
-  },
-  {
-   "id": "a93e3f0ce61baba1",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 21:40 alle 22:24 del 12 dicembre 2026 tra Svincolo Reggio Emilia e Svincolo Parma in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-12T20:41:00Z",
-   "lat": 44.72938,
-   "lon": 10.62759,
-   "da": "Reggio Emilia",
-   "lat2": 44.84133,
-   "lon2": 10.33258,
-   "a": "Parma",
-   "km": 31.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "f1d019eccbe47c8c",
    "strada": "A27 Mestre-Belluno",
    "testo": "nebbia dalle 21:38 del 12 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Svincolo Treviso Nord",
@@ -1102,16 +1017,6 @@
    "quando": "2026-12-12T20:33:00Z"
   },
   {
-   "id": "cbd51d64f5236e6c",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "mezzi spargisale in azione dalle 19:08 del 12 dicembre 2026 tra Allacciamento A8 Milano-Varese e Barriera Di Como Grandate",
-   "tipo": "altro",
-   "quando": "2026-12-12T20:31:00Z",
-   "lat2": 45.77396,
-   "lon2": 9.04897,
-   "a": "Como Grandate"
-  },
-  {
    "id": "8f8d1efed2902174",
    "strada": "SS4 Via Salaria",
    "testo": "mezzi spargisale in azione tra 6,419 km dopo Incrocio Rocca Sinibalda e 2,28 km prima di Incrocio Cittaducale",
@@ -1125,20 +1030,6 @@
    "a": "Cittaducale",
    "indicativo": true,
    "km": 68.3
-  },
-  {
-   "id": "af3beb669cbfa30a",
-   "strada": "SS629 Del Lago Di Monate",
-   "testo": "traffico rallentato a Incrocio Mercallo in direzione Incrocio Vergiate - SS33 Del Sempione",
-   "tipo": "code",
-   "quando": "2026-12-12T20:31:00Z",
-   "lat": 45.751693,
-   "lon": 8.6691937,
-   "da": "Mercallo",
-   "indicativo": true,
-   "dirlat": 46.2082436,
-   "dirlon": 8.1981801,
-   "dir": "SS33 Del Sempione"
   },
   {
    "id": "56b167c6e7ab297b",
@@ -1211,6 +1102,115 @@
    "lon2": 11.59971,
    "a": "Vicenza Nord",
    "km": 67.6
+  },
+  {
+   "id": "b6e22d3fb8d78944",
+   "strada": "SS77 Della Val Di Chienti",
+   "testo": "mezzi spargisale in azione tra 2,498 km dopo Incrocio Tolentino Zona Industriale e Incrocio Civitanova Marche",
+   "tipo": "altro",
+   "quando": "2026-12-12T20:19:00Z",
+   "lat": 43.22697,
+   "lon": 13.34303,
+   "da": "Tolentino Zona Industriale",
+   "lat2": 43.28737,
+   "lon2": 13.70659,
+   "a": "Civitanova Marche",
+   "km": 36.2
+  },
+  {
+   "id": "bd99c483ec560268",
+   "strada": "A19 Palermo-Catania",
+   "testo": "mezzi spargisale in azione tra 16,035 km dopo Svincolo Scillato e 177 m prima di Svincolo Mulinello in direzione Catania",
+   "tipo": "altro",
+   "quando": "2026-12-12T20:17:00Z",
+   "lat": 37.84764,
+   "lon": 13.91485,
+   "da": "Scillato",
+   "lat2": 37.56432,
+   "lon2": 14.39709,
+   "a": "Mulinello",
+   "km": 63.4,
+   "dirlat": 37.5023612,
+   "dirlon": 15.0873718,
+   "dir": "Catania"
+  },
+  {
+   "id": "aca65e9e1ab39843",
+   "strada": "A1 Firenze-Roma",
+   "testo": "mezzi spargisale in azione dalle 21:14 del 12 dicembre 2026 tra Svincolo Attigliano e Allacciamento Diramazione Roma Nord",
+   "tipo": "altro",
+   "quando": "2026-12-12T20:15:00Z",
+   "lat": 42.50959,
+   "lon": 12.29278,
+   "da": "Attigliano",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 55.3
+  },
+  {
+   "id": "c4d83d78ab9fe6c0",
+   "strada": "SS16 Adriatica",
+   "testo": "mezzi spargisale in azione tra 407 m dopo Incrocio S.Maria Maddalena e 9,779 km prima di Incrocio Glorie",
+   "tipo": "altro",
+   "quando": "2026-12-12T20:15:00Z",
+   "lat": 45.1019745,
+   "lon": 12.0598777,
+   "da": "S.Maria Maddalena",
+   "indicativo": true
+  },
+  {
+   "id": "f71c06bdb4a5380c",
+   "strada": "SS284 Occidentale Etnea",
+   "testo": "mezzi spargisale in azione tra Incrocio Randazzo - SS120 Dell etna E Delle Madonie e 7,363 km prima di Incrocio Adrano in direzione Incrocio Paterno - SS121 Catanese",
+   "tipo": "altro",
+   "quando": "2026-12-12T20:15:00Z",
+   "lat2": 37.661777,
+   "lon2": 14.833099,
+   "a": "Adrano",
+   "indicativo": true,
+   "dirlat": 37.7863675,
+   "dirlon": 13.6712485,
+   "dir": "SS121 Catanese"
+  },
+  {
+   "id": "14ceaf3087337e9b",
+   "strada": "SS16 Adriatica",
+   "testo": "mezzi spargisale in azione tra 1,952 km dopo Incrocio Casello Cattolica A14 Bologna-Taranto e 348 m prima di Incrocio Casello Ancona Nord A14 Bo-Ta",
+   "tipo": "altro",
+   "quando": "2026-12-12T20:13:00Z"
+  },
+  {
+   "id": "a99bbe2e774b7a06",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 1,755 km dopo Incrocio Canavaccio e Svincolo SP92 - Fano",
+   "tipo": "altro",
+   "quando": "2026-12-12T20:09:00Z",
+   "lat": 43.6954709,
+   "lon": 12.6992415,
+   "da": "Canavaccio",
+   "indicativo": true
+  },
+  {
+   "id": "5c5398959557615f",
+   "strada": "SS120 Dell etna E Delle Madonie",
+   "testo": "mezzi spargisale in azione tra 17,228 km dopo Incrocio Cerda e 6 m prima di Incrocio Portella Madonnuzza - SS290 Di Alimena in direzione Incrocio Fiumefreddo - SS114 Orientale Sicula",
+   "tipo": "altro",
+   "quando": "2026-12-12T20:03:00Z",
+   "lat": 37.6100938,
+   "lon": 15.1616107,
+   "da": "Cerda",
+   "indicativo": true,
+   "dirlat": 37.3578659,
+   "dirlon": 15.0819966,
+   "dir": "SS114 Orientale Sicula"
+  },
+  {
+   "id": "df45aed72682afd4",
+   "strada": "A13 Raccordo Porto Garibaldi",
+   "testo": "nebbia tra Svincolo Ferrara-SS 16 Adriatica e Svincolo A8 - Porto Garibaldi",
+   "tipo": "meteo",
+   "quando": "2026-12-12T19:59:00Z"
   },
   {
    "id": "aspi557381",
