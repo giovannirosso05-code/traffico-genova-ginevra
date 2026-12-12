@@ -1,44 +1,209 @@
 {
- "aggiornato": "2026-12-12T09:28+00:00",
+ "aggiornato": "2026-12-12T09:43+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (246 cantieri)",
+  "Autostrade (cantieri)": "ok (247 cantieri)",
   "Francia": "ok (275 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "4b37065ca8e5f76a",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 10:26 del 12 dicembre 2026 a Svincolo Caserta Sud in direzione da Napoli",
+   "id": "fcec659ab8275af6",
+   "strada": "R01 Ramo Verde Tangenziale Di Bologna",
+   "testo": "veicolo fermo o in avaria dalle 10:38 del 12 dicembre 2026 tra Svincolo S.Giovanni In Persiceto e Svincolo SS 9 Via Emilia in direzione Bologna Borgo Panigale",
+   "tipo": "altro",
+   "quando": "2026-12-12T09:41:00Z",
+   "lat": 44.6386593,
+   "lon": 11.1874019,
+   "da": "S.Giovanni In Persiceto",
+   "indicativo": true,
+   "dirlat": 44.5150159,
+   "dirlon": 11.2848133,
+   "dir": "Bologna Borgo Panigale"
+  },
+  {
+   "id": "582bffb588e6ab89",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 10:36 del 12 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Castel Madama in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-12T09:39:00Z",
+   "lat": 42.01929,
+   "lon": 12.9174,
+   "da": "Vicovaro-Mandela",
+   "lat2": 41.95638,
+   "lon2": 12.86561,
+   "a": "Castel Madama",
+   "km": 9.8,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "3d57408056e43cab",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 10:34 del 12 dicembre 2026 tra Svincolo Pesaro-Urbino e Svincolo Cattolica in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-12T09:39:00Z",
+   "lat": 43.89912,
+   "lon": 12.84169,
+   "da": "Pesaro-Urbino",
+   "lat2": 43.95238,
+   "lon2": 12.72535,
+   "a": "Cattolica",
+   "km": 13.2,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "34a2c495a7091cc2",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "incidente a Svincolo 11: Via Nomentana in direzione Salaria",
    "tipo": "incidente",
-   "quando": "2026-12-12T09:27:00Z",
-   "lat": 41.03222,
-   "lon": 14.32228,
-   "da": "Caserta Sud",
+   "quando": "2026-12-12T09:39:00Z"
+  },
+  {
+   "id": "dbaebffaecd05960",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 10:13 del 12 dicembre 2026 tra Svincolo A05-SS26DIR e Svincolo Entrata Courmayeur Sud in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-12T09:38:00Z",
+   "lat2": 45.77933,
+   "lon2": 6.97314,
+   "a": "Courmayeur Sud",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "3884507466b764f6",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 10:36 alle 11:21 del 12 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Cerignola Est in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-12T09:38:00Z",
+   "lat2": 41.3248,
+   "lon2": 15.893,
+   "a": "Cerignola Est",
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "eef9616dcf0c5c76",
+   "strada": "SS17ter Ter Dell appennino Abruzzese",
+   "testo": "lavori di manutenzione a Incrocio S.Veronica - SS17 Bis in direzione Incrocio Bazzano - SS17 Dell appennino Abruzzese",
+   "tipo": "lavori",
+   "quando": "2026-12-12T09:37:00Z"
+  },
+  {
+   "id": "657bb61c9eeb05ff",
+   "strada": "A35 BreBeMi",
+   "testo": "nebbia tra Svincolo Chiari Ovest e Allacciamento A58",
+   "tipo": "meteo",
+   "quando": "2026-12-12T09:37:00Z",
+   "lat": 45.5143,
+   "lon": 9.91484,
+   "da": "Chiari Ovest"
+  },
+  {
+   "id": "4ee202789e464802",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 10:26 del 12 dicembre 2026 tra Svincolo Senigallia e Svincolo Marotta-Mondolfo in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-12T09:36:00Z",
+   "lat": 43.70285,
+   "lon": 13.21112,
+   "da": "Senigallia",
+   "lat2": 43.76419,
+   "lon2": 13.1277,
+   "a": "Marotta-Mondolfo",
+   "km": 11.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "286036246d4eead2",
+   "strada": "A25 Torano-Pescara",
+   "testo": "incidente dalle 10:02 del 12 dicembre 2026 tra Svincolo Magliano De Marsi e Allacciamento A24 Roma-Teramo in direzione autostrada Roma-Teramo",
+   "tipo": "incidente",
+   "quando": "2026-12-12T09:35:00Z",
+   "lat": 42.08698,
+   "lon": 13.35806,
+   "da": "Magliano De Marsi",
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "1e743da5790cff71",
+   "strada": "A4 Milano-Brescia",
+   "testo": "pedoni dalle 10:33 del 12 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A8(milano V.Le Certosa) e Svincolo Cormano in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-12T09:34:00Z",
+   "lat2": 45.5381,
+   "lon2": 9.16661,
+   "a": "Cormano",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "06b6f6c1268a7c21",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 10:31 del 12 dicembre 2026 tra Svincolo Colleferro e Svincolo Anagni - Fiuggi in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-12T09:34:00Z",
+   "lat": 41.74908,
+   "lon": 12.99594,
+   "da": "Colleferro",
+   "lat2": 41.72172,
+   "lon2": 13.11652,
+   "a": "Anagni - Fiuggi",
+   "km": 12.5,
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
-   "dir": "da Napoli"
+   "dir": "Napoli"
+  },
+  {
+   "id": "88014bb3342b182d",
+   "strada": "A25 Torano-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 10:27 del 12 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Magliano De Marsi in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-12T09:30:00Z",
+   "lat2": 42.08698,
+   "lon2": 13.35806,
+   "a": "Magliano De Marsi",
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "aa1ca98d57bb9b7b",
+   "strada": "SS330 Di Buonviaggio",
+   "testo": "corsia chiusa causa incidente a Incrocio Bottagna",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T09:29:00Z"
+  },
+  {
+   "id": "08b476d57f8f42f1",
+   "strada": "SS7 Via Appia",
+   "testo": "traffico rallentato causa incidente a Incrocio SS106 in direzione Incrocio P.zza Re di Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-12T09:29:00Z"
+  },
+  {
+   "id": "0fd9844105c2afe4",
+   "strada": "R31 Raccordo Vetralla-Viterbo (rato)",
+   "testo": "lavori di manutenzione tra 4,081 km dopo Incrocio SP11(VT) e 5,079 km prima di Svincolo Faul-Bagni in direzione Viterbo (rato)",
+   "tipo": "lavori",
+   "quando": "2026-12-12T09:29:00Z"
   },
   {
    "id": "221d9497d90a64f0",
    "strada": "A12 Genova-Rosignano",
    "testo": "veicolo fermo o in avaria dalle 10:17 del 12 dicembre 2026 tra Svincolo Collesalvetti/Sgc Fi-Pi-Li e Svincolo Livorno - Raccordo Per Livorno in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-12T09:24:00Z"
-  },
-  {
-   "id": "8ff7b98669893f77",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "perdita di carico dalle 10:22 del 12 dicembre 2026 tra Svincolo Gello - Allacciamento Diramazione per Pisa e Svincolo Pontedera Ovest-Ponsacco in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-12T09:24:00Z"
-  },
-  {
-   "id": "ef5dc2c0e69fcd2f",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 10:13 del 12 dicembre 2026 tra Svincolo A05-SS26DIR e Svincolo Morgex (entrata Direzione Sud) in direzione Torino",
    "tipo": "altro",
    "quando": "2026-12-12T09:24:00Z"
   },
@@ -140,19 +305,6 @@
    "indicativo": true
   },
   {
-   "id": "82ced620857182d7",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "traffico rallentato causa materiali dispersi a Incrocio Abbadia Lariana in direzione Incrocio Monza - SS527 Bustese",
-   "tipo": "code",
-   "quando": "2026-12-12T09:17:00Z",
-   "lat": 45.89414,
-   "lon": 9.35024,
-   "da": "Abbadia Lariana",
-   "dirlat": 45.602631,
-   "dirlon": 8.8117939,
-   "dir": "SS527 Bustese"
-  },
-  {
    "id": "9611cdd9ec853486",
    "strada": "A6 Torino-Savona",
    "testo": "animali morti a Allacciamento A06 - A33 in direzione Torino",
@@ -209,19 +361,6 @@
    "quando": "2026-12-12T09:14:00Z"
   },
   {
-   "id": "76e6cdd35d96dd9f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico rallentato causa veicolo fermo o in avaria dalle 10:12 del 12 dicembre 2026 tra Allacciamento A11 Firenze-Pisa Nord e Svincolo Firenze Scandicci in direzione Roma",
-   "tipo": "code",
-   "quando": "2026-12-12T09:14:00Z",
-   "lat2": 43.77666,
-   "lon2": 11.1617,
-   "a": "Firenze Scandicci",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "2e5c49f4db6c9664",
    "strada": "A24 Roma-Teramo",
    "testo": "controllo velocità dalle 10:03 del 12 dicembre 2026 tra Allacciamento A1 Milano Napoli e Barriera Di Roma Est in direzione Roma",
@@ -273,13 +412,6 @@
    "km": 24.5
   },
   {
-   "id": "f0b641ce7c1c7a22",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "veicolo in panne tra Svincolo SP59 Vigevanese Vecchia: Trezzano e Allacciamento A7 Milano-Genova in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-12T09:11:00Z"
-  },
-  {
    "id": "621bf6a7ae62ecd7",
    "strada": "A14 Ancona-Pescara",
    "testo": "traffico rallentato causa incidente dalle 10:09 del 12 dicembre 2026 tra Svincolo Pedaso e Svincolo Grottammare in direzione Pescara",
@@ -295,19 +427,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "286036246d4eead2",
-   "strada": "A25 Torano-Pescara",
-   "testo": "incidente dalle 10:02 del 12 dicembre 2026 tra Svincolo Magliano De Marsi e Allacciamento A24 Roma-Teramo in direzione autostrada Roma-Teramo",
-   "tipo": "incidente",
-   "quando": "2026-12-12T09:09:00Z",
-   "lat": 42.08698,
-   "lon": 13.35806,
-   "da": "Magliano De Marsi",
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "4428e74fbb337e41",
@@ -481,19 +600,6 @@
    "quando": "2026-12-12T08:59:00Z"
   },
   {
-   "id": "119c862c2fb0e446",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 09:55 del 12 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Canosa in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-12T08:58:00Z",
-   "lat2": 41.24041,
-   "lon2": 16.10341,
-   "a": "Canosa",
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "2675eba5ce6a7b78",
    "strada": "A1 Roma-Napoli",
    "testo": "veicolo fermo o in avaria dalle 09:54 del 12 dicembre 2026 tra Svincolo Colleferro e Svincolo Anagni - Fiuggi in direzione Napoli",
@@ -647,13 +753,6 @@
    "quando": "2026-12-12T08:45:00Z"
   },
   {
-   "id": "ec81e402801879a5",
-   "strada": "SS336 Dell aeroporto Della Malpensa",
-   "testo": "traffico rallentato causa lavori di manutenzione tra 89 m dopo Terminal 2 - Aeroporto Malpensa e 15,434 km prima di Incrocio SS232",
-   "tipo": "lavori",
-   "quando": "2026-12-12T08:43:00Z"
-  },
-  {
    "id": "39c0527766477f15",
    "strada": "SS131 Carlo Felice",
    "testo": "traffico rallentato causa lavori di manutenzione a Incrocio Paulilatino in direzione Incrocio Cagliari",
@@ -798,26 +897,6 @@
    "lon2": 9.5340422,
    "a": "Missano",
    "indicativo": true
-  },
-  {
-   "id": "fa5cabdaab2b2be0",
-   "strada": "A26 Diramazione Predosa-Bettole",
-   "testo": "personale su strada causa lavori dalle 09:21 alle 10:06 del 12 dicembre 2026 tra Svincolo Novi Ligure e Allacciamento A7 Milano-Genova in direzione autostrada Milano-Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-12T08:23:00Z",
-   "lat": 44.79256,
-   "lon": 8.7352,
-   "da": "Novi Ligure",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "878d5c67f2a04214",
-   "strada": "S10 Strada Grande Comunicazione Jonio-Tirreno",
-   "testo": "incidente a Svincolo Marina Di Gioiosa-Grotteria A Mare in direzione Tirreno",
-   "tipo": "incidente",
-   "quando": "2026-12-12T08:21:00Z"
   },
   {
    "id": "def2c006cd754c2e",
@@ -1034,23 +1113,6 @@
    "a": "Celano"
   },
   {
-   "id": "eb7a25a38c1b4932",
-   "strada": "A35 BreBeMi",
-   "testo": "nebbia tra Svincolo Calcio e Allacciamento A58",
-   "tipo": "meteo",
-   "quando": "2026-12-12T07:37:00Z",
-   "lat": 45.49533,
-   "lon": 9.82705,
-   "da": "Calcio"
-  },
-  {
-   "id": "83af274d6699620f",
-   "strada": "R31 Raccordo Vetralla-Viterbo (rato)",
-   "testo": "lavori di manutenzione a Svincolo Faul-Bagni",
-   "tipo": "lavori",
-   "quando": "2026-12-12T07:35:00Z"
-  },
-  {
    "id": "794f3dccf02503ed",
    "strada": "SS73 Bis Di Bocca Trabaria",
    "testo": "corsia chiusa causa lavori di manutenzione a Svincolo Calcinelli Di Saltara in direzione Svincolo SP92 - Fano",
@@ -1087,42 +1149,6 @@
    "testo": "non funzionante impianto di illuminazione tunnel tra 4,718 km dopo Incrocio Tiera/Tratto In Comune Con SS93 Appulo-Lucana e 59 m prima di Incrocio S. Nicola D avigliano - SS169 E SS93 in direzione Potenza",
    "tipo": "altro",
    "quando": "2026-12-12T07:31:00Z"
-  },
-  {
-   "id": "30df502235db51a5",
-   "strada": "SS2 Via Cassia",
-   "testo": "lavori di manutenzione tra 3,921 km prima di Incrocio Quercie D orlando - SS493 Claudia Braccianese e 4,124 km dopo Incrocio Monterosi - SS311 Nepesina in direzione Incrocio Via Flaminia",
-   "tipo": "lavori",
-   "quando": "2026-12-12T07:29:00Z",
-   "lat2": 42.2077744,
-   "lon2": 12.3062556,
-   "a": "Monterosi - SS311 Nepesina",
-   "indicativo": true
-  },
-  {
-   "id": "220bdb92d05826ff",
-   "strada": "A4 Torino-Milano",
-   "testo": "chiusura notturna, chiusura nodo causa lavori di rifacimento del manto stradale dalle 22:00 del 14 alle 06:00 del 15 dicembre 2026 a Allacciamento Tangenziale Ovest Di Milano in direzione A8 e A1 provenendo da Venezia",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T07:29:00Z",
-   "lat": 45.502787,
-   "lon": 9.066088,
-   "da": "Tangenziale Ovest Di Milano",
-   "indicativo": true,
-   "dirlat": 45.3824528,
-   "dirlon": 9.2591234,
-   "dir": "e A1"
-  },
-  {
-   "id": "7c234d61f58056e6",
-   "strada": "SS1 Via Aurelia",
-   "testo": "corsia chiusa a Incrocio Zoagli",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T07:27:00Z",
-   "lat": 41.8563338,
-   "lon": 12.4883094,
-   "da": "Zoagli",
-   "indicativo": true
   },
   {
    "id": "aspi551157",
@@ -5408,6 +5434,27 @@
    "lat2": 44.8025364524227,
    "lon2": 8.7532123593659,
    "km": 0.7
+  },
+  {
+   "id": "aspi560805",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Pian Del Voglio - Rioveggio (dal km 237.0 al km 235.0) in direzione Milano: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 11/12 20:00 al 13/12 10:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-11T19:00+00:00",
+   "fine": "2026-12-13T09:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.1584962472503,
+   "lon": 11.206072772706,
+   "da": "Pian Del Voglio - Rioveggio",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.1756614885824,
+   "lon2": 11.2137142606785,
+   "km": 2.0,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi1000497",
