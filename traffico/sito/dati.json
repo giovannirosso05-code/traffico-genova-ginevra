@@ -1,26 +1,63 @@
 {
- "aggiornato": "2026-12-12T18:14+00:00",
+ "aggiornato": "2026-12-12T18:29+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (326 cantieri)",
-  "Francia": "ok (263 eventi)",
+  "Francia": "ok (283 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "baf7bed74ef58cfa",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "GPL esaurito a Area di servizio Valeggia Nord in direzione Ventimiglia",
+   "id": "7b185228ade2230a",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "entrata chiusa causa incidente a Svincolo SP44 Milano-Meda: Lentate-Bruzzano in direzione Allacciamento Tangenziale Est Di Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T18:28:00Z"
+  },
+  {
+   "id": "6c712c039b27278e",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "veicoli scortati per maltempo causa pedoni dalle 19:26 del 12 dicembre 2026 tra Svincolo Lastra A Signa e Svincolo Firenze Scandicci in direzione Firenze",
    "tipo": "altro",
-   "quando": "2026-12-12T18:13:00Z"
+   "quando": "2026-12-12T18:28:00Z",
+   "lat": 43.7694,
+   "lon": 11.1266,
+   "da": "Lastra A Signa",
+   "lat2": 43.77747,
+   "lon2": 11.16126,
+   "a": "Firenze Scandicci",
+   "km": 3.5,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "e2a7f8a4f4740526",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 19:26 del 12 dicembre 2026 tra Svincolo Parma e Allacciamento A15 Parma-La Spezia in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:27:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "1a19fe6ae61c55cd",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "veicolo in avaria a Svincolo Rogliano-Grimaldi in direzione Svincolo A2 Raccordo di Reggio Calabria",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:27:00Z"
   },
   {
    "id": "15bd21a8a376466c",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 19:11 del 12 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
    "tipo": "altro",
-   "quando": "2026-12-12T18:13:00Z",
+   "quando": "2026-12-12T18:25:00Z",
    "lat": 42.27501,
    "lon": 12.54327,
    "da": "Ponzano Romano-Soratte",
@@ -37,6 +74,164 @@
    "strada": "SS7ter Ter Salentina",
    "testo": "incidente a Incrocio Staz. Di Surbo - SS16 Adriatica",
    "tipo": "incidente",
+   "quando": "2026-12-12T18:25:00Z"
+  },
+  {
+   "id": "be7d4ada6c7450cd",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 19:17 del 12 dicembre 2026 tra Svincolo Parma e Allacciamento A15 Parma-La Spezia in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:24:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "111675abd8831856",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 19:18 del 12 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Ovada in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:24:00Z",
+   "lat": 44.7632379,
+   "lon": 8.647828,
+   "da": "Predosa-Bettole",
+   "lat2": 44.63081,
+   "lon2": 8.66101,
+   "a": "Ovada",
+   "km": 17.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "3297dbe4cc475da3",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "incidente dalle 19:09 del 12 dicembre 2026 tra Svincolo Palma Campania e Svincolo Sarno in direzione Salerno",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:24:00Z",
+   "lat": 40.8455,
+   "lon": 14.54639,
+   "da": "Palma Campania",
+   "lat2": 40.80951,
+   "lon2": 14.59563,
+   "a": "Sarno",
+   "km": 6.9,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "64432312f239d5cc",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 19:23 alle 20:08 del 12 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-12T18:24:00Z",
+   "lat": 42.5237485,
+   "lon": 14.1328701,
+   "da": "Pescara N. Citta S.Angelo",
+   "indicativo": true,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "e314d0cf6330e6b1",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Castelvetro e Svincolo Brescia Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-12T18:22:00Z",
+   "lat": 45.08742,
+   "lon": 9.99619,
+   "da": "Castelvetro",
+   "lat2": 45.46744,
+   "lon2": 10.21971,
+   "a": "Brescia Sud",
+   "km": 54.9
+  },
+  {
+   "id": "255fe1e627a9795f",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "animali sulla strada dalle 19:20 del 12 dicembre 2026 a Svincolo Cerveteri-Ladispoli in direzione da Roma",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:21:00Z",
+   "lat": 41.98084,
+   "lon": 12.08261,
+   "da": "Cerveteri-Ladispoli",
+   "dirlat": 41.4294261,
+   "dirlon": 13.2132272,
+   "dir": "da Roma"
+  },
+  {
+   "id": "e708dc9450171d18",
+   "strada": "SS658 S.S.V. Melfi-Potenza",
+   "testo": "mezzi spargisale in azione tra Incrocio St. Vaglio Basilicata - SS7 E SS407 Basentana e 5,063 km prima di Incrocio Melfi - SS401",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:19:00Z",
+   "lat2": 40.9930865,
+   "lon2": 15.6391909,
+   "a": "Melfi - SS401",
+   "indicativo": true
+  },
+  {
+   "id": "2eda85a6b0ee1696",
+   "strada": "SS148 Pontina",
+   "testo": "traffico rallentato causa incidente a Incrocio Sabaudia",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:19:00Z",
+   "lat": 41.8931246,
+   "lon": 12.5575323,
+   "da": "Sabaudia",
+   "indicativo": true
+  },
+  {
+   "id": "1b06b2c1a5e53cb8",
+   "strada": "A14 Ramo Casalecchio",
+   "testo": "code causa traffico intenso dalle 19:16 del 12 dicembre 2026 a Svincolo Bologna Casalecchio",
+   "tipo": "code",
+   "quando": "2026-12-12T18:17:00Z",
+   "lat": 44.48958,
+   "lon": 11.26905,
+   "da": "Bologna Casalecchio"
+  },
+  {
+   "id": "87f66af7aa91fec2",
+   "strada": "SS653 Della Valle Del Sinni",
+   "testo": "mezzi spargisale in azione tra Incrocio Lauria Nord A3 Salerno-Reggio C. e 2,327 km prima di Incrocio Francavilla In Sinni",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:17:00Z",
+   "lat2": 40.08981,
+   "lon2": 16.20874,
+   "a": "Francavilla In Sinni"
+  },
+  {
+   "id": "f455d52bf44d0743",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 18:54 del 12 dicembre 2026 tra Svincolo Pozzuoli-Via Campana e Barriera Napoli Ovest in direzione allacciamento diramazione Capodichino",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:14:00Z",
+   "lat": 40.83934,
+   "lon": 14.11447,
+   "da": "Pozzuoli-Via Campana",
+   "lat2": 40.8721065,
+   "lon2": 14.2810645,
+   "a": "Napoli Ovest",
+   "km": 17.4
+  },
+  {
+   "id": "baf7bed74ef58cfa",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "GPL esaurito a Area di servizio Valeggia Nord in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:13:00Z"
+  },
+  {
+   "id": "45fc7b2b5eef7be4",
+   "strada": "SS7ter Ter Salentina",
+   "testo": "incidente a Incrocio Staz. Di Surbo - SS16 Adriatica",
+   "tipo": "incidente",
    "quando": "2026-12-12T18:13:00Z"
   },
   {
@@ -45,23 +240,6 @@
    "testo": "corsia chiusa causa incidente a Incrocio Citta Di Castello-SS221 in direzione Incrocio Ravenna",
    "tipo": "chiusura",
    "quando": "2026-12-12T18:13:00Z"
-  },
-  {
-   "id": "2ad4b37ed4ff7dd4",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 19:11 del 12 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-12T18:12:00Z",
-   "lat": 43.32558,
-   "lon": 11.76204,
-   "da": "Monte San Savino",
-   "lat2": 43.21152,
-   "lon2": 11.8068,
-   "a": "Valdichiana",
-   "km": 15.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "35349be4f51a6e23",
@@ -110,20 +288,6 @@
    "indicativo": true
   },
   {
-   "id": "a60b55ab41088eae",
-   "strada": "SS80 Racc Di Teramo",
-   "testo": "incidente a Incrocio S.Nicolo A Tordino in direzione Svincolo A14-Teramo Giulianova",
-   "tipo": "incidente",
-   "quando": "2026-12-12T18:11:00Z",
-   "lat": 42.6926229,
-   "lon": 13.7831659,
-   "da": "S.Nicolo A Tordino",
-   "indicativo": true,
-   "dirlat": 42.7535708,
-   "dirlon": 13.9667861,
-   "dir": "Teramo Giulianova"
-  },
-  {
    "id": "ee3bcb9a16298ee0",
    "strada": "A8 Diramazione Per Gallarate-Gattico",
    "testo": "mezzi spargisale in azione dalle 19:09 del 12 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
@@ -132,19 +296,6 @@
    "lat2": 45.70075,
    "lon2": 8.60839,
    "a": "Castelletto Ticino"
-  },
-  {
-   "id": "35d299aed68b27f2",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "incidente dalle 19:09 del 12 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Palma Campania in direzione Salerno",
-   "tipo": "incidente",
-   "quando": "2026-12-12T18:10:00Z",
-   "lat2": 40.8455,
-   "lon2": 14.54639,
-   "a": "Palma Campania",
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "36253aa2aea760e1",
@@ -165,20 +316,6 @@
    "lat2": 45.64977,
    "lon2": 8.84437,
    "a": "Varese"
-  },
-  {
-   "id": "f455d52bf44d0743",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 18:54 del 12 dicembre 2026 tra Svincolo Pozzuoli-Via Campana e Barriera Napoli Ovest in direzione allacciamento diramazione Capodichino",
-   "tipo": "altro",
-   "quando": "2026-12-12T18:09:00Z",
-   "lat": 40.83934,
-   "lon": 14.11447,
-   "da": "Pozzuoli-Via Campana",
-   "lat2": 40.8721065,
-   "lon2": 14.2810645,
-   "a": "Napoli Ovest",
-   "km": 17.4
   },
   {
    "id": "5d59a4c2d0d79f6d",
@@ -357,23 +494,6 @@
    "dir": "Padova"
   },
   {
-   "id": "a31bbff800d78915",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 18:58 del 12 dicembre 2026 tra Svincolo Occhiobello e Svincolo Ferrara Nord in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-12T18:00:00Z",
-   "lat": 44.92331,
-   "lon": 11.59147,
-   "da": "Occhiobello",
-   "lat2": 44.86831,
-   "lon2": 11.56993,
-   "a": "Ferrara Nord",
-   "km": 7.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "1cbc352d8e510551",
    "strada": "Cerchia Esterna(MI)",
    "testo": "veicolo fermo o in avaria dalle 18:57 del 12 dicembre 2026 tra Svincolo Mogliano Veneto e Incrocio Cavalcavia Don Lorenzo Milani in direzione Venezia",
@@ -390,16 +510,6 @@
    "dirlat": 45.4371908,
    "dirlon": 12.3345898,
    "dir": "Venezia"
-  },
-  {
-   "id": "ffe96073d48a4029",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "incidente dalle 18:58 del 12 dicembre 2026 a Barriera Napoli Est",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:59:00Z",
-   "lat": 40.91634,
-   "lon": 14.47086,
-   "da": "Napoli Est"
   },
   {
    "id": "dbdad5b808ea7771",
@@ -453,13 +563,6 @@
    "km": 17.6
   },
   {
-   "id": "254fede52bb402da",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "veicolo in avaria a Svincolo La Loggia-SS20 Del Colle Di Tenda in direzione Allacciamento Interconnessione Tangenziale Nord",
-   "tipo": "altro",
-   "quando": "2026-12-12T17:53:00Z"
-  },
-  {
    "id": "8aff4576cfaac635",
    "strada": "SS45 Di Val Di Trebbia",
    "testo": "mezzi spargisale in azione tra 3,562 km dopo Incrocio Torriglia e 12,396 km prima di Incrocio Ottone",
@@ -476,23 +579,6 @@
    "lon": 8.0221429,
    "da": "Priola",
    "indicativo": true
-  },
-  {
-   "id": "3a528f4fa2120140",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 18:22 del 12 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-12T17:51:00Z",
-   "lat": 42.01929,
-   "lon": 12.9174,
-   "da": "Vicovaro-Mandela",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 16.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "774e78e7d6ae3eba",
@@ -605,13 +691,6 @@
    "lon2": 12.585901,
    "a": "Arquata Del Tronto",
    "indicativo": true
-  },
-  {
-   "id": "19def2711fc6db97",
-   "strada": "SS7ter Ter Salentina",
-   "testo": "traffico rallentato causa incidente a Incrocio Staz. Di Surbo - SS16 Adriatica",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:39:00Z"
   },
   {
    "id": "94559f6407bd97f2",
@@ -827,34 +906,6 @@
    "km": 24.3
   },
   {
-   "id": "371b76d6968d6144",
-   "strada": "Busto Arsizio Viale della Repubblica",
-   "testo": "incidente con persone a Viale della Repubblica",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:00:00Z"
-  },
-  {
-   "id": "b6a0a59ac451915d",
-   "strada": "Brescia Via Angelo Inganni",
-   "testo": "incidente con persone a Via Angelo Inganni",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:00:00Z"
-  },
-  {
-   "id": "6fe3e67f81a7a596",
-   "strada": "Arosio Via Alessandro Volta",
-   "testo": "incidente che coinvolge ciclisti a Via Alessandro Volta",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:00:00Z"
-  },
-  {
-   "id": "e825e334177a49d5",
-   "strada": "Casteggio Via Torino",
-   "testo": "incidente a Via Torino",
-   "tipo": "incidente",
-   "quando": "2026-12-12T16:59:00Z"
-  },
-  {
    "id": "21d22a8670294b0c",
    "strada": "RA02 Raccordo Autostradale Salerno-Avellino",
    "testo": "veicolo in avaria a Svincolo Solofra in direzione Raccordo Autostradale Salerno",
@@ -866,13 +917,6 @@
    "dirlat": 40.5962368,
    "dirlon": 15.3509232,
    "dir": "Raccordo Autostradale Salerno"
-  },
-  {
-   "id": "9f59e5b9617ce83b",
-   "strada": "Vizzolo Predabissi Via Pandina",
-   "testo": "incidente che coinvolge motociclette a Via Pandina",
-   "tipo": "incidente",
-   "quando": "2026-12-12T16:58:00Z"
   },
   {
    "id": "f06f106b3d0dcafe",
@@ -889,39 +933,11 @@
    "quando": "2026-12-12T16:57:00Z"
   },
   {
-   "id": "b534ae61a930d653",
-   "strada": "Stazzona Via Vanzonico",
-   "testo": "incidente a Via Vanzonico",
-   "tipo": "incidente",
-   "quando": "2026-12-12T16:56:00Z"
-  },
-  {
    "id": "c60622aa368ff3b4",
    "strada": "SS166 Degli Alburni",
    "testo": "mezzi spargisale in azione tra Incrocio Staz. Capaccio Rocca D aspide e Incrocio Staz. Di Atena Lucana - SS19 - SS95",
    "tipo": "altro",
    "quando": "2026-12-12T16:55:00Z"
-  },
-  {
-   "id": "2c8c9ee8cfc06897",
-   "strada": "Roncadelle SP235",
-   "testo": "incidente a SP235",
-   "tipo": "incidente",
-   "quando": "2026-12-12T16:55:00Z"
-  },
-  {
-   "id": "137747b3a0f1e555",
-   "strada": "SS80 Racc Di Teramo",
-   "testo": "incidente a Incrocio SP Canzano in direzione Svincolo A14-Teramo Giulianova",
-   "tipo": "incidente",
-   "quando": "2026-12-12T16:53:00Z",
-   "lat": 42.6652076,
-   "lon": 13.7970147,
-   "da": "SP Canzano",
-   "indicativo": true,
-   "dirlat": 42.7535708,
-   "dirlon": 13.9667861,
-   "dir": "Teramo Giulianova"
   },
   {
    "id": "b9a78a0cb683f809",
@@ -942,13 +958,6 @@
    "dir": "Palermo"
   },
   {
-   "id": "c78ef24e285aa907",
-   "strada": "Genova Via Sant Alberto",
-   "testo": "fondo stradale dissestato a Via Sant Alberto",
-   "tipo": "altro",
-   "quando": "2026-12-12T16:51:00Z"
-  },
-  {
    "id": "868e4d95a3e72550",
    "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
    "testo": "mezzi spargisale in azione tra 23,381 km dopo Incrocio Colle Di Tenda/Confine Con La Francia e Incrocio Ventimiglia - SS1 Aurelia",
@@ -958,16 +967,6 @@
    "lon2": 7.5785824,
    "a": "Ventimiglia - SS1 Aurelia",
    "indicativo": true
-  },
-  {
-   "id": "e26782d11de9d444",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Cremona e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-12T16:43:00Z",
-   "lat": 45.14423,
-   "lon": 10.07207,
-   "da": "Cremona"
   },
   {
    "id": "920566bb6515d17f",
@@ -1005,13 +1004,6 @@
    "quando": "2026-12-12T16:27:00Z"
   },
   {
-   "id": "69615a921256ceea",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "code causa traffico intenso a Svincolo SP208 Carugate: Brugherio Nord in direzione Svincolo Lecco",
-   "tipo": "code",
-   "quando": "2026-12-12T16:23:00Z"
-  },
-  {
    "id": "1c7262e1313bdea7",
    "strada": "SS81 Piceno Aprutina",
    "testo": "mezzi spargisale in azione tra 3,706 km dopo Incrocio Castiglione Messer Raimondo - SS365 Bisenti e 8,75 km prima di Incrocio Chieti - SS649 Diramazione Di Fondo Valle Alento",
@@ -1030,20 +1022,6 @@
    "indicativo": true
   },
   {
-   "id": "1c77e84ec9b5836b",
-   "strada": "Trezzano Rosa Via Don Miglietti",
-   "testo": "incidente a Via Don Miglietti",
-   "tipo": "incidente",
-   "quando": "2026-12-12T16:10:00Z"
-  },
-  {
-   "id": "c70ff0ed1b61fd80",
-   "strada": "Lazzate Via Umberto Maddalena",
-   "testo": "incidente che coinvolge ciclisti a Via Umberto Maddalena",
-   "tipo": "incidente",
-   "quando": "2026-12-12T16:10:00Z"
-  },
-  {
    "id": "a8ee47f4bde976fb",
    "strada": "A31 della Valdastico",
    "testo": "nebbia tra Piovene Rocchette - SS434 e Svincolo Piacenza d Adige",
@@ -1052,20 +1030,6 @@
    "lat2": 45.13187,
    "lon2": 11.53051,
    "a": "Piacenza d Adige"
-  },
-  {
-   "id": "b90dbb2488a5a3b6",
-   "strada": "Cremona Via del Giordano",
-   "testo": "incidente che coinvolge motociclette a Via del Giordano",
-   "tipo": "incidente",
-   "quando": "2026-12-12T16:07:00Z"
-  },
-  {
-   "id": "e865abfdfcc32524",
-   "strada": "Bergamo Viale Albini",
-   "testo": "incidente a Viale Albini",
-   "tipo": "incidente",
-   "quando": "2026-12-12T16:05:00Z"
   },
   {
    "id": "3bae705ffaf64d45",
@@ -1096,6 +1060,81 @@
    "dirlat": 45.7795805,
    "dirlon": 10.425873,
    "dir": "Brescia"
+  },
+  {
+   "id": "efab09ba3aa91d42",
+   "strada": "SS452 Della Contessa",
+   "testo": "mezzi spargisale in azione tra Incrocio Madonna Del Ponte - SS219 Di Gubbio E Di P. e 2,485 km prima di Incrocio Pontericcioli - SS3 Flaminia",
+   "tipo": "altro",
+   "quando": "2026-12-12T15:53:00Z"
+  },
+  {
+   "id": "9efe79ca0f08943e",
+   "strada": "SS131 Carlo Felice",
+   "testo": "materiali dispersi a Incrocio Cossoine - SS292 Diramazione Nord Occ. Sarda in direzione Incrocio Cagliari",
+   "tipo": "altro",
+   "quando": "2026-12-12T15:37:00Z"
+  },
+  {
+   "id": "9e84e5bdac0413a4",
+   "strada": "Genova Piazza Piccapietra",
+   "testo": "traffico rallentato causa traffico intenso a Piazza Piccapietra",
+   "tipo": "code",
+   "quando": "2026-12-12T15:31:00Z"
+  },
+  {
+   "id": "ee9f27b8f5e55fbc",
+   "strada": "A4 Milano-Brescia",
+   "testo": "code a tratti causa traffico intenso dalle 16:28 del 12 dicembre 2026 tra Allacciamento Tangenziale Nord Di Milano e Svincolo Viale Monte Ceneri incrocio Viale Certosa in direzione Torino",
+   "tipo": "code",
+   "quando": "2026-12-12T15:30:00Z",
+   "lat": 45.56706,
+   "lon": 9.2294133,
+   "da": "Tangenziale Nord Di Milano",
+   "indicativo": true,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "4d5a7d9256e1942d",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "traffico rallentato causa ghiaccio a Incrocio Tonale",
+   "tipo": "code",
+   "quando": "2026-12-12T15:29:00Z",
+   "lat": 46.4177087,
+   "lon": 11.2166447,
+   "da": "Tonale",
+   "indicativo": true
+  },
+  {
+   "id": "4dd0707b71cc0919",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-12-12T15:15:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
+  {
+   "id": "afd659108da12ba2",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,654 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
+   "tipo": "altro",
+   "quando": "2026-12-12T15:11:00Z",
+   "lat": 41.644911,
+   "lon": 14.2140588,
+   "da": "Valico Del Macerone",
+   "indicativo": true
+  },
+  {
+   "id": "2de5418a8f1e6523",
+   "strada": "Genova Piazza Bernardo e Giovanni Odicini",
+   "testo": "manifestazione a Piazza Bernardo e Giovanni Odicini",
+   "tipo": "altro",
+   "quando": "2026-12-12T14:57:00Z"
   },
   {
    "id": "aspi557381",
@@ -7035,23 +7074,23 @@
   {
    "id": "aspi496225",
    "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Fabro - Chiusi-Chianciano Terme (dal km 419.7 al km 417.6) in direzione Milano: deviazione a 1 corsia (ripristino a seguito incidente), limite 40 km/h · dal 12/12 21:00 al 13/12 06:00",
+   "testo": "cantiere tra Fabro - Fabro (dal km 417.6 al km 419.7) in direzione Napoli: deviazione a 1 corsia (ripristino a seguito incidente), limite 40 km/h · dal 12/12 21:00 al 13/12 06:00",
    "tipo": "lavori",
    "inizio": "2026-12-12T20:00+00:00",
    "fine": "2026-12-13T05:00+00:00",
    "corsie": "deviazione a 1 corsia",
-   "lat": 42.9314989370774,
-   "lon": 11.9578747038289,
-   "da": "Fabro - Chiusi-Chianciano Terme",
+   "lat": 42.9484459138234,
+   "lon": 11.9482015033648,
+   "da": "Fabro - Fabro",
    "paese": "Italia",
    "fonte": "Autostrade per l'Italia",
    "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.9484784352758,
-   "lon2": 11.9483185605837,
+   "lat2": 42.9311768016442,
+   "lon2": 11.9579494018889,
    "km": 2.1,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi555848",
@@ -7482,20 +7521,20 @@
   {
    "id": "aspi49622500",
    "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Fabro - Fabro in direzione Napoli: corsia unica (ripristino a seguito incidente), limite 40 km/h · dal 12/12 21:00 al 13/12 06:00",
+   "testo": "cantiere tra Fabro - Chiusi-Chianciano Terme in direzione Milano: corsia unica (ripristino a seguito incidente), limite 40 km/h · dal 12/12 21:00 al 13/12 06:00",
    "tipo": "lavori",
    "inizio": "2026-12-12T20:00+00:00",
    "fine": "2026-12-13T05:00+00:00",
    "corsie": "corsia unica",
-   "lat": 42.94613,
-   "lon": 11.94947,
-   "da": "Fabro - Fabro",
+   "lat": 42.87432,
+   "lon": 12.01928,
+   "da": "Fabro - Chiusi-Chianciano Terme",
    "paese": "Italia",
    "fonte": "Autostrade per l'Italia",
    "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi53559700",
@@ -10806,19 +10845,6 @@
    "paese": "Francia"
   },
   {
-   "id": "f83612a66d9eee7f",
-   "strada": "N12 (Francia)",
-   "testo": "incidente dalle 16:16 del 12 dicembre 2026 · 4344 m a est di Marolles · Direzione Rennes (da Paris)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T16:16:15.145+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T16:16:12.664000+01:00",
-   "fine": "",
-   "lat": 48.77737,
-   "lon": 1.5627,
-   "paese": "Francia"
-  },
-  {
    "id": "a7cf9e8338cb42a9",
    "strada": "Strada (Francia)",
    "testo": "incidente dalle 16:38 del 12 dicembre 2026 · VLen panne galleria del Rossetti => Val di isére",
@@ -10858,45 +10884,6 @@
    "paese": "Francia"
   },
   {
-   "id": "d504e3a06c2140f1",
-   "strada": "A75 (Francia)",
-   "testo": "segnalazione dalle 17:02 del 12 dicembre 2026 · 2251 m a sud di area di servizio di Paulhan · Direzione Clermont-Ferrand (da Béziers)",
-   "tipo": "altro",
-   "quando": "2026-12-12T17:02:35.501+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T17:02:32.581000+01:00",
-   "fine": "",
-   "lat": 43.52381,
-   "lon": 3.44356,
-   "paese": "Francia"
-  },
-  {
-   "id": "80558186983bb7ae",
-   "strada": "N568 (Francia)",
-   "testo": "segnalazione dalle 17:27 del 12 dicembre 2026 · 561 m a sud di ponte del Roi · Direzione Arles (da Martigues)",
-   "tipo": "altro",
-   "quando": "2026-12-12T17:27:42.735+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T17:27:11.011000+01:00",
-   "fine": "",
-   "lat": 43.42276,
-   "lon": 4.97635,
-   "paese": "Francia"
-  },
-  {
-   "id": "d12fdadf98860a1a",
-   "strada": "A86 (Francia)",
-   "testo": "incidente dalle 17:34 del 12 dicembre 2026 · Su 0 m · 867 m a ovest di A86 / A14 · Direzione Versailles (da Rueil-Malmaison)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:35:03.405+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T17:34:04+01:00",
-   "fine": "",
-   "lat": 48.89737,
-   "lon": 2.19727,
-   "paese": "Francia"
-  },
-  {
    "id": "2648cc1e4c54e221",
    "strada": "N106 (Francia)",
    "testo": "incidente dalle 17:33 del 12 dicembre 2026 · 12625 m a nord di Mas-de-Ponge · Direzione Nîmes (da Mende)",
@@ -10920,45 +10907,6 @@
    "fine": "",
    "lat": 43.48853,
    "lon": 5.2404,
-   "paese": "Francia"
-  },
-  {
-   "id": "594ab24b643cde53",
-   "strada": "N13 (Francia)",
-   "testo": "incidente dalle 17:44 del 12 dicembre 2026 · 1027 m a est di La Glacerie · Direzione Cherbourg (da Paris)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:44:51.500+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T17:44:49.891000+01:00",
-   "fine": "",
-   "lat": 49.58951,
-   "lon": -1.59647,
-   "paese": "Francia"
-  },
-  {
-   "id": "eb8ff18c47e7d361",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 17:45 del 12 dicembre 2026 · 4 m a sud di Nantes Porte dell’estuaire · Su rampa di uscita · Direzione Nantes Porte di Anjou (da Nantes Porte di Orvault)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:45:27.129+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T17:45:24.955000+01:00",
-   "fine": "",
-   "lat": 47.19991,
-   "lon": -1.61767,
-   "paese": "Francia"
-  },
-  {
-   "id": "3ad82580f2b1ce72",
-   "strada": "N165 (Francia)",
-   "testo": "incidente dalle 17:50 del 12 dicembre 2026 · 1196 m a est di Kervidanou · Direzione Brest (da Nantes)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:50:33.208+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T17:50:31.138000+01:00",
-   "fine": "",
-   "lat": 47.86312,
-   "lon": -3.57099,
    "paese": "Francia"
   },
   {
@@ -10988,90 +10936,6 @@
    "paese": "Francia"
   },
   {
-   "id": "29b17292884b2850",
-   "strada": "A75 (Francia)",
-   "testo": "incidente dalle 17:55 del 12 dicembre 2026 · 8192 m a sud di Antrenas · Direzione Clermont-Ferrand (da Béziers)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:55:34.890+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T17:55:31.459000+01:00",
-   "fine": "",
-   "lat": 44.51292,
-   "lon": 3.24155,
-   "paese": "Francia"
-  },
-  {
-   "id": "dd7c1a3e20d6b57d",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 17:45 del 12 dicembre 2026 · 431 m a sud di Aulnay Z.I · Direzione Roissy (A1) (da Paris - Porte di Bagnolet)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:58:07.280+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T17:45:53+01:00",
-   "fine": "",
-   "lat": 48.95015,
-   "lon": 2.47501,
-   "paese": "Francia"
-  },
-  {
-   "id": "e3cce339e29b93de",
-   "strada": "A450 (Francia)",
-   "testo": "code dalle 18:01 del 12 dicembre 2026 · Da 484 m a est di Irigny - Z.I. La Mouche fino a 0 m a ovest di Pierre-Bénite · Direzione Lyon (da Saint-Étienne)",
-   "tipo": "code",
-   "quando": "2026-12-12T18:01:25.525+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T18:01:22.849000+01:00",
-   "fine": "",
-   "lat": 45.69673,
-   "lon": 4.83429,
-   "paese": "Francia",
-   "lat2": 45.69529,
-   "lon2": 4.83107
-  },
-  {
-   "id": "34388f0500d43be7",
-   "strada": "Strada (Francia)",
-   "testo": "code dalle 18:01 del 12 dicembre 2026",
-   "tipo": "code",
-   "quando": "2026-12-12T18:01:25.525+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T18:01:22.849000+01:00",
-   "fine": "",
-   "lat": 45.69671,
-   "lon": 4.83431,
-   "paese": "Francia",
-   "lat2": 45.69665,
-   "lon2": 4.83812
-  },
-  {
-   "id": "1199c3f7e8ad713f",
-   "strada": "N145 (Francia)",
-   "testo": "incidente dalle 15:42 del 12 dicembre 2026 · 3553 m a est di Gouzon · Direzione Bellac (da Montluçon)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T18:06:49.280+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T15:42:30.931000+01:00",
-   "fine": "",
-   "lat": 46.21312,
-   "lon": 2.28028,
-   "paese": "Francia"
-  },
-  {
-   "id": "ab0ef3e34325b802",
-   "strada": "N145 (Francia)",
-   "testo": "lavori dalle 18:05 del 12 dicembre 2026 · Da 24418 m a ovest di Quinssaines fino a 3553 m a est di Gouzon · Direzione Bellac (da Montluçon)",
-   "tipo": "lavori",
-   "quando": "2026-12-12T18:06:49.280+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-12T18:05:09.277000+01:00",
-   "fine": "",
-   "lat": 46.21312,
-   "lon": 2.28028,
-   "paese": "Francia",
-   "lat2": 46.21431,
-   "lon2": 2.28222
-  },
-  {
    "id": "c7f38d114e6bd0f3",
    "strada": "A7 (Francia)",
    "testo": "incidente dalle 18:07 del 12 dicembre 2026 · 281 m a nord di area di servizio di Vitrolles · Fuori dalle corsie di marcia · Direzione Marseille (da Lyon)",
@@ -11082,19 +10946,6 @@
    "fine": "",
    "lat": 43.44568,
    "lon": 5.24283,
-   "paese": "Francia"
-  },
-  {
-   "id": "a5d8c44761258f47",
-   "strada": "N87 (Francia)",
-   "testo": "incidente dalle 18:09 del 12 dicembre 2026 · 802 m a est di Eybens · Direzione Grenoble Le Rondeau (A480) (da Grenoble Meylan (A41))",
-   "tipo": "incidente",
-   "quando": "2026-12-12T18:09:42.316+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T18:09:39.800000+01:00",
-   "fine": "",
-   "lat": 45.16164,
-   "lon": 5.75295,
    "paese": "Francia"
   },
   {
@@ -11109,21 +10960,6 @@
    "lat": 43.40593,
    "lon": 5.03934,
    "paese": "Francia"
-  },
-  {
-   "id": "ad4d04e098b59b8b",
-   "strada": "A21 (Francia)",
-   "testo": "segnalazione dalle 18:12 del 12 dicembre 2026 · Da 597 m a est di A21 / A1 fino a 268 m a ovest di Dourges · Direzione Douchy-les-Mines (A2) (da Aix-Noulette (A26))",
-   "tipo": "altro",
-   "quando": "2026-12-12T18:13:02.301+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T18:12:36+01:00",
-   "fine": "",
-   "lat": 50.42762,
-   "lon": 2.99768,
-   "paese": "Francia",
-   "lat2": 50.42729,
-   "lon2": 2.99149
   },
   {
    "id": "91208afe77c8e38f",
@@ -11152,58 +10988,6 @@
    "paese": "Francia"
   },
   {
-   "id": "34fda6a91eb40da0",
-   "strada": "N104 (Francia)",
-   "testo": "incidente dalle 18:15 del 12 dicembre 2026 · Su 0 m · 1448 m a ovest di N104 / A6 (Lyon) · Direzione Villiers-Adam (da i Ulis)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T18:17:03.826+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T18:15:56+01:00",
-   "fine": "",
-   "lat": 48.61893,
-   "lon": 2.42632,
-   "paese": "Francia"
-  },
-  {
-   "id": "cc42ea68d52877b3",
-   "strada": "A750 (Francia)",
-   "testo": "incidente dalle 18:17 del 12 dicembre 2026 · 1607 m a est di Gignac-ouest · Direzione Clermont l'Hérault (da Montpellier)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T18:17:39.114+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T18:17:36.156000+01:00",
-   "fine": "",
-   "lat": 43.64351,
-   "lon": 3.56523,
-   "paese": "Francia"
-  },
-  {
-   "id": "5a1a08bca5682596",
-   "strada": "A624 (Francia)",
-   "testo": "segnalazione dalle 18:19 del 12 dicembre 2026 · 282 m a ovest di La Crabe · Fuori dalle corsie di marcia · Direzione Toulouse (da Colomiers (N124))",
-   "tipo": "altro",
-   "quando": "2026-12-12T18:19:58.489+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T18:19:55.864000+01:00",
-   "fine": "",
-   "lat": 43.60909,
-   "lon": 1.37161,
-   "paese": "Francia"
-  },
-  {
-   "id": "0fe67cfe2dc90e50",
-   "strada": "N164 (Francia)",
-   "testo": "incidente dalle 18:20 del 12 dicembre 2026 · 4734 m a ovest di Caurel - Kerpiquet · Direzione Rennes (da Chateaulin)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T18:20:18.690+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T18:20:16.302000+01:00",
-   "fine": "",
-   "lat": 48.22134,
-   "lon": -3.07614,
-   "paese": "Francia"
-  },
-  {
    "id": "7ebcec23c7a512ba",
    "strada": "N346 (Francia)",
    "testo": "code dalle 18:20 del 12 dicembre 2026 · Da 185 m a nord di Porte del Dauphiné fino a 620 m a sud di Brigneux - Pusignan · Direzione Vaulx-en-Velin (A42) (da Saint-Priest (A43))",
@@ -11217,19 +11001,6 @@
    "paese": "Francia",
    "lat2": 45.7322,
    "lon2": 4.97935
-  },
-  {
-   "id": "f71d15d4889d0f0d",
-   "strada": "A50 (Francia)",
-   "testo": "incidente dalle 18:20 del 12 dicembre 2026 · 1717 m a est di area di servizio di La Pomme · Direzione Marseille (da Toulon)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T18:21:02.564+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T18:20:48.340000+01:00",
-   "fine": "",
-   "lat": 43.29264,
-   "lon": 5.47806,
-   "paese": "Francia"
   },
   {
    "id": "bec30d5636b2ce6d",
@@ -11258,29 +11029,561 @@
    "paese": "Francia"
   },
   {
-   "id": "8cdea94da97f3980",
-   "strada": "A624 (Francia)",
-   "testo": "incidente dalle 17:22 del 12 dicembre 2026 · 274 m a est di deviato Oratoire - Ramassiers · Fuori dalle corsie di marcia · Direzione Colomiers (N124) (da Toulouse)",
+   "id": "a81d014bf48f96a4",
+   "strada": "A62 (Francia)",
+   "testo": "incidente dalle 18:28 del 12 dicembre 2026 · 1483 m a nord di Cadaujac - Martillac · Fuori dalle corsie di marcia · Direzione Toulouse (da Bordeaux)",
    "tipo": "incidente",
-   "quando": "2026-12-12T18:22:16.349+01:00",
+   "quando": "2026-12-12T18:28:45.506+01:00",
    "corsie": "",
-   "inizio": "2026-12-12T17:22:07.769000+01:00",
+   "inizio": "2026-12-12T18:28:43.932000+01:00",
    "fine": "",
-   "lat": 43.6092,
-   "lon": 1.37161,
+   "lat": 44.74045,
+   "lon": -0.53581,
    "paese": "Francia"
   },
   {
-   "id": "11ac753fe815891b",
-   "strada": "N165 (Francia)",
-   "testo": "incidente dalle 18:22 del 12 dicembre 2026 · 2085 m a est di Surzur - Parc di activité Monté · Direzione Brest (da Nantes)",
+   "id": "4cba0a85d8e86d8d",
+   "strada": "A55 (Francia)",
+   "testo": "incidente dalle 17:36 del 12 dicembre 2026 · 999 m a ovest di Martigues sud · Direzione Marseille (da Martigues)",
    "tipo": "incidente",
-   "quando": "2026-12-12T18:22:24.480+01:00",
+   "quando": "2026-12-12T18:29:45.960+01:00",
    "corsie": "",
-   "inizio": "2026-12-12T18:22:21.933000+01:00",
+   "inizio": "2026-12-12T17:36:08.125000+01:00",
    "fine": "",
-   "lat": 47.60224,
-   "lon": -2.59234,
+   "lat": 43.40593,
+   "lon": 5.03934,
+   "paese": "Francia"
+  },
+  {
+   "id": "da32ad79ec929c99",
+   "strada": "N346 (Francia)",
+   "testo": "code dalle 18:29 del 12 dicembre 2026 · Da 1529 m a sud di La Rize - Vaulx en Velin fino a 225 m a nord di Le Grand Large - Meyzieu · Direzione Saint-Priest (A43) (da Vaulx-en-Velin (A42))",
+   "tipo": "code",
+   "quando": "2026-12-12T18:30:09.104+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:29:28.165000+01:00",
+   "fine": "",
+   "lat": 45.77242,
+   "lon": 4.98463,
+   "paese": "Francia",
+   "lat2": 45.77686,
+   "lon2": 4.97777
+  },
+  {
+   "id": "78fd2ad80441df28",
+   "strada": "Strada (Francia)",
+   "testo": "code dalle 18:29 del 12 dicembre 2026 · Su 400 m a début di la rampa · 218 m a nord di Le Grand Large - Meyzieu · Su rampa di uscita · Direzione Saint-Priest (A43) (da Vaulx-en-Velin (A42))",
+   "tipo": "code",
+   "quando": "2026-12-12T18:30:09.104+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:29:28.165000+01:00",
+   "fine": "",
+   "lat": 45.77372,
+   "lon": 4.98426,
+   "paese": "Francia"
+  },
+  {
+   "id": "b50bfa7bdf859786",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 18:31 del 12 dicembre 2026 · 2901 m a sud di Kerlez · Direzione Brest (da Nantes)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:32:00.187+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:31:57.201000+01:00",
+   "fine": "",
+   "lat": 48.07454,
+   "lon": -4.0461,
+   "paese": "Francia"
+  },
+  {
+   "id": "9ca356eb51cf8586",
+   "strada": "N118 (Francia)",
+   "testo": "incidente dalle 18:30 del 12 dicembre 2026 · Su 0 m · 904 m a sud di Meudon-la-Forêt · Direzione Sèvres (N10) (da i Ulis (A10))",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:32:03.978+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:30:58+01:00",
+   "fine": "",
+   "lat": 48.77757,
+   "lon": 2.22234,
+   "paese": "Francia"
+  },
+  {
+   "id": "78b6d989cf9426a6",
+   "strada": "Strada (Francia)",
+   "testo": "incidente dalle 18:34 del 12 dicembre 2026 · 287 m a ovest di La Goulgatière · Su rampa di uscita · Direzione Le Mans (da Rennes)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:34:35.315+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:34:33.045000+01:00",
+   "fine": "",
+   "lat": 48.10046,
+   "lon": -1.42209,
+   "paese": "Francia"
+  },
+  {
+   "id": "e94f3619127ec77e",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 18:34 del 12 dicembre 2026 · 1853 m a sud di Quimper Al Loc'h · Direzione Brest (da Nantes)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:34:52.698+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:34:50.591000+01:00",
+   "fine": "",
+   "lat": 48.00393,
+   "lon": -4.05865,
+   "paese": "Francia"
+  },
+  {
+   "id": "a4f8f37cc16ef889",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 18:35 del 12 dicembre 2026 · 1799 m a ovest di Kergostiou · Direzione Nantes (da Brest)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:35:52.696+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:35:50.741000+01:00",
+   "fine": "",
+   "lat": 47.86639,
+   "lon": -3.58348,
+   "paese": "Francia"
+  },
+  {
+   "id": "c9b8b24a5bf5da32",
+   "strada": "A20 (Francia)",
+   "testo": "incidente dalle 18:35 del 12 dicembre 2026 · 2279 m a nord di Éguzon · Direzione Toulouse (da Paris)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:37:25.296+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:35:45.628000+01:00",
+   "fine": "",
+   "lat": 46.46374,
+   "lon": 1.4977,
+   "paese": "Francia"
+  },
+  {
+   "id": "710193b98028ee4e",
+   "strada": "N12 (Francia)",
+   "testo": "incidente dalle 18:38 del 12 dicembre 2026 · 3605 m a est di Prad-Pip · Direzione Brest (da Paris)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:38:07.258+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:38:05.208000+01:00",
+   "fine": "",
+   "lat": 48.45455,
+   "lon": -4.37279,
+   "paese": "Francia"
+  },
+  {
+   "id": "465f91f330efdae5",
+   "strada": "N12 (Francia)",
+   "testo": "incidente dalle 18:38 del 12 dicembre 2026 · 5042 m a est di Kériel · Direzione Brest (da Paris)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:38:40.683+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:38:38.609000+01:00",
+   "fine": "",
+   "lat": 48.4961,
+   "lon": -4.19754,
+   "paese": "Francia"
+  },
+  {
+   "id": "703c78f7b1d61b13",
+   "strada": "N249 (Francia)",
+   "testo": "incidente dalle 18:40 del 12 dicembre 2026 · 0 m a nord di limitata Maine-et-Loire / Deux-S · Direzione Nantes (da Poitiers)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:40:45.342+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:40:11.665000+01:00",
+   "fine": "",
+   "lat": 46.89443,
+   "lon": -0.61993,
+   "paese": "Francia"
+  },
+  {
+   "id": "22b88f28d730deff",
+   "strada": "A86 (Francia)",
+   "testo": "incidente dalle 18:40 del 12 dicembre 2026 · Su 0 m · 361 m a ovest di Valenton - Villeneuve-Saint-Ge · Direzione Rueil-Malmaison (da Versailles)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:41:04.124+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:40:31+01:00",
+   "fine": "",
+   "lat": 48.77927,
+   "lon": 2.44133,
+   "paese": "Francia"
+  },
+  {
+   "id": "1265ba485d204b5d",
+   "strada": "A15 (Francia)",
+   "testo": "incidente dalle 18:41 del 12 dicembre 2026 · Su 0 m · 156 m a ovest di A15 / A115 · Direzione Gennevilliers (N315) (da Cergy-Pontoise (N14))",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:42:05.327+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:41:19+01:00",
+   "fine": "",
+   "lat": 48.9737,
+   "lon": 2.24578,
+   "paese": "Francia"
+  },
+  {
+   "id": "dd7c1a3e20d6b57d",
+   "strada": "Strada (Francia)",
+   "testo": "incidente dalle 17:45 del 12 dicembre 2026 · 431 m a sud di Aulnay Z.I · Direzione Roissy (A1) (da Paris - Porte di Bagnolet)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:44:04.083+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T17:45:53+01:00",
+   "fine": "",
+   "lat": 48.95603,
+   "lon": 2.47359,
+   "paese": "Francia"
+  },
+  {
+   "id": "0fe67cfe2dc90e50",
+   "strada": "N164 (Francia)",
+   "testo": "incidente dalle 18:20 del 12 dicembre 2026 · 3636 m a est di Abbaye di Bon-Repos · Direzione Chateaulin (da Rennes)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:44:28.832+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:20:16.302000+01:00",
+   "fine": "",
+   "lat": 48.22142,
+   "lon": -3.07613,
+   "paese": "Francia"
+  },
+  {
+   "id": "aed8e43844abb7d1",
+   "strada": "Strada (Francia)",
+   "testo": "code dalle 18:46 del 12 dicembre 2026 · 1259 m a sud di Le Grand Large - Meyzieu · Su rampa di uscita · Direzione Vaulx-en-Velin (A42) (da Saint-Priest (A43))",
+   "tipo": "code",
+   "quando": "2026-12-12T18:46:33.826+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:46:31.491000+01:00",
+   "fine": "",
+   "lat": 45.75904,
+   "lon": 4.98535,
+   "paese": "Francia"
+  },
+  {
+   "id": "3549330c6d33d28e",
+   "strada": "A75 (Francia)",
+   "testo": "lavori dalle 18:46 del 12 dicembre 2026 · Da 1874 m a sud di Massiac nord fino a 35 m a nord di Saint-Poncy · Direzione Béziers (da Clermont-Ferrand)",
+   "tipo": "lavori",
+   "quando": "2026-12-12T18:47:02.349+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:46:58.825000+01:00",
+   "fine": "",
+   "lat": 45.14513,
+   "lon": 3.14288,
+   "paese": "Francia",
+   "lat2": 45.24635,
+   "lon2": 3.2046
+  },
+  {
+   "id": "d1bc27f6cf602aa1",
+   "strada": "A75 (Francia)",
+   "testo": "incidente dalle 18:48 del 12 dicembre 2026 · 2600 m a nord di Servian · Direzione Béziers (da Clermont-Ferrand)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:48:17.473+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:48:14.761000+01:00",
+   "fine": "",
+   "lat": 43.41051,
+   "lon": 3.36439,
+   "paese": "Francia"
+  },
+  {
+   "id": "fa9d2c41f891c7c1",
+   "strada": "A47 (Francia)",
+   "testo": "incidente dalle 18:53 del 12 dicembre 2026 · 4951 m a est di Trèves · Fuori dalle corsie di marcia · Direzione Saint-Étienne (da Lyon)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T18:53:46.153+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:53:21.655000+01:00",
+   "fine": "",
+   "lat": 45.5676,
+   "lon": 4.7064,
+   "paese": "Francia"
+  },
+  {
+   "id": "002b8a4a3e81b2d6",
+   "strada": "A47 (Francia)",
+   "testo": "segnalazione dalle 18:53 del 12 dicembre 2026 · 4951 m a est di Trèves · Fuori dalle corsie di marcia · Direzione Saint-Étienne (da Lyon)",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:53:46.153+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:53:21.655000+01:00",
+   "fine": "",
+   "lat": 45.5676,
+   "lon": 4.7064,
+   "paese": "Francia"
+  },
+  {
+   "id": "338cf58f3efb4c0e",
+   "strada": "N57 (Francia)",
+   "testo": "condizioni meteo dalle 19:00 del 12 dicembre 2026 · Traitement in corso · Da 2793 m a sud di Pontarlier fino a 0 m a nord di Suisse",
+   "tipo": "meteo",
+   "quando": "2026-12-12T19:00:04.227+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:00:02.417000+01:00",
+   "fine": "",
+   "lat": 46.73157,
+   "lon": 6.38453,
+   "paese": "Francia",
+   "lat2": 46.81672,
+   "lon2": 6.36871
+  },
+  {
+   "id": "b0bfd8d739edb024",
+   "strada": "N57 (Francia)",
+   "testo": "condizioni meteo dalle 19:00 del 12 dicembre 2026 · Traitement in corso · Da 10699 m a sud di Saint-Gorgon-Main fino a 231 m a nord di Pontarlier (Giratoire Malraux)",
+   "tipo": "meteo",
+   "quando": "2026-12-12T19:00:05.057+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:00:02.417000+01:00",
+   "fine": "",
+   "lat": 46.81672,
+   "lon": 6.36871,
+   "paese": "Francia",
+   "lat2": 46.925,
+   "lon2": 6.33762
+  },
+  {
+   "id": "968e1f588f4174df",
+   "strada": "N249 (Francia)",
+   "testo": "incidente dalle 18:31 del 12 dicembre 2026 · 334 m a ovest di 53791 · Direzione Poitiers (da Nantes)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:02:51.611+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:31:56.494000+01:00",
+   "fine": "",
+   "lat": 47.22114,
+   "lon": -1.4572,
+   "paese": "Francia"
+  },
+  {
+   "id": "b3f1c503ef26e553",
+   "strada": "N249 (Francia)",
+   "testo": "lavori dalle 19:02 del 12 dicembre 2026 · 334 m a ovest di 53791 · Fuori dalle corsie di marcia · Direzione Poitiers (da Nantes)",
+   "tipo": "lavori",
+   "quando": "2026-12-12T19:02:51.611+01:00",
+   "corsie": "corsie ridotte",
+   "inizio": "2026-12-12T19:02:48.453000+01:00",
+   "fine": "",
+   "lat": 47.22114,
+   "lon": -1.4572,
+   "paese": "Francia"
+  },
+  {
+   "id": "45e815414f936a9a",
+   "strada": "A51 (Francia)",
+   "testo": "incidente dalle 19:04 del 12 dicembre 2026 · 2795 m a nord di i Trois Pigeons · Direzione Marseille (da Grenoble)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:05:19.953+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:04:51.216000+01:00",
+   "fine": "",
+   "lat": 43.49439,
+   "lon": 5.40673,
+   "paese": "Francia"
+  },
+  {
+   "id": "f8a804b61280c058",
+   "strada": "N346 (Francia)",
+   "testo": "code dalle 19:06 del 12 dicembre 2026 · Da 1529 m a sud di La Rize - Vaulx en Velin fino a 2625 m a nord di Brigneux - Pusignan · Direzione Saint-Priest (A43) (da Vaulx-en-Velin (A42))",
+   "tipo": "code",
+   "quando": "2026-12-12T19:06:19.377+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:06:17.142000+01:00",
+   "fine": "",
+   "lat": 45.7703,
+   "lon": 4.98474,
+   "paese": "Francia",
+   "lat2": 45.77686,
+   "lon2": 4.97777
+  },
+  {
+   "id": "c0d4399d46c95c6d",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 18:32 del 12 dicembre 2026 · 963 m a nord di Kerlez · Direzione Nantes (da Brest)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:06:54.833+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T18:32:43.328000+01:00",
+   "fine": "",
+   "lat": 48.10796,
+   "lon": -4.02862,
+   "paese": "Francia"
+  },
+  {
+   "id": "378336a5b7a7b713",
+   "strada": "N165 (Francia)",
+   "testo": "lavori dalle 19:06 del 12 dicembre 2026 · 963 m a nord di Kerlez · Direzione Nantes (da Brest)",
+   "tipo": "lavori",
+   "quando": "2026-12-12T19:06:54.833+01:00",
+   "corsie": "corsie ridotte",
+   "inizio": "2026-12-12T19:06:51.048000+01:00",
+   "fine": "",
+   "lat": 48.10796,
+   "lon": -4.02862,
+   "paese": "Francia"
+  },
+  {
+   "id": "dcf0d60aa39dc610",
+   "strada": "Strada (Francia)",
+   "testo": "segnalazione dalle 19:07 del 12 dicembre 2026 · 217 m a est di Facture - Mios · Su rampa di uscita · Direzione Arcachon (da Bordeaux)",
+   "tipo": "altro",
+   "quando": "2026-12-12T19:07:15.876+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:07:14.575000+01:00",
+   "fine": "",
+   "lat": 44.62664,
+   "lon": -0.95514,
+   "paese": "Francia"
+  },
+  {
+   "id": "d51edbe26c7fb7c4",
+   "strada": "A86 (Francia)",
+   "testo": "incidente dalle 19:08 del 12 dicembre 2026 · Su 0 m · 2516 m a ovest di Bonneuil-sur-Marne · Direzione Rueil-Malmaison (da Versailles)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:09:03.538+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:08:40+01:00",
+   "fine": "",
+   "lat": 48.77402,
+   "lon": 2.40721,
+   "paese": "Francia"
+  },
+  {
+   "id": "79f4bd40f03e7ae6",
+   "strada": "N165 (Francia)",
+   "testo": "segnalazione dalle 19:10 del 12 dicembre 2026 · 842 m a ovest di Kervidanou · Direzione Nantes (da Brest)",
+   "tipo": "altro",
+   "quando": "2026-12-12T19:10:15.350+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:10:13.107000+01:00",
+   "fine": "",
+   "lat": 47.87012,
+   "lon": -3.59564,
+   "paese": "Francia"
+  },
+  {
+   "id": "47e9eeed4f5236ad",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 19:10 del 12 dicembre 2026 · 23 m a ovest di Hennebont ovest · Direzione Nantes (da Brest)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:10:52.764+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:10:50.649000+01:00",
+   "fine": "",
+   "lat": 47.79185,
+   "lon": -3.31531,
+   "paese": "Francia"
+  },
+  {
+   "id": "ff6304ba56cd07a7",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 19:11 del 12 dicembre 2026 · 239 m a est di Kergostiou · Direzione Brest (da Nantes)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:11:29.681+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:11:27.476000+01:00",
+   "fine": "",
+   "lat": 47.86255,
+   "lon": -3.55767,
+   "paese": "Francia"
+  },
+  {
+   "id": "aacc961e4ce01828",
+   "strada": "A2 (Francia)",
+   "testo": "incidente dalle 19:11 del 12 dicembre 2026 · Da 361 m a est di Denain fino a 2621 m a ovest di Gare Routière - Aérodrome · Direzione Belgique - Bruxelles (da Paris)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:11:34.149+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:11:04+01:00",
+   "fine": "",
+   "lat": 50.31828,
+   "lon": 3.41868,
+   "paese": "Francia",
+   "lat2": 50.31732,
+   "lon2": 3.4159
+  },
+  {
+   "id": "83627e410b067f27",
+   "strada": "A104 (Francia)",
+   "testo": "incidente dalle 19:12 del 12 dicembre 2026 · Su 0 m · 626 m a sud di Villevaudé - Meaux · Direzione Roissy (A1) (da Melun (A4))",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:13:03.486+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:12:26+01:00",
+   "fine": "",
+   "lat": 48.89326,
+   "lon": 2.66627,
+   "paese": "Francia"
+  },
+  {
+   "id": "015488c74b4137eb",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 19:15 del 12 dicembre 2026 · 5202 m a est di Kerfleury · Direzione Brest (da Nantes)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:15:36.008+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:15:33.538000+01:00",
+   "fine": "",
+   "lat": 47.81403,
+   "lon": -3.46236,
+   "paese": "Francia"
+  },
+  {
+   "id": "71d976094f7d3ca9",
+   "strada": "N12 (Francia)",
+   "testo": "incidente dalle 19:14 del 12 dicembre 2026 · 1605 m a est di Prad-Pip · Direzione Brest (da Paris)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:18:36.418+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:14:56.969000+01:00",
+   "fine": "",
+   "lat": 48.44588,
+   "lon": -4.39644,
+   "paese": "Francia"
+  },
+  {
+   "id": "d2d7ffaf076699df",
+   "strada": "A84 (Francia)",
+   "testo": "incidente dalle 19:18 del 12 dicembre 2026 · 5848 m a ovest di Saint-Martin-des-Besaces · Fuori dalle corsie di marcia · Direzione Caen (da Rennes)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:18:50.255+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:18:47.650000+01:00",
+   "fine": "",
+   "lat": 49.00927,
+   "lon": -0.89592,
+   "paese": "Francia"
+  },
+  {
+   "id": "8960a35e83336661",
+   "strada": "N176 (Francia)",
+   "testo": "segnalazione dalle 19:20 del 12 dicembre 2026 · 342 m a ovest di Jugon-les-Lacs · Direzione Avranches (da Saint-Brieuc)",
+   "tipo": "altro",
+   "quando": "2026-12-12T19:20:28.486+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:20:26.308000+01:00",
+   "fine": "",
+   "lat": 48.41533,
+   "lon": -2.31999,
+   "paese": "Francia"
+  },
+  {
+   "id": "b3726d84ad0cc31e",
+   "strada": "N104 (Francia)",
+   "testo": "incidente dalle 19:20 del 12 dicembre 2026 · Su 0 m · 1877 m a sud di Le Pavé-de-Pontault-Combault · Direzione Villiers-Adam (da i Ulis)",
+   "tipo": "incidente",
+   "quando": "2026-12-12T19:21:03.580+01:00",
+   "corsie": "",
+   "inizio": "2026-12-12T19:20:37+01:00",
+   "fine": "",
+   "lat": 48.75761,
+   "lon": 2.61558,
    "paese": "Francia"
   }
  ]
