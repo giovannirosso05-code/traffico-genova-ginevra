@@ -1,13 +1,106 @@
 {
- "aggiornato": "2026-12-12T02:27+00:00",
+ "aggiornato": "2026-12-12T02:43+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (328 cantieri)",
+  "Autostrade (cantieri)": "ok (327 cantieri)",
   "Francia": "ok (263 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f03b42a9d53441ac",
+   "strada": "A1 Bologna-Firenze",
+   "testo": "personale su strada causa lavori dalle 03:35 alle 04:20 del 12 dicembre 2026 tra Svincolo Sasso Marconi e Svincolo Rioveggio",
+   "tipo": "lavori",
+   "quando": "2026-12-12T02:40:00Z",
+   "lat": 44.35801,
+   "lon": 11.26224,
+   "da": "Sasso Marconi",
+   "lat2": 44.27676,
+   "lon2": 11.20171,
+   "a": "Rioveggio",
+   "km": 12.3
+  },
+  {
+   "id": "6a4f9c97a699cb8d",
+   "strada": "SS83 Marsicana",
+   "testo": "mezzi spargisale in azione tra 1,139 km dopo Incrocio Gioia Dei Marsi e 5,184 km prima di Incrocio Ponte Zittola - SS17 Dell app. Abruzzese",
+   "tipo": "altro",
+   "quando": "2026-12-12T02:39:00Z",
+   "lat": 42.3550585,
+   "lon": 13.3901736,
+   "da": "Gioia Dei Marsi",
+   "indicativo": true
+  },
+  {
+   "id": "e83309eec59d2aa3",
+   "strada": "A19 Palermo-Catania",
+   "testo": "veicolo in avaria a Svincolo Catenanuova in direzione Palermo",
+   "tipo": "altro",
+   "quando": "2026-12-12T02:39:00Z",
+   "lat": 37.55997,
+   "lon": 14.68438,
+   "da": "Catenanuova",
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
+  {
+   "id": "c6963d33b755d324",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 2,17 km prima di Incrocio Corfino",
+   "tipo": "altro",
+   "quando": "2026-12-12T02:37:00Z"
+  },
+  {
+   "id": "c057ffe11e534d58",
+   "strada": "SS24 Del Monginevro",
+   "testo": "mezzi spargisale in azione tra 405 m dopo Incrocio Ponte Ventoso - SS335 Diramazione Di Bardonecchia e 540 m prima di Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2026-12-12T02:37:00Z"
+  },
+  {
+   "id": "382a6a9e1548feaf",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "nebbia a banchi dalle 00:43 del 12 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Grottaminarda",
+   "tipo": "meteo",
+   "quando": "2026-12-12T02:36:00Z",
+   "lat2": 41.06379,
+   "lon2": 15.0608,
+   "a": "Grottaminarda"
+  },
+  {
+   "id": "216033d5f631a110",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 03:30 alle 04:15 del 12 dicembre 2026 tra Svincolo Valdarno e Svincolo Arezzo",
+   "tipo": "lavori",
+   "quando": "2026-12-12T02:31:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.42591,
+   "lon2": 11.95163,
+   "a": "Arezzo",
+   "km": 41.2
+  },
+  {
+   "id": "d685772ee3fa9f3e",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 03:29 alle 04:14 del 12 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-12T02:30:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "9798e6a02492d0b1",
    "strada": "A14 Bologna-Ancona",
@@ -207,42 +300,6 @@
    "quando": "2026-12-12T02:03:00Z"
   },
   {
-   "id": "3aaad975e9a05f2a",
-   "strada": "SS268 Del Vesuvio",
-   "testo": "carreggiata chiusa causa incidente a Incrocio A30 - Caserta Salerno in direzione Incrocio Scafati",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T02:03:00Z"
-  },
-  {
-   "id": "5ef47c8528a67226",
-   "strada": "SS25 Del Moncenisio",
-   "testo": "incidente a Incrocio Bussoleno",
-   "tipo": "incidente",
-   "quando": "2026-12-12T02:03:00Z",
-   "lat": 45.1392706,
-   "lon": 7.1477166,
-   "da": "Bussoleno",
-   "indicativo": true
-  },
-  {
-   "id": "0063e428909e71ac",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "animali sulla strada dalle 03:01 del 12 dicembre 2026 tra Svincolo Mercato S.Severino e Barriera Di Salerno M.S.Severino in direzione Caserta",
-   "tipo": "altro",
-   "quando": "2026-12-12T02:02:00Z",
-   "lat": 40.7831498,
-   "lon": 14.7557301,
-   "da": "Mercato S.Severino",
-   "lat2": 40.0890661,
-   "lon2": 15.3462762,
-   "a": "Salerno M.S.Severino",
-   "indicativo": true,
-   "km": 110.3,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "854db6bb48a8dbbf",
    "strada": "SS96 Barese",
    "testo": "traffico rallentato tra 790 m prima di Incrocio Bari A14 Bologna-Taranto e 117 m dopo Incrocio Modugno in direzione Incrocio Tricarico - SS7 Appia",
@@ -427,23 +484,6 @@
    "a": "Massarosa"
   },
   {
-   "id": "98b34f43f28bc9c3",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 02:25 alle 03:10 del 12 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Recco in direzione Livorno",
-   "tipo": "lavori",
-   "quando": "2026-12-12T01:27:00Z",
-   "lat": 44.39564,
-   "lon": 9.01026,
-   "da": "Genova Nervi",
-   "lat2": 44.37668,
-   "lon2": 9.14547,
-   "a": "Recco",
-   "km": 13.1,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
    "id": "8d6702b04ea82aab",
    "strada": "A14 Pescara-Bari",
    "testo": "veicolo fermo o in avaria dalle 02:11 del 12 dicembre 2026 tra Svincolo San Severo e Svincolo Poggio Imperiale in direzione Pescara",
@@ -472,24 +512,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "01a573775b56e1f9",
-   "strada": "A14 Diramazione Per Ravenna",
-   "testo": "veicolo fermo o in avaria dalle 02:00 del 12 dicembre 2026 tra Svincolo Ravenna - S.Vitale e Svincolo Bagnacavallo in direzione autostrada Bologna-Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-12T01:02:00Z",
-   "lat": 44.4176734,
-   "lon": 12.1992379,
-   "da": "Ravenna - S.Vitale",
-   "lat2": 44.40268,
-   "lon2": 11.97038,
-   "a": "Bagnacavallo",
-   "indicativo": true,
-   "km": 21.9,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "0fe9ea9abf6e67ed",
@@ -714,16 +736,6 @@
    "km": 109.2
   },
   {
-   "id": "b2ea576368007e0b",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "nebbia a banchi dalle 01:23 del 12 dicembre 2026 tra Svincolo Avellino Ovest e Svincolo Benevento - Raccordo Di Benevento",
-   "tipo": "meteo",
-   "quando": "2026-12-12T00:24:00Z",
-   "lat": 40.91423,
-   "lon": 14.74741,
-   "da": "Avellino Ovest"
-  },
-  {
    "id": "1c575e3e7c16810e",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,84 km dopo Incrocio Rocca Di Corno e 173 m prima di Incrocio Casello L aquila Ovest A24 Rm-Te - SS80",
@@ -750,23 +762,6 @@
    "lat": 40.79868,
    "lon": 16.55396,
    "da": "Gravina In Puglia"
-  },
-  {
-   "id": "d509b55ca8414e57",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 00:47 del 12 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Guidonia - Montecelio in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-12T00:17:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 41.97093,
-   "lon2": 12.69643,
-   "a": "Guidonia - Montecelio",
-   "km": 27.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "373a08782a0738d7",
@@ -840,13 +835,6 @@
    "lon2": 14.0303716,
    "a": "Passo S.Leonardo",
    "indicativo": true
-  },
-  {
-   "id": "ee9411b88f6513d5",
-   "strada": "Lodovico Il Moro(MI)",
-   "testo": "nebbia a banchi dalle 00:43 del 12 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani",
-   "tipo": "meteo",
-   "quando": "2026-12-12T00:04:00Z"
   },
   {
    "id": "e64f3ede0fb59d31",
@@ -1187,23 +1175,6 @@
    "indicativo": true
   },
   {
-   "id": "901eea9856012391",
-   "strada": "A1 Milano-Bologna",
-   "testo": "traffico bloccato causa incidente dalle 00:08 del 12 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-11T23:09:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 16.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "9d674789170f21aa",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "tratto chiuso causa lavori dalle 00:06 alle 06:00 del 12 dicembre 2026 tra Svincolo Secondigliano-Raccordo A1 Capodichino e Svincolo Doganella in direzione Pozzuoli",
@@ -1266,6 +1237,21 @@
    "dirlat": 45.5801845,
    "dirlon": 11.5096396,
    "dir": "tangenziale"
+  },
+  {
+   "id": "742d2f48bb967986",
+   "strada": "SS487 Di Caramanico Terme",
+   "testo": "mezzi spargisale in azione tra 239 m dopo Incrocio Caramanico Terme e 3,553 km prima di Incrocio Passo S.Leonardo",
+   "tipo": "altro",
+   "quando": "2026-12-11T22:59:00Z",
+   "lat": 42.156446,
+   "lon": 14.0031895,
+   "da": "Caramanico Terme",
+   "lat2": 42.0737949,
+   "lon2": 14.0303716,
+   "a": "Passo S.Leonardo",
+   "indicativo": true,
+   "km": 11.4
   },
   {
    "id": "aspi551157",
@@ -7153,27 +7139,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "aspi1010228",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Genova Nervi - Recco (dal km 14.5 al km 16.5) in direzione Rosignano: corsia unica (regolazione idraulica), limite 60 km/h · dal 11/12 21:00 al 12/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-11T20:00+00:00",
-   "fine": "2026-12-12T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3927351129892,
-   "lon": 9.04616541248901,
-   "da": "Genova Nervi - Recco",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3886737568133,
-   "lon2": 9.06889167436796,
-   "km": 2.0,
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
   },
   {
    "id": "aspi821960",
