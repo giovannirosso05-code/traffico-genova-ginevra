@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T08:43+00:00",
+ "aggiornato": "2026-12-12T08:50+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,126 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e25e605da87dae71",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 09:47 del 12 dicembre 2026 tra Allacciamento A11 Firenze-Pisa Nord e Svincolo Firenze Scandicci in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-12T08:49:00Z",
+   "lat2": 43.77666,
+   "lon2": 11.1617,
+   "a": "Firenze Scandicci",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "2bb28b796b931372",
+   "strada": "A24 Roma-Teramo",
+   "testo": "vento forte dalle 06:48 del 12 dicembre 2026 tra Svincolo L aquila Ovest e Svincolo Colledara-San Gabriele",
+   "tipo": "meteo",
+   "quando": "2026-12-12T08:48:00Z",
+   "lat": 42.35923,
+   "lon": 13.36226,
+   "da": "L aquila Ovest",
+   "lat2": 42.5303,
+   "lon2": 13.65995,
+   "a": "Colledara-San Gabriele",
+   "km": 37.2
+  },
+  {
+   "id": "23c26f002592ccb3",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "traffico rallentato causa animali morti tra 1,048 km dopo Incrocio Desio Nord e 836 m prima di Incrocio Verano Brianza-Via Comasina in direzione Incrocio Passo Dello Spluga/Confine Con La Svizzera",
+   "tipo": "code",
+   "quando": "2026-12-12T08:47:00Z",
+   "lat": 45.6183103,
+   "lon": 9.2081245,
+   "da": "Desio Nord",
+   "lat2": 45.6753394,
+   "lon2": 9.2120212,
+   "a": "Verano Brianza-Via Comasina",
+   "indicativo": true,
+   "km": 7.6
+  },
+  {
+   "id": "3b29ccc91c8e7d9b",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 23:00 del 14 alle 03:00 del 15 dicembre 2026 a Svincolo Vimercate Centro: Oreno in direzione Svincolo Lecco",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T08:47:00Z",
+   "lat": 45.6215817,
+   "lon": 9.360596,
+   "da": "Vimercate Centro: Oreno",
+   "dirlat": 45.8494152,
+   "dirlon": 9.4155496,
+   "dir": "Svincolo Lecco"
+  },
+  {
+   "id": "16b83ecdb35e601e",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 23:00 del 14 alle 03:00 del 15 dicembre 2026 a Svincolo Vimercate Sud: Bg-Trezzo-Arcore in direzione Lecco da Arcore",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T08:46:00Z"
+  },
+  {
+   "id": "98760e096df71b5d",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada dalle 09:44 del 12 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Porto Sant Elpidio in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-12T08:46:00Z",
+   "lat": 43.1576009,
+   "lon": 13.8014971,
+   "da": "Fermo-Porto S.Giorgio",
+   "lat2": 43.23204,
+   "lon2": 13.76063,
+   "a": "Porto Sant Elpidio",
+   "km": 10.7,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "72565f798ab69be8",
+   "strada": "SS162dir Diramazione Del Centro Direzionale",
+   "testo": "veicolo in avaria a Incrocio Pomigliano D arco/Svincolo Per A16 Napoli-Canosa in direzione Incrocio Maranda/Svincolo Ramo Barra Raccordo A1-A3",
+   "tipo": "altro",
+   "quando": "2026-12-12T08:45:00Z"
+  },
+  {
+   "id": "fbde4a97bbb610ae",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 09:42 del 12 dicembre 2026 tra Svincolo Sestri Levante e Svincolo Lavagna in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-12T08:44:00Z",
+   "lat": 44.27368,
+   "lon": 9.42238,
+   "da": "Sestri Levante",
+   "lat2": 44.31637,
+   "lon2": 9.3529,
+   "a": "Lavagna",
+   "km": 8.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "ec81e402801879a5",
+   "strada": "SS336 Dell aeroporto Della Malpensa",
+   "testo": "traffico rallentato causa lavori di manutenzione tra 89 m dopo Terminal 2 - Aeroporto Malpensa e 15,434 km prima di Incrocio SS232",
+   "tipo": "lavori",
+   "quando": "2026-12-12T08:43:00Z"
+  },
+  {
+   "id": "39c0527766477f15",
+   "strada": "SS131 Carlo Felice",
+   "testo": "traffico rallentato causa lavori di manutenzione a Incrocio Paulilatino in direzione Incrocio Cagliari",
+   "tipo": "lavori",
+   "quando": "2026-12-12T08:43:00Z",
+   "lat": 40.09474,
+   "lon": 8.7721,
+   "da": "Paulilatino"
+  },
   {
    "id": "9be08821d6ee04aa",
    "strada": "A16 Napoli-Canosa",
@@ -107,59 +227,11 @@
    "dir": "Catania"
   },
   {
-   "id": "9c5ff540908ec0de",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa rimozione ostacolo dalle 09:35 del 12 dicembre 2026 tra Svincolo Loreto-Porto Recanati e Svincolo Macerata in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-12T08:37:00Z",
-   "lat": 43.43227,
-   "lon": 13.64533,
-   "da": "Loreto-Porto Recanati",
-   "lat2": 43.26612,
-   "lon2": 13.48932,
-   "a": "Macerata",
-   "km": 26.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "a9de1916abe5f769",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "perdita di carico dalle 09:35 del 12 dicembre 2026 tra Svincolo Loreto-Porto Recanati e Svincolo Macerata in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-12T08:37:00Z",
-   "lat": 43.43227,
-   "lon": 13.64533,
-   "da": "Loreto-Porto Recanati",
-   "lat2": 43.26612,
-   "lon2": 13.48932,
-   "a": "Macerata",
-   "km": 26.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "652acbe844f9b585",
    "strada": "A21 Torino-Brescia",
    "testo": "incidente a Allacciamento A21-A1 in direzione Brescia",
    "tipo": "incidente",
    "quando": "2026-12-12T08:37:00Z"
-  },
-  {
-   "id": "2b388c407a7b8da4",
-   "strada": "A24 Roma-Teramo",
-   "testo": "vento forte dalle 06:48 del 12 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo Colledara-San Gabriele",
-   "tipo": "meteo",
-   "quando": "2026-12-12T08:35:00Z",
-   "lat": 42.17292,
-   "lon": 13.28013,
-   "da": "Valle Del Salto",
-   "lat2": 42.5303,
-   "lon2": 13.65995,
-   "a": "Colledara-San Gabriele",
-   "km": 60.6
   },
   {
    "id": "9b58766a55f1d18e",
@@ -243,23 +315,6 @@
    "lon2": 11.45984,
    "a": "Incisa - Reggello",
    "km": 37.2
-  },
-  {
-   "id": "441b512fbd948c4a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 09:26 del 12 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-12T08:29:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "5e16ee86e795a0b2",
@@ -555,23 +610,6 @@
    "dirlat": 44.6952006,
    "dirlon": 10.0979869,
    "dir": "Parma"
-  },
-  {
-   "id": "5d33ec31660e76cc",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "veicolo fermo o in avaria dalle 07:54 del 12 dicembre 2026 tra Svincolo Monteporzio e Barriera Di Roma Sud in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-12T07:48:00Z",
-   "lat": 41.82751,
-   "lon": 12.70923,
-   "da": "Monteporzio",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "km": 11.6,
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
   },
   {
    "id": "7fe26f9863ac3cf9",
@@ -1028,23 +1066,6 @@
    "indicativo": true
   },
   {
-   "id": "a702e9d27e7893ed",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "veicolo fermo o in avaria dalle 07:44 del 12 dicembre 2026 tra Svincolo S.Severa-S.Marinella e Svincolo Cerveteri-Ladispoli in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-12T06:47:00Z",
-   "lat": 42.03539,
-   "lon": 11.94533,
-   "da": "S.Severa-S.Marinella",
-   "lat2": 41.98084,
-   "lon2": 12.08261,
-   "a": "Cerveteri-Ladispoli",
-   "km": 15.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "63424e1b6c009788",
    "strada": "SS148 Pontina",
    "testo": "lavori tra 5,237 km prima di Incrocio Pontinia e 2,389 km dopo Incrocio Sezze in direzione Incrocio Via Cristoforo Colombo",
@@ -1115,56 +1136,6 @@
    "lon2": 11.5514,
    "a": "Santa Margherita d Adige",
    "km": 20.6
-  },
-  {
-   "id": "68c4cca00409aae4",
-   "strada": "SS80 Del Gran Sasso D italia",
-   "testo": "neve tra 4,677 km dopo Incrocio Valico Capannelle e 2,519 km prima di Incrocio Aprati",
-   "tipo": "meteo",
-   "quando": "2026-12-12T06:27:00Z",
-   "lat": 42.459345,
-   "lon": 13.3514445,
-   "da": "Valico Capannelle",
-   "lat2": 42.5526561,
-   "lon2": 13.4773503,
-   "a": "Aprati",
-   "indicativo": true,
-   "km": 17.6
-  },
-  {
-   "id": "814b078131a268a3",
-   "strada": "SS582 Del Colle Di S.Bernardo",
-   "testo": "mezzi spargisale in azione tra 9,241 km dopo Incrocio Passo Colle Di S.Bernardo e 50 m prima di Incrocio Leca - SS453 Della Valle Arroscia",
-   "tipo": "altro",
-   "quando": "2026-12-12T06:27:00Z"
-  },
-  {
-   "id": "c1015bd0d6b161f7",
-   "strada": "SS453 Della Valle Arroscia",
-   "testo": "mezzi spargisale in azione tra Incrocio Pieve Di Teco - SS28 Del Colle Di Nava e Incrocio Casello Albenga A10 Genova-Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-12T06:27:00Z",
-   "lat": 44.0556722,
-   "lon": 7.9048768,
-   "da": "Pieve Di Teco - SS28 Del Colle Di Nava",
-   "indicativo": true
-  },
-  {
-   "id": "40131d672cc4e220",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "lavori tra 2,8 km prima di Svincolo Volpiano e Barriera Di Torino Nord in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2026-12-12T06:25:00Z",
-   "lat": 45.197,
-   "lon": 7.79256,
-   "da": "Volpiano",
-   "lat2": 45.14531,
-   "lon2": 7.7345,
-   "a": "Torino Nord",
-   "km": 8.8,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "aspi551157",
