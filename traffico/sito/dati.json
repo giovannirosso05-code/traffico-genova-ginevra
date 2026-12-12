@@ -1,13 +1,143 @@
 {
- "aggiornato": "2026-12-12T04:28+00:00",
+ "aggiornato": "2026-12-12T04:43+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (288 cantieri)",
+  "Autostrade (cantieri)": "ok (285 cantieri)",
   "Francia": "ok (280 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "7a7c0bddb0ebb8b2",
+   "strada": "A4 Venezia-Trieste",
+   "testo": "uscita chiusa causa incidente a Svincolo Latisana in direzione Venezia",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T04:41:00Z",
+   "lat": 45.81809,
+   "lon": 13.02285,
+   "da": "Latisana",
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "8448a8dcea657cf1",
+   "strada": "SS108 Bis Silana Di Cariati",
+   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e Incrocio Garga - SS107 Silana Crotonese",
+   "tipo": "altro",
+   "quando": "2026-12-12T04:41:00Z",
+   "lat2": 39.2846539,
+   "lon2": 16.6415301,
+   "a": "Garga - SS107 Silana Crotonese",
+   "indicativo": true
+  },
+  {
+   "id": "9d7f422ec2e6f320",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 3,167 km dopo Incrocio Valico Bocca Trabaria e 220 m prima di Incrocio Urbania",
+   "tipo": "altro",
+   "quando": "2026-12-12T04:41:00Z",
+   "lat2": 43.9090577,
+   "lon2": 12.895191,
+   "a": "Urbania",
+   "indicativo": true
+  },
+  {
+   "id": "e353403bcda44a20",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "personale su strada causa lavori dalle 05:38 alle 06:16 del 12 dicembre 2026 tra Svincolo Pozzuoli-SS7 Quater - SS Domitiana e Svincolo Pozzuoli Arco Felice - Cuma in direzione allacciamento diramazione Capodichino",
+   "tipo": "lavori",
+   "quando": "2026-12-12T04:40:00Z",
+   "lat2": 40.8414458,
+   "lon2": 14.0932335,
+   "a": "Pozzuoli Arco Felice - Cuma"
+  },
+  {
+   "id": "e3780710806d4731",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicoli scortati per maltempo causa incidente dalle 05:37 del 12 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-12T04:38:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "km": 16.7,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "ed6c4b3a4ab82bfc",
+   "strada": "A24 Roma-Teramo",
+   "testo": "nevischio dalle 04:44 del 12 dicembre 2026 tra Svincolo L aquila Est e Svincolo Colledara-San Gabriele",
+   "tipo": "altro",
+   "quando": "2026-12-12T04:37:00Z",
+   "lat": 42.35222,
+   "lon": 13.42862,
+   "da": "L aquila Est",
+   "lat2": 42.5303,
+   "lon2": 13.65995,
+   "a": "Colledara-San Gabriele",
+   "km": 32.9
+  },
+  {
+   "id": "cd262f442f354bd5",
+   "strada": "A1 Firenze-Roma",
+   "testo": "nebbia a banchi dalle 20:35 del 11 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Orte",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T04:34:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 42.44882,
+   "lon2": 12.34699,
+   "a": "Orte",
+   "km": 85.7
+  },
+  {
+   "id": "5fec72142dd6d866",
+   "strada": "SS586 Della Valle Dell aveto",
+   "testo": "mezzi spargisale in azione tra 155 m dopo Incrocio Rezzoaglio - SS654 Di Val Nure e 10 m prima di Incrocio Carasco - SS225 Della Fontanabuona",
+   "tipo": "altro",
+   "quando": "2026-12-12T04:31:00Z",
+   "lat": 44.5256586,
+   "lon": 9.3906373,
+   "da": "Rezzoaglio - SS654 Di Val Nure",
+   "lat2": 44.3546068,
+   "lon2": 9.3432499,
+   "a": "Carasco - SS225 Della Fontanabuona",
+   "indicativo": true,
+   "km": 23.3
+  },
+  {
+   "id": "946869757114ad23",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "mezzi spargisale in azione tra 1,359 km dopo Incrocio Cimaganda e Incrocio Passo Dello Spluga/Confine Con La Svizzera",
+   "tipo": "altro",
+   "quando": "2026-12-12T04:29:00Z",
+   "lat": 46.371186,
+   "lon": 9.3589541,
+   "da": "Cimaganda",
+   "indicativo": true
+  },
+  {
+   "id": "6af0150cadfd38b2",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada causa lavori dalle 05:26 alle 06:11 del 12 dicembre 2026 tra Svincolo Padova Zona Industriale-Interporto e Allacciamento A4 Torino-Trieste in direzione Padova",
+   "tipo": "lavori",
+   "quando": "2026-12-12T04:28:00Z",
+   "lat": 45.3848726,
+   "lon": 11.9305881,
+   "da": "Padova Zona Industriale-Interporto",
+   "indicativo": true,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
   {
    "id": "b71826bfe4eb3934",
    "strada": "A21 Torino-Brescia",
@@ -17,32 +147,6 @@
    "lat": 44.90881,
    "lon": 8.40392,
    "da": "Felizzano"
-  },
-  {
-   "id": "7a7c0bddb0ebb8b2",
-   "strada": "A4 Venezia-Trieste",
-   "testo": "uscita chiusa causa incidente a Svincolo Latisana in direzione Venezia",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T04:25:00Z",
-   "lat": 45.81809,
-   "lon": 13.02285,
-   "da": "Latisana",
-   "dirlat": 45.4371908,
-   "dirlon": 12.3345898,
-   "dir": "Venezia"
-  },
-  {
-   "id": "e1a3dedf84ef78f8",
-   "strada": "A4 Venezia-Trieste",
-   "testo": "incidente in uscita a Svincolo Latisana in direzione Venezia",
-   "tipo": "incidente",
-   "quando": "2026-12-12T04:25:00Z",
-   "lat": 45.81809,
-   "lon": 13.02285,
-   "da": "Latisana",
-   "dirlat": 45.4371908,
-   "dirlon": 12.3345898,
-   "dir": "Venezia"
   },
   {
    "id": "d6d58bd882df374f",
@@ -72,13 +176,6 @@
    "km": 52.7
   },
   {
-   "id": "3a66327333d0568d",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "lavori tra 2,07 km prima di Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra e 42 m dopo Svincolo Perugia Centro-Prepo in direzione Raccordo Bettolle",
-   "tipo": "lavori",
-   "quando": "2026-12-12T04:23:00Z"
-  },
-  {
    "id": "d56a35f5b73b5a0a",
    "strada": "A25 Torano-Pescara",
    "testo": "vento forte dalle 05:20 del 12 dicembre 2026 tra Svincolo Avezzano e Svincolo Casauria-Torre De Passeri",
@@ -91,19 +188,6 @@
    "lon2": 13.92111,
    "a": "Casauria-Torre De Passeri",
    "km": 55.7
-  },
-  {
-   "id": "e570e9b83cd4d49d",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 05:20 del 12 dicembre 2026 tra Allacciamento A30 Caserta-Salerno e Svincolo Caserta Nord in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-12T04:22:00Z",
-   "lat2": 41.07892,
-   "lon2": 14.29545,
-   "a": "Caserta Nord",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "a4e915472fa08755",
@@ -252,36 +336,6 @@
    "dir": "Milano"
   },
   {
-   "id": "506e6c92a35b5207",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 05:03 alle 05:48 del 12 dicembre 2026 tra Svincolo Busalla e Svincolo Genova Bolzaneto in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-12T04:04:00Z",
-   "lat": 44.5683,
-   "lon": 8.95061,
-   "da": "Busalla",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "km": 13.7,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "feaa8180a2a26ad3",
-   "strada": "A1 Roma-Napoli",
-   "testo": "perdita di carico causa perdita accidentale dalle 05:01 del 12 dicembre 2026 tra Allacciamento A30 Caserta-Salerno e Svincolo Caserta Nord in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-12T04:02:00Z",
-   "lat2": 41.07892,
-   "lon2": 14.29545,
-   "a": "Caserta Nord",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "ae639615cf26e1e8",
    "strada": "SS52 Carnica",
    "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
@@ -313,23 +367,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "bd67130af9e86c27",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 04:51 alle 05:36 del 12 dicembre 2026 tra Svincolo San Severo e Svincolo Poggio Imperiale in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-12T03:53:00Z",
-   "lat": 41.69199,
-   "lon": 15.40778,
-   "da": "San Severo",
-   "lat2": 41.85226,
-   "lon2": 15.3598,
-   "a": "Poggio Imperiale",
-   "km": 21.9,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "0c4aecf80912ade2",
@@ -460,20 +497,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "ed6c4b3a4ab82bfc",
-   "strada": "A24 Roma-Teramo",
-   "testo": "nevischio dalle 04:44 del 12 dicembre 2026 tra Svincolo L aquila Est e Svincolo Colledara-San Gabriele",
-   "tipo": "altro",
-   "quando": "2026-12-12T03:45:00Z",
-   "lat": 42.35222,
-   "lon": 13.42862,
-   "da": "L aquila Est",
-   "lat2": 42.5303,
-   "lon2": 13.65995,
-   "a": "Colledara-San Gabriele",
-   "km": 32.9
-  },
-  {
    "id": "382a6a9e1548feaf",
    "strada": "A16 Napoli-Canosa",
    "testo": "nebbia a banchi dalle 00:43 del 12 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Grottaminarda",
@@ -519,20 +542,6 @@
    "testo": "mezzi spargisale in azione tra Incrocio S.Giustino Umbro - SS3 Bis Tiberina e 7,955 km prima di Incrocio Lamoli",
    "tipo": "altro",
    "quando": "2026-12-12T03:39:00Z"
-  },
-  {
-   "id": "8b54797eb34dbf3c",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "personale su strada causa lavori dalle 04:32 alle 05:10 del 12 dicembre 2026 tra Svincolo Vomero e Svincolo Corso Malta in direzione allacciamento diramazione Capodichino",
-   "tipo": "lavori",
-   "quando": "2026-12-12T03:34:00Z",
-   "lat": 40.84622,
-   "lon": 14.21609,
-   "da": "Vomero",
-   "lat2": 40.87229,
-   "lon2": 14.28002,
-   "a": "Corso Malta",
-   "km": 7.3
   },
   {
    "id": "4e531cedb4de25a1",
@@ -599,19 +608,6 @@
    "testo": "mezzi spargisale in azione tra 92 m dopo Incrocio Tai Di Cadore - SS51 Bis Di Alemagna e 278 m prima di Incrocio Cortina D ampezzo - SS51racc Via Olimpia",
    "tipo": "altro",
    "quando": "2026-12-12T03:31:00Z"
-  },
-  {
-   "id": "e7c65ecb5078fdad",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 04:26 alle 05:11 del 12 dicembre 2026 tra Allacciamento A30 Caserta-Salerno e Svincolo Baiano in direzione Canosa",
-   "tipo": "lavori",
-   "quando": "2026-12-12T03:27:00Z",
-   "lat2": 40.94132,
-   "lon2": 14.6156,
-   "a": "Baiano",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "bcb80f0cd251612b",
@@ -833,19 +829,6 @@
    "dir": "Ventimiglia"
   },
   {
-   "id": "bf99154c6c6f62bd",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "personale su strada causa lavori dalle 03:49 alle 04:34 del 12 dicembre 2026 tra Svincolo Arenzano e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-12T02:51:00Z",
-   "lat": 44.40006,
-   "lon": 8.66522,
-   "da": "Arenzano",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "f03b42a9d53441ac",
    "strada": "A1 Bologna-Firenze",
    "testo": "personale su strada causa lavori dalle 03:35 alle 04:20 del 12 dicembre 2026 tra Svincolo Sasso Marconi e Svincolo Rioveggio",
@@ -989,23 +972,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "17b7307ca28f4f23",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 02:43 alle 03:28 del 12 dicembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-12T01:44:00Z",
-   "lat": 44.37668,
-   "lon": 9.14547,
-   "da": "Recco",
-   "lat2": 44.39564,
-   "lon2": 9.01026,
-   "a": "Genova Nervi",
-   "km": 13.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "3d66fcb1ce8e2f4b",
    "strada": "A15 Parma-La Spezia",
    "testo": "nebbia a banchi tra Svincolo Pontremoli e Svincolo Aulla",
@@ -1059,19 +1025,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "ea75ac438e4a4d61",
-   "strada": "A26 Diramazione Predosa-Bettole",
-   "testo": "personale su strada causa lavori dalle 02:09 alle 02:54 del 12 dicembre 2026 tra Svincolo Novi Ligure e Allacciamento A26 Ge Voltri-Gravellona T. in direzione A26 Genova Voltri-Gravellona Toce",
-   "tipo": "lavori",
-   "quando": "2026-12-12T01:11:00Z",
-   "lat": 44.79256,
-   "lon": 8.7352,
-   "da": "Novi Ligure",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "0fe9ea9abf6e67ed",
@@ -1212,6 +1165,40 @@
    "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e 188 m prima di Incrocio Termoli - SS16 Adriatica",
    "tipo": "altro",
    "quando": "2026-12-12T00:23:00Z"
+  },
+  {
+   "id": "146f2d5a61686945",
+   "strada": "SS96 Barese",
+   "testo": "corsia chiusa tra 315 m dopo Incrocio Gravina In Puglia e 4,557 km prima di Incrocio Variante Di Altamura",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T00:19:00Z",
+   "lat": 40.79868,
+   "lon": 16.55396,
+   "da": "Gravina In Puglia"
+  },
+  {
+   "id": "373a08782a0738d7",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 00:14 del 12 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-12T00:17:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 15.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "692a1325b85a0bf5",
+   "strada": "SS696 Del Parco Regionale Sirente - Velino",
+   "testo": "mezzi spargisale in azione tra 6,199 km dopo Valico La Chiesole e Incrocio SS5 - A25 - Aielli -Celano",
+   "tipo": "altro",
+   "quando": "2026-12-12T00:15:00Z"
   },
   {
    "id": "aspi551157",
@@ -5591,27 +5578,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "aspi754016",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Allac. A30 Caserta-Salerno - Baiano (dal km 22.4 al km 23.6) in direzione Canosa: corsia unica (barriera di sicurezza), limite 60 km/h · dal 11/12 20:00 al 12/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-11T19:00+00:00",
-   "fine": "2026-12-12T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.9461691991072,
-   "lon": 14.5719957456724,
-   "da": "Allac. A30 Caserta-Salerno - Baiano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.9470978076722,
-   "lon2": 14.585417031463,
-   "km": 1.2,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "aspi560733",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Firenzuola - Bivio A1/Variante Di Valico (dal km 18.7 al km 17.4) in direzione Bologna: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 11/12 21:00 al 12/12 06:00",
@@ -6053,27 +6019,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi1010448",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Busalla - Genova Bolzaneto (dal km 125.3 al km 125.8) in direzione Genova: corsia unica (barriera antirumore), limite 60 km/h · dal 11/12 21:00 al 12/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-11T20:00+00:00",
-   "fine": "2026-12-12T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.471647057891,
-   "lon": 8.91072089740405,
-   "da": "Busalla - Genova Bolzaneto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4681633220594,
-   "lon2": 8.90751410497752,
-   "km": 0.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi82265",
    "strada": "A56 Tangenziale Di Napoli (Autostrade)",
    "testo": "cantiere tra Via Campana - Ingresso Arco Felice (dal km 2.45 al km 2.1) in direzione Pozzuoli: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 30/11 20:00 al 12/01 23:59",
@@ -6322,27 +6267,6 @@
    "lat2": 40.8395347432663,
    "lon2": 14.0896378632624,
    "km": 0.6
-  },
-  {
-   "id": "aspi1011548",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Ovada - Masone (dal km 20.9 al km 20.05) in direzione Genova Voltri: corsia unica (pavimentazione rappezzo), limite 60 km/h · dal 11/12 22:00 al 12/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-11T21:00+00:00",
-   "fine": "2026-12-12T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.5538703123899,
-   "lon": 8.66973491499583,
-   "da": "Ovada - Masone",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.5467473234122,
-   "lon2": 8.67256633605026,
-   "km": 0.8,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
   },
   {
    "id": "aspi555844",
