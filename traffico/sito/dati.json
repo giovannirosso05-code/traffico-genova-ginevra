@@ -1,13 +1,64 @@
 {
- "aggiornato": "2026-12-13T03:00+00:00",
+ "aggiornato": "2026-12-13T03:15+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (301 cantieri)",
+  "Autostrade (cantieri)": "ok (299 cantieri)",
   "Francia": "ok (242 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "91728407c3dbf715",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 04:11 alle 04:56 del 13 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-13T03:13:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "bc66a947e2b6363e",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "mezzi spargisale in azione tra 950 m dopo Incrocio Sonico e Incrocio Passo Del Tonale",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:11:00Z"
+  },
+  {
+   "id": "89b7378f1e6791b0",
+   "strada": "A7 Milano-Genova",
+   "testo": "personale su strada causa lavori dalle 04:08 alle 04:53 del 13 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Busalla in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-13T03:10:00Z",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "2808220e4556b515",
+   "strada": "SS575 Di Troina",
+   "testo": "mezzi spargisale in azione tra Incrocio Troina - SS120 Dell etna E Delle Madonie e 3,778 km prima di Incrocio Ciapulla",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:01:00Z"
+  },
+  {
+   "id": "a9c29ee1b1d86765",
+   "strada": "SS231 Di S.Vittoria",
+   "testo": "mezzi spargisale in azione tra 2,01 km dopo Incrocio Bra - SS661 Delle Langhe e Incrocio Madonna Dell olmo - SS20 Del Col Di Tenda",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:01:00Z"
+  },
   {
    "id": "bdfb34deee482812",
    "strada": "SS120 Dell etna E Delle Madonie",
@@ -78,20 +129,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "2647df1dabb7beb5",
-   "strada": "SS571 Helvia Recina",
-   "testo": "incidente a Incrocio S.Leopardo - SS77 Della Val Di Chienti in direzione Incrocio S.Maria Potenza - SS16 Adriatica",
-   "tipo": "incidente",
-   "quando": "2026-12-13T02:31:00Z",
-   "lat": 43.3722748,
-   "lon": 13.5221435,
-   "da": "S.Leopardo - SS77 Della Val Di Chienti",
-   "indicativo": true,
-   "dirlat": 42.262098,
-   "dirlon": 14.5002315,
-   "dir": "SS16 Adriatica"
   },
   {
    "id": "f60365df8c962ab9",
@@ -166,34 +203,6 @@
    "testo": "mezzi spargisale in azione tra 1,515 km dopo Incrocio Casello Avellino Est A16 Napoli-Canosa e 528 m prima di Incrocio Bagnoli Irpino",
    "tipo": "altro",
    "quando": "2026-12-13T02:15:00Z"
-  },
-  {
-   "id": "197f3ed8cfef1fea",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 21:12 del 12 dicembre 2026 tra Svincolo Imola e Svincolo Forli",
-   "tipo": "altro",
-   "quando": "2026-12-13T02:12:00Z",
-   "lat": 44.37922,
-   "lon": 11.74643,
-   "da": "Imola",
-   "lat2": 44.2508,
-   "lon2": 12.09554,
-   "a": "Forli",
-   "km": 37.5
-  },
-  {
-   "id": "37c73ae1d50a063f",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 03:10 alle 03:55 del 13 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-13T02:12:00Z",
-   "lat": 42.5237485,
-   "lon": 14.1328701,
-   "da": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "4dd0707b71cc0919",
@@ -276,23 +285,6 @@
    "lat": 45.51411,
    "lon": 9.42787,
    "da": "Pozzuolo - Martesana"
-  },
-  {
-   "id": "cc9e8882efc34c25",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 02:44 del 13 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Altedo in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-13T01:52:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "lat2": 44.69033,
-   "lon2": 11.48172,
-   "a": "Altedo",
-   "km": 15.5,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "52f4588fe4e39546",
@@ -444,36 +436,6 @@
    "quando": "2026-12-13T00:07:00Z"
   },
   {
-   "id": "12509e4fac34dff4",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "area di servizio chiusa causa tratto chiuso dalle 01:01 alle 04:00 del 13 dicembre 2026 a Area di servizio Riviera in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T00:03:00Z",
-   "lat": 44.27515,
-   "lon": 9.42086,
-   "da": "Riviera",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "813bf29e7651d84b",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "tratto chiuso causa trasporto eccezionale dalle 01:01 alle 04:00 del 13 dicembre 2026 tra Svincolo Sestri Levante e Svincolo Chiavari in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T00:03:00Z",
-   "lat": 44.27368,
-   "lon": 9.42238,
-   "da": "Sestri Levante",
-   "lat2": 44.32817,
-   "lon2": 9.31866,
-   "a": "Chiavari",
-   "km": 12.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "e64f3ede0fb59d31",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 4,177 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e Incrocio Navelli - SS153 Della Valle Del Tirino",
@@ -595,17 +557,6 @@
    "lon2": 16.10341,
    "a": "Canosa",
    "km": 64.2
-  },
-  {
-   "id": "88d0e4bb201e3348",
-   "strada": "SS150 Della Valle Del Vomano",
-   "testo": "mezzi spargisale in azione tra 300 m dopo Incrocio Roseto Degli Abruzzi - SS16 Adriatica e 6,342 km prima di Incrocio Villa Maggiore - SS491 Isola Gran Sasso",
-   "tipo": "altro",
-   "quando": "2026-12-12T23:07:00Z",
-   "lat": 42.6777739,
-   "lon": 14.0150197,
-   "da": "Roseto Degli Abruzzi - SS16 Adriatica",
-   "indicativo": true
   },
   {
    "id": "75f302944a352094",
@@ -890,13 +841,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "067d91fc982151c7",
-   "strada": "A14 Diramazione Per Ravenna",
-   "testo": "mezzi spargisale in azione dalle 22:02 del 12 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
-   "tipo": "altro",
-   "quando": "2026-12-12T21:03:00Z"
-  },
-  {
    "id": "815a0b75ef45d821",
    "strada": "A16 Napoli-Canosa",
    "testo": "problemi in area di servizio dalle 21:58 del 12 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
@@ -993,20 +937,6 @@
    "lat2": 45.47907,
    "lon2": 11.70428,
    "a": "Grisignano"
-  },
-  {
-   "id": "c884611c94a887de",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa ripristino incidente dalle 20:06 del 12 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T19:07:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8
   },
   {
    "id": "9d1c084a0eb29dfd",
@@ -1164,6 +1094,66 @@
    "lon2": 15.7214,
    "a": "Scilla",
    "km": 43.0
+  },
+  {
+   "id": "6c5f4de20ea7cc9a",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 11:03 del 12 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T12:36:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 19.8,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "19342e5a6a046e62",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "riduzione di carreggiata causa lavori dalle 06:00 del 14 alle 18:00 del 17 dicembre 2026 tra Svincolo Rose-Montalto Uffugo e Svincolo Torano Castello in direzione nord",
+   "tipo": "lavori",
+   "quando": "2026-12-12T12:34:00Z",
+   "lat": 39.42716,
+   "lon": 16.24145,
+   "da": "Rose-Montalto Uffugo",
+   "lat2": 39.50847,
+   "lon2": 16.20983,
+   "a": "Torano Castello",
+   "km": 11.3,
+   "dirlat": 46.0487586,
+   "dirlon": 10.0613499,
+   "dir": "nord"
+  },
+  {
+   "id": "24b19a318253c1ed",
+   "strada": "A2 Diramazione di Napoli",
+   "testo": "riduzione di carreggiata causa lavori dalle 22:00 del 14 alle 06:00 del 16 dicembre 2026 tra Svincolo Salerno Fratte e Svincolo Salerno Centro in direzione nord",
+   "tipo": "lavori",
+   "quando": "2026-12-12T12:31:00Z",
+   "lat2": 40.68517,
+   "lon2": 14.77985,
+   "a": "Salerno Centro",
+   "dirlat": 46.0487586,
+   "dirlon": 10.0613499,
+   "dir": "nord"
+  },
+  {
+   "id": "74f0ee49e17900c3",
+   "strada": "A4 Milano-Brescia",
+   "testo": "problemi in area di servizio causa guasto impianto dalle 12:16 del 12 dicembre 2026 a Area di servizio Val Trompia in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-12T11:18:00Z",
+   "lat": 45.53411,
+   "lon": 10.14588,
+   "da": "Val Trompia",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi557381",
@@ -6224,48 +6214,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi1010722",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Allac. A10 Genova-Ventimiglia - Busalla (dal km 129.5 al km 124.9) in direzione Milano: corsia unica (altre cause), limite 60 km/h · dal 12/12 23:30 al 13/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-12T22:30+00:00",
-   "fine": "2026-12-13T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4398298590387,
-   "lon": 8.90287233473298,
-   "da": "Allac. A10 Genova-Ventimiglia - Busalla",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4744253742353,
-   "lon2": 8.91064532483414,
-   "km": 4.6,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "aspi557241",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Pescara N. Citta' S.Angelo - Allac. A25 Torano-Pescara (dal km 367.2 al km 373.8) in direzione Taranto: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 12/12 20:00 al 13/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-12T19:00+00:00",
-   "fine": "2026-12-13T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.4890335882792,
-   "lon": 14.1118122240362,
-   "da": "Pescara N. Citta' S.Angelo - Allac. A25 Torano-Pescara",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.4388435017934,
-   "lon2": 14.1195622037913,
-   "km": 6.6,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi82265",
