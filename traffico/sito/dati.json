@@ -1,13 +1,41 @@
 {
- "aggiornato": "2026-12-13T00:29+00:00",
+ "aggiornato": "2026-12-13T00:44+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (302 cantieri)",
+  "Autostrade (cantieri)": "ok (301 cantieri)",
   "Francia": "ok (247 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "7aedf44114b291d0",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 16:19 del 12 dicembre 2026 tra Svincolo Ferrara Sud e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-13T00:43:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud"
+  },
+  {
+   "id": "e80093fd1fdb8f7c",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "ghiaccio a Incrocio Tonale",
+   "tipo": "altro",
+   "quando": "2026-12-13T00:43:00Z",
+   "lat": 46.4177087,
+   "lon": 11.2166447,
+   "da": "Tonale",
+   "indicativo": true
+  },
+  {
+   "id": "4908db2a1cf15b35",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e 88 m prima di Incrocio Termoli - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-13T00:41:00Z"
+  },
   {
    "id": "c8f0125085ec72aa",
    "strada": "A50 Tangenziale Ovest Di Milano",
@@ -86,23 +114,6 @@
    "dir": "Roma"
   },
   {
-   "id": "f7c7bef6d7c56b2d",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "veicolo fermo o in avaria dalle 01:17 del 13 dicembre 2026 tra Svincolo Monteporzio e Svincolo San Cesareo in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-13T00:19:00Z",
-   "lat": 41.82751,
-   "lon": 12.70923,
-   "da": "Monteporzio",
-   "lat2": 41.81896,
-   "lon2": 12.76885,
-   "a": "San Cesareo",
-   "km": 6.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "c237721879f10ebd",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,224 km prima di Incrocio Rionero Sannitico - SS652",
@@ -154,16 +165,6 @@
    "lat": 43.48788,
    "lon": 13.21974,
    "da": "Cingoli"
-  },
-  {
-   "id": "8472dd0383e91de3",
-   "strada": "A13 Bologna-Padova",
-   "testo": "nebbia a banchi dalle 16:19 del 12 dicembre 2026 tra Svincolo Altedo e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-13T00:08:00Z",
-   "lat": 44.69033,
-   "lon": 11.48172,
-   "da": "Altedo"
   },
   {
    "id": "73d50e8354ec232e",
@@ -349,38 +350,6 @@
    "indicativo": true
   },
   {
-   "id": "824268fa7c9806f7",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 23:36 del 12 alle 01:08 del 13 dicembre 2026 tra Svincolo Bologna Borgo Panigale e Allacciamento Ramo Casalecchio",
-   "tipo": "lavori",
-   "quando": "2026-12-12T23:25:00Z",
-   "lat": 44.52535,
-   "lon": 11.24702,
-   "da": "Bologna Borgo Panigale",
-   "lat2": 44.5106595,
-   "lon2": 11.2761027,
-   "a": "Ramo Casalecchio",
-   "indicativo": true,
-   "km": 3.4
-  },
-  {
-   "id": "ef68af9c9811ac14",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 00:21 alle 01:06 del 13 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-12T23:23:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "3975481df351ba80",
    "strada": "SS28 Del Colle Di Nava",
    "testo": "corsia chiusa causa incidente a Incrocio Imperia",
@@ -411,19 +380,6 @@
    "lon2": 14.0671779,
    "a": "Roccaraso - SS84 Frentana",
    "indicativo": true
-  },
-  {
-   "id": "b635e32c7512cdb0",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo in avaria a Svincolo Volpiano in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-12T23:12:00Z",
-   "lat": 45.197,
-   "lon": 7.79256,
-   "da": "Volpiano",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "2b4261a1e871edbc",
@@ -774,20 +730,6 @@
    "quando": "2026-12-12T21:49:00Z"
   },
   {
-   "id": "ae1f55120c9f44bb",
-   "strada": "A13 Raccordo Porto Garibaldi",
-   "testo": "nebbia a banchi dalle 22:46 del 12 dicembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo Ferrara-SS 16 Adriatica",
-   "tipo": "meteo",
-   "quando": "2026-12-12T21:48:00Z"
-  },
-  {
-   "id": "58dc4220dd48af39",
-   "strada": "A4 Venezia-Trieste",
-   "testo": "nebbia tra 76 m dopo Allacciamento A4/A57 Est Tang. Di Mestre e Allacciamento A28 Portogruaro-Pordenone",
-   "tipo": "meteo",
-   "quando": "2026-12-12T21:46:00Z"
-  },
-  {
    "id": "11dd0dcb5083a25e",
    "strada": "A1 Diramazione Roma Nord",
    "testo": "mezzi spargisale in azione dalle 21:14 del 12 dicembre 2026 tra Barriera Di Roma Nord e Allacciamento A90-GRA",
@@ -1058,20 +1000,6 @@
    "km": 14.8
   },
   {
-   "id": "a7eeda6ef51cabc6",
-   "strada": "A57 Tangenziale di Mestre",
-   "testo": "nebbia tra Svincolo Terraglio e Barriera Di Venezia Est",
-   "tipo": "meteo",
-   "quando": "2026-12-12T20:49:00Z",
-   "lat": 45.51575,
-   "lon": 12.24546,
-   "da": "Terraglio",
-   "lat2": 45.56917,
-   "lon2": 12.33561,
-   "a": "Venezia Est",
-   "km": 11.0
-  },
-  {
    "id": "e633dfe9972576ab",
    "strada": "SS640 Di Porto Empedocle",
    "testo": "corsia chiusa causa trasporti eccezionali tra 6,522 km prima di Incrocio Racalmuto Ovest e 14 m dopo Incrocio Favara Nord in direzione Incrocio Porto Empedocle",
@@ -1185,6 +1113,20 @@
    "a": "Grisignano"
   },
   {
+   "id": "c884611c94a887de",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa ripristino incidente dalle 20:06 del 12 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T19:07:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 19.8
+  },
+  {
    "id": "9d1c084a0eb29dfd",
    "strada": "SS1 Aurelia Bis",
    "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 14 dicembre 2026 alle 18:00 del 30 gennaio 2027 tra Incrocio Taccone Di Mezzo - SS1 Via Aurelia e Incrocio Vetralla - SS2 Cassia",
@@ -1200,6 +1142,48 @@
    "lat": 42.39135,
    "lon": 12.8476,
    "da": "Roma"
+  },
+  {
+   "id": "961c4db249febbf4",
+   "strada": "SS125 Orientale Sarda",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Posada e Aeroporto Di Olbia",
+   "tipo": "lavori",
+   "quando": "2026-12-12T18:56:00Z",
+   "lat": 40.62903,
+   "lon": 9.70282,
+   "da": "Posada"
+  },
+  {
+   "id": "840b67b1dac2e1ee",
+   "strada": "SS389 Di Budduso  E Del Correboi",
+   "testo": "SS389 Di Budduso E Del Correboi senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Budduso - SS389 Dir/A e Incrocio Orune",
+   "tipo": "lavori",
+   "quando": "2026-12-12T18:54:00Z",
+   "lat2": 40.4075949,
+   "lon2": 9.3697392,
+   "a": "Orune",
+   "indicativo": true
+  },
+  {
+   "id": "76a20a0868522350",
+   "strada": "SS132 Di Ozieri",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Ozieri - SS199 Di Monti e Incrocio Casa Cantoniera Di Pianu Ladu",
+   "tipo": "lavori",
+   "quando": "2026-12-12T18:51:00Z",
+   "lat": 40.6505331,
+   "lon": 9.0196384,
+   "da": "Ozieri - SS199 Di Monti",
+   "indicativo": true
+  },
+  {
+   "id": "45f4ad6f6421342c",
+   "strada": "SS127 Settentrionale Sarda",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Calangianus - SS427 Della Gallura Centrale e Incrocio Perfugas",
+   "tipo": "lavori",
+   "quando": "2026-12-12T18:49:00Z",
+   "lat2": 40.83692,
+   "lon2": 8.91213,
+   "a": "Perfugas"
   },
   {
    "id": "aspi557381",
@@ -6092,27 +6076,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi495985",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Allac. Diramazione Roma Nord - Ponzano Romano-Soratte (dal km 527.2 al km 522.0) in direzione Milano: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 12/12 22:00 al 13/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-12T21:00+00:00",
-   "fine": "2026-12-13T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.1941688033341,
-   "lon": 12.6040979176378,
-   "da": "Allac. Diramazione Roma Nord - Ponzano Romano-Soratte",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.2372044586469,
-   "lon2": 12.5894347365689,
-   "km": 5.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi36001",
