@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T14:32+00:00",
+ "aggiornato": "2026-12-13T14:35+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,67 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "060e5c28af538cc6",
+   "strada": "A1 Firenze-Roma",
+   "testo": "pioggia dalle 15:33 del 13 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Orvieto",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T14:35:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 42.71551,
+   "lon2": 12.14887,
+   "a": "Orvieto",
+   "km": 45.2
+  },
+  {
+   "id": "90cc7d4393833ab3",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 15:32 del 13 dicembre 2026 tra Svincolo Cavenago e Svincolo Trezzo in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-13T14:33:00Z",
+   "lat": 45.58016,
+   "lon": 9.42132,
+   "da": "Cavenago",
+   "lat2": 45.59785,
+   "lon2": 9.50707,
+   "a": "Trezzo",
+   "km": 8.3,
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "13f830feb223bdbd",
+   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
+   "testo": "perdita di carico dalle 15:32 del 13 dicembre 2026 tra Svincolo Navacchio-Visignano e Svincolo Cascina in direzione Sgc Firenze-Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-13T14:33:00Z",
+   "lat": 43.67251,
+   "lon": 10.47095,
+   "da": "Navacchio-Visignano",
+   "lat2": 43.66684,
+   "lon2": 10.52943,
+   "a": "Cascina",
+   "km": 5.7,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "982e928393d36a42",
+   "strada": "A5 Raccordo A4",
+   "testo": "traffico rallentato con code a tratti tra 5,33 km dopo Svincolo Albiano e 9,325 km prima di Allacciamento A4 Torino-Trieste in direzione Allacciamento A4 Torino-Trieste",
+   "tipo": "code",
+   "quando": "2026-12-13T14:32:00Z",
+   "lat": 45.42316,
+   "lon": 7.94813,
+   "da": "Albiano",
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
   {
    "id": "d88fafd37f37edbb",
    "strada": "A1 Roma-Napoli",
@@ -205,23 +266,6 @@
    "testo": "incidente a Viale Fulvio Testi",
    "tipo": "incidente",
    "quando": "2026-12-13T14:03:00Z"
-  },
-  {
-   "id": "619169e36a3f304a",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "traffico rallentato con code a tratti tra 2,632 km prima di Svincolo Finale Ligure e 6,645 km dopo Svincolo Spotorno in direzione Genova",
-   "tipo": "code",
-   "quando": "2026-12-13T13:59:00Z",
-   "lat": 44.18492,
-   "lon": 8.3035,
-   "da": "Finale Ligure",
-   "lat2": 44.22812,
-   "lon2": 8.39258,
-   "a": "Spotorno",
-   "km": 10.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "cf9b69ee078bfef3",
@@ -1103,38 +1147,6 @@
    "lon2": 9.5535299,
    "a": "Via Don Francesco Donati",
    "indicativo": true
-  },
-  {
-   "id": "f0639e44e4b230e4",
-   "strada": "SP136",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 9 dicembre 2026 alle 18:00 del 30 aprile 2027 tra SP2 e Via Antonio Locatelli",
-   "tipo": "lavori",
-   "quando": "2026-12-11T23:45:00Z"
-  },
-  {
-   "id": "a44cb907ddfc067f",
-   "strada": "SS591 Cremasca",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 9 alle 23:59 del 23 dicembre 2026 tra Incrocio Bergamo - SS42 E SS671 Della Val Seriana e Incrocio Zanica",
-   "tipo": "lavori",
-   "quando": "2026-12-11T23:42:00Z",
-   "lat2": 45.64793,
-   "lon2": 9.70658,
-   "a": "Zanica"
-  },
-  {
-   "id": "faa986e9fdd33563",
-   "strada": "Ubiale Clanezzo Via Europa",
-   "testo": "tratto chiuso causa lavori dalle 15:15 del 9 alle 05:00 del 23 dicembre 2026 tra Via 4 novembre e Via Alessandro Manzoni",
-   "tipo": "chiusura",
-   "quando": "2026-12-11T23:39:00Z",
-   "lat": 45.6946096,
-   "lon": 9.6545775,
-   "da": "Via 4 novembre",
-   "lat2": 45.6934289,
-   "lon2": 9.677145,
-   "a": "Via Alessandro Manzoni",
-   "indicativo": true,
-   "km": 2.1
   },
   {
    "id": "aspi557381",
