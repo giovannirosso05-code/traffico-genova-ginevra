@@ -1,13 +1,138 @@
 {
- "aggiornato": "2026-12-13T01:45+00:00",
+ "aggiornato": "2026-12-13T02:00+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (300 cantieri)",
+  "Autostrade (cantieri)": "ok (302 cantieri)",
   "Francia": "ok (247 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9b78ca2a5ee54fa1",
+   "strada": "SS38 Dello Stelvio",
+   "testo": "corsia chiusa causa incidente a Incrocio S.Pietro Di Berbenno in direzione Incrocio Bolzano - SS12 Dell abetone E Brennero",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T01:59:00Z"
+  },
+  {
+   "id": "8724382c909b3fd7",
+   "strada": "SS433 Della Val D aso",
+   "testo": "mezzi spargisale in azione tra 3,868 km dopo Incrocio Campofilone e 291 m prima di Incrocio Ponte Maglio",
+   "tipo": "altro",
+   "quando": "2026-12-13T01:59:00Z",
+   "lat": 43.0794694,
+   "lon": 13.8147864,
+   "da": "Campofilone",
+   "lat2": 42.9922819,
+   "lon2": 13.5081967,
+   "a": "Ponte Maglio",
+   "indicativo": true,
+   "km": 32.1
+  },
+  {
+   "id": "6572ea9b275afda3",
+   "strada": "A58 Teem Tangenziale Esterna",
+   "testo": "incidente in ingresso a Svincolo Pozzuolo - Martesana",
+   "tipo": "incidente",
+   "quando": "2026-12-13T01:57:00Z",
+   "lat": 45.51411,
+   "lon": 9.42787,
+   "da": "Pozzuolo - Martesana"
+  },
+  {
+   "id": "ab5a6a6df1a6d4f2",
+   "strada": "A8 Milano-Varese",
+   "testo": "pedoni dalle 02:54 del 13 dicembre 2026 tra Svincolo Castronno e Svincolo Solbiate Arno in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-13T01:55:00Z",
+   "lat": 45.75644,
+   "lon": 8.80875,
+   "da": "Castronno",
+   "lat2": 45.71596,
+   "lon2": 8.8089,
+   "a": "Solbiate Arno",
+   "km": 5.4,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "31ede23ff0e3917c",
+   "strada": "SS162 Della Valle Caudina",
+   "testo": "veicolo in avaria a Incrocio Melito Di Napoli - SS7 Bis in direzione Incrocio Lago Di Patria - SS7 Quater Via Domiziana",
+   "tipo": "altro",
+   "quando": "2026-12-13T01:55:00Z"
+  },
+  {
+   "id": "2647df1dabb7beb5",
+   "strada": "SS571 Helvia Recina",
+   "testo": "incidente a Incrocio S.Leopardo - SS77 Della Val Di Chienti in direzione Incrocio S.Maria Potenza - SS16 Adriatica",
+   "tipo": "incidente",
+   "quando": "2026-12-13T01:53:00Z",
+   "lat": 43.3722748,
+   "lon": 13.5221435,
+   "da": "S.Leopardo - SS77 Della Val Di Chienti",
+   "indicativo": true,
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "3afa75da5476d1d6",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "perdita di carico dalle 02:49 del 13 dicembre 2026 tra Svincolo San Miniato Basso e Svincolo Empoli Ovest in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-13T01:52:00Z",
+   "lat": 43.6928368,
+   "lon": 10.8430038,
+   "da": "San Miniato Basso",
+   "lat2": 43.70695,
+   "lon2": 10.89284,
+   "a": "Empoli Ovest",
+   "indicativo": true,
+   "km": 5.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "cc9e8882efc34c25",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 02:44 del 13 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Altedo in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-13T01:52:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.69033,
+   "lon2": 11.48172,
+   "a": "Altedo",
+   "km": 15.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "0f57882366d4cb61",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo fermo o in avaria dalle 02:49 del 13 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Allacciamento A12 Genova-Rosignano in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-13T01:51:00Z"
+  },
+  {
+   "id": "faff62be30cc94e3",
+   "strada": "SS76 Della Val D esino",
+   "testo": "traffico rallentato causa perdita di liquido sull asfalto tra 3,179 km dopo Incrocio Metelica - Cerreto D Esi e 1,498 km prima di Incrocio Valtreara in direzione Incrocio Falconara Alta - SS16 Adriatica",
+   "tipo": "code",
+   "quando": "2026-12-13T01:45:00Z",
+   "lat2": 43.39882,
+   "lon2": 12.98183,
+   "a": "Valtreara",
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
   {
    "id": "f3d04e92c5545e9f",
    "strada": "A14 Ancona-Pescara",
@@ -114,33 +239,6 @@
    "quando": "2026-12-13T01:23:00Z"
   },
   {
-   "id": "4187704de42e58f4",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "traffico rallentato causa incidente dalle 02:12 del 13 dicembre 2026 tra Svincolo Macerata e Svincolo Loreto-Porto Recanati in direzione Ancona",
-   "tipo": "incidente",
-   "quando": "2026-12-13T01:14:00Z",
-   "lat": 43.26612,
-   "lon": 13.48932,
-   "da": "Macerata",
-   "lat2": 43.43227,
-   "lon2": 13.64533,
-   "a": "Loreto-Porto Recanati",
-   "km": 26.8,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "108d4fbd3f9b6f2d",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 02:10 del 13 dicembre 2026 a Svincolo Cormano",
-   "tipo": "incidente",
-   "quando": "2026-12-13T01:11:00Z",
-   "lat": 45.5381,
-   "lon": 9.16661,
-   "da": "Cormano"
-  },
-  {
    "id": "d3ce45d7dbc669a7",
    "strada": "A4 Milano-Brescia",
    "testo": "incidente dalle 02:09 del 13 dicembre 2026 a Svincolo Cormano",
@@ -212,23 +310,6 @@
    "quando": "2026-12-13T00:21:00Z"
   },
   {
-   "id": "d1ea0cccdf5d4305",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 01:19 del 13 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-13T00:20:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 25.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "c237721879f10ebd",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,224 km prima di Incrocio Rionero Sannitico - SS652",
@@ -263,16 +344,6 @@
    "lon": 13.3955102,
    "da": "Rocca Di Corno",
    "indicativo": true
-  },
-  {
-   "id": "9e34179823ed3e9c",
-   "strada": "SS502 Di Cingoli",
-   "testo": "mezzi spargisale in azione tra 4,516 km dopo Incrocio Cingoli e 5,493 km prima di Incrocio Borgiano - SS77 Della Val Di Chienti",
-   "tipo": "altro",
-   "quando": "2026-12-13T00:11:00Z",
-   "lat": 43.48788,
-   "lon": 13.21974,
-   "da": "Cingoli"
   },
   {
    "id": "73d50e8354ec232e",
@@ -856,20 +927,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "adc272529141025b",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada dalle 22:11 del 12 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T21:13:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8
-  },
-  {
    "id": "b9f264f761bf6578",
    "strada": "A1 Bologna-Firenze",
    "testo": "tratto chiuso causa lavori dalle 22:07 del 12 alle 06:00 del 13 dicembre 2026 tra Svincolo Calenzano-Sesto Fiorentino e Svincolo Barberino di Mugello in direzione Bologna",
@@ -885,23 +942,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "decd1787ad76d76a",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "mezzi spargisale in azione dalle 21:14 del 12 dicembre 2026 tra Svincolo Grottammare e Svincolo Roseto Degli Abruzzi in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-12T21:07:00Z",
-   "lat": 42.9823,
-   "lon": 13.8621,
-   "da": "Grottammare",
-   "lat2": 42.64946,
-   "lon2": 13.97101,
-   "a": "Roseto Degli Abruzzi",
-   "km": 45.7,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "067d91fc982151c7",
@@ -1132,50 +1172,6 @@
    "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Codrongianus - SS131 Carlo Felice e Incrocio Ardara - Intersezione SP80",
    "tipo": "lavori",
    "quando": "2026-12-12T18:46:00Z"
-  },
-  {
-   "id": "e0f6a5361da2198b",
-   "strada": "SS392 Del Lago Del Coghinas",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Tempio Pausania - SS127 Settentrionale Sarda e Incrocio Cantoniera Pedredu",
-   "tipo": "lavori",
-   "quando": "2026-12-12T18:33:00Z",
-   "lat": 40.9049743,
-   "lon": 9.1241643,
-   "da": "Tempio Pausania - SS127 Settentrionale Sarda",
-   "lat2": 40.75446,
-   "lon2": 9.0768946,
-   "a": "Cantoniera Pedredu",
-   "indicativo": true,
-   "km": 20.6
-  },
-  {
-   "id": "baf7bed74ef58cfa",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "GPL esaurito a Area di servizio Valeggia Nord in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-12T18:13:00Z"
-  },
-  {
-   "id": "1a6a466d997f6407",
-   "strada": "SS1 Via Aurelia",
-   "testo": "fondo stradale dissestato a Incrocio Monachina-Casalombroso in direzione Incrocio Roma",
-   "tipo": "altro",
-   "quando": "2026-12-12T17:47:00Z"
-  },
-  {
-   "id": "e84b3d50a0f506a6",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "mezzi spargisale in azione dalle 18:01 del 12 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
-   "tipo": "altro",
-   "quando": "2026-12-12T17:02:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord",
-   "lat2": 46.1987776,
-   "lon2": 12.2865915,
-   "a": "Pian Di Vedoia-SS51 Di Alemagna",
-   "indicativo": true,
-   "km": 24.3
   },
   {
    "id": "aspi557381",
@@ -6610,6 +6606,27 @@
    "km": 1.2
   },
   {
+   "id": "aspi496225",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Fabro - Fabro (dal km 417.6 al km 419.7) in direzione Napoli: deviazione a 1 corsia (ripristino a seguito incidente), limite 40 km/h · dal 12/12 21:00 al 13/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-12T20:00+00:00",
+   "fine": "2026-12-13T05:00+00:00",
+   "corsie": "deviazione a 1 corsia",
+   "lat": 42.9484459138234,
+   "lon": 11.9482015033648,
+   "da": "Fabro - Fabro",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 42.9311768016442,
+   "lon2": 11.9579494018889,
+   "km": 2.1,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
    "id": "aspi555848",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Vasto Sud - Termoli-Molise (dal km 472.1 al km 474.7) in direzione Taranto: corsia unica (cavalcavia), limite 60 km/h · dal 12/12 20:00 al 13/12 06:00",
@@ -6981,6 +6998,24 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
+  },
+  {
+   "id": "aspi49622500",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Fabro - Chiusi-Chianciano Terme in direzione Milano: corsia unica (ripristino a seguito incidente), limite 40 km/h · dal 12/12 21:00 al 13/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-12T20:00+00:00",
+   "fine": "2026-12-13T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 42.87432,
+   "lon": 12.01928,
+   "da": "Fabro - Chiusi-Chianciano Terme",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi100136000",
