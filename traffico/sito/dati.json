@@ -1,13 +1,190 @@
 {
- "aggiornato": "2026-12-13T02:15+00:00",
+ "aggiornato": "2026-12-13T02:30+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (302 cantieri)",
-  "Francia": "ok (245 eventi)",
+  "Autostrade (cantieri)": "ok (301 cantieri)",
+  "Francia": "ok (242 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d3dd1763c866a343",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 03:28 del 13 dicembre 2026 tra Svincolo Entrata Courmayeur Sud e Svincolo Morgex (entrata Direzione Sud) in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-13T02:29:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "f60365df8c962ab9",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 22:17 del 12 dicembre 2026 tra Allacciamento A21 Torino-Piacenza-Brescia e Allacciamento A4 Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2026-12-13T02:28:00Z"
+  },
+  {
+   "id": "68b8270b273dc75b",
+   "strada": "A8 Milano-Varese",
+   "testo": "pedoni dalle 03:26 del 13 dicembre 2026 tra Svincolo Gallarate e Svincolo Busto Arsizio in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-13T02:27:00Z",
+   "lat": 45.66427,
+   "lon": 8.80065,
+   "da": "Gallarate",
+   "lat2": 45.63928,
+   "lon2": 8.85913,
+   "a": "Busto Arsizio",
+   "km": 6.4,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "2647df1dabb7beb5",
+   "strada": "SS571 Helvia Recina",
+   "testo": "incidente a Incrocio S.Leopardo - SS77 Della Val Di Chienti in direzione Incrocio S.Maria Potenza - SS16 Adriatica",
+   "tipo": "incidente",
+   "quando": "2026-12-13T02:27:00Z",
+   "lat": 43.3722748,
+   "lon": 13.5221435,
+   "da": "S.Leopardo - SS77 Della Val Di Chienti",
+   "indicativo": true,
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "9b78ca2a5ee54fa1",
+   "strada": "SS38 Dello Stelvio",
+   "testo": "corsia chiusa causa incidente a Incrocio S.Pietro Di Berbenno in direzione Incrocio Bolzano - SS12 Dell abetone E Brennero",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T02:25:00Z"
+  },
+  {
+   "id": "b7c9a013eff1b3ef",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 03:22 alle 04:07 del 13 dicembre 2026 tra Svincolo Parma e Svincolo Reggio Emilia in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-13T02:23:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "lat2": 44.72938,
+   "lon2": 10.62759,
+   "a": "Reggio Emilia",
+   "km": 31.7,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "37ad0511fdc05659",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 03:21 alle 04:06 del 13 dicembre 2026 tra Svincolo Reggio Emilia e Svincolo Parma in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-13T02:22:00Z",
+   "lat": 44.72938,
+   "lon": 10.62759,
+   "da": "Reggio Emilia",
+   "lat2": 44.84133,
+   "lon2": 10.33258,
+   "a": "Parma",
+   "km": 31.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "c878605dd16fe989",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 03:17 alle 04:02 del 13 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-13T02:18:00Z",
+   "lat": 42.05791,
+   "lon": 14.77133,
+   "da": "Vasto Sud",
+   "lat2": 41.9983273,
+   "lon2": 14.9939366,
+   "a": "Termoli-Molise",
+   "indicativo": true,
+   "km": 23.5,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "d9b51d0bbc925bca",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "incidente dalle 03:01 del 13 dicembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
+   "tipo": "incidente",
+   "quando": "2026-12-13T02:18:00Z",
+   "lat": 41.83646,
+   "lon": 12.64376,
+   "da": "Torrenova",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "b75e0ace63155c87",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 03:16 alle 04:01 del 13 dicembre 2026 tra Svincolo Senigallia e Svincolo Marotta-Mondolfo in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-13T02:17:00Z",
+   "lat": 43.70285,
+   "lon": 13.21112,
+   "da": "Senigallia",
+   "lat2": 43.76419,
+   "lon2": 13.1277,
+   "a": "Marotta-Mondolfo",
+   "km": 11.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "76bbd8edd8b4ffe3",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "traffico rallentato causa incidente dalle 03:15 del 13 dicembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
+   "tipo": "incidente",
+   "quando": "2026-12-13T02:16:00Z",
+   "lat": 41.83646,
+   "lon": 12.64376,
+   "da": "Torrenova",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "d2c7f960d07b7e4c",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 03:14 del 13 dicembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-13T02:16:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "dfba85353d973006",
+   "strada": "SS7 Via Appia",
+   "testo": "mezzi spargisale in azione tra 1,515 km dopo Incrocio Casello Avellino Est A16 Napoli-Canosa e 528 m prima di Incrocio Bagnoli Irpino",
+   "tipo": "altro",
+   "quando": "2026-12-13T02:15:00Z"
+  },
   {
    "id": "197f3ed8cfef1fea",
    "strada": "A14 Bologna-Ancona",
@@ -84,20 +261,6 @@
    "indicativo": true
   },
   {
-   "id": "87c33cfd6b6fb08b",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:17 del 12 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Arona",
-   "tipo": "altro",
-   "quando": "2026-12-13T02:05:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole",
-   "lat2": 45.72778,
-   "lon2": 8.51624,
-   "a": "Arona",
-   "km": 129.3
-  },
-  {
    "id": "d005a804ee21070c",
    "strada": "A14 Ancona-Pescara",
    "testo": "personale su strada causa lavori dalle 03:01 alle 03:46 del 13 dicembre 2026 tra Svincolo Val Vibrata e Svincolo Roseto Degli Abruzzi",
@@ -129,19 +292,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "d9b51d0bbc925bca",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "incidente dalle 03:01 del 13 dicembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
-   "tipo": "incidente",
-   "quando": "2026-12-13T02:02:00Z",
-   "lat": 41.83646,
-   "lon": 12.64376,
-   "da": "Torrenova",
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
-  },
-  {
    "id": "9886832fd12e5a04",
    "strada": "SS658 S.S.V. Melfi-Potenza",
    "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio St. Vaglio Basilicata - SS7 E SS407 Basentana e 631 m prima di Incrocio Rapolla/SS93 Appulo-Lucana",
@@ -153,13 +303,6 @@
    "indicativo": true
   },
   {
-   "id": "9b78ca2a5ee54fa1",
-   "strada": "SS38 Dello Stelvio",
-   "testo": "corsia chiusa causa incidente a Incrocio S.Pietro Di Berbenno in direzione Incrocio Bolzano - SS12 Dell abetone E Brennero",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T01:59:00Z"
-  },
-  {
    "id": "6572ea9b275afda3",
    "strada": "A58 Teem Tangenziale Esterna",
    "testo": "incidente in ingresso a Svincolo Pozzuolo - Martesana",
@@ -168,37 +311,6 @@
    "lat": 45.51411,
    "lon": 9.42787,
    "da": "Pozzuolo - Martesana"
-  },
-  {
-   "id": "ab5a6a6df1a6d4f2",
-   "strada": "A8 Milano-Varese",
-   "testo": "pedoni dalle 02:54 del 13 dicembre 2026 tra Svincolo Castronno e Svincolo Solbiate Arno in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-13T01:55:00Z",
-   "lat": 45.75644,
-   "lon": 8.80875,
-   "da": "Castronno",
-   "lat2": 45.71596,
-   "lon2": 8.8089,
-   "a": "Solbiate Arno",
-   "km": 5.4,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "2647df1dabb7beb5",
-   "strada": "SS571 Helvia Recina",
-   "testo": "incidente a Incrocio S.Leopardo - SS77 Della Val Di Chienti in direzione Incrocio S.Maria Potenza - SS16 Adriatica",
-   "tipo": "incidente",
-   "quando": "2026-12-13T01:53:00Z",
-   "lat": 43.3722748,
-   "lon": 13.5221435,
-   "da": "S.Leopardo - SS77 Della Val Di Chienti",
-   "indicativo": true,
-   "dirlat": 42.262098,
-   "dirlon": 14.5002315,
-   "dir": "SS16 Adriatica"
   },
   {
    "id": "cc9e8882efc34c25",
@@ -241,13 +353,6 @@
    "da": "Imperia"
   },
   {
-   "id": "2fe5b2c21372ccaa",
-   "strada": "SS55 Dell isonzo",
-   "testo": "incidente a Incrocio Jamiano - SS519 Di Jamiano",
-   "tipo": "incidente",
-   "quando": "2026-12-13T01:35:00Z"
-  },
-  {
    "id": "14bb7415064d5502",
    "strada": "SS28 Del Colle Di Nava",
    "testo": "incidente a Incrocio Imperia",
@@ -267,19 +372,6 @@
    "lon2": 14.5617344,
    "a": "S.Giovanni Lipioni",
    "indicativo": true
-  },
-  {
-   "id": "4dd49cea2585c0a1",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 02:22 alle 03:07 del 13 dicembre 2026 tra Allacciamento A14 Bologna Borgo Panigale e Svincolo Modena Sud in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-13T01:24:00Z",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "8793d9c3415acb0d",
@@ -614,21 +706,6 @@
    "quando": "2026-12-12T23:01:00Z"
   },
   {
-   "id": "1ce9182a5778c076",
-   "strada": "SS623 Del Passo Brasa",
-   "testo": "mezzi spargisale in azione tra 67 m dopo Incrocio Modena - SS9 Via Emilia e 14,748 km prima di Incrocio Guiglia",
-   "tipo": "altro",
-   "quando": "2026-12-12T22:59:00Z",
-   "lat": 44.653104,
-   "lon": 10.9100915,
-   "da": "Modena - SS9 Via Emilia",
-   "lat2": 44.4281931,
-   "lon2": 10.9569048,
-   "a": "Guiglia",
-   "indicativo": true,
-   "km": 30.3
-  },
-  {
    "id": "64cde8c36b0367de",
    "strada": "A1 Firenze-Roma",
    "testo": "ripristino incidente dalle 18:34 del 12 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro",
@@ -659,20 +736,6 @@
    "dirlat": 45.6496485,
    "dirlon": 13.7772781,
    "dir": "Trieste"
-  },
-  {
-   "id": "a8e96282937599eb",
-   "strada": "SS9 Via Emilia",
-   "testo": "mezzi spargisale in azione tra 17,576 km dopo Incrocio Idice e 17,5 km prima di Incrocio Rubiera",
-   "tipo": "altro",
-   "quando": "2026-12-12T22:57:00Z",
-   "lat": 44.47616,
-   "lon": 11.45827,
-   "da": "Idice",
-   "lat2": 44.56069,
-   "lon2": 10.76526,
-   "a": "Rubiera",
-   "km": 66.9
   },
   {
    "id": "a99bbe2e774b7a06",
@@ -1127,48 +1190,6 @@
    "a": "Cantoniera Pedredu",
    "indicativo": true,
    "km": 20.6
-  },
-  {
-   "id": "baf7bed74ef58cfa",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "GPL esaurito a Area di servizio Valeggia Nord in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-12T18:13:00Z"
-  },
-  {
-   "id": "1a6a466d997f6407",
-   "strada": "SS1 Via Aurelia",
-   "testo": "fondo stradale dissestato a Incrocio Monachina-Casalombroso in direzione Incrocio Roma",
-   "tipo": "altro",
-   "quando": "2026-12-12T17:47:00Z"
-  },
-  {
-   "id": "e84b3d50a0f506a6",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "mezzi spargisale in azione dalle 18:01 del 12 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
-   "tipo": "altro",
-   "quando": "2026-12-12T17:02:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord",
-   "lat2": 46.1987776,
-   "lon2": 12.2865915,
-   "a": "Pian Di Vedoia-SS51 Di Alemagna",
-   "indicativo": true,
-   "km": 24.3
-  },
-  {
-   "id": "8a5915aded34e6e3",
-   "strada": "A7 Milano-Genova",
-   "testo": "GPL esaurito a Area di servizio Dorno in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-12T12:57:00Z",
-   "lat": 45.14593,
-   "lon": 8.99021,
-   "da": "Dorno",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi557381",
@@ -6543,27 +6564,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi854942",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Allac. A14 Bologna Borgo Panigale - Modena Sud (dal km 184.8 al km 182.3) in direzione Milano: riduzione a 3 corsie (ripristino a seguito incidente), limite 110 km/h · dal 12/12 21:00 al 13/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-12T20:00+00:00",
-   "fine": "2026-12-13T04:00+00:00",
-   "corsie": "riduzione a 3 corsie",
-   "lat": 44.5277212123006,
-   "lon": 11.1430962714658,
-   "da": "Allac. A14 Bologna Borgo Panigale - Modena Sud",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.536756651243,
-   "lon2": 11.117470126128,
-   "km": 2.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi555844",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Vasto Sud - Termoli-Molise (dal km 472.1 al km 474.7) in direzione Taranto: corsia unica (cavalcavia), limite 60 km/h · dal 13/12 06:00 al 13/12 20:00",
@@ -10273,19 +10273,6 @@
    "paese": "Francia"
   },
   {
-   "id": "2648cc1e4c54e221",
-   "strada": "N106 (Francia)",
-   "testo": "incidente dalle 17:33 del 12 dicembre 2026 · 12625 m a nord di Mas-de-Ponge · Direzione Nîmes (da Mende)",
-   "tipo": "incidente",
-   "quando": "2026-12-12T17:35:18.883+01:00",
-   "corsie": "",
-   "inizio": "2026-12-12T17:33:09.898000+01:00",
-   "fine": "",
-   "lat": 43.95894,
-   "lon": 4.2318,
-   "paese": "Francia"
-  },
-  {
    "id": "9ae4733cbcfc480d",
    "strada": "Strada (Francia)",
    "testo": "incidente dalle 19:49 del 12 dicembre 2026 · 223 m a est di Rennes - Porte di Angers - Port · Su rampa di uscita",
@@ -10435,34 +10422,6 @@
    "lon2": 4.07635
   },
   {
-   "id": "9a822db6860723f9",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 01:00 del 13 dicembre 2026 · 354 m a ovest di Gennevilliers · Direzione Gennevilliers (N315) (da Cergy-Pontoise (N14))",
-   "tipo": "incidente",
-   "quando": "2026-12-13T01:01:03.973+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T01:00:10+01:00",
-   "fine": "",
-   "lat": 48.93959,
-   "lon": 2.29409,
-   "paese": "Francia"
-  },
-  {
-   "id": "ce7d6e04b296ab41",
-   "strada": "N122 (Francia)",
-   "testo": "lavori dalle 01:03 del 13 dicembre 2026 · Da 0 m a est di Massiac fino a 541 m a ovest di Murat · AURA_DIRMC/District centro AURA/CEI Murat · Direzione Massiac (A75) (da Figeac (N140))",
-   "tipo": "lavori",
-   "quando": "2026-12-13T01:04:03.174+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T01:03:59.960000+01:00",
-   "fine": "",
-   "lat": 45.08737,
-   "lon": 2.74544,
-   "paese": "Francia",
-   "lat2": 45.08229,
-   "lon2": 2.73619
-  },
-  {
    "id": "84bc92c22e44343a",
    "strada": "A75 (Francia)",
    "testo": "lavori dalle 01:18 del 13 dicembre 2026 · Da 12545 m a sud di Massiac sud fino a 3257 m a nord di area di servizio di la Lozére · Direzione Béziers (da Clermont-Ferrand)",
@@ -10476,32 +10435,6 @@
    "paese": "Francia",
    "lat2": 45.14513,
    "lon2": 3.14288
-  },
-  {
-   "id": "0773c3537c0ce8ff",
-   "strada": "N104 (Francia)",
-   "testo": "incidente dalle 01:19 del 13 dicembre 2026 · Su 0 m · 218 m a sud di N104 / A6 (Paris) · Direzione i Ulis (da Villiers-Adam)",
-   "tipo": "incidente",
-   "quando": "2026-12-13T01:21:02.909+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T01:19:56+01:00",
-   "fine": "",
-   "lat": 48.63405,
-   "lon": 2.4007,
-   "paese": "Francia"
-  },
-  {
-   "id": "32a44b595d7bae55",
-   "strada": "A28 (Francia)",
-   "testo": "segnalazione dalle 01:41 del 13 dicembre 2026 · 282 m a sud di Neufchâtel-en-Bray nord · Direzione Abbeville (da Rouen)",
-   "tipo": "altro",
-   "quando": "2026-12-13T01:41:59.011+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T01:41:56.909000+01:00",
-   "fine": "",
-   "lat": 49.76348,
-   "lon": 1.48216,
-   "paese": "Francia"
   },
   {
    "id": "4b1822706ea1c139",
@@ -10527,58 +10460,6 @@
    "fine": "",
    "lat": 48.75472,
    "lon": 2.34734,
-   "paese": "Francia"
-  },
-  {
-   "id": "de70cd326281a090",
-   "strada": "A150 (Francia)",
-   "testo": "incidente dalle 01:31 del 13 dicembre 2026 · 978 m a sud di Canteleu · Fuori dalle corsie di marcia · Direzione Barentin (da Rouen)",
-   "tipo": "incidente",
-   "quando": "2026-12-13T01:52:41.462+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T01:31:16.980000+01:00",
-   "fine": "",
-   "lat": 49.46454,
-   "lon": 1.03904,
-   "paese": "Francia"
-  },
-  {
-   "id": "1aa372d0694fe9f4",
-   "strada": "N13 (Francia)",
-   "testo": "incidente dalle 02:02 del 13 dicembre 2026 · 7007 m a ovest di Saint-Côme-du-Mont · Fuori dalle corsie di marcia · Direzione Paris (da Cherbourg)",
-   "tipo": "incidente",
-   "quando": "2026-12-13T02:02:44.859+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T02:02:42.772000+01:00",
-   "fine": "",
-   "lat": 49.39069,
-   "lon": -1.30394,
-   "paese": "Francia"
-  },
-  {
-   "id": "b0118c6da74b8ac0",
-   "strada": "N136 (Francia)",
-   "testo": "incidente dalle 02:05 del 13 dicembre 2026 · 333 m a nord di Rennes - Porte di Cleunay · Fuori dalle corsie di marcia",
-   "tipo": "incidente",
-   "quando": "2026-12-13T02:06:23.823+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T02:05:22.837000+01:00",
-   "fine": "",
-   "lat": 48.10681,
-   "lon": -1.71738,
-   "paese": "Francia"
-  },
-  {
-   "id": "1333e30e8d909d30",
-   "strada": "A75 (Francia)",
-   "testo": "incidente dalle 02:14 del 13 dicembre 2026 · 3796 m a sud di Pézenas ovest · Fuori dalle corsie di marcia · Direzione Clermont-Ferrand (da Béziers)",
-   "tipo": "incidente",
-   "quando": "2026-12-13T02:14:29.460+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T02:14:26.227000+01:00",
-   "fine": "",
-   "lat": 43.41826,
-   "lon": 3.38501,
    "paese": "Francia"
   },
   {
@@ -10608,17 +10489,97 @@
    "paese": "Francia"
   },
   {
-   "id": "ff461521b7a4f290",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 02:17 del 13 dicembre 2026 · Da 276 m a sud di Tourcoing Les-Francs fino a 3402 m a nord di 12091 · Fuori dalle corsie di marcia · Su rampa di entrata · Direzione Lille (da Belgique - Kortrijk)",
+   "id": "788225e0a4d92e64",
+   "strada": "N24 (Francia)",
+   "testo": "incidente dalle 02:47 del 13 dicembre 2026 · 186 m a ovest di Le Point del giorno · Direzione Rennes (da Lorient)",
    "tipo": "incidente",
-   "quando": "2026-12-13T02:21:06.711+01:00",
+   "quando": "2026-12-13T02:47:11.731+01:00",
    "corsie": "",
-   "inizio": "2026-12-13T02:17:51+01:00",
+   "inizio": "2026-12-13T02:47:09.658000+01:00",
    "fine": "",
-   "lat": 50.7151,
-   "lon": 3.12348,
+   "lat": 47.91958,
+   "lon": -2.72293,
    "paese": "Francia"
+  },
+  {
+   "id": "34888a7e8f8b3d5e",
+   "strada": "A304 (Francia)",
+   "testo": "incidente dalle 02:48 del 13 dicembre 2026 · Fuori dalle corsie di marcia",
+   "tipo": "incidente",
+   "quando": "2026-12-13T02:50:13.377+01:00",
+   "corsie": "",
+   "inizio": "2026-12-13T02:48:18+01:00",
+   "fine": "",
+   "lat": 49.79234,
+   "lon": 4.54401,
+   "paese": "Francia"
+  },
+  {
+   "id": "18533be9dc1e91c3",
+   "strada": "A55 (Francia)",
+   "testo": "incidente dalle 02:53 del 13 dicembre 2026 · 3336 m a est di La Mède est · Direzione Martigues (da Marseille)",
+   "tipo": "incidente",
+   "quando": "2026-12-13T02:54:16.237+01:00",
+   "corsie": "",
+   "inizio": "2026-12-13T02:53:53.463000+01:00",
+   "fine": "",
+   "lat": 43.37975,
+   "lon": 5.16312,
+   "paese": "Francia"
+  },
+  {
+   "id": "8b030d039671ef3d",
+   "strada": "N338 (Francia)",
+   "testo": "incidente dalle 02:39 del 13 dicembre 2026 · 0 m a sud di Avenue Jean Rondeaux · Fuori dalle corsie di marcia · Direzione Paris (da Rouen)",
+   "tipo": "incidente",
+   "quando": "2026-12-13T02:54:32.736+01:00",
+   "corsie": "",
+   "inizio": "2026-12-13T02:39:03.206000+01:00",
+   "fine": "",
+   "lat": 49.43271,
+   "lon": 1.06009,
+   "paese": "Francia"
+  },
+  {
+   "id": "eb34a6c50a9ee2f5",
+   "strada": "N136 (Francia)",
+   "testo": "incidente dalle 03:13 del 13 dicembre 2026 · 176 m a est di Rennes Porte di Saint-Malo - P",
+   "tipo": "incidente",
+   "quando": "2026-12-13T03:13:21.734+01:00",
+   "corsie": "",
+   "inizio": "2026-12-13T03:13:18.308000+01:00",
+   "fine": "",
+   "lat": 48.14081,
+   "lon": -1.68941,
+   "paese": "Francia"
+  },
+  {
+   "id": "b73b2b210d9c3700",
+   "strada": "A150 (Francia)",
+   "testo": "incidente dalle 03:16 del 13 dicembre 2026 · 2955 m a sud di Canteleu · Direzione Barentin (da Rouen)",
+   "tipo": "incidente",
+   "quando": "2026-12-13T03:16:51.921+01:00",
+   "corsie": "",
+   "inizio": "2026-12-13T03:16:50.117000+01:00",
+   "fine": "",
+   "lat": 49.45106,
+   "lon": 1.05719,
+   "paese": "Francia"
+  },
+  {
+   "id": "c437d2de9cb42e7f",
+   "strada": "A21 (Francia)",
+   "testo": "incidente dalle 03:15 del 13 dicembre 2026 · Da 178 m a ovest di Somain fino a 271 m a est di Somain nord · Direzione Aix-Noulette (A26) (da Douchy-les-Mines (A2))",
+   "tipo": "incidente",
+   "quando": "2026-12-13T03:18:18.987+01:00",
+   "corsie": "",
+   "inizio": "2026-12-13T03:15:53+01:00",
+   "fine": "",
+   "lat": 50.36829,
+   "lon": 3.26006,
+   "paese": "Francia",
+   "lat2": 50.34652,
+   "lon2": 3.27432
   }
  ]
 }
