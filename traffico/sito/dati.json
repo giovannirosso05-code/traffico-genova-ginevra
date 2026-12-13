@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T09:35+00:00",
+ "aggiornato": "2026-12-13T09:50+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,97 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "7c9fb5e387aad994",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "incidente dalle 10:01 del 13 dicembre 2026 tra Svincolo Napoli Centro-Via Marina e Svincolo Porto in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-13T09:49:00Z",
+   "lat2": 40.84303,
+   "lon2": 14.2937,
+   "a": "Porto",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "07818aadfad2ee0d",
+   "strada": "SS106 Jonica",
+   "testo": "veicolo in avaria a Incrocio Marina Di Amendolara in direzione Incrocio Taranto",
+   "tipo": "altro",
+   "quando": "2026-12-13T09:49:00Z"
+  },
+  {
+   "id": "3437ae1a948fc7c1",
+   "strada": "Genova Via Capolungo",
+   "testo": "animali sulla strada a Via Capolungo",
+   "tipo": "altro",
+   "quando": "2026-12-13T09:49:00Z"
+  },
+  {
+   "id": "8aa68659f4b3e616",
+   "strada": "R00 Raccordo Siena-Firenze",
+   "testo": "traffico rallentato causa carichi dispersi a Svincolo Colle Val D elsa Nord in direzione Firenze",
+   "tipo": "code",
+   "quando": "2026-12-13T09:47:00Z",
+   "lat": 43.43791,
+   "lon": 11.14777,
+   "da": "Colle Val D elsa Nord",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "86744913b6c4521c",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 10:44 del 13 dicembre 2026 tra Allacciamento A4 Padova - Venezia e Svincolo Treviso Sud in direzione Belluno",
+   "tipo": "altro",
+   "quando": "2026-12-13T09:46:00Z",
+   "lat2": 45.64841,
+   "lon2": 12.31645,
+   "a": "Treviso Sud",
+   "dirlat": 46.2805407,
+   "dirlon": 12.0789137,
+   "dir": "Belluno"
+  },
+  {
+   "id": "aa0931510b343dbf",
+   "strada": "A1 Roma-Napoli",
+   "testo": "perdita di carico dalle 10:44 del 13 dicembre 2026 tra Svincolo Anagni - Fiuggi e Svincolo Colleferro in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-13T09:46:00Z",
+   "lat": 41.72172,
+   "lon": 13.11652,
+   "da": "Anagni - Fiuggi",
+   "lat2": 41.74908,
+   "lon2": 12.99594,
+   "a": "Colleferro",
+   "km": 12.5,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "1c2cea8fce1a1e07",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "personale su strada causa lavori dalle 10:38 alle 11:23 del 13 dicembre 2026 tra Svincolo Pian Di Vedoia-SS51 Di Alemagna e Svincolo Cadola-Svincolo Di Belluno in direzione Venezia",
+   "tipo": "lavori",
+   "quando": "2026-12-13T09:40:00Z",
+   "lat": 46.1987776,
+   "lon": 12.2865915,
+   "da": "Pian Di Vedoia-SS51 Di Alemagna",
+   "indicativo": true,
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "a2daff9aa91eeabf",
+   "strada": "Bergamo Via Luigi Tadini",
+   "testo": "incidente a Via Luigi Tadini",
+   "tipo": "incidente",
+   "quando": "2026-12-13T09:39:00Z"
+  },
   {
    "id": "038062715d157f4b",
    "strada": "A13 Bologna-Padova",
@@ -98,54 +189,11 @@
    "km": 3.8
   },
   {
-   "id": "6d0218b2bc92f5a5",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 10:23 del 13 dicembre 2026 tra Allacciamento A22 Modena-Brennero e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-13T09:25:00Z",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "8903aeb754c6c65c",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 10:23 del 13 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Colleferro in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-13T09:24:00Z",
-   "lat": 41.80258,
-   "lon": 12.82107,
-   "da": "Roma Sud",
-   "lat2": 41.74908,
-   "lon2": 12.99594,
-   "a": "Colleferro",
-   "km": 18.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "e366203a18a9542f",
    "strada": "Roma Viale della Primavera",
    "testo": "incidente traffico rallentato a Via delle Albizzie",
    "tipo": "incidente",
    "quando": "2026-12-13T09:24:00Z"
-  },
-  {
-   "id": "b92d7aeca9df3d93",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 10:22 del 13 dicembre 2026 a Svincolo Capua in direzione da Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-13T09:23:00Z",
-   "lat": 41.16377,
-   "lon": 14.17859,
-   "da": "Capua",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "da Napoli"
   },
   {
    "id": "709f2bec07ee4d21",
@@ -196,23 +244,6 @@
    "dirlat": 45.8399103,
    "dirlon": 8.754179,
    "dir": "Varese"
-  },
-  {
-   "id": "cf8fc493804dab16",
-   "strada": "A25 Torano-Pescara",
-   "testo": "perdita di carico dalle 10:04 del 13 dicembre 2026 tra Svincolo Casauria-Torre De Passeri e Svincolo Scafa-Alanno in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-13T09:09:00Z",
-   "lat": 42.2349,
-   "lon": 13.92111,
-   "da": "Casauria-Torre De Passeri",
-   "lat2": 42.27483,
-   "lon2": 14.01393,
-   "a": "Scafa-Alanno",
-   "km": 10.6,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "cbac0e59054b8f04",
@@ -267,19 +298,6 @@
    "a": "Porto",
    "indicativo": true,
    "km": 1.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "7c9fb5e387aad994",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "incidente dalle 10:01 del 13 dicembre 2026 tra Svincolo Napoli Centro-Via Marina e Svincolo Porto in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-13T09:02:00Z",
-   "lat2": 40.84303,
-   "lon2": 14.2937,
-   "a": "Porto",
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
@@ -584,23 +602,6 @@
    "lon2": 12.01636,
    "a": "Fabro",
    "km": 19.8
-  },
-  {
-   "id": "7f2ff9968f6f6d00",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 07:34 del 13 dicembre 2026 tra Svincolo Grottaminarda e Svincolo Vallata in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-13T06:54:00Z",
-   "lat": 41.06379,
-   "lon": 15.0608,
-   "da": "Grottaminarda",
-   "lat2": 41.06067,
-   "lon2": 15.28744,
-   "a": "Vallata",
-   "km": 22.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "d0dc4d53bc79a0ad",
@@ -1169,32 +1170,6 @@
    "a": "Via Gorizia",
    "indicativo": true,
    "km": 19.0
-  },
-  {
-   "id": "33abbaaf23b07ba3",
-   "strada": "SP159 Via Carso",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 27 novembre alle 23:59 del 29 dicembre 2026 tra Via Aldo Moro e Via Gorizia",
-   "tipo": "lavori",
-   "quando": "2026-12-11T23:54:00Z",
-   "lat": 45.0054554,
-   "lon": 7.8354236,
-   "da": "Via Aldo Moro",
-   "lat2": 45.0404271,
-   "lon2": 7.6397653,
-   "a": "Via Gorizia",
-   "indicativo": true,
-   "km": 19.0
-  },
-  {
-   "id": "1753e42484f8a36e",
-   "strada": "SP4 Via Casirate",
-   "testo": "divieto di circolazione dei mezzi con lunghezza superiore a 8 m causa lavori dalle 00:00 del 30 novembre alle 23:59 del 23 dicembre 2026 tra SP140 e Via Don Francesco Donati",
-   "tipo": "lavori",
-   "quando": "2026-12-11T23:50:00Z",
-   "lat2": 45.4977121,
-   "lon2": 9.5535299,
-   "a": "Via Don Francesco Donati",
-   "indicativo": true
   },
   {
    "id": "aspi557381",
