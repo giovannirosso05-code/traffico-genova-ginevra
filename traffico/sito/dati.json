@@ -1,13 +1,70 @@
 {
- "aggiornato": "2026-12-13T01:30+00:00",
+ "aggiornato": "2026-12-13T01:45+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (301 cantieri)",
+  "Autostrade (cantieri)": "ok (300 cantieri)",
   "Francia": "ok (247 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f3d04e92c5545e9f",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "incidente dalle 01:59 del 13 dicembre 2026 tra Svincolo Macerata e Svincolo Loreto-Porto Recanati in direzione Ancona",
+   "tipo": "incidente",
+   "quando": "2026-12-13T01:43:00Z",
+   "lat": 43.26612,
+   "lon": 13.48932,
+   "da": "Macerata",
+   "lat2": 43.43227,
+   "lon2": 13.64533,
+   "a": "Loreto-Porto Recanati",
+   "km": 26.8,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "52f4588fe4e39546",
+   "strada": "SS28 Del Colle Di Nava",
+   "testo": "lavori di manutenzione a Incrocio Imperia",
+   "tipo": "lavori",
+   "quando": "2026-12-13T01:41:00Z",
+   "lat": 43.87841,
+   "lon": 7.99771,
+   "da": "Imperia"
+  },
+  {
+   "id": "4fb760d40c15084d",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "personale su strada causa lavori dalle 02:33 alle 03:18 del 13 dicembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
+   "tipo": "lavori",
+   "quando": "2026-12-13T01:35:00Z",
+   "lat": 41.83646,
+   "lon": 12.64376,
+   "da": "Torrenova",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "2fe5b2c21372ccaa",
+   "strada": "SS55 Dell isonzo",
+   "testo": "incidente a Incrocio Jamiano - SS519 Di Jamiano",
+   "tipo": "incidente",
+   "quando": "2026-12-13T01:35:00Z"
+  },
+  {
+   "id": "14bb7415064d5502",
+   "strada": "SS28 Del Colle Di Nava",
+   "testo": "incidente a Incrocio Imperia",
+   "tipo": "incidente",
+   "quando": "2026-12-13T01:31:00Z",
+   "lat": 43.87841,
+   "lon": 7.99771,
+   "da": "Imperia"
+  },
   {
    "id": "340f81ba46d4925b",
    "strada": "SS650 Di Fondo Valle Trigno",
@@ -57,23 +114,6 @@
    "quando": "2026-12-13T01:23:00Z"
   },
   {
-   "id": "f3d04e92c5545e9f",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "incidente dalle 01:59 del 13 dicembre 2026 tra Svincolo Macerata e Svincolo Loreto-Porto Recanati in direzione Ancona",
-   "tipo": "incidente",
-   "quando": "2026-12-13T01:16:00Z",
-   "lat": 43.26612,
-   "lon": 13.48932,
-   "da": "Macerata",
-   "lat2": 43.43227,
-   "lon2": 13.64533,
-   "a": "Loreto-Porto Recanati",
-   "km": 26.8,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "4187704de42e58f4",
    "strada": "A14 Ancona-Pescara",
    "testo": "traffico rallentato causa incidente dalle 02:12 del 13 dicembre 2026 tra Svincolo Macerata e Svincolo Loreto-Porto Recanati in direzione Ancona",
@@ -89,20 +129,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "79375b75c4722017",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "perdita di carico dalle 02:10 del 13 dicembre 2026 tra Svincolo Pontedera Ovest-Ponsacco e Svincolo Pontedera Est in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-13T01:11:00Z",
-   "lat2": 43.6634536,
-   "lon2": 10.6354851,
-   "a": "Pontedera Est",
-   "indicativo": true,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "108d4fbd3f9b6f2d",
@@ -123,40 +149,6 @@
    "lat": 45.5381,
    "lon": 9.16661,
    "da": "Cormano"
-  },
-  {
-   "id": "a16584147f4bf100",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "pedoni dalle 02:03 del 13 dicembre 2026 tra Svincolo Forli e Svincolo Cesena Nord in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-13T01:04:00Z",
-   "lat": 44.2508,
-   "lon": 12.09554,
-   "da": "Forli",
-   "lat2": 44.188,
-   "lon2": 12.22421,
-   "a": "Cesena Nord",
-   "km": 14.9,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "28312df5056a4097",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 02:00 alle 02:45 del 13 dicembre 2026 tra Svincolo Ancona Sud e Svincolo Loreto-Porto Recanati in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-13T01:01:00Z",
-   "lat": 43.52657,
-   "lon": 13.51987,
-   "da": "Ancona Sud",
-   "lat2": 43.43227,
-   "lon2": 13.64533,
-   "a": "Loreto-Porto Recanati",
-   "km": 17.5,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "797752547d618a39",
@@ -211,17 +203,6 @@
    "testo": "chiusura nodo causa incidente a Allacciamento A1 Milano-Napoli in direzione A8, provenendo da A1 Milano - A51",
    "tipo": "chiusura",
    "quando": "2026-12-13T00:29:00Z"
-  },
-  {
-   "id": "f80c48a253f20d9c",
-   "strada": "SS299 Di Alagna",
-   "testo": "mezzi spargisale in azione tra 2 km dopo Incrocio Novara - SS11 Padana Superiore e 664 m prima di Incrocio Romagnano Sesia A26 Ge-Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-13T00:27:00Z",
-   "lat": 45.4398773,
-   "lon": 8.6758677,
-   "da": "Novara - SS11 Padana Superiore",
-   "indicativo": true
   },
   {
    "id": "6af1bf502d92733b",
@@ -355,23 +336,6 @@
    "km": 119.4
   },
   {
-   "id": "b62aa189d4ecbfe1",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "veicolo fermo o in avaria dalle 00:55 del 13 dicembre 2026 tra Svincolo Sesto Calende-Vergiate e Svincolo Besnate in direzione autostrada Milano-Varese",
-   "tipo": "altro",
-   "quando": "2026-12-12T23:57:00Z",
-   "lat": 45.71817,
-   "lon": 8.66785,
-   "da": "Sesto Calende-Vergiate",
-   "lat2": 45.69393,
-   "lon2": 8.75616,
-   "a": "Besnate",
-   "km": 8.8,
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
-  },
-  {
    "id": "c39680adaab5b2d7",
    "strada": "SS16 Adriatica",
    "testo": "mezzi spargisale in azione tra 24,165 km dopo Incrocio Porto Potenza Picena e 12,291 km prima di Incrocio Casello Porto D ascoli A14 Bo-Ta",
@@ -441,16 +405,6 @@
    "lon": 13.0299616,
    "da": "Arsoli",
    "indicativo": true
-  },
-  {
-   "id": "3975481df351ba80",
-   "strada": "SS28 Del Colle Di Nava",
-   "testo": "corsia chiusa causa incidente a Incrocio Imperia",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T23:23:00Z",
-   "lat": 43.87841,
-   "lon": 7.99771,
-   "da": "Imperia"
   },
   {
    "id": "78141c5a16b7a298",
@@ -544,13 +498,6 @@
    "lon": 14.0150197,
    "da": "Roseto Degli Abruzzi - SS16 Adriatica",
    "indicativo": true
-  },
-  {
-   "id": "b545c3f6ba548823",
-   "strada": "A33 Asti - Cuneo",
-   "testo": "incidente a Svincolo A6-Torino Savona in direzione Asti",
-   "tipo": "incidente",
-   "quando": "2026-12-12T23:06:00Z"
   },
   {
    "id": "75f302944a352094",
@@ -806,16 +753,6 @@
    "quando": "2026-12-12T21:49:00Z"
   },
   {
-   "id": "11dd0dcb5083a25e",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "mezzi spargisale in azione dalle 21:14 del 12 dicembre 2026 tra Barriera Di Roma Nord e Allacciamento A90-GRA",
-   "tipo": "altro",
-   "quando": "2026-12-12T21:39:00Z",
-   "lat": 42.16625,
-   "lon": 12.61539,
-   "da": "Roma Nord"
-  },
-  {
    "id": "f09a4ab1796f851b",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "ripristino incidente causa incidente dalle 18:29 del 12 dicembre 2026 tra Svincolo Casale Monferrato Nord e Allacciamento A21 Torino-Piacenza-Brescia in direzione Genova Voltri",
@@ -1060,16 +997,6 @@
    "km": 14.4
   },
   {
-   "id": "f1d019eccbe47c8c",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "nebbia dalle 21:38 del 12 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Svincolo Treviso Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-12T20:39:00Z",
-   "lat2": 45.72494,
-   "lon2": 12.28581,
-   "a": "Treviso Nord"
-  },
-  {
    "id": "56b167c6e7ab297b",
    "strada": "SS309 Romea",
    "testo": "nebbia tra Incrocio Ravenna - SS309Diramazione Romea e 1,525 km prima di Incrocio Porto Tolle",
@@ -1108,20 +1035,6 @@
    "lon2": 11.59971,
    "a": "Vicenza Nord",
    "km": 67.6
-  },
-  {
-   "id": "aca65e9e1ab39843",
-   "strada": "A1 Firenze-Roma",
-   "testo": "mezzi spargisale in azione dalle 21:14 del 12 dicembre 2026 tra Svincolo Attigliano e Allacciamento Diramazione Roma Nord",
-   "tipo": "altro",
-   "quando": "2026-12-12T20:15:00Z",
-   "lat": 42.50959,
-   "lon": 12.29278,
-   "da": "Attigliano",
-   "lat2": 42.16898,
-   "lon2": 12.61242,
-   "a": "Roma Nord",
-   "km": 55.3
   },
   {
    "id": "df45aed72682afd4",
@@ -1202,6 +1115,67 @@
    "lon": 9.0196384,
    "da": "Ozieri - SS199 Di Monti",
    "indicativo": true
+  },
+  {
+   "id": "45f4ad6f6421342c",
+   "strada": "SS127 Settentrionale Sarda",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Calangianus - SS427 Della Gallura Centrale e Incrocio Perfugas",
+   "tipo": "lavori",
+   "quando": "2026-12-12T18:49:00Z",
+   "lat2": 40.83692,
+   "lon2": 8.91213,
+   "a": "Perfugas"
+  },
+  {
+   "id": "cc1ade817042a44e",
+   "strada": "SS597 Di Logudoro",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Codrongianus - SS131 Carlo Felice e Incrocio Ardara - Intersezione SP80",
+   "tipo": "lavori",
+   "quando": "2026-12-12T18:46:00Z"
+  },
+  {
+   "id": "e0f6a5361da2198b",
+   "strada": "SS392 Del Lago Del Coghinas",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Tempio Pausania - SS127 Settentrionale Sarda e Incrocio Cantoniera Pedredu",
+   "tipo": "lavori",
+   "quando": "2026-12-12T18:33:00Z",
+   "lat": 40.9049743,
+   "lon": 9.1241643,
+   "da": "Tempio Pausania - SS127 Settentrionale Sarda",
+   "lat2": 40.75446,
+   "lon2": 9.0768946,
+   "a": "Cantoniera Pedredu",
+   "indicativo": true,
+   "km": 20.6
+  },
+  {
+   "id": "baf7bed74ef58cfa",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "GPL esaurito a Area di servizio Valeggia Nord in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-12T18:13:00Z"
+  },
+  {
+   "id": "1a6a466d997f6407",
+   "strada": "SS1 Via Aurelia",
+   "testo": "fondo stradale dissestato a Incrocio Monachina-Casalombroso in direzione Incrocio Roma",
+   "tipo": "altro",
+   "quando": "2026-12-12T17:47:00Z"
+  },
+  {
+   "id": "e84b3d50a0f506a6",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "mezzi spargisale in azione dalle 18:01 del 12 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
+   "tipo": "altro",
+   "quando": "2026-12-12T17:02:00Z",
+   "lat": 46.01662,
+   "lon": 12.28511,
+   "da": "Vittorio Veneto Nord",
+   "lat2": 46.1987776,
+   "lon2": 12.2865915,
+   "a": "Pian Di Vedoia-SS51 Di Alemagna",
+   "indicativo": true,
+   "km": 24.3
   },
   {
    "id": "aspi557381",
@@ -6073,27 +6047,6 @@
    "dirlat": 44.2472592,
    "dirlon": 7.5206967,
    "dir": "Monte Bianco"
-  },
-  {
-   "id": "aspi557388",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Ancona Sud - Loreto-Porto Recanati (dal km 237.7 al km 239.0) in direzione Taranto: riduzione a 2 corsie (ripristino a seguito incidente), limite 90 km/h · dal 12/12 14:33 al 13/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-12T13:33+00:00",
-   "fine": "2026-12-13T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 43.4905363997867,
-   "lon": 13.5860019114585,
-   "da": "Ancona Sud - Loreto-Porto Recanati",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.4814232043915,
-   "lon2": 13.5956449837754,
-   "km": 1.3,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi36001",
