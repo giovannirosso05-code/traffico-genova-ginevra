@@ -1,19 +1,140 @@
 {
- "aggiornato": "2026-12-13T06:05+00:00",
+ "aggiornato": "2026-12-13T06:20+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (289 cantieri)",
+  "Autostrade (cantieri)": "ok (288 cantieri)",
   "Francia": "ok (236 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
+   "id": "c66b442a1d67d107",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "incidente dalle 06:56 del 13 dicembre 2026 tra Svincolo Capannori e Svincolo Lucca in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-12-13T06:17:00Z",
+   "lat": 43.82223,
+   "lon": 10.60021,
+   "da": "Capannori",
+   "lat2": 43.8353,
+   "lon2": 10.47368,
+   "a": "Lucca",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "4482bc7d0bd83509",
+   "strada": "SS372 Telesina",
+   "testo": "traffico rallentato causa incidente a Incrocio Pietravairano",
+   "tipo": "incidente",
+   "quando": "2026-12-13T06:17:00Z",
+   "lat": 41.31811,
+   "lon": 14.17332,
+   "da": "Pietravairano"
+  },
+  {
+   "id": "bc70c04fe441447d",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 7,268 km dopo Incrocio Pianosinatico e 1,435 km prima di Incrocio Dogana Nuova",
+   "tipo": "altro",
+   "quando": "2026-12-13T06:17:00Z"
+  },
+  {
+   "id": "02dd6b9681b84af8",
+   "strada": "A1 Milano-Bologna",
+   "testo": "incidente dalle 07:13 del 13 dicembre 2026 tra Allacciamento Tangenziale Ovest Di Milano e Svincolo Melegnano - SP40 in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-13T06:15:00Z",
+   "lat": 45.502787,
+   "lon": 9.066088,
+   "da": "Tangenziale Ovest Di Milano",
+   "lat2": 45.33365,
+   "lon2": 9.25076,
+   "a": "Melegnano - SP40",
+   "indicativo": true,
+   "km": 28.4,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "091a8e155d8f462f",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pedoni dalle 07:12 del 13 dicembre 2026 tra Svincolo Caianello e Svincolo San Vittore in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-13T06:14:00Z",
+   "lat": 41.30548,
+   "lon": 14.08971,
+   "da": "Caianello",
+   "lat2": 41.43389,
+   "lon2": 13.89468,
+   "a": "San Vittore",
+   "km": 26.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "46b7b454a305c344",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 07:10 del 13 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-13T06:12:00Z",
+   "lat": 41.43389,
+   "lon": 13.89468,
+   "da": "San Vittore",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 26.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "796d73036d4034ed",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 07:07 alle 07:52 del 13 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-13T06:09:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "lat2": 44.57894,
+   "lon2": 10.98035,
+   "a": "Modena Sud",
+   "km": 15.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "c8985a2df611f741",
+   "strada": "SS16 Adriatica",
+   "testo": "corsia chiusa causa incidente a Incrocio Angarano - SS545 Rivolese/SS529 Dell ofanto in direzione Incrocio Padova",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T06:07:00Z"
+  },
+  {
+   "id": "07ce08dbd21b6aea",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 07:03 del 13 dicembre 2026 a Svincolo Padova Zona Industriale-Interporto",
+   "tipo": "altro",
+   "quando": "2026-12-13T06:05:00Z",
+   "lat": 45.3848726,
+   "lon": 11.9305881,
+   "da": "Padova Zona Industriale-Interporto",
+   "indicativo": true
+  },
+  {
    "id": "49c71b7393e398b7",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 07:02 del 13 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Castel Madama in direzione Roma",
    "tipo": "altro",
-   "quando": "2026-12-13T06:04:00Z",
+   "quando": "2026-12-13T06:05:00Z",
    "lat": 42.01929,
    "lon": 12.9174,
    "da": "Vicovaro-Mandela",
@@ -26,28 +147,29 @@
    "dir": "Roma"
   },
   {
+   "id": "e82e6c8ca5049cc4",
+   "strada": "SS131d-CN Dir/Centr. Nuorese",
+   "testo": "carreggiata chiusa tra 1,695 km dopo Incrocio Siniscola Sud e 4,286 km prima di Incrocio Posada E Torpe in direzione Incrocio Olbia - SS597",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T06:05:00Z",
+   "lat": 40.5731874,
+   "lon": 9.693975,
+   "da": "Siniscola Sud",
+   "lat2": 40.62903,
+   "lon2": 9.70282,
+   "a": "Posada E Torpe",
+   "indicativo": true,
+   "km": 7.5,
+   "dirlat": 40.8499547,
+   "dirlon": 9.4238794,
+   "dir": "SS597"
+  },
+  {
    "id": "f129ab0e847703c1",
    "strada": "Miradolo Terme Via Vignali",
    "testo": "incidente a Via Vignali",
    "tipo": "incidente",
    "quando": "2026-12-13T05:59:00Z"
-  },
-  {
-   "id": "c66b442a1d67d107",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "incidente dalle 06:56 del 13 dicembre 2026 tra Svincolo Capannori e Svincolo Lucca in direzione Pisa",
-   "tipo": "incidente",
-   "quando": "2026-12-13T05:58:00Z",
-   "lat": 43.82223,
-   "lon": 10.60021,
-   "da": "Capannori",
-   "lat2": 43.8353,
-   "lon2": 10.47368,
-   "a": "Lucca",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "22bfdab367ca77c7",
@@ -305,13 +427,6 @@
    "da": "Camigliatello Silano - SS107 Silana Crotonese"
   },
   {
-   "id": "16c36aa20e3b7183",
-   "strada": "SS67 Tosco Romagnola",
-   "testo": "mezzi spargisale in azione tra 30,339 km dopo Incrocio Porto Di Mezzo e 3,469 km prima di Incrocio S.Benedetto In Alpe",
-   "tipo": "altro",
-   "quando": "2026-12-13T04:37:00Z"
-  },
-  {
    "id": "c853898bba2c06cb",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 05:31 del 13 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
@@ -365,13 +480,6 @@
    "km": 19.8
   },
   {
-   "id": "7032136811215974",
-   "strada": "SS169 Di Genzano",
-   "testo": "mezzi spargisale in azione tra Incrocio S.Nicola D avigliano - SS93 - SS658 e 90 m prima di Incrocio Oppido Lucano - SS96 Bis Barese",
-   "tipo": "altro",
-   "quando": "2026-12-13T04:23:00Z"
-  },
-  {
    "id": "8985a60d80aa1441",
    "strada": "SS128 Centrale Sarda",
    "testo": "traffico rallentato causa mezzi spargisale in azione tra 10,927 km dopo Incrocio Sorgono e 494 m prima di Incrocio Casa Cantoniera Di Oniferi - SS129 TraSvincolo Le Sarda",
@@ -411,23 +519,6 @@
    "km": 0.7
   },
   {
-   "id": "e5c83e4fcb96b1f6",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 04:46 del 13 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-13T04:03:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 18.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "2dc8a4dafa94163d",
    "strada": "SS389 Di Budduso  E Del Correboi",
    "testo": "SS389 Di Budduso E Del Correboi traffico rallentato causa mezzi spargisale in azione tra 74,728 km dopo Incrocio Prato Sardo - SS131Diramazione Centrale e 200 m prima di Incrocio Carmine - SS198 Di Seui E Lanusei",
@@ -447,13 +538,6 @@
    "testo": "mezzi spargisale in azione tra Incrocio Passo Mauria e 250 m prima di Incrocio Lozzo Di Cadore - SS51 Bis Di Alemagna",
    "tipo": "altro",
    "quando": "2026-12-13T03:55:00Z"
-  },
-  {
-   "id": "ae639615cf26e1e8",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
-   "tipo": "altro",
-   "quando": "2026-12-13T03:53:00Z"
   },
   {
    "id": "05fed79dfd7bbae3",
@@ -1039,57 +1123,6 @@
    "testo": "chiusura notturna, entrata chiusa causa lavori dalle 23:00 del 17 alle 05:00 del 18 dicembre 2026 a Svincolo SS11 Padana Superiore E SS33: Molino Dorino in direzione A8 da Novara",
    "tipo": "chiusura",
    "quando": "2026-12-12T07:42:00Z"
-  },
-  {
-   "id": "220bdb92d05826ff",
-   "strada": "A4 Torino-Milano",
-   "testo": "chiusura notturna, chiusura nodo causa lavori di rifacimento del manto stradale dalle 22:00 del 14 alle 06:00 del 15 dicembre 2026 a Allacciamento Tangenziale Ovest Di Milano in direzione A8 e A1 provenendo da Venezia",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T07:29:00Z",
-   "lat": 45.502787,
-   "lon": 9.066088,
-   "da": "Tangenziale Ovest Di Milano",
-   "indicativo": true,
-   "dirlat": 45.3824528,
-   "dirlon": 9.2591234,
-   "dir": "e A1"
-  },
-  {
-   "id": "168a5974466855b8",
-   "strada": "A7 Milano-Genova",
-   "testo": "chiusura notturna, chiusura nodo causa lavori di manutenzione dalle 21:00 del 17 alle 06:00 del 18 dicembre 2026 a Allacciamento A21 Torino-Piacenza-Brescia in direzione Piacenza e Torino provenendo da Milano",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T07:21:00Z"
-  },
-  {
-   "id": "ec1cd926e1439634",
-   "strada": "A7 Milano-Genova",
-   "testo": "chiusura notturna, tratto chiuso causa lavori di manutenzione dalle 21:00 del 17 alle 06:00 del 18 dicembre 2026 tra Svincolo Casei Gerola e Allacciamento A21 Torino-Piacenza-Brescia in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T07:19:00Z",
-   "lat": 45.01638,
-   "lon": 8.92525,
-   "da": "Casei Gerola",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "916931f2c649dc3b",
-   "strada": "A21 Torino-Brescia",
-   "testo": "chiusura notturna, chiusura nodo causa tratto chiuso dalle 21:00 del 16 alle 06:00 del 17 dicembre 2026 a Allacciamento A7 Milano-Genova in direzione Milano provenendo da Torino e da Piacenza",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T07:09:00Z"
-  },
-  {
-   "id": "4ebefe72b73d61a3",
-   "strada": "A7 Milano-Genova",
-   "testo": "chiusura notturna, entrata chiusa causa lavori di manutenzione dalle 21:00 del 16 alle 06:00 del 17 dicembre 2026 a Svincolo Tortona",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T07:00:00Z",
-   "lat": 44.90977,
-   "lon": 8.8437,
-   "da": "Tortona"
   },
   {
    "id": "aspi557381",
@@ -5801,27 +5834,6 @@
    "km": 2.0
   },
   {
-   "id": "aspi237599",
-   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra Svincolo Malborghetto-Valbruna - Svincolo Di Tarvisio Nord (dal km 107.5 al km 110.5) in direzione Confine Di Stato: corsia unica (galleria altri interventi), limite 60 km/h · dal 13/12 06:00 al 13/12 19:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-13T05:00+00:00",
-   "fine": "2026-12-13T18:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.5041900260561,
-   "lon": 13.5092348490231,
-   "da": "Svincolo Malborghetto-Valbruna - Svincolo Di Tarvisio Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.5078518758907,
-   "lon2": 13.5444009670327,
-   "km": 3.0,
-   "dirlat": 45.9263785,
-   "dirlon": 9.0368772,
-   "dir": "Confine Di Stato"
-  },
-  {
    "id": "aspi15092",
    "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
    "testo": "cantiere tra C.C. A5 Sav-Rav - Svincolo Aosta Ovest (dal km 110.9 al km 112.7) in direzione Monte Bianco: corsia unica (altre cause), limite 60 km/h · dal 04/12 05:00 al 23/12 18:00",
@@ -6068,6 +6080,27 @@
    "dir": "Pozzuoli"
   },
   {
+   "id": "aspi560807",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Pian Del Voglio - Rioveggio (dal km 237.0 al km 235.0) in direzione Milano: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 13/12 10:00 al 14/12 10:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-13T09:00+00:00",
+   "fine": "2026-12-14T09:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.1584962472503,
+   "lon": 11.206072772706,
+   "da": "Pian Del Voglio - Rioveggio",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.1756614885824,
+   "lon2": 11.2137142606785,
+   "km": 2.0,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
    "id": "aspi15078",
    "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
    "testo": "cantiere tra Svincolo Aosta Ovest-Aymavilles - Svincolo Morgex (dal km 121.65 al km 125.7) in direzione Monte Bianco: corsia unica (altre cause), limite 60 km/h · dal 04/12 05:00 al 23/12 18:00",
@@ -6252,27 +6285,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi555844",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Vasto Sud - Termoli-Molise (dal km 472.1 al km 474.7) in direzione Taranto: corsia unica (cavalcavia), limite 60 km/h · dal 13/12 06:00 al 13/12 20:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-13T05:00+00:00",
-   "fine": "2026-12-13T19:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.0018744382855,
-   "lon": 14.9731467959672,
-   "da": "Vasto Sud - Termoli-Molise",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.9834650413748,
-   "lon2": 14.9899136616499,
-   "km": 2.6,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi81512",
