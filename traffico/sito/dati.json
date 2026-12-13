@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T07:50+00:00",
+ "aggiornato": "2026-12-13T08:05+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,121 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "dd4c5f08db6f7db0",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 09:00 del 13 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Valmontone in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-13T08:03:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "lat2": 41.76583,
+   "lon2": 12.92644,
+   "a": "Valmontone",
+   "km": 11.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "af4feb8311510fe2",
+   "strada": "A25 Torano-Pescara",
+   "testo": "vento forte dalle 08:59 del 13 dicembre 2026 tra Svincolo Bussi-Popoli e Svincolo Casauria-Torre De Passeri",
+   "tipo": "meteo",
+   "quando": "2026-12-13T08:01:00Z",
+   "lat": 42.19734,
+   "lon": 13.85764,
+   "da": "Bussi-Popoli",
+   "lat2": 42.2349,
+   "lon2": 13.92111,
+   "a": "Casauria-Torre De Passeri",
+   "km": 8.0
+  },
+  {
+   "id": "9e98592ed5b3f473",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "perdita di carico dalle 08:57 del 13 dicembre 2026 a Svincolo Rapallo in direzione da Genova",
+   "tipo": "altro",
+   "quando": "2026-12-13T08:01:00Z",
+   "lat": 44.35961,
+   "lon": 9.20682,
+   "da": "Rapallo",
+   "dirlat": 41.8994358,
+   "dirlon": 12.4918271,
+   "dir": "da Genova"
+  },
+  {
+   "id": "0136e19f76b8ee93",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 08:58 del 13 dicembre 2026 a Svincolo Lodi",
+   "tipo": "altro",
+   "quando": "2026-12-13T08:00:00Z",
+   "lat": 45.2753,
+   "lon": 9.44963,
+   "da": "Lodi"
+  },
+  {
+   "id": "091ca25ff05df095",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 08:53 del 13 dicembre 2026 a Svincolo Orvieto",
+   "tipo": "incidente",
+   "quando": "2026-12-13T07:56:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto"
+  },
+  {
+   "id": "b96afdaeddb4618d",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "code causa veicolo in fiamme dalle 08:53 del 13 dicembre 2026 tra Svincolo Ercolano-Portici e Svincolo Torre Del Greco in direzione Salerno",
+   "tipo": "code",
+   "quando": "2026-12-13T07:55:00Z",
+   "lat": 40.81375,
+   "lon": 14.3578,
+   "da": "Ercolano-Portici",
+   "lat2": 40.78607,
+   "lon2": 14.38558,
+   "a": "Torre Del Greco",
+   "km": 4.6,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "2b057c97adeac481",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 08:50 del 13 dicembre 2026 tra Svincolo Ferrara Nord e Svincolo Occhiobello in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-13T07:53:00Z",
+   "lat": 44.86831,
+   "lon": 11.56993,
+   "da": "Ferrara Nord",
+   "lat2": 44.92331,
+   "lon2": 11.59147,
+   "a": "Occhiobello",
+   "km": 7.6,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "3f92919ce04e91e4",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "perdita di carico causa perdita accidentale dalle 08:48 del 13 dicembre 2026 tra Svincolo Palma Campania e Svincolo Sarno in direzione Salerno",
+   "tipo": "altro",
+   "quando": "2026-12-13T07:50:00Z",
+   "lat": 40.8455,
+   "lon": 14.54639,
+   "da": "Palma Campania",
+   "lat2": 40.80951,
+   "lon2": 14.59563,
+   "a": "Sarno",
+   "km": 6.9,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
   {
    "id": "57fcb226f0419175",
    "strada": "A1 Roma-Napoli",
@@ -96,13 +211,6 @@
    "indicativo": true
   },
   {
-   "id": "6f4f15acfa16b1bf",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo in avaria a Allacciamento Bereguardo - Allacciamento Raccordo Bereguardo-Pv in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-13T07:40:00Z"
-  },
-  {
    "id": "39c0527766477f15",
    "strada": "SS131 Carlo Felice",
    "testo": "traffico rallentato causa lavori di manutenzione a Incrocio Paulilatino in direzione Incrocio Cagliari",
@@ -118,19 +226,6 @@
    "testo": "lavori di manutenzione tra 9,567 km dopo Incrocio Passo Colle Di S.Bernardo e 450 m prima di Incrocio Berioli",
    "tipo": "lavori",
    "quando": "2026-12-13T07:37:00Z"
-  },
-  {
-   "id": "83ffb0e5d0ff6bff",
-   "strada": "TG-PZ Tangenziale Di Potenza",
-   "testo": "traffico rallentato causa animali morti a Svincolo Potenza - Raccordo Sicignano-Potenza in direzione Svincolo Potenza Est - SS7 Appia",
-   "tipo": "code",
-   "quando": "2026-12-13T07:37:00Z",
-   "lat": 40.6244487,
-   "lon": 15.8054742,
-   "da": "Potenza - Raccordo Sicignano-Potenza",
-   "dirlat": 41.2904769,
-   "dirlon": 13.5323082,
-   "dir": "SS7 Appia"
   },
   {
    "id": "983ca79eadea35d4",
@@ -184,50 +279,11 @@
    "dir": "Bologna"
   },
   {
-   "id": "60f16dc05128f5d8",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "perdita di carico causa perdita accidentale dalle 08:21 del 13 dicembre 2026 tra Svincolo Imola e Svincolo Castel S.Pietro in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-13T07:23:00Z",
-   "lat": 44.37922,
-   "lon": 11.74643,
-   "da": "Imola",
-   "lat2": 43.3197151,
-   "lon2": 13.1301735,
-   "a": "Castel S.Pietro",
-   "indicativo": true,
-   "km": 194.2,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "f6eaf162fb3b6507",
-   "strada": "SS336dir dell Aeroporto della Malpensa",
-   "testo": "veicolo fermo o in avaria dalle 08:20 del 13 dicembre 2026 tra Svincolo Legnano e Terminal 1 - Aeroporto Malpensa in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-13T07:22:00Z",
-   "lat": 45.5946464,
-   "lon": 8.9181625,
-   "da": "Legnano",
-   "indicativo": true,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "d497246b0f2727e0",
    "strada": "SS9 Via Emilia",
    "testo": "incidente a Incrocio Piacenza - SS10 Padana Inferiore",
    "tipo": "incidente",
    "quando": "2026-12-13T07:19:00Z"
-  },
-  {
-   "id": "8a2b9a5ab0c23215",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "veicolo in avaria a Svincolo SS11 Padana Superiore E SS33: Molino Dorino in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "altro",
-   "quando": "2026-12-13T07:18:00Z"
   },
   {
    "id": "fda6915204d7c9d4",
@@ -243,13 +299,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "38a65bbbfbcde1d5",
-   "strada": "SS16 Adriatica",
-   "testo": "incidente a Incrocio Angarano - SS545 Rivolese/SS529 Dell ofanto in direzione Incrocio Padova",
-   "tipo": "incidente",
-   "quando": "2026-12-13T07:09:00Z"
-  },
-  {
    "id": "c29ea015df0180c6",
    "strada": "A1 Firenze-Roma",
    "testo": "personale su strada causa lavori dalle 07:59 alle 08:44 del 13 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro",
@@ -262,19 +311,6 @@
    "lon2": 12.01636,
    "a": "Fabro",
    "km": 19.8
-  },
-  {
-   "id": "a6c1513cc7ce5ca9",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo in avaria a Svincolo Pisa Centro in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-13T07:00:00Z",
-   "lat": 43.6875,
-   "lon": 10.35434,
-   "da": "Pisa Centro",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "7f2ff9968f6f6d00",
@@ -328,23 +364,6 @@
    "quando": "2026-12-13T06:27:00Z"
   },
   {
-   "id": "e962d7edae1f5166",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 07:24 alle 08:09 del 13 dicembre 2026 tra Svincolo Cerignola e Svincolo Candela in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-13T06:26:00Z",
-   "lat": 41.27554,
-   "lon": 15.86966,
-   "da": "Cerignola",
-   "lat2": 41.15044,
-   "lon2": 15.52224,
-   "a": "Candela",
-   "km": 38.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "c1015bd0d6b161f7",
    "strada": "SS453 Della Valle Arroscia",
    "testo": "mezzi spargisale in azione tra Incrocio Pieve Di Teco - SS28 Del Colle Di Nava e Incrocio Casello Albenga A10 Genova-Ventimiglia",
@@ -366,53 +385,6 @@
    "da": "Viale Tor di Quinto"
   },
   {
-   "id": "02dd6b9681b84af8",
-   "strada": "A1 Milano-Bologna",
-   "testo": "incidente dalle 07:13 del 13 dicembre 2026 tra Allacciamento Tangenziale Ovest Di Milano e Svincolo Melegnano - SP40 in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-13T06:20:00Z",
-   "lat": 45.502787,
-   "lon": 9.066088,
-   "da": "Tangenziale Ovest Di Milano",
-   "lat2": 45.33365,
-   "lon2": 9.25076,
-   "a": "Melegnano - SP40",
-   "indicativo": true,
-   "km": 28.4,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "f129ab0e847703c1",
-   "strada": "Miradolo Terme Via Vignali",
-   "testo": "incidente a Via Vignali",
-   "tipo": "incidente",
-   "quando": "2026-12-13T05:59:00Z"
-  },
-  {
-   "id": "eade93db6fb25a3e",
-   "strada": "SS63 Del Valico Del Cerreto",
-   "testo": "mezzi spargisale in azione tra 500 m dopo Incrocio Aulla - SS62 Della Cisa e 76 m prima di Incrocio Valico Del Cerreto",
-   "tipo": "altro",
-   "quando": "2026-12-13T05:41:00Z",
-   "lat": 44.3728584,
-   "lon": 9.8868203,
-   "da": "Aulla - SS62 Della Cisa",
-   "lat2": 44.3074062,
-   "lon2": 10.2247601,
-   "a": "Valico Del Cerreto",
-   "indicativo": true,
-   "km": 33.4
-  },
-  {
-   "id": "2c61b1c12c337c24",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 8,112 km dopo Incrocio S.Vito Di Cadore e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
-   "tipo": "altro",
-   "quando": "2026-12-13T05:27:00Z"
-  },
-  {
    "id": "e33c14a6389e959d",
    "strada": "A1 Milano-Bologna",
    "testo": "impianto di distribuzione carburante chiuso causa guasto impianto dalle 06:15 del 13 dicembre 2026 a Area di servizio San Martino in direzione Bologna",
@@ -424,13 +396,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "d7b9267ac1382560",
-   "strada": "SS616 Di Pedivigliano",
-   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS108 Bis Silana Di Cariati e Incrocio Altilia-Grimaldi A3 Sa-Rc",
-   "tipo": "altro",
-   "quando": "2026-12-13T05:05:00Z"
   },
   {
    "id": "75f302944a352094",
@@ -1158,6 +1123,73 @@
    "lon": 9.5702913,
    "da": "Taleggio",
    "indicativo": true
+  },
+  {
+   "id": "aba93c5680a741cc",
+   "strada": "SP168 Via Cristoforo Colombo",
+   "testo": "tratto chiuso causa lavori dalle 07:00 del 15 alle 19:00 del 17 dicembre 2026 tra Via 9 Febbraio e Via Cristoforo Colombo",
+   "tipo": "chiusura",
+   "quando": "2026-12-11T22:17:00Z",
+   "lat2": 41.8163635,
+   "lon2": 12.4618273,
+   "a": "Via Cristoforo Colombo",
+   "indicativo": true
+  },
+  {
+   "id": "71138476bb43ad27",
+   "strada": "Siena Via Monticchiello",
+   "testo": "strada chiusa causa lavori dalle 09:30 del 14 alle 16:00 del 18 dicembre 2026 tra Via Mario Mencattelli e Via Isonzo",
+   "tipo": "chiusura",
+   "quando": "2026-12-11T21:57:00Z",
+   "lat": 43.3189099,
+   "lon": 11.3205994,
+   "da": "Via Mario Mencattelli",
+   "lat2": 43.3189183,
+   "lon2": 11.31978,
+   "a": "Via Isonzo",
+   "indicativo": true,
+   "km": 0.1
+  },
+  {
+   "id": "aa145599f484a4d0",
+   "strada": "Siena Via di Porta Giustizia",
+   "testo": "divieto di circolazione dei mezzi con peso superiore a 3,5 tonnellate causa lavori dalle 08:00 del 14 alle 18:00 del 18 dicembre 2026 tra Piazza del Mercato e Via del Sole",
+   "tipo": "lavori",
+   "quando": "2026-12-11T21:55:00Z",
+   "lat": 43.3174344,
+   "lon": 11.3325841,
+   "da": "Piazza del Mercato",
+   "lat2": 43.3164735,
+   "lon2": 11.3352981,
+   "a": "Via del Sole",
+   "indicativo": true,
+   "km": 0.3
+  },
+  {
+   "id": "ebedf06b55ca438e",
+   "strada": "Siena Via del Sole",
+   "testo": "divieto di circolazione dei mezzi con peso superiore a 3,5 tonnellate causa lavori dalle 08:00 del 14 alle 18:00 del 18 dicembre 2026 tra Vicolo del Contradino e Vicolo dell Oro",
+   "tipo": "lavori",
+   "quando": "2026-12-11T21:50:00Z",
+   "lat2": 43.7686667,
+   "lon2": 11.2532523,
+   "a": "Vicolo dell Oro",
+   "indicativo": true
+  },
+  {
+   "id": "c8661f3d1300b6ac",
+   "strada": "Siena Piazza di Postierla",
+   "testo": "strada chiusa causa manifestazione dalle 09:00 alle 20:00 del 13 dicembre 2026 tra Vicolo del Verchione e Via di San Pietro",
+   "tipo": "chiusura",
+   "quando": "2026-12-11T21:48:00Z",
+   "lat": 43.316269,
+   "lon": 11.3293925,
+   "da": "Vicolo del Verchione",
+   "lat2": 43.3152424,
+   "lon2": 11.3304435,
+   "a": "Via di San Pietro",
+   "indicativo": true,
+   "km": 0.2
   },
   {
    "id": "aspi557381",
