@@ -1,13 +1,183 @@
 {
- "aggiornato": "2026-12-13T22:39+00:00",
+ "aggiornato": "2026-12-13T22:52+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
-  "Italia": "errore: URLError, mostro i dati precedenti",
-  "Autostrade (cantieri)": "ok (321 cantieri)",
+  "Italia": "ok (100 eventi)",
+  "Autostrade (cantieri)": "ok (320 cantieri)",
   "Francia": "ok (243 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "86890c099b3c30d8",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 23:50 del 13 dicembre 2026 tra Svincolo Fabro e Svincolo Chiusi-Chianciano in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T22:51:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 43.00708,
+   "lon2": 11.91386,
+   "a": "Chiusi-Chianciano",
+   "km": 19.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "1a4a027ad7c7542c",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 23:48 del 13 dicembre 2026 tra Svincolo Vomero e Svincolo Camaldoli in direzione allacciamento diramazione Capodichino",
+   "tipo": "altro",
+   "quando": "2026-12-13T22:50:00Z",
+   "lat": 40.84622,
+   "lon": 14.21609,
+   "da": "Vomero",
+   "lat2": 40.8562,
+   "lon2": 14.22056,
+   "a": "Camaldoli",
+   "km": 1.4
+  },
+  {
+   "id": "293610bc8f276f21",
+   "strada": "A14 Pescara-Bari",
+   "testo": "perdita di carico dalle 23:47 del 13 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Cerignola Est in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-13T22:49:00Z",
+   "lat2": 41.3248,
+   "lon2": 15.893,
+   "a": "Cerignola Est",
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "de901e74b847be09",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 23:46 del 13 alle 00:31 del 14 dicembre 2026 tra Svincolo Arenzano e Svincolo Varazze in direzione Ventimiglia",
+   "tipo": "lavori",
+   "quando": "2026-12-13T22:47:00Z",
+   "lat": 44.40006,
+   "lon": 8.66522,
+   "da": "Arenzano",
+   "lat2": 44.36659,
+   "lon2": 8.60075,
+   "a": "Varazze",
+   "km": 7.6,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "04ed90303f4db703",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 23:40 del 13 dicembre 2026 tra Svincolo Tivoli e Svincolo Castel Madama in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-13T22:44:00Z",
+   "lat": 41.92609,
+   "lon": 12.76793,
+   "da": "Tivoli",
+   "lat2": 41.95638,
+   "lon2": 12.86561,
+   "a": "Castel Madama",
+   "km": 10.5,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "4c277375c63e5f19",
+   "strada": "A35 BreBeMi",
+   "testo": "veicolo in avaria a Svincolo Calcio in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-13T22:40:00Z",
+   "lat": 45.49533,
+   "lon": 9.82705,
+   "da": "Calcio",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "4665ecd462238cec",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 3,7 km dopo Svincolo Mondovi e 502 m prima di Svincolo Niella Tanaro in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-13T22:38:00Z",
+   "lat": 44.42763,
+   "lon": 7.8536,
+   "da": "Mondovi",
+   "lat2": 44.40517,
+   "lon2": 7.93654,
+   "a": "Niella Tanaro",
+   "km": 8.5,
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "2a57c07a55737c06",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 23:35 del 13 alle 00:20 del 14 dicembre 2026 tra Svincolo Rapallo e Svincolo Chiavari in direzione Livorno",
+   "tipo": "lavori",
+   "quando": "2026-12-13T22:37:00Z",
+   "lat": 44.35961,
+   "lon": 9.20682,
+   "da": "Rapallo",
+   "lat2": 44.32817,
+   "lon2": 9.31866,
+   "a": "Chiavari",
+   "km": 11.5,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "59d47222b9ea093b",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "mezzi spargisale in azione tra 31 m dopo Svincolo Rogliano-Grimaldi e 9,437 km prima di Svincolo Falerna-Lamezia Terme",
+   "tipo": "altro",
+   "quando": "2026-12-13T22:37:00Z"
+  },
+  {
+   "id": "cbd64e7ee1ba8c2a",
+   "strada": "A1 Firenze-Roma",
+   "testo": "mezzi spargisale in azione dalle 23:35 del 13 dicembre 2026 tra Svincolo Valdarno e Svincolo Fabro",
+   "tipo": "altro",
+   "quando": "2026-12-13T22:36:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 99.5
+  },
+  {
+   "id": "1486620d5ef871e4",
+   "strada": "SS162 Della Valle Caudina",
+   "testo": "corsia chiusa a Incrocio Giugliano In Campania - SS265 Ponti D. Valle in direzione Incrocio Lago Di Patria - SS7 Quater Via Domiziana",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T22:35:00Z"
+  },
+  {
+   "id": "47141d80721ef083",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 13,172 km dopo Incrocio Modena - SS623 e 2,574 km prima di Incrocio Poggio Rusco - SS496 Virgiliana",
+   "tipo": "altro",
+   "quando": "2026-12-13T22:31:00Z"
+  },
+  {
+   "id": "b460242d68205d26",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 2,404 km dopo Incrocio Bellaria e 218 m prima di Incrocio Modena - SS623",
+   "tipo": "altro",
+   "quando": "2026-12-13T22:29:00Z",
+   "lat": 44.1429,
+   "lon": 12.45649,
+   "da": "Bellaria"
+  },
   {
    "id": "6f904803859eb388",
    "strada": "A4 Milano-Brescia",
@@ -26,23 +196,6 @@
    "dir": "Milano"
   },
   {
-   "id": "0528d4a2188917ef",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 23:16 del 13 alle 00:01 del 14 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-13T22:18:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "6fcf0bb582426921",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "rampa di accesso chiusa causa trasporto eccezionale dalle 22:41 del 13 alle 04:00 del 14 dicembre 2026 a Svincolo Baveno in direzione Genova Voltri",
@@ -54,29 +207,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "3bae99bbb78f8d14",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa lavori dalle 23:15 del 13 alle 00:00 del 14 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
-   "tipo": "lavori",
-   "quando": "2026-12-13T22:17:00Z",
-   "lat": 44.50584,
-   "lon": 8.70467,
-   "da": "Masone",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "e4246218086cf3ca",
-   "strada": "TG-PV Tangenziale Di Pavia",
-   "testo": "veicolo in avaria tra Svincolo S.Martino Siccomario-SS596 e Allacciamento Pavia-Bereguardo in direzione Svincolo SS35 Dei Giovi (direzione Milano)",
-   "tipo": "altro",
-   "quando": "2026-12-13T22:17:00Z",
-   "lat2": 45.19644,
-   "lon2": 9.13618,
-   "a": "Pavia-Bereguardo"
   },
   {
    "id": "1da4345398df7aa8",
@@ -91,23 +221,6 @@
    "lon2": 13.48605,
    "a": "Ceprano",
    "km": 119.8
-  },
-  {
-   "id": "3f41bedb38958222",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 23:11 del 13 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-13T22:13:00Z",
-   "lat": 42.27501,
-   "lon": 12.54327,
-   "da": "Ponzano Romano-Soratte",
-   "lat2": 42.38209,
-   "lon2": 12.47111,
-   "a": "Magliano Sabina",
-   "km": 16.0,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "b4809c85c5c621dc",
@@ -125,13 +238,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "78dc9ebd612cbe89",
-   "strada": "Lodovico Il Moro(MI)",
-   "testo": "veicolo fermo o in avaria dalle 22:58 del 13 dicembre 2026 tra Allacciamento A30 Caserta-Salerno e Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-13T22:13:00Z"
   },
   {
    "id": "96dbf2b7f758b80c",
@@ -220,19 +326,6 @@
    "km": 39.9
   },
   {
-   "id": "a5e021e6047e155c",
-   "strada": "A4 Raccordo Sistiana-Trieste",
-   "testo": "animali morti a Svincolo Padriciano - SS202 in direzione Trieste",
-   "tipo": "altro",
-   "quando": "2026-12-13T21:57:00Z",
-   "lat": 45.6595854,
-   "lon": 13.8320809,
-   "da": "Padriciano - SS202",
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
    "id": "7dea72576bcfa014",
    "strada": "A1 Firenze-Roma",
    "testo": "nebbia a banchi dalle 22:17 del 13 dicembre 2026 tra Svincolo Valdichiana e Svincolo Fabro",
@@ -245,23 +338,6 @@
    "lon2": 12.01636,
    "a": "Fabro",
    "km": 48.8
-  },
-  {
-   "id": "53ba2531f64293a9",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "personale su strada causa lavori dalle 22:51 alle 23:36 del 13 dicembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
-   "tipo": "lavori",
-   "quando": "2026-12-13T21:54:00Z",
-   "lat": 43.91443,
-   "lon": 10.91479,
-   "da": "Pistoia",
-   "lat2": 43.87653,
-   "lon2": 10.79764,
-   "a": "Montecatini",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "dce6171ff8443cc1",
@@ -376,13 +452,6 @@
    "dir": "Genova"
   },
   {
-   "id": "160f5992bc4cd00c",
-   "strada": "SS106 Jonica",
-   "testo": "corsia chiusa causa incidente a Incrocio Staz. Chiatona - SS106 Diramazione Jonica",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T21:32:00Z"
-  },
-  {
    "id": "5a52bacd15b015c4",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "uscita chiusa causa trasporto eccezionale dalle 22:30 del 13 alle 04:00 del 14 dicembre 2026 a Svincolo Baveno in direzione da Gravellona Toce",
@@ -394,23 +463,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "da Gravellona Toce"
-  },
-  {
-   "id": "e138d7bdbebf8d00",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "animali sulla strada dalle 22:30 del 13 dicembre 2026 tra Svincolo Castelnuovo di Porto e Svincolo Fiano Romano in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-13T21:31:00Z",
-   "lat": 42.0931,
-   "lon": 12.5725,
-   "da": "Castelnuovo di Porto",
-   "lat2": 42.13961,
-   "lon2": 12.60514,
-   "a": "Fiano Romano",
-   "km": 7.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "6def9541e1f60672",
@@ -533,13 +585,6 @@
    "quando": "2026-12-13T21:19:00Z"
   },
   {
-   "id": "a56974dfbeeb2843",
-   "strada": "TG-AT Tangenziale Di Asti",
-   "testo": "fondo stradale dissestato a Svincolo SS10 Padana Inferiore-Asti Est in direzione Svincolo SS457 Di Montecalvo",
-   "tipo": "altro",
-   "quando": "2026-12-13T21:15:00Z"
-  },
-  {
    "id": "448503c419fa51e3",
    "strada": "A4 Torino-Milano",
    "testo": "lavori tra 4,5 km dopo Svincolo Carisio e 4,204 km prima di Svincolo Balocco in direzione Milano",
@@ -621,16 +666,6 @@
    "dirlat": 45.57093,
    "dirlon": 9.0270637,
    "dir": "Lainate"
-  },
-  {
-   "id": "a46decf457bb72aa",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa lavori dalle 22:06 alle 22:51 del 13 dicembre 2026 tra Svincolo Carpugnino e Svincolo SS33 Del Sempione",
-   "tipo": "lavori",
-   "quando": "2026-12-13T21:08:00Z",
-   "lat": 45.85493,
-   "lon": 8.53647,
-   "da": "Carpugnino"
   },
   {
    "id": "dfd8a1f4706039d8",
@@ -825,19 +860,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "2af3bb54ee38e4fc",
-   "strada": "SS190 Delle Solfare",
-   "testo": "incidente a Incrocio Sommatino in direzione Incrocio Canicatti - SS122 Agrigentina",
-   "tipo": "incidente",
-   "quando": "2026-12-13T20:47:00Z",
-   "lat": 37.45151,
-   "lon": 13.97375,
-   "da": "Sommatino",
-   "dirlat": 37.3179268,
-   "dirlon": 13.5955086,
-   "dir": "SS122 Agrigentina"
   },
   {
    "id": "a9f4f965db6a46d7",
@@ -1121,26 +1143,6 @@
    "km": 205.4
   },
   {
-   "id": "5468f5173a1718e8",
-   "strada": "A8 Milano-Varese",
-   "testo": "mezzi spargisale in azione dalle 19:07 del 13 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
-   "tipo": "altro",
-   "quando": "2026-12-13T18:22:00Z",
-   "lat2": 45.64977,
-   "lon2": 8.84437,
-   "a": "Varese"
-  },
-  {
-   "id": "d88302eb5a7dd21e",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 19:07 del 13 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
-   "tipo": "altro",
-   "quando": "2026-12-13T18:22:00Z",
-   "lat2": 45.70075,
-   "lon2": 8.60839,
-   "a": "Castelletto Ticino"
-  },
-  {
    "id": "d18b0e95e26c9f0f",
    "strada": "A5 Torino-Courmayeur",
    "testo": "pioggia dalle 19:10 del 13 dicembre 2026 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
@@ -1232,6 +1234,13 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
+  },
+  {
+   "id": "19f6c1e6287a5fbc",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 08:00 del 17 alle 18:00 del 18 dicembre 2026 tra Incrocio Colle Di Boasi e Incrocio Laccio - SS226 Di Valle Scrivia",
+   "tipo": "lavori",
+   "quando": "2026-12-13T08:25:00Z"
   },
   {
    "id": "aspi557381",
@@ -5940,27 +5949,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi560249",
-   "strada": "A11 Firenze-Pisa Nord (Autostrade)",
-   "testo": "cantiere tra Pistoia - Montecatini (dal km 33.2 al km 35.45) in direzione Pisa: corsia unica (segnaletica verticale), limite 60 km/h · dal 13/12 21:30 al 14/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-13T20:30+00:00",
-   "fine": "2026-12-14T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.907060140951,
-   "lon": 10.8416134995735,
-   "da": "Pistoia - Montecatini",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.8917430811225,
-   "lon2": 10.8255820122995,
-   "km": 2.2,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "aspi1000497",
