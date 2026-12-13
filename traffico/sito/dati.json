@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T05:35+00:00",
+ "aggiornato": "2026-12-13T05:50+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,63 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8674acc155db5e1d",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 16:19 del 12 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Monselice",
+   "tipo": "meteo",
+   "quando": "2026-12-13T05:48:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 45.23592,
+   "lon2": 11.77464,
+   "a": "Monselice",
+   "km": 62.5
+  },
+  {
+   "id": "acedd3937e1bd961",
+   "strada": "SS423 Urbinate",
+   "testo": "mezzi spargisale in azione tra 2,006 km dopo Incrocio Bottega e Incrocio Urbino - SS73bis Di Bocca Trabaria",
+   "tipo": "altro",
+   "quando": "2026-12-13T05:45:00Z",
+   "lat": 43.8428068,
+   "lon": 12.7472712,
+   "da": "Bottega",
+   "lat2": 43.7127556,
+   "lon2": 12.6166223,
+   "a": "Urbino - SS73bis Di Bocca Trabaria",
+   "indicativo": true,
+   "km": 21.4
+  },
+  {
+   "id": "eade93db6fb25a3e",
+   "strada": "SS63 Del Valico Del Cerreto",
+   "testo": "mezzi spargisale in azione tra 500 m dopo Incrocio Aulla - SS62 Della Cisa e 76 m prima di Incrocio Valico Del Cerreto",
+   "tipo": "altro",
+   "quando": "2026-12-13T05:41:00Z",
+   "lat": 44.3728584,
+   "lon": 9.8868203,
+   "da": "Aulla - SS62 Della Cisa",
+   "lat2": 44.3074062,
+   "lon2": 10.2247601,
+   "a": "Valico Del Cerreto",
+   "indicativo": true,
+   "km": 33.4
+  },
+  {
+   "id": "274217f93e1146cc",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "corsia chiusa causa incidente a Area di servizio Casilina in direzione Casilina",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T05:39:00Z",
+   "lat": 41.86652,
+   "lon": 12.60214,
+   "da": "Casilina",
+   "dirlat": 41.3618588,
+   "dirlon": 14.0373771,
+   "dir": "Casilina"
+  },
   {
    "id": "e8d4c3f07e7da909",
    "strada": "SS18 Tirrena Inferiore",
@@ -40,19 +97,6 @@
    "lat2": 40.64355,
    "lon2": 15.84032,
    "a": "Potenza Est"
-  },
-  {
-   "id": "5e2014b3273552dd",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "veicolo contromano a Barriera Di Agrate Brianza in direzione Svincolo Lecco",
-   "tipo": "altro",
-   "quando": "2026-12-13T05:27:00Z",
-   "lat": 45.57237,
-   "lon": 9.33967,
-   "da": "Agrate Brianza",
-   "dirlat": 45.8494152,
-   "dirlon": 9.4155496,
-   "dir": "Svincolo Lecco"
   },
   {
    "id": "2c61b1c12c337c24",
@@ -103,19 +147,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "0ef08c65e494e2e1",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo in avaria a Svincolo Binasco in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-13T05:16:00Z",
-   "lat": 45.3386,
-   "lon": 9.09763,
-   "da": "Binasco",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "46b621a45861473d",
    "strada": "A1 Firenze-Roma",
    "testo": "personale su strada causa lavori dalle 06:10 alle 06:55 del 13 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro",
@@ -139,19 +170,6 @@
    "lon2": 14.97734,
    "a": "Foiano Di Val Fortore",
    "indicativo": true
-  },
-  {
-   "id": "33dedf1d1f550723",
-   "strada": "A24 Tratto Urbano",
-   "testo": "veicolo fermo o in avaria dalle 06:07 del 13 dicembre 2026 tra Svincolo Via Fiorentini e Svincolo Portonaccio - Galla Placidia in direzione tangenziale Est",
-   "tipo": "altro",
-   "quando": "2026-12-13T05:08:00Z",
-   "lat": 41.90389,
-   "lon": 12.56183,
-   "da": "Via Fiorentini",
-   "dirlat": 45.5801845,
-   "dirlon": 11.5096396,
-   "dir": "tangenziale"
   },
   {
    "id": "8448a8dcea657cf1",
@@ -205,20 +223,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "140fec1402d35b06",
-   "strada": "A24 Roma-Teramo",
-   "testo": "mezzi spargisale in azione dalle 00:55 del 13 dicembre 2026 tra Svincolo Lunghezza e Svincolo Carsoli-Oricola",
-   "tipo": "altro",
-   "quando": "2026-12-13T04:53:00Z",
-   "lat": 41.92572,
-   "lon": 12.70201,
-   "da": "Lunghezza",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 41.4
   },
   {
    "id": "065569a5be7e1d2c",
@@ -321,39 +325,11 @@
    "km": 19.8
   },
   {
-   "id": "c790429ee2f62a8a",
-   "strada": "A14 Bari-Taranto",
-   "testo": "veicolo fermo o in avaria dalle 05:23 del 13 dicembre 2026 tra Svincolo Gioia Del Colle e Svincolo Acquaviva Delle Fonti in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-13T04:25:00Z",
-   "lat": 40.80151,
-   "lon": 16.94111,
-   "da": "Gioia Del Colle",
-   "lat2": 40.89296,
-   "lon2": 16.87404,
-   "a": "Acquaviva Delle Fonti",
-   "km": 14.0,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "7032136811215974",
    "strada": "SS169 Di Genzano",
    "testo": "mezzi spargisale in azione tra Incrocio S.Nicola D avigliano - SS93 - SS658 e 90 m prima di Incrocio Oppido Lucano - SS96 Bis Barese",
    "tipo": "altro",
    "quando": "2026-12-13T04:23:00Z"
-  },
-  {
-   "id": "2ad8a3362f3c0f60",
-   "strada": "SS54 Del Friuli",
-   "testo": "mezzi spargisale in azione tra 1,065 km dopo Incrocio Pulfero e 47,263 km prima di Incrocio Passo Del Predil/Confine Con La Slovenia",
-   "tipo": "altro",
-   "quando": "2026-12-13T04:21:00Z",
-   "lat": 46.1792746,
-   "lon": 13.4779928,
-   "da": "Pulfero",
-   "indicativo": true
   },
   {
    "id": "8985a60d80aa1441",
@@ -565,16 +541,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "7aedf44114b291d0",
-   "strada": "A13 Bologna-Padova",
-   "testo": "nebbia a banchi dalle 16:19 del 12 dicembre 2026 tra Svincolo Ferrara Sud e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-13T00:43:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud"
   },
   {
    "id": "15d1346bb65571e2",
@@ -1089,6 +1055,46 @@
    "testo": "chiusura notturna, chiusura nodo causa tratto chiuso dalle 21:00 del 16 alle 06:00 del 17 dicembre 2026 a Allacciamento A7 Milano-Genova in direzione Milano provenendo da Torino e da Piacenza",
    "tipo": "chiusura",
    "quando": "2026-12-12T07:09:00Z"
+  },
+  {
+   "id": "4ebefe72b73d61a3",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, entrata chiusa causa lavori di manutenzione dalle 21:00 del 16 alle 06:00 del 17 dicembre 2026 a Svincolo Tortona",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T07:00:00Z",
+   "lat": 44.90977,
+   "lon": 8.8437,
+   "da": "Tortona"
+  },
+  {
+   "id": "b72c887c9720813e",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, tratto chiuso causa lavori di manutenzione dalle 21:00 del 16 alle 06:00 del 17 dicembre 2026 tra Svincolo Tortona e Svincolo Castelnuovo Scrivia in direzione Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T06:59:00Z",
+   "lat": 44.90977,
+   "lon": 8.8437,
+   "da": "Tortona",
+   "lat2": 44.98078,
+   "lon2": 8.89974,
+   "a": "Castelnuovo Scrivia",
+   "km": 10.9,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "e8ff8f4b7bf326fe",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 23:00 del 14 alle 05:00 del 16 dicembre 2026 a Svincolo Casei Gerola in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T06:55:00Z",
+   "lat": 45.01638,
+   "lon": 8.92525,
+   "da": "Casei Gerola",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
   },
   {
    "id": "aspi557381",
