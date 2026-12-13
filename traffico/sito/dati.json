@@ -1,55 +1,136 @@
 {
- "aggiornato": "2026-12-13T07:35+00:00",
+ "aggiornato": "2026-12-13T07:50+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (288 cantieri)",
-  "Francia": "ok (258 eventi)",
+  "Autostrade (cantieri)": "ok (287 cantieri)",
+  "Francia": "ok (256 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "6bf7737df6df1605",
-   "strada": "A1 Milano-Bologna",
-   "testo": "perdita di carico dalle 08:17 del 13 dicembre 2026 tra Svincolo Reggio Emilia e Svincolo Terre di Canossa - Campegine in direzione Milano",
+   "id": "57fcb226f0419175",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 08:46 del 13 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
    "tipo": "altro",
-   "quando": "2026-12-13T07:32:00Z",
-   "lat": 44.72938,
-   "lon": 10.62759,
-   "da": "Reggio Emilia",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 15.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
+   "quando": "2026-12-13T07:49:00Z",
+   "lat": 41.43389,
+   "lon": 13.89468,
+   "da": "San Vittore",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 26.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
-   "id": "385fe522b8be508c",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "materiali dispersi a Svincolo Spotorno in direzione Ventimiglia",
+   "id": "aa15bbf1acebab82",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 08:25 del 13 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
    "tipo": "altro",
-   "quando": "2026-12-13T07:31:00Z",
-   "lat": 44.22812,
-   "lon": 8.39258,
-   "da": "Spotorno",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
+   "quando": "2026-12-13T07:49:00Z",
+   "lat": 42.16898,
+   "lon": 12.61242,
+   "da": "Roma Nord",
+   "lat2": 42.27501,
+   "lon2": 12.54327,
+   "a": "Ponzano Romano-Soratte",
+   "km": 15.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
   },
   {
-   "id": "72a8c2217e917089",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "materiali dispersi a Svincolo Arma Di Taggia in direzione Ventimiglia",
+   "id": "2af9c372c6653f33",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 08:47 del 13 dicembre 2026 tra Svincolo Imola e Svincolo Castel S.Pietro in direzione Bologna",
    "tipo": "altro",
-   "quando": "2026-12-13T07:31:00Z",
-   "lat": 43.85035,
-   "lon": 7.83905,
-   "da": "Arma Di Taggia",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
+   "quando": "2026-12-13T07:48:00Z",
+   "lat": 44.37922,
+   "lon": 11.74643,
+   "da": "Imola",
+   "lat2": 43.3197151,
+   "lon2": 13.1301735,
+   "a": "Castel S.Pietro",
+   "indicativo": true,
+   "km": 194.2,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "8894e258f4881eef",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "veicolo in fiamme dalle 08:39 del 13 dicembre 2026 tra Svincolo Ercolano-Portici e Svincolo Torre Del Greco in direzione Salerno",
+   "tipo": "altro",
+   "quando": "2026-12-13T07:44:00Z",
+   "lat": 40.81375,
+   "lon": 14.3578,
+   "da": "Ercolano-Portici",
+   "lat2": 40.78607,
+   "lon2": 14.38558,
+   "a": "Torre Del Greco",
+   "km": 4.6,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "f6a470c7e89e8fb9",
+   "strada": "A7 Milano-Genova",
+   "testo": "incidente a Allacciamento Bereguardo - Allacciamento Raccordo Bereguardo-Pv in direzione Genova",
+   "tipo": "incidente",
+   "quando": "2026-12-13T07:41:00Z"
+  },
+  {
+   "id": "db7216bf4de203b3",
+   "strada": "SS456 Del Turchino",
+   "testo": "corsia chiusa causa lavori di manutenzione a Incrocio Castelnuovo Calcea",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T07:41:00Z",
+   "lat": 44.7881057,
+   "lon": 8.2852996,
+   "da": "Castelnuovo Calcea",
+   "indicativo": true
+  },
+  {
+   "id": "6f4f15acfa16b1bf",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo in avaria a Allacciamento Bereguardo - Allacciamento Raccordo Bereguardo-Pv in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-13T07:40:00Z"
+  },
+  {
+   "id": "39c0527766477f15",
+   "strada": "SS131 Carlo Felice",
+   "testo": "traffico rallentato causa lavori di manutenzione a Incrocio Paulilatino in direzione Incrocio Cagliari",
+   "tipo": "lavori",
+   "quando": "2026-12-13T07:39:00Z",
+   "lat": 40.09474,
+   "lon": 8.7721,
+   "da": "Paulilatino"
+  },
+  {
+   "id": "29b28ecd9cbc3dbd",
+   "strada": "SS582 Del Colle Di S.Bernardo",
+   "testo": "lavori di manutenzione tra 9,567 km dopo Incrocio Passo Colle Di S.Bernardo e 450 m prima di Incrocio Berioli",
+   "tipo": "lavori",
+   "quando": "2026-12-13T07:37:00Z"
+  },
+  {
+   "id": "83ffb0e5d0ff6bff",
+   "strada": "TG-PZ Tangenziale Di Potenza",
+   "testo": "traffico rallentato causa animali morti a Svincolo Potenza - Raccordo Sicignano-Potenza in direzione Svincolo Potenza Est - SS7 Appia",
+   "tipo": "code",
+   "quando": "2026-12-13T07:37:00Z",
+   "lat": 40.6244487,
+   "lon": 15.8054742,
+   "da": "Potenza - Raccordo Sicignano-Potenza",
+   "dirlat": 41.2904769,
+   "dirlon": 13.5323082,
+   "dir": "SS7 Appia"
   },
   {
    "id": "983ca79eadea35d4",
@@ -67,23 +148,6 @@
    "dirlat": 45.6496485,
    "dirlon": 13.7772781,
    "dir": "Trieste"
-  },
-  {
-   "id": "aa15bbf1acebab82",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 08:25 del 13 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-13T07:27:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "5261fee7ec42fac9",
@@ -166,19 +230,6 @@
    "quando": "2026-12-13T07:18:00Z"
   },
   {
-   "id": "7e9230689fd43cc0",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "incidente dalle 08:01 del 13 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
-   "tipo": "incidente",
-   "quando": "2026-12-13T07:14:00Z",
-   "lat": 44.50584,
-   "lon": 8.70467,
-   "da": "Masone",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "fda6915204d7c9d4",
    "strada": "A14 Bologna-Ancona",
    "testo": "problemi in area di servizio causa guasto impianto dalle 08:13 del 13 alle 09:13 del 14 dicembre 2026 a Area di servizio Esino in direzione Bologna",
@@ -192,37 +243,11 @@
    "dir": "Bologna"
   },
   {
-   "id": "1fb1a07f25959328",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "code causa incidente dalle 08:11 del 13 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
-   "tipo": "incidente",
-   "quando": "2026-12-13T07:12:00Z",
-   "lat": 44.50584,
-   "lon": 8.70467,
-   "da": "Masone",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "38a65bbbfbcde1d5",
    "strada": "SS16 Adriatica",
    "testo": "incidente a Incrocio Angarano - SS545 Rivolese/SS529 Dell ofanto in direzione Incrocio Padova",
    "tipo": "incidente",
    "quando": "2026-12-13T07:09:00Z"
-  },
-  {
-   "id": "83ffb0e5d0ff6bff",
-   "strada": "TG-PZ Tangenziale Di Potenza",
-   "testo": "traffico rallentato causa animali morti a Svincolo Potenza - Raccordo Sicignano-Potenza in direzione Svincolo Potenza Est - SS7 Appia",
-   "tipo": "code",
-   "quando": "2026-12-13T07:09:00Z",
-   "lat": 40.6244487,
-   "lon": 15.8054742,
-   "da": "Potenza - Raccordo Sicignano-Potenza",
-   "dirlat": 41.2904769,
-   "dirlon": 13.5323082,
-   "dir": "SS7 Appia"
   },
   {
    "id": "c29ea015df0180c6",
@@ -359,34 +384,11 @@
    "dir": "Bologna"
   },
   {
-   "id": "4482bc7d0bd83509",
-   "strada": "SS372 Telesina",
-   "testo": "traffico rallentato causa incidente a Incrocio Pietravairano",
-   "tipo": "incidente",
-   "quando": "2026-12-13T06:17:00Z",
-   "lat": 41.31811,
-   "lon": 14.17332,
-   "da": "Pietravairano"
-  },
-  {
    "id": "f129ab0e847703c1",
    "strada": "Miradolo Terme Via Vignali",
    "testo": "incidente a Via Vignali",
    "tipo": "incidente",
    "quando": "2026-12-13T05:59:00Z"
-  },
-  {
-   "id": "22bfdab367ca77c7",
-   "strada": "SS162 Della Valle Caudina",
-   "testo": "traffico rallentato causa incidente tra 2,838 km dopo Incrocio Acerra e 50 m prima di Incrocio Masseria - Sgc Nola-Domitio - SS162 Dir in direzione Incrocio Arienzo - SS7 Appia",
-   "tipo": "incidente",
-   "quando": "2026-12-13T05:55:00Z",
-   "lat": 40.93608,
-   "lon": 14.38764,
-   "da": "Acerra",
-   "dirlat": 41.2904769,
-   "dirlon": 13.5323082,
-   "dir": "SS7 Appia"
   },
   {
    "id": "eade93db6fb25a3e",
@@ -424,36 +426,11 @@
    "dir": "Bologna"
   },
   {
-   "id": "8448a8dcea657cf1",
-   "strada": "SS108 Bis Silana Di Cariati",
-   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e Incrocio Garga - SS107 Silana Crotonese",
-   "tipo": "altro",
-   "quando": "2026-12-13T05:07:00Z",
-   "lat2": 39.2846539,
-   "lon2": 16.6415301,
-   "a": "Garga - SS107 Silana Crotonese",
-   "indicativo": true
-  },
-  {
    "id": "d7b9267ac1382560",
    "strada": "SS616 Di Pedivigliano",
    "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS108 Bis Silana Di Cariati e Incrocio Altilia-Grimaldi A3 Sa-Rc",
    "tipo": "altro",
    "quando": "2026-12-13T05:05:00Z"
-  },
-  {
-   "id": "7bcc6c9781b95dcf",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa ripristino incidente dalle 05:24 del 13 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T04:26:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8
   },
   {
    "id": "75f302944a352094",
@@ -1169,6 +1146,17 @@
    "lat2": 43.9186326,
    "lon2": 7.9695446,
    "a": "Via Vittorio Emanuele",
+   "indicativo": true
+  },
+  {
+   "id": "a16c646cd74eb90b",
+   "strada": "SP25(BG) Val Bordesigli-San Giovanni Bianco",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 10 alle 18:00 del 23 dicembre 2026 tra Incrocio Taleggio e Incrocio SS470-San Giovanni Bianco",
+   "tipo": "lavori",
+   "quando": "2026-12-11T22:29:00Z",
+   "lat": 45.9183442,
+   "lon": 9.5702913,
+   "da": "Taleggio",
    "indicativo": true
   },
   {
@@ -6545,27 +6533,6 @@
    "dir": "Genova Voltri"
   },
   {
-   "id": "aspi237608",
-   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra Carnia - Pontebba (dal km 81.2 al km 88.5) in direzione Confine Di Stato: corsia unica (galleria impianto elettrico), limite 60 km/h · dal 13/12 00:00 al 13/12 23:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-12T23:00+00:00",
-   "fine": "2026-12-13T22:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.421931430464,
-   "lon": 13.3198503679249,
-   "da": "Carnia - Pontebba",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.4837623765804,
-   "lon2": 13.2937768018377,
-   "km": 7.3,
-   "dirlat": 45.9263785,
-   "dirlon": 9.0368772,
-   "dir": "Confine Di Stato"
-  },
-  {
    "id": "aspi754778",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Cassino - San Vittore (dal km 673.0 al km 674.6) in direzione Napoli: riduzione a 2 corsie (ripristino urgente x incidente), limite 90 km/h · dal 13/12 03:30 al 13/12 11:30",
@@ -6585,24 +6552,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi237605",
-   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra Pontebba - Carnia (dal km 88.5 al km 87.4) in direzione Autostrada Torino-Trieste: corsia unica (galleria impianto elettrico), limite 60 km/h · dal 13/12 00:00 al 13/12 23:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-12T23:00+00:00",
-   "fine": "2026-12-13T22:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.4842421568393,
-   "lon": 13.2935119955599,
-   "da": "Pontebba - Carnia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.4751702031812,
-   "lon2": 13.2962403412237,
-   "km": 1.1
   },
   {
    "id": "aspi956339",
@@ -6804,6 +6753,27 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
+  },
+  {
+   "id": "aspi23756800",
+   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
+   "testo": "cantiere tra Carnia - Pontebba (dal km 82.77 al km 87.48) in direzione Confine Di Stato: corsia unica (galleria impianto elettrico), limite 40 km/h · dal 12/12 06:00 al 18/12 18:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-12T05:00+00:00",
+   "fine": "2026-12-18T17:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 46.4356227492791,
+   "lon": 13.3126325573306,
+   "da": "Carnia - Pontebba",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 46.4753987827903,
+   "lon2": 13.296469325832,
+   "km": 4.7,
+   "dirlat": 45.9263785,
+   "dirlon": 9.0368772,
+   "dir": "Confine Di Stato"
   },
   {
    "id": "1dccf2d487b894d9",
@@ -10444,32 +10414,6 @@
    "fine": "",
    "lat": 48.00244,
    "lon": -1.69277,
-   "paese": "Francia"
-  },
-  {
-   "id": "6273b0830ee48157",
-   "strada": "N57 (Francia)",
-   "testo": "strada chiusa dalle 07:59 del 13 dicembre 2026 alle 08:45 del 13 dicembre 2026 · Route interrotto. Suivre déviations locales · 6939 m a nord di Doubs",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T08:15:25.745+01:00",
-   "corsie": "carreggiata chiusa",
-   "inizio": "2026-12-13T07:59:00+01:00",
-   "fine": "2026-12-13T08:45:00+01:00",
-   "lat": 46.98318,
-   "lon": 6.33227,
-   "paese": "Francia"
-  },
-  {
-   "id": "1a06ebea0f5a76ba",
-   "strada": "N57 (Francia)",
-   "testo": "incidente dalle 07:42 del 13 dicembre 2026 alle 08:45 del 13 dicembre 2026 · Incidente. Ralentissez · 6939 m a nord di Doubs",
-   "tipo": "incidente",
-   "quando": "2026-12-13T08:15:25.745+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T07:42:00+01:00",
-   "fine": "2026-12-13T08:45:00+01:00",
-   "lat": 46.98318,
-   "lon": 6.33227,
    "paese": "Francia"
   },
   {
