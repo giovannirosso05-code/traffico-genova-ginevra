@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T21:21+00:00",
+ "aggiornato": "2026-12-13T21:22+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,23 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "baec2903218ac302",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 22:17 del 13 dicembre 2026 tra Svincolo Lacedonia e Svincolo Vallata in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-13T21:21:00Z",
+   "lat": 41.08162,
+   "lon": 15.3585,
+   "da": "Lacedonia",
+   "lat2": 41.06067,
+   "lon2": 15.28744,
+   "a": "Vallata",
+   "km": 7.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "5b9ede55b72017e5",
    "strada": "A7 Milano-Genova",
@@ -25,23 +42,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "baec2903218ac302",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 22:17 del 13 dicembre 2026 tra Svincolo Lacedonia e Svincolo Vallata in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-13T21:19:00Z",
-   "lat": 41.08162,
-   "lon": 15.3585,
-   "da": "Lacedonia",
-   "lat2": 41.06067,
-   "lon2": 15.28744,
-   "a": "Vallata",
-   "km": 7.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "581031e27b3df557",
@@ -728,23 +728,6 @@
    "a": "Tuoro"
   },
   {
-   "id": "831b25c05b8e21bc",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "perdita di carico causa incidente dalle 21:27 del 13 dicembre 2026 tra Svincolo Roseto Degli Abruzzi e Svincolo Teramo-Giulianova-Mosciano in direzione Ancona",
-   "tipo": "incidente",
-   "quando": "2026-12-13T20:29:00Z",
-   "lat": 42.64946,
-   "lon": 13.97101,
-   "da": "Roseto Degli Abruzzi",
-   "lat2": 42.71665,
-   "lon2": 13.91362,
-   "a": "Teramo-Giulianova-Mosciano",
-   "km": 10.6,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "a7ce9528a06f2a98",
    "strada": "A1 Firenze-Roma",
    "testo": "code causa incidente dalle 21:20 del 13 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
@@ -1241,6 +1224,17 @@
    "lat2": 40.4075949,
    "lon2": 9.3697392,
    "a": "Orune",
+   "indicativo": true
+  },
+  {
+   "id": "76a20a0868522350",
+   "strada": "SS132 Di Ozieri",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Ozieri - SS199 Di Monti e Incrocio Casa Cantoniera Di Pianu Ladu",
+   "tipo": "lavori",
+   "quando": "2026-12-12T18:51:00Z",
+   "lat": 40.6505331,
+   "lon": 9.0196384,
+   "da": "Ozieri - SS199 Di Monti",
    "indicativo": true
   },
   {
