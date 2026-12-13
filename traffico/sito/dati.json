@@ -1,13 +1,162 @@
 {
- "aggiornato": "2026-12-13T03:30+00:00",
+ "aggiornato": "2026-12-13T03:45+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (298 cantieri)",
+  "Autostrade (cantieri)": "ok (297 cantieri)",
   "Francia": "ok (241 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ad518c88de8b317a",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa rimozione ostacolo dalle 04:42 del 13 dicembre 2026 tra Svincolo Bologna Fiera e Svincolo Bologna San Lazzaro in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:44:00Z",
+   "lat": 44.51482,
+   "lon": 11.37741,
+   "da": "Bologna Fiera",
+   "lat2": 44.48067,
+   "lon2": 11.43326,
+   "a": "Bologna San Lazzaro",
+   "km": 7.0,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "f3dcb225ffbfe023",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 04:37 del 13 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T03:43:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 19.8,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "8d86da9a69553514",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 7,795 km dopo Incrocio S.Angelo In Vado e 4,569 km prima di Incrocio Calmazzo - SS3 E Raccordo Fano-Fossombrone",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:43:00Z"
+  },
+  {
+   "id": "0f4833b15e29f845",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 03:21 alle 05:24 del 13 dicembre 2026 tra Svincolo Reggio Emilia e Svincolo Parma in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-13T03:41:00Z",
+   "lat": 44.72938,
+   "lon": 10.62759,
+   "da": "Reggio Emilia",
+   "lat2": 44.84133,
+   "lon2": 10.33258,
+   "a": "Parma",
+   "km": 31.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "167184949f768b4a",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 03:22 alle 05:24 del 13 dicembre 2026 tra Svincolo Parma e Svincolo Reggio Emilia in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-13T03:40:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "lat2": 44.72938,
+   "lon2": 10.62759,
+   "a": "Reggio Emilia",
+   "km": 31.7,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "d0a2ff64bfb89251",
+   "strada": "A8 Milano-Varese",
+   "testo": "pedoni dalle 04:37 del 13 dicembre 2026 tra Svincolo Cavaria e Barriera Di Gallarate Nord in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:39:00Z",
+   "lat": 45.70142,
+   "lon": 8.80754,
+   "da": "Cavaria",
+   "lat2": 45.6598951,
+   "lon2": 8.7932013,
+   "a": "Gallarate Nord",
+   "indicativo": true,
+   "km": 5.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "db38a489f1d84fdc",
+   "strada": "A55 Tangenziale Nord Di Torino",
+   "testo": "pedoni a Svincolo Venaria-Stadio in direzione Torino Nord - A5 To-Aosta",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:38:00Z",
+   "lat": 45.1176314,
+   "lon": 7.6479644,
+   "da": "Venaria-Stadio",
+   "indicativo": true,
+   "dirlat": 45.7373075,
+   "dirlon": 7.3204025,
+   "dir": "Aosta"
+  },
+  {
+   "id": "4e507719a845de29",
+   "strada": "SS33 Del Sempione",
+   "testo": "mezzi spargisale in azione tra 1,004 km dopo Incrocio Feriolo - SS33 Racc Del Sempione e 503 m prima di Incrocio Masera - SS337 Della Val Vigezzo",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:37:00Z",
+   "lat2": 46.1292726,
+   "lon2": 8.3371575,
+   "a": "Masera - SS337 Della Val Vigezzo",
+   "indicativo": true
+  },
+  {
+   "id": "bd3996b6e4408dbf",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 16,97 km dopo Incrocio S.Giuliano Terme - SS12 Radd Diramazione Lucchese e 124 m prima di Incrocio La Lima - SS66 Pistoiese",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:35:00Z"
+  },
+  {
+   "id": "489eded3dcd7bfb9",
+   "strada": "SS83 Marsicana",
+   "testo": "mezzi spargisale in azione tra 839 m dopo Incrocio Gioia Dei Marsi e 1,22 km prima di Incrocio Alfedena",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:33:00Z",
+   "lat": 42.3550585,
+   "lon": 13.3901736,
+   "da": "Gioia Dei Marsi",
+   "indicativo": true
+  },
+  {
+   "id": "7ca593fa6a03a26c",
+   "strada": "A1 Bologna-Firenze",
+   "testo": "personale su strada causa lavori dalle 04:28 alle 05:13 del 13 dicembre 2026 tra Allacciamento A11 Firenze-Pisa Nord e Svincolo Barberino di Mugello in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-13T03:30:00Z",
+   "lat2": 43.98346,
+   "lon2": 11.21441,
+   "a": "Barberino di Mugello",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
   {
    "id": "3e8ab23934146e3a",
    "strada": "SS5 Via Tiburtina Valeria",
@@ -48,13 +197,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "e19e9f21b2ee8a93",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "incidente causa varie a Svincolo La Loggia-SS20 Del Colle Di Tenda in direzione Svincolo Santena - A21 Torino-Brescia",
-   "tipo": "incidente",
-   "quando": "2026-12-13T03:21:00Z"
   },
   {
    "id": "2b5f75d2e80ccd29",
@@ -211,47 +353,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "f60365df8c962ab9",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:17 del 12 dicembre 2026 tra Allacciamento A21 Torino-Piacenza-Brescia e Allacciamento A4 Torino-Trieste",
-   "tipo": "altro",
-   "quando": "2026-12-13T02:28:00Z"
-  },
-  {
-   "id": "b7c9a013eff1b3ef",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 03:22 alle 04:07 del 13 dicembre 2026 tra Svincolo Parma e Svincolo Reggio Emilia in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-13T02:23:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.72938,
-   "lon2": 10.62759,
-   "a": "Reggio Emilia",
-   "km": 31.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "37ad0511fdc05659",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 03:21 alle 04:06 del 13 dicembre 2026 tra Svincolo Reggio Emilia e Svincolo Parma in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-13T02:22:00Z",
-   "lat": 44.72938,
-   "lon": 10.62759,
-   "da": "Reggio Emilia",
-   "lat2": 44.84133,
-   "lon2": 10.33258,
-   "a": "Parma",
-   "km": 31.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "d9b51d0bbc925bca",
    "strada": "A1 Diramazione Roma Sud",
    "testo": "incidente dalle 03:01 del 13 dicembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
@@ -281,13 +382,6 @@
    "lon": 14.6572772,
    "da": "Staz. Di Sepino",
    "indicativo": true
-  },
-  {
-   "id": "21e15c61a5634a4e",
-   "strada": "SS665 Massese",
-   "testo": "mezzi spargisale in azione tra 1,439 km dopo Incrocio Antognola e 2,418 km prima di Incrocio Passo Di Lagastrello - SS665Diramazione Massese",
-   "tipo": "altro",
-   "quando": "2026-12-13T02:09:00Z"
   },
   {
    "id": "afd659108da12ba2",
@@ -324,16 +418,6 @@
    "lon2": 15.7416733,
    "a": "Rapolla/SS93 Appulo-Lucana",
    "indicativo": true
-  },
-  {
-   "id": "6572ea9b275afda3",
-   "strada": "A58 Teem Tangenziale Esterna",
-   "testo": "incidente in ingresso a Svincolo Pozzuolo - Martesana",
-   "tipo": "incidente",
-   "quando": "2026-12-13T01:57:00Z",
-   "lat": 45.51411,
-   "lon": 9.42787,
-   "da": "Pozzuolo - Martesana"
   },
   {
    "id": "52f4588fe4e39546",
@@ -416,13 +500,6 @@
    "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e 88 m prima di Incrocio Termoli - SS16 Adriatica",
    "tipo": "altro",
    "quando": "2026-12-13T00:41:00Z"
-  },
-  {
-   "id": "c8f0125085ec72aa",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura nodo causa incidente a Allacciamento A1 Milano-Napoli in direzione A8, provenendo da A1 Milano - A51",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T00:29:00Z"
   },
   {
    "id": "6af1bf502d92733b",
@@ -616,21 +693,6 @@
    "indicativo": true
   },
   {
-   "id": "4db6a5cc2a3ebfec",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia a banchi tra Svincolo Castel S.Giovanni e Svincolo Piacenza Ovest",
-   "tipo": "meteo",
-   "quando": "2026-12-12T22:49:00Z",
-   "lat": 45.0590671,
-   "lon": 9.4341783,
-   "da": "Castel S.Giovanni",
-   "lat2": 45.06163,
-   "lon2": 9.64725,
-   "a": "Piacenza Ovest",
-   "indicativo": true,
-   "km": 20.1
-  },
-  {
    "id": "973f71da6ef356ed",
    "strada": "SS336 Dell aeroporto Della Malpensa",
    "testo": "mezzi spargisale in azione tra Incrocio Casello Busto Arsizio A8 Milano-Varese e 5,634 km prima di Incrocio SS232",
@@ -786,23 +848,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "b9f264f761bf6578",
-   "strada": "A1 Bologna-Firenze",
-   "testo": "tratto chiuso causa lavori dalle 22:07 del 12 alle 06:00 del 13 dicembre 2026 tra Svincolo Calenzano-Sesto Fiorentino e Svincolo Barberino di Mugello in direzione Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T21:08:00Z",
-   "lat": 43.8544,
-   "lon": 11.1753,
-   "da": "Calenzano-Sesto Fiorentino",
-   "lat2": 43.98346,
-   "lon2": 11.21441,
-   "a": "Barberino di Mugello",
-   "km": 17.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "815a0b75ef45d821",
@@ -1129,27 +1174,6 @@
    "lon2": 9.268338,
    "a": "Monza-S.Alessandro",
    "indicativo": true
-  },
-  {
-   "id": "bea4cedf686679b4",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "chiusura notturna, tratto chiuso causa trasporti eccezionali dalle 23:00 del 17 alle 01:00 del 18 dicembre 2026 tra Svincolo Sesto S.Giovanni (Diramazione Nord) e Svincolo Monza-S.Alessandro in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T09:03:00Z",
-   "lat2": 45.5895331,
-   "lon2": 9.268338,
-   "a": "Monza-S.Alessandro",
-   "indicativo": true,
-   "dirlat": 45.5286902,
-   "dirlon": 9.1735008,
-   "dir": "Bruzzano"
-  },
-  {
-   "id": "9e75292af8948810",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 15 alle 06:00 del 17 dicembre 2026 a Svincolo Monza Centro: 1 Maggio in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "chiusura",
-   "quando": "2026-12-12T09:01:00Z"
   },
   {
    "id": "aspi557381",
@@ -6042,27 +6066,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aspi968111",
-   "strada": "A9 Lainate-Como Chiasso (Autostrade)",
-   "testo": "cantiere tra Chiasso-Dogana Di Brogeda - Lago Di Como (dal km 41.63 al km 41.18) in direzione Lainate: corsia unica (galleria altri interventi), limite 60 km/h · dal 12/12 22:00 al 13/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-12T21:00+00:00",
-   "fine": "2026-12-13T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.8412820474603,
-   "lon": 9.03972629302402,
-   "da": "Chiasso-Dogana Di Brogeda - Lago Di Como",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.8395162145417,
-   "lon2": 9.04416339246168,
-   "km": 0.5,
-   "dirlat": 45.57093,
-   "dirlon": 9.0270637,
-   "dir": "Lainate"
   },
   {
    "id": "aspi1009217",
