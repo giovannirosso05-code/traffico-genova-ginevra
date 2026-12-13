@@ -1,26 +1,40 @@
 {
- "aggiornato": "2026-12-13T04:00+00:00",
+ "aggiornato": "2026-12-13T04:15+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (295 cantieri)",
+  "Autostrade (cantieri)": "ok (294 cantieri)",
   "Francia": "ok (241 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "ff48bdeb39f5e439",
-   "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
-   "testo": "mezzi spargisale in azione tra Incrocio SS4-Arquata del Tronto e 7,408 km prima di Rotatoria SP477",
+   "id": "a46d9a1705afe95e",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 1,203 km dopo Incrocio Variante Di Castello Lavazzo e 4,009 km prima di Incrocio Valle Di Cadore",
    "tipo": "altro",
-   "quando": "2026-12-13T03:57:00Z"
+   "quando": "2026-12-13T04:07:00Z"
+  },
+  {
+   "id": "75f302944a352094",
+   "strada": "A24 Roma-Teramo",
+   "testo": "animali sulla strada dalle 00:05 del 13 dicembre 2026 tra Svincolo Teramo Ovest e Svincolo Teramo Est",
+   "tipo": "altro",
+   "quando": "2026-12-13T04:03:00Z",
+   "lat": 42.65952,
+   "lon": 13.7237,
+   "da": "Teramo Ovest",
+   "lat2": 42.6639,
+   "lon2": 13.7281,
+   "a": "Teramo Est",
+   "km": 0.7
   },
   {
    "id": "a487c617c563184d",
    "strada": "A16 Napoli-Canosa",
    "testo": "veicolo fermo o in avaria dalle 04:54 del 13 dicembre 2026 tra Svincolo Pomigliano D arco e Barriera Di Napoli Est in direzione Canosa",
    "tipo": "altro",
-   "quando": "2026-12-13T03:56:00Z",
+   "quando": "2026-12-13T04:03:00Z",
    "lat": 40.90195,
    "lon": 14.40066,
    "da": "Pomigliano D arco",
@@ -33,19 +47,35 @@
    "dir": "Canosa"
   },
   {
-   "id": "d302e3b6d2b64029",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 04:54 alle 05:39 del 13 dicembre 2026 tra Svincolo Nocera Pagani e Svincolo Mercato S.Severino",
-   "tipo": "lavori",
-   "quando": "2026-12-13T03:55:00Z",
-   "lat": 40.78479,
-   "lon": 14.61874,
-   "da": "Nocera Pagani",
-   "lat2": 40.7831498,
-   "lon2": 14.7557301,
-   "a": "Mercato S.Severino",
-   "indicativo": true,
-   "km": 13.8
+   "id": "e5c83e4fcb96b1f6",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 04:46 del 13 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-13T04:03:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.66408,
+   "lon2": 11.45984,
+   "a": "Incisa - Reggello",
+   "km": 18.4,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "2dc8a4dafa94163d",
+   "strada": "SS389 Di Budduso  E Del Correboi",
+   "testo": "SS389 Di Budduso E Del Correboi traffico rallentato causa mezzi spargisale in azione tra 74,728 km dopo Incrocio Prato Sardo - SS131Diramazione Centrale e 200 m prima di Incrocio Carmine - SS198 Di Seui E Lanusei",
+   "tipo": "code",
+   "quando": "2026-12-13T04:03:00Z"
+  },
+  {
+   "id": "ff48bdeb39f5e439",
+   "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
+   "testo": "mezzi spargisale in azione tra Incrocio SS4-Arquata del Tronto e 7,408 km prima di Rotatoria SP477",
+   "tipo": "altro",
+   "quando": "2026-12-13T03:57:00Z"
   },
   {
    "id": "dde7d880cd594118",
@@ -69,42 +99,11 @@
    "quando": "2026-12-13T03:49:00Z"
   },
   {
-   "id": "e5c83e4fcb96b1f6",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 04:46 del 13 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-13T03:48:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 18.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "8d86da9a69553514",
    "strada": "SS73 Bis Di Bocca Trabaria",
    "testo": "mezzi spargisale in azione tra 7,795 km dopo Incrocio S.Angelo In Vado e 4,569 km prima di Incrocio Calmazzo - SS3 E Raccordo Fano-Fossombrone",
    "tipo": "altro",
    "quando": "2026-12-13T03:43:00Z"
-  },
-  {
-   "id": "db38a489f1d84fdc",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "pedoni a Svincolo Venaria-Stadio in direzione Torino Nord - A5 To-Aosta",
-   "tipo": "altro",
-   "quando": "2026-12-13T03:38:00Z",
-   "lat": 45.1176314,
-   "lon": 7.6479644,
-   "da": "Venaria-Stadio",
-   "indicativo": true,
-   "dirlat": 45.7373075,
-   "dirlon": 7.3204025,
-   "dir": "Aosta"
   },
   {
    "id": "4e507719a845de29",
@@ -154,57 +153,6 @@
    "testo": "mezzi spargisale in azione tra 741 m dopo Incrocio Cerchio - SS83 Marsicana e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
    "tipo": "altro",
    "quando": "2026-12-13T03:29:00Z"
-  },
-  {
-   "id": "39a2b5ca6ad81f93",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 04:24 alle 05:09 del 13 dicembre 2026 tra Svincolo Rapallo e Svincolo Recco in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-13T03:26:00Z",
-   "lat": 44.35961,
-   "lon": 9.20682,
-   "da": "Rapallo",
-   "lat2": 44.37668,
-   "lon2": 9.14547,
-   "a": "Recco",
-   "km": 6.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "e1813c595b78ea41",
-   "strada": "A1 Firenze-Roma",
-   "testo": "perdita di carico dalle 04:23 del 13 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T03:24:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "2b5f75d2e80ccd29",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 04:17 del 13 dicembre 2026 tra Svincolo Bologna Fiera e Svincolo Bologna San Lazzaro in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-13T03:19:00Z",
-   "lat": 44.51482,
-   "lon": 11.37741,
-   "da": "Bologna Fiera",
-   "lat2": 44.48067,
-   "lon2": 11.43326,
-   "a": "Bologna San Lazzaro",
-   "km": 7.0,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "19867f6efdf52d7f",
@@ -329,19 +277,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "d9b51d0bbc925bca",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "incidente dalle 03:01 del 13 dicembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
-   "tipo": "incidente",
-   "quando": "2026-12-13T02:18:00Z",
-   "lat": 41.83646,
-   "lon": 12.64376,
-   "da": "Torrenova",
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
   },
   {
    "id": "dfba85353d973006",
@@ -554,28 +489,6 @@
    "km": 119.4
   },
   {
-   "id": "8ef1b90e3edad86e",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "mezzi spargisale in azione tra 106,96 km dopo Incrocio Paestum e 2,928 km prima di Incrocio Acquafredda Di Maratea",
-   "tipo": "altro",
-   "quando": "2026-12-12T23:55:00Z",
-   "lat": 40.42403,
-   "lon": 15.0184,
-   "da": "Paestum",
-   "lat2": 40.0352297,
-   "lon2": 15.6734133,
-   "a": "Acquafredda Di Maratea",
-   "indicativo": true,
-   "km": 84.5
-  },
-  {
-   "id": "8b6fcbae3967e3bc",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "mezzi spargisale in azione tra 1,587 km dopo Incrocio Rutino e 98 m prima di Incrocio Policastro Bussentino - SS562",
-   "tipo": "altro",
-   "quando": "2026-12-12T23:53:00Z"
-  },
-  {
    "id": "c4340e7ef88882c7",
    "strada": "A24 Roma-Teramo",
    "testo": "mezzi spargisale in azione dalle 00:38 del 13 dicembre 2026 tra Svincolo Colledara-San Gabriele e Svincolo S.G.C. per Giulianova",
@@ -623,20 +536,6 @@
    "testo": "mezzi spargisale in azione tra 1,952 km dopo Incrocio Casello Cattolica A14 Bologna-Taranto e 348 m prima di Incrocio Casello Ancona Nord A14 Bo-Ta",
    "tipo": "altro",
    "quando": "2026-12-12T23:09:00Z"
-  },
-  {
-   "id": "75f302944a352094",
-   "strada": "A24 Roma-Teramo",
-   "testo": "animali sulla strada dalle 00:05 del 13 dicembre 2026 tra Svincolo Teramo Ovest e Svincolo Teramo Est",
-   "tipo": "altro",
-   "quando": "2026-12-12T23:06:00Z",
-   "lat": 42.65952,
-   "lon": 13.7237,
-   "da": "Teramo Ovest",
-   "lat2": 42.6639,
-   "lon2": 13.7281,
-   "a": "Teramo Est",
-   "km": 0.7
   },
   {
    "id": "dc0411bec99020a4",
@@ -826,32 +725,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "815a0b75ef45d821",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "problemi in area di servizio dalle 21:58 del 12 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-12T21:00:00Z",
-   "lat": 40.9015,
-   "lon": 14.36915,
-   "da": "Vesuvio",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
-   "id": "815a0b75ef45d821",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "problemi in area di servizio dalle 21:58 del 12 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-12T20:59:00Z",
-   "lat": 40.9015,
-   "lon": 14.36915,
-   "da": "Vesuvio",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "e633dfe9972576ab",
@@ -1142,6 +1015,82 @@
    "lon2": 9.268338,
    "a": "Monza-S.Alessandro",
    "indicativo": true
+  },
+  {
+   "id": "bea4cedf686679b4",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa trasporti eccezionali dalle 23:00 del 17 alle 01:00 del 18 dicembre 2026 tra Svincolo Sesto S.Giovanni (Diramazione Nord) e Svincolo Monza-S.Alessandro in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T09:03:00Z",
+   "lat2": 45.5895331,
+   "lon2": 9.268338,
+   "a": "Monza-S.Alessandro",
+   "indicativo": true,
+   "dirlat": 45.5286902,
+   "dirlon": 9.1735008,
+   "dir": "Bruzzano"
+  },
+  {
+   "id": "9e75292af8948810",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 22:00 del 15 alle 06:00 del 17 dicembre 2026 a Svincolo Monza Centro: 1 Maggio in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T09:01:00Z"
+  },
+  {
+   "id": "20df66ce8433a687",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 15 alle 06:00 del 17 dicembre 2026 a Svincolo Monza Centro: 1 Maggio in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T08:59:00Z"
+  },
+  {
+   "id": "39df5b843dd5d126",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 22:00 del 15 alle 05:00 del 16 dicembre 2026 a Svincolo V. Rubattino: Segrate-Citta Studi in direzione Svincolo Lecco",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T08:55:00Z",
+   "lat": 45.4805211,
+   "lon": 9.264691,
+   "da": "V. Rubattino: Segrate-Citta Studi",
+   "indicativo": true,
+   "dirlat": 45.8494152,
+   "dirlon": 9.4155496,
+   "dir": "Svincolo Lecco"
+  },
+  {
+   "id": "84f5d8ae206780da",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 00:00 alle 04:00 del 15 dicembre 2026 a Svincolo Vimercate Sud: Bg-Trezzo-Arcore in direzione A1 da Arcore",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T08:50:00Z"
+  },
+  {
+   "id": "3b29ccc91c8e7d9b",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 23:00 del 14 alle 03:00 del 15 dicembre 2026 a Svincolo Vimercate Centro: Oreno in direzione Svincolo Lecco",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T08:47:00Z",
+   "lat": 45.6215817,
+   "lon": 9.360596,
+   "da": "Vimercate Centro: Oreno",
+   "dirlat": 45.8494152,
+   "dirlon": 9.4155496,
+   "dir": "Svincolo Lecco"
+  },
+  {
+   "id": "16b83ecdb35e601e",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa lavori dalle 23:00 del 14 alle 03:00 del 15 dicembre 2026 a Svincolo Vimercate Sud: Bg-Trezzo-Arcore in direzione Lecco da Arcore",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T08:46:00Z"
+  },
+  {
+   "id": "d9af6878cc0f8de7",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa lavori di manutenzione dalle 22:00 del 14 alle 05:00 del 16 dicembre 2026 tra Svincolo SS9 Via Emilia: Rogoredo-P.Le Corvetto e Allacciamento A1 Milano-Napoli in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-12T08:41:00Z"
   },
   {
    "id": "aspi557381",
@@ -6565,27 +6514,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi751707",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Mercato San Severino - Nocera Pagani (dal km 51.0 al km 42.7) in direzione Caserta: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 12/12 20:00 al 13/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-12T19:00+00:00",
-   "fine": "2026-12-13T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.7707215865317,
-   "lon": 14.7419344712737,
-   "da": "Mercato San Severino - Nocera Pagani",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7747663255499,
-   "lon2": 14.6492661682974,
-   "km": 8.3,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "aspi338328",
