@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T01:00+00:00",
+ "aggiornato": "2026-12-13T01:05+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,88 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "6b03181fb217a405",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 02:03 del 13 dicembre 2026 tra Svincolo Forli e Svincolo Cesena Nord in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-13T01:04:00Z",
+   "lat": 44.2508,
+   "lon": 12.09554,
+   "da": "Forli",
+   "lat2": 44.188,
+   "lon2": 12.22421,
+   "a": "Cesena Nord",
+   "km": 14.9,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "a16584147f4bf100",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "pedoni dalle 02:03 del 13 dicembre 2026 tra Svincolo Forli e Svincolo Cesena Nord in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-13T01:04:00Z",
+   "lat": 44.2508,
+   "lon": 12.09554,
+   "da": "Forli",
+   "lat2": 44.188,
+   "lon2": 12.22421,
+   "a": "Cesena Nord",
+   "km": 14.9,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "b2fe549e31c57be6",
+   "strada": "A90-GRA Casilina-Appia",
+   "testo": "corsia chiusa causa incidente a Svincolo 18: SS6 Via Casilina in direzione Appia",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T01:03:00Z",
+   "lat": 41.3905563,
+   "lon": 14.0045229,
+   "da": "18: SS6 Via Casilina",
+   "indicativo": true,
+   "dirlat": 41.1229038,
+   "dirlon": 13.9050383,
+   "dir": "Appia"
+  },
+  {
+   "id": "f3d04e92c5545e9f",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "incidente dalle 01:59 del 13 dicembre 2026 tra Svincolo Macerata e Svincolo Loreto-Porto Recanati in direzione Ancona",
+   "tipo": "incidente",
+   "quando": "2026-12-13T01:02:00Z",
+   "lat": 43.26612,
+   "lon": 13.48932,
+   "da": "Macerata",
+   "lat2": 43.43227,
+   "lon2": 13.64533,
+   "a": "Loreto-Porto Recanati",
+   "km": 26.8,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "28312df5056a4097",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 02:00 alle 02:45 del 13 dicembre 2026 tra Svincolo Ancona Sud e Svincolo Loreto-Porto Recanati in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-13T01:01:00Z",
+   "lat": 43.52657,
+   "lon": 13.51987,
+   "da": "Ancona Sud",
+   "lat2": 43.43227,
+   "lon2": 13.64533,
+   "a": "Loreto-Porto Recanati",
+   "km": 17.5,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
   {
    "id": "797752547d618a39",
    "strada": "A25 Torano-Pescara",
@@ -588,16 +670,6 @@
    "indicativo": true
   },
   {
-   "id": "34bac48b5b869d07",
-   "strada": "SS1 Via Aurelia",
-   "testo": "mezzi spargisale in azione tra 13,2 km dopo Incrocio Termo e 760 m prima di Incrocio Passo Del Bracco",
-   "tipo": "altro",
-   "quando": "2026-12-12T22:23:00Z",
-   "lat": 41.7294045,
-   "lon": 12.2908052,
-   "da": "Termo"
-  },
-  {
    "id": "ae13f19857ccde4c",
    "strada": "A91 Autostrada Aeroporto Di Fiumicino",
    "testo": "divieto di circolazione dei mezzi con peso superiore a 3,5 tonnellate causa lavori dalle 21:30 del 14 alle 23:59 del 22 dicembre 2026 tra Svincolo V.Della Magliana e Area di servizio Magliana",
@@ -1010,23 +1082,6 @@
    "indicativo": true
   },
   {
-   "id": "70ee31c6a4e634d9",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "veicolo fermo o in avaria dalle 21:23 del 12 dicembre 2026 tra Svincolo S.Severa-S.Marinella e Svincolo Civitavecchia Sud in direzione S.s. 1 Aurelia",
-   "tipo": "altro",
-   "quando": "2026-12-12T20:28:00Z",
-   "lat": 42.03539,
-   "lon": 11.94533,
-   "da": "S.Severa-S.Marinella",
-   "lat2": 42.05639,
-   "lon2": 11.82524,
-   "a": "Civitavecchia Sud",
-   "km": 12.2,
-   "dirlat": 44.1125891,
-   "dirlon": 8.244297,
-   "dir": "S.s. 1 Aurelia"
-  },
-  {
    "id": "9e7e9ca323f89291",
    "strada": "Roma Via Raffaele De Cesare",
    "testo": "strada chiusa causa accertamenti tecnici dalle 14:45 del 12 dicembre 2026 tra Via Atto Vannucci e Via Appia Nuova",
@@ -1158,35 +1213,6 @@
    "lat2": 40.83692,
    "lon2": 8.91213,
    "a": "Perfugas"
-  },
-  {
-   "id": "cc1ade817042a44e",
-   "strada": "SS597 Di Logudoro",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Codrongianus - SS131 Carlo Felice e Incrocio Ardara - Intersezione SP80",
-   "tipo": "lavori",
-   "quando": "2026-12-12T18:46:00Z"
-  },
-  {
-   "id": "e0f6a5361da2198b",
-   "strada": "SS392 Del Lago Del Coghinas",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 14 alle 23:59 del 18 dicembre 2026 tra Incrocio Tempio Pausania - SS127 Settentrionale Sarda e Incrocio Cantoniera Pedredu",
-   "tipo": "lavori",
-   "quando": "2026-12-12T18:33:00Z",
-   "lat": 40.9049743,
-   "lon": 9.1241643,
-   "da": "Tempio Pausania - SS127 Settentrionale Sarda",
-   "lat2": 40.75446,
-   "lon2": 9.0768946,
-   "a": "Cantoniera Pedredu",
-   "indicativo": true,
-   "km": 20.6
-  },
-  {
-   "id": "baf7bed74ef58cfa",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "GPL esaurito a Area di servizio Valeggia Nord in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-12T18:13:00Z"
   },
   {
    "id": "aspi557381",
