@@ -1,13 +1,121 @@
 {
- "aggiornato": "2026-12-14T03:53+00:00",
+ "aggiornato": "2026-12-14T04:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (364 cantieri)",
+  "Autostrade (cantieri)": "ok (361 cantieri)",
   "Francia": "ok (235 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ae639615cf26e1e8",
+   "strada": "SS52 Carnica",
+   "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
+   "tipo": "altro",
+   "quando": "2026-12-14T04:05:00Z"
+  },
+  {
+   "id": "02ae65bc95cd5da3",
+   "strada": "A1 Complanare di Piacenza",
+   "testo": "rampa di accesso chiusa causa lavori dalle 21:21 del 13 alle 05:00 del 14 dicembre 2026 a Svincolo Piacenza Sud",
+   "tipo": "chiusura",
+   "quando": "2026-12-14T04:03:00Z",
+   "lat": 45.0446,
+   "lon": 9.75021,
+   "da": "Piacenza Sud"
+  },
+  {
+   "id": "e4bab45cc4235014",
+   "strada": "A1 Milano-Bologna",
+   "testo": "uscita chiusa causa lavori dalle 21:06 del 13 alle 05:00 del 14 dicembre 2026 a Allacciamento Fiorenzuola in direzione da Bologna",
+   "tipo": "chiusura",
+   "quando": "2026-12-14T04:03:00Z",
+   "lat": 44.95754,
+   "lon": 9.91092,
+   "da": "Fiorenzuola",
+   "dirlat": 41.913637,
+   "dirlon": 12.5208131,
+   "dir": "da Bologna"
+  },
+  {
+   "id": "56afee940c3e444c",
+   "strada": "A1 Milano-Bologna",
+   "testo": "rampa di accesso chiusa causa lavori dalle 21:19 del 13 alle 05:00 del 14 dicembre 2026 a Allacciamento Fiorenzuola in direzione Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-14T04:02:00Z",
+   "lat": 44.95754,
+   "lon": 9.91092,
+   "da": "Fiorenzuola",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "956914a9b727d61a",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "animali sulla strada dalle 04:58 del 14 dicembre 2026 tra Svincolo Rapallo e Svincolo Chiavari in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-14T04:00:00Z",
+   "lat": 44.35961,
+   "lon": 9.20682,
+   "da": "Rapallo",
+   "lat2": 44.32817,
+   "lon2": 9.31866,
+   "a": "Chiavari",
+   "km": 11.5,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "2635f62831a28b6c",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo in avaria a Svincolo Albenga in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-14T03:55:00Z",
+   "lat": 44.06612,
+   "lon": 8.17497,
+   "da": "Albenga",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "b0cea90c30db7ebf",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "lavori tra 1,782 km prima di Svincolo Scarmagno e 3,66 km dopo Svincolo S. Giorgio Canavese in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-14T03:54:00Z",
+   "lat": 45.38675,
+   "lon": 7.847,
+   "da": "Scarmagno",
+   "lat2": 45.334155,
+   "lon2": 7.796819,
+   "a": "S. Giorgio Canavese",
+   "indicativo": true,
+   "km": 8.4,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "eccb97cb0ef27842",
+   "strada": "A1 Roma-Napoli",
+   "testo": "incidente dalle 04:13 del 14 dicembre 2026 tra Svincolo Anagni - Fiuggi e Svincolo Colleferro in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-14T03:54:00Z",
+   "lat": 41.72172,
+   "lon": 13.11652,
+   "da": "Anagni - Fiuggi",
+   "lat2": 41.74908,
+   "lon2": 12.99594,
+   "a": "Colleferro",
+   "km": 12.5,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "2309d6d25957b5d2",
    "strada": "A5 Torino-Courmayeur",
@@ -155,23 +263,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "5c77cd5ed7118d4e",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 04:22 alle 05:07 del 14 dicembre 2026 tra Svincolo Genova Est e Svincolo Genova Nervi in direzione Livorno",
-   "tipo": "lavori",
-   "quando": "2026-12-14T03:23:00Z",
-   "lat": 44.43707,
-   "lon": 8.94385,
-   "da": "Genova Est",
-   "lat2": 44.39564,
-   "lon2": 9.01026,
-   "a": "Genova Nervi",
-   "km": 8.4,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
    "id": "866d723970626c5c",
    "strada": "A12 Roma-Civitavecchia",
    "testo": "personale su strada causa lavori dalle 04:21 alle 05:06 del 14 dicembre 2026 tra Svincolo Torrimpietra e Svincolo Cerveteri-Ladispoli in direzione S.s. 1 Aurelia",
@@ -215,23 +306,6 @@
    "lon2": 12.2267,
    "a": "Roma Ovest",
    "km": 4.6,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "eccb97cb0ef27842",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 04:13 del 14 dicembre 2026 tra Svincolo Anagni - Fiuggi e Svincolo Colleferro in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-14T03:17:00Z",
-   "lat": 41.72172,
-   "lon": 13.11652,
-   "da": "Anagni - Fiuggi",
-   "lat2": 41.74908,
-   "lon2": 12.99594,
-   "a": "Colleferro",
-   "km": 12.5,
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
@@ -379,20 +453,6 @@
    "lat2": 41.15044,
    "lon2": 15.52224,
    "a": "Candela"
-  },
-  {
-   "id": "a4141c8a322fd7bd",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 03:21 alle 04:06 del 14 dicembre 2026 tra Svincolo Pedaso e Svincolo Grottammare",
-   "tipo": "lavori",
-   "quando": "2026-12-14T02:22:00Z",
-   "lat": 43.0948,
-   "lon": 13.83754,
-   "da": "Pedaso",
-   "lat2": 42.9823,
-   "lon2": 13.8621,
-   "a": "Grottammare",
-   "km": 15.2
   },
   {
    "id": "35efde9a4e73fec9",
@@ -840,29 +900,6 @@
    "km": 8.6
   },
   {
-   "id": "56afee940c3e444c",
-   "strada": "A1 Milano-Bologna",
-   "testo": "rampa di accesso chiusa causa lavori dalle 21:19 del 13 alle 05:00 del 14 dicembre 2026 a Allacciamento Fiorenzuola in direzione Milano",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T21:00:00Z",
-   "lat": 44.95754,
-   "lon": 9.91092,
-   "da": "Fiorenzuola",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "02ae65bc95cd5da3",
-   "strada": "A1 Complanare di Piacenza",
-   "testo": "rampa di accesso chiusa causa lavori dalle 21:21 del 13 alle 05:00 del 14 dicembre 2026 a Svincolo Piacenza Sud",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T20:59:00Z",
-   "lat": 45.0446,
-   "lon": 9.75021,
-   "da": "Piacenza Sud"
-  },
-  {
    "id": "019d531cbf130977",
    "strada": "SS146 Di Chianciano",
    "testo": "mezzi spargisale in azione tra 1 km dopo Incrocio Staz. Chiusi - SS71 Umbro Casen. Rom. e 97 m prima di Incrocio S.Quirico D orcia - SS2 Cassia",
@@ -871,32 +908,6 @@
    "lat2": 43.0614154,
    "lon2": 11.6021541,
    "a": "S.Quirico D orcia - SS2 Cassia"
-  },
-  {
-   "id": "f166102ffbeb451c",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "problemi in area di servizio dalle 21:54 del 13 alle 06:00 del 14 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-13T20:55:00Z",
-   "lat": 40.9015,
-   "lon": 14.36915,
-   "da": "Vesuvio",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
-   "id": "f166102ffbeb451c",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "problemi in area di servizio dalle 21:54 del 13 alle 06:00 del 14 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-13T20:55:00Z",
-   "lat": 40.9015,
-   "lon": 14.36915,
-   "da": "Vesuvio",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "05a689015b13572b",
@@ -925,13 +936,6 @@
    "km": 14.4
   },
   {
-   "id": "dc31b1dfff81b74c",
-   "strada": "A21 Torino-Brescia",
-   "testo": "chiusura nodo causa lavori a Allacciamento A21-A1 in direzione Brescia",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T20:41:00Z"
-  },
-  {
    "id": "00664df576f1be5a",
    "strada": "SS715 NSA3 - Raccordo Siena-Bettolle",
    "testo": "mezzi spargisale in azione tra Svincolo Ruffolo e Svincolo Bettolle-A1-Raccordo Bettolle-Pg-SS327",
@@ -941,20 +945,6 @@
    "lon": 11.3748672,
    "da": "Ruffolo",
    "indicativo": true
-  },
-  {
-   "id": "2c6de3db1534cd79",
-   "strada": "A21 Torino-Brescia",
-   "testo": "chiusura nodo causa lavori a Allacciamento A21-A1 in direzione Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T20:39:00Z"
-  },
-  {
-   "id": "197736318c56513e",
-   "strada": "A21 Torino-Brescia",
-   "testo": "chiusura nodo causa lavori a Allacciamento A21-A1 in direzione Milano",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T20:38:00Z"
   },
   {
    "id": "647fa77621ef733e",
@@ -986,34 +976,6 @@
    "testo": "uscita chiusa causa lavori a Allacciamento A21 Torino-Brescia in direzione Milano",
    "tipo": "chiusura",
    "quando": "2026-12-13T20:19:00Z"
-  },
-  {
-   "id": "e4bab45cc4235014",
-   "strada": "A1 Milano-Bologna",
-   "testo": "uscita chiusa causa lavori dalle 21:06 del 13 alle 05:00 del 14 dicembre 2026 a Allacciamento Fiorenzuola in direzione da Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T20:08:00Z",
-   "lat": 44.95754,
-   "lon": 9.91092,
-   "da": "Fiorenzuola",
-   "dirlat": 41.913637,
-   "dirlon": 12.5208131,
-   "dir": "da Bologna"
-  },
-  {
-   "id": "24aca6d31d0c93a7",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 20:10 del 13 dicembre 2026 tra Svincolo Nocera Pagani e Svincolo Mercato S.Severino",
-   "tipo": "lavori",
-   "quando": "2026-12-13T19:12:00Z",
-   "lat": 40.78479,
-   "lon": 14.61874,
-   "da": "Nocera Pagani",
-   "lat2": 40.7831498,
-   "lon2": 14.7557301,
-   "a": "Mercato S.Severino",
-   "indicativo": true,
-   "km": 13.8
   },
   {
    "id": "e67474b4da1a39d9",
@@ -1127,6 +1089,48 @@
    "lon": 11.441254,
    "da": "Passo Di Pennes",
    "indicativo": true
+  },
+  {
+   "id": "80529ab39129553f",
+   "strada": "SS145 Sorrentina",
+   "testo": "tratto chiuso, divieto di circolazione dei mezzi pesanti dalle 17:00 del 13 dicembre 2026 alle 10:00 del 4 gennaio 2027 tra Incrocio Vico Equense e Incrocio Meta Di Sorrento",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T12:39:00Z",
+   "lat": 40.65661,
+   "lon": 14.42864,
+   "da": "Vico Equense",
+   "lat2": 40.6404275,
+   "lon2": 14.4161772,
+   "a": "Meta Di Sorrento",
+   "indicativo": true,
+   "km": 2.5
+  },
+  {
+   "id": "69941e346749acb2",
+   "strada": "A4 Torino-Milano",
+   "testo": "lavori a Svincolo Chivasso in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-13T08:57:00Z",
+   "lat": 45.22417,
+   "lon": 7.92465,
+   "da": "Chivasso",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "b28dcb5190850541",
+   "strada": "SS1 Via Aurelia",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 08:00 del 14 alle 17:00 del 22 dicembre 2026 tra Incrocio Ponte Carrodano - SS566 Diramazione Di Val Di Vara e Incrocio Mattarana",
+   "tipo": "lavori",
+   "quando": "2026-12-13T08:25:00Z"
+  },
+  {
+   "id": "19f6c1e6287a5fbc",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 08:00 del 17 alle 18:00 del 18 dicembre 2026 tra Incrocio Colle Di Boasi e Incrocio Laccio - SS226 Di Valle Scrivia",
+   "tipo": "lavori",
+   "quando": "2026-12-13T08:25:00Z"
   },
   {
    "id": "aspi557381",
@@ -6158,27 +6162,6 @@
    "km": 1.0
   },
   {
-   "id": "aspi495773",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Attigliano - Orvieto (dal km 464.0 al km 460.4) in direzione Milano: corsia unica (altre cause), limite 60 km/h · dal 13/12 20:00 al 14/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-13T19:00+00:00",
-   "fine": "2026-12-14T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.6308894900899,
-   "lon": 12.2297768261285,
-   "da": "Attigliano - Orvieto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.6617429018283,
-   "lon2": 12.2208049803818,
-   "km": 3.6,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi338335",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Rotatoria Palagianello - Taranto (dal km 739.9 al km 740.9) in direzione Taranto: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 14/12 06:00 al 14/12 17:00",
@@ -6530,48 +6513,6 @@
    "lat2": 44.7708805319599,
    "lon2": 8.66498311640037,
    "km": 1.0
-  },
-  {
-   "id": "aspi968485",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Fidenza - Allacciamento A1 A21 Fiorenzuola (dal km 76.6 al km 73.9) in direzione Milano: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 13/12 20:00 al 14/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-13T19:00+00:00",
-   "fine": "2026-12-14T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.9478288566027,
-   "lon": 9.94035349258769,
-   "da": "Fidenza - Allacciamento A1 A21 Fiorenzuola",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.9597870231942,
-   "lon2": 9.91228787597611,
-   "km": 2.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "aspi854078",
-   "strada": "A13 Bologna-Padova (Autostrade)",
-   "testo": "cantiere tra Rovigo - Boara (dal km 72.95 al km 74.8) in direzione Padova: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 13/12 21:00 al 14/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-13T20:00+00:00",
-   "fine": "2026-12-14T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.1030015475342,
-   "lon": 11.7551135248192,
-   "da": "Rovigo - Boara",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.1150244419297,
-   "lon2": 11.7654436686405,
-   "km": 1.8,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "aspi495959",
