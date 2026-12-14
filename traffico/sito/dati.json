@@ -1,19 +1,74 @@
 {
- "aggiornato": "2026-12-14T00:23+00:00",
+ "aggiornato": "2026-12-14T00:38+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (305 cantieri)",
-  "Francia": "ok (229 eventi)",
+  "Francia": "ok (225 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "0b0f602725836e45",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 800 m dopo Svincolo Niella Tanaro e 7,75 km prima di Svincolo Ceva in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-14T00:37:00Z",
+   "lat": 44.40517,
+   "lon": 7.93654,
+   "da": "Niella Tanaro",
+   "lat2": 44.37298,
+   "lon2": 8.04001,
+   "a": "Ceva",
+   "km": 10.8,
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "7065e02f64cf4be2",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 22:38 del 13 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Arona",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:35:00Z",
+   "lat": 44.7632379,
+   "lon": 8.647828,
+   "da": "Predosa-Bettole",
+   "lat2": 45.72778,
+   "lon2": 8.51624,
+   "a": "Arona",
+   "km": 129.3
+  },
+  {
+   "id": "4dd0707b71cc0919",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:35:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
+  {
+   "id": "ecf9c698fdb61d08",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 01:32 alle 02:17 del 14 dicembre 2026 tra Svincolo Genova Est e Allacciamento A7 Milano-Genova in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-14T00:33:00Z",
+   "lat": 44.43707,
+   "lon": 8.94385,
+   "da": "Genova Est",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
   {
    "id": "dba878fa820e3ad9",
    "strada": "A1 Roma-Napoli",
    "testo": "incidente dalle 00:22 del 14 dicembre 2026 tra Svincolo Colleferro e Svincolo Anagni - Fiuggi in direzione Napoli",
    "tipo": "incidente",
-   "quando": "2026-12-14T00:22:00Z",
+   "quando": "2026-12-14T00:30:00Z",
    "lat": 41.74908,
    "lon": 12.99594,
    "da": "Colleferro",
@@ -24,6 +79,37 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
+  },
+  {
+   "id": "049f4d6cacb1de00",
+   "strada": "SS172 Dei Trulli",
+   "testo": "traffico rallentato causa incidente a Incrocio Martina Franca - SS581 Di Massafra in direzione Incrocio Taranto - SS7 Appia",
+   "tipo": "incidente",
+   "quando": "2026-12-14T00:27:00Z",
+   "lat": 40.6903439,
+   "lon": 17.3824305,
+   "da": "Martina Franca - SS581 Di Massafra",
+   "indicativo": true,
+   "dirlat": 41.2904769,
+   "dirlon": 13.5323082,
+   "dir": "SS7 Appia"
+  },
+  {
+   "id": "8db6e0f5cfb9b3df",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicoli lenti dalle 01:21 del 14 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:23:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 16.0,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
   },
   {
    "id": "315d29bef6bfcca2",
@@ -72,20 +158,6 @@
    "lat": 45.85493,
    "lon": 8.53647,
    "da": "Carpugnino"
-  },
-  {
-   "id": "09afda6cec6bad8a",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "veicolo in avaria a Svincolo Valli Di Lanzo-Borgaro in direzione Allacciamento A32 Torino-Bardonecchia",
-   "tipo": "altro",
-   "quando": "2026-12-14T00:19:00Z",
-   "lat": 45.1551662,
-   "lon": 7.6550811,
-   "da": "Valli Di Lanzo-Borgaro",
-   "indicativo": true,
-   "dirlat": 45.078339,
-   "dirlon": 6.703205,
-   "dir": "Bardonecchia"
   },
   {
    "id": "14d4e00fb05a1d16",
@@ -229,23 +301,6 @@
    "indicativo": true
   },
   {
-   "id": "4a77bd69a34fea6a",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 00:53 alle 01:38 del 14 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-13T23:54:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 16.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "df263a2f0b5b1e5f",
    "strada": "A1 Milano-Bologna",
    "testo": "mezzi spargisale in azione dalle 18:05 del 13 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
@@ -258,16 +313,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 131.5
-  },
-  {
-   "id": "7c45638564bba958",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:38 del 13 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo SS33 Del Sempione",
-   "tipo": "altro",
-   "quando": "2026-12-13T23:50:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole"
   },
   {
    "id": "ac4c184208be0f34",
@@ -316,21 +361,6 @@
    "dirlat": 45.5801845,
    "dirlon": 11.5096396,
    "dir": "Tangenziale"
-  },
-  {
-   "id": "3bf1ddd8861a8223",
-   "strada": "A4 Venezia-Trieste",
-   "testo": "nebbia tra Svincolo Latisana e Svincolo S. Giorgio Di Nogaro",
-   "tipo": "meteo",
-   "quando": "2026-12-13T23:40:00Z",
-   "lat": 45.81809,
-   "lon": 13.02285,
-   "da": "Latisana",
-   "lat2": 45.8320236,
-   "lon2": 13.2111453,
-   "a": "S. Giorgio Di Nogaro",
-   "indicativo": true,
-   "km": 17.6
   },
   {
    "id": "cab902df84aafe19",
@@ -693,23 +723,6 @@
    "dir": "Milano"
   },
   {
-   "id": "15d27b922d785a00",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 22:22 del 13 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-13T21:28:00Z",
-   "lat": 42.27501,
-   "lon": 12.54327,
-   "da": "Ponzano Romano-Soratte",
-   "lat2": 42.38209,
-   "lon2": 12.47111,
-   "a": "Magliano Sabina",
-   "km": 16.0,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "3238ec5ee5f536e8",
    "strada": "SS231 Di S.Vittoria",
    "testo": "senso unico alternato causa lavori dalle 07:00 del 14 alle 18:00 del 21 dicembre 2026 tra Incrocio Ronchi e Incrocio Madonna Dell olmo - SS20 Del Col Di Tenda",
@@ -979,20 +992,6 @@
    "indicativo": true
   },
   {
-   "id": "70528919a0cfc916",
-   "strada": "A1 Firenze-Roma",
-   "testo": "mezzi spargisale in azione dalle 21:45 del 13 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Orte",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T20:47:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 85.7
-  },
-  {
    "id": "37c58b4de13a803d",
    "strada": "SS80 Var Teramo-Mare",
    "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 2 novembre 2026 alle 18:00 del 10 marzo 2027 tra Incrocio Teramo e Incrocio S.Nicolo A Tordino",
@@ -1097,28 +1096,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "5f251585dd94a982",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 21:03 alle 21:48 del 13 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise",
-   "tipo": "lavori",
-   "quando": "2026-12-13T20:05:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 41.9983273,
-   "lon2": 14.9939366,
-   "a": "Termoli-Molise",
-   "indicativo": true,
-   "km": 23.5
-  },
-  {
-   "id": "b0b35affcdca094b",
-   "strada": "A13 Raccordo Porto Garibaldi",
-   "testo": "mezzi spargisale in azione tra Svincolo Ferrara-SS 16 Adriatica e Svincolo A8 - Porto Garibaldi",
-   "tipo": "altro",
-   "quando": "2026-12-13T20:03:00Z"
-  },
-  {
    "id": "7658688eb1d2324a",
    "strada": "SS398 Via Val Di Cornia",
    "testo": "mezzi spargisale in azione tra Incrocio Monterotondo Maritt. - SS439 Sarzanese Val. e Incrocio Montegemoli",
@@ -1192,6 +1169,26 @@
    "a": "S.Giuliano",
    "indicativo": true,
    "km": 123.6
+  },
+  {
+   "id": "ab5eca264abfa2de",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pioggia dalle 15:33 del 13 dicembre 2026 tra Svincolo Chiusi-Chianciano e Allacciamento A24 Roma-Teramo",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T18:52:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano"
+  },
+  {
+   "id": "0ac12102e4b22f67",
+   "strada": "Tangenziale Est (RM)",
+   "testo": "chiusura notturna, galleria chiusa causa lavori dalle 22:00 del 14 alle 06:00 del 16 dicembre 2026 tra Incrocio Uscita A24 e Incrocio Uscita Via Batteria Nomentana",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T18:45:00Z",
+   "lat2": 41.9307,
+   "lon2": 12.5257,
+   "a": "Via Batteria Nomentana"
   },
   {
    "id": "aspi557381",
@@ -5915,11 +5912,11 @@
   {
    "id": "aspi1011742",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Sv. Ss33 Del Sempione - Svincolo Di Carpugnino (dal km 197.1 al km 187.0) in direzione Genova Voltri: deviazione a 1 corsia (transito te), limite 40 km/h · dal 13/12 21:51 al 14/12 04:00",
+   "testo": "cantiere tra Sv. Ss33 Del Sempione - Svincolo Di Carpugnino (dal km 197.1 al km 187.0) in direzione Genova Voltri: corsia unica (transito te), limite 40 km/h · dal 13/12 21:51 al 14/12 04:00",
    "tipo": "lavori",
    "inizio": "2026-12-13T20:51+00:00",
    "fine": "2026-12-14T03:00+00:00",
-   "corsie": "deviazione a 1 corsia",
+   "corsie": "corsia unica",
    "lat": 45.9528444291928,
    "lon": 8.42699086534703,
    "da": "Sv. Ss33 Del Sempione - Svincolo Di Carpugnino",
@@ -10388,32 +10385,6 @@
    "paese": "Francia"
   },
   {
-   "id": "1a6ea44434ff8b6c",
-   "strada": "A13 (Francia)",
-   "testo": "incidente dalle 22:33 del 13 dicembre 2026 · Su 0 m · 1633 m a nord di A13 / A12 · Direzione Paris (da Cherbourg)",
-   "tipo": "incidente",
-   "quando": "2026-12-13T22:34:04.231+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T22:33:41+01:00",
-   "fine": "",
-   "lat": 48.84716,
-   "lon": 2.07842,
-   "paese": "Francia"
-  },
-  {
-   "id": "8263d93e9402db73",
-   "strada": "N186 (Francia)",
-   "testo": "incidente dalle 23:08 del 13 dicembre 2026 · Su 0 m · Direzione Rocquencourt (A13) (da Le Petit-Clamart)",
-   "tipo": "incidente",
-   "quando": "2026-12-13T23:10:04.555+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T23:08:14+01:00",
-   "fine": "",
-   "lat": 48.75472,
-   "lon": 2.34734,
-   "paese": "Francia"
-  },
-  {
    "id": "79699e88c83ffdc8",
    "strada": "A660 (Francia)",
    "testo": "segnalazione dalle 22:12 del 13 dicembre 2026 · 3297 m a est di Facture - Mios · Direzione Arcachon (da Bordeaux)",
@@ -10440,55 +10411,29 @@
    "paese": "Francia"
   },
   {
-   "id": "c0b8843941d3a7c0",
-   "strada": "N88 (Francia)",
-   "testo": "incidente dalle 23:32 del 13 dicembre 2026 · 7376 m a nord di Monistrol-sur-Loire",
+   "id": "d215964a13b120a3",
+   "strada": "N137 (Francia)",
+   "testo": "incidente dalle 01:17 del 14 dicembre 2026 · 4706 m a sud di Le Moulin-Neuf · Fuori dalle corsie di marcia · Direzione Rennes (da Nantes)",
    "tipo": "incidente",
-   "quando": "2026-12-13T23:32:29.669+01:00",
+   "quando": "2026-12-14T01:17:28.930+01:00",
    "corsie": "",
-   "inizio": "2026-12-13T23:32:26.401000+01:00",
+   "inizio": "2026-12-14T01:17:26.832000+01:00",
    "fine": "",
-   "lat": 45.33011,
-   "lon": 4.24418,
+   "lat": 47.44768,
+   "lon": -1.6413,
    "paese": "Francia"
   },
   {
-   "id": "a7447a175149c3ac",
-   "strada": "A86 (Francia)",
-   "testo": "incidente dalle 23:55 del 13 dicembre 2026 · Su 0 m · 1485 m a sud di Fontenay centro - Le Perreux · Direzione Rueil-Malmaison (da Versailles)",
+   "id": "c324195c8c8eeff5",
+   "strada": "A104 (Francia)",
+   "testo": "incidente dalle 01:17 del 14 dicembre 2026 · Su 0 m · 225 m a nord di Parc dei Expositions · Fuori dalle corsie di marcia · Direzione Melun (A4) (da Roissy (A1))",
    "tipo": "incidente",
-   "quando": "2026-12-13T23:56:04.252+01:00",
+   "quando": "2026-12-14T01:18:03.726+01:00",
    "corsie": "",
-   "inizio": "2026-12-13T23:55:56+01:00",
+   "inizio": "2026-12-14T01:17:03+01:00",
    "fine": "",
-   "lat": 48.83857,
-   "lon": 2.4938,
-   "paese": "Francia"
-  },
-  {
-   "id": "c5b982d83822ff6d",
-   "strada": "N154 (Francia)",
-   "testo": "incidente dalle 23:33 del 13 dicembre 2026 · 1346 m a sud di Berchères-Saint-Germain · Fuori dalle corsie di marcia · Direzione A13 (da A10)",
-   "tipo": "incidente",
-   "quando": "2026-12-14T00:06:10.521+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T23:33:50.984000+01:00",
-   "fine": "",
-   "lat": 48.52078,
-   "lon": 1.45787,
-   "paese": "Francia"
-  },
-  {
-   "id": "318861548c2dfe0f",
-   "strada": "A84 (Francia)",
-   "testo": "incidente dalle 00:15 del 14 dicembre 2026 · 8129 m a nord di area di servizio di Villedieu-les-Poëles · Fuori dalle corsie di marcia · Direzione Rennes (da Caen)",
-   "tipo": "incidente",
-   "quando": "2026-12-14T00:15:15.581+01:00",
-   "corsie": "",
-   "inizio": "2026-12-14T00:15:12.936000+01:00",
-   "fine": "",
-   "lat": 48.81004,
-   "lon": -1.25683,
+   "lat": 48.9674,
+   "lon": 2.51069,
    "paese": "Francia"
   }
  ]
