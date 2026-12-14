@@ -1,13 +1,59 @@
 {
- "aggiornato": "2026-12-14T01:23+00:00",
+ "aggiornato": "2026-12-14T01:38+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (312 cantieri)",
-  "Francia": "ok (225 eventi)",
+  "Francia": "ok (230 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e144b583a0807f72",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "incidente dalle 02:35 del 14 dicembre 2026 a Svincolo Castellammare Di Stabia in direzione da Salerno",
+   "tipo": "incidente",
+   "quando": "2026-12-14T01:36:00Z",
+   "lat": 40.74111,
+   "lon": 14.48306,
+   "da": "Castellammare Di Stabia",
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "da Salerno"
+  },
+  {
+   "id": "268af2ca4480795e",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "veicolo fermo o in avaria dalle 02:25 del 14 dicembre 2026 tra Svincolo Castelletto Ticino e Allacciamento A26 Ge Voltri-Gravellona T. in direzione A26 Genova Voltri-Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-14T01:29:00Z",
+   "lat": 45.70075,
+   "lon": 8.60839,
+   "da": "Castelletto Ticino",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "eaaff80158ce66c7",
+   "strada": "A13 Bologna-Padova",
+   "testo": "mezzi spargisale in azione dalle 02:02 del 14 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Rovigo Sud - Villa Marzana",
+   "tipo": "altro",
+   "quando": "2026-12-14T01:26:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud"
+  },
+  {
+   "id": "537dcf54a1903de9",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 02:00 del 14 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Rovigo Sud - Villa Marzana",
+   "tipo": "meteo",
+   "quando": "2026-12-14T01:24:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud"
+  },
   {
    "id": "ae94657a5a4fb5eb",
    "strada": "A7 Milano-Genova",
@@ -108,34 +154,6 @@
    "lon2": 11.82524,
    "a": "Civitavecchia Sud",
    "km": 12.2
-  },
-  {
-   "id": "4d942bf551bd37c1",
-   "strada": "A13 Bologna-Padova",
-   "testo": "mezzi spargisale in azione dalle 02:02 del 14 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Occhiobello",
-   "tipo": "altro",
-   "quando": "2026-12-14T01:03:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "km": 17.5
-  },
-  {
-   "id": "259db7ea230b72f6",
-   "strada": "A13 Bologna-Padova",
-   "testo": "nebbia a banchi dalle 02:00 del 14 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Occhiobello",
-   "tipo": "meteo",
-   "quando": "2026-12-14T01:02:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "km": 17.5
   },
   {
    "id": "cf860604c66cdf28",
@@ -348,23 +366,6 @@
    "lon2": 14.32127,
    "a": "Napoli Nord",
    "km": 128.0
-  },
-  {
-   "id": "d06dcbd87c6d60d1",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "mezzi spargisale in azione dalle 01:10 del 14 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
-   "tipo": "altro",
-   "quando": "2026-12-14T00:12:00Z"
-  },
-  {
-   "id": "84dfcab622914d26",
-   "strada": "A1 Roma-Napoli",
-   "testo": "mezzi spargisale in azione dalle 22:03 del 13 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Ceprano",
-   "tipo": "altro",
-   "quando": "2026-12-14T00:10:00Z",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano"
   },
   {
    "id": "deb451ea8c2b5ef4",
@@ -599,17 +600,6 @@
    "dir": "Genova"
   },
   {
-   "id": "96dbf2b7f758b80c",
-   "strada": "SS73 Senese Aretina",
-   "testo": "mezzi spargisale in azione tra 513 m dopo Incrocio Colonna Di Grillo - Raccordo Si-Bettolle e 18,353 km prima di Incrocio Le Ville",
-   "tipo": "altro",
-   "quando": "2026-12-13T22:07:00Z",
-   "lat2": 43.4843611,
-   "lon2": 12.0759952,
-   "a": "Le Ville",
-   "indicativo": true
-  },
-  {
    "id": "b49b2fc01c7fef6c",
    "strada": "A12 Genova-Rosignano",
    "testo": "area di servizio chiusa causa tratto chiuso dalle 23:01 del 13 alle 06:00 del 14 dicembre 2026 a Area di servizio Sant Ilario in direzione Livorno",
@@ -621,17 +611,6 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
-  },
-  {
-   "id": "60204844bc40798c",
-   "strada": "SS679 Raccordo Autostra del Arezzo Battifolle - NSA5",
-   "testo": "mezzi spargisale in azione tra Incrocio Arezzo e Incrocio A1 - Uscita Arezzo",
-   "tipo": "altro",
-   "quando": "2026-12-13T22:05:00Z",
-   "lat": 43.5171442,
-   "lon": 11.7639282,
-   "da": "Arezzo",
-   "indicativo": true
   },
   {
    "id": "5a0188a97a18ef0a",
@@ -742,24 +721,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "3c3efdafe2d2ea37",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 22:27 alle 23:12 del 13 dicembre 2026 tra Svincolo Vignole Borbera e Svincolo Serravalle Scrivia in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-13T21:28:00Z",
-   "lat": 44.7099475,
-   "lon": 8.8912621,
-   "da": "Vignole Borbera",
-   "lat2": 44.7255798,
-   "lon2": 8.8547001,
-   "a": "Serravalle Scrivia",
-   "indicativo": true,
-   "km": 4.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "3238ec5ee5f536e8",
@@ -1180,6 +1141,44 @@
    "a": "Mercato S.Severino",
    "indicativo": true,
    "km": 13.8
+  },
+  {
+   "id": "e67474b4da1a39d9",
+   "strada": "A1 Milano-Bologna",
+   "testo": "area di servizio chiusa causa lavori dalle 19:56 del 13 alle 05:00 del 14 dicembre 2026 a Area di servizio Arda in direzione Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T18:57:00Z",
+   "lat": 44.96158,
+   "lon": 9.9081,
+   "da": "Arda",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "fbae9f9d6e31e917",
+   "strada": "SS10 Padana Inferiore",
+   "testo": "mezzi spargisale in azione tra 4,67 km dopo Incrocio Alessandria e 4,843 km prima di Incrocio S.Giuliano",
+   "tipo": "altro",
+   "quando": "2026-12-13T18:53:00Z",
+   "lat": 44.92421,
+   "lon": 8.69971,
+   "da": "Alessandria",
+   "lat2": 45.0705789,
+   "lon2": 9.9935058,
+   "a": "S.Giuliano",
+   "indicativo": true,
+   "km": 123.6
+  },
+  {
+   "id": "ab5eca264abfa2de",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pioggia dalle 15:33 del 13 dicembre 2026 tra Svincolo Chiusi-Chianciano e Allacciamento A24 Roma-Teramo",
+   "tipo": "chiusura",
+   "quando": "2026-12-13T18:52:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano"
   },
   {
    "id": "aspi557381",
@@ -10451,19 +10450,6 @@
    "paese": "Francia"
   },
   {
-   "id": "0ea749b8ddb853a2",
-   "strada": "A68 (Francia)",
-   "testo": "segnalazione dalle 14:09 del 13 dicembre 2026 · 587 m a est di Gaillac · Fuori dalle corsie di marcia · Direzione Toulouse (da Albi)",
-   "tipo": "altro",
-   "quando": "2026-12-13T14:09:19.372+01:00",
-   "corsie": "",
-   "inizio": "2026-12-13T14:09:16.799000+01:00",
-   "fine": "",
-   "lat": 43.88061,
-   "lon": 1.91127,
-   "paese": "Francia"
-  },
-  {
    "id": "62d706bb4c0c9fd0",
    "strada": "Strada (Francia)",
    "testo": "lavori dalle 17:41 del 13 dicembre 2026 · 2547 m a sud di area di servizio del Canal dell’Est · Fuori dalle corsie di marcia · GE_DIRE/Service regionale di gestione Grand Est (SREX)/District Nancy/CEI Fléville · Su rampa di entrata · Direzione Nancy (da Flavigny)",
@@ -10567,6 +10553,84 @@
    "fine": "",
    "lat": 48.9674,
    "lon": 2.51069,
+   "paese": "Francia"
+  },
+  {
+   "id": "5852f90101266138",
+   "strada": "A620 (Francia)",
+   "testo": "incidente dalle 01:53 del 14 dicembre 2026 · 1125 m a sud di i Minimes · Direzione Toulouse nord (da Toulouse sud)",
+   "tipo": "incidente",
+   "quando": "2026-12-14T01:53:59.821+01:00",
+   "corsie": "",
+   "inizio": "2026-12-14T01:53:56.893000+01:00",
+   "fine": "",
+   "lat": 43.6133,
+   "lon": 1.41782,
+   "paese": "Francia"
+  },
+  {
+   "id": "efa04b79ff5aff20",
+   "strada": "A7 (Francia)",
+   "testo": "incidente dalle 01:53 del 14 dicembre 2026 · 372 m a nord di Vitrolles · Fuori dalle corsie di marcia · Direzione Marseille (da Lyon)",
+   "tipo": "incidente",
+   "quando": "2026-12-14T01:54:01.635+01:00",
+   "corsie": "",
+   "inizio": "2026-12-14T01:53:54.995000+01:00",
+   "fine": "",
+   "lat": 43.45545,
+   "lon": 5.23635,
+   "paese": "Francia"
+  },
+  {
+   "id": "a0200f7dc1d942a8",
+   "strada": "A50 (Francia)",
+   "testo": "incidente dalle 00:21 del 14 dicembre 2026 · 1362 m a ovest di area di servizio di La Pomme · Direzione Toulon (da Marseille)",
+   "tipo": "incidente",
+   "quando": "2026-12-14T01:54:05.369+01:00",
+   "corsie": "",
+   "inizio": "2026-12-14T00:21:30.443000+01:00",
+   "fine": "",
+   "lat": 43.28807,
+   "lon": 5.44219,
+   "paese": "Francia"
+  },
+  {
+   "id": "95f0b48cf076ff34",
+   "strada": "A75 (Francia)",
+   "testo": "segnalazione dalle 01:57 del 14 dicembre 2026 · Sanglier · 761 m a nord di area di servizio di Cézallier · Direzione Béziers (da Clermont-Ferrand)",
+   "tipo": "altro",
+   "quando": "2026-12-14T01:57:53.215+01:00",
+   "corsie": "",
+   "inizio": "2026-12-14T01:57:49.839000+01:00",
+   "fine": "",
+   "lat": 45.47829,
+   "lon": 3.24598,
+   "paese": "Francia"
+  },
+  {
+   "id": "f2420256343d78d0",
+   "strada": "Strada (Francia)",
+   "testo": "incidente dalle 02:08 del 14 dicembre 2026 · RN201 VL en panne su la rampa di uscita n. 19 en direzione di Grenoble · 62 m a ovest di La Ravoire · Su rampa di uscita · Direzione Chambéry (da Montmélian)",
+   "tipo": "incidente",
+   "quando": "2026-12-14T02:08:20.495+01:00",
+   "corsie": "",
+   "inizio": "2026-12-14T02:08:18.079000+01:00",
+   "fine": "",
+   "lat": 45.56171,
+   "lon": 5.94856,
+   "paese": "Francia"
+  },
+  {
+   "id": "b52d372587809c31",
+   "strada": "A4 (Francia)",
+   "testo": "incidente dalle 02:15 del 14 dicembre 2026 · Su 0 m · 398 m a est di Champigny - Le Tremblay · Direzione Paris (da Strasbourg)",
+   "tipo": "incidente",
+   "quando": "2026-12-14T02:16:03.623+01:00",
+   "corsie": "",
+   "inizio": "2026-12-14T02:15:14+01:00",
+   "fine": "",
+   "lat": 48.8291,
+   "lon": 2.50016,
    "paese": "Francia"
   }
  ]
