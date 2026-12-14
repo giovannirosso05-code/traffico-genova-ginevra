@@ -1,13 +1,99 @@
 {
- "aggiornato": "2026-12-14T00:38+00:00",
+ "aggiornato": "2026-12-14T00:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (305 cantieri)",
+  "Autostrade (cantieri)": "ok (304 cantieri)",
   "Francia": "ok (225 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "cacb55f6306d676b",
+   "strada": "SS172 Dei Trulli",
+   "testo": "tratto chiuso causa incidente tra Incrocio Locorotondo - SS172 Diramazione Dei Trulli e Incrocio Martina Franca - SS581 Di Massafra",
+   "tipo": "chiusura",
+   "quando": "2026-12-14T00:51:00Z",
+   "lat2": 40.6903439,
+   "lon2": 17.3824305,
+   "a": "Martina Franca - SS581 Di Massafra",
+   "indicativo": true
+  },
+  {
+   "id": "15c9dc9a9779ddee",
+   "strada": "SS76 Della Val D esino",
+   "testo": "veicolo in avaria a Galleria Galleria Monticelli in direzione Incrocio Ponte S. Giovanni - SS3 Flaminia",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:51:00Z"
+  },
+  {
+   "id": "5c542aa567eb91e0",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "perdita di carico dalle 01:48 del 14 dicembre 2026 tra Svincolo Genova Pegli e Svincolo Genova Voltri in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:50:00Z",
+   "lat": 44.42974,
+   "lon": 8.8215,
+   "da": "Genova Pegli",
+   "lat2": 44.40726,
+   "lon2": 8.9338624,
+   "a": "Genova Voltri",
+   "indicativo": true,
+   "km": 11.1,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "d0bd73cb3335a677",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Pontevico Robecco e Svincolo Brescia Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-14T00:46:00Z",
+   "lat": 45.26936,
+   "lon": 10.12846,
+   "da": "Pontevico Robecco",
+   "lat2": 45.46744,
+   "lon2": 10.21971,
+   "a": "Brescia Sud",
+   "km": 27.8
+  },
+  {
+   "id": "9898ce13f33ed912",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:45:00Z"
+  },
+  {
+   "id": "dcc2ae0db981da89",
+   "strada": "SS647 Fondo Valle Del Biferno",
+   "testo": "mezzi spargisale in azione tra Incrocio Boiano - SS17 Dell app. Abruz. E Appulo Sann. e Incrocio Staz. Di Guglionesi - SS87 Sannitica",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:43:00Z",
+   "lat2": 41.9320153,
+   "lon2": 14.9861424,
+   "a": "Staz. Di Guglionesi - SS87 Sannitica",
+   "indicativo": true
+  },
+  {
+   "id": "afd659108da12ba2",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,654 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:41:00Z",
+   "lat": 41.644911,
+   "lon": 14.2140588,
+   "da": "Valico Del Macerone",
+   "indicativo": true
+  },
+  {
+   "id": "1aad69104440026c",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 28 m dopo Incrocio Ponte Zittola - SS83 Marsicana e 2,927 km prima di Incrocio Isernia (tangenziale)",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:39:00Z"
+  },
   {
    "id": "0b0f602725836e45",
    "strada": "A6 Torino-Savona",
@@ -62,54 +148,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "dba878fa820e3ad9",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 00:22 del 14 dicembre 2026 tra Svincolo Colleferro e Svincolo Anagni - Fiuggi in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-14T00:30:00Z",
-   "lat": 41.74908,
-   "lon": 12.99594,
-   "da": "Colleferro",
-   "lat2": 41.72172,
-   "lon2": 13.11652,
-   "a": "Anagni - Fiuggi",
-   "km": 12.5,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "049f4d6cacb1de00",
-   "strada": "SS172 Dei Trulli",
-   "testo": "traffico rallentato causa incidente a Incrocio Martina Franca - SS581 Di Massafra in direzione Incrocio Taranto - SS7 Appia",
-   "tipo": "incidente",
-   "quando": "2026-12-14T00:27:00Z",
-   "lat": 40.6903439,
-   "lon": 17.3824305,
-   "da": "Martina Franca - SS581 Di Massafra",
-   "indicativo": true,
-   "dirlat": 41.2904769,
-   "dirlon": 13.5323082,
-   "dir": "SS7 Appia"
-  },
-  {
-   "id": "8db6e0f5cfb9b3df",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicoli lenti dalle 01:21 del 14 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-14T00:23:00Z",
-   "lat": 42.27501,
-   "lon": 12.54327,
-   "da": "Ponzano Romano-Soratte",
-   "lat2": 42.38209,
-   "lon2": 12.47111,
-   "a": "Magliano Sabina",
-   "km": 16.0,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "315d29bef6bfcca2",
@@ -243,19 +281,6 @@
    "quando": "2026-12-14T00:05:00Z"
   },
   {
-   "id": "01f6552637a44c73",
-   "strada": "SS162 Della Valle Caudina",
-   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Frattamaggiore in direzione Incrocio Arienzo - SS7 Appia",
-   "tipo": "code",
-   "quando": "2026-12-14T00:05:00Z",
-   "lat": 40.93294,
-   "lon": 14.2817,
-   "da": "Frattamaggiore",
-   "dirlat": 41.2904769,
-   "dirlon": 13.5323082,
-   "dir": "SS7 Appia"
-  },
-  {
    "id": "e64f3ede0fb59d31",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 4,177 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e Incrocio Navelli - SS153 Della Valle Del Tirino",
@@ -313,23 +338,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 131.5
-  },
-  {
-   "id": "ac4c184208be0f34",
-   "strada": "A1 Milano-Bologna",
-   "testo": "incidente dalle 00:17 del 14 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-13T23:47:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 16.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "86890c099b3c30d8",
@@ -404,13 +412,6 @@
    "lon2": 14.0671779,
    "a": "Roccaraso - SS84 Frentana",
    "indicativo": true
-  },
-  {
-   "id": "087cc487bf38b023",
-   "strada": "SS76 Della Val D esino",
-   "testo": "corsia chiusa causa veicolo in avaria a Galleria Galleria Monticelli in direzione Incrocio Ponte S. Giovanni - SS3 Flaminia",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T23:09:00Z"
   },
   {
    "id": "1388ac92cdfb731d",
@@ -1169,26 +1170,6 @@
    "a": "S.Giuliano",
    "indicativo": true,
    "km": 123.6
-  },
-  {
-   "id": "ab5eca264abfa2de",
-   "strada": "A1 Roma-Napoli",
-   "testo": "pioggia dalle 15:33 del 13 dicembre 2026 tra Svincolo Chiusi-Chianciano e Allacciamento A24 Roma-Teramo",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T18:52:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano"
-  },
-  {
-   "id": "0ac12102e4b22f67",
-   "strada": "Tangenziale Est (RM)",
-   "testo": "chiusura notturna, galleria chiusa causa lavori dalle 22:00 del 14 alle 06:00 del 16 dicembre 2026 tra Incrocio Uscita A24 e Incrocio Uscita Via Batteria Nomentana",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T18:45:00Z",
-   "lat2": 41.9307,
-   "lon2": 12.5257,
-   "a": "Via Batteria Nomentana"
   },
   {
    "id": "aspi557381",
@@ -6050,11 +6031,11 @@
   {
    "id": "aspi557024",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Vasto Sud - Termoli-Molise (dal km 472.1 al km 476.1) in direzione Taranto: corsia unica (segnaletica orizzontale), limite 40 km/h · dal 13/12 22:00 al 15/12 22:00",
+   "testo": "cantiere tra Vasto Sud - Termoli-Molise (dal km 472.1 al km 476.1) in direzione Taranto: deviazione a 1 corsia (segnaletica orizzontale), limite 40 km/h · dal 13/12 22:00 al 15/12 22:00",
    "tipo": "lavori",
    "inizio": "2026-12-13T21:00+00:00",
    "fine": "2026-12-15T21:00+00:00",
-   "corsie": "corsia unica",
+   "corsie": "deviazione a 1 corsia",
    "lat": 42.0018744382855,
    "lon": 14.9731467959672,
    "da": "Vasto Sud - Termoli-Molise",
@@ -6190,27 +6171,6 @@
    "lat2": 42.448563120354,
    "lon2": 12.4134294134186,
    "km": 1.2,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "aspi854951",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Terre Di Canossa - Campegine - Terre Di Canossa - Campegine (dal km 120.5 al km 122.2) in direzione Napoli: riduzione a 2 corsie (ripristino a seguito incidente), limite 90 km/h · dal 13/12 21:00 al 14/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-13T20:00+00:00",
-   "fine": "2026-12-14T04:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.8004298179479,
-   "lon": 10.4495791173731,
-   "da": "Terre Di Canossa - Campegine - Terre Di Canossa - Campegine",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.7934963696083,
-   "lon2": 10.4656336446375,
-   "km": 1.7,
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
