@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T00:53+00:00",
+ "aggiornato": "2026-12-14T01:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,86 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "eb60976ee32ec9bc",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "personale su strada dalle 02:04 del 14 dicembre 2026 tra Svincolo S.Severa-S.Marinella e Svincolo Civitavecchia Sud",
+   "tipo": "altro",
+   "quando": "2026-12-14T01:05:00Z",
+   "lat": 42.03539,
+   "lon": 11.94533,
+   "da": "S.Severa-S.Marinella",
+   "lat2": 42.05639,
+   "lon2": 11.82524,
+   "a": "Civitavecchia Sud",
+   "km": 12.2
+  },
+  {
+   "id": "4d942bf551bd37c1",
+   "strada": "A13 Bologna-Padova",
+   "testo": "mezzi spargisale in azione dalle 02:02 del 14 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Occhiobello",
+   "tipo": "altro",
+   "quando": "2026-12-14T01:03:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.92331,
+   "lon2": 11.59147,
+   "a": "Occhiobello",
+   "km": 17.5
+  },
+  {
+   "id": "259db7ea230b72f6",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 02:00 del 14 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Occhiobello",
+   "tipo": "meteo",
+   "quando": "2026-12-14T01:02:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.92331,
+   "lon2": 11.59147,
+   "a": "Occhiobello",
+   "km": 17.5
+  },
+  {
+   "id": "cf860604c66cdf28",
+   "strada": "A7 Milano-Genova",
+   "testo": "personale su strada causa lavori dalle 02:01 alle 02:46 del 14 dicembre 2026 tra Svincolo Vignole Borbera e Svincolo Isola Del Cantone in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-14T01:02:00Z",
+   "lat": 44.7099475,
+   "lon": 8.8912621,
+   "da": "Vignole Borbera",
+   "lat2": 44.64092,
+   "lon2": 8.95535,
+   "a": "Isola Del Cantone",
+   "indicativo": true,
+   "km": 11.0,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "2d1ce4fa784e0518",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "incidente a Incrocio Mont Jovet in direzione Incrocio Piccolo S.Bernardo/Confine Con La Francia",
+   "tipo": "incidente",
+   "quando": "2026-12-14T00:57:00Z"
+  },
+  {
+   "id": "9ed300f8643e69a0",
+   "strada": "TG-CT Tangenziale Di Catania",
+   "testo": "traffico rallentato causa incidente a Svincolo Misterbianco - SS121 Catanese in direzione Svincolo Simeto - SS114",
+   "tipo": "incidente",
+   "quando": "2026-12-14T00:55:00Z",
+   "lat": 37.5200365,
+   "lon": 14.9981533,
+   "da": "Misterbianco - SS121 Catanese",
+   "dirlat": 37.3718049,
+   "dirlon": 15.0808081,
+   "dir": "SS114"
+  },
   {
    "id": "cacb55f6306d676b",
    "strada": "SS172 Dei Trulli",
@@ -18,13 +98,6 @@
    "lon2": 17.3824305,
    "a": "Martina Franca - SS581 Di Massafra",
    "indicativo": true
-  },
-  {
-   "id": "15c9dc9a9779ddee",
-   "strada": "SS76 Della Val D esino",
-   "testo": "veicolo in avaria a Galleria Galleria Monticelli in direzione Incrocio Ponte S. Giovanni - SS3 Flaminia",
-   "tipo": "altro",
-   "quando": "2026-12-14T00:51:00Z"
   },
   {
    "id": "5c542aa567eb91e0",
@@ -198,23 +271,6 @@
    "da": "Carpugnino"
   },
   {
-   "id": "14d4e00fb05a1d16",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 01:02 del 14 dicembre 2026 tra Svincolo Anagni - Fiuggi e Svincolo Ferentino in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-14T00:16:00Z",
-   "lat": 41.72172,
-   "lon": 13.11652,
-   "da": "Anagni - Fiuggi",
-   "lat2": 41.64453,
-   "lon2": 13.25583,
-   "a": "Ferentino",
-   "km": 17.3,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "1a4933cb710ef665",
    "strada": "A1 Roma-Napoli",
    "testo": "pioggia dalle 01:13 del 14 dicembre 2026 tra Barriera Di Napoli Nord e Allacciamento A3 Napoli-Salerno",
@@ -255,13 +311,6 @@
    "testo": "mezzi spargisale in azione dalle 01:10 del 14 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
    "tipo": "altro",
    "quando": "2026-12-14T00:12:00Z"
-  },
-  {
-   "id": "ed713d4827c5a7a7",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "mezzi spargisale in azione dalle 01:09 del 14 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
-   "tipo": "altro",
-   "quando": "2026-12-14T00:11:00Z"
   },
   {
    "id": "84dfcab622914d26",
@@ -396,13 +445,6 @@
    "quando": "2026-12-13T23:36:00Z"
   },
   {
-   "id": "18f118d548dff380",
-   "strada": "SS26 Della Valle D aosta",
-   "testo": "corsia chiusa causa incidente a Incrocio Mont Jovet",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T23:19:00Z"
-  },
-  {
    "id": "382a3abba441880c",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -412,16 +454,6 @@
    "lon2": 14.0671779,
    "a": "Roccaraso - SS84 Frentana",
    "indicativo": true
-  },
-  {
-   "id": "1388ac92cdfb731d",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 00:06 alle 00:51 del 14 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Palma Campania",
-   "tipo": "lavori",
-   "quando": "2026-12-13T23:07:00Z",
-   "lat2": 40.8455,
-   "lon2": 14.54639,
-   "a": "Palma Campania"
   },
   {
    "id": "182151a805dd4e9e",
@@ -521,23 +553,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "b4809c85c5c621dc",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "veicolo fermo o in avaria dalle 23:10 del 13 dicembre 2026 tra Svincolo Civitavecchia Sud e Svincolo S.Severa-S.Marinella in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-13T22:13:00Z",
-   "lat": 42.05639,
-   "lon": 11.82524,
-   "da": "Civitavecchia Sud",
-   "lat2": 42.03539,
-   "lon2": 11.94533,
-   "a": "S.Severa-S.Marinella",
-   "km": 12.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "96dbf2b7f758b80c",
