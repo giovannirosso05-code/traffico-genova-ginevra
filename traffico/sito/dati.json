@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T23:53+00:00",
+ "aggiornato": "2026-12-14T00:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,118 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "deb451ea8c2b5ef4",
+   "strada": "SS153 Della Valle Del Tirino",
+   "testo": "mezzi spargisale in azione tra Incrocio Staz. Bussi Sul Tirino - SS5 Tiburtina Val. e 158 m prima di Incrocio Navelli - SS17 Dell appen. Abruzzese",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:05:00Z"
+  },
+  {
+   "id": "01f6552637a44c73",
+   "strada": "SS162 Della Valle Caudina",
+   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Frattamaggiore in direzione Incrocio Arienzo - SS7 Appia",
+   "tipo": "code",
+   "quando": "2026-12-14T00:05:00Z",
+   "lat": 40.93294,
+   "lon": 14.2817,
+   "da": "Frattamaggiore",
+   "dirlat": 41.2904769,
+   "dirlon": 13.5323082,
+   "dir": "SS7 Appia"
+  },
+  {
+   "id": "e64f3ede0fb59d31",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 4,177 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e Incrocio Navelli - SS153 Della Valle Del Tirino",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:05:00Z",
+   "lat2": 42.2422111,
+   "lon2": 13.7370477,
+   "a": "Navelli - SS153 Della Valle Del Tirino"
+  },
+  {
+   "id": "26dbc6761a652add",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 01:02 del 14 dicembre 2026 tra Svincolo Ferentino e Svincolo Frosinone in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-14T00:03:00Z",
+   "lat": 41.64453,
+   "lon": 13.25583,
+   "da": "Ferentino",
+   "lat2": 41.6187,
+   "lon2": 13.31508,
+   "a": "Frosinone",
+   "km": 6.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "4ad5e45aeaafe493",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "tratto chiuso causa trasporto eccezionale dalle 01:02 alle 04:00 del 14 dicembre 2026 tra Svincolo Chiavari e Svincolo Sestri Levante in direzione Livorno",
+   "tipo": "chiusura",
+   "quando": "2026-12-14T00:02:00Z",
+   "lat": 44.32817,
+   "lon": 9.31866,
+   "da": "Chiavari",
+   "lat2": 44.27368,
+   "lon2": 9.42238,
+   "a": "Sestri Levante",
+   "km": 12.3,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "e7b021399f261522",
+   "strada": "RA02 Raccordo Autostradale Salerno-Avellino",
+   "testo": "lavori di manutenzione a Svincolo Avellino-SS7bis Terra Di Lavoro in direzione Avellino",
+   "tipo": "lavori",
+   "quando": "2026-12-14T00:01:00Z"
+  },
+  {
+   "id": "69bee6148362dc2d",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 1,84 km dopo Incrocio Rocca Di Corno e 2,912 km prima di Incrocio L aquila - SS615 Di Monte Luco",
+   "tipo": "altro",
+   "quando": "2026-12-13T23:59:00Z",
+   "lat": 42.3484296,
+   "lon": 13.3955102,
+   "da": "Rocca Di Corno",
+   "indicativo": true
+  },
+  {
+   "id": "d3f50c2ebc9825a8",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada causa lavori dalle 23:56 del 13 alle 01:39 del 14 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Occhiobello in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-13T23:55:00Z",
+   "lat2": 44.92331,
+   "lon2": 11.59147,
+   "a": "Occhiobello",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "4a77bd69a34fea6a",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 00:53 alle 01:38 del 14 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-13T23:54:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "km": 16.7,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
   {
    "id": "df263a2f0b5b1e5f",
    "strada": "A1 Milano-Bologna",
@@ -21,20 +133,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 131.5
-  },
-  {
-   "id": "fde89bcd5f54ebd9",
-   "strada": "A90-GRA Appia-Aurelia",
-   "testo": "veicolo in avaria a Svincolo 24: Via Ardeatina in direzione Appia",
-   "tipo": "altro",
-   "quando": "2026-12-13T23:51:00Z",
-   "lat": 41.467949,
-   "lon": 12.6095076,
-   "da": "24: Via Ardeatina",
-   "indicativo": true,
-   "dirlat": 41.1229038,
-   "dirlon": 13.9050383,
-   "dir": "Appia"
   },
   {
    "id": "7c45638564bba958",
@@ -213,23 +311,6 @@
    "a": "Palma Campania"
   },
   {
-   "id": "acfd94af263fe6bc",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 00:02 del 14 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Tagliacozzo in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-13T23:05:00Z",
-   "lat": 42.08735,
-   "lon": 13.05826,
-   "da": "Carsoli-Oricola",
-   "lat2": 42.13652,
-   "lon2": 13.14214,
-   "a": "Tagliacozzo",
-   "km": 10.6,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "1a4a027ad7c7542c",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "veicolo fermo o in avaria dalle 23:48 del 13 dicembre 2026 tra Svincolo Vomero e Svincolo Camaldoli in direzione allacciamento diramazione Capodichino",
@@ -242,20 +323,6 @@
    "lon2": 14.22056,
    "a": "Camaldoli",
    "km": 1.4
-  },
-  {
-   "id": "f24e2c6e75d93fa3",
-   "strada": "A1 Firenze-Roma",
-   "testo": "mezzi spargisale in azione dalle 23:55 del 13 dicembre 2026 tra Svincolo Calenzano-Sesto Fiorentino e Svincolo Valdarno",
-   "tipo": "altro",
-   "quando": "2026-12-13T22:57:00Z",
-   "lat": 43.84936,
-   "lon": 11.17125,
-   "da": "Calenzano-Sesto Fiorentino",
-   "lat2": 43.54707,
-   "lon2": 11.55982,
-   "a": "Valdarno",
-   "km": 55.1
   },
   {
    "id": "182151a805dd4e9e",
@@ -275,24 +342,18 @@
    "dir": "Firenze"
   },
   {
-   "id": "117b60b97436f9b5",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada causa lavori dalle 23:56 del 13 alle 00:41 del 14 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Occhiobello in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-13T22:57:00Z",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "b35c91a177883221",
-   "strada": "SS9 Via Emilia",
-   "testo": "mezzi spargisale in azione tra 2,643 km dopo Incrocio Piacenza - SS10 Padana Inferiore e 2,497 km prima di Incrocio Variante Di Guardamiglio",
+   "id": "f24e2c6e75d93fa3",
+   "strada": "A1 Firenze-Roma",
+   "testo": "mezzi spargisale in azione dalle 23:55 del 13 dicembre 2026 tra Svincolo Calenzano-Sesto Fiorentino e Svincolo Valdarno",
    "tipo": "altro",
-   "quando": "2026-12-13T22:55:00Z"
+   "quando": "2026-12-13T22:57:00Z",
+   "lat": 43.84936,
+   "lon": 11.17125,
+   "da": "Calenzano-Sesto Fiorentino",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 55.1
   },
   {
    "id": "4665ecd462238cec",
@@ -310,23 +371,6 @@
    "dirlat": 44.2334238,
    "dirlon": 8.2525727,
    "dir": "Savona"
-  },
-  {
-   "id": "2a57c07a55737c06",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 23:35 del 13 alle 00:20 del 14 dicembre 2026 tra Svincolo Rapallo e Svincolo Chiavari in direzione Livorno",
-   "tipo": "lavori",
-   "quando": "2026-12-13T22:37:00Z",
-   "lat": 44.35961,
-   "lon": 9.20682,
-   "da": "Rapallo",
-   "lat2": 44.32817,
-   "lon2": 9.31866,
-   "a": "Chiavari",
-   "km": 11.5,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "cbd64e7ee1ba8c2a",
@@ -468,19 +512,6 @@
    "testo": "mezzi spargisale in azione tra Svincolo Lucignano-Sp19 Dei Procacci e Svincolo S.Zeno - SS73 Senese Aretina",
    "tipo": "altro",
    "quando": "2026-12-13T22:03:00Z"
-  },
-  {
-   "id": "9509c82f49dba875",
-   "strada": "A4 Torino-Milano",
-   "testo": "incidente a Svincolo Arluno in direzione Torino",
-   "tipo": "incidente",
-   "quando": "2026-12-13T22:02:00Z",
-   "lat": 45.49865,
-   "lon": 8.91925,
-   "da": "Arluno",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "c2f08e31ede04cb0",
@@ -1168,45 +1199,6 @@
    "lat2": 41.54494,
    "lon2": 13.48605,
    "a": "Ceprano"
-  },
-  {
-   "id": "453446b9c5280bdd",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
-   "tipo": "lavori",
-   "quando": "2026-12-13T13:56:00Z",
-   "lat2": 44.82158,
-   "lon2": 10.20626,
-   "a": "Parma Ovest",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
-  },
-  {
-   "id": "098290dae8d3ea11",
-   "strada": "SS508 Di Val Sarentino E Del Passo Di Vizze",
-   "testo": "tratto chiuso causa misure di sicurezza dalle 15:36 del 11 dicembre 2026 a Incrocio Passo Di Pennes",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T13:06:00Z",
-   "lat": 46.818775,
-   "lon": 11.441254,
-   "da": "Passo Di Pennes",
-   "indicativo": true
-  },
-  {
-   "id": "80529ab39129553f",
-   "strada": "SS145 Sorrentina",
-   "testo": "tratto chiuso, divieto di circolazione dei mezzi pesanti dalle 17:00 del 13 dicembre 2026 alle 10:00 del 4 gennaio 2027 tra Incrocio Vico Equense e Incrocio Meta Di Sorrento",
-   "tipo": "chiusura",
-   "quando": "2026-12-13T12:39:00Z",
-   "lat": 40.65661,
-   "lon": 14.42864,
-   "da": "Vico Equense",
-   "lat2": 40.6404275,
-   "lon2": 14.4161772,
-   "a": "Meta Di Sorrento",
-   "indicativo": true,
-   "km": 2.5
   },
   {
    "id": "aspi557381",
