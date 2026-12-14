@@ -1,13 +1,100 @@
 {
- "aggiornato": "2026-12-14T13:55+00:00",
+ "aggiornato": "2026-12-14T13:57+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (312 cantieri)",
+  "Autostrade (cantieri)": "ok (309 cantieri)",
   "Francia": "ok (425 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "24071d9f31e7dd82",
+   "strada": "Miradolo Terme SP32",
+   "testo": "incidente a SP32",
+   "tipo": "incidente",
+   "quando": "2026-12-14T13:55:00Z"
+  },
+  {
+   "id": "e36c997b334ee7d3",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "code a tratti causa incidente a Incrocio Trento centro SS45bis - Uscita 6 Tang. di TN in direzione Incrocio Passo Del Brennero/Confine Con L austria",
+   "tipo": "incidente",
+   "quando": "2026-12-14T13:55:00Z"
+  },
+  {
+   "id": "2508ce433c4ef322",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "perdita di carico dalle 14:51 del 14 dicembre 2026 tra Svincolo Arenzano e Svincolo Genova Voltri in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-14T13:55:00Z",
+   "lat": 44.40006,
+   "lon": 8.66522,
+   "da": "Arenzano",
+   "lat2": 44.40726,
+   "lon2": 8.9338624,
+   "a": "Genova Voltri",
+   "indicativo": true,
+   "km": 25.6,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "2fc102394d1c4f1f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 14:52 del 14 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Arezzo in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-14T13:55:00Z",
+   "lat": 43.32558,
+   "lon": 11.76204,
+   "da": "Monte San Savino",
+   "lat2": 43.42591,
+   "lon2": 11.95163,
+   "a": "Arezzo",
+   "km": 22.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "4538cc8ede4a6ccc",
+   "strada": "SS64 Porrettana",
+   "testo": "corsia chiusa causa pulizia del manto stradale a Incrocio Casoni in direzione Incrocio Ferrara",
+   "tipo": "chiusura",
+   "quando": "2026-12-14T13:55:00Z",
+   "lat": 44.5183528,
+   "lon": 11.3568726,
+   "da": "Casoni",
+   "indicativo": true,
+   "dirlat": 44.7480847,
+   "dirlon": 11.9162379,
+   "dir": "Incrocio Ferrara"
+  },
+  {
+   "id": "ac200bc8e602703b",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 14:52 del 14 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-14T13:54:00Z",
+   "lat": 43.32558,
+   "lon": 11.76204,
+   "da": "Monte San Savino",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 15.8,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "c09ea196af72fffe",
+   "strada": "Gravellona Lomellina SP192",
+   "testo": "incidente a SP192",
+   "tipo": "incidente",
+   "quando": "2026-12-14T13:54:00Z"
+  },
   {
    "id": "6ebad93cfa882a99",
    "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
@@ -61,23 +148,6 @@
    "dir": "Pisa"
   },
   {
-   "id": "2fc102394d1c4f1f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 14:52 del 14 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Arezzo in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-14T13:53:00Z",
-   "lat": 43.32558,
-   "lon": 11.76204,
-   "da": "Monte San Savino",
-   "lat2": 43.42591,
-   "lon2": 11.95163,
-   "a": "Arezzo",
-   "km": 22.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "5b6a4caa10a16c48",
    "strada": "SS64 Porrettana",
    "testo": "corsia chiusa a Incrocio Casoni in direzione Incrocio Ferrara",
@@ -107,24 +177,6 @@
    "dirlat": 45.5801845,
    "dirlon": 11.5096396,
    "dir": "tangenziale"
-  },
-  {
-   "id": "2508ce433c4ef322",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "perdita di carico dalle 14:51 del 14 dicembre 2026 tra Svincolo Arenzano e Svincolo Genova Voltri in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-14T13:52:00Z",
-   "lat": 44.40006,
-   "lon": 8.66522,
-   "da": "Arenzano",
-   "lat2": 44.40726,
-   "lon2": 8.9338624,
-   "a": "Genova Voltri",
-   "indicativo": true,
-   "km": 25.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "2a80541b604d94ca",
@@ -220,11 +272,11 @@
    "lat": 41.96428,
    "lon": 12.48947,
    "da": "Via di Grottarossa",
-   "lat2": 41.9762213,
-   "lon2": 12.4937083,
+   "lat2": 41.97736,
+   "lon2": 12.4940226,
    "a": "Via Carlo Emery",
    "indicativo": true,
-   "km": 1.6,
+   "km": 1.8,
    "dirlat": 41.8586971,
    "dirlon": 12.4767833,
    "dir": "fuori Roma"
@@ -235,6 +287,17 @@
    "testo": "incidente a SP55",
    "tipo": "incidente",
    "quando": "2026-12-14T13:51:00Z"
+  },
+  {
+   "id": "4fe0e43d495b5d9b",
+   "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 21:00 del 14 alle 06:00 del 16 dicembre 2026 tra Incrocio SS320 - Serravalle e Allacciamento SR209 - Cerreto di Spoleto",
+   "tipo": "lavori",
+   "quando": "2026-12-14T13:51:00Z",
+   "lat2": 42.8584957,
+   "lon2": 12.9740482,
+   "a": "SR209 - Cerreto di Spoleto",
+   "indicativo": true
   },
   {
    "id": "b7379167a2f340d3",
@@ -336,23 +399,6 @@
    "testo": "veicolo in panne a Svincolo SS36 Del Lago Di Como: Lecco-Monza in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
    "tipo": "altro",
    "quando": "2026-12-14T13:49:00Z"
-  },
-  {
-   "id": "97181cfe02fb0c46",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada dalle 14:46 del 14 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Vasto Sud in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-14T13:48:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino",
-   "lat2": 42.05791,
-   "lon2": 14.77133,
-   "a": "Vasto Sud",
-   "km": 18.4,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "84ae40654fb20d93",
@@ -488,14 +534,14 @@
    "testo": "traffico rallentato causa traffico intenso tra Piazzale Tiburtino e Via dei Reti in direzione Via dei Reti",
    "tipo": "code",
    "quando": "2026-12-14T13:44:00Z",
-   "lat": 41.8969658,
-   "lon": 12.5112286,
+   "lat": 41.8967419,
+   "lon": 12.5115612,
    "da": "Piazzale Tiburtino",
    "lat2": 41.8983474,
    "lon2": 12.5186866,
    "a": "Via dei Reti",
    "indicativo": true,
-   "km": 0.8,
+   "km": 0.7,
    "dirlat": 41.8983474,
    "dirlon": 12.5186866,
    "dir": "Via dei Reti"
@@ -975,24 +1021,6 @@
    "dir": "Milano"
   },
   {
-   "id": "0687d2f1f4b51e20",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 14:12 del 14 dicembre 2026 tra Allacciamento Piazzale Corvetto e Allacciamento Tangenziale Ovest Di Milano in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-14T13:18:00Z",
-   "lat": 45.4450954,
-   "lon": 9.2235656,
-   "da": "Piazzale Corvetto",
-   "lat2": 45.502787,
-   "lon2": 9.066088,
-   "a": "Tangenziale Ovest Di Milano",
-   "indicativo": true,
-   "km": 16.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "7530c6fd9313db42",
    "strada": "Vicenza Viale Cricoli",
    "testo": "incidente possibili rallentamenti a Viale Cricoli",
@@ -1200,38 +1228,6 @@
    "lon": 12.3767694,
    "da": "G.R.A",
    "indicativo": true
-  },
-  {
-   "id": "b1ee12046d263ef7",
-   "strada": "SS123 Di Licata",
-   "testo": "lavori di manutenzione tra Incrocio Canicatti Sud - Tangenziale e 4,363 km prima di Incrocio Campobello Di Licata - SS644 Di Ravanusa in direzione Incrocio Licata",
-   "tipo": "lavori",
-   "quando": "2026-12-14T12:59:00Z",
-   "lat2": 37.2834519,
-   "lon2": 13.9307365,
-   "a": "Campobello Di Licata - SS644 Di Ravanusa",
-   "indicativo": true
-  },
-  {
-   "id": "901cc3d168f47dc8",
-   "strada": "SS166 Degli Alburni",
-   "testo": "senso unico alternato causa lavori dalle 07:30 del 12 ottobre 2025 alle 17:30 del 31 dicembre 2026 tra Incrocio Staz. Capaccio Rocca D aspide e Incrocio Staz. Di Atena Lucana - SS19 - SS95",
-   "tipo": "lavori",
-   "quando": "2026-12-14T12:57:00Z"
-  },
-  {
-   "id": "cfc0ac7e438f9465",
-   "strada": "Milano Viale Berengario",
-   "testo": "incidente a Viale Berengario",
-   "tipo": "incidente",
-   "quando": "2026-12-14T12:56:00Z"
-  },
-  {
-   "id": "9545ea98808889a4",
-   "strada": "Treviolo Viale Europa",
-   "testo": "incidente a Viale Europa",
-   "tipo": "incidente",
-   "quando": "2026-12-14T12:55:00Z"
   },
   {
    "id": "aspi557381",
@@ -5586,10 +5582,10 @@
   {
    "id": "aspi1011738",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Casale Monferrato Nord - Allac. A21 Torino-Piacenza-Brescia (dal km 90.0 al km 87.5) in direzione Genova Voltri: riduzione a 2 corsie (ripristino urgente x incidente), limite 90 km/h · dal 12/12 18:27 al 16/12 20:00",
+   "testo": "cantiere tra Casale Monferrato Nord - Allac. A21 Torino-Piacenza-Brescia (dal km 90.0 al km 87.5) in direzione Genova Voltri: riduzione a 2 corsie (ripristino urgente x incidente), limite 90 km/h · dal 12/12 18:27 al 17/12 20:00",
    "tipo": "lavori",
    "inizio": "2026-12-12T17:27+00:00",
-   "fine": "2026-12-16T19:00+00:00",
+   "fine": "2026-12-17T19:00+00:00",
    "corsie": "riduzione a 2 corsie",
    "lat": 45.1303195795163,
    "lon": 8.48665317248365,
@@ -5783,24 +5779,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi1011094",
-   "strada": "A8 Milano-Varese (Autostrade)",
-   "testo": "cantiere tra Allac. A26 Ge Pra'-Gravellona T. - Castelletto Ticino (dal km 21.7 al km 20.9) in direzione Autostrada Milano-Varese: riduzione a 2 corsie (viadotto o ponte altre cause), limite 90 km/h · dal 14/12 06:00 al 14/12 15:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-14T05:00+00:00",
-   "fine": "2026-12-14T14:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 45.7085374434457,
-   "lon": 8.56059165119341,
-   "da": "Allac. A26 Ge Pra'-Gravellona T. - Castelletto Ticino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.7062278827339,
-   "lon2": 8.56954605120817,
-   "km": 0.8
   },
   {
    "id": "aspi1001171",
@@ -6161,27 +6139,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "aspi237683",
-   "strada": "A27 Venezia - Belluno (Autostrade)",
-   "testo": "cantiere tra Allacciamento A28 Venezia-Belluno - Vittorio Veneto Sud (dal km 45.7 al km 48.3) in direzione Ss51 Alemagna: corsia unica (segnaletica verticale), limite 60 km/h · dal 14/12 08:00 al 14/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-14T07:00+00:00",
-   "fine": "2026-12-14T17:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.9166134529956,
-   "lon": 12.3315595020036,
-   "da": "Allacciamento A28 Venezia-Belluno - Vittorio Veneto Sud",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.9325063280315,
-   "lon2": 12.3131092020125,
-   "km": 2.6,
-   "dirlat": 46.5678708,
-   "dirlon": 12.1202361,
-   "dir": "Ss51 Alemagna"
-  },
-  {
    "id": "aspi495959",
    "strada": "A12 Genova-Roma (Autostrade)",
    "testo": "cantiere tra Allacc. Autostrada Roma-Fiumicino - Torrimpietra (dal km 11.1 al km 13.5) in direzione Ss1 Aurelia: corsia unica (opere in verde), limite 60 km/h · dal 14/12 05:00 al 14/12 16:00",
@@ -6354,24 +6311,6 @@
    "dirlat": 45.3222859,
    "dirlon": 8.4063736,
    "dir": "Entrambe"
-  },
-  {
-   "id": "aspi1011343",
-   "strada": "A26 Ge-Voltri-Ss 33 Semp.-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Allac. A7 Milano-Genova - Novi Ligure (dal km 16.0 al km 14.0) in direzione Autostrada Dei Trafori: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 14/12 11:00 al 14/12 20:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-14T10:00+00:00",
-   "fine": "2026-12-14T19:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.8306412530109,
-   "lon": 8.81609696205421,
-   "da": "Allac. A7 Milano-Genova - Novi Ligure",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.8246597724498,
-   "lon2": 8.7921260758151,
-   "km": 2.0
   },
   {
    "id": "aspi556642",
