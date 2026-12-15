@@ -1,29 +1,214 @@
 {
- "aggiornato": "2026-12-15T17:53+00:00",
+ "aggiornato": "2026-12-15T18:07+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (498 cantieri)",
-  "Francia": "ok (375 eventi)",
+  "Francia": "ok (373 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "62e452f17ac60581",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicoli lenti dalle 18:29 del 15 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Val Di Sangro in direzione Pescara",
+   "id": "417390c5440dcb0a",
+   "strada": "Roma Viadotto della Magliana",
+   "testo": "divieto di circolazione dei mezzi con peso superiore a 3,5 tonnellate dalle 21:30 del 14 dicembre 2026 tra Via Laurentina e Viale Isacco Newton in direzione Fiumicino",
    "tipo": "altro",
-   "quando": "2026-12-15T17:51:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 16.2,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
+   "quando": "2026-12-15T18:06:00Z",
+   "lat": 41.805131,
+   "lon": 12.4833034,
+   "da": "Via Laurentina",
+   "lat2": 41.8394304,
+   "lon2": 12.44785,
+   "a": "Viale Isacco Newton",
+   "indicativo": true,
+   "km": 5.8,
+   "dirlat": 41.7712145,
+   "dirlon": 12.2278855,
+   "dir": "Fiumicino"
+  },
+  {
+   "id": "4459f3b19cb2c589",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "traffico rallentato dalle 19:04 del 15 dicembre 2026 tra Svincolo A1 Firenze Scandicci e Svincolo Lastra A Signa in direzione Livorno",
+   "tipo": "code",
+   "quando": "2026-12-15T18:05:00Z",
+   "lat2": 43.7694,
+   "lon2": 11.1266,
+   "a": "Lastra A Signa",
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "9f807c7699048137",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "code a tratti causa traffico intenso dalle 19:01 del 15 dicembre 2026 tra Barriera Di Firenze Ovest e Svincolo Prato Ovest in direzione Pisa",
+   "tipo": "code",
+   "quando": "2026-12-15T18:04:00Z",
+   "lat": 43.82612,
+   "lon": 11.16172,
+   "da": "Firenze Ovest",
+   "lat2": 43.87863,
+   "lon2": 11.03288,
+   "a": "Prato Ovest",
+   "km": 14.2,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "ce1bf877875ab5d4",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "personale su strada dalle 19:02 del 15 dicembre 2026 tra Svincolo Udine Nord e Svincolo Udine Sud-Tangenziale in direzione -",
+   "tipo": "altro",
+   "quando": "2026-12-15T18:03:00Z",
+   "lat": 46.11451,
+   "lon": 13.20508,
+   "da": "Udine Nord",
+   "lat2": 46.01351,
+   "lon2": 13.22637,
+   "a": "Udine Sud-Tangenziale",
+   "km": 13.6
+  },
+  {
+   "id": "40b52ff9a9f3f079",
+   "strada": "A14 Ramo Casalecchio",
+   "testo": "code causa traffico intenso dalle 19:01 del 15 dicembre 2026 a Svincolo Bologna Casalecchio",
+   "tipo": "code",
+   "quando": "2026-12-15T18:02:00Z",
+   "lat": 44.48958,
+   "lon": 11.26905,
+   "da": "Bologna Casalecchio"
+  },
+  {
+   "id": "b4afb0302e434200",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 19:00 alle 19:45 del 15 dicembre 2026 tra Allacciamento A1 Nord/Diramazione Capodichino e Svincolo Asse Mediano in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-15T18:02:00Z",
+   "lat2": 40.93162,
+   "lon2": 14.05343,
+   "a": "Asse Mediano",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "32bbc7bc126be4ca",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "traffico rallentato con code a tratti causa lavori tra 2,632 km prima di Svincolo Finale Ligure e 6,645 km dopo Svincolo Spotorno in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-15T18:00:00Z",
+   "lat": 44.18492,
+   "lon": 8.3035,
+   "da": "Finale Ligure",
+   "lat2": 44.22812,
+   "lon2": 8.39258,
+   "a": "Spotorno",
+   "km": 10.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "982b7b7ce197488a",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "code causa traffico intenso dalle 18:58 del 15 dicembre 2026 a Svincolo Monteporzio in direzione da G.r.a.",
+   "tipo": "code",
+   "quando": "2026-12-15T17:59:00Z",
+   "lat": 41.82751,
+   "lon": 12.70923,
+   "da": "Monteporzio",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "da G.r.a"
+  },
+  {
+   "id": "72f406806a659e7b",
+   "strada": "A7 Milano-Genova",
+   "testo": "incidente tra Svincolo Casei Gerola e Svincolo Castelnuovo Scrivia in direzione Genova",
+   "tipo": "incidente",
+   "quando": "2026-12-15T17:58:00Z",
+   "lat": 45.01638,
+   "lon": 8.92525,
+   "da": "Casei Gerola",
+   "lat2": 44.98078,
+   "lon2": 8.89974,
+   "a": "Castelnuovo Scrivia",
+   "km": 5.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "05fd33ac378ae07b",
+   "strada": "SS3 Via Flaminia",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 21 alle 17:00 del 23 dicembre 2026 tra Incrocio Nocera Scalo/Inizio Variante Di Nocera e Incrocio Nocera Umbra",
+   "tipo": "lavori",
+   "quando": "2026-12-15T17:58:00Z",
+   "lat2": 41.8782226,
+   "lon2": 12.5284132,
+   "a": "Nocera Umbra",
+   "indicativo": true
+  },
+  {
+   "id": "7c358b764756d0b3",
+   "strada": "Tangenziale Est (RM)",
+   "testo": "code a tratti causa riduzione di carreggiata tra Incrocio Uscita Viale Tor di Quinto e Incrocio Uscita Corso di Francia in direzione Stadio Olimpico",
+   "tipo": "code",
+   "quando": "2026-12-15T17:57:00Z",
+   "lat": 41.94025,
+   "lon": 12.48106,
+   "da": "Viale Tor di Quinto",
+   "lat2": 45.07154,
+   "lon2": 7.54604,
+   "a": "Corso di Francia",
+   "km": 634.4,
+   "dirlat": 41.9339423,
+   "dirlon": 12.4547705,
+   "dir": "Stadio Olimpico"
+  },
+  {
+   "id": "7d0175c632c73541",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "code causa traffico intenso a Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "code",
+   "quando": "2026-12-15T17:57:00Z"
+  },
+  {
+   "id": "1d832dde6961abea",
+   "strada": "A55Dir Diramazione Per Moncalieri",
+   "testo": "uscita chiusa causa lavori dalle 23:00 del 16 alle 05:00 del 17 dicembre 2026 a Svincolo S.Paolo in direzione Allacciamento A6 Torino-Savona",
+   "tipo": "chiusura",
+   "quando": "2026-12-15T17:56:00Z",
+   "lat": 44.9518739,
+   "lon": 7.9725637,
+   "da": "S.Paolo",
+   "indicativo": true,
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "a920ddd646cca46f",
+   "strada": "A55Dir Diramazione Per Moncalieri",
+   "testo": "entrata chiusa causa lavori dalle 23:00 del 16 alle 05:00 del 17 dicembre 2026 a Svincolo S.Paolo",
+   "tipo": "chiusura",
+   "quando": "2026-12-15T17:56:00Z",
+   "lat": 44.9518739,
+   "lon": 7.9725637,
+   "da": "S.Paolo",
+   "indicativo": true
+  },
+  {
+   "id": "fced634a91b95a88",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "corsia di marcia chiusa causa lavori dalle 05:00 del 17 alle 19:00 del 23 dicembre 2026 a Incrocio Pantalla",
+   "tipo": "chiusura",
+   "quando": "2026-12-15T17:54:00Z",
+   "lat": 42.87119,
+   "lon": 12.3971,
+   "da": "Pantalla"
   },
   {
    "id": "a0e7f46d3d78073d",
@@ -88,39 +273,6 @@
    "dir": "da Brescia"
   },
   {
-   "id": "28e66418e976f3eb",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada dalle 18:47 del 15 dicembre 2026 tra Svincolo Bologna Arcoveggio-Raccordo Per La Tangenziale e Svincolo Bologna Interporto in direzione Padova",
-   "tipo": "altro",
-   "quando": "2026-12-15T17:48:00Z",
-   "lat2": 44.58848,
-   "lon2": 11.40217,
-   "a": "Bologna Interporto",
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
-   "id": "e7625afdb2bdcf5e",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "incidente dalle 18:29 del 15 dicembre 2026 tra Svincolo 3 Allacciamento Ramo Verde-Via Emilia e Svincolo 2 Bologna Centro-Bo Borgo Panigale in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-15T17:48:00Z"
-  },
-  {
-   "id": "e751f47ba47fa654",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 17:37 del 15 dicembre 2026 tra Svincolo Viale Monte Ceneri incrocio Viale Certosa e Svincolo Cormano in direzione Brescia",
-   "tipo": "incidente",
-   "quando": "2026-12-15T17:47:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
-  },
-  {
    "id": "132247ab97e31910",
    "strada": "A1 Bologna-Firenze",
    "testo": "code a tratti causa traffico intenso dalle 17:27 del 15 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo Calenzano-Sesto Fiorentino in direzione Bologna",
@@ -173,41 +325,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "7445fad6312681ed",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code a tratti per 1 km causa lavori tra 2,632 km prima di Svincolo Finale Ligure e 6,645 km dopo Svincolo Spotorno in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-15T17:43:00Z",
-   "lat": 44.18492,
-   "lon": 8.3035,
-   "da": "Finale Ligure",
-   "lat2": 44.22812,
-   "lon2": 8.39258,
-   "a": "Spotorno",
-   "km": 10.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "8fa3a45a41cee7ea",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "veicolo fermo o in avaria dalle 18:37 del 15 dicembre 2026 tra Svincolo 6 Castelmaggiore e Svincolo 5 Bologna Quartiere Lame in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-15T17:39:00Z",
-   "lat": 44.5475091,
-   "lon": 11.3374335,
-   "da": "6 Castelmaggiore",
-   "lat2": 44.5204686,
-   "lon2": 11.3228727,
-   "a": "5 Bologna Quartiere Lame",
-   "indicativo": true,
-   "km": 3.9,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "d1a947ff9614fd5f",
    "strada": "SS9 Via Emilia",
    "testo": "corsia chiusa causa incidente a Incrocio Lodi - SS235 Di Orzinuovi in direzione Incrocio Milano - SS11/SS33/SS35/SS233",
@@ -241,26 +358,6 @@
    "dirlat": 44.297035,
    "dirlon": 8.4287456,
    "dir": "A6 To Sv"
-  },
-  {
-   "id": "3340b2da1fc64408",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "veicolo in avaria a Allacciamento Interconnessione Tangenziale Sud in direzione Allacciamento A32 Torino-Bardonecchia",
-   "tipo": "altro",
-   "quando": "2026-12-15T17:39:00Z"
-  },
-  {
-   "id": "7991677e748d623b",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo in avaria in uscita a Svincolo Volpiano in direzione Courmayeur",
-   "tipo": "altro",
-   "quando": "2026-12-15T17:39:00Z",
-   "lat": 45.197,
-   "lon": 7.79256,
-   "da": "Volpiano",
-   "dirlat": 45.8316548,
-   "dirlon": 6.9461565,
-   "dir": "Courmayeur"
   },
   {
    "id": "9fbdb038962f3b69",
@@ -308,20 +405,6 @@
    "dir": "Via della Caffarelletta"
   },
   {
-   "id": "780a618651706d06",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "code causa incidente dalle 18:33 del 15 dicembre 2026 tra Svincolo 4 Aeroporto Bologna Borgo Panigale e Svincolo 2 Bologna Centro-Bo Borgo Panigale in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-15T17:35:00Z",
-   "lat": 44.5279219,
-   "lon": 11.2868595,
-   "da": "4 Aeroporto Bologna Borgo Panigale",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "382a3abba441880c",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -363,23 +446,6 @@
    "testo": "traffico rallentato causa materiali dispersi tra 66 m prima di Incrocio Sendrina e 4,137 km dopo Incrocio Villa D alme - SS470 D Della Val Brembana in direzione Incrocio Bergamo - SS42 E SS671 Della Val Seriana",
    "tipo": "code",
    "quando": "2026-12-15T17:33:00Z"
-  },
-  {
-   "id": "934531dbbd1bcca8",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "code causa lavori dalle 17:40 del 15 dicembre 2026 tra Svincolo Pedaso e Svincolo Fermo-Porto S.Giorgio in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-15T17:32:00Z",
-   "lat": 43.0948,
-   "lon": 13.83754,
-   "da": "Pedaso",
-   "lat2": 43.1576009,
-   "lon2": 13.8014971,
-   "a": "Fermo-Porto S.Giorgio",
-   "km": 9.1,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "413dba2df6957a48",
@@ -616,13 +682,6 @@
    "km": 131.5
   },
   {
-   "id": "7569b583ba2e547e",
-   "strada": "Roma Via di Casal del Marmo",
-   "testo": "incidente code a Via Dronero in direzione intera area",
-   "tipo": "incidente",
-   "quando": "2026-12-15T17:14:00Z"
-  },
-  {
    "id": "8bc5e74bc54cb46c",
    "strada": "A13 Bologna-Padova",
    "testo": "veicolo fermo o in avaria dalle 18:11 del 15 dicembre 2026 tra Svincolo Occhiobello e Svincolo Rovigo Sud - Villa Marzana in direzione Padova",
@@ -747,26 +806,6 @@
    "a": "Pisa Centro"
   },
   {
-   "id": "68104c612915bfd9",
-   "strada": "A14 Ramo Casalecchio",
-   "testo": "code causa traffico intenso dalle 18:02 del 15 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
-   "tipo": "code",
-   "quando": "2026-12-15T17:04:00Z"
-  },
-  {
-   "id": "f5b4275feef41dcf",
-   "strada": "A14 Raccordo Tangenziale Di Bari",
-   "testo": "traffico rallentato causa viabilità esterna non riceve dalle 18:01 del 15 dicembre 2026 tra Svincolo Modugno e Svincolo SS16-Tangenziale Di Bari in direzione Bari",
-   "tipo": "code",
-   "quando": "2026-12-15T17:03:00Z",
-   "lat": 41.08802,
-   "lon": 16.79637,
-   "da": "Modugno",
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "92b4da269e9c99c8",
    "strada": "SS614 Della Maielletta",
    "testo": "mezzi spargisale in azione tra Incrocio Pretoro - SS539 Di Manoppello e 7,626 km prima di Incrocio Passo Di Lanciano",
@@ -874,23 +913,6 @@
    "lat": 40.74947,
    "lon": 14.55344,
    "da": "Scafati"
-  },
-  {
-   "id": "b5fc6df0bc4f84a2",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "code causa traffico intenso dalle 16:04 del 15 dicembre 2026 tra Barriera Di Firenze Ovest e Svincolo Prato Ovest in direzione Pisa",
-   "tipo": "code",
-   "quando": "2026-12-15T16:58:00Z",
-   "lat": 43.82612,
-   "lon": 11.16172,
-   "da": "Firenze Ovest",
-   "lat2": 43.87863,
-   "lon2": 11.03288,
-   "a": "Prato Ovest",
-   "km": 14.2,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "e68b105d21c6e166",
@@ -1017,23 +1039,6 @@
    "da": "Buonfornello"
   },
   {
-   "id": "78477c304989bbbb",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa viabilità esterna non riceve dalle 17:50 del 15 dicembre 2026 tra Barriera Di Genova Ovest e Svincolo Genova in direzione Genova",
-   "tipo": "code",
-   "quando": "2026-12-15T16:52:00Z",
-   "lat": 44.42195,
-   "lon": 8.89502,
-   "da": "Genova Ovest",
-   "lat2": 43.77917,
-   "lon2": 10.33574,
-   "a": "Genova",
-   "km": 162.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "8a2d217842302df8",
    "strada": "A9 Lainate-Chiasso",
    "testo": "code causa operazioni doganali dalle 07:38 del 15 dicembre 2026 tra Svincolo Como Monte Olimpino e Svincolo Chiasso uscita merci in direzione Svizzera",
@@ -1045,13 +1050,6 @@
    "dirlat": 44.1590056,
    "dirlon": 11.075407,
    "dir": "Svizzera"
-  },
-  {
-   "id": "55aced88473b7c89",
-   "strada": "Roma Viale degli Ammiragli",
-   "testo": "incidente traffico rallentato a Via Giorgio Scalia",
-   "tipo": "incidente",
-   "quando": "2026-12-15T16:49:00Z"
   },
   {
    "id": "155f155f208b6ba5",
@@ -1074,23 +1072,6 @@
    "a": "Pian Di Vedoia-SS51 Di Alemagna",
    "indicativo": true,
    "km": 24.3
-  },
-  {
-   "id": "b674c9b6c93c7eda",
-   "strada": "A24 Roma-Teramo",
-   "testo": "personale su strada causa lavori dalle 17:43 alle 18:28 del 15 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Tagliacozzo in direzione Teramo",
-   "tipo": "lavori",
-   "quando": "2026-12-15T16:45:00Z",
-   "lat": 42.08735,
-   "lon": 13.05826,
-   "da": "Carsoli-Oricola",
-   "lat2": 42.13652,
-   "lon2": 13.14214,
-   "a": "Tagliacozzo",
-   "km": 10.6,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "1c8d853e92ceb474",
@@ -1156,13 +1137,6 @@
    "quando": "2026-12-15T16:36:00Z"
   },
   {
-   "id": "6a260eae4b2c60b6",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "veicolo in avaria tra Svincolo SP113 Cernusco Sul Naviglio e Svincolo SP208 Carugate: Brugherio Nord in direzione Svincolo Lecco",
-   "tipo": "altro",
-   "quando": "2026-12-15T16:33:00Z"
-  },
-  {
    "id": "bd5b8e9319adad97",
    "strada": "SS260 Picente",
    "testo": "senso unico alternato causa lavori dalle 22:00 del 17 alle 06:00 del 19 dicembre 2026 a Incrocio Marana",
@@ -1186,17 +1160,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "0f53c944b2edd20d",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "traffico rallentato con code a tratti causa traffico intenso tra Allacciamento Interscambio Drosso e Svincolo Corso Francia-Cascine Vica in direzione Allacciamento Interconnessione Tangenziale Nord",
-   "tipo": "code",
-   "quando": "2026-12-15T16:32:00Z",
-   "lat2": 45.0709396,
-   "lon2": 7.5375181,
-   "a": "Corso Francia-Cascine Vica",
-   "indicativo": true
   },
   {
    "id": "49982482aa2048bc",
@@ -1243,6 +1206,34 @@
    "testo": "incidente traffico rallentato a Viale Cesare Pavese",
    "tipo": "incidente",
    "quando": "2026-12-15T16:28:00Z"
+  },
+  {
+   "id": "60565f539f36c4df",
+   "strada": "Milano Via Saverio Altamura",
+   "testo": "incidente a Via Saverio Altamura",
+   "tipo": "incidente",
+   "quando": "2026-12-15T16:27:00Z"
+  },
+  {
+   "id": "2d1f00c168d48457",
+   "strada": "SS199 Di Monti",
+   "testo": "traffico rallentato causa lavori di manutenzione a Incrocio Oschiri - SS597 Di Logudoro",
+   "tipo": "lavori",
+   "quando": "2026-12-15T16:27:00Z"
+  },
+  {
+   "id": "d1c56c579d64d9ba",
+   "strada": "Mantova Piazzale Vittorio Veneto",
+   "testo": "incidente a Piazzale Vittorio Veneto",
+   "tipo": "incidente",
+   "quando": "2026-12-15T16:26:00Z"
+  },
+  {
+   "id": "cd57cf03d5b14220",
+   "strada": "A90-GRA Casilina-Appia",
+   "testo": "traffico rallentato causa incidente a Svincolo 22: SS511 Via Anagnina in direzione Appia",
+   "tipo": "incidente",
+   "quando": "2026-12-15T16:25:00Z"
   },
   {
    "id": "016d561e8796e178",
@@ -15388,19 +15379,6 @@
    "paese": "Francia"
   },
   {
-   "id": "213e639e0fa53215",
-   "strada": "N70 (Francia)",
-   "testo": "incidente dalle 16:33 del 15 dicembre 2026 alle 19:00 del 15 dicembre 2026 · 4757 m a nord di Paray-le-Monial nord · Direzione Paray-le-Monial (da Montceau-les-Mines)",
-   "tipo": "incidente",
-   "quando": "2026-12-15T16:44:57.190+01:00",
-   "corsie": "",
-   "inizio": "2026-12-15T16:33:00+01:00",
-   "fine": "2026-12-15T19:00:00+01:00",
-   "lat": 46.51615,
-   "lon": 4.16304,
-   "paese": "Francia"
-  },
-  {
    "id": "30137c234293b478",
    "strada": "N7 (Francia)",
    "testo": "code dalle 16:45 del 15 dicembre 2026 · Da 1546 m a sud di Route di Montéléger fino a 1156 m a nord di Valence sud - Pont-des-Anglais · AURA_DIRCE/District Valence (AURA)/CEI Alixan (AURA)",
@@ -15581,19 +15559,6 @@
    "fine": "2026-12-15T20:00:00+01:00",
    "lat": 45.92287,
    "lon": 4.31264,
-   "paese": "Francia"
-  },
-  {
-   "id": "ea9de744fd058c31",
-   "strada": "N79 (Francia)",
-   "testo": "segnalazione dalle 15:59 del 15 dicembre 2026 alle 19:00 del 15 dicembre 2026 · 3364 m a ovest di Charolles · Direzione Mâcon (da Montluçon (A71))",
-   "tipo": "altro",
-   "quando": "2026-12-15T17:18:19.528+01:00",
-   "corsie": "",
-   "inizio": "2026-12-15T15:59:00+01:00",
-   "fine": "2026-12-15T19:00:00+01:00",
-   "lat": 46.44528,
-   "lon": 4.2008,
    "paese": "Francia"
   },
   {
