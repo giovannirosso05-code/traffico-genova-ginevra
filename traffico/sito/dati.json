@@ -1,19 +1,225 @@
 {
- "aggiornato": "2026-12-15T12:58+00:00",
+ "aggiornato": "2026-12-15T13:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (317 cantieri)",
-  "Francia": "ok (471 eventi)",
+  "Autostrade (cantieri)": "ok (315 cantieri)",
+  "Francia": "ok (459 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "83a7f910ef76af79",
-   "strada": "A19 Palermo-Catania",
-   "testo": "code causa incidente a Svincolo Dittano in direzione Catania",
+   "id": "a84724496c290201",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "incidente dalle 12:20 del 15 dicembre 2026 tra Allacciamento Ramo Casalecchio e Svincolo Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
    "tipo": "incidente",
-   "quando": "2026-12-15T12:57:00Z"
+   "quando": "2026-12-15T13:12:00Z",
+   "lat": 44.5106595,
+   "lon": 11.2761027,
+   "da": "Ramo Casalecchio",
+   "lat2": 44.52535,
+   "lon2": 11.24702,
+   "a": "Bologna Borgo Panigale",
+   "indicativo": true,
+   "km": 3.4,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "4044b0bb7b2b303d",
+   "strada": "A1 Roma-Napoli",
+   "testo": "perdita di carico causa perdita accidentale dalle 14:09 del 15 dicembre 2026 tra Svincolo Colleferro e Svincolo Anagni - Fiuggi in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-15T13:11:00Z",
+   "lat": 41.74908,
+   "lon": 12.99594,
+   "da": "Colleferro",
+   "lat2": 41.72172,
+   "lon2": 13.11652,
+   "a": "Anagni - Fiuggi",
+   "km": 12.5,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "23a960c1628659b5",
+   "strada": "SP476(PG) di Norcia",
+   "testo": "tratto chiuso causa lavori dalle 07:00 del 21 alle 18:00 del 23 dicembre 2026 tra Incrocio SP474-Grotti e Incrocio Norcia",
+   "tipo": "chiusura",
+   "quando": "2026-12-15T13:11:00Z",
+   "lat2": 42.7659,
+   "lon2": 13.28855,
+   "a": "Norcia"
+  },
+  {
+   "id": "0483476eb54d675d",
+   "strada": "A1 Milano-Bologna",
+   "testo": "incidente dalle 14:08 del 15 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Allacciamento Piazzale Corvetto in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-15T13:10:00Z",
+   "lat": 45.33764,
+   "lon": 9.33496,
+   "da": "Milano-Tangenziale Est",
+   "lat2": 45.4450954,
+   "lon2": 9.2235656,
+   "a": "Piazzale Corvetto",
+   "indicativo": true,
+   "km": 17.7,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "8148bd7e728a205c",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa rimozione ostacolo dalle 14:09 del 15 dicembre 2026 tra Svincolo Imola e Svincolo Castel S.Pietro in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-15T13:10:00Z",
+   "lat": 44.37922,
+   "lon": 11.74643,
+   "da": "Imola",
+   "lat2": 43.3197151,
+   "lon2": 13.1301735,
+   "a": "Castel S.Pietro",
+   "indicativo": true,
+   "km": 194.2,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "a74667ee4229a4eb",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori in ingresso a Allacciamento A1 Milano-Napoli in direzione La Spezia",
+   "tipo": "lavori",
+   "quando": "2026-12-15T13:09:00Z"
+  },
+  {
+   "id": "614e63aad3ab2630",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 14:06 alle 14:51 del 15 dicembre 2026 tra Svincolo Attigliano e Svincolo Orte in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-15T13:08:00Z",
+   "lat": 42.50959,
+   "lon": 12.29278,
+   "da": "Attigliano",
+   "lat2": 42.44882,
+   "lon2": 12.34699,
+   "a": "Orte",
+   "km": 9.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "0e5822fcde4168dd",
+   "strada": "Bologna Via Giacomo Filippo Novaro",
+   "testo": "rottura nelle condutture d acqua a Via Giacomo Filippo Novaro",
+   "tipo": "altro",
+   "quando": "2026-12-15T13:07:00Z"
+  },
+  {
+   "id": "cb003580235459cc",
+   "strada": "SS16 Adriatica",
+   "testo": "animali morti a Incrocio Palese-SS16 Adriatica in direzione Incrocio Padova",
+   "tipo": "altro",
+   "quando": "2026-12-15T13:07:00Z"
+  },
+  {
+   "id": "434911104b2d3722",
+   "strada": "Genova Via Piero Gobetti",
+   "testo": "incidente a Via Piero Gobetti",
+   "tipo": "incidente",
+   "quando": "2026-12-15T13:06:00Z"
+  },
+  {
+   "id": "00da78097fdac2f8",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "veicolo fermo o in avaria dalle 14:03 del 15 dicembre 2026 tra Svincolo S.Severa-S.Marinella e Svincolo Cerveteri-Ladispoli in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-15T13:06:00Z",
+   "lat": 42.03539,
+   "lon": 11.94533,
+   "da": "S.Severa-S.Marinella",
+   "lat2": 41.98084,
+   "lon2": 12.08261,
+   "a": "Cerveteri-Ladispoli",
+   "km": 15.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "add9e3e7b5eac006",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "incidente dalle 12:52 del 15 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Svincolo Atri-Pineto in direzione Ancona",
+   "tipo": "incidente",
+   "quando": "2026-12-15T13:06:00Z",
+   "lat": 42.5237485,
+   "lon": 14.1328701,
+   "da": "Pescara N. Citta S.Angelo",
+   "lat2": 42.60722,
+   "lon2": 14.04496,
+   "a": "Atri-Pineto",
+   "indicativo": true,
+   "km": 14.1,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "5c17a6624c098bc9",
+   "strada": "SS16 Adriatica",
+   "testo": "incidente a Incrocio Galugnano in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
+   "tipo": "incidente",
+   "quando": "2026-12-15T13:05:00Z",
+   "lat": 40.27643,
+   "lon": 18.20356,
+   "da": "Galugnano"
+  },
+  {
+   "id": "1fa78b6131efdc4d",
+   "strada": "SS16 Adriatica",
+   "testo": "veicolo in avaria a Aeroporto in direzione Incrocio Padova",
+   "tipo": "altro",
+   "quando": "2026-12-15T13:03:00Z"
+  },
+  {
+   "id": "44577ca7cba5e582",
+   "strada": "Genova Via Isonzo",
+   "testo": "fondo stradale dissestato a Via Isonzo",
+   "tipo": "altro",
+   "quando": "2026-12-15T13:01:00Z"
+  },
+  {
+   "id": "724847a17f741e2f",
+   "strada": "Genova Via Pierino Negrotto Cambiaso",
+   "testo": "olio sulla strada, guidare con attenzione a Via Pierino Negrotto Cambiaso",
+   "tipo": "altro",
+   "quando": "2026-12-15T13:00:00Z"
+  },
+  {
+   "id": "e1b5c4dddf2dccd0",
+   "strada": "A19 Palermo-Catania",
+   "testo": "incidente a Svincolo Dittano in direzione Catania",
+   "tipo": "incidente",
+   "quando": "2026-12-15T12:59:00Z"
+  },
+  {
+   "id": "fbd77b7e25ed371a",
+   "strada": "Besana in Brianza Via Camillo Benso Conte di Cavour",
+   "testo": "incidente a Via Camillo Benso Conte di Cavour",
+   "tipo": "incidente",
+   "quando": "2026-12-15T12:59:00Z"
+  },
+  {
+   "id": "981f41fe5ed52c66",
+   "strada": "Genova Passo Caporale Pietro Barsanti",
+   "testo": "incidente a Passo Caporale Pietro Barsanti",
+   "tipo": "incidente",
+   "quando": "2026-12-15T12:58:00Z"
   },
   {
    "id": "0bacf104c3e6451a",
@@ -72,16 +278,6 @@
    "testo": "incidente traffico rallentato a Circonvallazione Gianicolense",
    "tipo": "incidente",
    "quando": "2026-12-15T12:51:00Z"
-  },
-  {
-   "id": "a55c787b56fdc4f9",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "traffico rallentato causa incidente a Incrocio Piona in direzione Incrocio Passo Dello Spluga/Confine Con La Svizzera",
-   "tipo": "incidente",
-   "quando": "2026-12-15T12:51:00Z",
-   "lat": 46.11754,
-   "lon": 9.3504,
-   "da": "Piona"
   },
   {
    "id": "bf35601c9be2eca7",
@@ -179,36 +375,6 @@
    "quando": "2026-12-15T12:45:00Z"
   },
   {
-   "id": "fa0a2956057d881b",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada dalle 13:43 del 15 dicembre 2026 tra Svincolo Reggio Emilia e Allacciamento A22 Modena-Brennero in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-15T12:44:00Z",
-   "lat": 44.72938,
-   "lon": 10.62759,
-   "da": "Reggio Emilia",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "81cbb78c6710dc95",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "perdita di carico causa perdita accidentale dalle 13:43 del 15 dicembre 2026 tra Svincolo Macerata e Svincolo Porto Sant Elpidio in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-15T12:44:00Z",
-   "lat": 43.26612,
-   "lon": 13.48932,
-   "da": "Macerata",
-   "lat2": 43.23204,
-   "lon2": 13.76063,
-   "a": "Porto Sant Elpidio",
-   "km": 26.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "0e5a7b87f1fb3968",
    "strada": "A3 Raccordo SS106 Ter",
    "testo": "corsia chiusa causa incidente a Svincolo Spirito Santo in direzione Allacciamento A3 Salerno - R.Calabria",
@@ -235,23 +401,6 @@
    "a": "Via Ladinia",
    "indicativo": true,
    "km": 1.3
-  },
-  {
-   "id": "4394010c1801a47b",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "perdita di carico dalle 13:40 del 15 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo Lastra A Signa in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-15T12:42:00Z",
-   "lat": 43.77747,
-   "lon": 11.16126,
-   "da": "Firenze Scandicci",
-   "lat2": 43.7694,
-   "lon2": 11.1266,
-   "a": "Lastra A Signa",
-   "km": 3.5,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "bed102c2a120449b",
@@ -295,13 +444,6 @@
    "testo": "rottura nelle condutture d acqua, guidare con attenzione a Via Giacomo Filippo Novaro",
    "tipo": "altro",
    "quando": "2026-12-15T12:41:00Z"
-  },
-  {
-   "id": "c55a77c9568aa80c",
-   "strada": "Genova Via Ambrogio Spinola",
-   "testo": "fondo stradale dissestato, guidare con attenzione a Via Ambrogio Spinola",
-   "tipo": "altro",
-   "quando": "2026-12-15T12:40:00Z"
   },
   {
    "id": "dcd45eb87a6d7e87",
@@ -449,32 +591,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "b9bb3858d7e05ed2",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa lavori dalle 13:34 alle 14:19 del 15 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
-   "tipo": "lavori",
-   "quando": "2026-12-15T12:35:00Z",
-   "lat": 44.50584,
-   "lon": 8.70467,
-   "da": "Masone",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "a4035338c6584fc5",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "materiali dispersi a Svincolo Borgotaro in direzione La Spezia",
-   "tipo": "altro",
-   "quando": "2026-12-15T12:35:00Z",
-   "lat": 44.57116,
-   "lon": 9.95151,
-   "da": "Borgotaro",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
-  },
-  {
    "id": "6231ef903d1348e7",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 13:33 del 15 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
@@ -508,13 +624,6 @@
    "dirlat": 40.4194416,
    "dirlon": 15.3106085,
    "dir": "Salerno"
-  },
-  {
-   "id": "40ce928d7db45c18",
-   "strada": "SS16 Adriatica",
-   "testo": "traffico rallentato causa veicolo in avaria a Aeroporto in direzione Incrocio Padova",
-   "tipo": "code",
-   "quando": "2026-12-15T12:33:00Z"
   },
   {
    "id": "c71f727257312a68",
@@ -588,16 +697,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "ff8bd70b86adfc7c",
-   "strada": "SS16 Adriatica",
-   "testo": "traffico rallentato causa incidente a Incrocio Galugnano in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
-   "tipo": "incidente",
-   "quando": "2026-12-15T12:29:00Z",
-   "lat": 40.27643,
-   "lon": 18.20356,
-   "da": "Galugnano"
   },
   {
    "id": "1cc212d28e74a6b9",
@@ -876,24 +975,6 @@
    "km": 1.1
   },
   {
-   "id": "add9e3e7b5eac006",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "incidente dalle 12:52 del 15 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Svincolo Atri-Pineto in direzione Ancona",
-   "tipo": "incidente",
-   "quando": "2026-12-15T11:59:00Z",
-   "lat": 42.5237485,
-   "lon": 14.1328701,
-   "da": "Pescara N. Citta S.Angelo",
-   "lat2": 42.60722,
-   "lon2": 14.04496,
-   "a": "Atri-Pineto",
-   "indicativo": true,
-   "km": 14.1,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "e5b72ad7d766baa2",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "incidente a Allacciamento A4 Torino-Trieste in direzione Svincolo Lecco",
@@ -921,24 +1002,6 @@
    "testo": "transito temporaneamente sospeso causa processione dalle 09:00 alle 23:45 del 19 dicembre 2026 tra Via Chiesa della Salute e Via Giovanni Randaccio",
    "tipo": "altro",
    "quando": "2026-12-15T11:58:00Z"
-  },
-  {
-   "id": "a84724496c290201",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "incidente dalle 12:20 del 15 dicembre 2026 tra Allacciamento Ramo Casalecchio e Svincolo Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-15T11:56:00Z",
-   "lat": 44.5106595,
-   "lon": 11.2761027,
-   "da": "Ramo Casalecchio",
-   "lat2": 44.52535,
-   "lon2": 11.24702,
-   "a": "Bologna Borgo Panigale",
-   "indicativo": true,
-   "km": 3.4,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "e62be0e449a1907f",
@@ -1122,13 +1185,6 @@
    "dir": "Villa San Giovanni"
   },
   {
-   "id": "7c79b7c1e997c13f",
-   "strada": "Bologna Via Cadriano",
-   "testo": "incidente possibili rallentamenti a Via del Gomito",
-   "tipo": "incidente",
-   "quando": "2026-12-15T11:41:00Z"
-  },
-  {
    "id": "4c051c7972a4b3cd",
    "strada": "SS296 Della Scafa",
    "testo": "traffico rallentato causa incidente a Incrocio Ostia Scavi - SS8 Via Del Mare in direzione Aeroporto Di Fiumicino/Allacciamento Autostrada Rm-Fiumicino",
@@ -1190,54 +1246,6 @@
    "testo": "incidente traffico rallentato a Via Bomarzo",
    "tipo": "incidente",
    "quando": "2026-12-15T11:33:00Z"
-  },
-  {
-   "id": "61178e89b5c25bda",
-   "strada": "Genova Via Dante",
-   "testo": "incidente a Via Dante",
-   "tipo": "incidente",
-   "quando": "2026-12-15T11:32:00Z"
-  },
-  {
-   "id": "4573bb3c434c34c2",
-   "strada": "Perugia Via Antonio Gramsci",
-   "testo": "incidente a Via Antonio Gramsci",
-   "tipo": "incidente",
-   "quando": "2026-12-15T11:31:00Z"
-  },
-  {
-   "id": "68297003157e604e",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "lavori tra 1,859 km prima di Svincolo Sarzana e 3,585 km dopo Allacciamento S.Stefano Di Magra-La Spezia-Allacciamento A15 Pr-Sp in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-15T11:30:00Z",
-   "lat": 44.10169,
-   "lon": 9.9513,
-   "da": "Sarzana",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "e86670a896ec71ab",
-   "strada": "Genova Via Cesare Rossi",
-   "testo": "incidente possibili rallentamenti a Via Giovanni Bovio",
-   "tipo": "incidente",
-   "quando": "2026-12-15T11:28:00Z"
-  },
-  {
-   "id": "7fc89857c2f8b708",
-   "strada": "SS16 Adriatica",
-   "testo": "veicolo in avaria a Incrocio Maglie - SS275 Di S.Maria Di Leuca in direzione Incrocio Padova",
-   "tipo": "altro",
-   "quando": "2026-12-15T11:27:00Z"
-  },
-  {
-   "id": "5039ffb713274261",
-   "strada": "Genova Piazza Dinegro",
-   "testo": "incidente a Piazza Dinegro",
-   "tipo": "incidente",
-   "quando": "2026-12-15T11:26:00Z"
   },
   {
    "id": "aspi557381",
@@ -5497,27 +5505,6 @@
    "dir": "Canosa"
   },
   {
-   "id": "aspi1011615",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Serravalle Scrivia - Vignole Borbera (dal km 85.7 al km 88.5) in direzione Genova: corsia unica (barriera di sicurezza), limite 60 km/h · dal 15/12 06:00 al 15/12 14:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-15T05:00+00:00",
-   "fine": "2026-12-15T13:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.7170862633343,
-   "lon": 8.86400500054769,
-   "da": "Serravalle Scrivia - Vignole Borbera",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.7027189168166,
-   "lon2": 8.88734125623379,
-   "km": 2.8,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi237776",
    "strada": "A23 Palmanova-Tarvisio (Autostrade)",
    "testo": "cantiere tra Dogana Di Coccau-Confine Di Stato - Svincolo Di Tarvisio Nord (dal km 118.5 al km 115.0) in direzione Autostrada Torino-Trieste: corsia unica (galleria altri interventi), limite 60 km/h · dal 15/12 08:00 al 15/12 17:00",
@@ -5903,27 +5890,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi557406",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Val Di Sangro - Vasto Nord-Casalbordino (dal km 423.5 al km 425.0) in direzione Taranto: corsia unica (altre cause), limite 60 km/h · dal 15/12 07:00 al 15/12 14:05",
-   "tipo": "lavori",
-   "inizio": "2026-12-15T06:00+00:00",
-   "fine": "2026-12-15T13:05+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.199128253081,
-   "lon": 14.5127521962903,
-   "da": "Val Di Sangro - Vasto Nord-Casalbordino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.2052962005861,
-   "lon2": 14.5278674989926,
-   "km": 1.5,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi1011020",
@@ -6433,27 +6399,6 @@
    "km": 1.1
   },
   {
-   "id": "aspi36061",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Collesalvetti/Sgc Fi-Pi-Li - Rosignano Svincolo (dal km 196.8 al km 199.5) in direzione Rosignano: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 15/12 06:00 al 15/12 14:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-15T05:00+00:00",
-   "fine": "2026-12-15T13:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.4523998669586,
-   "lon": 10.4944289614069,
-   "da": "Collesalvetti/Sgc Fi-Pi-Li - Rosignano Svincolo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.4318696437129,
-   "lon2": 10.4865307578333,
-   "km": 2.7,
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
-  },
-  {
    "id": "aspi234311",
    "strada": "A27 Venezia - Belluno (Autostrade)",
    "testo": "cantiere tra Entrata Vittorio Veneto Nord in direzione Entrambe: deviazione a 1 corsia (barriera di sicurezza) · dal 28/09 07:00 al 28/02 08:00",
@@ -6626,6 +6571,27 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
+  },
+  {
+   "id": "aspi496037",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Attigliano - Orte (dal km 481.4 al km 486.6) in direzione Napoli: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 15/12 06:00 al 15/12 21:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-15T05:00+00:00",
+   "fine": "2026-12-15T20:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 42.4949234187446,
+   "lon": 12.3190577699163,
+   "da": "Attigliano - Orte",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 42.467355355289,
+   "lon2": 12.3612896528192,
+   "km": 5.2,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi754858",
@@ -13322,36 +13288,6 @@
    "lon2": 1.74884
   },
   {
-   "id": "49650d2afa75bfdf",
-   "strada": "A20 (Francia)",
-   "testo": "lavori dalle 08:51 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Da 542 m a sud di area di servizio dei Mille Étangs fino a 485 m a nord di Velles · Direzione Toulouse (da Paris)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T11:14:33.830+01:00",
-   "corsie": "",
-   "inizio": "2026-12-15T08:51:26.663000+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 46.70337,
-   "lon": 1.58467,
-   "paese": "Francia",
-   "lat2": 46.71093,
-   "lon2": 1.59182
-  },
-  {
-   "id": "0e68a90317ec5d8e",
-   "strada": "A20 (Francia)",
-   "testo": "lavori dalle 08:51 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Causa cantiere · Da 542 m a sud di area di servizio dei Mille Étangs fino a 485 m a nord di Velles · Direzione Toulouse (da Paris)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T11:14:33.830+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-15T08:51:26.663000+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 46.70337,
-   "lon": 1.58467,
-   "paese": "Francia",
-   "lat2": 46.71093,
-   "lon2": 1.59182
-  },
-  {
    "id": "ebc7efab356faaf4",
    "strada": "N137 (Francia)",
    "testo": "lavori dalle 09:51 del 15 dicembre 2026 · Da 4316 m a nord di Le Grand-Fougeray fino a 1368 m a sud di La Dominelais · Direzione Rennes (da Nantes)",
@@ -13673,36 +13609,6 @@
    "paese": "Francia"
   },
   {
-   "id": "abb4e3c4e19b45a4",
-   "strada": "N79 (Francia)",
-   "testo": "lavori dalle 10:45 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Da 7348 m a ovest di 42186 fino a 411 m a est di 42185 · Direzione Montluçon (A71) (da Mâcon)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T12:15:14.140+01:00",
-   "corsie": "",
-   "inizio": "2026-12-15T10:45:00+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 46.39428,
-   "lon": 4.65479,
-   "paese": "Francia",
-   "lat2": 46.38092,
-   "lon2": 4.669
-  },
-  {
-   "id": "01c66295f5cbdb7f",
-   "strada": "N79 (Francia)",
-   "testo": "lavori dalle 10:45 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Corsia chiusa a sinistra · Da 7348 m a ovest di 42186 fino a 411 m a est di 42185 · Direzione Montluçon (A71) (da Mâcon)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T12:15:14.140+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-15T10:45:00+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 46.39428,
-   "lon": 4.65479,
-   "paese": "Francia",
-   "lat2": 46.38092,
-   "lon2": 4.669
-  },
-  {
    "id": "f9c294ee0a4756ac",
    "strada": "Strada (Francia)",
    "testo": "incidente dalle 12:15 del 15 dicembre 2026",
@@ -13753,36 +13659,6 @@
    "lat": 48.51967,
    "lon": -2.74706,
    "paese": "Francia"
-  },
-  {
-   "id": "d6c33262e3fcdfd9",
-   "strada": "N83 (Francia)",
-   "testo": "lavori dalle 07:41 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Restrictions di velocità locali · Da 4991 m a nord di 42760 fino a 990 m a sud di Quingey · Direzione nord (da Sud)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T12:26:58.971+01:00",
-   "corsie": "",
-   "inizio": "2026-12-15T07:41:00+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 46.95026,
-   "lon": 5.78332,
-   "paese": "Francia",
-   "lat2": 46.94438,
-   "lon2": 5.78043
-  },
-  {
-   "id": "aaa2961523ce974a",
-   "strada": "N83 (Francia)",
-   "testo": "lavori dalle 07:44 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Corsia del créneau di dépassement chiusa · Da 4991 m a nord di 42760 fino a 990 m a sud di Quingey · Direzione nord (da Sud)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T12:26:58.971+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-15T07:44:00+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 46.95026,
-   "lon": 5.78332,
-   "paese": "Francia",
-   "lat2": 46.94438,
-   "lon2": 5.78043
   },
   {
    "id": "6d7a04e0cfbff5ac",
@@ -13940,62 +13816,6 @@
    "lon2": -1.59627
   },
   {
-   "id": "ccb8641814e19d97",
-   "strada": "A20 (Francia)",
-   "testo": "lavori dalle 10:32 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Da 3794 m a sud di Uzerche sud - Vigeois fino a 184 m a nord di Perpezac-le-Noir · Direzione Toulouse (da Paris)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T12:51:34.165+01:00",
-   "corsie": "",
-   "inizio": "2026-12-15T10:32:41.479000+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 45.32101,
-   "lon": 1.57303,
-   "paese": "Francia",
-   "lat2": 45.36102,
-   "lon2": 1.57018
-  },
-  {
-   "id": "8fd41595b5918536",
-   "strada": "A20 (Francia)",
-   "testo": "lavori dalle 10:32 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Causa cantiere · Da 3794 m a sud di Uzerche sud - Vigeois fino a 184 m a nord di Perpezac-le-Noir · Direzione Toulouse (da Paris)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T12:51:34.165+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-15T10:32:41.479000+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 45.32101,
-   "lon": 1.57303,
-   "paese": "Francia",
-   "lat2": 45.36102,
-   "lon2": 1.57018
-  },
-  {
-   "id": "5c955448170a534b",
-   "strada": "Strada (Francia)",
-   "testo": "lavori dalle 08:53 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · 1006 m a sud di La Bastide · Su rampa di entrata · Direzione Paris (da Toulouse)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T12:51:57.248+01:00",
-   "corsie": "",
-   "inizio": "2026-12-15T08:53:09.070000+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 45.83691,
-   "lon": 1.27933,
-   "paese": "Francia"
-  },
-  {
-   "id": "4d2cf18f02a0d672",
-   "strada": "Strada (Francia)",
-   "testo": "segnalazione dalle 08:53 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Rampa di entrata n. 33 réduite · Causa cantiere · 1006 m a sud di La Bastide · Su rampa di entrata · Direzione Paris (da Toulouse)",
-   "tipo": "altro",
-   "quando": "2026-12-15T12:51:57.248+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-15T08:53:09.070000+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 45.83691,
-   "lon": 1.27933,
-   "paese": "Francia"
-  },
-  {
    "id": "d98708ac220f56d6",
    "strada": "N118 (Francia)",
    "testo": "incidente dalle 12:56 del 15 dicembre 2026 · Su 0 m · 542 m a nord di Meudon centro · Fuori dalle corsie di marcia · Direzione i Ulis (A10) (da Sèvres (N10))",
@@ -14104,36 +13924,6 @@
    "lat": 48.13936,
    "lon": -1.69832,
    "paese": "Francia"
-  },
-  {
-   "id": "42f8ef8848b9462b",
-   "strada": "N20 (Francia)",
-   "testo": "lavori dalle 09:00 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Pose del PMV · Da 7069 m a sud di Saint-Paul-de-Jarrat fino a 1682 m a nord di Tarascon-sur-Ariège nord · Direzione Bourg-Madame - Espagne (da Pamiers)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T12:04:15.572+01:00",
-   "corsie": "",
-   "inizio": "2026-12-15T09:00:10.330000+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 42.86437,
-   "lon": 1.60309,
-   "paese": "Francia",
-   "lat2": 42.8679,
-   "lon2": 1.60683
-  },
-  {
-   "id": "6960f7b1e7207ae4",
-   "strada": "N20 (Francia)",
-   "testo": "lavori dalle 09:00 del 15 dicembre 2026 alle 14:00 del 15 dicembre 2026 · Corsia chiusa a destra · Da 7069 m a sud di Saint-Paul-de-Jarrat fino a 1682 m a nord di Tarascon-sur-Ariège nord · Direzione Bourg-Madame - Espagne (da Pamiers)",
-   "tipo": "lavori",
-   "quando": "2026-12-15T12:04:15.572+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-15T09:00:10.330000+01:00",
-   "fine": "2026-12-15T14:00:00+01:00",
-   "lat": 42.86437,
-   "lon": 1.60309,
-   "paese": "Francia",
-   "lat2": 42.8679,
-   "lon2": 1.60683
   },
   {
    "id": "133b67a8d94a7184",
