@@ -1,24 +1,330 @@
 {
- "aggiornato": "2026-12-15T19:38+00:00",
+ "aggiornato": "2026-12-15T19:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (567 cantieri)",
+  "Autostrade (cantieri)": "ok (568 cantieri)",
   "Francia": "ok (308 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
+   "id": "4809cd9f3103f4cb",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "personale su strada dalle 20:50 del 15 dicembre 2026 tra Svincolo Prato Est e Allacciamento A1 Milano-Napoli in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-15T19:51:00Z",
+   "lat": 43.85342,
+   "lon": 11.11794,
+   "da": "Prato Est",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "9440f0fe9b05ad1c",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "animali vaganti a Area di servizio Campagna in direzione Allacciamento Fisciano - A30-RA02",
+   "tipo": "altro",
+   "quando": "2026-12-15T19:51:00Z",
+   "lat": 40.60731,
+   "lon": 15.12212,
+   "da": "Campagna"
+  },
+  {
+   "id": "949acf46496fad1f",
+   "strada": "A7 Milano-Genova",
+   "testo": "code causa traffico intenso a Svincolo Assago in direzione Milano",
+   "tipo": "code",
+   "quando": "2026-12-15T19:51:00Z",
+   "lat": 45.40611,
+   "lon": 9.14749,
+   "da": "Assago",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "7672b2759d862442",
+   "strada": "A8 Milano-Varese",
+   "testo": "veicolo fermo o in avaria dalle 20:31 del 15 dicembre 2026 tra Svincolo Solbiate Arno e Svincolo Cavaria in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-15T19:49:00Z",
+   "lat": 45.71596,
+   "lon": 8.8089,
+   "da": "Solbiate Arno",
+   "lat2": 45.70142,
+   "lon2": 8.80754,
+   "a": "Cavaria",
+   "km": 1.9,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "1499ea2fe57db7f8",
+   "strada": "A1 Diramazione Per Capodichino",
+   "testo": "personale su strada causa lavori dalle 20:49 alle 21:34 del 15 dicembre 2026 tra Svincolo Casoria:strada Provinciale 1 e Svincolo Capodichino in direzione tangenziale",
+   "tipo": "lavori",
+   "quando": "2026-12-15T19:49:00Z",
+   "lat": 40.9035454,
+   "lon": 14.314573,
+   "da": "Casoria:strada Provinciale 1",
+   "lat2": 40.87177,
+   "lon2": 14.27724,
+   "a": "Capodichino",
+   "indicativo": true,
+   "km": 5.7,
+   "dirlat": 45.5801845,
+   "dirlon": 11.5096396,
+   "dir": "tangenziale"
+  },
+  {
+   "id": "c80c1ede86c5d2d8",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 20:48 del 15 dicembre 2026 a Svincolo Caserta Sud in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-15T19:48:00Z",
+   "lat": 41.03222,
+   "lon": 14.32228,
+   "da": "Caserta Sud",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "5d4e779756655a2c",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "mezzi spargisale in azione dalle 17:45 del 15 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Svincolo Vittorio Veneto Nord",
+   "tipo": "altro",
+   "quando": "2026-12-15T19:48:00Z",
+   "lat2": 46.01662,
+   "lon2": 12.28511,
+   "a": "Vittorio Veneto Nord"
+  },
+  {
+   "id": "807fb25e10677cda",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 20:45 alle 21:30 del 15 dicembre 2026 tra Svincolo Marotta-Mondolfo e Allacciamento Fano - Raccordo Per Fossombrone in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-15T19:46:00Z",
+   "lat": 43.76419,
+   "lon": 13.1277,
+   "da": "Marotta-Mondolfo",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "8271c48e0626dbae",
+   "strada": "A7 Milano-Genova",
+   "testo": "personale su strada causa lavori dalle 20:44 alle 21:29 del 15 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Vignole Borbera in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-15T19:45:00Z",
+   "lat": 44.7255798,
+   "lon": 8.8547001,
+   "da": "Serravalle Scrivia",
+   "lat2": 44.7099475,
+   "lon2": 8.8912621,
+   "a": "Vignole Borbera",
+   "indicativo": true,
+   "km": 4.0,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "003a78891c38f7b9",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 20:45 alle 21:30 del 15 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Genova Aeroporto in direzione Ventimiglia",
+   "tipo": "lavori",
+   "quando": "2026-12-15T19:45:00Z",
+   "lat2": 44.42433,
+   "lon2": 8.86752,
+   "a": "Genova Aeroporto",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "b259c2449990e6c7",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "incidente dalle 20:26 del 15 dicembre 2026 tra Svincolo Vomero e Svincolo Fuorigrotta in direzione Pozzuoli",
+   "tipo": "incidente",
+   "quando": "2026-12-15T19:44:00Z",
+   "lat": 40.84622,
+   "lon": 14.21609,
+   "da": "Vomero",
+   "lat2": 40.8367,
+   "lon2": 14.19873,
+   "a": "Fuorigrotta",
+   "km": 2.2,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "96cdccce70b6f712",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "incidente dalle 20:42 del 15 dicembre 2026 tra Svincolo 2 Bologna Centro-Bo Borgo Panigale e Svincolo 1 Bologna Casalecchio in direzione autostrada Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-15T19:44:00Z",
+   "lat2": 44.4883922,
+   "lon2": 11.2946119,
+   "a": "1 Bologna Casalecchio",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "fe92910ceae3d31b",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "code causa incidente dalle 20:43 del 15 dicembre 2026 tra Svincolo 2 Bologna Centro-Bo Borgo Panigale e Svincolo 1 Bologna Casalecchio in direzione autostrada Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-15T19:44:00Z",
+   "lat2": 44.4883922,
+   "lon2": 11.2946119,
+   "a": "1 Bologna Casalecchio",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "7dadbfc3ec081251",
+   "strada": "SS148 Pontina",
+   "testo": "corsia chiusa causa lavori di manutenzione tra 217 m prima di Incrocio Pontina Vecchia e 138 m dopo Incrocio Uscita Pomezia Sud/Maggiona in direzione Incrocio Via Cristoforo Colombo",
+   "tipo": "chiusura",
+   "quando": "2026-12-15T19:43:00Z",
+   "lat": 41.6588433,
+   "lon": 12.5244439,
+   "da": "Pontina Vecchia",
+   "indicativo": true,
+   "dirlat": 44.7675606,
+   "dirlon": 10.6028876,
+   "dir": "Incrocio Via Cristoforo Colombo"
+  },
+  {
+   "id": "818ec91fbc4205c9",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo in avaria a Svincolo Arma Di Taggia in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-15T19:41:00Z",
+   "lat": 43.85035,
+   "lon": 7.83905,
+   "da": "Arma Di Taggia",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "789208878c16d141",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "mezzi spargisale in azione tra 146 m dopo Incrocio Bagno Di Romagna e 202 m prima di Incrocio Monte Castello",
+   "tipo": "altro",
+   "quando": "2026-12-15T19:41:00Z",
+   "lat": 43.84729,
+   "lon": 11.97544,
+   "da": "Bagno Di Romagna",
+   "lat2": 43.809959,
+   "lon2": 12.1339077,
+   "a": "Monte Castello",
+   "indicativo": true,
+   "km": 16.0
+  },
+  {
+   "id": "e2b1d06ff5df7193",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 20:39 alle 21:24 del 15 dicembre 2026 tra Svincolo Lodi e Svincolo Casalpusterlengo - Ospedaletto Lodigiano in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-15T19:40:00Z",
+   "lat": 45.2753,
+   "lon": 9.44963,
+   "da": "Lodi",
+   "lat2": 45.1799711,
+   "lon2": 9.5793471,
+   "a": "Casalpusterlengo - Ospedaletto Lodigiano",
+   "km": 17.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "420ca72f7df64503",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 20:39 alle 21:23 del 15 dicembre 2026 tra Svincolo A10 - A06 al Km 44 e Svincolo Albisola in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-15T19:40:00Z",
+   "lat2": 44.33489,
+   "lon2": 8.50747,
+   "a": "Albisola",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "ca60b6a331d8a703",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 20:38 alle 21:23 del 15 dicembre 2026 tra Svincolo Riccione e Svincolo Rimini Nord in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-15T19:40:00Z",
+   "lat": 43.98734,
+   "lon": 12.6355,
+   "da": "Riccione",
+   "lat2": 44.08676,
+   "lon2": 12.46875,
+   "a": "Rimini Nord",
+   "km": 20.8,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "2484dec507290589",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 9,3 km dopo Svincolo Niella Tanaro e 150 m prima di Svincolo Ceva in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-15T19:39:00Z",
+   "lat": 44.40517,
+   "lon": 7.93654,
+   "da": "Niella Tanaro",
+   "lat2": 44.37298,
+   "lon2": 8.04001,
+   "a": "Ceva",
+   "km": 10.8,
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "b8afc69154896c72",
+   "strada": "SS130 Iglesiente",
+   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Decimomannu - SS130 Diramazione Iglesiente in direzione Incrocio Iglesias - SS126 Sud Occidentale Sarda",
+   "tipo": "code",
+   "quando": "2026-12-15T19:39:00Z"
+  },
+  {
+   "id": "42aebc540017c44b",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "personale su strada dalle 20:36 del 15 dicembre 2026 tra Svincolo Chiesina Uzzanese e Svincolo Pistoia in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-15T19:38:00Z",
+   "lat": 43.84222,
+   "lon": 10.71857,
+   "da": "Chiesina Uzzanese",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 21.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
    "id": "55ad123aa780503c",
    "strada": "A55 Tangenziale Nord Di Torino",
    "testo": "veicolo in avaria a Svincolo Pianezza-Collegno - SS24 Del Monginevro in direzione Allacciamento A32 Torino-Bardonecchia",
-   "tipo": "altro",
-   "quando": "2026-12-15T19:37:00Z"
-  },
-  {
-   "id": "c6a0d6c526fa9c40",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 20:35 del 15 dicembre 2026 tra Svincolo Sesto San Giovanni-Viale Zara e Svincolo Viale Monte Ceneri incrocio Viale Certosa in direzione Torino",
    "tipo": "altro",
    "quando": "2026-12-15T19:37:00Z"
   },
@@ -69,19 +375,6 @@
    "lon2": 7.92465,
    "a": "Chivasso Est",
    "km": 20.2,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "9f5c649ba03da121",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 20:33 del 15 dicembre 2026 tra Svincolo Sesto San Giovanni-Viale Zara e Svincolo Cormano in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-15T19:35:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
@@ -151,11 +444,14 @@
    "dir": "Pescara"
   },
   {
-   "id": "bb68b778314db7c8",
-   "strada": "SS9 Via Emilia",
-   "testo": "incidente a Incrocio Lodi - SS235 Di Orzinuovi in direzione Incrocio Milano - SS11/SS33/SS35/SS233",
-   "tipo": "incidente",
-   "quando": "2026-12-15T19:35:00Z"
+   "id": "63983937110419f8",
+   "strada": "SS268 Del Vesuvio",
+   "testo": "riduzione di carreggiata causa lavori di taglio erba dalle 07:00 del 15 gennaio 2026 alle 19:00 del 11 aprile 2027 tra Incrocio S.Giovanni A Teduccio - SS18 Tirrena Inferiore e Incrocio Scafati",
+   "tipo": "lavori",
+   "quando": "2026-12-15T19:35:00Z",
+   "lat2": 40.74398,
+   "lon2": 14.50963,
+   "a": "Scafati"
   },
   {
    "id": "567a4803686bb5cc",
@@ -189,23 +485,6 @@
    "dir": "Brescia"
   },
   {
-   "id": "000ba90767ca1b89",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada causa lavori dalle 20:33 alle 21:18 del 15 dicembre 2026 tra Svincolo Ferrara Nord e Svincolo Ferrara Sud in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-15T19:34:00Z",
-   "lat": 44.86831,
-   "lon": 11.56993,
-   "da": "Ferrara Nord",
-   "lat2": 44.79482,
-   "lon2": 11.55278,
-   "a": "Ferrara Sud",
-   "km": 9.9,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "14d039127e194ec0",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "personale su strada causa lavori dalle 20:33 alle 21:18 del 15 dicembre 2026 tra Svincolo Arenzano e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Genova",
@@ -235,23 +514,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "7672b2759d862442",
-   "strada": "A8 Milano-Varese",
-   "testo": "veicolo fermo o in avaria dalle 20:31 del 15 dicembre 2026 tra Svincolo Solbiate Arno e Svincolo Cavaria in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-15T19:33:00Z",
-   "lat": 45.71596,
-   "lon": 8.8089,
-   "da": "Solbiate Arno",
-   "lat2": 45.70142,
-   "lon2": 8.80754,
-   "a": "Cavaria",
-   "km": 1.9,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "d5b61635ebe06ef0",
@@ -331,23 +593,6 @@
    "dir": "Milano"
   },
   {
-   "id": "96f86643c6dc601a",
-   "strada": "A14 Diramazione Per Ravenna",
-   "testo": "personale su strada causa lavori dalle 20:30 alle 21:15 del 15 dicembre 2026 tra Svincolo Ravenna e Svincolo Lugo in direzione Ravenna",
-   "tipo": "lavori",
-   "quando": "2026-12-15T19:31:00Z",
-   "lat": 44.35218,
-   "lon": 11.82146,
-   "da": "Ravenna",
-   "lat2": 44.39157,
-   "lon2": 11.92779,
-   "a": "Lugo",
-   "km": 11.4,
-   "dirlat": 44.3640607,
-   "dirlon": 12.0590095,
-   "dir": "Ravenna"
-  },
-  {
    "id": "63eb8212a9e86354",
    "strada": "A1 Diramazione Roma Nord",
    "testo": "personale su strada dalle 20:30 del 15 dicembre 2026 tra Svincolo Fiano Romano e Svincolo Settebagni in direzione G.r.a.",
@@ -365,17 +610,21 @@
    "dir": "G.r.a"
   },
   {
-   "id": "b0f74efb470d66eb",
-   "strada": "A14 Ramo Casalecchio",
-   "testo": "incidente dalle 20:12 del 15 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Bologna Casalecchio in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
+   "id": "96f86643c6dc601a",
+   "strada": "A14 Diramazione Per Ravenna",
+   "testo": "personale su strada causa lavori dalle 20:30 alle 21:15 del 15 dicembre 2026 tra Svincolo Ravenna e Svincolo Lugo in direzione Ravenna",
+   "tipo": "lavori",
    "quando": "2026-12-15T19:31:00Z",
-   "lat2": 44.48958,
-   "lon2": 11.26905,
-   "a": "Bologna Casalecchio",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
+   "lat": 44.35218,
+   "lon": 11.82146,
+   "da": "Ravenna",
+   "lat2": 44.39157,
+   "lon2": 11.92779,
+   "a": "Lugo",
+   "km": 11.4,
+   "dirlat": 44.3640607,
+   "dirlon": 12.0590095,
+   "dir": "Ravenna"
   },
   {
    "id": "3ea251cdd9ec2d3d",
@@ -383,19 +632,6 @@
    "testo": "incidente a Svincolo SS211 Lomellina-Novara Sud in direzione Svincolo SS211 Lomellina-Novara Sud",
    "tipo": "incidente",
    "quando": "2026-12-15T19:31:00Z"
-  },
-  {
-   "id": "a5b161df3c1fac11",
-   "strada": "A4 Milano-Brescia",
-   "testo": "perdita di carico causa perdita accidentale dalle 20:29 del 15 dicembre 2026 tra Svincolo Cormano e Svincolo Viale Monte Ceneri incrocio Viale Certosa in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-15T19:30:00Z",
-   "lat": 45.5381,
-   "lon": 9.16661,
-   "da": "Cormano",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "ca6631092a25c894",
@@ -432,42 +668,11 @@
    "dir": "Bologna"
   },
   {
-   "id": "a460c6dc7d494402",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "code a tratti causa traffico intenso tra Svincolo Uscita 7bis: Quinto De Stampi e Allacciamento A7 Milano-Genova in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "code",
-   "quando": "2026-12-15T19:29:00Z",
-   "lat": 45.3945262,
-   "lon": 9.170027,
-   "da": "7bis: Quinto De Stampi",
-   "indicativo": true,
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
-  },
-  {
    "id": "18163f7f5ffed1ca",
    "strada": "SS309 Romea",
    "testo": "mezzi spargisale in azione tra 3,462 km dopo Incrocio Codevigo e Incrocio Mestre Ovest/Svincolo Rotatoria Marghera A57 in direzione Incrocio Mestre Ovest/Svincolo Rotatoria Marghera A57",
    "tipo": "code",
    "quando": "2026-12-15T19:29:00Z"
-  },
-  {
-   "id": "b259c2449990e6c7",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "incidente dalle 20:26 del 15 dicembre 2026 tra Svincolo Vomero e Svincolo Fuorigrotta in direzione Pozzuoli",
-   "tipo": "incidente",
-   "quando": "2026-12-15T19:27:00Z",
-   "lat": 40.84622,
-   "lon": 14.21609,
-   "da": "Vomero",
-   "lat2": 40.8367,
-   "lon2": 14.19873,
-   "a": "Fuorigrotta",
-   "km": 2.2,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "6f297940dfb6403e",
@@ -493,13 +698,6 @@
    "dirlat": 43.7917623,
    "dirlon": 7.6033131,
    "dir": "Ventimiglia"
-  },
-  {
-   "id": "ff355efd8893ee92",
-   "strada": "A1 Raccordo Tangenziale Est Di Milano",
-   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 20:24 del 15 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Tangenziale Est Mi-Raccordo P.Le Corvetto in direzione tangenziale Est di Milano",
-   "tipo": "altro",
-   "quando": "2026-12-15T19:25:00Z"
   },
   {
    "id": "0e358f7fbd1bd535",
@@ -718,19 +916,6 @@
    "km": 32.0
   },
   {
-   "id": "1c220e157728cd7c",
-   "strada": "A14 Ramo Casalecchio",
-   "testo": "code causa incidente dalle 20:17 del 15 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Bologna Casalecchio in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-15T19:19:00Z",
-   "lat2": 44.48958,
-   "lon2": 11.26905,
-   "a": "Bologna Casalecchio",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "57f7f239049fcc62",
    "strada": "SS16 Adriatica",
    "testo": "corsia chiusa causa lavori di manutenzione tra 1,252 km dopo Incrocio S.Spirito-Sp91 S.Spirito-Bitonto e 2,434 km prima di Incrocio Bari (tangenziale) in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
@@ -763,19 +948,6 @@
    "dirlat": 46.5052624,
    "dirlon": 13.5783734,
    "dir": "Tarvisio"
-  },
-  {
-   "id": "975a61eef12be4b6",
-   "strada": "A11 Diramazione Lucca-Viareggio",
-   "testo": "veicolo in avaria a Svincolo Massarosa in direzione Viareggio",
-   "tipo": "altro",
-   "quando": "2026-12-15T19:18:00Z",
-   "lat": 43.88004,
-   "lon": 10.33705,
-   "da": "Massarosa",
-   "dirlat": 43.8672392,
-   "dirlon": 10.2506055,
-   "dir": "Viareggio"
   },
   {
    "id": "c098419394397fc2",
@@ -825,19 +997,6 @@
    "lon2": 12.6775786,
    "a": "S.Giovanni Di Baiano",
    "indicativo": true
-  },
-  {
-   "id": "96242ccbdb0e295f",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa traffico intenso a Svincolo Assago in direzione Svincolo Milano",
-   "tipo": "code",
-   "quando": "2026-12-15T19:15:00Z",
-   "lat": 45.40611,
-   "lon": 9.14749,
-   "da": "Assago",
-   "dirlat": 45.5078528,
-   "dirlon": 9.1303007,
-   "dir": "Svincolo Milano"
   },
   {
    "id": "0491b2ca4b56825b",
@@ -954,16 +1113,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "f5142353addbd0e9",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "code causa eventi di intrattenimento e spettacolo dalle 20:08 del 15 dicembre 2026 a Svincolo Pesaro-Urbino",
-   "tipo": "code",
-   "quando": "2026-12-15T19:09:00Z",
-   "lat": 43.89912,
-   "lon": 12.84169,
-   "da": "Pesaro-Urbino"
   },
   {
    "id": "0f59a237eaed7db4",
@@ -1174,19 +1323,6 @@
    "dir": "Milano"
   },
   {
-   "id": "6140b4f318c5e33e",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 19:56 del 15 dicembre 2026 tra Svincolo Viale Monte Ceneri incrocio Viale Certosa e Svincolo Cormano in direzione Brescia",
-   "tipo": "altro",
-   "quando": "2026-12-15T19:00:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
-  },
-  {
    "id": "f3613ace047f0b09",
    "strada": "SS106 VAR./D JONICA dal km 0+000 al km 3+700",
    "testo": "tratto chiuso causa lavori dalle 00:00 del 1 gennaio alle 23:59 del 31 marzo 2027 tra Palizzi - Bova Marina e .",
@@ -1211,24 +1347,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "e319246608c0407d",
-   "strada": "SS120 Dell etna E Delle Madonie",
-   "testo": "mezzi spargisale in azione tra 16,68 km dopo Incrocio Nicosia N. - SS117 Centrale Sicula e Incrocio Troina - SS575 Di Troina",
-   "tipo": "altro",
-   "quando": "2026-12-15T18:55:00Z",
-   "lat2": 37.7301646,
-   "lon2": 14.7062325,
-   "a": "Troina - SS575 Di Troina",
-   "indicativo": true
-  },
-  {
-   "id": "7e9b366bb5686aa9",
-   "strada": "SS291 Della Nurra",
-   "testo": "non funzionante impianto di illuminazione tunnel a Incrocio S.Maria La Palma",
-   "tipo": "altro",
-   "quando": "2026-12-15T18:55:00Z"
-  },
-  {
    "id": "94d69ece21c19d69",
    "strada": "SS471 Di Leonessa",
    "testo": "mezzi spargisale in azione tra Incrocio Cascia - SS320 Di Cascia e 2,477 km prima di Incrocio Gizzi",
@@ -1242,65 +1360,6 @@
    "a": "Gizzi",
    "indicativo": true,
    "km": 17.6
-  },
-  {
-   "id": "b5b2f6a335f54b90",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 19:52 alle 20:37 del 15 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-15T18:54:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 41.9983273,
-   "lon2": 14.9939366,
-   "a": "Termoli-Molise",
-   "indicativo": true,
-   "km": 23.5,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "14d109a503481651",
-   "strada": "SS231 Di S.Vittoria",
-   "testo": "incidente a Incrocio Alba - SS29 Del Colle Di Cadibona in direzione Incrocio Madonna Dell olmo - SS20 Del Col Di Tenda",
-   "tipo": "incidente",
-   "quando": "2026-12-15T18:49:00Z"
-  },
-  {
-   "id": "771d3b9658b67f37",
-   "strada": "SS71 Umbro Casentinese Romagnola",
-   "testo": "senso unico alternato causa lavori dalle 18:00 del 15 dicembre 2026 alle 18:00 del 15 gennaio 2027 tra Incrocio Saiaccio e Incrocio Sarsina",
-   "tipo": "lavori",
-   "quando": "2026-12-15T18:47:00Z",
-   "lat2": 43.90846,
-   "lon2": 12.11855,
-   "a": "Sarsina"
-  },
-  {
-   "id": "4d91d92d635fa6af",
-   "strada": "A35 BreBeMi",
-   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 21:00 del 21 alle 04:00 del 22 dicembre 2026 a Svincolo Treviglio in direzione Allacciamento SP11 (BS)",
-   "tipo": "chiusura",
-   "quando": "2026-12-15T18:46:00Z",
-   "lat": 45.50812,
-   "lon": 9.55496,
-   "da": "Treviglio"
-  },
-  {
-   "id": "98b54399436113c2",
-   "strada": "SS1 Via Aurelia",
-   "testo": "riduzione di carreggiata causa lavori dalle 18:00 del 15 alle 18:00 del 31 dicembre 2026 a Incrocio Cecina Sud - SS1 Var",
-   "tipo": "lavori",
-   "quando": "2026-12-15T18:45:00Z"
-  },
-  {
-   "id": "05fed79dfd7bbae3",
-   "strada": "SS13 Pontebbana",
-   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
-   "tipo": "altro",
-   "quando": "2026-12-15T18:44:00Z"
   },
   {
    "id": "aspi557381",
@@ -6969,6 +7028,27 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
+  },
+  {
+   "id": "aspi755215",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Pontecorvo - San Vittore (dal km 668.0 al km 670.0) in direzione Napoli: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 15/12 20:30 al 16/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-15T19:30+00:00",
+   "fine": "2026-12-16T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 41.4636098341679,
+   "lon": 13.7743222720765,
+   "da": "Pontecorvo - San Vittore",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 41.4586612190078,
+   "lon2": 13.7967300753482,
+   "km": 2.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi855227",
