@@ -1,13 +1,80 @@
 {
- "aggiornato": "2026-12-15T16:37+00:00",
+ "aggiornato": "2026-12-15T16:41+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (380 cantieri)",
+  "Autostrade (cantieri)": "ok (382 cantieri)",
   "Francia": "ok (371 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9f8d4f5f5ec01ff3",
+   "strada": "A8 Milano-Varese",
+   "testo": "code causa viabilità esterna non riceve dalle 17:39 del 15 dicembre 2026 a Svincolo Castellanza in direzione da Varese",
+   "tipo": "code",
+   "quando": "2026-12-15T16:40:00Z",
+   "lat": 45.60763,
+   "lon": 8.93445,
+   "da": "Castellanza",
+   "dirlat": 45.6332771,
+   "dirlon": 8.7217679,
+   "dir": "da Varese"
+  },
+  {
+   "id": "e751f47ba47fa654",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 17:37 del 15 dicembre 2026 tra Svincolo Viale Monte Ceneri incrocio Viale Certosa e Svincolo Cormano in direzione Brescia",
+   "tipo": "incidente",
+   "quando": "2026-12-15T16:39:00Z",
+   "lat2": 45.5381,
+   "lon2": 9.16661,
+   "a": "Cormano",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "7cb2a6141cfda9d8",
+   "strada": "Roma Via del Ponte delle Sette Miglia",
+   "testo": "incidente traffico rallentato a Via Leopoldo Micucci",
+   "tipo": "incidente",
+   "quando": "2026-12-15T16:38:00Z"
+  },
+  {
+   "id": "fc01965c12a2b3d8",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 17:14 del 15 dicembre 2026 tra Svincolo Avellino Ovest e Svincolo Baiano in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-15T16:38:00Z",
+   "lat": 40.91423,
+   "lon": 14.74741,
+   "da": "Avellino Ovest",
+   "lat2": 40.94132,
+   "lon2": 14.6156,
+   "a": "Baiano",
+   "km": 13.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "c4104fcb569e6a9e",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 17:27 del 15 dicembre 2026 tra Svincolo Lacedonia e Svincolo Vallata in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-15T16:37:00Z",
+   "lat": 41.08162,
+   "lon": 15.3585,
+   "da": "Lacedonia",
+   "lat2": 41.06067,
+   "lon2": 15.28744,
+   "a": "Vallata",
+   "km": 7.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "295f303b98278aa9",
    "strada": "A4 Milano-Brescia",
@@ -64,6 +131,13 @@
    "lat": 46.36698,
    "lon": 13.08116,
    "da": "Carnia"
+  },
+  {
+   "id": "baa8399f8250ffb3",
+   "strada": "SS1 Via Aurelia",
+   "testo": "riduzione di carreggiata causa lavori dalle 06:00 del 16 dicembre 2026 alle 18:00 del 26 gennaio 2027 tra Incrocio Tarquinia Nord - Sp102 Aurelia Vecchia e Incrocio Garavicchio",
+   "tipo": "lavori",
+   "quando": "2026-12-15T16:36:00Z"
   },
   {
    "id": "f787d48ddef4e08e",
@@ -239,23 +313,6 @@
    "dir": "Pisa"
   },
   {
-   "id": "8a809565fe3bed99",
-   "strada": "A1 Firenze-Roma",
-   "testo": "perdita di carico causa perdita accidentale dalle 17:00 del 15 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-15T16:32:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "0f1c691393e11e69",
    "strada": "A1 Firenze-Roma",
    "testo": "traffico rallentato causa perdita di carico dalle 17:31 del 15 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Valdarno in direzione Roma",
@@ -350,23 +407,6 @@
    "dirlat": 44.1590056,
    "dirlon": 11.075407,
    "dir": "Svizzera"
-  },
-  {
-   "id": "c4104fcb569e6a9e",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 17:27 del 15 dicembre 2026 tra Svincolo Lacedonia e Svincolo Vallata in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-15T16:29:00Z",
-   "lat": 41.08162,
-   "lon": 15.3585,
-   "da": "Lacedonia",
-   "lat2": 41.06067,
-   "lon2": 15.28744,
-   "a": "Vallata",
-   "km": 7.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "0857ba5a1e856db6",
@@ -667,13 +707,6 @@
    "strada": "A12 Genova-Rosignano",
    "testo": "uscita chiusa causa lavori dalle 09:09 del 15 alle 08:00 del 16 dicembre 2026 a Svincolo Collesalvetti/Sgc Fi-Pi-Li in direzione da Livorno",
    "tipo": "chiusura",
-   "quando": "2026-12-15T16:15:00Z"
-  },
-  {
-   "id": "b6f58f195509f2f3",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 17:14 del 15 dicembre 2026 tra Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani e Allacciamento A30 Caserta-Salerno in direzione Napoli",
-   "tipo": "altro",
    "quando": "2026-12-15T16:15:00Z"
   },
   {
@@ -1251,13 +1284,6 @@
    "indicativo": true
   },
   {
-   "id": "69615a921256ceea",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "code causa traffico intenso a Svincolo SP208 Carugate: Brugherio Nord in direzione Svincolo Lecco",
-   "tipo": "code",
-   "quando": "2026-12-15T15:47:00Z"
-  },
-  {
    "id": "486a0f307399a26d",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "code a tratti causa traffico intenso tra Svincolo Via Mecenate: Ponte Lambro e Allacciamento Tangenziale Nord Milano in direzione Svincolo Lecco",
@@ -1273,31 +1299,6 @@
    "dirlat": 45.8494152,
    "dirlon": 9.4155496,
    "dir": "Svincolo Lecco"
-  },
-  {
-   "id": "2daf709a200b6d87",
-   "strada": "Roma Via Ugo Ojetti",
-   "testo": "traffico rallentato causa traffico intenso tra Via Arrigo Cajumi e Viale Kant in direzione Viale Kant",
-   "tipo": "code",
-   "quando": "2026-12-15T15:46:00Z",
-   "lat": 41.9505632,
-   "lon": 12.5548671,
-   "da": "Via Arrigo Cajumi",
-   "lat2": 41.9350643,
-   "lon2": 12.5540758,
-   "a": "Viale Kant",
-   "indicativo": true,
-   "km": 2.1,
-   "dirlat": 41.9333262,
-   "dirlon": 12.555031,
-   "dir": "Viale Kant"
-  },
-  {
-   "id": "06f09262c3ee4c09",
-   "strada": "Roma Viale dello Scalo San Lorenzo",
-   "testo": "traffico rallentato causa traffico intenso a Viale dello Scalo San Lorenzo in direzione tangenziale est",
-   "tipo": "code",
-   "quando": "2026-12-15T15:45:00Z"
   },
   {
    "id": "aspi557381",
@@ -7978,6 +7979,27 @@
    "dir": "Genova Voltri"
   },
   {
+   "id": "aspi560679",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Firenze Impruneta - Incisa - Reggello (dal km 298.8 al km 306.8) in direzione Napoli: deviazione a 1 corsia (pavimentazione risanamento), limite 40 km/h · dal 15/12 20:30 al 16/12 06:30",
+   "tipo": "lavori",
+   "inizio": "2026-12-15T19:30+00:00",
+   "fine": "2026-12-16T05:30+00:00",
+   "corsie": "deviazione a 1 corsia",
+   "lat": 43.7304230745635,
+   "lon": 11.2573897259124,
+   "da": "Firenze Impruneta - Incisa - Reggello",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.7277122390744,
+   "lon2": 11.3476819705892,
+   "km": 8.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
    "id": "aspi81512",
    "strada": "A56 Tangenziale Di Napoli (Autostrade)",
    "testo": "cantiere tra Ingresso Arco Felice - Via Campana (dal km 1.3 al km 2.5) in direzione Allacc. Diramazione Capodichino: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 15/09 06:00 al 24/04 23:59",
@@ -8801,6 +8823,27 @@
    "lat2": 43.1321583682018,
    "lon2": 13.8238143534787,
    "km": 2.0
+  },
+  {
+   "id": "aspi56067900",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Incisa - Reggello - Firenze Impruneta (dal km 304.23 al km 302.4) in direzione Milano: riduzione a 2 corsie (pavimentazione risanamento), limite 40 km/h · dal 15/12 20:30 al 16/12 06:30",
+   "tipo": "lavori",
+   "inizio": "2026-12-15T19:30+00:00",
+   "fine": "2026-12-16T05:30+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 43.7316437080181,
+   "lon": 11.3146945995203,
+   "da": "Incisa - Reggello - Firenze Impruneta",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.7365160676868,
+   "lon2": 11.2957787341584,
+   "km": 1.8,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "1dccf2d487b894d9",
