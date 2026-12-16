@@ -1,13 +1,122 @@
 {
- "aggiornato": "2026-12-16T00:38+00:00",
+ "aggiornato": "2026-12-16T00:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (433 cantieri)",
+  "Autostrade (cantieri)": "ok (435 cantieri)",
   "Francia": "ok (291 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a49d20ab243a15aa",
+   "strada": "A21 Torino-Brescia",
+   "testo": "incidente in ingresso a Svincolo Castel S.Giovanni in direzione Torino",
+   "tipo": "incidente",
+   "quando": "2026-12-16T00:51:00Z",
+   "lat": 45.0590671,
+   "lon": 9.4341783,
+   "da": "Castel S.Giovanni",
+   "indicativo": true,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "c36dec869f54c104",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 01:49 alle 02:34 del 16 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Colleferro in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-16T00:50:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "lat2": 41.74908,
+   "lon2": 12.99594,
+   "a": "Colleferro",
+   "km": 18.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "6ec6ea353b6bd8f4",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 01:38 del 16 dicembre 2026 a Area di servizio Valle Aterno in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-16T00:49:00Z",
+   "lat": 42.34732,
+   "lon": 13.3535,
+   "da": "Valle Aterno",
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "750fdc4cedb05933",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 01:43 del 16 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Valdichiana in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-16T00:48:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 29.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "84ebb3d1d9643c23",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "incidente dalle 01:42 del 16 dicembre 2026 a Svincolo Fiano Romano in direzione autostrada Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-16T00:44:00Z",
+   "lat": 42.13961,
+   "lon": 12.60514,
+   "da": "Fiano Romano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "e08523a3993d3f9a",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 01:41 alle 02:26 del 16 dicembre 2026 tra Svincolo Sasso Marconi e Allacciamento Ramo Casalecchio in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-16T00:43:00Z",
+   "lat": 44.36512,
+   "lon": 11.25883,
+   "da": "Sasso Marconi",
+   "lat2": 44.5106595,
+   "lon2": 11.2761027,
+   "a": "Ramo Casalecchio",
+   "indicativo": true,
+   "km": 19.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "fa1836479f160f2c",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "lavori tra 2,429 km prima di Svincolo Ventimiglia e 23 m dopo Area di servizio Bordighera in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-16T00:43:00Z",
+   "lat": 43.80098,
+   "lon": 7.59639,
+   "da": "Ventimiglia",
+   "lat2": 43.79937,
+   "lon2": 7.66929,
+   "a": "Bordighera",
+   "km": 7.0,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
   {
    "id": "4bee275828b34e51",
    "strada": "A1 Diramazione Roma Nord",
@@ -20,19 +129,6 @@
    "dirlat": 41.8577092,
    "dirlon": 12.3767694,
    "dir": "G.r.a"
-  },
-  {
-   "id": "9e8cacbc7215757f",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "code causa incidente dalle 23:48 del 15 dicembre 2026 tra Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio e Svincolo Rimini Sud in direzione Ancona",
-   "tipo": "incidente",
-   "quando": "2026-12-16T00:37:00Z",
-   "lat2": 44.03793,
-   "lon2": 12.5659,
-   "a": "Rimini Sud",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "7e670828349c7d32",
@@ -67,20 +163,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "fb45f9c5b6056d76",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "code causa incidente dalle 00:57 del 16 dicembre 2026 tra Svincolo 3 Allacciamento Ramo Verde-Via Emilia e Svincolo 5 Bologna Quartiere Lame in direzione autostrada Bologna-Taranto",
-   "tipo": "incidente",
-   "quando": "2026-12-16T00:36:00Z",
-   "lat2": 44.5204686,
-   "lon2": 11.3228727,
-   "a": "5 Bologna Quartiere Lame",
-   "indicativo": true,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "3970976a732446f7",
@@ -241,19 +323,6 @@
    "km": 30.9
   },
   {
-   "id": "f572fcb003c3e88d",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 01:18 del 16 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-16T00:20:00Z",
-   "lat": 40.93162,
-   "lon": 14.05343,
-   "da": "Asse Mediano",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "c4fcea8f2640da75",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "tratto chiuso causa lavori dalle 01:18 alle 06:00 del 16 dicembre 2026 tra Svincolo Secondigliano-Raccordo A1 Capodichino e Svincolo Doganella in direzione Pozzuoli",
@@ -328,45 +397,11 @@
    "dir": "Napoli"
   },
   {
-   "id": "8ed436f15ec8cec6",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 01:07 del 16 dicembre 2026 tra Svincolo Avellino Ovest e Svincolo Avellino Est in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-16T00:09:00Z",
-   "lat": 40.91423,
-   "lon": 14.74741,
-   "da": "Avellino Ovest",
-   "lat2": 40.94849,
-   "lon2": 14.83345,
-   "a": "Avellino Est",
-   "km": 9.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "799a424db5df2b75",
    "strada": "A1 Diramazione Roma Sud",
    "testo": "mezzi spargisale in azione dalle 01:06 del 16 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
    "tipo": "altro",
    "quando": "2026-12-16T00:07:00Z"
-  },
-  {
-   "id": "8d2e1e454cbe9375",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 00:57 alle 01:42 del 16 dicembre 2026 tra Svincolo Lanciano e Svincolo Val Di Sangro in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-15T23:58:00Z",
-   "lat": 42.2668,
-   "lon": 14.43697,
-   "da": "Lanciano",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 9.5,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "1a5f9912bd421d7b",
@@ -416,19 +451,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "a2d15f7d586ebfed",
-   "strada": "A1 Bologna-Firenze",
-   "testo": "area di servizio chiusa causa lavori dalle 00:51 alle 05:00 del 16 dicembre 2026 a Area di servizio Cantagallo in direzione Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-12-15T23:53:00Z",
-   "lat": 44.45481,
-   "lon": 11.28111,
-   "da": "Cantagallo",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "c4ceae45669229c4",
@@ -530,24 +552,6 @@
    "lat": 39.94201,
    "lon": 15.76738,
    "da": "Maratea"
-  },
-  {
-   "id": "c0551a5d97306a0b",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "code causa incidente dalle 00:21 del 16 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Imola in direzione Ancona",
-   "tipo": "incidente",
-   "quando": "2026-12-15T23:22:00Z",
-   "lat": 43.3197151,
-   "lon": 13.1301735,
-   "da": "Castel S.Pietro",
-   "lat2": 44.37922,
-   "lon2": 11.74643,
-   "a": "Imola",
-   "indicativo": true,
-   "km": 194.2,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "ed550efecc212c01",
@@ -762,24 +766,6 @@
    "km": 94.5
   },
   {
-   "id": "d2e788101485038a",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "incidente dalle 23:22 del 15 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Imola in direzione Ancona",
-   "tipo": "incidente",
-   "quando": "2026-12-15T22:25:00Z",
-   "lat": 43.3197151,
-   "lon": 13.1301735,
-   "da": "Castel S.Pietro",
-   "lat2": 44.37922,
-   "lon2": 11.74643,
-   "a": "Imola",
-   "indicativo": true,
-   "km": 194.2,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "3b08c9cef6a1cb20",
    "strada": "A12 Genova-Rosignano",
    "testo": "nebbia a banchi tra Svincolo Carrodano e Svincolo Brugnato-Borghetto Vara",
@@ -853,36 +839,6 @@
    "dirlat": 44.2334238,
    "dirlon": 8.2525727,
    "dir": "Savona"
-  },
-  {
-   "id": "fa1836479f160f2c",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "lavori tra 2,429 km prima di Svincolo Ventimiglia e 23 m dopo Area di servizio Bordighera in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-15T22:14:00Z",
-   "lat": 43.80098,
-   "lon": 7.59639,
-   "da": "Ventimiglia",
-   "lat2": 43.79937,
-   "lon2": 7.66929,
-   "a": "Bordighera",
-   "km": 7.0,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "efce6046180a7340",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "uscita chiusa causa lavori a Area di servizio Bordighera in direzione In Uscita",
-   "tipo": "chiusura",
-   "quando": "2026-12-15T22:14:00Z",
-   "lat": 43.79937,
-   "lon": 7.66929,
-   "da": "Bordighera",
-   "dirlat": 40.8804425,
-   "dirlon": 14.0917508,
-   "dir": "In Uscita"
   },
   {
    "id": "9087c90ec7a3e46f",
@@ -1297,6 +1253,13 @@
    "quando": "2026-12-15T21:18:00Z"
   },
   {
+   "id": "0d2e2258dc1c53f1",
+   "strada": "A26 Diramazione Predosa-Bettole",
+   "testo": "mezzi spargisale in azione dalle 22:16 del 15 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
+   "tipo": "altro",
+   "quando": "2026-12-15T21:17:00Z"
+  },
+  {
    "id": "a348b5b0faaab018",
    "strada": "SS145 Sorrentina",
    "testo": "tratto chiuso tra 2 km dopo Incrocio Casello Castellammare Di Stabia A3 Na-Sa e 7,95 km prima di Incrocio Vico Equense - SS269 Del Faito",
@@ -1306,6 +1269,29 @@
    "lon2": 14.4695178,
    "a": "Vico Equense - SS269 Del Faito",
    "indicativo": true
+  },
+  {
+   "id": "356b6c98c23ea1aa",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 22:14 del 15 dicembre 2026 tra Svincolo Ovada e Svincolo SS33 Del Sempione",
+   "tipo": "altro",
+   "quando": "2026-12-15T21:16:00Z",
+   "lat": 44.63081,
+   "lon": 8.66101,
+   "da": "Ovada"
+  },
+  {
+   "id": "56e6ad9cc075ffe0",
+   "strada": "A4 Torino-Milano",
+   "testo": "lavori a Svincolo Volpiano Sud in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-15T21:15:00Z",
+   "lat": 45.17492,
+   "lon": 7.81494,
+   "da": "Volpiano Sud",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi557381",
@@ -6958,6 +6944,27 @@
    "dir": "Milano"
   },
   {
+   "id": "aspi496041",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Allac. A1 Milano-Napoli - Barriera Di Roma Nord (dal km 0.0 al km 3.0) in direzione G.R.A.: corsia unica (segnaletica verticale), limite 60 km/h · dal 15/12 22:00 al 16/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-15T21:00+00:00",
+   "fine": "2026-12-16T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 42.1700358604466,
+   "lon": 12.61138750003,
+   "da": "Allac. A1 Milano-Napoli - Barriera Di Roma Nord",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 42.1452739853504,
+   "lon2": 12.6083630584197,
+   "km": 3.0,
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.R.A."
+  },
+  {
    "id": "aspi754381",
    "strada": "A16 Napoli-Canosa (Autostrade)",
    "testo": "cantiere tra Lacedonia - Candela (dal km 125.8 al km 127.6) in direzione Canosa: corsia unica (pavimentazione risanamento), limite 60 km/h · dal 15/12 20:00 al 16/12 06:00",
@@ -7160,6 +7167,27 @@
    "lat2": 44.4345545278322,
    "lon2": 11.5805975244175,
    "km": 3.0
+  },
+  {
+   "id": "aspi557507",
+   "strada": "A14 Bologna-Taranto (Autostrade)",
+   "testo": "cantiere tra Vasto Nord-Casalbordino - Vasto Sud (dal km 442.0 al km 443.8) in direzione Taranto: corsia unica (altre cause), limite 60 km/h · dal 15/12 20:00 al 16/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-15T19:00+00:00",
+   "fine": "2026-12-16T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 42.1203299306194,
+   "lon": 14.6797779140465,
+   "da": "Vasto Nord-Casalbordino - Vasto Sud",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 42.1096864641016,
+   "lon2": 14.6875182369123,
+   "km": 1.8,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
   },
   {
    "id": "aspi1011044",
