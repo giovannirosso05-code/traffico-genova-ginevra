@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T18:54+00:00",
+ "aggiornato": "2026-12-17T18:56+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,67 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "52aba8565b7bd7d5",
+   "strada": "SS100 Di Gioia Del Colle",
+   "testo": "traffico rallentato causa lavori di manutenzione tra 1,385 km dopo Incrocio Mungivacca - SS16 Adriatica e 384 m prima di Incrocio Capurso",
+   "tipo": "lavori",
+   "quando": "2026-12-17T18:55:00Z",
+   "lat2": 41.04497,
+   "lon2": 16.91076,
+   "a": "Capurso"
+  },
+  {
+   "id": "7e3acc3227b32719",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 19:54 del 17 dicembre 2026 tra Svincolo Capua e Svincolo Santa Maria Capua Vetere in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-17T18:55:00Z",
+   "lat": 41.16377,
+   "lon": 14.17859,
+   "da": "Capua",
+   "lat2": 41.1059,
+   "lon2": 14.25332,
+   "a": "Santa Maria Capua Vetere",
+   "km": 10.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "82928d159d31c91c",
+   "strada": "A24 Roma-Teramo",
+   "testo": "code causa incidente dalle 18:29 del 17 dicembre 2026 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela in direzione Teramo",
+   "tipo": "incidente",
+   "quando": "2026-12-17T18:55:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 42.01929,
+   "lon2": 12.9174,
+   "a": "Vicovaro-Mandela",
+   "km": 9.8,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "1baa090c85d68ebc",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 19:53 del 17 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-17T18:54:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "a162524123a60bd2",
    "strada": "A1 Firenze-Roma",
@@ -143,34 +204,6 @@
    "km": 6.7
   },
   {
-   "id": "3f8dd06b413da4a6",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicoli scortati per maltempo dalle 19:43 del 17 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-17T18:49:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 43.3197151,
-   "lon2": 13.1301735,
-   "a": "Castel S.Pietro",
-   "indicativo": true,
-   "km": 225.0,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "83e2e40548b1bf66",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 19:47 del 17 dicembre 2026 tra Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni e Svincolo Ancona Sud",
-   "tipo": "lavori",
-   "quando": "2026-12-17T18:49:00Z",
-   "lat2": 43.52657,
-   "lon2": 13.51987,
-   "a": "Ancona Sud"
-  },
-  {
    "id": "1a51b96b38816dbc",
    "strada": "A14 Ancona-Pescara",
    "testo": "incidente dalle 19:47 del 17 dicembre 2026 tra Svincolo Atri-Pineto e Svincolo Pescara N. Citta S.Angelo in direzione Pescara",
@@ -189,21 +222,14 @@
    "dir": "Pescara"
   },
   {
-   "id": "82928d159d31c91c",
-   "strada": "A24 Roma-Teramo",
-   "testo": "code causa incidente dalle 18:29 del 17 dicembre 2026 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela in direzione Teramo",
-   "tipo": "incidente",
+   "id": "83e2e40548b1bf66",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 19:47 del 17 dicembre 2026 tra Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni e Svincolo Ancona Sud",
+   "tipo": "lavori",
    "quando": "2026-12-17T18:49:00Z",
-   "lat": 41.95638,
-   "lon": 12.86561,
-   "da": "Castel Madama",
-   "lat2": 42.01929,
-   "lon2": 12.9174,
-   "a": "Vicovaro-Mandela",
-   "km": 9.8,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
+   "lat2": 43.52657,
+   "lon2": 13.51987,
+   "a": "Ancona Sud"
   },
   {
    "id": "e78607bc24e9d19e",
@@ -255,20 +281,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "d59096b8933094a0",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "lavori tra Svincolo SS.412 Della Val Tidone: Pavia-Opera e Svincolo Uscita 7bis: Quinto De Stampi in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "lavori",
-   "quando": "2026-12-17T18:46:00Z",
-   "lat2": 45.3945262,
-   "lon2": 9.170027,
-   "a": "7bis: Quinto De Stampi",
-   "indicativo": true,
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
   },
   {
    "id": "61b1260b2f1e4285",
@@ -811,16 +823,6 @@
    "dirlat": 45.4371908,
    "dirlon": 12.3345898,
    "dir": "Venezia"
-  },
-  {
-   "id": "f1421d728603e374",
-   "strada": "TG-PV Tangenziale Di Pavia",
-   "testo": "veicolo in panne a Svincolo Policlinico in direzione Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova)",
-   "tipo": "altro",
-   "quando": "2026-12-17T18:23:00Z",
-   "lat": 45.19682,
-   "lon": 9.13664,
-   "da": "Policlinico"
   },
   {
    "id": "eacbb4072031131d",
@@ -8991,11 +8993,11 @@
   {
    "id": "aspi556662",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Val Vibrata - Roseto Degli Abruzzi (dal km 327.0 al km 334.7) in direzione Taranto: deviazione a 1 corsia (riqualifica spartitraffico), limite 40 km/h · dal 17/12 20:00 al 18/12 07:00",
+   "testo": "cantiere tra Val Vibrata - Roseto Degli Abruzzi (dal km 327.0 al km 334.7) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 17/12 20:00 al 18/12 07:00",
    "tipo": "lavori",
    "inizio": "2026-12-17T19:00+00:00",
    "fine": "2026-12-18T06:00+00:00",
-   "corsie": "deviazione a 1 corsia",
+   "corsie": "corsia unica",
    "lat": 42.7715902764806,
    "lon": 13.9301279129072,
    "da": "Val Vibrata - Roseto Degli Abruzzi",
