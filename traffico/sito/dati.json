@@ -1,13 +1,165 @@
 {
- "aggiornato": "2026-12-17T22:29+00:00",
+ "aggiornato": "2026-12-17T22:43+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (430 cantieri)",
-  "Francia": "ok (237 eventi)",
+  "Autostrade (cantieri)": "ok (429 cantieri)",
+  "Francia": "ok (236 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ff48bdeb39f5e439",
+   "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
+   "testo": "mezzi spargisale in azione tra Incrocio SS4-Arquata del Tronto e 7,408 km prima di Rotatoria SP477",
+   "tipo": "altro",
+   "quando": "2026-12-17T22:41:00Z"
+  },
+  {
+   "id": "90dd4575ab729949",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 23:39 del 17 dicembre 2026 tra Allacciamento Fiorenzuola e Svincolo Fidenza in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-17T22:41:00Z",
+   "lat": 44.95754,
+   "lon": 9.91092,
+   "da": "Fiorenzuola",
+   "lat2": 44.88795,
+   "lon2": 10.09872,
+   "a": "Fidenza",
+   "km": 20.0,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "8711d2ffdb82beee",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 23:39 del 17 dicembre 2026 tra Svincolo Tornimparte e Svincolo L aquila Ovest in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-17T22:40:00Z",
+   "lat": 42.25046,
+   "lon": 13.32116,
+   "da": "Tornimparte",
+   "lat2": 42.35923,
+   "lon2": 13.36226,
+   "a": "L aquila Ovest",
+   "km": 15.1,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "978444fb2b2d03dd",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "nebbia a banchi tra Svincolo Borgotaro e Svincolo Berceto",
+   "tipo": "meteo",
+   "quando": "2026-12-17T22:38:00Z",
+   "lat": 44.57116,
+   "lon": 9.95151,
+   "da": "Borgotaro",
+   "lat2": 44.50691,
+   "lon2": 9.9492,
+   "a": "Berceto",
+   "km": 8.6
+  },
+  {
+   "id": "feae871b1f3a7e85",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "lavori tra Svincolo Concorezzo: Agrate Nord e Svincolo SP41 Cascina Morosina: Burago in direzione nord (Usmate)",
+   "tipo": "lavori",
+   "quando": "2026-12-17T22:37:00Z",
+   "lat": 45.5867133,
+   "lon": 9.3403308,
+   "da": "Concorezzo: Agrate Nord",
+   "indicativo": true,
+   "dirlat": 45.6317835,
+   "dirlon": 9.3787476,
+   "dir": "nord (Usmate)"
+  },
+  {
+   "id": "b066676e8ba1fe10",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "uscita chiusa causa lavori dalle 23:36 del 17 alle 06:00 del 18 dicembre 2026 a Svincolo Pesaro-Urbino in direzione da Ancona",
+   "tipo": "chiusura",
+   "quando": "2026-12-17T22:37:00Z",
+   "lat": 43.89912,
+   "lon": 12.84169,
+   "da": "Pesaro-Urbino",
+   "dirlat": 43.6187776,
+   "dirlon": 13.5079218,
+   "dir": "da Ancona"
+  },
+  {
+   "id": "e7aefa3e8bbf56fe",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "rampa di accesso chiusa causa lavori dalle 23:35 del 17 alle 06:00 del 18 dicembre 2026 a Svincolo Pesaro-Urbino in direzione Bologna",
+   "tipo": "chiusura",
+   "quando": "2026-12-17T22:36:00Z",
+   "lat": 43.89912,
+   "lon": 12.84169,
+   "da": "Pesaro-Urbino",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "7f2cb2bde50907ee",
+   "strada": "A1 Firenze-Roma",
+   "testo": "traffico rallentato causa lavori dalle 23:31 del 17 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Valdichiana in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-17T22:32:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 29.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "61ac0420ddc510b4",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 23:28 del 17 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Prato Est in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-17T22:32:00Z",
+   "lat2": 43.85342,
+   "lon2": 11.11794,
+   "a": "Prato Est",
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "9682657589732f4f",
+   "strada": "SS100 Di Gioia Del Colle",
+   "testo": "tratto chiuso causa lavori di manutenzione tra 1,385 km dopo Incrocio Mungivacca - SS16 Adriatica e 384 m prima di Incrocio Capurso",
+   "tipo": "chiusura",
+   "quando": "2026-12-17T22:31:00Z",
+   "lat2": 41.04497,
+   "lon2": 16.91076,
+   "a": "Capurso"
+  },
+  {
+   "id": "ab190d3fece593e8",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 23:29 del 17 alle 00:13 del 18 dicembre 2026 tra Svincolo Roseto Degli Abruzzi e Svincolo Atri-Pineto in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-17T22:30:00Z",
+   "lat": 42.64946,
+   "lon": 13.97101,
+   "da": "Roseto Degli Abruzzi",
+   "lat2": 42.60722,
+   "lon2": 14.04496,
+   "a": "Atri-Pineto",
+   "km": 9.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
   {
    "id": "0b416022a4e843a6",
    "strada": "SS7 Via Appia",
@@ -126,20 +278,6 @@
    "dir": "Padova"
   },
   {
-   "id": "53346633c0895283",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 23:17 del 17 alle 00:02 del 18 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Vasto Sud",
-   "tipo": "lavori",
-   "quando": "2026-12-17T22:19:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino",
-   "lat2": 42.05791,
-   "lon2": 14.77133,
-   "a": "Vasto Sud",
-   "km": 18.4
-  },
-  {
    "id": "d43cee9a8cb13000",
    "strada": "A14 Bologna-Ancona",
    "testo": "personale su strada causa lavori dalle 23:18 del 17 alle 00:03 del 18 dicembre 2026 tra Svincolo Senigallia e Allacciamento Fano - Raccordo Per Fossombrone in direzione Bologna",
@@ -153,17 +291,18 @@
    "dir": "Bologna"
   },
   {
-   "id": "0a9e49d03e584f62",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 23:16 del 17 alle 00:01 del 18 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Centro Direzionale in direzione Napoli",
+   "id": "53346633c0895283",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 23:17 del 17 alle 00:02 del 18 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Vasto Sud",
    "tipo": "lavori",
    "quando": "2026-12-17T22:19:00Z",
-   "lat2": 40.86983,
-   "lon2": 14.32124,
-   "a": "Centro Direzionale",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
+   "lat": 42.15779,
+   "lon": 14.64282,
+   "da": "Vasto Nord-Casalbordino",
+   "lat2": 42.05791,
+   "lon2": 14.77133,
+   "a": "Vasto Sud",
+   "km": 18.4
   },
   {
    "id": "f9c766332f8aac7b",
@@ -278,19 +417,6 @@
    "testo": "chiusura notturna, tratto chiuso causa lavori dalle 22:30 alle 23:15 del 18 dicembre 2026 tra Galleria Inzio Traforo - versante Francese e Galleria Inzio Traforo - versante Italiano",
    "tipo": "chiusura",
    "quando": "2026-12-17T22:07:00Z"
-  },
-  {
-   "id": "5f2fcad3bdc34237",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria in uscita a Svincolo Borgotaro in direzione La Spezia",
-   "tipo": "altro",
-   "quando": "2026-12-17T22:05:00Z",
-   "lat": 44.57116,
-   "lon": 9.95151,
-   "da": "Borgotaro",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
   },
   {
    "id": "599a16b424618032",
@@ -572,26 +698,6 @@
    "dir": "Genova"
   },
   {
-   "id": "8f60ccfa16166883",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 22:39 alle 23:24 del 17 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Marotta-Mondolfo in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-17T21:40:00Z",
-   "lat2": 43.76419,
-   "lon2": 13.1277,
-   "a": "Marotta-Mondolfo",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "dcacc14e9d0aab09",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "incidente a Svincolo SS36 Del Lago Di Como: Lecco-Monza in direzione Allacciamento Tangenziale Est Di Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-17T21:39:00Z"
-  },
-  {
    "id": "f8a0b4cf916d98c3",
    "strada": "SS45bis Bis Gardesana Occidentale",
    "testo": "senso unico alternato causa lavori dalle 00:00 del 7 gennaio alle 23:59 del 28 febbraio 2027 tra Incrocio Confine BS-TN e Incrocio Riva Del Garda",
@@ -611,13 +717,6 @@
    "lon2": 12.0917425,
    "a": "Viterbo Nord - SS2 Cassia",
    "indicativo": true
-  },
-  {
-   "id": "32b873c69211ed26",
-   "strada": "SS188 Centro Occidentale Sicula",
-   "testo": "incidente a Incrocio Centovernari - SS118 Corleonese Agrig. in direzione Incrocio Lercara Friddi",
-   "tipo": "incidente",
-   "quando": "2026-12-17T21:37:00Z"
   },
   {
    "id": "1ea374bdda32e8be",
@@ -1082,24 +1181,6 @@
    "km": 5.1
   },
   {
-   "id": "c1629d55920cdb30",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 22:08 del 17 dicembre 2026 tra Svincolo Nocera Pagani e Svincolo Castel S. Giorgio in direzione Salerno",
-   "tipo": "lavori",
-   "quando": "2026-12-17T21:09:00Z",
-   "lat": 40.78479,
-   "lon": 14.61874,
-   "da": "Nocera Pagani",
-   "lat2": 40.7844003,
-   "lon2": 14.6993869,
-   "a": "Castel S. Giorgio",
-   "indicativo": true,
-   "km": 8.1,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
    "id": "6e3c8c74e782401c",
    "strada": "A14 Bari-Taranto",
    "testo": "area di servizio chiusa causa lavori dalle 22:08 del 17 alle 06:00 del 18 dicembre 2026 a Area di servizio Le Fonti Est in direzione Bari",
@@ -1169,13 +1250,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "f82691158682515e",
-   "strada": "SS16 Adriatica",
-   "testo": "corsia chiusa causa lavori tra 744 m dopo Incrocio Falconara Alta - SS76 Var Della Val D esino e 1,258 km prima di Incrocio Palombina Nuova in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
-   "tipo": "chiusura",
-   "quando": "2026-12-17T21:07:00Z"
-  },
-  {
    "id": "5829811e9dec6b63",
    "strada": "A7 Milano-Genova",
    "testo": "impianto di distribuzione carburante chiuso dalle 22:02 del 17 alle 06:00 del 18 dicembre 2026 a Area di servizio Giovi in direzione Genova",
@@ -1234,55 +1308,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "61414db61145c98b",
-   "strada": "SS21 Della Maddalena",
-   "testo": "tratto chiuso causa condizioni meteorologiche avverse dalle 20:00 del 17 dicembre 2026 tra Incrocio Argentera e Incrocio Valico Colle Maddalena/Confine Con La Francia",
-   "tipo": "chiusura",
-   "quando": "2026-12-17T21:06:00Z"
-  },
-  {
-   "id": "e6b23d30897c1e86",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "tratto chiuso causa lavori dalle 22:03 del 17 alle 06:00 del 18 dicembre 2026 tra Svincolo Candela e Svincolo Lacedonia in direzione Napoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-17T21:05:00Z",
-   "lat": 41.15044,
-   "lon": 15.52224,
-   "da": "Candela",
-   "lat2": 41.08162,
-   "lon2": 15.3585,
-   "a": "Lacedonia",
-   "km": 18.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "003059df0172cce7",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "uscita chiusa causa lavori dalle 22:02 del 17 alle 06:00 del 18 dicembre 2026 a Svincolo Vittorio Veneto Nord",
-   "tipo": "chiusura",
-   "quando": "2026-12-17T21:05:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord"
-  },
-  {
-   "id": "920f4d0e4b57df4e",
-   "strada": "SS463 Del Tagliamento",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 18 alle 18:00 del 23 dicembre 2026 tra Incrocio Comerzo e Incrocio S.Daniele Del Friuli",
-   "tipo": "lavori",
-   "quando": "2026-12-17T21:04:00Z",
-   "lat": 46.1828329,
-   "lon": 13.0510995,
-   "da": "Comerzo",
-   "lat2": 46.1600501,
-   "lon2": 13.0105965,
-   "a": "S.Daniele Del Friuli",
-   "indicativo": true,
-   "km": 4.8
   },
   {
    "id": "aspi557381",
@@ -8772,27 +8797,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi557923",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Fano - Raccordo Per Fossombrone - Marotta-Mondolfo (dal km 175.3 al km 177.3) in direzione Taranto: riduzione a 2 corsie (pav. irruvidimento), limite 90 km/h · dal 17/12 20:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T19:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 43.8099493499874,
-   "lon": 13.0461634270048,
-   "da": "Fano - Raccordo Per Fossombrone - Marotta-Mondolfo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.8062140181491,
-   "lon2": 13.0611228490982,
-   "km": 2.0,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "aspi755517",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Pomigliano - Villa Literno - Barriera Di Napoli Nord (dal km 742.0 al km 740.0) in direzione Milano: corsia unica (altre cause), limite 60 km/h · dal 17/12 20:00 al 18/12 06:00",
@@ -12971,19 +12975,6 @@
    "fine": "",
    "lat": 44.03088,
    "lon": 3.06761,
-   "paese": "Francia"
-  },
-  {
-   "id": "62d630b3592e0868",
-   "strada": "N79 (Francia)",
-   "testo": "incidente dalle 22:06 del 17 dicembre 2026 alle 23:30 del 17 dicembre 2026 · 136 m a ovest di 42183 · Direzione Mâcon (da Montluçon (A71))",
-   "tipo": "incidente",
-   "quando": "2026-12-17T22:46:01.552+01:00",
-   "corsie": "",
-   "inizio": "2026-12-17T22:06:00+01:00",
-   "fine": "2026-12-17T23:30:00+01:00",
-   "lat": 46.36482,
-   "lon": 4.57557,
    "paese": "Francia"
   },
   {
