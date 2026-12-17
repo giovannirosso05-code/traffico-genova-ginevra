@@ -1,13 +1,49 @@
 {
- "aggiornato": "2026-12-17T21:54+00:00",
+ "aggiornato": "2026-12-17T21:59+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (455 cantieri)",
+  "Autostrade (cantieri)": "ok (454 cantieri)",
   "Francia": "ok (246 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "67088e598eee5ec3",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 22:56 alle 23:41 del 17 dicembre 2026 tra Svincolo Canosa e Allacciamento A16 Napoli-Canosa in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-17T21:58:00Z",
+   "lat": 41.24041,
+   "lon": 16.10341,
+   "da": "Canosa",
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "f45acd493c7fe80a",
+   "strada": "A20 Messina-Palermo",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 23:00 del 17 dicembre 2026 a Svincolo Cefalu in direzione Palermo",
+   "tipo": "chiusura",
+   "quando": "2026-12-17T21:57:00Z",
+   "lat": 38.0245,
+   "lon": 13.97264,
+   "da": "Cefalu",
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
+  {
+   "id": "4b68405d5a57054b",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "incidente dalle 22:34 del 17 dicembre 2026 a Svincolo Grottaminarda",
+   "tipo": "incidente",
+   "quando": "2026-12-17T21:55:00Z",
+   "lat": 41.06379,
+   "lon": 15.0608,
+   "da": "Grottaminarda"
+  },
   {
    "id": "a2822591df2a0e37",
    "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
@@ -173,16 +209,6 @@
    "a": "Riva Del Garda"
   },
   {
-   "id": "4b68405d5a57054b",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "incidente dalle 22:34 del 17 dicembre 2026 a Svincolo Grottaminarda",
-   "tipo": "incidente",
-   "quando": "2026-12-17T21:38:00Z",
-   "lat": 41.06379,
-   "lon": 15.0608,
-   "da": "Grottaminarda"
-  },
-  {
    "id": "170c81cf62c77e8c",
    "strada": "R32-SS675 Raccordo Viterbo-Terni (rato)",
    "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 21 dicembre 2026 alle 18:00 del 31 marzo 2027 tra Svincolo A1 - Orte e Svincolo Viterbo Nord - SS2 Cassia",
@@ -261,16 +287,6 @@
    "testo": "lavori tra Svincolo Sesto S.Giovanni Sud: Cologno M. e Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione NORD A8",
    "tipo": "lavori",
    "quando": "2026-12-17T21:33:00Z"
-  },
-  {
-   "id": "7442bcd9093acd63",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "personale su strada causa lavori dalle 22:32 alle 23:17 del 17 dicembre 2026 tra Svincolo Pozzuoli-SS7 Quater - SS Domitiana e Svincolo Pozzuoli Arco Felice - Cuma in direzione allacciamento diramazione Capodichino",
-   "tipo": "lavori",
-   "quando": "2026-12-17T21:33:00Z",
-   "lat2": 40.8414458,
-   "lon2": 14.0932335,
-   "a": "Pozzuoli Arco Felice - Cuma"
   },
   {
    "id": "fc4a0ed39bf1e966",
@@ -1129,20 +1145,6 @@
    "dirlat": 45.5994306,
    "dirlon": 11.9423149,
    "dir": "Aurelia"
-  },
-  {
-   "id": "3113e4d40fdbedc5",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "personale su strada causa lavori dalle 22:01 alle 22:46 del 17 dicembre 2026 tra Svincolo Vomero e Svincolo Corso Malta in direzione allacciamento diramazione Capodichino",
-   "tipo": "lavori",
-   "quando": "2026-12-17T21:03:00Z",
-   "lat": 40.84622,
-   "lon": 14.21609,
-   "da": "Vomero",
-   "lat2": 40.87229,
-   "lon2": 14.28002,
-   "a": "Corso Malta",
-   "km": 7.3
   },
   {
    "id": "e6ebba90d5e9ab33",
@@ -7897,11 +7899,11 @@
   {
    "id": "aspi556662",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Val Vibrata - Roseto Degli Abruzzi (dal km 327.0 al km 334.7) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 17/12 20:00 al 18/12 07:00",
+   "testo": "cantiere tra Val Vibrata - Roseto Degli Abruzzi (dal km 327.0 al km 334.7) in direzione Taranto: deviazione a 1 corsia (riqualifica spartitraffico), limite 40 km/h · dal 17/12 20:00 al 18/12 07:00",
    "tipo": "lavori",
    "inizio": "2026-12-17T19:00+00:00",
    "fine": "2026-12-18T06:00+00:00",
-   "corsie": "corsia unica",
+   "corsie": "deviazione a 1 corsia",
    "lat": 42.7715902764806,
    "lon": 13.9301279129072,
    "da": "Val Vibrata - Roseto Degli Abruzzi",
@@ -8179,10 +8181,10 @@
   {
    "id": "aspi557844",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Senigallia - Montemarciano (dal km 203.6 al km 205.7) in direzione Taranto: riduzione a 2 corsie (mor in s), limite 90 km/h · dal 17/12 07:00 al 18/12 07:00",
+   "testo": "cantiere tra Senigallia - Montemarciano (dal km 203.6 al km 205.7) in direzione Taranto: riduzione a 2 corsie (mor in s), limite 90 km/h · dal 17/12 07:00 al 18/12 12:00",
    "tipo": "lavori",
    "inizio": "2026-12-17T06:00+00:00",
-   "fine": "2026-12-18T06:00+00:00",
+   "fine": "2026-12-18T11:00+00:00",
    "corsie": "riduzione a 2 corsie",
    "lat": 43.6620435791441,
    "lon": 13.3059076604176,
@@ -9090,27 +9092,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi496328",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Magliano Sabina - Attigliano (dal km 493.5 al km 491.1) in direzione Milano: corsia unica (altre cause), limite 60 km/h · dal 17/12 22:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T21:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.4341918641421,
-   "lon": 12.4231907853244,
-   "da": "Magliano Sabina - Attigliano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.4500866218978,
-   "lon2": 12.4089437223106,
-   "km": 2.4,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi557923",
