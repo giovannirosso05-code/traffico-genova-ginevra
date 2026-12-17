@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T00:30+00:00",
+ "aggiornato": "2026-12-17T00:34+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,71 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "cc19781c5010eafa",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "personale su strada causa lavori dalle 01:32 alle 02:17 del 17 dicembre 2026 tra Svincolo Besnate e Svincolo Castelletto Ticino in direzione A26 Genova Voltri-Gravellona Toce",
+   "tipo": "lavori",
+   "quando": "2026-12-17T00:33:00Z",
+   "lat": 45.69393,
+   "lon": 8.75616,
+   "da": "Besnate",
+   "lat2": 45.70075,
+   "lon2": 8.60839,
+   "a": "Castelletto Ticino",
+   "km": 13.8,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "d08c0e586a707959",
+   "strada": "A90-GRA Appia-Aurelia",
+   "testo": "veicolo in avaria a Svincolo 26: SS148 Via Pontina in direzione Appia",
+   "tipo": "altro",
+   "quando": "2026-12-17T00:33:00Z",
+   "lat": 41.8152134,
+   "lon": 12.4613736,
+   "da": "26: SS148 Via Pontina",
+   "indicativo": true,
+   "dirlat": 41.1229038,
+   "dirlon": 13.9050383,
+   "dir": "Appia"
+  },
+  {
+   "id": "e64f3ede0fb59d31",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 4,177 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e Incrocio Navelli - SS153 Della Valle Del Tirino",
+   "tipo": "altro",
+   "quando": "2026-12-17T00:31:00Z",
+   "lat2": 42.2422111,
+   "lon2": 13.7370477,
+   "a": "Navelli - SS153 Della Valle Del Tirino"
+  },
+  {
+   "id": "9898ce13f33ed912",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-17T00:31:00Z"
+  },
+  {
+   "id": "bc166a32c6adc58f",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 01:29 alle 02:14 del 17 dicembre 2026 tra Svincolo Modena Sud e Svincolo Modena Nord in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-17T00:30:00Z",
+   "lat": 44.57894,
+   "lon": 10.98035,
+   "da": "Modena Sud",
+   "lat2": 44.65823,
+   "lon2": 10.86015,
+   "a": "Modena Nord",
+   "km": 15.6,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
   {
    "id": "22a93b995b2407bf",
    "strada": "A23 Palmanova-Tarvisio",
@@ -515,53 +580,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "20f4bc31f82d4f5c",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "veicolo fermo o in avaria dalle 00:45 del 17 dicembre 2026 tra Svincolo Turate e Svincolo Saronno in direzione Lainate",
-   "tipo": "altro",
-   "quando": "2026-12-16T23:46:00Z",
-   "lat": 45.6496,
-   "lon": 9.01492,
-   "da": "Turate",
-   "lat2": 45.62147,
-   "lon2": 9.01345,
-   "a": "Saronno",
-   "km": 3.8,
-   "dirlat": 45.57093,
-   "dirlon": 9.0270637,
-   "dir": "Lainate"
-  },
-  {
-   "id": "2cd3eb8dc976b696",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 00:41 alle 01:26 del 17 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-16T23:43:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "ecf6bac2fef2d396",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "perdita di carico dalle 00:40 del 17 dicembre 2026 a Svincolo Pesaro-Urbino in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-16T23:41:00Z",
-   "lat": 43.89912,
-   "lon": 12.84169,
-   "da": "Pesaro-Urbino",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "e242523552ff9d01",
@@ -1221,13 +1239,6 @@
    "km": 188.5
   },
   {
-   "id": "80887eb567847cd4",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo SP41 Cascina Morosina: Burago",
-   "tipo": "meteo",
-   "quando": "2026-12-16T21:45:00Z"
-  },
-  {
    "id": "93f06584ba32c166",
    "strada": "A1 Firenze-Roma",
    "testo": "rampa di accesso chiusa causa lavori dalle 22:43 del 16 alle 06:00 del 17 dicembre 2026 a Svincolo Firenze Impruneta in direzione Roma",
@@ -1249,20 +1260,6 @@
    "lat": 45.34132,
    "lon": 9.32065,
    "da": "Tangenziale Est Di Milano"
-  },
-  {
-   "id": "083939e2cbb715f4",
-   "strada": "A20 Messina-Palermo",
-   "testo": "scambio di carreggiata causa lavori dalle 22:42 del 16 alle 06:30 del 17 dicembre 2026 tra Svincolo Castelbuono e Buonfornello",
-   "tipo": "lavori",
-   "quando": "2026-12-16T21:44:00Z",
-   "lat": 38.01207,
-   "lon": 14.11599,
-   "da": "Castelbuono",
-   "lat2": 37.97202,
-   "lon2": 13.8325,
-   "a": "Buonfornello",
-   "km": 30.3
   },
   {
    "id": "aspi557381",
