@@ -1,13 +1,151 @@
 {
- "aggiornato": "2026-12-17T01:45+00:00",
+ "aggiornato": "2026-12-17T02:00+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (429 cantieri)",
+  "Autostrade (cantieri)": "ok (427 cantieri)",
   "Francia": "ok (277 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ad862406b27c08c2",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Broni-Stradella e 187 m prima di Allacciamento A1-A21 Brescia",
+   "tipo": "meteo",
+   "quando": "2026-12-17T01:56:00Z",
+   "lat": 45.07928,
+   "lon": 9.27481,
+   "da": "Broni-Stradella"
+  },
+  {
+   "id": "3974f4806764dee2",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 02:53 alle 03:38 del 17 dicembre 2026 tra Svincolo Caianello e Svincolo Capua in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-17T01:55:00Z",
+   "lat": 41.30548,
+   "lon": 14.08971,
+   "da": "Caianello",
+   "lat2": 41.16377,
+   "lon2": 14.17859,
+   "a": "Capua",
+   "km": 20.9,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "99e1ab2227252b4d",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 02:53 alle 03:38 del 17 dicembre 2026 tra Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni e Svincolo Ancona Sud",
+   "tipo": "lavori",
+   "quando": "2026-12-17T01:55:00Z",
+   "lat2": 43.52657,
+   "lon2": 13.51987,
+   "a": "Ancona Sud"
+  },
+  {
+   "id": "b2313ac17bb725a9",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "pioggia dalle 02:52 del 17 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
+   "tipo": "meteo",
+   "quando": "2026-12-17T01:55:00Z",
+   "lat2": 45.70075,
+   "lon2": 8.60839,
+   "a": "Castelletto Ticino"
+  },
+  {
+   "id": "a5c7fb53657ddb0c",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "veicolo in avaria a Svincolo 11: Via Nomentana in direzione Salaria",
+   "tipo": "altro",
+   "quando": "2026-12-17T01:55:00Z"
+  },
+  {
+   "id": "b0579fa41705ee0f",
+   "strada": "A8 Milano-Varese",
+   "testo": "pioggia dalle 02:51 del 17 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
+   "tipo": "meteo",
+   "quando": "2026-12-17T01:53:00Z",
+   "lat2": 45.64977,
+   "lon2": 8.84437,
+   "a": "Varese"
+  },
+  {
+   "id": "fed9f8440c447866",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "rampa di accesso chiusa causa lavori dalle 02:50 alle 06:00 del 17 dicembre 2026 a Svincolo Baiano in direzione Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-17T01:51:00Z",
+   "lat": 40.94132,
+   "lon": 14.6156,
+   "da": "Baiano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "97d69346c60e7f14",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "veicolo in avaria a Incrocio Sarsina Nord in direzione Incrocio Viterbo-Terni",
+   "tipo": "altro",
+   "quando": "2026-12-17T01:51:00Z",
+   "lat": 43.93553,
+   "lon": 12.18045,
+   "da": "Sarsina Nord",
+   "dirlat": 42.6539486,
+   "dirlon": 12.4396528,
+   "dir": "Terni"
+  },
+  {
+   "id": "a22175ae45f50edd",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia dalle 01:22 del 17 dicembre 2026 tra Svincolo Casalpusterlengo - Ospedaletto Lodigiano e Svincolo Fidenza",
+   "tipo": "meteo",
+   "quando": "2026-12-17T01:49:00Z",
+   "lat": 45.1799711,
+   "lon": 9.5793471,
+   "da": "Casalpusterlengo - Ospedaletto Lodigiano",
+   "lat2": 44.88795,
+   "lon2": 10.09872,
+   "a": "Fidenza",
+   "km": 62.6
+  },
+  {
+   "id": "d5bb5f505c4ec12c",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 02:44 del 17 dicembre 2026 tra Svincolo Varazze e Svincolo Arenzano in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-17T01:48:00Z",
+   "lat": 44.36659,
+   "lon": 8.60075,
+   "da": "Varazze",
+   "lat2": 44.40006,
+   "lon2": 8.66522,
+   "a": "Arenzano",
+   "km": 7.6,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "686f0d06b16b774f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 02:45 alle 03:30 del 17 dicembre 2026 tra Svincolo Valdarno e Svincolo Arezzo in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-17T01:46:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.42591,
+   "lon2": 11.95163,
+   "a": "Arezzo",
+   "km": 41.2,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "ed803bb868adfb5c",
    "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
@@ -24,16 +162,6 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
-  },
-  {
-   "id": "375b5156857730cb",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "animali morti a Svincolo Versilia",
-   "tipo": "altro",
-   "quando": "2026-12-17T01:43:00Z",
-   "lat": 43.95547,
-   "lon": 10.2006,
-   "da": "Versilia"
   },
   {
    "id": "2ef334958c1f7850",
@@ -271,20 +399,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "5a0fe471280b4d86",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 02:17 alle 03:02 del 17 dicembre 2026 tra Allacciamento A13 Bologna-Padova e Allacciamento Ramo Casalecchio in direzione autostrada Milano-Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-17T01:19:00Z",
-   "lat2": 44.5106595,
-   "lon2": 11.2761027,
-   "a": "Ramo Casalecchio",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "411477a9a22231e0",
    "strada": "A1 Roma-Napoli",
    "testo": "personale su strada causa lavori dalle 02:10 alle 02:55 del 17 dicembre 2026 tra Svincolo Ferentino e Svincolo Anagni - Fiuggi in direzione Roma",
@@ -314,40 +428,6 @@
    "lon2": 12.22421,
    "a": "Cesena Nord",
    "km": 14.9
-  },
-  {
-   "id": "9da72fb67b22695e",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 02:08 alle 02:53 del 17 dicembre 2026 tra Svincolo Avellino Ovest e Svincolo Baiano in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-17T01:10:00Z",
-   "lat": 40.91423,
-   "lon": 14.74741,
-   "da": "Avellino Ovest",
-   "lat2": 40.94132,
-   "lon2": 14.6156,
-   "a": "Baiano",
-   "km": 13.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "7bad9299df88b5a9",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 02:08 alle 02:53 del 17 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Valmontone in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-17T01:10:00Z",
-   "lat": 41.80258,
-   "lon": 12.82107,
-   "da": "Roma Sud",
-   "lat2": 41.76583,
-   "lon2": 12.92644,
-   "a": "Valmontone",
-   "km": 11.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "ea61c5a7c71f4c32",
@@ -386,23 +466,6 @@
    "dirlat": 40.4194416,
    "dirlon": 15.3106085,
    "dir": "Salerno"
-  },
-  {
-   "id": "29dc2aa265c3930d",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 01:51 del 17 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Firenze Sud in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-17T00:53:00Z",
-   "lat": 43.66408,
-   "lon": 11.45984,
-   "da": "Incisa - Reggello",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 19.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "4dd0707b71cc0919",
@@ -445,23 +508,6 @@
    "indicativo": true
   },
   {
-   "id": "a069f5f66425c8c0",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 01:44 alle 02:29 del 17 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Nord in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-17T00:46:00Z",
-   "lat": 41.97093,
-   "lon": 12.69643,
-   "da": "Guidonia - Montecelio",
-   "lat2": 42.16898,
-   "lon2": 12.61242,
-   "a": "Roma Nord",
-   "km": 27.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "1aad69104440026c",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 28 m dopo Incrocio Ponte Zittola - SS83 Marsicana e 2,927 km prima di Incrocio Isernia (tangenziale)",
@@ -481,23 +527,6 @@
    "lon2": 13.65995,
    "a": "Colledara-San Gabriele",
    "km": 83.8
-  },
-  {
-   "id": "b8e318675172d2d5",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 01:38 del 17 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Valdarno in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-17T00:41:00Z",
-   "lat": 43.66408,
-   "lon": 11.45984,
-   "da": "Incisa - Reggello",
-   "lat2": 43.54707,
-   "lon2": 11.55982,
-   "a": "Valdarno",
-   "km": 18.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "afd659108da12ba2",
@@ -541,20 +570,6 @@
    "dir": "SS527 Bustese"
   },
   {
-   "id": "ceb7859c32b952dd",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia dalle 01:22 del 17 dicembre 2026 tra Allacciamento Piacenza sud e Svincolo Fidenza",
-   "tipo": "meteo",
-   "quando": "2026-12-17T00:23:00Z",
-   "lat": 45.04483,
-   "lon": 9.7504,
-   "da": "Piacenza sud",
-   "lat2": 44.88795,
-   "lon2": 10.09872,
-   "a": "Fidenza",
-   "km": 39.0
-  },
-  {
    "id": "400760233dac3667",
    "strada": "SS2 Bis Via Cassia Veientana",
    "testo": "corsia chiusa tra 449 m dopo Incrocio SS2bis-Via Veientana Nuova e 1,208 km prima di Incrocio SS2bis-Castel dei Ceveri in direzione Incrocio Le Rughe - SS2 Cassia",
@@ -567,19 +582,6 @@
    "dirlat": 41.9668406,
    "dirlon": 12.440139,
    "dir": "SS2 Cassia"
-  },
-  {
-   "id": "a04029c7db3f7b66",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 01:16 alle 02:01 del 17 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Palma Campania in direzione Salerno",
-   "tipo": "lavori",
-   "quando": "2026-12-17T00:18:00Z",
-   "lat2": 40.8455,
-   "lon2": 14.54639,
-   "a": "Palma Campania",
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "d0f14b3073970bd5",
@@ -741,24 +743,6 @@
    "testo": "mezzi spargisale in azione dalle 00:31 del 17 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
    "tipo": "altro",
    "quando": "2026-12-16T23:33:00Z"
-  },
-  {
-   "id": "b157eafa3c38f9fb",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada dalle 00:23 del 17 dicembre 2026 tra Allacciamento Ramo Casalecchio e Svincolo Bologna Fiera in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-16T23:25:00Z",
-   "lat": 44.5106595,
-   "lon": 11.2761027,
-   "da": "Ramo Casalecchio",
-   "lat2": 44.51482,
-   "lon2": 11.37741,
-   "a": "Bologna Fiera",
-   "indicativo": true,
-   "km": 9.7,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "234882c7bc6569d1",
@@ -1213,19 +1197,6 @@
    "testo": "area di servizio chiusa causa lavori dalle 22:56 del 16 alle 06:00 del 17 dicembre 2026 a Area di servizio Monferrato in direzione Gravellona Toce",
    "tipo": "chiusura",
    "quando": "2026-12-16T21:58:00Z",
-   "lat": 45.16878,
-   "lon": 8.49052,
-   "da": "Monferrato",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
-   "id": "a22ae1ad5ef51b36",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "area di servizio chiusa causa lavori dalle 22:56 del 16 alle 06:00 del 17 dicembre 2026 a Area di servizio Monferrato in direzione Gravellona Toce",
-   "tipo": "chiusura",
-   "quando": "2026-12-16T21:57:00Z",
    "lat": 45.16878,
    "lon": 8.49052,
    "da": "Monferrato",
@@ -5976,27 +5947,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi496524",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Guidonia Montecelio - Allac. Diramazione Roma Nord (dal km 542.9 al km 540.6) in direzione Milano: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 16/12 21:00 al 17/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-16T20:00+00:00",
-   "fine": "2026-12-17T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.0612778546235,
-   "lon": 12.6390781526555,
-   "da": "Guidonia Montecelio - Allac. Diramazione Roma Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.0813216048399,
-   "lon2": 12.6352484014865,
-   "km": 2.3,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi388730",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Entrata Orte in direzione Napoli: corsia unica (altre cause), limite 60 km/h · dal 19/05/2021 10:16 al 30/06/2027 22:00",
@@ -7630,24 +7580,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aspi968677",
-   "strada": "A8 Milano-Varese (Autostrade)",
-   "testo": "cantiere tra Allac. A8 Milano-Varese - Sesto Calende-Vergiate (dal km 1.3 al km 4.35) in direzione Autostrada Dei Trafori: corsia unica (barriera di sicurezza), limite 60 km/h · dal 16/12 21:00 al 17/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-16T20:00+00:00",
-   "fine": "2026-12-17T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.683867664363,
-   "lon": 8.79061947127709,
-   "da": "Allac. A8 Milano-Varese - Sesto Calende-Vergiate",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.6943584886012,
-   "lon2": 8.75525303749317,
-   "km": 3.0
   },
   {
    "id": "aspi854873",
