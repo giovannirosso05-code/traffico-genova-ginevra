@@ -1,29 +1,264 @@
 {
- "aggiornato": "2026-12-18T04:32+00:00",
+ "aggiornato": "2026-12-18T04:45+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
-  "Italia": "errore: URLError, mostro i dati precedenti",
-  "Autostrade (cantieri)": "ok (377 cantieri)",
+  "Italia": "ok (100 eventi)",
+  "Autostrade (cantieri)": "ok (373 cantieri)",
   "Francia": "ok (215 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "2763c4d181d13f44",
+   "id": "7751cbc58ba05775",
+   "strada": "A35 BreBeMi",
+   "testo": "pioggia tra Allacciamento A4 - Milano Venezia e Allacciamento A58",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:44:00Z"
+  },
+  {
+   "id": "c228d18cd99e0135",
+   "strada": "A35 - VAR Variante di Liscate",
+   "testo": "pioggia tra Uscita Liscate e SP 14 Rivoltana",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:44:00Z",
+   "lat": 45.47055,
+   "lon": 9.43147,
+   "da": "Liscate"
+  },
+  {
+   "id": "3c04697b6a96ecc2",
+   "strada": "A7 Milano-Genova",
+   "testo": "pioggia tra Svincolo Milano e Svincolo Serravalle Scrivia",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:43:00Z",
+   "lat": 44.51821,
+   "lon": 11.28293,
+   "da": "Milano",
+   "lat2": 44.7255798,
+   "lon2": 8.8547001,
+   "a": "Serravalle Scrivia",
+   "indicativo": true,
+   "km": 232.3
+  },
+  {
+   "id": "6b2a56b677fcbdeb",
+   "strada": "A7 Raccordo Bereguardo-Pavia",
+   "testo": "pioggia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:43:00Z",
+   "lat2": 45.1862964,
+   "lon2": 9.2083602,
+   "a": "Tangenziale Di Pavia",
+   "indicativo": true
+  },
+  {
+   "id": "40c331fa87a737a8",
+   "strada": "TG-PV Tangenziale Di Pavia",
+   "testo": "pioggia tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:43:00Z"
+  },
+  {
+   "id": "d780754a8bf4f373",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "pioggia tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:42:00Z"
+  },
+  {
+   "id": "eedec8538d8b8543",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Lecco",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:42:00Z",
+   "lat2": 45.83906,
+   "lon2": 9.40158,
+   "a": "Lecco"
+  },
+  {
+   "id": "82257e4721ce8d71",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "pioggia tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:42:00Z",
+   "lat": 45.34132,
+   "lon": 9.32065,
+   "da": "Tangenziale Est Di Milano"
+  },
+  {
+   "id": "1adbf24e16fe0ea9",
+   "strada": "SS27 Del Gran San Bernardo",
+   "testo": "traffico rallentato causa neve tra 3,829 km dopo Incrocio Gignod e 10,91 km prima di Incrocio Gran S.Bernardo/Confine Con La Svizzera",
+   "tipo": "code",
+   "quando": "2026-12-18T04:41:00Z"
+  },
+  {
+   "id": "6b1b9f1eb0036498",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "neve tra 5,921 km dopo Incrocio Casello Venaus A32 Torino-Bardonecchia e Incrocio Colle Di Moncenisio/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:41:00Z"
+  },
+  {
+   "id": "41e1db258d7b6a50",
    "strada": "A1 Roma-Napoli",
-   "testo": "perdita di carico causa incidente dalle 05:11 del 18 dicembre 2026 tra Svincolo Cassino e Svincolo San Vittore in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-18T04:12:00Z",
-   "lat": 41.45947,
-   "lon": 13.79302,
-   "da": "Cassino",
-   "lat2": 41.43389,
-   "lon2": 13.89468,
-   "a": "San Vittore",
-   "km": 10.7,
+   "testo": "veicolo fermo o in avaria dalle 05:38 del 18 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-18T04:41:00Z",
+   "lat": 41.43389,
+   "lon": 13.89468,
+   "da": "San Vittore",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 26.0,
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
+  },
+  {
+   "id": "35f583ef50f6c696",
+   "strada": "A20 Messina-Palermo",
+   "testo": "riduzione di carreggiata causa lavori dalle 06:00 del 21 dicembre 2026 alle 23:59 del 31 dicembre 2027 tra Svincolo Milazzo-Isole Eolie e Svincolo Falcone",
+   "tipo": "lavori",
+   "quando": "2026-12-18T04:40:00Z",
+   "lat": 38.19122,
+   "lon": 15.27224,
+   "da": "Milazzo-Isole Eolie",
+   "lat2": 38.11329,
+   "lon2": 15.06977,
+   "a": "Falcone",
+   "km": 23.7
+  },
+  {
+   "id": "008d2552a05f35a4",
+   "strada": "SS177 Silana Di Rossano",
+   "testo": "mezzi spargisale in azione tra Incrocio Camigliatello Silano - SS107 Silana Crotonese e 6,551 km prima di Incrocio Longobucco",
+   "tipo": "altro",
+   "quando": "2026-12-18T04:37:00Z",
+   "lat": 39.3386375,
+   "lon": 16.455775,
+   "da": "Camigliatello Silano - SS107 Silana Crotonese",
+   "lat2": 39.448299,
+   "lon2": 16.610499,
+   "a": "Longobucco",
+   "indicativo": true,
+   "km": 21.6
+  },
+  {
+   "id": "e63b50c30e8b4fd2",
+   "strada": "A24 Tratto Urbano",
+   "testo": "pioggia dalle 05:35 del 18 dicembre 2026 tra Allacciamento G.R.A. e Svincolo Tangenziale Est",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:36:00Z",
+   "lat": 42.0860732,
+   "lon": 13.0489388,
+   "da": "G.R.A",
+   "lat2": 45.40951,
+   "lon2": 11.08996,
+   "a": "Tangenziale Est",
+   "indicativo": true,
+   "km": 481.9
+  },
+  {
+   "id": "45769fa153a3fa7d",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 05:34 alle 06:19 del 18 dicembre 2026 tra Svincolo Pedaso e Svincolo Grottammare in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-18T04:35:00Z",
+   "lat": 43.0948,
+   "lon": 13.83754,
+   "da": "Pedaso",
+   "lat2": 42.9823,
+   "lon2": 13.8621,
+   "a": "Grottammare",
+   "km": 15.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "0f93aa930b2ce63e",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 05:33 alle 06:18 del 18 dicembre 2026 tra Svincolo Arenzano e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-18T04:34:00Z",
+   "lat": 44.40006,
+   "lon": 8.66522,
+   "da": "Arenzano",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "ca396ebef8d9839f",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 05:32 alle 06:17 del 18 dicembre 2026 tra Svincolo Genova Voltri e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Ventimiglia",
+   "tipo": "lavori",
+   "quando": "2026-12-18T04:33:00Z",
+   "lat": 44.40726,
+   "lon": 8.9338624,
+   "da": "Genova Voltri",
+   "indicativo": true,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "c50d740ad8d1e1b0",
+   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
+   "testo": "neve tra 4,242 km dopo Incrocio Vernante e 22,679 km prima di Incrocio Fanghetto/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:29:00Z",
+   "lat": 44.2100745,
+   "lon": 7.50812,
+   "da": "Vernante",
+   "indicativo": true
+  },
+  {
+   "id": "8c7c0e9b2003ad5c",
+   "strada": "A20 Messina-Palermo",
+   "testo": "riduzione di carreggiata causa lavori di potatura dalle 23:59 del 31 dicembre 2026 alle 23:59 del 31 dicembre 2027 tra Buonfornello e Svincolo Barcellona",
+   "tipo": "lavori",
+   "quando": "2026-12-18T04:26:00Z",
+   "lat": 37.97202,
+   "lon": 13.8325,
+   "da": "Buonfornello",
+   "lat2": 38.15435,
+   "lon2": 15.18483,
+   "a": "Barcellona",
+   "km": 144.1
+  },
+  {
+   "id": "bb4338bfd0480ba7",
+   "strada": "SS21 Della Maddalena",
+   "testo": "neve tra 48 m dopo Incrocio Vinadio e 201 m prima di Incrocio Argentera",
+   "tipo": "meteo",
+   "quando": "2026-12-18T04:23:00Z"
+  },
+  {
+   "id": "8448a8dcea657cf1",
+   "strada": "SS108 Bis Silana Di Cariati",
+   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e Incrocio Garga - SS107 Silana Crotonese",
+   "tipo": "altro",
+   "quando": "2026-12-18T04:21:00Z",
+   "lat2": 39.2846539,
+   "lon2": 16.6415301,
+   "a": "Garga - SS107 Silana Crotonese",
+   "indicativo": true
+  },
+  {
+   "id": "cc9d1d67e2411811",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "personale su strada causa lavori dalle 05:18 alle 06:03 del 18 dicembre 2026 tra Allacciamento A91 Roma-Fiumicino e Svincolo Torrimpietra in direzione S.s. 1 Aurelia",
+   "tipo": "lavori",
+   "quando": "2026-12-18T04:19:00Z",
+   "lat2": 41.92074,
+   "lon2": 12.20253,
+   "a": "Torrimpietra",
+   "dirlat": 44.1125891,
+   "dirlon": 8.244297,
+   "dir": "S.s. 1 Aurelia"
   },
   {
    "id": "b98b4064dde69b9e",
@@ -62,24 +297,6 @@
    "testo": "pioggia dalle 05:07 del 18 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
    "tipo": "meteo",
    "quando": "2026-12-18T04:08:00Z"
-  },
-  {
-   "id": "7191ea4636328b10",
-   "strada": "A1 Milano-Bologna",
-   "testo": "perdita di carico causa perdita accidentale dalle 05:04 del 18 dicembre 2026 tra Svincolo S. Giuliano e Allacciamento Piazzale Corvetto in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-18T04:05:00Z",
-   "lat": 45.8124517,
-   "lon": 9.0903732,
-   "da": "S. Giuliano",
-   "lat2": 45.4450954,
-   "lon2": 9.2235656,
-   "a": "Piazzale Corvetto",
-   "indicativo": true,
-   "km": 50.6,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "b08f10700d70cd99",
@@ -121,19 +338,6 @@
    "km": 16.2
   },
   {
-   "id": "5053c12a09d62f89",
-   "strada": "A1 Diramazione Per Capodichino",
-   "testo": "personale su strada causa lavori dalle 04:50 alle 05:35 del 18 dicembre 2026 tra Svincolo A1 Milano-Napoli (Direzione Sud) e Allacciamento Tangenziale Di Napoli in direzione tangenziale",
-   "tipo": "lavori",
-   "quando": "2026-12-18T03:51:00Z",
-   "lat2": 40.89565,
-   "lon2": 14.31834,
-   "a": "Tangenziale Di Napoli",
-   "dirlat": 45.5801845,
-   "dirlon": 11.5096396,
-   "dir": "tangenziale"
-  },
-  {
    "id": "893d1a4e7729f35d",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "personale su strada causa lavori dalle 04:49 alle 05:34 del 18 dicembre 2026 tra Svincolo Vomero e Svincolo Agnano in direzione Pozzuoli",
@@ -168,19 +372,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "8911dec2729a7c43",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "personale su strada causa lavori dalle 04:44 alle 05:29 del 18 dicembre 2026 tra Svincolo Senigallia e Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-18T03:46:00Z",
-   "lat": 43.70285,
-   "lon": 13.21112,
-   "da": "Senigallia",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "e0184d331f431fd3",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "personale su strada causa lavori dalle 04:44 alle 05:29 del 18 dicembre 2026 tra Svincolo Zona Ospedaliera e Svincolo Fuorigrotta in direzione Pozzuoli",
@@ -208,19 +399,6 @@
    "a": "Oulx Est"
   },
   {
-   "id": "4a3847b15034f68c",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 04:36 del 18 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Marotta-Mondolfo in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-18T03:38:00Z",
-   "lat2": 43.76419,
-   "lon2": 13.1277,
-   "a": "Marotta-Mondolfo",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "970c47ee43472d5b",
    "strada": "A1 Firenze-Roma",
    "testo": "pioggia dalle 22:15 del 17 dicembre 2026 tra Svincolo Sasso Marconi e Svincolo Fabro",
@@ -233,19 +411,6 @@
    "lon2": 12.01636,
    "a": "Fabro",
    "km": 210.3
-  },
-  {
-   "id": "800cebe0769812e4",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "tratto chiuso causa lavori dalle 22:05 del 17 alle 06:00 del 18 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Ovada in direzione Gravellona Toce",
-   "tipo": "chiusura",
-   "quando": "2026-12-18T03:36:00Z",
-   "lat2": 44.63081,
-   "lon2": 8.66101,
-   "a": "Ovada",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "530dbb7c596c92fe",
@@ -285,23 +450,6 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
-  },
-  {
-   "id": "dac58ff1aedad8b6",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 04:31 alle 05:16 del 18 dicembre 2026 tra Svincolo Guidonia - Montecelio e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-18T03:32:00Z",
-   "lat": 41.97093,
-   "lon": 12.69643,
-   "da": "Guidonia - Montecelio",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 43.3,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "e87c1431011e1927",
@@ -397,13 +545,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "05fed79dfd7bbae3",
-   "strada": "SS13 Pontebbana",
-   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
-   "tipo": "altro",
-   "quando": "2026-12-18T02:57:00Z"
   },
   {
    "id": "2aa03cf0b8e689a3",
@@ -515,19 +656,6 @@
    "km": 22.8
   },
   {
-   "id": "79b62092b8dbebe3",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 02:58 del 18 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Centro Direzionale in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-18T01:59:00Z",
-   "lat2": 40.86983,
-   "lon2": 14.32124,
-   "a": "Centro Direzionale",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "09f4fbec1f282d5b",
    "strada": "SS3bis Bis tiberina (e45)",
    "testo": "corsia chiusa causa lavori tra 1,173 km dopo Incrocio Pantalla e 2,64 km prima di Incrocio Sp Per Collazzone in direzione Incrocio Ravenna",
@@ -562,38 +690,6 @@
    "dir": "Savona"
   },
   {
-   "id": "4e292e7fcafe06db",
-   "strada": "SS4 Via Salaria",
-   "testo": "mezzi spargisale in azione tra 141 m dopo Incrocio Santa Rufina e 2,631 km prima di Incrocio Santa Croce",
-   "tipo": "altro",
-   "quando": "2026-12-18T01:11:00Z",
-   "lat": 42.39363,
-   "lon": 12.92305,
-   "da": "Santa Rufina",
-   "lat2": 41.38907,
-   "lon2": 14.72773,
-   "a": "Santa Croce",
-   "km": 223.8
-  },
-  {
-   "id": "1aad69104440026c",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 28 m dopo Incrocio Ponte Zittola - SS83 Marsicana e 2,927 km prima di Incrocio Isernia (tangenziale)",
-   "tipo": "altro",
-   "quando": "2026-12-18T00:51:00Z"
-  },
-  {
-   "id": "340f81ba46d4925b",
-   "strada": "SS650 Di Fondo Valle Trigno",
-   "testo": "mezzi spargisale in azione tra Incrocio Isernia - SS17 Dell app. Abr. E App. Sann. e 1,161 km prima di Incrocio S.Giovanni Lipioni",
-   "tipo": "altro",
-   "quando": "2026-12-18T00:49:00Z",
-   "lat2": 41.8428544,
-   "lon2": 14.5617344,
-   "a": "S.Giovanni Lipioni",
-   "indicativo": true
-  },
-  {
    "id": "47a9882de3028e10",
    "strada": "A14 Bari-Taranto",
    "testo": "nebbia a banchi dalle 22:49 del 17 dicembre 2026 tra Svincolo Gioia Del Colle e Svincolo Mottola-Castellaneta",
@@ -606,46 +702,6 @@
    "lon2": 16.95251,
    "a": "Mottola-Castellaneta",
    "km": 15.9
-  },
-  {
-   "id": "dcc2ae0db981da89",
-   "strada": "SS647 Fondo Valle Del Biferno",
-   "testo": "mezzi spargisale in azione tra Incrocio Boiano - SS17 Dell app. Abruz. E Appulo Sann. e Incrocio Staz. Di Guglionesi - SS87 Sannitica",
-   "tipo": "altro",
-   "quando": "2026-12-18T00:39:00Z",
-   "lat2": 41.9320153,
-   "lon2": 14.9861424,
-   "a": "Staz. Di Guglionesi - SS87 Sannitica",
-   "indicativo": true
-  },
-  {
-   "id": "4dd0707b71cc0919",
-   "strada": "SS87 Sannitica",
-   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
-   "tipo": "altro",
-   "quando": "2026-12-18T00:39:00Z",
-   "lat": 41.4139375,
-   "lon": 14.6572772,
-   "da": "Staz. Di Sepino",
-   "indicativo": true
-  },
-  {
-   "id": "afd659108da12ba2",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,654 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
-   "tipo": "altro",
-   "quando": "2026-12-18T00:35:00Z",
-   "lat": 41.644911,
-   "lon": 14.2140588,
-   "da": "Valico Del Macerone",
-   "indicativo": true
-  },
-  {
-   "id": "9898ce13f33ed912",
-   "strada": "SS87 Sannitica",
-   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-12-18T00:31:00Z"
   },
   {
    "id": "1df7bc540ebf200a",
@@ -713,16 +769,6 @@
    "km": 249.3
   },
   {
-   "id": "c228d18cd99e0135",
-   "strada": "A35 - VAR Variante di Liscate",
-   "testo": "pioggia tra Uscita Liscate e SP 14 Rivoltana",
-   "tipo": "meteo",
-   "quando": "2026-12-18T00:13:00Z",
-   "lat": 45.47055,
-   "lon": 9.43147,
-   "da": "Liscate"
-  },
-  {
    "id": "4a8ac042ac238b0e",
    "strada": "A1 Roma-Napoli",
    "testo": "animali sulla strada dalle 01:07 del 18 dicembre 2026 tra Svincolo Caianello e Svincolo San Vittore in direzione Roma",
@@ -740,59 +786,11 @@
    "dir": "Roma"
   },
   {
-   "id": "e64f3ede0fb59d31",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 4,177 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e Incrocio Navelli - SS153 Della Valle Del Tirino",
-   "tipo": "altro",
-   "quando": "2026-12-18T00:07:00Z",
-   "lat2": 42.2422111,
-   "lon2": 13.7370477,
-   "a": "Navelli - SS153 Della Valle Del Tirino"
-  },
-  {
-   "id": "1c575e3e7c16810e",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 1,84 km dopo Incrocio Rocca Di Corno e 173 m prima di Incrocio Casello L aquila Ovest A24 Rm-Te - SS80",
-   "tipo": "altro",
-   "quando": "2026-12-18T00:05:00Z",
-   "lat": 42.3484296,
-   "lon": 13.3955102,
-   "da": "Rocca Di Corno",
-   "indicativo": true
-  },
-  {
-   "id": "deb451ea8c2b5ef4",
-   "strada": "SS153 Della Valle Del Tirino",
-   "testo": "mezzi spargisale in azione tra Incrocio Staz. Bussi Sul Tirino - SS5 Tiburtina Val. e 158 m prima di Incrocio Navelli - SS17 Dell appen. Abruzzese",
-   "tipo": "altro",
-   "quando": "2026-12-18T00:01:00Z"
-  },
-  {
-   "id": "7751cbc58ba05775",
-   "strada": "A35 BreBeMi",
-   "testo": "pioggia tra Allacciamento A4 - Milano Venezia e Allacciamento A58",
-   "tipo": "meteo",
-   "quando": "2026-12-18T00:01:00Z"
-  },
-  {
    "id": "5d188848341eac58",
    "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
    "testo": "pioggia dalle 00:58 del 18 dicembre 2026 tra Svincolo Gello - Allacciamento Fi-Pi-Li per Livorno e Svincolo Pisa Centro - A12 Genova-Rosignano",
    "tipo": "meteo",
    "quando": "2026-12-18T00:00:00Z"
-  },
-  {
-   "id": "123c0676ff93beb8",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 00:57 alle 01:42 del 18 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Cattolica in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-17T23:59:00Z",
-   "lat2": 43.95238,
-   "lon2": 12.72535,
-   "a": "Cattolica",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "d7ae6b798b63d5fc",
@@ -875,17 +873,6 @@
    "quando": "2026-12-17T23:21:00Z"
   },
   {
-   "id": "382a3abba441880c",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
-   "tipo": "altro",
-   "quando": "2026-12-17T23:11:00Z",
-   "lat2": 41.8621848,
-   "lon2": 14.0671779,
-   "a": "Roccaraso - SS84 Frentana",
-   "indicativo": true
-  },
-  {
    "id": "e54bd577ec0fbadd",
    "strada": "SS1 Via Aurelia",
    "testo": "corsia chiusa causa fondo stradale dissestato a Incrocio Arenzano A10 Genova-Ventimiglia",
@@ -940,13 +927,6 @@
    "dirlat": 45.6317835,
    "dirlon": 9.3787476,
    "dir": "nord (Usmate)"
-  },
-  {
-   "id": "0b416022a4e843a6",
-   "strada": "SS7 Via Appia",
-   "testo": "mezzi spargisale in azione tra 675 m dopo Incrocio Casello Avellino Est A16 Napoli-Canosa e 519 m prima di Incrocio SS164-SP43 - Bagnoli Irpino",
-   "tipo": "altro",
-   "quando": "2026-12-17T22:27:00Z"
   },
   {
    "id": "3cbf82250dfdd39b",
@@ -1029,20 +1009,6 @@
    "indicativo": true
   },
   {
-   "id": "274ec76a9f326654",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "mezzi spargisale in azione tra 204 m dopo Svincolo Laino Borgo e 7,609 km prima di Area di servizio Frascineto",
-   "tipo": "altro",
-   "quando": "2026-12-17T21:49:00Z",
-   "lat": 39.96449,
-   "lon": 15.93271,
-   "da": "Laino Borgo",
-   "lat2": 39.83477,
-   "lon2": 16.25635,
-   "a": "Frascineto",
-   "km": 37.4
-  },
-  {
    "id": "5b2ca577ab6430e0",
    "strada": "A16 Napoli-Canosa",
    "testo": "tratto chiuso causa lavori dalle 22:47 del 17 alle 06:00 del 18 dicembre 2026 tra Svincolo Lacedonia e Svincolo Candela in direzione Canosa",
@@ -1089,13 +1055,6 @@
    "lat": 44.36659,
    "lon": 8.60075,
    "da": "Varazze"
-  },
-  {
-   "id": "fc4a0ed39bf1e966",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "tratto chiuso causa lavori dalle 22:31 del 17 alle 06:00 del 18 dicembre 2026 tra Svincolo A05-SS26DIR e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
-   "tipo": "chiusura",
-   "quando": "2026-12-17T21:32:00Z"
   },
   {
    "id": "762624223f914e8c",
@@ -1178,17 +1137,64 @@
    "quando": "2026-12-17T21:22:00Z"
   },
   {
-   "id": "ad49a188239cec87",
-   "strada": "A14 Pescara-Bari",
-   "testo": "area di servizio chiusa causa lavori dalle 22:18 del 17 alle 06:00 del 18 dicembre 2026 a Area di servizio Sangro in direzione Pescara",
+   "id": "630b9d2b6d3e028f",
+   "strada": "SP465/1 Strada provinciale di Meggiano",
+   "testo": "senso unico alternato causa manifestazione dalle 16:00 alle 21:00 del 6 gennaio 2027 tra Strada Regionale 209 Valnerina e Strada Regionale 319 Sellanese",
+   "tipo": "altro",
+   "quando": "2026-12-17T21:17:00Z",
+   "lat": 42.5586341,
+   "lon": 12.685604,
+   "da": "Strada Regionale 209 Valnerina",
+   "lat2": 42.9629017,
+   "lon2": 12.8519409,
+   "a": "Strada Regionale 319 Sellanese",
+   "indicativo": true,
+   "km": 56.4
+  },
+  {
+   "id": "a5c2b783c37af2b5",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "neve tra 1,006 km dopo Svincolo Uscita Courmayeur Sud e 679 m prima di Svincolo A05-SS26DIR",
+   "tipo": "meteo",
+   "quando": "2026-12-17T21:17:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud"
+  },
+  {
+   "id": "dc6c0a776b50ce69",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "pioggia dalle 22:16 del 17 dicembre 2026 tra Svincolo Firenze-Peretola e Barriera Di Pisa Nord",
+   "tipo": "meteo",
+   "quando": "2026-12-17T21:17:00Z",
+   "lat": 43.7973619,
+   "lon": 11.1966117,
+   "da": "Firenze-Peretola",
+   "lat2": 43.83494,
+   "lon2": 10.47361,
+   "a": "Pisa Nord",
+   "indicativo": true,
+   "km": 69.8
+  },
+  {
+   "id": "3518986fc559b9e0",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "area di servizio chiusa causa lavori dalle 22:14 del 17 alle 06:00 del 18 dicembre 2026 a Area di servizio Calaggio in direzione Napoli",
    "tipo": "chiusura",
-   "quando": "2026-12-17T21:19:00Z",
-   "lat": 42.19944,
-   "lon": 14.56468,
-   "da": "Sangro",
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
+   "quando": "2026-12-17T21:16:00Z",
+   "lat": 41.0633,
+   "lon": 15.3105,
+   "da": "Calaggio",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "4e7c4f4971555b7b",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "neve tra 2,263 km dopo Incrocio Pre St Didier e 9,846 km prima di Incrocio Piccolo S.Bernardo/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2026-12-17T21:15:00Z"
   },
   {
    "id": "aspi557381",
@@ -6991,24 +6997,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi557412",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Fano - Raccordo Per Fossombrone - Cattolica (dal km 157.1 al km 155.6) in direzione Autostrada Milano-Napoli: riduzione a 2 corsie (pav. irruvidimento), limite 90 km/h · dal 17/12 20:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T19:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 43.899438079712,
-   "lon": 12.8587123072476,
-   "da": "Fano - Raccordo Per Fossombrone - Cattolica",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.8992465588047,
-   "lon2": 12.8409659378928,
-   "km": 1.5
-  },
-  {
    "id": "aspi15124",
    "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
    "testo": "cantiere tra Courmayeur Sud - All. A05-Ss26Dir (dal km 139.8 al km 142.75) in direzione Monte Bianco: corsia unica (regolazione traffico), limite 60 km/h · dal 18/12 04:00 al 20/12 04:00",
@@ -7088,27 +7076,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi753838",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Allac. A16 Napoli-Canosa - Napoli Centro Direzionale (dal km 754.0 al km 756.2) in direzione Napoli: corsia unica (barriera antirumore), limite 60 km/h · dal 17/12 21:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T20:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.9014430421193,
-   "lon": 14.3192452569709,
-   "da": "Allac. A16 Napoli-Canosa - Napoli Centro Direzionale",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.8835023290923,
-   "lon2": 14.3181228511001,
-   "km": 2.2,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi1001360",
@@ -7273,48 +7240,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi1011046",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Arenzano - Allac. A26 Ge Pra'-Gravellona T. (dal km 13.5 al km 12.6) in direzione Genova: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 17/12 21:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T20:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4254032837352,
-   "lon": 8.73790433389924,
-   "da": "Arenzano - Allac. A26 Ge Pra'-Gravellona T.",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4296065005249,
-   "lon2": 8.7459451454734,
-   "km": 0.9,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "aspi1011048",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Genova Pra' - Allac. A26 Ge Pra'-Gravellona T. (dal km 11.82 al km 12.2) in direzione Ventimiglia: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 17/12 21:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T20:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4312567413912,
-   "lon": 8.75388193932416,
-   "da": "Genova Pra' - Allac. A26 Ge Pra'-Gravellona T.",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4330744791692,
-   "lon2": 8.75052222578853,
-   "km": 0.4,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "aspi556662",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Val Vibrata - Roseto Degli Abruzzi (dal km 327.0 al km 334.7) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 17/12 20:00 al 18/12 07:00",
@@ -7391,27 +7316,6 @@
    "lat2": 42.60576989463,
    "lon2": 14.0506566478519,
    "km": 2.2,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
-   "id": "aspi557286",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Senigallia - Montemarciano (dal km 197.0 al km 198.8) in direzione Taranto: riduzione a 2 corsie (pav. ris.prof + drenante), limite 90 km/h · dal 17/12 22:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T21:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 43.6899618794877,
-   "lon": 13.236657718246,
-   "da": "Senigallia - Montemarciano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.6892157573942,
-   "lon2": 13.2531038112613,
-   "km": 1.8,
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
@@ -8411,6 +8315,27 @@
    "dirlat": 44.5535604,
    "dirlon": 10.4119138,
    "dir": "Canosa"
+  },
+  {
+   "id": "aspi755621",
+   "strada": "A30 Caserta-Salerno (Autostrade)",
+   "testo": "cantiere tra Castel S. Giorgio - Barriera Di Salerno M.S.Severino (dal km 45.3 al km 47.5) in direzione Salerno: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 17/12 20:33 al 18/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-17T19:33+00:00",
+   "fine": "2026-12-18T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 40.7675786459976,
+   "lon": 14.6772802454171,
+   "da": "Castel S. Giorgio - Barriera Di Salerno M.S.Severino",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 40.7668895449103,
+   "lon2": 14.7030545189028,
+   "km": 2.2,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
   },
   {
    "id": "aspi557116",
