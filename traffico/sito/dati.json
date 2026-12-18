@@ -1,13 +1,78 @@
 {
- "aggiornato": "2026-12-18T01:29+00:00",
+ "aggiornato": "2026-12-18T01:44+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (394 cantieri)",
+  "Autostrade (cantieri)": "ok (391 cantieri)",
   "Francia": "ok (239 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a113389eb7fdd6ae",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 02:42 del 18 dicembre 2026 tra Svincolo Caianello e Svincolo San Vittore in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:44:00Z",
+   "lat": 41.30548,
+   "lon": 14.08971,
+   "da": "Caianello",
+   "lat2": 41.43389,
+   "lon2": 13.89468,
+   "a": "San Vittore",
+   "km": 26.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "c66863eba4ed72f2",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "personale su strada causa lavori dalle 02:34 alle 03:19 del 18 dicembre 2026 tra Svincolo Pian Di Vedoia-SS51 Di Alemagna e Barriera Di Belluno in direzione Venezia",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:36:00Z",
+   "lat": 46.1987776,
+   "lon": 12.2865915,
+   "da": "Pian Di Vedoia-SS51 Di Alemagna",
+   "lat2": 46.16437,
+   "lon2": 12.31264,
+   "a": "Belluno",
+   "indicativo": true,
+   "km": 5.2,
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "d2b13dba64821b93",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 02:34 alle 03:19 del 18 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Sud in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:35:00Z",
+   "lat": 41.96629,
+   "lon": 12.69807,
+   "da": "Guidonia - Montecelio",
+   "lat2": 41.80258,
+   "lon2": 12.82107,
+   "a": "Roma Sud",
+   "km": 25.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "61207f6bde186699",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "personale su strada causa lavori dalle 02:32 alle 03:17 del 18 dicembre 2026 tra Barriera Di Roma Nord e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:34:00Z",
+   "lat": 42.16625,
+   "lon": 12.61539,
+   "da": "Roma Nord",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "be523c155785f34f",
    "strada": "A14 Ancona-Pescara",
@@ -27,17 +92,6 @@
    "lat": 42.5553606,
    "lon": 13.2671757,
    "da": "Aringo",
-   "indicativo": true
-  },
-  {
-   "id": "26c7a2e61bef3aa0",
-   "strada": "SS131d-CN Dir/Centr. Nuorese",
-   "testo": "incidente a Incrocio Ponte Marreri in direzione Incrocio SS131 Di C. Felice",
-   "tipo": "incidente",
-   "quando": "2026-12-18T01:27:00Z",
-   "lat": 40.3675262,
-   "lon": 9.3863576,
-   "da": "Ponte Marreri",
    "indicativo": true
   },
   {
@@ -239,13 +293,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "37e2755b87d4def7",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "veicolo in avaria a Allacciamento A7 Milano-Genova in direzione Genova per chi proviene dall A8 Laghi",
-   "tipo": "altro",
-   "quando": "2026-12-18T01:13:00Z"
-  },
-  {
    "id": "4e292e7fcafe06db",
    "strada": "SS4 Via Salaria",
    "testo": "mezzi spargisale in azione tra 141 m dopo Incrocio Santa Rufina e 2,631 km prima di Incrocio Santa Croce",
@@ -275,16 +322,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "73a308176919dd26",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "personale su strada causa lavori dalle 02:10 alle 02:55 del 18 dicembre 2026 tra Barriera Napoli Est e Svincolo Secondigliano-Raccordo A1 Capodichino in direzione allacciamento diramazione Capodichino",
-   "tipo": "lavori",
-   "quando": "2026-12-18T01:11:00Z",
-   "lat": 40.91634,
-   "lon": 14.47086,
-   "da": "Napoli Est"
   },
   {
    "id": "24068cb3791e4bc6",
@@ -336,19 +373,6 @@
    "testo": "code per 1 km causa incidente tra Svincolo SP3 Brugherio: Cologno M. Nord e Svincolo Gobba: Treviglio-Vimodrone in direzione Allacciamento A1 Milano-Napoli",
    "tipo": "incidente",
    "quando": "2026-12-18T01:01:00Z"
-  },
-  {
-   "id": "a666aa962a3cd229",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 01:52 alle 02:37 del 18 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Pesaro-Urbino in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-18T00:53:00Z",
-   "lat2": 43.89912,
-   "lon2": 12.84169,
-   "a": "Pesaro-Urbino",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "1aad69104440026c",
@@ -503,24 +527,6 @@
    "lat2": 41.04497,
    "lon2": 16.91076,
    "a": "Capurso"
-  },
-  {
-   "id": "7ca813923fa9bbf8",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 01:18 alle 02:03 del 18 dicembre 2026 tra Svincolo Nocera Pagani e Svincolo Castel S. Giorgio in direzione Salerno",
-   "tipo": "lavori",
-   "quando": "2026-12-18T00:20:00Z",
-   "lat": 40.78479,
-   "lon": 14.61874,
-   "da": "Nocera Pagani",
-   "lat2": 40.7844003,
-   "lon2": 14.6993869,
-   "a": "Castel S. Giorgio",
-   "indicativo": true,
-   "km": 8.1,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "d4335d807dcbd767",
@@ -1201,6 +1207,21 @@
    "testo": "tratto chiuso causa lavori dalle 22:31 del 17 alle 06:00 del 18 dicembre 2026 tra Svincolo A05-SS26DIR e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
    "tipo": "chiusura",
    "quando": "2026-12-17T21:32:00Z"
+  },
+  {
+   "id": "762624223f914e8c",
+   "strada": "SS43dir Diramazione Della Val Di Non",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 17 alle 23:59 del 31 dicembre 2026 tra Incrocio Dermulo - SS43 Della Val Di Non e Incrocio San Zeno - SP24",
+   "tipo": "lavori",
+   "quando": "2026-12-17T21:29:00Z",
+   "lat": 46.337624,
+   "lon": 11.0632878,
+   "da": "Dermulo - SS43 Della Val Di Non",
+   "lat2": 46.6523492,
+   "lon2": 11.0007341,
+   "a": "San Zeno - SP24",
+   "indicativo": true,
+   "km": 42.4
   },
   {
    "id": "1bf6f5a18853d9e7",
@@ -6561,24 +6582,6 @@
    "dir": "Canosa"
   },
   {
-   "id": "aspi82360",
-   "strada": "A56 Tangenziale Di Napoli (Autostrade)",
-   "testo": "cantiere tra Barriera Napoli Est - Secondigliano-Racc. Capodichino (dal km 19.3 al km 20.2) in direzione Allacc. Diramazione Capodichino: corsia unica (cavalcavia), limite 60 km/h · dal 17/12 22:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T21:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.8721349422868,
-   "lon": 14.278033049052,
-   "da": "Barriera Napoli Est - Secondigliano-Racc. Capodichino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.8739253110985,
-   "lon2": 14.2870883568226,
-   "km": 0.9
-  },
-  {
    "id": "aspi496315",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Frosinone - Ferentino (dal km 622.4 al km 619.0) in direzione Milano: riduzione a 2 corsie (barriera di sicurezza), limite 90 km/h · dal 17/12 22:00 al 18/12 06:00",
@@ -7318,27 +7321,6 @@
    "dirlat": 43.3879184,
    "dirlon": 10.4381133,
    "dir": "Rosignano"
-  },
-  {
-   "id": "aspi755578",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Nocera Pagani - Castel S. Giorgio (dal km 40.0 al km 42.0) in direzione Salerno: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 17/12 20:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T19:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.7840735204897,
-   "lon": 14.6193392783498,
-   "da": "Nocera Pagani - Castel S. Giorgio",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7754125187794,
-   "lon2": 14.6395448810162,
-   "km": 2.0,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "aspi968542",
@@ -8125,27 +8107,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "aspi755517",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Pomigliano - Villa Literno - Barriera Di Napoli Nord (dal km 742.0 al km 740.0) in direzione Milano: corsia unica (altre cause), limite 60 km/h · dal 17/12 20:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T19:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0098461488545,
-   "lon": 14.3231481134869,
-   "da": "Pomigliano - Villa Literno - Barriera Di Napoli Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0273607123716,
-   "lon2": 14.3223368629201,
-   "km": 2.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi753217",
