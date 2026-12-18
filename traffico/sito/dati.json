@@ -1,13 +1,101 @@
 {
- "aggiornato": "2026-12-18T01:49+00:00",
+ "aggiornato": "2026-12-18T01:59+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (391 cantieri)",
+  "Autostrade (cantieri)": "ok (388 cantieri)",
   "Francia": "ok (239 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "79b62092b8dbebe3",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 02:58 del 18 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Centro Direzionale in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:59:00Z",
+   "lat2": 40.86983,
+   "lon2": 14.32124,
+   "a": "Centro Direzionale",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "b13286ab290d7e19",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 02:58 del 18 dicembre 2026 tra Svincolo Isola Del Cantone e Svincolo Ronco Scrivia in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-18T01:59:00Z",
+   "lat": 44.64092,
+   "lon": 8.95535,
+   "da": "Isola Del Cantone",
+   "lat2": 44.60227,
+   "lon2": 8.95115,
+   "a": "Ronco Scrivia",
+   "km": 5.2,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "c815145c60073b45",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 02:55 del 18 dicembre 2026 tra Svincolo Castel S. Giorgio e Svincolo Sarno in direzione Caserta",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:56:00Z",
+   "lat": 40.7844003,
+   "lon": 14.6993869,
+   "da": "Castel S. Giorgio",
+   "lat2": 40.80951,
+   "lon2": 14.59563,
+   "a": "Sarno",
+   "indicativo": true,
+   "km": 11.0,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "ece38fde01215216",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 02:52 alle 03:37 del 18 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Palma Campania",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:54:00Z",
+   "lat2": 40.8455,
+   "lon2": 14.54639,
+   "a": "Palma Campania"
+  },
+  {
+   "id": "501153571eeb21de",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "personale su strada causa lavori dalle 02:51 alle 03:36 del 18 dicembre 2026 tra Svincolo Chiesina Uzzanese e Svincolo Montecatini in direzione Firenze",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:53:00Z",
+   "lat": 43.84222,
+   "lon": 10.71857,
+   "da": "Chiesina Uzzanese",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 8.9,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "64854197cf1fb153",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicoli lenti dalle 02:50 del 18 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Barriera Di Napoli Est in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-18T01:51:00Z",
+   "lat2": 40.91634,
+   "lon2": 14.47086,
+   "a": "Napoli Est",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
   {
    "id": "f5f32b5cd94347bb",
    "strada": "A6 Torino-Savona",
@@ -234,23 +322,6 @@
    "dir": "Savona"
   },
   {
-   "id": "4aaea07ad1b33e25",
-   "strada": "A4 Milano-Brescia",
-   "testo": "personale su strada causa lavori dalle 02:17 alle 03:02 del 18 dicembre 2026 tra Svincolo Cavenago e Svincolo Capriate in direzione Brescia",
-   "tipo": "lavori",
-   "quando": "2026-12-18T01:19:00Z",
-   "lat": 45.58016,
-   "lon": 9.42132,
-   "da": "Cavenago",
-   "lat2": 45.61165,
-   "lon2": 9.54821,
-   "a": "Capriate",
-   "km": 12.6,
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
-  },
-  {
    "id": "f1f5538761309f48",
    "strada": "A1 Roma-Napoli",
    "testo": "personale su strada causa lavori dalle 02:17 del 18 dicembre 2026 tra Allacciamento A1 Nord/Diramazione Capodichino e Svincolo Asse Mediano in direzione Roma",
@@ -279,19 +350,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "daa07948613cd56b",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "personale su strada causa lavori dalle 02:16 alle 03:01 del 18 dicembre 2026 tra Svincolo Marotta-Mondolfo e Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-18T01:18:00Z",
-   "lat": 43.76419,
-   "lon": 13.1277,
-   "da": "Marotta-Mondolfo",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "7077ceae13000f29",
@@ -446,23 +504,6 @@
    "lat": 43.95238,
    "lon": 12.72535,
    "da": "Cattolica"
-  },
-  {
-   "id": "5afdf83b33b44b91",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "personale su strada causa lavori dalle 01:45 alle 02:30 del 18 dicembre 2026 tra Svincolo Settebagni e Svincolo Castelnuovo di Porto in direzione autostrada Milano-Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-18T00:46:00Z",
-   "lat": 42.01824,
-   "lon": 12.52988,
-   "da": "Settebagni",
-   "lat2": 42.0931,
-   "lon2": 12.5725,
-   "a": "Castelnuovo di Porto",
-   "km": 10.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "47a9882de3028e10",
@@ -1212,33 +1253,6 @@
    "lat": 44.36659,
    "lon": 8.60075,
    "da": "Varazze"
-  },
-  {
-   "id": "01a306c52bd88e74",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "lavori tra Svincolo Sesto S.Giovanni Sud: Cologno M. e Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione NORD A8",
-   "tipo": "lavori",
-   "quando": "2026-12-17T21:33:00Z"
-  },
-  {
-   "id": "fc4a0ed39bf1e966",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "tratto chiuso causa lavori dalle 22:31 del 17 alle 06:00 del 18 dicembre 2026 tra Svincolo A05-SS26DIR e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
-   "tipo": "chiusura",
-   "quando": "2026-12-17T21:32:00Z"
-  },
-  {
-   "id": "1bf6f5a18853d9e7",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "tratto chiuso causa lavori dalle 22:05 del 17 alle 06:00 del 18 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Allacciamento Diram. Predosa-Bettole in direzione Gravellona Toce",
-   "tipo": "chiusura",
-   "quando": "2026-12-17T21:29:00Z",
-   "lat2": 44.7632379,
-   "lon2": 8.647828,
-   "a": "Predosa-Bettole",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "aspi557381",
@@ -7327,27 +7341,6 @@
    "dir": "Rosignano"
   },
   {
-   "id": "aspi968542",
-   "strada": "A4 Torino-Trieste (Autostrade)",
-   "testo": "cantiere tra Cavenago - Capriate (dal km 156.8 al km 159.0) in direzione Trieste: riduzione a 3 corsie (barriera di sicurezza), limite 110 km/h · dal 17/12 21:00 al 18/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T20:00+00:00",
-   "fine": "2026-12-18T04:00+00:00",
-   "corsie": "riduzione a 3 corsie",
-   "lat": 45.5947864675699,
-   "lon": 9.49818546119229,
-   "da": "Cavenago - Capriate",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.6030764747164,
-   "lon2": 9.52334433121624,
-   "km": 2.2,
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
    "id": "aspi35920",
    "strada": "A12 (Autostrade)",
    "testo": "cantiere tra  (dal km 68.9 al km 65.302) in direzione : deviazione a 1 corsia (pavimentazione altri lavori), limite 40 km/h · dal 29/11 22:00 al 23/12 22:00",
@@ -7756,24 +7749,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi495849",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Svincolo Di Settebagni - Castelnuovo Di Porto (dal km 17.7 al km 14.4) in direzione Autostrada Milano-Napoli: corsia unica (pavimentazione risanamento), limite 60 km/h · dal 17/12 21:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T20:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.0371865623752,
-   "lon": 12.5321170255865,
-   "da": "Svincolo Di Settebagni - Castelnuovo Di Porto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.0551348547387,
-   "lon2": 12.5340795080632,
-   "km": 3.3
-  },
-  {
    "id": "aspi751628",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Allac. A1 Milano-Napoli - Allac. A14 Bologna-Taranto (dal km 0.255 al km 1.404) in direzione Autostrada Bologna-Taranto: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 09/08/2024 22:00 al 31/12 22:00",
@@ -8048,27 +8023,6 @@
    "lat2": 43.8519340232458,
    "lon2": 12.9519744267203,
    "km": 1.8
-  },
-  {
-   "id": "aspi557928",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Marotta-Mondolfo - Montemarciano (dal km 194.2 al km 195.6) in direzione Taranto: riduzione a 2 corsie (segnaletica orizzontale), limite 90 km/h · dal 17/12 20:00 al 18/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T19:00+00:00",
-   "fine": "2026-12-18T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 43.7019207828606,
-   "lon": 13.2131143317166,
-   "da": "Marotta-Mondolfo - Montemarciano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.6956559945523,
-   "lon2": 13.2217240643265,
-   "km": 1.4,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi464691",
