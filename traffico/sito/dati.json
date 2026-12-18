@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T21:49+00:00",
+ "aggiornato": "2026-12-18T21:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,57 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "51b714cd5e9b3542",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa veicolo fermo o in avaria dalle 22:06 del 18 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "code",
+   "quando": "2026-12-18T21:51:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "f5e4ae3a07767617",
+   "strada": "SS7 Via Appia",
+   "testo": "traffico rallentato causa animali morti a Incrocio Confine Province Di Matera E Taranto in direzione Incrocio Brindisi - SS16 Adriatica",
+   "tipo": "code",
+   "quando": "2026-12-18T21:49:00Z"
+  },
+  {
+   "id": "a4c700b72a25f09c",
+   "strada": "A55 Tangenziale Nord Di Torino",
+   "testo": "veicolo in avaria a Svincolo Venaria-Stadio in direzione Allacciamento A32 Torino-Bardonecchia",
+   "tipo": "altro",
+   "quando": "2026-12-18T21:49:00Z",
+   "lat": 45.1176314,
+   "lon": 7.6479644,
+   "da": "Venaria-Stadio",
+   "indicativo": true,
+   "dirlat": 45.078339,
+   "dirlon": 6.703205,
+   "dir": "Bardonecchia"
+  },
+  {
+   "id": "142a410f9d072cdd",
+   "strada": "A55 Tangenziale Sud Di Torino",
+   "testo": "veicolo in avaria a Svincolo Debouche in direzione Svincolo Santena - A21 Torino-Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-18T21:49:00Z",
+   "lat": 44.99672,
+   "lon": 7.62531,
+   "da": "Debouche",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
   {
    "id": "78152afb4886bf45",
    "strada": "A13 Bologna-Padova",
@@ -670,23 +721,6 @@
    "dir": "da Bologna"
   },
   {
-   "id": "51b714cd5e9b3542",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa veicolo fermo o in avaria dalle 22:06 del 18 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
-   "tipo": "code",
-   "quando": "2026-12-18T21:08:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 30.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "4a4956143f987d0a",
    "strada": "A11 Firenze-Pisa",
    "testo": "veicolo in fiamme dalle 22:06 del 18 dicembre 2026 a Svincolo Prato Ovest in direzione da Pisa",
@@ -968,13 +1002,6 @@
    "dir": "Roma"
   },
   {
-   "id": "f5e4ae3a07767617",
-   "strada": "SS7 Via Appia",
-   "testo": "traffico rallentato causa animali morti a Incrocio Confine Province Di Matera E Taranto in direzione Incrocio Brindisi - SS16 Adriatica",
-   "tipo": "code",
-   "quando": "2026-12-18T20:43:00Z"
-  },
-  {
    "id": "285a6d9f94dcf5cb",
    "strada": "SS24 Del Monginevro",
    "testo": "neve tra 7,882 km dopo Incrocio Chiomonte e Incrocio Colle Di Monginevro/Confine Con La Francia",
@@ -1196,20 +1223,6 @@
    "dir": "Bari"
   },
   {
-   "id": "f8fbc7b21106b046",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 19:26 alle 22:30 del 18 dicembre 2026 tra Svincolo Lanciano e Svincolo Vasto Nord-Casalbordino",
-   "tipo": "lavori",
-   "quando": "2026-12-18T20:13:00Z",
-   "lat": 42.2668,
-   "lon": 14.43697,
-   "da": "Lanciano",
-   "lat2": 42.15779,
-   "lon2": 14.64282,
-   "a": "Vasto Nord-Casalbordino",
-   "km": 25.0
-  },
-  {
    "id": "011fff71123e9c31",
    "strada": "A14 Bari-Taranto",
    "testo": "nebbia a banchi dalle 21:11 del 18 dicembre 2026 tra Svincolo Gioia Del Colle e Svincolo Mottola-Castellaneta",
@@ -1368,20 +1381,6 @@
    "lon": 14.1328701,
    "da": "Pescara N. Citta S.Angelo",
    "indicativo": true
-  },
-  {
-   "id": "9ef366816d0f1a86",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "prevista neve tra Svincolo Susa Est e Barriera Di Salbertrand",
-   "tipo": "meteo",
-   "quando": "2026-12-18T19:48:00Z",
-   "lat": 45.138,
-   "lon": 7.07321,
-   "da": "Susa Est",
-   "lat2": 45.05814,
-   "lon2": 6.86636,
-   "a": "Salbertrand",
-   "km": 22.2
   },
   {
    "id": "51534c6a46543e18",
