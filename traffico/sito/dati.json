@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T01:44+00:00",
+ "aggiornato": "2026-12-18T01:49+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,64 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f5f32b5cd94347bb",
+   "strada": "A6 Torino-Savona",
+   "testo": "nebbia a banchi tra Svincolo Mondovi e Svincolo Millesimo",
+   "tipo": "meteo",
+   "quando": "2026-12-18T01:47:00Z",
+   "lat": 44.42763,
+   "lon": 7.8536,
+   "da": "Mondovi",
+   "lat2": 44.3651,
+   "lon2": 8.19741,
+   "a": "Millesimo",
+   "km": 33.8
+  },
+  {
+   "id": "64826b5fe9b21e24",
+   "strada": "A90-GRA Aurelia-Salaria",
+   "testo": "lavori di manutenzione tra 263 m dopo Svincolo 2a: Trionfale e 3,603 km prima di Svincolo 4: Ospedale S.Andrea in direzione Salaria",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:47:00Z",
+   "lat": 42.5876724,
+   "lon": 14.0300602,
+   "da": "2a: Trionfale",
+   "indicativo": true,
+   "dirlat": 42.9126816,
+   "dirlon": 13.8853522,
+   "dir": "Salaria"
+  },
+  {
+   "id": "d58561bc96423a38",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 02:46 alle 03:31 del 18 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Allacciamento A24 Roma-Teramo in direzione Firenze",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:47:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "b254d59f72903cd0",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 02:43 alle 03:28 del 18 dicembre 2026 tra Svincolo Ancona Nord e Svincolo Ancona Sud in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-18T01:45:00Z",
+   "lat": 43.5952,
+   "lon": 13.45418,
+   "da": "Ancona Nord",
+   "lat2": 43.52657,
+   "lon2": 13.51987,
+   "a": "Ancona Sud",
+   "km": 11.1,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
   {
    "id": "a113389eb7fdd6ae",
    "strada": "A1 Roma-Napoli",
@@ -248,19 +306,6 @@
    "lon2": 14.77133,
    "a": "Vasto Sud",
    "km": 18.4
-  },
-  {
-   "id": "ffadb5b506a36a4e",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "veicolo contromano tra Svincolo Vimercate Centro: Oreno e Svincolo Vimercate Sud: Bg-Trezzo-Arcore in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-18T01:15:00Z",
-   "lat": 45.6215817,
-   "lon": 9.360596,
-   "da": "Vimercate Centro: Oreno",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "53edde3a7aa51dd9",
@@ -676,32 +721,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "1aed81223e38e92d",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "rampa di accesso chiusa causa lavori dalle 00:47 alle 06:00 del 18 dicembre 2026 a Svincolo Ancona Sud in direzione Pescara",
-   "tipo": "chiusura",
-   "quando": "2026-12-17T23:49:00Z",
-   "lat": 43.52657,
-   "lon": 13.51987,
-   "da": "Ancona Sud",
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "cfdf5f564dd0c2b9",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "uscita chiusa causa lavori dalle 00:47 alle 06:00 del 18 dicembre 2026 a Svincolo Ancona Sud in direzione da Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-12-17T23:49:00Z",
-   "lat": 43.52657,
-   "lon": 13.51987,
-   "da": "Ancona Sud",
-   "dirlat": 41.913637,
-   "dirlon": 12.5208131,
-   "dir": "da Bologna"
   },
   {
    "id": "e38afec673a36d84",
@@ -1207,21 +1226,6 @@
    "testo": "tratto chiuso causa lavori dalle 22:31 del 17 alle 06:00 del 18 dicembre 2026 tra Svincolo A05-SS26DIR e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
    "tipo": "chiusura",
    "quando": "2026-12-17T21:32:00Z"
-  },
-  {
-   "id": "762624223f914e8c",
-   "strada": "SS43dir Diramazione Della Val Di Non",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 17 alle 23:59 del 31 dicembre 2026 tra Incrocio Dermulo - SS43 Della Val Di Non e Incrocio San Zeno - SP24",
-   "tipo": "lavori",
-   "quando": "2026-12-17T21:29:00Z",
-   "lat": 46.337624,
-   "lon": 11.0632878,
-   "da": "Dermulo - SS43 Della Val Di Non",
-   "lat2": 46.6523492,
-   "lon2": 11.0007341,
-   "a": "San Zeno - SP24",
-   "indicativo": true,
-   "km": 42.4
   },
   {
    "id": "1bf6f5a18853d9e7",
