@@ -1,13 +1,431 @@
 {
- "aggiornato": "2026-12-19T13:27+00:00",
+ "aggiornato": "2026-12-19T13:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
-  "Italia": "errore: URLError, mostro i dati precedenti",
+  "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (288 cantieri)",
   "Francia": "ok (217 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "dc6d76d97eddce5a",
+   "strada": "A4 Torino-Milano",
+   "testo": "materiali dispersi a Allacciamento Nodo di Pero in direzione COMP N-TO",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:39:00Z"
+  },
+  {
+   "id": "f46c325e75791469",
+   "strada": "A25 Torano-Pescara",
+   "testo": "animali sulla strada dalle 14:37 del 19 dicembre 2026 tra Svincolo Cocullo e Svincolo Sulmona-Pratola Peligna in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:38:00Z",
+   "lat": 42.02332,
+   "lon": 13.78707,
+   "da": "Cocullo",
+   "lat2": 42.10791,
+   "lon2": 13.86504,
+   "a": "Sulmona-Pratola Peligna",
+   "km": 13.7,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "c7e02ab8ed2a22f9",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 14:35 del 19 dicembre 2026 tra Svincolo Meina e Svincolo Carpugnino in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:38:00Z",
+   "lat": 45.77517,
+   "lon": 8.49979,
+   "da": "Meina",
+   "lat2": 45.85493,
+   "lon2": 8.53647,
+   "a": "Carpugnino",
+   "km": 11.2,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "ee34d137bacdc0f0",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "incidente dalle 14:36 del 19 dicembre 2026 a Svincolo Angri in direzione da Salerno",
+   "tipo": "incidente",
+   "quando": "2026-12-19T13:37:00Z",
+   "lat": 40.73319,
+   "lon": 14.56442,
+   "da": "Angri",
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "da Salerno"
+  },
+  {
+   "id": "e85e74924b328e99",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 14:35 del 19 dicembre 2026 tra Svincolo L aquila Ovest e Svincolo Tornimparte in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:37:00Z",
+   "lat": 42.35923,
+   "lon": 13.36226,
+   "da": "L aquila Ovest",
+   "lat2": 42.25046,
+   "lon2": 13.32116,
+   "a": "Tornimparte",
+   "km": 15.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "eba83acf3429bdd2",
+   "strada": "Vicenza Viale Bartolomeo d Alviano",
+   "testo": "impianto semaforico non funzionante dalle 14:34 del 19 dicembre 2026 a Viale Alessandro Manzoni",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:36:00Z"
+  },
+  {
+   "id": "f943fdefbc2f9207",
+   "strada": "SS202 Triestina",
+   "testo": "traffico rallentato causa incidente a Incrocio Trieste-Via Servola in direzione Incrocio Padriciano - Raccordo A4-Trieste",
+   "tipo": "incidente",
+   "quando": "2026-12-19T13:35:00Z"
+  },
+  {
+   "id": "4baa06638558d6e1",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "personale su strada dalle 14:34 del 19 dicembre 2026 tra Svincolo Empoli Ovest e Svincolo Santa Croce Sull arno in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:35:00Z",
+   "lat": 43.70695,
+   "lon": 10.89284,
+   "da": "Empoli Ovest",
+   "lat2": 43.69245,
+   "lon2": 10.78633,
+   "a": "Santa Croce Sull arno",
+   "km": 10.5,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "df2520dd5ef856d7",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa incidente dalle 14:15 del 19 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Valdarno in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-19T13:35:00Z",
+   "lat": 43.66408,
+   "lon": 11.45984,
+   "da": "Incisa - Reggello",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 18.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "c4628cc47df010bc",
+   "strada": "Genova Via Giorgio Perlasca",
+   "testo": "controllo velocita a Via Giorgio Perlasca",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:34:00Z"
+  },
+  {
+   "id": "979abd29dfdc6e37",
+   "strada": "SS107 Silana Crotonese",
+   "testo": "traffico rallentato causa lavori di manutenzione a Incrocio Cerenzia",
+   "tipo": "lavori",
+   "quando": "2026-12-19T13:31:00Z",
+   "lat": 39.2440865,
+   "lon": 16.7883328,
+   "da": "Cerenzia",
+   "indicativo": true
+  },
+  {
+   "id": "3ba0f099e919f55a",
+   "strada": "SS45bis Bis Gardesana Occidentale",
+   "testo": "tratto chiuso causa incidente a Incrocio Nuvolento",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T13:31:00Z"
+  },
+  {
+   "id": "533b02e0d0102045",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "veicolo fermo o in avaria dalle 13:54 del 19 dicembre 2026 a Svincolo Turate in direzione da Lainate",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:29:00Z",
+   "lat": 45.6496,
+   "lon": 9.01492,
+   "da": "Turate",
+   "dirlat": 45.5725037,
+   "dirlon": 9.0204531,
+   "dir": "da Lainate"
+  },
+  {
+   "id": "9aa99719bd9ea6f2",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 14:23 del 19 dicembre 2026 tra Svincolo Capodimonte e Svincolo Corso Malta in direzione allacciamento diramazione Capodichino",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:27:00Z",
+   "lat": 40.86684,
+   "lon": 14.24429,
+   "da": "Capodimonte",
+   "lat2": 40.87229,
+   "lon2": 14.28002,
+   "a": "Corso Malta",
+   "km": 3.7
+  },
+  {
+   "id": "4b040fd371770842",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 14:13 del 19 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Valdarno in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-19T13:25:00Z",
+   "lat": 43.66408,
+   "lon": 11.45984,
+   "da": "Incisa - Reggello",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 18.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "3f0992fe7ea94726",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "incidente in ingresso a Svincolo Pisa Centro in direzione Rosignano",
+   "tipo": "incidente",
+   "quando": "2026-12-19T13:25:00Z",
+   "lat": 43.6875,
+   "lon": 10.35434,
+   "da": "Pisa Centro",
+   "dirlat": 43.3879184,
+   "dirlon": 10.4381133,
+   "dir": "Rosignano"
+  },
+  {
+   "id": "571d5225354b6913",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 14:18 del 19 dicembre 2026 tra Svincolo Andria-Barletta e Svincolo Canosa in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:23:00Z",
+   "lat": 41.25478,
+   "lon": 16.2882,
+   "da": "Andria-Barletta",
+   "lat2": 41.24041,
+   "lon2": 16.10341,
+   "a": "Canosa",
+   "km": 18.6,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "b46dc5e79ffd8a68",
+   "strada": "A55 Tangenziale Nord Di Torino",
+   "testo": "veicolo in avaria a Allacciamento Interconnessione diramazione Pescarito in direzione Torino Nord - A5 To-Aosta",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:23:00Z"
+  },
+  {
+   "id": "a0c7c786daeb6ee7",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "veicolo in avaria a Svincolo Fornovo in direzione La Spezia",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:22:00Z",
+   "lat": 44.69476,
+   "lon": 10.08696,
+   "da": "Fornovo",
+   "dirlat": 44.238366,
+   "dirlon": 9.6912326,
+   "dir": "La Spezia"
+  },
+  {
+   "id": "90fecbd774f0def8",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "corsia chiusa causa veicolo in avaria a Incrocio Bagno Di Romagna in direzione Incrocio Viterbo-Terni",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T13:21:00Z",
+   "lat": 43.84729,
+   "lon": 11.97544,
+   "da": "Bagno Di Romagna",
+   "dirlat": 42.6539486,
+   "dirlon": 12.4396528,
+   "dir": "Terni"
+  },
+  {
+   "id": "1947c716cbc3f266",
+   "strada": "A19 Palermo-Catania",
+   "testo": "corsia chiusa causa lavori di manutenzione tra 1,254 km prima di Svincolo Motta S.Anastasia e 7,838 km dopo Svincolo Gerbini in direzione Palermo",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T13:21:00Z",
+   "lat": 37.4577928,
+   "lon": 14.9444154,
+   "da": "Motta S.Anastasia",
+   "lat2": 37.49279,
+   "lon2": 14.82074,
+   "a": "Gerbini",
+   "indicativo": true,
+   "km": 13.9,
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
+  {
+   "id": "16eef9b52effeda2",
+   "strada": "SS238 Delle Palade",
+   "testo": "obbligo catene a bordo o pneumatici da neve tra Incrocio Lana D adige e Incrocio Passo Delle Palade in direzione Incrocio Passo Delle Palade",
+   "tipo": "meteo",
+   "quando": "2026-12-19T13:19:00Z",
+   "lat": 46.7188408,
+   "lon": 11.2359376,
+   "da": "Lana D adige",
+   "lat2": 46.529549,
+   "lon2": 11.111801,
+   "a": "Passo Delle Palade",
+   "indicativo": true,
+   "km": 27.7
+  },
+  {
+   "id": "5a51f3e523ea416e",
+   "strada": "SS508 Di Val Sarentino E Del Passo Di Vizze",
+   "testo": "tratto chiuso causa misure di sicurezza a Incrocio Passo Di Pennes",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T13:19:00Z",
+   "lat": 46.818775,
+   "lon": 11.441254,
+   "da": "Passo Di Pennes",
+   "indicativo": true
+  },
+  {
+   "id": "53d8bbd8cd27e9be",
+   "strada": "SS655 Bradanica",
+   "testo": "materiali dispersi a Incrocio Ascoli Satriano in direzione Incrocio Palazzo S.Gervasio",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:17:00Z",
+   "lat": 41.42411,
+   "lon": 15.54723,
+   "da": "Ascoli Satriano"
+  },
+  {
+   "id": "9fad568a2698535a",
+   "strada": "A20 Messina-Palermo",
+   "testo": "scambio di carreggiata causa lavori dalle 07:00 del 12 alle 22:00 del 31 dicembre 2026 tra Svincolo Castelbuono e Svincolo Cefalu in direzione Palermo",
+   "tipo": "lavori",
+   "quando": "2026-12-19T13:16:00Z",
+   "lat": 38.01207,
+   "lon": 14.11599,
+   "da": "Castelbuono",
+   "lat2": 38.0245,
+   "lon2": 13.97264,
+   "a": "Cefalu",
+   "km": 15.2,
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
+  {
+   "id": "2ab284c626193479",
+   "strada": "A1 Firenze-Roma",
+   "testo": "perdita di carico causa perdita accidentale dalle 14:16 del 19 dicembre 2026 tra Svincolo Valdarno e Svincolo Arezzo in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:16:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.42591,
+   "lon2": 11.95163,
+   "a": "Arezzo",
+   "km": 41.2,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "edc70f0e90b67deb",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 14:02 del 19 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:16:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 15.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "8b154214ad5af43e",
+   "strada": "SS11 Padana Superiore",
+   "testo": "fondo stradale dissestato a Incrocio Borgo Vercelli",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:15:00Z",
+   "lat": 45.349435,
+   "lon": 8.053102,
+   "da": "Borgo Vercelli",
+   "indicativo": true
+  },
+  {
+   "id": "bfe79ba63cc5a282",
+   "strada": "Bologna Piazza del Nettuno",
+   "testo": "manifestazione dalle 15:30 del 19 dicembre 2026 a Piazza del Nettuno",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:14:00Z"
+  },
+  {
+   "id": "16917d3812911c15",
+   "strada": "Perugia Piazza Piccinino",
+   "testo": "incidente a Piazza Piccinino",
+   "tipo": "incidente",
+   "quando": "2026-12-19T13:13:00Z"
+  },
+  {
+   "id": "6d0c01de927d4446",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 14:12 del 19 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Occhiobello in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:13:00Z",
+   "lat2": 44.92331,
+   "lon2": 11.59147,
+   "a": "Occhiobello",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "07ca9c9ebd4b61f0",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 14:08 del 19 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-19T13:10:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "51d759615767599b",
+   "strada": "A14 Ramo Casalecchio",
+   "testo": "personale su strada causa lavori dalle 13:17 alle 14:53 del 19 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-19T13:10:00Z"
+  },
   {
    "id": "84f0217d1825e19f",
    "strada": "A20 Messina-Palermo",
@@ -36,13 +454,6 @@
    "dirlat": 42.6186966,
    "dirlon": 12.949181,
    "dir": "SS471 Di Leonessa"
-  },
-  {
-   "id": "862ff5c51e165557",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 13:57 del 19 dicembre 2026 a Allacciamento Fano - Raccordo Per Fossombrone",
-   "tipo": "altro",
-   "quando": "2026-12-19T13:09:00Z"
   },
   {
    "id": "35f583ef50f6c696",
@@ -76,13 +487,6 @@
    "dir": "Roma"
   },
   {
-   "id": "bfe79ba63cc5a282",
-   "strada": "Bologna Piazza del Nettuno",
-   "testo": "manifestazione dalle 15:30 del 19 dicembre 2026 a Piazza del Nettuno",
-   "tipo": "altro",
-   "quando": "2026-12-19T13:07:00Z"
-  },
-  {
    "id": "33849f3fd9b5ce50",
    "strada": "Bologna Via William Shakespeare",
    "testo": "fondo stradale dissestato a Via Vittorio Peglion",
@@ -90,49 +494,11 @@
    "quando": "2026-12-19T13:06:00Z"
   },
   {
-   "id": "a0c7c786daeb6ee7",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria a Svincolo Fornovo in direzione La Spezia",
-   "tipo": "altro",
-   "quando": "2026-12-19T13:05:00Z",
-   "lat": 44.69476,
-   "lon": 10.08696,
-   "da": "Fornovo",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
-  },
-  {
-   "id": "406c466d5d0d11ad",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 14:03 del 19 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-19T13:04:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 43.3197151,
-   "lon2": 13.1301735,
-   "a": "Castel S.Pietro",
-   "indicativo": true,
-   "km": 225.0,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "bf1cfae839bce318",
    "strada": "SS76 Della Val D esino",
    "testo": "riduzione di carreggiata causa incidente precedente a Incrocio A14 Ancona Nord - Bo-Ta",
    "tipo": "incidente",
    "quando": "2026-12-19T13:04:00Z"
-  },
-  {
-   "id": "52a67c5ac8ad10f2",
-   "strada": "SS202 Triestina",
-   "testo": "traffico bloccato causa incidente a Incrocio Trieste-Via Servola in direzione Incrocio Padriciano - Raccordo A4-Trieste",
-   "tipo": "incidente",
-   "quando": "2026-12-19T13:03:00Z"
   },
   {
    "id": "0ab43fd88c52d185",
@@ -161,40 +527,6 @@
    "dirlat": 45.391408,
    "dirlon": 11.8058487,
    "dir": "Padova"
-  },
-  {
-   "id": "edc70f0e90b67deb",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 14:02 del 19 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-19T13:03:00Z",
-   "lat": 42.27501,
-   "lon": 12.54327,
-   "da": "Ponzano Romano-Soratte",
-   "lat2": 42.16898,
-   "lon2": 12.61242,
-   "a": "Roma Nord",
-   "km": 15.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "9c3bab92d314f8b3",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicoli lenti dalle 13:32 del 19 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-19T13:02:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 30.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "eadbfc2cf09742ce",
@@ -256,32 +588,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "22689097877b20ac",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 13:56 del 19 dicembre 2026 a Svincolo Capriate in direzione da Milano",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:57:00Z",
-   "lat": 45.61165,
-   "lon": 9.54821,
-   "da": "Capriate",
-   "dirlat": 45.4641669,
-   "dirlon": 9.1916121,
-   "dir": "da Milano"
-  },
-  {
-   "id": "533b02e0d0102045",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "veicolo fermo o in avaria dalle 13:54 del 19 dicembre 2026 a Svincolo Turate in direzione da Lainate",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:56:00Z",
-   "lat": 45.6496,
-   "lon": 9.01492,
-   "da": "Turate",
-   "dirlat": 45.5725037,
-   "dirlon": 9.0204531,
-   "dir": "da Lainate"
-  },
-  {
    "id": "a6e666f60fadeb6e",
    "strada": "Roma Piazza San Pietro",
    "testo": "cerimonia pubblica dalle 11:00 alle 13:30 del 26 dicembre 2026 a Piazza San Pietro",
@@ -309,19 +615,6 @@
    "testo": "cerimonia pubblica dalle 18:00 alle 23:59 del 24 dicembre 2026 a Piazza San Pietro",
    "tipo": "altro",
    "quando": "2026-12-19T12:54:00Z"
-  },
-  {
-   "id": "6844e513aa334e70",
-   "strada": "A13 Bologna-Padova",
-   "testo": "malore dalle 13:52 del 19 dicembre 2026 a Area di servizio San Pelagio in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:53:00Z",
-   "lat": 45.31608,
-   "lon": 11.82585,
-   "da": "San Pelagio",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "f202ab01355918a2",
@@ -380,60 +673,6 @@
    "testo": "incidente a Via Bruno Buozzi",
    "tipo": "incidente",
    "quando": "2026-12-19T12:50:00Z"
-  },
-  {
-   "id": "0bf6041f44294a5d",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "incidente dalle 13:25 del 19 dicembre 2026 tra Svincolo 9 San Donato e Svincolo 10 Zona Industriale Roveri in direzione autostrada Bologna-Taranto",
-   "tipo": "incidente",
-   "quando": "2026-12-19T12:48:00Z",
-   "lat": 44.4920228,
-   "lon": 11.3737911,
-   "da": "9 San Donato",
-   "indicativo": true,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
-   "id": "129e4c3754554f26",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 13:30 del 19 dicembre 2026 tra Svincolo Cocullo e Svincolo Sulmona-Pratola Peligna in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:44:00Z",
-   "lat": 42.02332,
-   "lon": 13.78707,
-   "da": "Cocullo",
-   "lat2": 42.10791,
-   "lon2": 13.86504,
-   "a": "Sulmona-Pratola Peligna",
-   "km": 13.7,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "52748e80a47c5d7c",
-   "strada": "SS6 Via Casilina",
-   "testo": "traffico rallentato causa frana a Incrocio Vairano Scalo",
-   "tipo": "code",
-   "quando": "2026-12-19T12:43:00Z",
-   "lat": 41.30812,
-   "lon": 14.11727,
-   "da": "Vairano Scalo"
-  },
-  {
-   "id": "7b229bcb17bfcb59",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 13:39 del 19 dicembre 2026 a Svincolo Castel Madama in direzione da Roma",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:42:00Z",
-   "lat": 41.95638,
-   "lon": 12.86561,
-   "da": "Castel Madama",
-   "dirlat": 41.4294261,
-   "dirlon": 13.2132272,
-   "dir": "da Roma"
   },
   {
    "id": "bc307afe852e199b",
@@ -495,31 +734,11 @@
    "quando": "2026-12-19T12:39:00Z"
   },
   {
-   "id": "f80e3ea6c5285e0f",
-   "strada": "Genova Via San Giovanni d Acri",
-   "testo": "incidente a Via San Giovanni d Acri",
-   "tipo": "incidente",
-   "quando": "2026-12-19T12:38:00Z"
-  },
-  {
    "id": "4a7176f958310a7a",
    "strada": "Roma Piazza San Pietro",
    "testo": "cerimonia pubblica dalle 08:00 alle 13:30 del 25 dicembre 2026 a Piazza San Pietro",
    "tipo": "altro",
    "quando": "2026-12-19T12:38:00Z"
-  },
-  {
-   "id": "09cca270efca7723",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 13:35 del 19 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Guidonia - Montecelio in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:37:00Z",
-   "lat2": 41.97093,
-   "lon2": 12.69643,
-   "a": "Guidonia - Montecelio",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "995b96d2fd40c0fa",
@@ -537,13 +756,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "bcaa598ff815e81c",
-   "strada": "Bologna Via Frassinago",
-   "testo": "traffico congestionato a Via Frassinago",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:36:00Z"
   },
   {
    "id": "7dd02043b35f4c6e",
@@ -575,13 +787,6 @@
    "dirlat": 37.4683841,
    "dirlon": 15.0342293,
    "dir": "SS192"
-  },
-  {
-   "id": "ffe197b8dd2fee18",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo fermo o in avaria dalle 13:04 del 19 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Allacciamento A12 Genova-Rosignano in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:35:00Z"
   },
   {
    "id": "c2ab9f36e97b4bed",
@@ -616,23 +821,6 @@
    "quando": "2026-12-19T12:32:00Z"
   },
   {
-   "id": "1624e4ae4cfda3ab",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 13:27 del 19 dicembre 2026 tra Svincolo Avellino Ovest e Svincolo Baiano in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:30:00Z",
-   "lat": 40.91423,
-   "lon": 14.74741,
-   "da": "Avellino Ovest",
-   "lat2": 40.94132,
-   "lon2": 14.6156,
-   "a": "Baiano",
-   "km": 13.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "4ad968ed6895417e",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "veicolo fermo o in avaria dalle 13:28 del 19 dicembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Carnia in direzione Tarvisio",
@@ -648,24 +836,6 @@
    "dirlat": 46.5052624,
    "dirlon": 13.5783734,
    "dir": "Tarvisio"
-  },
-  {
-   "id": "14c9c19d2e644308",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 13:28 del 19 dicembre 2026 tra Barriera Di Salerno M.S.Severino e Svincolo Mercato S.Severino in direzione Salerno",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:30:00Z",
-   "lat": 40.0890661,
-   "lon": 15.3462762,
-   "da": "Salerno M.S.Severino",
-   "lat2": 40.7831498,
-   "lon2": 14.7557301,
-   "a": "Mercato S.Severino",
-   "indicativo": true,
-   "km": 110.3,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "fd986a09b76f2586",
@@ -728,20 +898,6 @@
    "dir": "Roma"
   },
   {
-   "id": "b5bfa9ef50032e89",
-   "strada": "A14 Ramo Casalecchio",
-   "testo": "personale su strada causa lavori dalle 13:17 alle 14:02 del 19 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-19T12:19:00Z"
-  },
-  {
-   "id": "31ffc295d9ed3757",
-   "strada": "Bologna Piazza del Nettuno",
-   "testo": "manifestazione a Piazza del Nettuno",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:18:00Z"
-  },
-  {
    "id": "1d9352a88ecca835",
    "strada": "A55 Tangenziale Sud Di Torino",
    "testo": "lavori tra Svincolo Corso Iv Novembre e Allacciamento Interconnessione Tangenziale Nord in direzione Allacciamento Interconnessione Tangenziale Nord",
@@ -751,23 +907,6 @@
    "lon": 7.6532922,
    "da": "Corso Iv Novembre",
    "indicativo": true
-  },
-  {
-   "id": "8f9451cb7ccf99e6",
-   "strada": "A1 Roma-Napoli",
-   "testo": "code a tratti causa traffico intenso dalle 13:15 del 19 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Valmontone in direzione Napoli",
-   "tipo": "code",
-   "quando": "2026-12-19T12:16:00Z",
-   "lat": 41.80258,
-   "lon": 12.82107,
-   "da": "Roma Sud",
-   "lat2": 41.76583,
-   "lon2": 12.92644,
-   "a": "Valmontone",
-   "km": 11.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "5e1e740f549281ba",
@@ -782,23 +921,6 @@
    "dirlat": 41.7931164,
    "dirlon": 12.3895485,
    "dir": "SS8 Via Del Mare"
-  },
-  {
-   "id": "4842fff5346129f2",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 13:07 del 19 dicembre 2026 tra Svincolo Anagni - Fiuggi e Svincolo Ferentino in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-19T12:12:00Z",
-   "lat": 41.72172,
-   "lon": 13.11652,
-   "da": "Anagni - Fiuggi",
-   "lat2": 41.64453,
-   "lon2": 13.25583,
-   "a": "Ferentino",
-   "km": 17.3,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "715228a32c5ecd25",
@@ -891,23 +1013,6 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
-  },
-  {
-   "id": "2dc83b6bc4dc72d5",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 12:54 del 19 dicembre 2026 tra Svincolo Orvieto e Svincolo Fabro in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-19T11:57:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 25.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "4b6ac1e356f7636c",
@@ -1031,20 +1136,6 @@
    "quando": "2026-12-19T11:37:00Z"
   },
   {
-   "id": "6385457d208a2bac",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 12:33 del 19 dicembre 2026 tra Svincolo Lacedonia e Svincolo Candela",
-   "tipo": "lavori",
-   "quando": "2026-12-19T11:35:00Z",
-   "lat": 41.08162,
-   "lon": 15.3585,
-   "da": "Lacedonia",
-   "lat2": 41.15044,
-   "lon2": 15.52224,
-   "a": "Candela",
-   "km": 18.8
-  },
-  {
    "id": "6a61117ba6cd5884",
    "strada": "SS26 Della Valle D aosta",
    "testo": "neve tra 7,952 km dopo Incrocio Rochefort e 9,846 km prima di Incrocio Piccolo S.Bernardo/Confine Con La Francia",
@@ -1109,97 +1200,11 @@
    "quando": "2026-12-19T11:14:00Z"
   },
   {
-   "id": "70ccf00107d03630",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "code causa viabilità esterna non riceve dalle 12:09 del 19 dicembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
-   "tipo": "code",
-   "quando": "2026-12-19T11:10:00Z",
-   "lat": 41.83646,
-   "lon": 12.64376,
-   "da": "Torrenova",
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
-  },
-  {
    "id": "ee5c270568e2d4e6",
    "strada": "Roma Viale Ettore Franceschini",
    "testo": "incidente traffico rallentato a Via Amedeo Sommovigo",
    "tipo": "incidente",
    "quando": "2026-12-19T11:07:00Z"
-  },
-  {
-   "id": "6b240aad7652cb91",
-   "strada": "A24 Roma-Teramo",
-   "testo": "personale su strada causa ripristino incidente dalle 12:00 del 19 dicembre 2026 tra Svincolo Tagliacozzo e Svincolo Carsoli-Oricola in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-19T11:03:00Z",
-   "lat": 42.13652,
-   "lon": 13.14214,
-   "da": "Tagliacozzo",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 10.6,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "e44b53953910bec7",
-   "strada": "SS131d-CN Dir/Centr. Nuorese",
-   "testo": "corsia chiusa a Incrocio Ghilarza in direzione Incrocio Olbia - SS597",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T10:59:00Z",
-   "lat": 40.119652,
-   "lon": 8.834927,
-   "da": "Ghilarza",
-   "indicativo": true,
-   "dirlat": 40.8499547,
-   "dirlon": 9.4238794,
-   "dir": "SS597"
-  },
-  {
-   "id": "9b56a72d509abf8c",
-   "strada": "A1 Milano-Bologna",
-   "testo": "ripristino incidente causa veicolo in fiamme dalle 03:50 del 19 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-19T10:59:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "0909b877e1f3b544",
-   "strada": "SS52 Carnica",
-   "testo": "riduzione di carreggiata causa lavori dalle 00:00 del 20 dicembre 2026 alle 23:59 del 30 aprile 2027 a Incrocio Tre Ponti - SS619 Di Vigo Di Cadore",
-   "tipo": "lavori",
-   "quando": "2026-12-19T10:58:00Z"
-  },
-  {
-   "id": "3b4f492d4684af2c",
-   "strada": "SS309 Romea",
-   "testo": "senso unico alternato causa lavori dalle 21:30 del 7 alle 06:00 del 12 gennaio 2027 a Incrocio Marghera/Incrocio SS11 Padana Superiore",
-   "tipo": "lavori",
-   "quando": "2026-12-19T10:55:00Z"
-  },
-  {
-   "id": "b40f474533d683a3",
-   "strada": "SS203 Agordina",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 21 alle 19:00 del 23 dicembre 2026 a Incrocio Roe Alte",
-   "tipo": "lavori",
-   "quando": "2026-12-19T10:52:00Z",
-   "lat": 46.1295,
-   "lon": 12.1108799,
-   "da": "Roe Alte",
-   "indicativo": true
   },
   {
    "id": "aspi557381",
