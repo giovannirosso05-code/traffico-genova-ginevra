@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T08:11+00:00",
+ "aggiornato": "2026-12-19T08:15+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,104 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "dd437fdea366c1d1",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "veicolo in avaria a Allacciamento A8 Milano-Varese in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-19T08:14:00Z"
+  },
+  {
+   "id": "3d1504a81c25ab08",
+   "strada": "SS647 Fondo Valle Del Biferno",
+   "testo": "fondo stradale dissestato tra 2,411 km dopo Incrocio Guardialfiera e 14,45 km prima di Incrocio Staz. Di Guglionesi - SS87 Sannitica",
+   "tipo": "altro",
+   "quando": "2026-12-19T08:13:00Z",
+   "lat": 41.81235,
+   "lon": 14.80835,
+   "da": "Guardialfiera",
+   "lat2": 41.9320153,
+   "lon2": 14.9861424,
+   "a": "Staz. Di Guglionesi - SS87 Sannitica",
+   "indicativo": true,
+   "km": 23.8
+  },
+  {
+   "id": "963498bb4628e44f",
+   "strada": "SS343 Asolana",
+   "testo": "traffico rallentato causa materiali dispersi a Incrocio S.Giovanni In Croce",
+   "tipo": "code",
+   "quando": "2026-12-19T08:13:00Z",
+   "lat": 45.0776144,
+   "lon": 10.3737423,
+   "da": "S.Giovanni In Croce",
+   "indicativo": true
+  },
+  {
+   "id": "b93c4d0a76b2ca63",
+   "strada": "Milano Viale Alcide De Gasperi",
+   "testo": "incidente a Via Alfredo Pizzoni in direzione Viale del Ghisallo",
+   "tipo": "incidente",
+   "quando": "2026-12-19T08:12:00Z"
+  },
+  {
+   "id": "74284b992bf40a9f",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "veicolo fermo o in avaria dalle 09:11 del 19 dicembre 2026 tra Barriera Di Roma Sud e Svincolo Monteporzio in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-19T08:12:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "lat2": 41.82751,
+   "lon2": 12.70923,
+   "a": "Monteporzio",
+   "km": 11.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "37e629a30b33b067",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "lavori di manutenzione tra 13,172 km dopo Incrocio Modena - SS623 e 2,574 km prima di Incrocio Poggio Rusco - SS496 Virgiliana",
+   "tipo": "lavori",
+   "quando": "2026-12-19T08:11:00Z"
+  },
+  {
+   "id": "6d34f35838d5a2b1",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "perdita di carico dalle 09:09 del 19 dicembre 2026 tra Svincolo Settebagni e Svincolo Castelnuovo di Porto in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-19T08:11:00Z",
+   "lat": 42.01824,
+   "lon": 12.52988,
+   "da": "Settebagni",
+   "lat2": 42.0931,
+   "lon2": 12.5725,
+   "a": "Castelnuovo di Porto",
+   "km": 10.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "f649f014c118b35a",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa ripristino urgente fondo stradale dalle 08:29 del 19 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "code",
+   "quando": "2026-12-19T08:11:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "47d969644476c5ab",
    "strada": "A1 Roma-Napoli",
@@ -271,23 +369,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "f649f014c118b35a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa ripristino urgente fondo stradale dalle 08:29 del 19 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
-   "tipo": "code",
-   "quando": "2026-12-19T07:59:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 30.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "9154a3eefcab2040",
    "strada": "A14 Bologna-Ancona",
    "testo": "veicoli scortati per maltempo causa perdita di carico dalle 08:56 del 19 dicembre 2026 tra Svincolo Rimini Sud e Svincolo Rimini Nord in direzione Bologna",
@@ -533,13 +614,6 @@
    "strada": "SS35 Dei Giovi",
    "testo": "fondo stradale dissestato a Incrocio Rigoroso",
    "tipo": "altro",
-   "quando": "2026-12-19T07:43:00Z"
-  },
-  {
-   "id": "b93c4d0a76b2ca63",
-   "strada": "Milano Viale Alcide De Gasperi",
-   "testo": "incidente a Via Alfredo Pizzoni in direzione Viale del Ghisallo",
-   "tipo": "incidente",
    "quando": "2026-12-19T07:43:00Z"
   },
   {
@@ -1124,13 +1198,6 @@
    "quando": "2026-12-19T05:42:00Z"
   },
   {
-   "id": "e4d9ff01ed450eb8",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "corsia chiusa causa materiali dispersi a Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra in direzione Perugia",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T05:41:00Z"
-  },
-  {
    "id": "e8d4c3f07e7da909",
    "strada": "SS18 Tirrena Inferiore",
    "testo": "corsia chiusa causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
@@ -1139,49 +1206,6 @@
    "lat": 39.94201,
    "lon": 15.76738,
    "da": "Maratea"
-  },
-  {
-   "id": "f0a4aad825d27884",
-   "strada": "SS244 Di Val Badia",
-   "testo": "tratto chiuso causa evento sportivo internazionale dalle 07:30 alle 22:30 del 21 dicembre 2026 tra Incrocio Pedraces e Incrocio Corvara In Badia - SS243 Del Passo Gardena",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T05:40:00Z",
-   "lat": 46.6094709,
-   "lon": 11.8936604,
-   "da": "Pedraces",
-   "indicativo": true
-  },
-  {
-   "id": "6b196451c86cd57f",
-   "strada": "SS16 Adriatica",
-   "testo": "corsia chiusa causa incidente a Incrocio Ponte Mezzavia - SS250 Terme Euganee in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T05:39:00Z"
-  },
-  {
-   "id": "b385efdef9d163ae",
-   "strada": "SS244 Di Val Badia",
-   "testo": "tratto chiuso causa evento sportivo internazionale dalle 07:30 alle 15:00 del 20 dicembre 2026 tra Incrocio Pedraces e Incrocio Corvara In Badia - SS243 Del Passo Gardena",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T05:36:00Z",
-   "lat": 46.6094709,
-   "lon": 11.8936604,
-   "da": "Pedraces",
-   "indicativo": true
-  },
-  {
-   "id": "e52bebb8e5cdda9d",
-   "strada": "Roma Lungotevere della Farnesina",
-   "testo": "manifestazione dalle 11:00 alle 13:30 del 19 dicembre 2026 a Ponte Giuseppe Mazzini",
-   "tipo": "altro",
-   "quando": "2026-12-19T05:36:00Z"
-  },
-  {
-   "id": "43255d18583b39e6",
-   "strada": "Roma Lungotevere Gianicolense",
-   "testo": "manifestazione dalle 11:00 alle 13:30 del 19 dicembre 2026 a Via della Lungara",
-   "tipo": "altro",
-   "quando": "2026-12-19T05:32:00Z"
   },
   {
    "id": "aspi557381",
