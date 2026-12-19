@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T23:42+00:00",
+ "aggiornato": "2026-12-19T23:57+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,11 +9,87 @@
  },
  "eventi": [
   {
+   "id": "2df449df52f51d0a",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "pioggia dalle 18:37 del 19 dicembre 2026 tra Svincolo Firenze e Svincolo Gello - Allacciamento Diramazione per Pisa",
+   "tipo": "meteo",
+   "quando": "2026-12-19T23:55:00Z",
+   "lat": 43.77877,
+   "lon": 10.33924,
+   "da": "Firenze"
+  },
+  {
+   "id": "3dd961708746a78a",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 00:52 del 20 dicembre 2026 tra Svincolo Bologna Arcoveggio-Raccordo Per La Tangenziale e Svincolo Bologna Interporto in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-19T23:53:00Z",
+   "lat2": 44.58848,
+   "lon2": 11.40217,
+   "a": "Bologna Interporto",
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "868a530b9ea2f332",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 00:51 del 20 dicembre 2026 tra Svincolo Terre di Canossa - Campegine e Svincolo Parma in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-19T23:52:00Z",
+   "lat": 44.78276,
+   "lon": 10.48831,
+   "da": "Terre di Canossa - Campegine",
+   "lat2": 44.84133,
+   "lon2": 10.33258,
+   "a": "Parma",
+   "km": 16.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "788a25a586b07cf1",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "presenza di alberi sulla carreggiata a Incrocio Montebruno",
+   "tipo": "altro",
+   "quando": "2026-12-19T23:51:00Z"
+  },
+  {
+   "id": "318005f635251ea4",
+   "strada": "R01 Ramo Verde Tangenziale Di Bologna",
+   "testo": "veicolo fermo o in avaria dalle 00:47 del 20 dicembre 2026 tra Allacciamento Tangenziale Di Bologna e Svincolo S.Giovanni In Persiceto in direzione Bologna Borgo Panigale",
+   "tipo": "altro",
+   "quando": "2026-12-19T23:48:00Z",
+   "lat": 44.48599,
+   "lon": 11.26376,
+   "da": "Tangenziale Di Bologna",
+   "lat2": 44.6386593,
+   "lon2": 11.1874019,
+   "a": "S.Giovanni In Persiceto",
+   "indicativo": true,
+   "km": 21.6,
+   "dirlat": 44.5150159,
+   "dirlon": 11.2848133,
+   "dir": "Bologna Borgo Panigale"
+  },
+  {
+   "id": "77b84344d6d19dce",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Verano Brianza-Via Comasina in direzione Incrocio Passo Dello Spluga/Confine Con La Svizzera",
+   "tipo": "code",
+   "quando": "2026-12-19T23:47:00Z",
+   "lat": 45.6753394,
+   "lon": 9.2120212,
+   "da": "Verano Brianza-Via Comasina",
+   "indicativo": true
+  },
+  {
    "id": "49cc9dbb64767103",
    "strada": "A14 Bologna-Ancona",
    "testo": "veicolo fermo o in avaria dalle 00:38 del 20 dicembre 2026 tra Allacciamento A13 Bologna-Padova e Allacciamento Ramo Casalecchio in direzione autostrada Milano-Napoli",
    "tipo": "altro",
-   "quando": "2026-12-19T23:39:00Z",
+   "quando": "2026-12-19T23:43:00Z",
    "lat2": 44.5106595,
    "lon2": 11.2761027,
    "a": "Ramo Casalecchio",
@@ -41,13 +117,6 @@
    "strada": "SS7 Via Appia",
    "testo": "fondo stradale dissestato a Incrocio Capua - A1 Milano-Napoli - SS6 Casilina",
    "tipo": "altro",
-   "quando": "2026-12-19T23:31:00Z"
-  },
-  {
-   "id": "8eb630b7da5bc649",
-   "strada": "SS45 Di Val Di Trebbia",
-   "testo": "corsia chiusa causa presenza di alberi sulla carreggiata a Incrocio Montebruno",
-   "tipo": "chiusura",
    "quando": "2026-12-19T23:31:00Z"
   },
   {
@@ -138,26 +207,6 @@
    "dir": "La Spezia"
   },
   {
-   "id": "376c4214a0fdd65d",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria a Svincolo Borgotaro in direzione La Spezia",
-   "tipo": "altro",
-   "quando": "2026-12-19T23:23:00Z",
-   "lat": 44.57116,
-   "lon": 9.95151,
-   "da": "Borgotaro",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
-  },
-  {
-   "id": "217c5c0b6ecac2ec",
-   "strada": "T4-TRF Fre Traforo Del Frejus",
-   "testo": "galleria chiusa causa veicolo in avaria tra Galleria Inzio Traforo - versante Italiano e Galleria Inzio Traforo - versante Francese in direzione Galleria Inzio Traforo - versante Francese",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T23:22:00Z"
-  },
-  {
    "id": "9ed59bef439c34c0",
    "strada": "SS470 Della Valle Brembana",
    "testo": "veicolo in avaria a Incrocio Zogno in direzione Incrocio Bergamo - SS42 E SS671 Della Val Seriana",
@@ -174,13 +223,6 @@
    "testo": "corsia chiusa causa pioggia a Incrocio Romito Magra - SS331 Di Lerici",
    "tipo": "chiusura",
    "quando": "2026-12-19T23:11:00Z"
-  },
-  {
-   "id": "be6fb1568176cf3d",
-   "strada": "SS148 Pontina",
-   "testo": "incidente a Incrocio Via Decima-Castel Porziano (direzione Rm) in direzione Incrocio Via Cristoforo Colombo",
-   "tipo": "incidente",
-   "quando": "2026-12-19T23:09:00Z"
   },
   {
    "id": "ab73d14d2d4a8087",
@@ -363,23 +405,6 @@
    "km": 40.5
   },
   {
-   "id": "a906543a202c225d",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "veicolo fermo o in avaria dalle 23:55 del 19 dicembre 2026 tra Barriera Di Roma Ovest e Svincolo Torrimpietra in direzione S.s. 1 Aurelia",
-   "tipo": "altro",
-   "quando": "2026-12-19T22:57:00Z",
-   "lat": 41.89123,
-   "lon": 12.2267,
-   "da": "Roma Ovest",
-   "lat2": 41.92074,
-   "lon2": 12.20253,
-   "a": "Torrimpietra",
-   "km": 4.6,
-   "dirlat": 44.1125891,
-   "dirlon": 8.244297,
-   "dir": "S.s. 1 Aurelia"
-  },
-  {
    "id": "7141489cfa140132",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "corsia chiusa causa fondo stradale dissestato tra 15,072 km prima di Svincolo Pizzo Calabro e 2,357 km dopo Svincolo Lamezia Terme in direzione Allacciamento Fisciano - A30-RA02",
@@ -392,13 +417,6 @@
    "lon2": 16.23854,
    "a": "Lamezia Terme",
    "km": 20.6
-  },
-  {
-   "id": "419f1441976456a0",
-   "strada": "SS131 Carlo Felice",
-   "testo": "incidente a Incrocio Codrongianos - SS597 Di Logudoro in direzione Incrocio Porto Torres",
-   "tipo": "incidente",
-   "quando": "2026-12-19T22:51:00Z"
   },
   {
    "id": "b5a7d973228a0e62",
@@ -430,19 +448,6 @@
    "km": 37.5
   },
   {
-   "id": "7922a1a888597ce0",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "code per 1 km causa incidente tra Allacciamento Tangenziale Nord Milano e Svincolo Gobba: Treviglio-Vimodrone in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-19T22:39:00Z",
-   "lat": 45.5608521,
-   "lon": 9.175548,
-   "da": "Tangenziale Nord Milano",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "5a9ca23587b5453d",
    "strada": "A1 Firenze-Roma",
    "testo": "personale su strada causa lavori dalle 23:35 del 19 alle 00:20 del 20 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
@@ -458,23 +463,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "d916588a4e408ac5",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "incidente dalle 23:23 del 19 dicembre 2026 tra Svincolo Cesena Nord e Svincolo Forli in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-19T22:35:00Z",
-   "lat": 44.188,
-   "lon": 12.22421,
-   "da": "Cesena Nord",
-   "lat2": 44.2508,
-   "lon2": 12.09554,
-   "a": "Forli",
-   "km": 14.9,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "b40accbc12256a89",
@@ -582,13 +570,6 @@
    "dir": "Genova"
   },
   {
-   "id": "d8d735f1e484ac25",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "incidente a Svincolo Gobba: Treviglio-Vimodrone in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-19T22:00:00Z"
-  },
-  {
    "id": "0e5a3f84c249932a",
    "strada": "A13 Bologna-Padova",
    "testo": "personale su strada dalle 22:58 del 19 dicembre 2026 tra Svincolo Occhiobello e Svincolo Bologna Arcoveggio-Raccordo Per La Tangenziale in direzione Bologna",
@@ -642,13 +623,6 @@
    "da": "Terme Euganee"
   },
   {
-   "id": "24a28e6e368dfdfe",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "incidente a Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-19T21:26:00Z"
-  },
-  {
    "id": "7c516f8fbf1d60e0",
    "strada": "A4 Milano-Brescia",
    "testo": "straripamenti causa pioggia dalle 22:19 del 19 dicembre 2026 tra Allacciamento Tangenziale Nord Di Milano e Svincolo Sesto San Giovanni-Viale Zara in direzione Torino",
@@ -671,13 +645,6 @@
    "lat": 40.4048,
    "lon": 8.75378,
    "da": "Bonorva"
-  },
-  {
-   "id": "2aa156fdff9c1377",
-   "strada": "SS131 Carlo Felice",
-   "testo": "incidente a Incrocio Cabu Abbas - SS131 Bis Carlo Felice in direzione Incrocio Cagliari",
-   "tipo": "incidente",
-   "quando": "2026-12-19T21:11:00Z"
   },
   {
    "id": "2a6a887f73b0012a",
@@ -1036,20 +1003,6 @@
    "a": "Vignate - Liscate"
   },
   {
-   "id": "e20171255c320f55",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "pioggia dalle 18:37 del 19 dicembre 2026 tra Svincolo Firenze e Svincolo Livorno Centro",
-   "tipo": "meteo",
-   "quando": "2026-12-19T18:10:00Z",
-   "lat": 43.77877,
-   "lon": 10.33924,
-   "da": "Firenze",
-   "lat2": 43.56273,
-   "lon2": 10.346,
-   "a": "Livorno Centro",
-   "km": 28.8
-  },
-  {
    "id": "47e0701c0285b210",
    "strada": "A1 Diramazione Roma Nord",
    "testo": "pioggia dalle 19:03 del 19 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
@@ -1147,6 +1100,81 @@
    "lat": 45.56332,
    "lon": 7.81027,
    "da": "Quincinetto"
+  },
+  {
+   "id": "26b14c1e9e1d945a",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "lavori tra 2,806 km prima di Svincolo Pietra Ligure e 3,424 km dopo Svincolo Orco Feglino in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-19T17:00:00Z",
+   "lat": 44.15273,
+   "lon": 8.26249,
+   "da": "Pietra Ligure",
+   "lat2": 44.21392,
+   "lon2": 8.32199,
+   "a": "Orco Feglino",
+   "km": 10.0,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "6e61b9d93e8501f1",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 09:00 alle 16:00 del 21 dicembre 2026 tra Svincolo Sibari e Svincolo Frascineto-Castrovillari in direzione Sud",
+   "tipo": "lavori",
+   "quando": "2026-12-19T16:59:00Z",
+   "lat": 39.72008,
+   "lon": 16.23996,
+   "da": "Sibari",
+   "lat2": 39.83477,
+   "lon2": 16.25635,
+   "a": "Frascineto-Castrovillari",
+   "km": 15.4,
+   "dirlat": 45.3895321,
+   "dirlon": 10.9818382,
+   "dir": "Sud"
+  },
+  {
+   "id": "d780754a8bf4f373",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "pioggia tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
+   "tipo": "meteo",
+   "quando": "2026-12-19T16:54:00Z"
+  },
+  {
+   "id": "c85140be471a3309",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "pioggia dalle 09:36 del 19 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo Entrata Courmayeur Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-19T16:53:00Z",
+   "lat2": 45.77933,
+   "lon2": 6.97314,
+   "a": "Courmayeur Sud"
+  },
+  {
+   "id": "55b5dfb8d9b82640",
+   "strada": "A7 Milano-Genova",
+   "testo": "straripamenti causa pioggia dalle 17:37 del 19 dicembre 2026 tra Svincolo Genova Bolzaneto e Barriera Di Genova Ovest",
+   "tipo": "meteo",
+   "quando": "2026-12-19T16:39:00Z",
+   "lat": 44.47016,
+   "lon": 8.90954,
+   "da": "Genova Bolzaneto",
+   "lat2": 44.42195,
+   "lon2": 8.89502,
+   "a": "Genova Ovest",
+   "km": 6.6
+  },
+  {
+   "id": "c03bbb4fbfa63f70",
+   "strada": "A21 Torino-Brescia",
+   "testo": "pioggia tra Svincolo Castelvetro e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-19T16:25:00Z",
+   "lat": 45.08742,
+   "lon": 9.99619,
+   "da": "Castelvetro"
   },
   {
    "id": "aspi557381",
