@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-19T22:42+00:00",
+ "aggiornato": "2026-12-19T22:57+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (293 cantieri)",
+  "Autostrade (cantieri)": "ok (292 cantieri)",
   "Francia": "ok (197 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
@@ -13,13 +13,160 @@
    "strada": "A5 Torino-Courmayeur",
    "testo": "veicolo in avaria a Svincolo Nus in direzione Torino",
    "tipo": "altro",
-   "quando": "2026-12-19T22:39:00Z",
+   "quando": "2026-12-19T22:55:00Z",
    "lat": 45.74156,
    "lon": 7.47786,
    "da": "Nus",
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
+  },
+  {
+   "id": "7141489cfa140132",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "corsia chiusa causa fondo stradale dissestato tra 15,072 km prima di Svincolo Pizzo Calabro e 2,357 km dopo Svincolo Lamezia Terme in direzione Allacciamento Fisciano - A30-RA02",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T22:55:00Z",
+   "lat": 38.77271,
+   "lon": 16.21395,
+   "da": "Pizzo Calabro",
+   "lat2": 38.92571,
+   "lon2": 16.23854,
+   "a": "Lamezia Terme",
+   "km": 20.6
+  },
+  {
+   "id": "419f1441976456a0",
+   "strada": "SS131 Carlo Felice",
+   "testo": "incidente a Incrocio Codrongianos - SS597 Di Logudoro in direzione Incrocio Porto Torres",
+   "tipo": "incidente",
+   "quando": "2026-12-19T22:51:00Z"
+  },
+  {
+   "id": "b5a7d973228a0e62",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "nebbia tra Svincolo Sanremo Ovest e Area di servizio Bordighera",
+   "tipo": "meteo",
+   "quando": "2026-12-19T22:51:00Z",
+   "lat": 43.8170397,
+   "lon": 7.7750646,
+   "da": "Sanremo Ovest",
+   "lat2": 43.79937,
+   "lon2": 7.66929,
+   "a": "Bordighera",
+   "indicativo": true,
+   "km": 10.5
+  },
+  {
+   "id": "8fe4969cf2e3c3d0",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "nebbia a banchi dalle 21:12 del 19 dicembre 2026 tra Svincolo Imola e Svincolo Forli",
+   "tipo": "meteo",
+   "quando": "2026-12-19T22:50:00Z",
+   "lat": 44.37922,
+   "lon": 11.74643,
+   "da": "Imola",
+   "lat2": 44.2508,
+   "lon2": 12.09554,
+   "a": "Forli",
+   "km": 37.5
+  },
+  {
+   "id": "ee206f29240565e7",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicoli lenti dalle 23:48 del 19 dicembre 2026 tra Svincolo Firenze-Peretola e Barriera Di Firenze Ovest in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-19T22:50:00Z",
+   "lat": 43.7973619,
+   "lon": 11.1966117,
+   "da": "Firenze-Peretola",
+   "lat2": 43.82612,
+   "lon2": 11.16172,
+   "a": "Firenze Ovest",
+   "indicativo": true,
+   "km": 5.1,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "322f132599113d50",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 23:47 del 19 alle 00:32 del 20 dicembre 2026 tra Svincolo Deiva Marina e Svincolo Sestri Levante in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-19T22:49:00Z",
+   "lat": 44.2435,
+   "lon": 9.54622,
+   "da": "Deiva Marina",
+   "lat2": 44.27368,
+   "lon2": 9.42238,
+   "a": "Sestri Levante",
+   "km": 12.5,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "3087717d3638527c",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "neve tra Svincolo Circonvallazione Oulx e Svincolo Bardonecchia",
+   "tipo": "meteo",
+   "quando": "2026-12-19T22:47:00Z",
+   "lat": 45.04006,
+   "lon": 6.82121,
+   "da": "Circonvallazione Oulx",
+   "lat2": 45.07792,
+   "lon2": 6.71314,
+   "a": "Bardonecchia",
+   "km": 11.4
+  },
+  {
+   "id": "e5c53eb996e7e75a",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "neve tra Barriera Di Salbertrand e Svincolo Circonvallazione Oulx",
+   "tipo": "meteo",
+   "quando": "2026-12-19T22:47:00Z",
+   "lat": 45.05814,
+   "lon": 6.86636,
+   "da": "Salbertrand",
+   "lat2": 45.04006,
+   "lon2": 6.82121,
+   "a": "Circonvallazione Oulx",
+   "km": 4.9
+  },
+  {
+   "id": "7315059b605db0f1",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 23:43 del 19 dicembre 2026 tra Svincolo Altedo e Svincolo Bologna Interporto in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-19T22:45:00Z",
+   "lat": 44.69033,
+   "lon": 11.48172,
+   "da": "Altedo",
+   "lat2": 44.58848,
+   "lon2": 11.40217,
+   "a": "Bologna Interporto",
+   "km": 15.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "8d0c96f5cbca8908",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 23:30 del 19 dicembre 2026 tra Svincolo Ancona Nord e Svincolo Ancona Sud in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-19T22:42:00Z",
+   "lat": 43.5952,
+   "lon": 13.45418,
+   "da": "Ancona Nord",
+   "lat2": 43.52657,
+   "lon2": 13.51987,
+   "a": "Ancona Sud",
+   "km": 11.1,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
   },
   {
    "id": "7922a1a888597ce0",
@@ -35,23 +182,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "23a504aaa605bf27",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo contromano tra Barriera Di Torino Nord e Svincolo Volpiano in direzione Courmayeur",
-   "tipo": "altro",
-   "quando": "2026-12-19T22:37:00Z",
-   "lat": 45.14531,
-   "lon": 7.7345,
-   "da": "Torino Nord",
-   "lat2": 45.197,
-   "lon2": 7.79256,
-   "a": "Volpiano",
-   "km": 8.8,
-   "dirlat": 45.8316548,
-   "dirlon": 6.9461565,
-   "dir": "Courmayeur"
-  },
-  {
    "id": "5f799ea437d217dd",
    "strada": "SS9 Via Emilia",
    "testo": "incidente a Incrocio Rubiera",
@@ -60,13 +190,6 @@
    "lat": 44.56069,
    "lon": 10.76526,
    "da": "Rubiera"
-  },
-  {
-   "id": "1721ae58d467dd9b",
-   "strada": "SS7 Bis Di Terra Di Lavoro",
-   "testo": "fondo stradale dissestato a Incrocio Nola A30 Ce-Sa - Sgc Nola-Domitio in direzione Incrocio Pianodardine - SS7 Via Appia",
-   "tipo": "altro",
-   "quando": "2026-12-19T22:37:00Z"
   },
   {
    "id": "5a9ca23587b5453d",
@@ -111,37 +234,6 @@
    "lat": 45.72057,
    "lon": 9.23723,
    "da": "Briosco"
-  },
-  {
-   "id": "8d0c96f5cbca8908",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 23:30 del 19 dicembre 2026 tra Svincolo Ancona Nord e Svincolo Ancona Sud in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-19T22:31:00Z",
-   "lat": 43.5952,
-   "lon": 13.45418,
-   "da": "Ancona Nord",
-   "lat2": 43.52657,
-   "lon2": 13.51987,
-   "a": "Ancona Sud",
-   "km": 11.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "e30706103315af9b",
-   "strada": "R03 Raccordo Sicignano-Potenza",
-   "testo": "traffico rallentato causa animali morti a Svincolo Tito Scalo in direzione Potenza",
-   "tipo": "code",
-   "quando": "2026-12-19T22:29:00Z",
-   "lat": 40.6097783,
-   "lon": 15.6980118,
-   "da": "Tito Scalo",
-   "indicativo": true,
-   "dirlat": 40.517312,
-   "dirlon": 15.8216088,
-   "dir": "Potenza"
   },
   {
    "id": "97c409818851935e",
@@ -356,20 +448,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "e5c53eb996e7e75a",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "neve tra Barriera Di Salbertrand e Svincolo Circonvallazione Oulx",
-   "tipo": "meteo",
-   "quando": "2026-12-19T21:56:00Z",
-   "lat": 45.05814,
-   "lon": 6.86636,
-   "da": "Salbertrand",
-   "lat2": 45.04006,
-   "lon2": 6.82121,
-   "a": "Circonvallazione Oulx",
-   "km": 4.9
-  },
-  {
    "id": "cc66b043820a7281",
    "strada": "A32 Torino-Bardonecchia",
    "testo": "neve tra Svincolo Susa-Autoporto e Barriera Di Salbertrand",
@@ -399,13 +477,6 @@
    "testo": "carreggiata chiusa causa incidente a Incrocio Via Decima-Castel Porziano (direzione Rm) in direzione Incrocio Via Cristoforo Colombo",
    "tipo": "chiusura",
    "quando": "2026-12-19T21:47:00Z"
-  },
-  {
-   "id": "b1c4296053084d68",
-   "strada": "SS131 Carlo Felice",
-   "testo": "corsia chiusa causa incidente a Incrocio Codrongianos - SS597 Di Logudoro in direzione Incrocio Porto Torres",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T21:43:00Z"
   },
   {
    "id": "3f639c905048dc3a",
@@ -603,34 +674,6 @@
    "km": 32.5
   },
   {
-   "id": "3087717d3638527c",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "neve tra Svincolo Circonvallazione Oulx e Svincolo Bardonecchia",
-   "tipo": "meteo",
-   "quando": "2026-12-19T20:19:00Z",
-   "lat": 45.04006,
-   "lon": 6.82121,
-   "da": "Circonvallazione Oulx",
-   "lat2": 45.07792,
-   "lon2": 6.71314,
-   "a": "Bardonecchia",
-   "km": 11.4
-  },
-  {
-   "id": "2548c51b8ae0747e",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia a banchi dalle 21:12 del 19 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Forli",
-   "tipo": "meteo",
-   "quando": "2026-12-19T20:17:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 44.2508,
-   "lon2": 12.09554,
-   "a": "Forli",
-   "km": 70.2
-  },
-  {
    "id": "b178f66f21ec9159",
    "strada": "A25 Torano-Pescara",
    "testo": "animali sulla strada dalle 21:12 del 19 dicembre 2026 tra Svincolo Celano e Svincolo Avezzano in direzione autostrada Roma-Teramo",
@@ -669,19 +712,6 @@
    "lat2": 44.79482,
    "lon2": 11.55278,
    "a": "Ferrara Sud"
-  },
-  {
-   "id": "708e9c995428855e",
-   "strada": "A14 Pescara-Bari",
-   "testo": "pedoni dalle 20:45 del 19 dicembre 2026 tra Svincolo Bitonto e Allacciamento Bari Nord - Raccordo Per La Tangenziale in direzione Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-19T19:46:00Z",
-   "lat": 41.14145,
-   "lon": 16.68787,
-   "da": "Bitonto",
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "17fff78086b7539e",
@@ -731,32 +761,6 @@
    "lat2": 45.70075,
    "lon2": 8.60839,
    "a": "Castelletto Ticino"
-  },
-  {
-   "id": "9ba061ed133a894d",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "personale su strada dalle 20:19 del 19 dicembre 2026 a Barriera Di Firenze Ovest in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-19T19:20:00Z",
-   "lat": 43.82612,
-   "lon": 11.16172,
-   "da": "Firenze Ovest",
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
-   "id": "a58382034313c746",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "personale su strada dalle 20:19 del 19 dicembre 2026 tra Svincolo Firenze Nord e Allacciamento A1 Milano-Napoli in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-19T19:20:00Z",
-   "lat": 43.82428,
-   "lon": 11.15164,
-   "da": "Firenze Nord",
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "3c04697b6a96ecc2",
@@ -901,16 +905,6 @@
    "lat": 44.9594996,
    "lon": 7.7772308,
    "da": "Santena - Tangenziale Sud Torino"
-  },
-  {
-   "id": "25acd7c1d8b598b2",
-   "strada": "SS26 Della Valle D aosta",
-   "testo": "mezzi spargisale in azione tra 2,645 km dopo Incrocio Casello Quincinetto A5 Torino-Courmayeur e 480 m prima di Incrocio Aosta",
-   "tipo": "altro",
-   "quando": "2026-12-19T18:19:00Z",
-   "lat2": 45.73952,
-   "lon2": 7.38881,
-   "a": "Aosta"
   },
   {
    "id": "84c3d61b354aab0c",
@@ -1164,6 +1158,28 @@
    "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 23:00 del 30 alle 01:00 del 31 dicembre 2026 a Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione A8-Ramo da Sesto San Giovanni Sud - V.le Italia",
    "tipo": "chiusura",
    "quando": "2026-12-19T15:49:00Z"
+  },
+  {
+   "id": "1d905711478e8e80",
+   "strada": "R32-SS675 Raccordo Viterbo-Terni (rato)",
+   "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 21 alle 18:00 del 23 dicembre 2026 tra Svincolo Viterbo Nord - SS2 Cassia e Svincolo Vitorchiano in direzione Terni (rato)",
+   "tipo": "lavori",
+   "quando": "2026-12-19T15:45:00Z",
+   "lat": 42.4398579,
+   "lon": 12.0917425,
+   "da": "Viterbo Nord - SS2 Cassia",
+   "lat2": 42.45661,
+   "lon2": 12.1713,
+   "a": "Vitorchiano",
+   "indicativo": true,
+   "km": 8.1
+  },
+  {
+   "id": "7c07428faa6169b0",
+   "strada": "SS470 Della Valle Brembana",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 21:00 del 21 alle 05:00 del 24 dicembre 2026 tra Incrocio Villa D alme - SS470 D Della Val Brembana e Incrocio Sendrina",
+   "tipo": "lavori",
+   "quando": "2026-12-19T15:41:00Z"
   },
   {
    "id": "aspi557381",
@@ -6271,27 +6287,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi561064",
-   "strada": "A11 Firenze-Pisa Nord (Autostrade)",
-   "testo": "cantiere tra Allacc. Raccordo Di Firenze Nord - Allac. A1 Milano-Napoli (dal km 3.8 al km 4.7) in direzione Pisa: corsia unica (barriera di sicurezza), limite 60 km/h · dal 19/12 21:00 al 20/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-19T20:00+00:00",
-   "fine": "2026-12-20T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.8238323177588,
-   "lon": 11.1656397984988,
-   "da": "Allacc. Raccordo Di Firenze Nord - Allac. A1 Milano-Napoli",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.8292349242635,
-   "lon2": 11.1572623015003,
-   "km": 0.9,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "aspi82265",
