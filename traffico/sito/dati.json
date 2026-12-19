@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T18:38+00:00",
+ "aggiornato": "2026-12-19T18:42+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,128 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ee69e2c54655b3c2",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "pioggia tra Svincolo Scarmagno e Svincolo Quincinetto",
+   "tipo": "meteo",
+   "quando": "2026-12-19T18:42:00Z",
+   "lat": 45.38675,
+   "lon": 7.847,
+   "da": "Scarmagno",
+   "lat2": 45.56332,
+   "lon2": 7.81027,
+   "a": "Quincinetto",
+   "km": 23.8
+  },
+  {
+   "id": "f46207ff01c8e731",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "code causa incidente dalle 18:51 del 19 dicembre 2026 tra Svincolo Genova Aeroporto e Svincolo Genova Pegli in direzione Ventimiglia",
+   "tipo": "incidente",
+   "quando": "2026-12-19T18:41:00Z",
+   "lat": 44.42433,
+   "lon": 8.86752,
+   "da": "Genova Aeroporto",
+   "lat2": 44.42974,
+   "lon2": 8.8215,
+   "a": "Genova Pegli",
+   "km": 4.4,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "fd4f72722b5f3cc3",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 19:37 del 19 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-19T18:39:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "feb7767d66d12031",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo in avaria a Svincolo Pietra Ligure in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-19T18:39:00Z",
+   "lat": 44.15273,
+   "lon": 8.26249,
+   "da": "Pietra Ligure",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "84d1e1aca5b8ca87",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo in avaria a Svincolo Albenga in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-19T18:39:00Z",
+   "lat": 44.06612,
+   "lon": 8.17497,
+   "da": "Albenga",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "95a78f31be32bc7b",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 19:37 del 19 dicembre 2026 tra Allacciamento A13 Bologna-Padova e Allacciamento Ramo Casalecchio in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-19T18:38:00Z",
+   "lat2": 44.5106595,
+   "lon2": 11.2761027,
+   "a": "Ramo Casalecchio",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "d19a142a6e971859",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 19:36 del 19 dicembre 2026 tra Svincolo Occhiobello e Svincolo Ferrara Nord in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-19T18:38:00Z",
+   "lat": 44.92331,
+   "lon": 11.59147,
+   "da": "Occhiobello",
+   "lat2": 44.86831,
+   "lon2": 11.56993,
+   "a": "Ferrara Nord",
+   "km": 7.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "860d3fdbd3fff0c8",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa lavori dalle 19:05 del 19 dicembre 2026 tra Svincolo Fabro e Svincolo Attigliano in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-19T18:38:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 56.3,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "bf731e532acc5107",
    "strada": "Bologna Via Marco Polo",
@@ -32,19 +154,6 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
-  },
-  {
-   "id": "daf0d114cf6c0921",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code causa incidente dalle 18:51 del 19 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Genova Pegli in direzione Ventimiglia",
-   "tipo": "incidente",
-   "quando": "2026-12-19T18:37:00Z",
-   "lat2": 44.42974,
-   "lon2": 8.8215,
-   "a": "Genova Pegli",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "1e19dc883c301ed7",
@@ -128,13 +237,6 @@
    "dirlat": 45.6496485,
    "dirlon": 13.7772781,
    "dir": "Trieste"
-  },
-  {
-   "id": "996eea1ce69b0ffc",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "veicolo in avaria a Allacciamento Drosso - Allacciamento Tangenziale Sud Di Torino in direzione Svincolo S.R. 23",
-   "tipo": "altro",
-   "quando": "2026-12-19T18:33:00Z"
   },
   {
    "id": "efce2dc1738f2aff",
@@ -242,23 +344,6 @@
    "dir": "Lainate"
   },
   {
-   "id": "860d3fdbd3fff0c8",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa lavori dalle 19:05 del 19 dicembre 2026 tra Svincolo Fabro e Svincolo Attigliano in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-19T18:28:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 56.3,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "cc2a8c58da345c5c",
    "strada": "A52 Tangenziale nord Milano",
    "testo": "veicolo in panne tra Cormano e Bollate in direzione A8-A50-RHO",
@@ -363,23 +448,6 @@
    "lon2": 12.29278,
    "a": "Attigliano",
    "km": 30.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "d43fc06ad32d812e",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 19:09 del 19 dicembre 2026 tra Svincolo Colledara-San Gabriele e Svincolo Assergi in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-19T18:10:00Z",
-   "lat": 42.5303,
-   "lon": 13.65995,
-   "da": "Colledara-San Gabriele",
-   "lat2": 42.4195,
-   "lon2": 13.50895,
-   "a": "Assergi",
-   "km": 21.0,
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
@@ -705,13 +773,6 @@
    "dirlat": 41.2035193,
    "dirlon": 14.1168624,
    "dir": "Caserta"
-  },
-  {
-   "id": "37c8608b22ec2b78",
-   "strada": "Genova Piazza Camillo Benso Conte di Cavour",
-   "testo": "incidente a Piazza Camillo Benso Conte di Cavour",
-   "tipo": "incidente",
-   "quando": "2026-12-19T17:19:00Z"
   },
   {
    "id": "67411088a274ed49",
@@ -1047,13 +1108,6 @@
    "quando": "2026-12-19T16:24:00Z"
   },
   {
-   "id": "37bd31a88e140484",
-   "strada": "Genova Piazza Dinegro",
-   "testo": "veicolo in avaria a Piazza Dinegro",
-   "tipo": "altro",
-   "quando": "2026-12-19T16:24:00Z"
-  },
-  {
    "id": "82257e4721ce8d71",
    "strada": "A52 Tangenziale Nord Di Milano",
    "testo": "pioggia tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
@@ -1097,13 +1151,6 @@
    "indicativo": true
   },
   {
-   "id": "36e2fc8336b981be",
-   "strada": "Genova Via Borzoli",
-   "testo": "incidente a Via Borzoli",
-   "tipo": "incidente",
-   "quando": "2026-12-19T16:06:00Z"
-  },
-  {
    "id": "ffdcb3d523b4a4b1",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Usmate-Velate Sud: Carnate-Paderno",
@@ -1116,13 +1163,6 @@
    "testo": "incidente a Strada di Bertesinella",
    "tipo": "incidente",
    "quando": "2026-12-19T15:51:00Z"
-  },
-  {
-   "id": "47dba54275e3aaea",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 23:00 del 30 alle 01:00 del 31 dicembre 2026 a Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione A8-Ramo da Sesto San Giovanni Sud - V.le Italia",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T15:49:00Z"
   },
   {
    "id": "aspi557381",
