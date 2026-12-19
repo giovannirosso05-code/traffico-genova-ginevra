@@ -1,13 +1,307 @@
 {
- "aggiornato": "2026-12-19T07:30+00:00",
+ "aggiornato": "2026-12-19T07:46+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (288 cantieri)",
-  "Francia": "ok (179 eventi)",
+  "Francia": "ok (178 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "40306dbf4777379a",
+   "strada": "SS211 Della Lomellina",
+   "testo": "fondo stradale dissestato tra 1,855 km dopo Incrocio Capraglia e 1,934 km prima di Incrocio Borgo Lavezzaro",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:45:00Z",
+   "lat": 45.0277687,
+   "lon": 8.8284801,
+   "da": "Capraglia",
+   "lat2": 45.3187343,
+   "lon2": 8.7031829,
+   "a": "Borgo Lavezzaro",
+   "indicativo": true,
+   "km": 40.6
+  },
+  {
+   "id": "59660bab993fdd61",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "traffico rallentato dalle 08:43 del 19 dicembre 2026 tra Svincolo Lastra A Signa e Svincolo A1 Firenze Scandicci in direzione Firenze",
+   "tipo": "code",
+   "quando": "2026-12-19T07:44:00Z",
+   "lat": 43.7694,
+   "lon": 11.1266,
+   "da": "Lastra A Signa",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "5a100e4786d04ccf",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 05:49 del 19 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:44:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "lat2": 44.57894,
+   "lon2": 10.98035,
+   "a": "Modena Sud",
+   "km": 15.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "217e7ed6107a6e16",
+   "strada": "A1 Milano-Bologna",
+   "testo": "code causa veicolo fermo o in avaria dalle 06:59 del 19 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
+   "tipo": "code",
+   "quando": "2026-12-19T07:44:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "lat2": 44.57894,
+   "lon2": 10.98035,
+   "a": "Modena Sud",
+   "km": 15.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "194b6c5f1f0555f6",
+   "strada": "SS35 Dei Giovi",
+   "testo": "fondo stradale dissestato a Incrocio Rigoroso",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:43:00Z"
+  },
+  {
+   "id": "3cf625d5565c8f33",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicoli scortati per maltempo causa incidente dalle 08:42 del 19 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-19T07:43:00Z",
+   "lat": 41.43389,
+   "lon": 13.89468,
+   "da": "San Vittore",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 26.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "b93c4d0a76b2ca63",
+   "strada": "Milano Viale Alcide De Gasperi",
+   "testo": "incidente a Via Alfredo Pizzoni in direzione Viale del Ghisallo",
+   "tipo": "incidente",
+   "quando": "2026-12-19T07:43:00Z"
+  },
+  {
+   "id": "db4cba6ef64ddac3",
+   "strada": "A13 Bologna-Padova",
+   "testo": "pedoni dalle 08:40 del 19 dicembre 2026 tra Svincolo Altedo e Svincolo Bologna Interporto in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:42:00Z",
+   "lat": 44.69033,
+   "lon": 11.48172,
+   "da": "Altedo",
+   "lat2": 44.58848,
+   "lon2": 11.40217,
+   "a": "Bologna Interporto",
+   "km": 15.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "6eb9bd837e1532de",
+   "strada": "R32 Raccordo Viterbo-Terni (rato)",
+   "testo": "materiali dispersi a Svincolo Acea-S.Liberato Sud in direzione Terni (rato)",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:41:00Z"
+  },
+  {
+   "id": "61ddbdbe53951dbf",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicoli lenti dalle 08:40 del 19 dicembre 2026 a Svincolo Chiusi-Chianciano in direzione da Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T07:41:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "dirlat": 41.9271375,
+   "dirlon": 12.7340204,
+   "dir": "da Firenze"
+  },
+  {
+   "id": "e424f6f0e75d70ca",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 08:38 del 19 dicembre 2026 tra Allacciamento Diramazione Stroppiana-Santhia e Svincolo Casale Monferrato Nord in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:39:00Z",
+   "lat": 45.2544918,
+   "lon": 8.443617,
+   "da": "Stroppiana-Santhia",
+   "lat2": 45.16878,
+   "lon2": 8.49052,
+   "a": "Casale Monferrato Nord",
+   "indicativo": true,
+   "km": 12.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "b1703fd40a8d8767",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "perdita di carico causa perdita accidentale dalle 07:55 del 19 dicembre 2026 tra Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani e Allacciamento A30 Caserta-Salerno in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:39:00Z"
+  },
+  {
+   "id": "5e1c0e19368373ab",
+   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
+   "testo": "neve dalle 09:35 del 19 dicembre 2026 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
+   "tipo": "meteo",
+   "quando": "2026-12-19T07:39:00Z"
+  },
+  {
+   "id": "0d596acee9e06e6c",
+   "strada": "SS696 Del Parco Regionale Sirente - Velino",
+   "testo": "traffico rallentato causa incidente a Incrocio SP38 - Rocca Di Mezzo",
+   "tipo": "incidente",
+   "quando": "2026-12-19T07:37:00Z"
+  },
+  {
+   "id": "5c991812dee0615b",
+   "strada": "SS337 Della Val Vigezzo",
+   "testo": "lavori di manutenzione a Incrocio Druogno",
+   "tipo": "lavori",
+   "quando": "2026-12-19T07:37:00Z",
+   "lat": 46.1351172,
+   "lon": 8.4342016,
+   "da": "Druogno",
+   "indicativo": true
+  },
+  {
+   "id": "0feaa51a4daa71cd",
+   "strada": "SS494 Vigevanese",
+   "testo": "fondo stradale dissestato tra 3,137 km dopo Incrocio SP114-SS526-Abbiategrasso e 1,495 km prima di Incrocio Ponte Di Valenza",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:37:00Z"
+  },
+  {
+   "id": "5e876ccac6b867cb",
+   "strada": "A1 Roma-Napoli",
+   "testo": "traffico rallentato causa incidente dalle 08:33 del 19 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-19T07:35:00Z",
+   "lat": 41.43389,
+   "lon": 13.89468,
+   "da": "San Vittore",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 26.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "73cdb954641b314d",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "perdita di carico dalle 04:30 del 19 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:34:00Z",
+   "lat2": 44.50584,
+   "lon2": 8.70467,
+   "a": "Masone",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "4571fce4908a68f8",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "veicolo fermo o in avaria dalle 08:31 del 19 dicembre 2026 a Svincolo Como Centro in direzione Lainate",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:33:00Z",
+   "lat": 45.7799,
+   "lon": 9.05094,
+   "da": "Como Centro",
+   "dirlat": 45.57093,
+   "dirlon": 9.0270637,
+   "dir": "Lainate"
+  },
+  {
+   "id": "4b10b3c531c9e9d1",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "malore dalle 08:31 del 19 dicembre 2026 a Area di servizio Lario in direzione Como",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:32:00Z",
+   "lat": 45.72766,
+   "lon": 9.02818,
+   "da": "Lario",
+   "dirlat": 45.9395857,
+   "dirlon": 9.1493609,
+   "dir": "Como"
+  },
+  {
+   "id": "bee09c89a45b3eda",
+   "strada": "SS131 Carlo Felice",
+   "testo": "corsia chiusa a Incrocio Casa Cantoniera Di Marrubiu - SS126 Sud Occ. Sarda in direzione Incrocio Cagliari",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T07:31:00Z"
+  },
+  {
+   "id": "1e65fd53df833e00",
+   "strada": "R24 Raccordo Torino-Aeroporto Caselle",
+   "testo": "materiali dispersi a Svincolo Borgaro Torinese in direzione Aeroporto Caselle",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:31:00Z",
+   "lat": 45.1521446,
+   "lon": 7.6579731,
+   "da": "Borgaro Torinese",
+   "indicativo": true,
+   "dirlat": 45.2009688,
+   "dirlon": 7.6489751,
+   "dir": "Aeroporto Caselle"
+  },
+  {
+   "id": "25c21fe025578842",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo in avaria a Svincolo Spotorno in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-19T07:31:00Z",
+   "lat": 44.22812,
+   "lon": 8.39258,
+   "da": "Spotorno",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "f649f014c118b35a",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa ripristino urgente fondo stradale dalle 08:29 del 19 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "code",
+   "quando": "2026-12-19T07:30:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "a767e724d8fdeaf7",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
@@ -81,23 +375,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "cf9b39359729d316",
-   "strada": "A1 Roma-Napoli",
-   "testo": "code causa incidente dalle 08:20 del 19 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-19T07:24:00Z",
-   "lat": 41.43389,
-   "lon": 13.89468,
-   "da": "San Vittore",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 26.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "55546a571e3a4d6c",
    "strada": "TG-PC Tangenziale Di Piacenza",
    "testo": "fondo stradale dissestato a Svincolo Strada Bobbiese - SS654 in direzione Svincolo Verza - SS45",
@@ -120,23 +397,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "2d875050d9a47e12",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicolo fermo o in avaria dalle 08:21 del 19 dicembre 2026 tra Svincolo Lastra A Signa e Svincolo Ginestra Fiorentina in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-19T07:23:00Z",
-   "lat": 43.7694,
-   "lon": 11.1266,
-   "da": "Lastra A Signa",
-   "lat2": 43.71198,
-   "lon2": 11.05685,
-   "a": "Ginestra Fiorentina",
-   "km": 10.2,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "1d434d7e20572c2b",
@@ -192,23 +452,6 @@
    "km": 0.5
   },
   {
-   "id": "3708732480ac09cf",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "perdita di carico causa perdita accidentale dalle 08:20 del 19 dicembre 2026 tra Svincolo Scafati e Svincolo Castellammare Di Stabia in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-19T07:22:00Z",
-   "lat": 40.74947,
-   "lon": 14.55344,
-   "da": "Scafati",
-   "lat2": 40.74111,
-   "lon2": 14.48306,
-   "a": "Castellammare Di Stabia",
-   "km": 7.2,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "a6df47c064344aa3",
    "strada": "A13 Bologna-Padova",
    "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 08:19 del 19 dicembre 2026 tra Svincolo Bologna Interporto e Svincolo Bologna Arcoveggio-Raccordo Per La Tangenziale in direzione Bologna",
@@ -220,54 +463,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "217e7ed6107a6e16",
-   "strada": "A1 Milano-Bologna",
-   "testo": "code causa veicolo fermo o in avaria dalle 06:59 del 19 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "code",
-   "quando": "2026-12-19T07:20:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "e9a9c336b06ef037",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 08:18 del 19 dicembre 2026 tra Allacciamento Ramo Casalecchio e Allacciamento A13 Bologna-Padova in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-19T07:19:00Z",
-   "lat": 44.5106595,
-   "lon": 11.2761027,
-   "da": "Ramo Casalecchio",
-   "indicativo": true,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "581fb2cc865a47a9",
-   "strada": "A25 Torano-Pescara",
-   "testo": "perdita di carico dalle 08:14 del 19 dicembre 2026 tra Svincolo Pescina e Svincolo Cocullo in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-19T07:16:00Z",
-   "lat": 42.04025,
-   "lon": 13.6581,
-   "da": "Pescina",
-   "lat2": 42.02332,
-   "lon2": 13.78707,
-   "a": "Cocullo",
-   "km": 13.0,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "8ad680859db7ef9a",
@@ -311,19 +506,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "28ded503d0fec93c",
-   "strada": "A21 Torino-Brescia",
-   "testo": "materiali dispersi a Svincolo Broni-Stradella in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-19T07:13:00Z",
-   "lat": 45.07928,
-   "lon": 9.27481,
-   "da": "Broni-Stradella",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "d55455d11a34805d",
@@ -388,20 +570,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "6be4734686ad2b3f",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "perdita di carico dalle 08:05 del 19 dicembre 2026 a Svincolo San Miniato Basso in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-19T07:06:00Z",
-   "lat": 43.6928368,
-   "lon": 10.8430038,
-   "da": "San Miniato Basso",
-   "indicativo": true,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
    "id": "74b3fb24262f7930",
    "strada": "A1 Diramazione Roma Nord",
    "testo": "veicolo fermo o in avaria dalle 08:05 del 19 dicembre 2026 tra Svincolo Castelnuovo di Porto e Svincolo Fiano Romano in direzione autostrada Milano-Napoli",
@@ -419,19 +587,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "2e4fa1fc1f1e9a43",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa ripristino incidente dalle 08:04 del 19 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "incidente",
-   "quando": "2026-12-19T07:05:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
    "id": "f202ab01355918a2",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "ripristino incidente dalle 06:41 del 19 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
@@ -443,24 +598,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "9c49d615a391a8a0",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 07:52 del 19 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Bologna San Lazzaro in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-19T07:05:00Z",
-   "lat": 43.3197151,
-   "lon": 13.1301735,
-   "da": "Castel S.Pietro",
-   "lat2": 44.48067,
-   "lon2": 11.43326,
-   "a": "Bologna San Lazzaro",
-   "indicativo": true,
-   "km": 225.0,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "08545c454e3aeb0b",
@@ -539,13 +676,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "b1703fd40a8d8767",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "perdita di carico causa perdita accidentale dalle 07:55 del 19 dicembre 2026 tra Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani e Allacciamento A30 Caserta-Salerno in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-19T06:56:00Z"
   },
   {
    "id": "369795bdb3d93f5f",
@@ -649,19 +779,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "b548521a3c704254",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 07:38 del 19 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Genova Est in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-19T06:39:00Z",
-   "lat2": 44.43707,
-   "lon2": 8.94385,
-   "a": "Genova Est",
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "55937d9fa44802cd",
@@ -831,23 +948,6 @@
    "km": 10.5
   },
   {
-   "id": "8a79634e4d62a844",
-   "strada": "A24 Roma-Teramo",
-   "testo": "traffico rallentato causa incidente dalle 07:10 del 19 dicembre 2026 tra Svincolo Tagliacozzo e Svincolo Carsoli-Oricola in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-19T06:11:00Z",
-   "lat": 42.13652,
-   "lon": 13.14214,
-   "da": "Tagliacozzo",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 10.6,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "978444fb2b2d03dd",
    "strada": "A15 Parma-La Spezia",
    "testo": "nebbia a banchi tra Svincolo Borgotaro e Svincolo Berceto",
@@ -860,19 +960,6 @@
    "lon2": 9.9492,
    "a": "Berceto",
    "km": 8.6
-  },
-  {
-   "id": "63d174ca69cd4461",
-   "strada": "SS3 Via Flaminia",
-   "testo": "lavori tra 4,428 km dopo Incrocio Pontericcioli - SS452 Della Contessa e 4,564 km prima di Incrocio Cagli in direzione Incrocio Fano - SS16 Adriatica",
-   "tipo": "lavori",
-   "quando": "2026-12-19T05:59:00Z",
-   "lat2": 43.55242,
-   "lon2": 12.64354,
-   "a": "Cagli",
-   "dirlat": 42.262098,
-   "dirlon": 14.5002315,
-   "dir": "SS16 Adriatica"
   },
   {
    "id": "1d5cbc86aeba128d",
@@ -1058,36 +1145,6 @@
    "indicativo": true
   },
   {
-   "id": "73cdb954641b314d",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "perdita di carico dalle 04:30 del 19 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-19T05:22:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
-   "id": "5a100e4786d04ccf",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 05:49 del 19 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-19T05:19:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "6f2966dbcedade21",
    "strada": "A1 Firenze-Roma",
    "testo": "incidente dalle 03:54 del 19 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
@@ -1131,27 +1188,6 @@
    "indicativo": true
   },
   {
-   "id": "28ae90691399b6ac",
-   "strada": "SS25 Del Moncenisio",
-   "testo": "mezzi spargisale in azione tra 3,921 km dopo Incrocio Casello Venaus A32 Torino-Bardonecchia e Incrocio Colle Di Moncenisio/Confine Con La Francia",
-   "tipo": "altro",
-   "quando": "2026-12-19T04:49:00Z"
-  },
-  {
-   "id": "2c07a359c8585156",
-   "strada": "R32 Raccordo Viterbo-Terni (rato)",
-   "testo": "corsia chiusa causa materiali dispersi a Svincolo Acea-S.Liberato Sud in direzione Terni (rato)",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T04:45:00Z"
-  },
-  {
-   "id": "dde7d880cd594118",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra Incrocio Passo Mauria e 250 m prima di Incrocio Lozzo Di Cadore - SS51 Bis Di Alemagna",
-   "tipo": "altro",
-   "quando": "2026-12-19T04:45:00Z"
-  },
-  {
    "id": "c6e9e8df8d62233d",
    "strada": "SS660 Di Acri",
    "testo": "mezzi spargisale in azione tra 580 m dopo Incrocio Acri e 143 m prima di Incrocio Gallopane - SS177 Silana Di Rossano",
@@ -1189,51 +1225,6 @@
    "lat": 39.3386375,
    "lon": 16.455775,
    "da": "Camigliatello Silano - SS107 Silana Crotonese"
-  },
-  {
-   "id": "3adbff316f1e75fd",
-   "strada": "A4 Torino-Milano",
-   "testo": "pioggia tra Svincolo Greggio e Svincolo Pero - Diramazione Molino Dorino",
-   "tipo": "meteo",
-   "quando": "2026-12-19T04:29:00Z",
-   "lat": 45.46191,
-   "lon": 8.38756,
-   "da": "Greggio"
-  },
-  {
-   "id": "6d580f5dfdfa1cdc",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 2,525 km dopo Incrocio Ponte Nelle Alpi e 4,009 km prima di Incrocio Valle Di Cadore",
-   "tipo": "altro",
-   "quando": "2026-12-19T04:21:00Z",
-   "lat": 46.19974,
-   "lon": 12.28987,
-   "da": "Ponte Nelle Alpi"
-  },
-  {
-   "id": "8448a8dcea657cf1",
-   "strada": "SS108 Bis Silana Di Cariati",
-   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e Incrocio Garga - SS107 Silana Crotonese",
-   "tipo": "altro",
-   "quando": "2026-12-19T04:17:00Z",
-   "lat2": 39.2846539,
-   "lon2": 16.6415301,
-   "a": "Garga - SS107 Silana Crotonese",
-   "indicativo": true
-  },
-  {
-   "id": "8f3d5162f8d85fa4",
-   "strada": "SS35 Dei Giovi",
-   "testo": "corsia chiusa a Incrocio Casello Ronco Scrivia A7 Milano-Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T04:13:00Z"
-  },
-  {
-   "id": "bafcc305b79d7c7d",
-   "strada": "SS51 Di Alemagna",
-   "testo": "neve tra 8,112 km dopo Incrocio S.Vito Di Cadore e Incrocio Carbonin - SS48 Bis Delle Dolomiti",
-   "tipo": "meteo",
-   "quando": "2026-12-19T04:11:00Z"
   },
   {
    "id": "aspi557381",
@@ -9185,19 +9176,6 @@
    "fine": "",
    "lat": 48.17554,
    "lon": -1.56493,
-   "paese": "Francia"
-  },
-  {
-   "id": "bc54b886b4e000f1",
-   "strada": "N5 (Francia)",
-   "testo": "incidente dalle 05:35 del 19 dicembre 2026 alle 08:45 del 19 dicembre 2026 · Carreggiata ristretta · 5428 m a nord di i Rousses · Direzione Suisse - Nyon (da Poligny)",
-   "tipo": "incidente",
-   "quando": "2026-12-19T07:51:25.891+01:00",
-   "corsie": "",
-   "inizio": "2026-12-19T05:35:00+01:00",
-   "fine": "2026-12-19T08:45:00+01:00",
-   "lat": 46.49706,
-   "lon": 6.02953,
    "paese": "Francia"
   },
   {
