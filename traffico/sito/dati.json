@@ -1,19 +1,154 @@
 {
- "aggiornato": "2026-12-19T05:45+00:00",
+ "aggiornato": "2026-12-19T06:00+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (292 cantieri)",
+  "Autostrade (cantieri)": "ok (289 cantieri)",
   "Francia": "ok (177 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
+   "id": "63d174ca69cd4461",
+   "strada": "SS3 Via Flaminia",
+   "testo": "lavori tra 4,428 km dopo Incrocio Pontericcioli - SS452 Della Contessa e 4,564 km prima di Incrocio Cagli in direzione Incrocio Fano - SS16 Adriatica",
+   "tipo": "lavori",
+   "quando": "2026-12-19T05:59:00Z",
+   "lat2": 43.55242,
+   "lon2": 12.64354,
+   "a": "Cagli",
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "0881d95897eb3355",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 06:57 del 19 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-19T05:58:00Z",
+   "lat": 42.44882,
+   "lon": 12.34699,
+   "da": "Orte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 15.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "290f91d1546481a3",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 06:57 del 19 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Occhiobello",
+   "tipo": "meteo",
+   "quando": "2026-12-19T05:58:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.92331,
+   "lon2": 11.59147,
+   "a": "Occhiobello",
+   "km": 17.5
+  },
+  {
+   "id": "90fdf764008a49c6",
+   "strada": "A14 Pescara-Bari",
+   "testo": "pioggia dalle 19:41 del 18 dicembre 2026 tra Svincolo Cattolica e Svincolo Pescara Ovest-Chieti",
+   "tipo": "meteo",
+   "quando": "2026-12-19T05:56:00Z",
+   "lat": 43.95146,
+   "lon": 12.73038,
+   "da": "Cattolica",
+   "lat2": 42.39754,
+   "lon2": 14.16859,
+   "a": "Pescara Ovest-Chieti",
+   "km": 250.1
+  },
+  {
+   "id": "1d5cbc86aeba128d",
+   "strada": "SR148 Via Pontina",
+   "testo": "incidente traffico rallentato a Uscita Spinaceto in direzione Piazzale 25 Marzo 1957",
+   "tipo": "incidente",
+   "quando": "2026-12-19T05:56:00Z"
+  },
+  {
+   "id": "426c07133a90122e",
+   "strada": "SS100 Di Gioia Del Colle",
+   "testo": "lavori di manutenzione tra 1,385 km dopo Incrocio Mungivacca - SS16 Adriatica e 384 m prima di Incrocio Capurso in direzione Incrocio Staz. Palagiano - SS7 Appia",
+   "tipo": "lavori",
+   "quando": "2026-12-19T05:53:00Z",
+   "lat2": 41.04497,
+   "lon2": 16.91076,
+   "a": "Capurso",
+   "dirlat": 41.2904769,
+   "dirlon": 13.5323082,
+   "dir": "SS7 Appia"
+  },
+  {
+   "id": "d0a60877c25b142f",
+   "strada": "SS655 Bradanica",
+   "testo": "traffico rallentato causa fondo stradale dissestato a Incrocio Venosa Sud",
+   "tipo": "code",
+   "quando": "2026-12-19T05:53:00Z",
+   "lat": 40.99334,
+   "lon": 15.88958,
+   "da": "Venosa Sud"
+  },
+  {
+   "id": "2938c64538d1a624",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "fondo stradale dissestato a Svincolo SP44 Milano-Meda: Lentate-Bruzzano in direzione Allacciamento Tangenziale Est Di Milano",
+   "tipo": "altro",
+   "quando": "2026-12-19T05:52:00Z"
+  },
+  {
+   "id": "6b0e5859e3646748",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "incidente dalle 06:47 del 19 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
+   "tipo": "incidente",
+   "quando": "2026-12-19T05:52:00Z",
+   "lat2": 44.50584,
+   "lon2": 8.70467,
+   "a": "Masone",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "ec68b93c0beff204",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 06:27 del 19 dicembre 2026 a Svincolo Brescia Ovest in direzione da Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-19T05:51:00Z",
+   "lat": 45.53043,
+   "lon": 10.16567,
+   "da": "Brescia Ovest",
+   "dirlat": 45.4641669,
+   "dirlon": 9.1916121,
+   "dir": "da Milano"
+  },
+  {
+   "id": "978444fb2b2d03dd",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "nebbia a banchi tra Svincolo Borgotaro e Svincolo Berceto",
+   "tipo": "meteo",
+   "quando": "2026-12-19T05:50:00Z",
+   "lat": 44.57116,
+   "lon": 9.95151,
+   "da": "Borgotaro",
+   "lat2": 44.50691,
+   "lon2": 9.9492,
+   "a": "Berceto",
+   "km": 8.6
+  },
+  {
    "id": "70aeeda1367c36f8",
    "strada": "A8 Milano-Varese",
    "testo": "veicolo fermo o in avaria dalle 06:42 del 19 dicembre 2026 tra Svincolo Fiera Milano e Barriera Di Milano Nord in direzione Varese",
    "tipo": "altro",
-   "quando": "2026-12-19T05:43:00Z",
+   "quando": "2026-12-19T05:50:00Z",
    "lat": 45.53374,
    "lon": 9.08694,
    "da": "Fiera Milano",
@@ -24,6 +159,81 @@
    "dirlat": 45.8399103,
    "dirlon": 8.754179,
    "dir": "Varese"
+  },
+  {
+   "id": "d79f0bcb049586d7",
+   "strada": "Roma Via Prenestina",
+   "testo": "incidente traffico rallentato a Via Manfredonia",
+   "tipo": "incidente",
+   "quando": "2026-12-19T05:49:00Z"
+  },
+  {
+   "id": "1192c5a0c13af2a2",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "nebbia a banchi dalle 06:46 del 19 dicembre 2026 tra Svincolo Collesalvetti/Sgc Fi-Pi-Li e Svincolo Rosignano Marittimo",
+   "tipo": "meteo",
+   "quando": "2026-12-19T05:48:00Z",
+   "lat2": 43.39538,
+   "lon2": 10.46829,
+   "a": "Rosignano Marittimo"
+  },
+  {
+   "id": "286560b35094391a",
+   "strada": "SS16 Adriatica",
+   "testo": "corsia chiusa causa lavori di manutenzione tra 705 m dopo Molfetta-Zona Industriale e 671 m prima di Incrocio Molfetta-Sp112 Terlizzi-Molfetta",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T05:47:00Z",
+   "lat": 41.20799,
+   "lon": 16.55901,
+   "da": "Molfetta-Zona Industriale"
+  },
+  {
+   "id": "064b3481109b77e2",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo fermo o in avaria dalle 06:37 del 19 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-19T05:46:00Z",
+   "lat": 44.47016,
+   "lon": 8.90954,
+   "da": "Genova Bolzaneto",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "km": 13.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "eae1a1556f9bb4e0",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "pedoni dalle 06:45 del 19 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 6 Castelmaggiore in direzione autostrada Bologna-Taranto",
+   "tipo": "altro",
+   "quando": "2026-12-19T05:46:00Z",
+   "lat": 44.5204686,
+   "lon": 11.3228727,
+   "da": "5 Bologna Quartiere Lame",
+   "lat2": 44.5475091,
+   "lon2": 11.3374335,
+   "a": "6 Castelmaggiore",
+   "indicativo": true,
+   "km": 3.9,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
+  },
+  {
+   "id": "01281b92c3b339bb",
+   "strada": "A4 Milano-Brescia",
+   "testo": "straripamenti causa pioggia dalle 06:44 del 19 dicembre 2026 a Svincolo Capriate in direzione Milano",
+   "tipo": "meteo",
+   "quando": "2026-12-19T05:46:00Z",
+   "lat": 45.61165,
+   "lon": 9.54821,
+   "da": "Capriate",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "f202ab01355918a2",
@@ -74,62 +284,11 @@
    "indicativo": true
   },
   {
-   "id": "064b3481109b77e2",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo fermo o in avaria dalle 06:37 del 19 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-19T05:40:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 13.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "6b196451c86cd57f",
    "strada": "SS16 Adriatica",
    "testo": "corsia chiusa causa incidente a Incrocio Ponte Mezzavia - SS250 Terme Euganee in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
    "tipo": "chiusura",
    "quando": "2026-12-19T05:39:00Z"
-  },
-  {
-   "id": "c555971a9a06c62b",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 06:36 del 19 dicembre 2026 tra Svincolo Firenze Impruneta e Svincolo Firenze Sud in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-19T05:39:00Z",
-   "lat": 43.72306,
-   "lon": 11.22488,
-   "da": "Firenze Impruneta",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 6.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "89c900f4692d340f",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicoli scortati per maltempo causa incidente dalle 06:38 del 19 dicembre 2026 tra Svincolo Val Di Sangro e Svincolo Ortona in direzione Pescara",
-   "tipo": "incidente",
-   "quando": "2026-12-19T05:39:00Z",
-   "lat": 42.20968,
-   "lon": 14.49438,
-   "da": "Val Di Sangro",
-   "lat2": 42.32894,
-   "lon2": 14.38399,
-   "a": "Ortona",
-   "km": 19.3,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "7baf01b951de3ec9",
@@ -201,19 +360,6 @@
    "da": "Manerbio"
   },
   {
-   "id": "b350a8e3554c6597",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo in avaria a Svincolo Brugnato-Borghetto Vara in direzione Rosignano",
-   "tipo": "altro",
-   "quando": "2026-12-19T05:35:00Z",
-   "lat": 44.22992,
-   "lon": 9.72454,
-   "da": "Brugnato-Borghetto Vara",
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
-  },
-  {
    "id": "f42a74879afe1e00",
    "strada": "R24 Raccordo Torino-Aeroporto Caselle",
    "testo": "incidente a Svincolo Caselle Torinese in direzione Raccordo Torino",
@@ -226,20 +372,6 @@
    "dirlat": 45.1807381,
    "dirlon": 7.6487951,
    "dir": "Raccordo Torino"
-  },
-  {
-   "id": "bbad97250b0f826e",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "pioggia dalle 19:41 del 18 dicembre 2026 tra Svincolo Cattolica e Svincolo Teramo-Giulianova-Mosciano",
-   "tipo": "meteo",
-   "quando": "2026-12-19T05:32:00Z",
-   "lat": 43.95146,
-   "lon": 12.73038,
-   "da": "Cattolica",
-   "lat2": 42.71665,
-   "lon2": 13.91362,
-   "a": "Teramo-Giulianova-Mosciano",
-   "km": 200.8
   },
   {
    "id": "43255d18583b39e6",
@@ -264,19 +396,6 @@
    "km": 0.1
   },
   {
-   "id": "ec68b93c0beff204",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 06:27 del 19 dicembre 2026 a Svincolo Brescia Ovest in direzione da Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-19T05:29:00Z",
-   "lat": 45.53043,
-   "lon": 10.16567,
-   "da": "Brescia Ovest",
-   "dirlat": 45.4641669,
-   "dirlon": 9.1916121,
-   "dir": "da Milano"
-  },
-  {
    "id": "01c8f2d9e47d8cee",
    "strada": "A14 Pescara-Bari",
    "testo": "code causa incidente dalle 06:26 del 19 dicembre 2026 tra Svincolo Lanciano e Svincolo Ortona in direzione Pescara",
@@ -299,24 +418,6 @@
    "testo": "manifestazione dalle 17:00 alle 23:00 del 19 dicembre 2026 a Piazzale Pino Pascali",
    "tipo": "altro",
    "quando": "2026-12-19T05:28:00Z"
-  },
-  {
-   "id": "61e11562849d9ba5",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "perdita di carico causa perdita accidentale dalle 06:24 del 19 dicembre 2026 tra Barriera Di Salerno M.S.Severino e Svincolo Castel S. Giorgio in direzione Caserta",
-   "tipo": "altro",
-   "quando": "2026-12-19T05:27:00Z",
-   "lat": 40.0890661,
-   "lon": 15.3462762,
-   "da": "Salerno M.S.Severino",
-   "lat2": 40.7844003,
-   "lon2": 14.6993869,
-   "a": "Castel S. Giorgio",
-   "indicativo": true,
-   "km": 113.7,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "1f01d91f906a0a55",
@@ -407,23 +508,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "42babf23f41ef985",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 06:17 del 19 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-19T05:21:00Z",
-   "lat": 42.44882,
-   "lon": 12.34699,
-   "da": "Orte",
-   "lat2": 42.38209,
-   "lon2": 12.47111,
-   "a": "Magliano Sabina",
-   "km": 15.1,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "856d192724707e30",
@@ -607,23 +691,6 @@
    "km": 232.3
   },
   {
-   "id": "3987d1e3e4f2bd46",
-   "strada": "A14 Bari-Taranto",
-   "testo": "veicolo fermo o in avaria dalle 05:47 del 19 dicembre 2026 tra Barriera Di Taranto Nord e Svincolo Mottola-Castellaneta in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-19T04:50:00Z",
-   "lat": 40.59826,
-   "lon": 16.98817,
-   "da": "Taranto Nord",
-   "lat2": 40.68281,
-   "lon2": 16.95251,
-   "a": "Mottola-Castellaneta",
-   "km": 11.8,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "d780754a8bf4f373",
    "strada": "A50 Tangenziale Ovest Di Milano",
    "testo": "pioggia tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
@@ -778,23 +845,6 @@
    "quando": "2026-12-19T04:11:00Z"
   },
   {
-   "id": "d6fc3d59bfabade9",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 05:00 alle 05:45 del 19 dicembre 2026 tra Svincolo Forli e Svincolo Faenza in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-19T04:01:00Z",
-   "lat": 44.2508,
-   "lon": 12.09554,
-   "da": "Forli",
-   "lat2": 44.32394,
-   "lon2": 11.90469,
-   "a": "Faenza",
-   "km": 20.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "f0b3fe22bbb706f9",
    "strada": "A4 Diramazione Opicina-Fernetti",
    "testo": "code causa regolazione del traffico tra Svincolo Villa Opicina-Raccordo A4-Trieste e 173 m prima di Svincolo Autoporto Di Fernetti-Dogana in direzione Fernetti",
@@ -838,19 +888,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "f525c5b8f1052487",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 04:29 del 19 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-19T03:30:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "ed8390a0e5ac28cc",
@@ -1005,16 +1042,6 @@
    "km": 8.0
   },
   {
-   "id": "084531801cc38074",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Berceto",
-   "tipo": "meteo",
-   "quando": "2026-12-19T00:12:00Z",
-   "lat2": 44.50691,
-   "lon2": 9.9492,
-   "a": "Berceto"
-  },
-  {
    "id": "ababfb08f033c368",
    "strada": "A14 Bari-Taranto",
    "testo": "nebbia a banchi dalle 21:11 del 18 dicembre 2026 tra Svincolo Acquaviva Delle Fonti e Svincolo Mottola-Castellaneta",
@@ -1121,60 +1148,6 @@
    "testo": "divieto di circolazione dei mezzi pesanti causa neve a Incrocio Sempione/Svizzera in direzione Svizzera",
    "tipo": "meteo",
    "quando": "2026-12-18T20:53:00Z"
-  },
-  {
-   "id": "bbee6512dcff068f",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada causa lavori dalle 20:31 del 18 dicembre 2026 tra Svincolo Empoli Est e Svincolo Montelupo Fiorentino in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-18T20:38:00Z",
-   "lat": 43.71832,
-   "lon": 10.98087,
-   "da": "Empoli Est",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "d2e444d7f0fe9c7a",
-   "strada": "A24 Roma-Teramo",
-   "testo": "vento forte dalle 20:58 del 18 dicembre 2026 tra Svincolo Tornimparte e Svincolo Colledara-San Gabriele",
-   "tipo": "meteo",
-   "quando": "2026-12-18T20:00:00Z",
-   "lat": 42.25046,
-   "lon": 13.32116,
-   "da": "Tornimparte",
-   "lat2": 42.5303,
-   "lon2": 13.65995,
-   "a": "Colledara-San Gabriele",
-   "km": 50.1
-  },
-  {
-   "id": "4a510dcde0c7ddb5",
-   "strada": "Castions di Strada Via Chiasiellis",
-   "testo": "strada chiusa causa lavori dalle 08:00 del 21 dicembre 2026 alle 17:00 del 15 gennaio 2027 a Via Napoleonica",
-   "tipo": "chiusura",
-   "quando": "2026-12-18T19:58:00Z"
-  },
-  {
-   "id": "c3e58362c08142b0",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "non funzionante impianto di ventilazione in galleria a Incrocio Piona in direzione Incrocio Passo Dello Spluga/Confine Con La Svizzera",
-   "tipo": "altro",
-   "quando": "2026-12-18T19:53:00Z",
-   "lat": 46.11754,
-   "lon": 9.3504,
-   "da": "Piona"
-  },
-  {
-   "id": "49d8237ad9ad8804",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "riduzione di carreggiata causa lavori dalle 00:01 del 18 alle 19:00 del 23 dicembre 2026 tra Area di servizio Rogliano e Svincolo Altilia-Grimaldi",
-   "tipo": "lavori",
-   "quando": "2026-12-18T19:27:00Z",
-   "lat": 39.20088,
-   "lon": 16.31171,
-   "da": "Rogliano"
   },
   {
    "id": "aspi557381",
@@ -5885,27 +5858,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "aspi556992",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Pescara N. Citta' S.Angelo - Allac. A25 Torano-Pescara (dal km 372.9 al km 377.6) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 18/12 20:00 al 19/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-18T19:00+00:00",
-   "fine": "2026-12-19T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.4463298063184,
-   "lon": 14.116861408559,
-   "da": "Pescara N. Citta' S.Angelo - Allac. A25 Torano-Pescara",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.4140467774829,
-   "lon2": 14.146858658153,
-   "km": 4.7,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "aspi831359",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Sasso Marconi - Sasso Marconi Nord (dal km 210.1 al km 206.0) in direzione Milano: riduzione a 2 corsie (galleria altri interventi), limite 90 km/h · dal 14/05/2026 21:00 al 31/12/2028 21:00",
@@ -6135,24 +6087,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "aspi557038",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Montemarciano - Marotta-Mondolfo (dal km 194.7 al km 186.9) in direzione Autostrada Milano-Napoli: corsia unica (riqualifica spartitraffico), limite 60 km/h · dal 18/12 20:00 al 19/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-18T19:00+00:00",
-   "fine": "2026-12-19T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.7020076793476,
-   "lon": 13.2132802905246,
-   "da": "Montemarciano - Marotta-Mondolfo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.7517107983433,
-   "lon2": 13.1528614608833,
-   "km": 7.8
   },
   {
    "id": "aspi1012611",
@@ -6720,24 +6654,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi55699200",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Allac. A25 Torano-Pescara - Pescara N. Citta' S.Angelo (dal km 376.475 al km 374.465) in direzione Autostrada Milano-Napoli: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 18/12 20:00 al 19/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-18T19:00+00:00",
-   "fine": "2026-12-19T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.4242601852321,
-   "lon": 14.1377380855312,
-   "da": "Allac. A25 Torano-Pescara - Pescara N. Citta' S.Angelo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.430625454221,
-   "lon2": 14.1291882772881,
-   "km": 2.0
   },
   {
    "id": "aspi23775200",
