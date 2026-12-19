@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T21:27+00:00",
+ "aggiornato": "2026-12-19T21:42+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,111 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "3f639c905048dc3a",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "lavori a Incrocio Ponte Nuovo",
+   "tipo": "lavori",
+   "quando": "2026-12-19T21:41:00Z",
+   "lat": 43.0205,
+   "lon": 12.41684,
+   "da": "Ponte Nuovo"
+  },
+  {
+   "id": "ac78ec5dfbe56766",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicolo fermo o in avaria dalle 22:39 del 19 dicembre 2026 tra Svincolo Ospitaletto e Svincolo Rovato in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-19T21:40:00Z",
+   "lat": 45.56603,
+   "lon": 10.0661,
+   "da": "Ospitaletto",
+   "lat2": 45.57748,
+   "lon2": 10.00474,
+   "a": "Rovato",
+   "km": 5.9,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "21f854d305c51f21",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pedoni dalle 22:33 del 19 dicembre 2026 tra Svincolo Cassino e Svincolo Pontecorvo in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-19T21:34:00Z",
+   "lat": 41.45947,
+   "lon": 13.79302,
+   "da": "Cassino",
+   "lat2": 41.5008,
+   "lon2": 13.67471,
+   "a": "Pontecorvo",
+   "km": 13.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "7d4661250c391ca9",
+   "strada": "SS131 Carlo Felice",
+   "testo": "entrata chiusa, uscita chiusa causa lavori dalle 23:00 del 27 aprile 2026 alle 23:00 del 30 giugno 2027 tra Incrocio Macomer - SS129 Bis Trasversale Sarda e Incrocio Bonorva",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T21:33:00Z",
+   "lat2": 40.4048,
+   "lon2": 8.75378,
+   "a": "Bonorva"
+  },
+  {
+   "id": "b1c4296053084d68",
+   "strada": "SS131 Carlo Felice",
+   "testo": "corsia chiusa causa incidente a Incrocio Codrongianos - SS597 Di Logudoro in direzione Incrocio Porto Torres",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T21:31:00Z"
+  },
+  {
+   "id": "9e7563e9ed3c5f12",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 22:24 del 19 dicembre 2026 tra Svincolo Boara e Svincolo Monselice in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-19T21:31:00Z",
+   "lat": 45.11573,
+   "lon": 11.76611,
+   "da": "Boara",
+   "lat2": 45.23592,
+   "lon2": 11.77464,
+   "a": "Monselice",
+   "km": 16.1,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "ce05a5ad0f4763a1",
+   "strada": "A14 Bari-Taranto",
+   "testo": "veicolo fermo o in avaria dalle 22:10 del 19 dicembre 2026 tra Barriera Di Taranto Nord e Svincolo Mottola-Castellaneta in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-19T21:31:00Z",
+   "lat": 40.59826,
+   "lon": 16.98817,
+   "da": "Taranto Nord",
+   "lat2": 40.68281,
+   "lon2": 16.95251,
+   "a": "Mottola-Castellaneta",
+   "km": 11.8,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "f8b493181d587f79",
+   "strada": "A13 Bologna-Padova",
+   "testo": "pioggia dalle 22:26 del 19 dicembre 2026 tra Svincolo Terme Euganee e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-19T21:28:00Z",
+   "lat": 45.28979,
+   "lon": 11.80101,
+   "da": "Terme Euganee"
+  },
   {
    "id": "6779191414afe220",
    "strada": "A15 Parma-La Spezia",
@@ -21,40 +126,6 @@
    "testo": "incidente a Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana in direzione Allacciamento A1 Milano-Napoli",
    "tipo": "incidente",
    "quando": "2026-12-19T21:26:00Z"
-  },
-  {
-   "id": "9e7563e9ed3c5f12",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 22:24 del 19 dicembre 2026 tra Svincolo Boara e Svincolo Monselice in direzione Padova",
-   "tipo": "altro",
-   "quando": "2026-12-19T21:26:00Z",
-   "lat": 45.11573,
-   "lon": 11.76611,
-   "da": "Boara",
-   "lat2": 45.23592,
-   "lon2": 11.77464,
-   "a": "Monselice",
-   "km": 16.1,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
-   "id": "633da3c8e8547a7e",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "incidente dalle 22:22 del 19 dicembre 2026 tra Svincolo Genova Aeroporto e Svincolo Genova Pegli in direzione Ventimiglia",
-   "tipo": "incidente",
-   "quando": "2026-12-19T21:26:00Z",
-   "lat": 44.42433,
-   "lon": 8.86752,
-   "da": "Genova Aeroporto",
-   "lat2": 44.42974,
-   "lon2": 8.8215,
-   "a": "Genova Pegli",
-   "km": 4.4,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "c8fca97b38d0ad14",
@@ -72,23 +143,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "27d81fd53ab06f22",
-   "strada": "A25 Torano-Pescara",
-   "testo": "perdita di carico dalle 22:20 del 19 dicembre 2026 tra Svincolo Scafa-Alanno e Svincolo Casauria-Torre De Passeri in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-19T21:22:00Z",
-   "lat": 42.27483,
-   "lon": 14.01393,
-   "da": "Scafa-Alanno",
-   "lat2": 42.2349,
-   "lon2": 13.92111,
-   "a": "Casauria-Torre De Passeri",
-   "km": 10.6,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "7c516f8fbf1d60e0",
@@ -119,13 +173,6 @@
    "dir": "Fano"
   },
   {
-   "id": "7089440ab9955802",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "veicolo in avaria tra Svincolo SS.35 Dei Giovi: Pavia-Rozzano-Assago e Allacciamento A7 Milano-Genova in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "altro",
-   "quando": "2026-12-19T21:14:00Z"
-  },
-  {
    "id": "51979651f15dcede",
    "strada": "SS131 Carlo Felice",
    "testo": "corsia chiusa causa corsia di emergenza operativa tra 12,764 km prima di Incrocio Bonorva e 5,976 km dopo Incrocio Macomer - SS129 Trasversale Sarda in direzione Incrocio Cagliari",
@@ -134,19 +181,6 @@
    "lat": 40.4048,
    "lon": 8.75378,
    "da": "Bonorva"
-  },
-  {
-   "id": "dfde7faaca898038",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 22:12 del 19 dicembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Grottaminarda in direzione Canosa",
-   "tipo": "meteo",
-   "quando": "2026-12-19T21:13:00Z",
-   "lat2": 41.06379,
-   "lon2": 15.0608,
-   "a": "Grottaminarda",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "75a6113ae63f168c",
@@ -167,23 +201,6 @@
    "testo": "incidente a Incrocio Cabu Abbas - SS131 Bis Carlo Felice in direzione Incrocio Cagliari",
    "tipo": "incidente",
    "quando": "2026-12-19T21:11:00Z"
-  },
-  {
-   "id": "ce05a5ad0f4763a1",
-   "strada": "A14 Bari-Taranto",
-   "testo": "veicolo fermo o in avaria dalle 22:10 del 19 dicembre 2026 tra Barriera Di Taranto Nord e Svincolo Mottola-Castellaneta in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-19T21:11:00Z",
-   "lat": 40.59826,
-   "lon": 16.98817,
-   "da": "Taranto Nord",
-   "lat2": 40.68281,
-   "lon2": 16.95251,
-   "a": "Mottola-Castellaneta",
-   "km": 11.8,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "675d9dfc0f9599e1",
@@ -295,30 +312,6 @@
    "km": 380.1
   },
   {
-   "id": "d6758235b15c8557",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "corsia chiusa causa lavori a Incrocio Ponte Nuovo",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T20:55:00Z",
-   "lat": 43.0205,
-   "lon": 12.41684,
-   "da": "Ponte Nuovo"
-  },
-  {
-   "id": "2e2ffca7fd34ad3e",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 21:54 del 19 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara N. Citta S.Angelo in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-19T20:55:00Z",
-   "lat2": 42.5237485,
-   "lon2": 14.1328701,
-   "a": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "7c79622a003acf56",
    "strada": "SS131 Carlo Felice",
    "testo": "corsia chiusa causa fondo stradale dissestato a Incrocio Bonorva in direzione Incrocio Cagliari",
@@ -327,23 +320,6 @@
    "lat": 40.4048,
    "lon": 8.75378,
    "da": "Bonorva"
-  },
-  {
-   "id": "6ce508e86c2bac20",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 21:48 del 19 dicembre 2026 tra Svincolo Santa Maria Capua Vetere e Svincolo Caserta Nord in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-19T20:50:00Z",
-   "lat": 41.1059,
-   "lon": 14.25332,
-   "da": "Santa Maria Capua Vetere",
-   "lat2": 41.07892,
-   "lon2": 14.29545,
-   "a": "Caserta Nord",
-   "km": 5.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "3006324dd471f3cd",
@@ -368,20 +344,6 @@
    "testo": "traffico rallentato a Allacciamento 14: Allacciamento A24 Roma-Teramo in direzione Salaria",
    "tipo": "code",
    "quando": "2026-12-19T20:49:00Z"
-  },
-  {
-   "id": "24690574f6e96719",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 21:27 del 19 dicembre 2026 tra Allacciamento A14 Bologna Borgo Panigale e Allacciamento Ramo Casalecchio in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-19T20:48:00Z",
-   "lat2": 44.5106595,
-   "lon2": 11.2761027,
-   "a": "Ramo Casalecchio",
-   "indicativo": true,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "6054d80b799d335b",
@@ -432,13 +394,6 @@
    "dir": "Trieste"
   },
   {
-   "id": "af31a4bddbc568f8",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "veicolo fermo o in avaria dalle 21:23 del 19 dicembre 2026 a Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio",
-   "tipo": "altro",
-   "quando": "2026-12-19T20:25:00Z"
-  },
-  {
    "id": "9260b3a640b3a744",
    "strada": "A13 Bologna-Padova",
    "testo": "pioggia dalle 21:21 del 19 dicembre 2026 tra Svincolo Ferrara Nord e Svincolo Rovigo",
@@ -451,13 +406,6 @@
    "lon2": 11.74027,
    "a": "Rovigo",
    "km": 32.5
-  },
-  {
-   "id": "07906fce739e87d9",
-   "strada": "A55Dir Diramazione Per Moncalieri",
-   "testo": "veicolo in avaria a Svincolo Torino-C.So Unita D italia-A6 To Sv in direzione Svincolo Torino-C.So Unita D italia-A6 To Sv",
-   "tipo": "altro",
-   "quando": "2026-12-19T20:22:00Z"
   },
   {
    "id": "3087717d3638527c",
@@ -531,20 +479,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "d77819fd91679d4b",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 21:13 del 19 dicembre 2026 tra Svincolo Reggio Emilia e Svincolo Modena Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-19T20:14:00Z",
-   "lat": 44.72938,
-   "lon": 10.62759,
-   "da": "Reggio Emilia",
-   "lat2": 44.65823,
-   "lon2": 10.86015,
-   "a": "Modena Nord",
-   "km": 24.0
   },
   {
    "id": "b178f66f21ec9159",
@@ -625,17 +559,6 @@
    "lat2": 44.79482,
    "lon2": 11.55278,
    "a": "Ferrara Sud"
-  },
-  {
-   "id": "f807fb32d3bc2c15",
-   "strada": "A13 Bologna-Padova",
-   "testo": "pioggia dalle 20:48 del 19 dicembre 2026 tra Svincolo Padova Zona Industriale-Interporto e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-19T19:49:00Z",
-   "lat": 45.3848726,
-   "lon": 11.9305881,
-   "da": "Padova Zona Industriale-Interporto",
-   "indicativo": true
   },
   {
    "id": "877b41e1376384c2",
@@ -1199,6 +1122,76 @@
    "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Usmate-Velate Sud: Carnate-Paderno",
    "tipo": "meteo",
    "quando": "2026-12-19T16:01:00Z"
+  },
+  {
+   "id": "47dba54275e3aaea",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 23:00 del 30 alle 01:00 del 31 dicembre 2026 a Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione A8-Ramo da Sesto San Giovanni Sud - V.le Italia",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T15:49:00Z"
+  },
+  {
+   "id": "90f4addba2d3e4da",
+   "strada": "A7 Milano-Genova",
+   "testo": "ripristino incidente causa incidente dalle 14:41 del 19 dicembre 2026 tra Svincolo Ronco Scrivia e Svincolo Busalla in direzione Genova",
+   "tipo": "incidente",
+   "quando": "2026-12-19T15:48:00Z",
+   "lat": 44.60227,
+   "lon": 8.95115,
+   "da": "Ronco Scrivia",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "km": 4.5,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "1d905711478e8e80",
+   "strada": "R32-SS675 Raccordo Viterbo-Terni (rato)",
+   "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 21 alle 18:00 del 23 dicembre 2026 tra Svincolo Viterbo Nord - SS2 Cassia e Svincolo Vitorchiano in direzione Terni (rato)",
+   "tipo": "lavori",
+   "quando": "2026-12-19T15:45:00Z",
+   "lat": 42.4398579,
+   "lon": 12.0917425,
+   "da": "Viterbo Nord - SS2 Cassia",
+   "lat2": 42.45661,
+   "lon2": 12.1713,
+   "a": "Vitorchiano",
+   "indicativo": true,
+   "km": 8.1
+  },
+  {
+   "id": "a4d3145a419cee15",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "chiusura notturna, tratto chiuso causa trasporto carico eccezionale dalle 23:00 del 30 alle 01:00 del 31 dicembre 2026 tra Svincolo Sesto S.Giovanni (Diramazione Nord) e Svincolo Monza-S.Alessandro in direzione A8-A50-RHO",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T15:42:00Z",
+   "lat2": 45.5895331,
+   "lon2": 9.268338,
+   "a": "Monza-S.Alessandro",
+   "indicativo": true,
+   "dirlat": 45.5310355,
+   "dirlon": 9.0463469,
+   "dir": "RHO"
+  },
+  {
+   "id": "7c07428faa6169b0",
+   "strada": "SS470 Della Valle Brembana",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 21:00 del 21 alle 05:00 del 24 dicembre 2026 tra Incrocio Villa D alme - SS470 D Della Val Brembana e Incrocio Sendrina",
+   "tipo": "lavori",
+   "quando": "2026-12-19T15:41:00Z"
+  },
+  {
+   "id": "be21039ce545441e",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "pioggia tra Svincolo A05 - Tangenziale di Torino e Svincolo Scarmagno",
+   "tipo": "meteo",
+   "quando": "2026-12-19T15:37:00Z",
+   "lat2": 45.38675,
+   "lon2": 7.847,
+   "a": "Scarmagno"
   },
   {
    "id": "aspi557381",
