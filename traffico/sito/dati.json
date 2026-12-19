@@ -1,13 +1,110 @@
 {
- "aggiornato": "2026-12-19T19:57+00:00",
+ "aggiornato": "2026-12-19T20:12+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (314 cantieri)",
+  "Autostrade (cantieri)": "ok (312 cantieri)",
   "Francia": "ok (190 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "0a396ed907735f53",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 19:56 alle 22:00 del 19 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Senigallia in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-19T20:12:00Z",
+   "lat2": 43.70285,
+   "lon2": 13.21112,
+   "a": "Senigallia",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "ba686a11a3e9925c",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "veicolo fermo o in avaria dalle 21:07 del 19 dicembre 2026 a Barriera Aurelia in direzione S.s. 1 Aurelia",
+   "tipo": "altro",
+   "quando": "2026-12-19T20:09:00Z",
+   "lat": 41.89102,
+   "lon": 12.3811,
+   "da": "Aurelia",
+   "dirlat": 44.1125891,
+   "dirlon": 8.244297,
+   "dir": "S.s. 1 Aurelia"
+  },
+  {
+   "id": "814a9fa89a268320",
+   "strada": "A8 Milano-Varese",
+   "testo": "incidente dalle 21:01 del 19 dicembre 2026 tra Svincolo Busto Arsizio e Svincolo Castellanza in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-19T20:09:00Z",
+   "lat": 45.63928,
+   "lon": 8.85913,
+   "da": "Busto Arsizio",
+   "lat2": 45.60763,
+   "lon2": 8.93445,
+   "a": "Castellanza",
+   "km": 8.2,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "111bdfcba9c69792",
+   "strada": "SS131 Carlo Felice",
+   "testo": "corsia chiusa causa incidente a Incrocio Cabu Abbas - SS131 Bis Carlo Felice in direzione Incrocio Cagliari",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T20:03:00Z"
+  },
+  {
+   "id": "49f68590d13ca8c6",
+   "strada": "SS9 Via Emilia",
+   "testo": "corsia chiusa causa incidente a Incrocio Rubiera",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T20:03:00Z",
+   "lat": 44.56069,
+   "lon": 10.76526,
+   "da": "Rubiera"
+  },
+  {
+   "id": "42c4bb53d91253b6",
+   "strada": "A8 Milano-Varese",
+   "testo": "code causa incidente dalle 21:02 del 19 dicembre 2026 tra Svincolo Gallarate e Svincolo Busto Arsizio in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-19T20:03:00Z",
+   "lat": 45.66427,
+   "lon": 8.80065,
+   "da": "Gallarate",
+   "lat2": 45.63928,
+   "lon2": 8.85913,
+   "a": "Busto Arsizio",
+   "km": 6.4,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "66acee2a9f172af4",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 20:27 del 19 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Terme Euganee",
+   "tipo": "meteo",
+   "quando": "2026-12-19T20:00:00Z",
+   "lat2": 45.28979,
+   "lon2": 11.80101,
+   "a": "Terme Euganee"
+  },
+  {
+   "id": "9932b4cd1099f1d7",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 20:58 del 19 dicembre 2026 tra Svincolo Bologna Arcoveggio-Raccordo Per La Tangenziale e Svincolo Ferrara Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-19T19:59:00Z",
+   "lat2": 44.79482,
+   "lon2": 11.55278,
+   "a": "Ferrara Sud"
+  },
   {
    "id": "2e0c2031b70054f4",
    "strada": "A1 Firenze-Roma",
@@ -24,36 +121,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "9268c5da534b8f04",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicoli scortati per maltempo causa incidente dalle 20:51 del 19 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "incidente",
-   "quando": "2026-12-19T19:52:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "31952f90f0b08593",
-   "strada": "A11 Diramazione Lucca-Viareggio",
-   "testo": "veicolo in avaria a Svincolo Massarosa in direzione Diramazione Lucca",
-   "tipo": "altro",
-   "quando": "2026-12-19T19:51:00Z",
-   "lat": 43.88004,
-   "lon": 10.33705,
-   "da": "Massarosa",
-   "dirlat": 43.8472537,
-   "dirlon": 10.4469766,
-   "dir": "Diramazione Lucca"
   },
   {
    "id": "7fab2db880f4cacf",
@@ -98,13 +165,6 @@
    "indicativo": true
   },
   {
-   "id": "055d9171712df739",
-   "strada": "Genova Via Monte Cengio",
-   "testo": "incidente a Via Monte Cengio",
-   "tipo": "incidente",
-   "quando": "2026-12-19T19:48:00Z"
-  },
-  {
    "id": "877b41e1376384c2",
    "strada": "A7 Milano-Genova",
    "testo": "personale su strada causa lavori dalle 20:46 alle 21:31 del 19 dicembre 2026 tra Svincolo Busalla e Svincolo Ronco Scrivia in direzione Milano",
@@ -130,23 +190,6 @@
    "lat": 40.87229,
    "lon": 14.28002,
    "da": "Corso Malta",
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
-  },
-  {
-   "id": "37ef6545f5fe807a",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "code causa traffico congestionato dalle 20:16 del 19 dicembre 2026 tra Svincolo Doganella e Svincolo Corso Malta in direzione Pozzuoli",
-   "tipo": "code",
-   "quando": "2026-12-19T19:47:00Z",
-   "lat": 40.87205,
-   "lon": 14.28139,
-   "da": "Doganella",
-   "lat2": 40.87229,
-   "lon2": 14.28002,
-   "a": "Corso Malta",
-   "km": 0.1,
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
@@ -241,13 +284,6 @@
    "dir": "Bari"
   },
   {
-   "id": "bec8d5d8115c8206",
-   "strada": "SS554 Cagliaritana",
-   "testo": "traffico rallentato causa incidente con persone a Incrocio Quartucciu - SS125 Orientale Sarda in direzione Incrocio Cagliari - SS130 Iglesiente",
-   "tipo": "incidente",
-   "quando": "2026-12-19T19:37:00Z"
-  },
-  {
    "id": "d184e7129cd79c99",
    "strada": "SS19 Delle Calabrie",
    "testo": "traffico rallentato a Incrocio Serre - SS488 Di Rocca D aspide in direzione Incrocio S.Antonio - SS109 Bis Della Piccola Sila",
@@ -265,33 +301,6 @@
    "a": "Castelletto Ticino"
   },
   {
-   "id": "763ecbed054bf3ff",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "veicolo fermo o in avaria dalle 20:01 del 19 dicembre 2026 tra Svincolo 7 Bologna Centro-V.Stalingrado e Svincolo 7 Bis Per Ferrara in direzione autostrada Bologna-Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-19T19:33:00Z",
-   "lat2": 44.794613,
-   "lon2": 11.560734,
-   "a": "7 Bis Per Ferrara",
-   "indicativo": true,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
-   "id": "c375cbce179f4086",
-   "strada": "A14 Raccordo Tangenziale Di Bari",
-   "testo": "veicolo fermo o in avaria dalle 20:30 del 19 dicembre 2026 tra Svincolo SS16-Tangenziale Di Bari e Svincolo Modugno in direzione autostrada Bologna-Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-19T19:33:00Z",
-   "lat2": 41.08802,
-   "lon2": 16.79637,
-   "a": "Modugno",
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "af06fbdeeea633fc",
    "strada": "A15 Parma-La Spezia",
    "testo": "nebbia a banchi tra 13,8 km dopo Svincolo Berceto e 4,6 km prima di Svincolo Pontremoli",
@@ -304,36 +313,6 @@
    "lon2": 9.89669,
    "a": "Pontremoli",
    "km": 21.1
-  },
-  {
-   "id": "66acee2a9f172af4",
-   "strada": "A13 Bologna-Padova",
-   "testo": "nebbia a banchi dalle 20:27 del 19 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Terme Euganee",
-   "tipo": "meteo",
-   "quando": "2026-12-19T19:28:00Z",
-   "lat2": 45.28979,
-   "lon2": 11.80101,
-   "a": "Terme Euganee"
-  },
-  {
-   "id": "0f86fa8f6892102a",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 20:27 del 19 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-19T19:28:00Z",
-   "lat": 40.93162,
-   "lon": 14.05343,
-   "da": "Asse Mediano",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "b035b04c86c457a8",
-   "strada": "SS131 Carlo Felice",
-   "testo": "carreggiata chiusa causa incidente a Incrocio Cabu Abbas - SS131 Bis Carlo Felice in direzione Incrocio Cagliari",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T19:23:00Z"
   },
   {
    "id": "1b7d63340cb4d138",
@@ -451,20 +430,6 @@
    "dir": "Roma"
   },
   {
-   "id": "78ba193278629856",
-   "strada": "Genova Via Canevari",
-   "testo": "incidente a Corso Monte Grappa",
-   "tipo": "incidente",
-   "quando": "2026-12-19T19:05:00Z"
-  },
-  {
-   "id": "b1f88fe924969b00",
-   "strada": "Genova Via Granello",
-   "testo": "incidente a Via Granello",
-   "tipo": "incidente",
-   "quando": "2026-12-19T19:02:00Z"
-  },
-  {
    "id": "80fc398c7a4f5d36",
    "strada": "T2-TRF SB. Traforo Del Gran S.Bernardo",
    "testo": "neve tra Svincolo Cerisey - SS27 e Svincolo Inizio Traforo",
@@ -474,19 +439,6 @@
    "lon": 7.2342717,
    "da": "Cerisey - SS27",
    "indicativo": true
-  },
-  {
-   "id": "4b9041f90f2317a3",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 19:56 alle 20:41 del 19 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Senigallia in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-19T18:58:00Z",
-   "lat2": 43.70285,
-   "lon2": 13.21112,
-   "a": "Senigallia",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "340e3370c383af97",
@@ -504,20 +456,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "29c683054f60d37b",
-   "strada": "Bologna Via Aurelio Saffi",
-   "testo": "incidente a Via Aurelio Saffi",
-   "tipo": "incidente",
-   "quando": "2026-12-19T18:57:00Z"
-  },
-  {
-   "id": "e4ee5899f5a39aa4",
-   "strada": "A4 Torino-Milano",
-   "testo": "incidente a Svincolo SS11 - Abbadia di Stura in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-19T18:56:00Z"
   },
   {
    "id": "2df015187500ecc5",
@@ -639,13 +577,6 @@
    "km": 23.8
   },
   {
-   "id": "bf731e532acc5107",
-   "strada": "Bologna Via Marco Polo",
-   "testo": "incidente a Via Vasco da Gama",
-   "tipo": "incidente",
-   "quando": "2026-12-19T18:37:00Z"
-  },
-  {
    "id": "fb570854968e306e",
    "strada": "SS243 Del Passo Gardena",
    "testo": "tratto chiuso causa misure di sicurezza dalle 22:00 del 19 dicembre 2026 tra Incrocio Passo Gardena e Incrocio Corvara In Badia - SS244 Di Val Badia",
@@ -693,30 +624,6 @@
    "testo": "traffico rallentato causa materiali dispersi a Incrocio Ponte D arcera",
    "tipo": "code",
    "quando": "2026-12-19T18:19:00Z"
-  },
-  {
-   "id": "653e8c8c1cd0e5ee",
-   "strada": "A8 Milano-Varese",
-   "testo": "veicolo fermo o in avaria dalle 19:16 del 19 dicembre 2026 tra Svincolo Busto Arsizio e Svincolo Castellanza in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-19T18:19:00Z",
-   "lat": 45.63928,
-   "lon": 8.85913,
-   "da": "Busto Arsizio",
-   "lat2": 45.60763,
-   "lon2": 8.93445,
-   "a": "Castellanza",
-   "km": 8.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "0f1fa0ad5e68995e",
-   "strada": "Bologna Via dell Indipendenza",
-   "testo": "incidente a Via Irnerio",
-   "tipo": "incidente",
-   "quando": "2026-12-19T18:18:00Z"
   },
   {
    "id": "84c3d61b354aab0c",
@@ -782,13 +689,6 @@
    "km": 249.3
   },
   {
-   "id": "deb0253e07200f07",
-   "strada": "Genova Via Gioacchino Rossini",
-   "testo": "allagamento a Via al Ponte Polcevera",
-   "tipo": "altro",
-   "quando": "2026-12-19T17:57:00Z"
-  },
-  {
    "id": "12541ac9517e4a78",
    "strada": "SS13 Pontebbana",
    "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e 1 m prima di Incrocio Thorl/Confine Con L austria",
@@ -808,13 +708,6 @@
    "testo": "pioggia dalle 18:37 del 19 dicembre 2026 tra Svincolo Gello - Allacciamento Fi-Pi-Li per Livorno e Svincolo Pisa Centro - A12 Genova-Rosignano",
    "tipo": "meteo",
    "quando": "2026-12-19T17:38:00Z"
-  },
-  {
-   "id": "db4674349058f17e",
-   "strada": "Genova Via Posalunga",
-   "testo": "incidente a Via Posalunga",
-   "tipo": "incidente",
-   "quando": "2026-12-19T17:37:00Z"
   },
   {
    "id": "97ee5a8c580364ce",
@@ -869,13 +762,6 @@
    "a": "Colledara-San Gabriele",
    "indicativo": true,
    "km": 155.4
-  },
-  {
-   "id": "4c13c74078ffc90e",
-   "strada": "Bologna Via dell Unione",
-   "testo": "traffico congestionato a Via Francesco Selmi",
-   "tipo": "altro",
-   "quando": "2026-12-19T17:07:00Z"
   },
   {
    "id": "e84febdb56b854fd",
@@ -1031,13 +917,6 @@
    "quando": "2026-12-19T16:01:00Z"
   },
   {
-   "id": "db8cbc27d8bf5148",
-   "strada": "Vicenza Strada di Bertesina",
-   "testo": "incidente a Strada di Bertesinella",
-   "tipo": "incidente",
-   "quando": "2026-12-19T15:51:00Z"
-  },
-  {
    "id": "47dba54275e3aaea",
    "strada": "A52 Tangenziale Nord Di Milano",
    "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 23:00 del 30 alle 01:00 del 31 dicembre 2026 a Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione A8-Ramo da Sesto San Giovanni Sud - V.le Italia",
@@ -1113,6 +992,159 @@
    "lat2": 45.38675,
    "lon2": 7.847,
    "a": "Scarmagno"
+  },
+  {
+   "id": "3087717d3638527c",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "neve tra Svincolo Circonvallazione Oulx e Svincolo Bardonecchia",
+   "tipo": "meteo",
+   "quando": "2026-12-19T15:21:00Z",
+   "lat": 45.04006,
+   "lon": 6.82121,
+   "da": "Circonvallazione Oulx",
+   "lat2": 45.07792,
+   "lon2": 6.71314,
+   "a": "Bardonecchia",
+   "km": 11.4
+  },
+  {
+   "id": "6c05483e7a27adea",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "prevista neve tra Barriera Di Salbertrand e Svincolo Circonvallazione Oulx",
+   "tipo": "meteo",
+   "quando": "2026-12-19T15:19:00Z",
+   "lat": 45.05814,
+   "lon": 6.86636,
+   "da": "Salbertrand",
+   "lat2": 45.04006,
+   "lon2": 6.82121,
+   "a": "Circonvallazione Oulx",
+   "km": 4.9
+  },
+  {
+   "id": "de8ea649cfe331e7",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "prevista neve tra Svincolo Susa-Autoporto e Barriera Di Salbertrand",
+   "tipo": "meteo",
+   "quando": "2026-12-19T15:19:00Z",
+   "lat": 45.1357918,
+   "lon": 7.0820728,
+   "da": "Susa-Autoporto",
+   "lat2": 45.05814,
+   "lon2": 6.86636,
+   "a": "Salbertrand",
+   "km": 22.8
+  },
+  {
+   "id": "279a69e105fac2c2",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "lavori tra 7,989 km dopo Svincolo Massa e 1,561 km prima di Svincolo Versilia in direzione Rosignano",
+   "tipo": "lavori",
+   "quando": "2026-12-19T15:06:00Z",
+   "lat": 44.02394,
+   "lon": 10.09836,
+   "da": "Massa",
+   "lat2": 43.95547,
+   "lon2": 10.2006,
+   "a": "Versilia",
+   "km": 13.4,
+   "dirlat": 43.3879184,
+   "dirlon": 10.4381133,
+   "dir": "Rosignano"
+  },
+  {
+   "id": "24887b8401de97ed",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "perdita di carico dalle 15:27 del 19 dicembre 2026 a Svincolo Genova Est",
+   "tipo": "altro",
+   "quando": "2026-12-19T14:52:00Z",
+   "lat": 44.43707,
+   "lon": 8.94385,
+   "da": "Genova Est"
+  },
+  {
+   "id": "8a9cb05b975b7ede",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "pioggia dalle 15:48 del 19 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Deiva Marina",
+   "tipo": "meteo",
+   "quando": "2026-12-19T14:50:00Z",
+   "lat2": 44.2435,
+   "lon2": 9.54622,
+   "a": "Deiva Marina"
+  },
+  {
+   "id": "44c1c32ebba0178d",
+   "strada": "A6 Torino-Savona",
+   "testo": "pioggia tra Allacciamento Tangenziale Sud Di Torino - DirMoncalieri e Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia",
+   "tipo": "meteo",
+   "quando": "2026-12-19T14:49:00Z"
+  },
+  {
+   "id": "77e4012e32fff43b",
+   "strada": "A7 Milano-Genova",
+   "testo": "pioggia dalle 15:20 del 19 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Genova",
+   "tipo": "meteo",
+   "quando": "2026-12-19T14:48:00Z",
+   "lat": 44.7255798,
+   "lon": 8.8547001,
+   "da": "Serravalle Scrivia",
+   "lat2": 43.77917,
+   "lon2": 10.33574,
+   "a": "Genova",
+   "indicativo": true,
+   "km": 189.7
+  },
+  {
+   "id": "9957abb429e8e91c",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, chiusura area di servizio causa tratto chiuso dalle 21:00 del 21 alle 06:00 del 22 dicembre 2026 a Area di servizio Castelnuovo Scrivia in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T14:47:00Z",
+   "lat": 44.98078,
+   "lon": 8.89974,
+   "da": "Castelnuovo Scrivia",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "94710a1b802d0f79",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "pioggia dalle 15:42 del 19 dicembre 2026 tra Allacciamento A7 Milano-Genova e Allacciamento A10 - A06 al Km 45",
+   "tipo": "meteo",
+   "quando": "2026-12-19T14:43:00Z"
+  },
+  {
+   "id": "9f26fc4724d3e361",
+   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
+   "testo": "neve dalle 16:32 del 19 dicembre 2026 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
+   "tipo": "meteo",
+   "quando": "2026-12-19T14:35:00Z"
+  },
+  {
+   "id": "79c17281e271c36d",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, chiusura nodo causa lavori dalle 21:00 del 21 alle 06:00 del 22 dicembre 2026 a Allacciamento A21 Torino-Piacenza-Brescia in direzione Torino e Piacenza provenendo da Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T14:21:00Z"
+  },
+  {
+   "id": "eb7265492564c8be",
+   "strada": "Roma Piazza Enrico Fermi",
+   "testo": "strada chiusa causa manifestazione dalle 00:01 del 22 alle 23:59 del 23 dicembre 2026 a Via Enrico Fermi",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T14:12:00Z"
+  },
+  {
+   "id": "5a51f3e523ea416e",
+   "strada": "SS508 Di Val Sarentino E Del Passo Di Vizze",
+   "testo": "tratto chiuso causa misure di sicurezza a Incrocio Passo Di Pennes",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T13:19:00Z",
+   "lat": 46.818775,
+   "lon": 11.441254,
+   "da": "Passo Di Pennes",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
@@ -6261,24 +6293,6 @@
    "dir": "Caserta"
   },
   {
-   "id": "aspi557038",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Montemarciano - Marotta-Mondolfo (dal km 194.7 al km 186.9) in direzione Autostrada Milano-Napoli: corsia unica (riqualifica spartitraffico), limite 60 km/h · dal 19/12 20:00 al 20/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-19T19:00+00:00",
-   "fine": "2026-12-20T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.7020076793476,
-   "lon": 13.2132802905246,
-   "da": "Montemarciano - Marotta-Mondolfo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.7517107983433,
-   "lon2": 13.1528614608833,
-   "km": 7.8
-  },
-  {
    "id": "aspi1013943",
    "strada": "A10 Genova-Ventimiglia (Autostrade)",
    "testo": "cantiere tra Albisola - Celle Ligure (dal km 34.3 al km 33.0) in direzione Genova: riduzione a 2 corsie (barriera antirumore), limite 90 km/h · dal 19/12 21:00 al 20/12 06:00",
@@ -6295,6 +6309,27 @@
    "lat2": 44.347786616333,
    "lon2": 8.54579293680601,
    "km": 1.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "aspi1013946",
+   "strada": "A10 Genova-Ventimiglia (Autostrade)",
+   "testo": "cantiere tra Albisola - Celle Ligure (dal km 33.88 al km 33.0) in direzione Genova: corsia unica (barriera antirumore), limite 60 km/h · dal 19/12 23:59 al 20/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-19T22:59+00:00",
+   "fine": "2026-12-20T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.3420428355828,
+   "lon": 8.53821049913956,
+   "da": "Albisola - Celle Ligure",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.347786616333,
+   "lon2": 8.54579293680601,
+   "km": 0.9,
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
@@ -6424,24 +6459,6 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
-  },
-  {
-   "id": "aspi557002",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Atri-Pineto - Teramo - Giulianova Mosciano S.Angelo (dal km 349.0 al km 343.45) in direzione Autostrada Milano-Napoli: deviazione a 1 corsia (riqualifica spartitraffico), limite 40 km/h · dal 19/12 20:00 al 20/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-19T19:00+00:00",
-   "fine": "2026-12-20T05:00+00:00",
-   "corsie": "deviazione a 1 corsia",
-   "lat": 42.6160587960154,
-   "lon": 14.0221631443567,
-   "da": "Atri-Pineto - Teramo - Giulianova Mosciano S.Angelo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.648122207114,
-   "lon2": 13.9725047556001,
-   "km": 5.6
   },
   {
    "id": "aspi15078",
@@ -7111,27 +7128,6 @@
    "lat2": 44.3386358610512,
    "lon2": 11.8647508687653,
    "km": 2.6
-  },
-  {
-   "id": "aspi55700200",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Teramo - Giulianova Mosciano S.Angelo - Atri-Pineto (dal km 344.026 al km 346.033) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 40 km/h · dal 19/12 20:00 al 20/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-19T19:00+00:00",
-   "fine": "2026-12-20T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.6376602389186,
-   "lon": 13.9849617982987,
-   "da": "Teramo - Giulianova Mosciano S.Angelo - Atri-Pineto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.6308906642131,
-   "lon2": 13.9933582811908,
-   "km": 2.0,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi49471800",
