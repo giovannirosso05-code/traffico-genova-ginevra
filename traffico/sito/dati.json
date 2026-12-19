@@ -1,13 +1,108 @@
 {
- "aggiornato": "2026-12-19T00:53+00:00",
+ "aggiornato": "2026-12-19T01:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (338 cantieri)",
+  "Autostrade (cantieri)": "ok (337 cantieri)",
   "Francia": "ok (175 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d8050f6d32b2e826",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa incidente dalle 01:05 del 19 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-19T01:08:00Z",
+   "lat": 43.74045,
+   "lon": 11.28486,
+   "da": "Firenze Sud",
+   "lat2": 43.66408,
+   "lon2": 11.45984,
+   "a": "Incisa - Reggello",
+   "km": 19.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "083282d2189a7c46",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "incidente dalle 01:48 del 19 dicembre 2026 a Svincolo Romagnano Sesia-Ghemme",
+   "tipo": "incidente",
+   "quando": "2026-12-19T01:05:00Z",
+   "lat": 45.60347,
+   "lon": 8.40368,
+   "da": "Romagnano Sesia-Ghemme"
+  },
+  {
+   "id": "c2a4997830a0f8f8",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 01:47 del 19 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Firenze Sud in direzione Firenze",
+   "tipo": "incidente",
+   "quando": "2026-12-19T01:02:00Z",
+   "lat": 43.66408,
+   "lon": 11.45984,
+   "da": "Incisa - Reggello",
+   "lat2": 43.74045,
+   "lon2": 11.28486,
+   "a": "Firenze Sud",
+   "km": 19.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "70a88d8b8fdfc327",
+   "strada": "A1 Roma-Napoli",
+   "testo": "incidente dalle 01:44 del 19 dicembre 2026 tra Allacciamento A1 Nord/Diramazione Capodichino e Allacciamento A1 Sud/Diramazione Capodichino in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-19T01:02:00Z"
+  },
+  {
+   "id": "70806017bcb5109f",
+   "strada": "R00 Raccordo Siena-Firenze",
+   "testo": "traffico rallentato a Svincolo Poggibonsi (Direzione Firenze) in direzione Raccordo Siena",
+   "tipo": "code",
+   "quando": "2026-12-19T00:57:00Z"
+  },
+  {
+   "id": "7e2330df61027e10",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 01:55 alle 02:40 del 19 dicembre 2026 tra Svincolo Genova Pegli e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Ventimiglia",
+   "tipo": "lavori",
+   "quando": "2026-12-19T00:57:00Z",
+   "lat": 44.42974,
+   "lon": 8.8215,
+   "da": "Genova Pegli",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "69591516cb7c1140",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 01:54 del 19 dicembre 2026 tra Svincolo Firenze Nord e Svincolo Sesto Fiorentino in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-19T00:56:00Z",
+   "lat": 43.82428,
+   "lon": 11.15164,
+   "da": "Firenze Nord",
+   "lat2": 43.81529,
+   "lon2": 11.17867,
+   "a": "Sesto Fiorentino",
+   "km": 2.9,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "2f7fd7ab207313ba",
+   "strada": "A55 Tangenziale Sud Di Torino",
+   "testo": "veicolo in avaria a Allacciamento Interconnessione Tangenziale Nord in direzione Allacciamento Interconnessione Tangenziale Nord",
+   "tipo": "altro",
+   "quando": "2026-12-19T00:54:00Z"
+  },
   {
    "id": "562d88026976c73c",
    "strada": "SS3bis Bis tiberina (e45)",
@@ -38,50 +133,6 @@
    "testo": "traffico rallentato causa trasporto eccezionale dalle 01:49 del 19 dicembre 2026 tra Svincolo A05-SS26DIR e Incrocio Controllo Merci AO / A5 in direzione Torino",
    "tipo": "code",
    "quando": "2026-12-19T00:51:00Z"
-  },
-  {
-   "id": "083282d2189a7c46",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "incidente dalle 01:48 del 19 dicembre 2026 a Svincolo Romagnano Sesia-Ghemme",
-   "tipo": "incidente",
-   "quando": "2026-12-19T00:50:00Z",
-   "lat": 45.60347,
-   "lon": 8.40368,
-   "da": "Romagnano Sesia-Ghemme"
-  },
-  {
-   "id": "7d8440261671e2c1",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 01:02 del 19 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-19T00:50:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "c2a4997830a0f8f8",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 01:47 del 19 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Firenze Sud in direzione Firenze",
-   "tipo": "incidente",
-   "quando": "2026-12-19T00:50:00Z",
-   "lat": 43.66408,
-   "lon": 11.45984,
-   "da": "Incisa - Reggello",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 19.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "340f81ba46d4925b",
@@ -121,13 +172,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "70a88d8b8fdfc327",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 01:44 del 19 dicembre 2026 tra Allacciamento A1 Nord/Diramazione Capodichino e Allacciamento A1 Sud/Diramazione Capodichino in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-19T00:46:00Z"
   },
   {
    "id": "eec91d679f93e968",
@@ -184,23 +228,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "d8050f6d32b2e826",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa incidente dalle 01:05 del 19 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-19T00:37:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "8e89896febf2cde2",
@@ -1225,41 +1252,6 @@
    "lon2": 9.21723,
    "a": "Verano Brianza",
    "km": 9.7
-  },
-  {
-   "id": "898ffd9c80e89b00",
-   "strada": "A4 Torino-Milano",
-   "testo": "pioggia tra Svincolo Torino - Corso Giulio Cesare e Svincolo Pero - Diramazione Molino Dorino",
-   "tipo": "meteo",
-   "quando": "2026-12-18T21:05:00Z",
-   "lat": 45.0794066,
-   "lon": 7.685363,
-   "da": "Torino - Corso Giulio Cesare",
-   "indicativo": true
-  },
-  {
-   "id": "22a19c1b95ab2b95",
-   "strada": "Lodovico Il Moro(MI)",
-   "testo": "uscita chiusa causa lavori dalle 22:04 del 18 alle 06:00 del 19 dicembre 2026 a Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani in direzione da Canosa",
-   "tipo": "chiusura",
-   "quando": "2026-12-18T21:05:00Z"
-  },
-  {
-   "id": "4d2fd3bf240a13a6",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "tratto chiuso causa lavori dalle 22:02 del 18 alle 06:00 del 19 dicembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-18T21:04:00Z",
-   "lat": 44.37668,
-   "lon": 9.14547,
-   "da": "Recco",
-   "lat2": 44.39564,
-   "lon2": 9.01026,
-   "a": "Genova Nervi",
-   "km": 13.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi557381",
@@ -7025,27 +7017,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "aspi561291",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Valdichiana - Chiusi-Chianciano (dal km 397.8 al km 398.8) in direzione Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 18/12 22:00 al 19/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-18T21:00+00:00",
-   "fine": "2026-12-19T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.1122545257314,
-   "lon": 11.8771090563584,
-   "da": "Valdichiana - Chiusi-Chianciano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.1064598898582,
-   "lon2": 11.8820912925872,
-   "km": 1.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi755761",
