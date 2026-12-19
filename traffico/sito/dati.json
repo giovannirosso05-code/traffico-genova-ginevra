@@ -1,13 +1,155 @@
 {
- "aggiornato": "2026-12-19T03:39+00:00",
+ "aggiornato": "2026-12-19T03:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (321 cantieri)",
+  "Autostrade (cantieri)": "ok (320 cantieri)",
   "Francia": "ok (182 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "0d2947eff039e246",
+   "strada": "SS162 Della Valle Caudina",
+   "testo": "traffico rallentato causa incidente a Incrocio Frattamaggiore in direzione Incrocio Lago Di Patria - SS7 Quater Via Domiziana",
+   "tipo": "incidente",
+   "quando": "2026-12-19T03:53:00Z",
+   "lat": 40.93294,
+   "lon": 14.2817,
+   "da": "Frattamaggiore"
+  },
+  {
+   "id": "c0a1a35f2a6d3653",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 04:50 del 19 dicembre 2026 tra Svincolo Orte e Svincolo Attigliano in direzione Firenze",
+   "tipo": "incidente",
+   "quando": "2026-12-19T03:51:00Z",
+   "lat": 42.44882,
+   "lon": 12.34699,
+   "da": "Orte",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 9.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "8f3d5162f8d85fa4",
+   "strada": "SS35 Dei Giovi",
+   "testo": "corsia chiusa a Incrocio Casello Ronco Scrivia A7 Milano-Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T03:49:00Z"
+  },
+  {
+   "id": "97d444d48f8b6d86",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "pioggia dalle 00:20 del 19 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
+   "tipo": "meteo",
+   "quando": "2026-12-19T03:46:00Z",
+   "lat2": 46.1987776,
+   "lon2": 12.2865915,
+   "a": "Pian Di Vedoia-SS51 Di Alemagna",
+   "indicativo": true
+  },
+  {
+   "id": "0102649892967a16",
+   "strada": "A7 Milano-Genova",
+   "testo": "personale su strada causa ripristino incidente dalle 04:42 del 19 dicembre 2026 tra Svincolo Isola Del Cantone e Svincolo Busalla in direzione Genova",
+   "tipo": "incidente",
+   "quando": "2026-12-19T03:44:00Z",
+   "lat": 44.64092,
+   "lon": 8.95535,
+   "da": "Isola Del Cantone",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "km": 9.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "de7e76d8933c0b30",
+   "strada": "A7 Milano-Genova",
+   "testo": "ripristino incidente causa incidente dalle 03:58 del 19 dicembre 2026 tra Svincolo Isola Del Cantone e Svincolo Busalla in direzione Genova",
+   "tipo": "incidente",
+   "quando": "2026-12-19T03:44:00Z",
+   "lat": 44.64092,
+   "lon": 8.95535,
+   "da": "Isola Del Cantone",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "km": 9.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "ad96076c1237d217",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "incidente a Incrocio Chiusa S.Michele",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T03:41:00Z",
+   "lat": 45.079291,
+   "lon": 7.3039673,
+   "da": "Chiusa S.Michele",
+   "indicativo": true
+  },
+  {
+   "id": "7df2649fcf0f19b8",
+   "strada": "A25 Torano-Pescara",
+   "testo": "personale su strada causa lavori dalle 04:38 alle 05:23 del 19 dicembre 2026 tra Svincolo Scafa-Alanno e Svincolo Bussi-Popoli in direzione autostrada Roma-Teramo",
+   "tipo": "lavori",
+   "quando": "2026-12-19T03:40:00Z",
+   "lat": 42.27483,
+   "lon": 14.01393,
+   "da": "Scafa-Alanno",
+   "lat2": 42.19734,
+   "lon2": 13.85764,
+   "a": "Bussi-Popoli",
+   "km": 18.6,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "8831f418a64ba949",
+   "strada": "A1 Roma-Napoli",
+   "testo": "incidente dalle 04:14 del 19 dicembre 2026 tra Svincolo Pontecorvo e Svincolo Cassino in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-19T03:40:00Z",
+   "lat": 41.5008,
+   "lon": 13.67471,
+   "da": "Pontecorvo",
+   "lat2": 41.45947,
+   "lon2": 13.79302,
+   "a": "Cassino",
+   "km": 13.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "4b36a2b6bf6b2338",
+   "strada": "A1 Diramazione Per Capodichino",
+   "testo": "personale su strada causa lavori dalle 04:38 del 19 dicembre 2026 tra Svincolo Casoria:strada Provinciale 1 e Allacciamento Tangenziale Di Napoli in direzione tangenziale",
+   "tipo": "lavori",
+   "quando": "2026-12-19T03:39:00Z",
+   "lat": 40.9035454,
+   "lon": 14.314573,
+   "da": "Casoria:strada Provinciale 1",
+   "lat2": 40.89565,
+   "lon2": 14.31834,
+   "a": "Tangenziale Di Napoli",
+   "indicativo": true,
+   "km": 1.1,
+   "dirlat": 45.5801845,
+   "dirlon": 11.5096396,
+   "dir": "tangenziale"
+  },
   {
    "id": "f7c964be96dd5b70",
    "strada": "A13 Bologna-Padova",
@@ -43,17 +185,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "ad96076c1237d217",
-   "strada": "SS25 Del Moncenisio",
-   "testo": "incidente a Incrocio Chiusa S.Michele",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T03:37:00Z",
-   "lat": 45.079291,
-   "lon": 7.3039673,
-   "da": "Chiusa S.Michele",
-   "indicativo": true
-  },
-  {
    "id": "e76c9e1b8533f777",
    "strada": "A1 Firenze-Roma",
    "testo": "incidente dalle 00:58 del 19 dicembre 2026 tra Svincolo Attigliano e Svincolo Orvieto in direzione Firenze",
@@ -86,13 +217,6 @@
    "dirlat": 45.391408,
    "dirlon": 11.8058487,
    "dir": "Padova"
-  },
-  {
-   "id": "f26fe0ddd9ca3400",
-   "strada": "A90-GRA Salaria-Casilina",
-   "testo": "incidente a Svincolo 11: Via Nomentana in direzione Casilina",
-   "tipo": "incidente",
-   "quando": "2026-12-19T03:33:00Z"
   },
   {
    "id": "73cdb954641b314d",
@@ -153,13 +277,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "06bb789e3aa2a0c3",
-   "strada": "SS35 Dei Giovi",
-   "testo": "corsia chiusa causa materiali dispersi tra 1,748 km dopo Incrocio Borgo Fornari Pieve e 544 m prima di Incrocio Casello Ronco Scrivia A7 Milano-Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T03:29:00Z"
   },
   {
    "id": "52040d07fba53d98",
@@ -314,23 +431,6 @@
    "dir": "Ravenna"
   },
   {
-   "id": "8831f418a64ba949",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 04:14 del 19 dicembre 2026 tra Svincolo Pontecorvo e Svincolo Cassino in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-19T03:16:00Z",
-   "lat": 41.5008,
-   "lon": 13.67471,
-   "da": "Pontecorvo",
-   "lat2": 41.45947,
-   "lon2": 13.79302,
-   "a": "Cassino",
-   "km": 13.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "074d22640941bee2",
    "strada": "A30 Caserta-Salerno",
    "testo": "personale su strada causa lavori dalle 04:13 del 19 dicembre 2026 tra Svincolo Mercato S.Severino e Allacciamento Salerno - Raccordo Salerno-Avellino in direzione Salerno",
@@ -443,24 +543,6 @@
    "dir": "Roma"
   },
   {
-   "id": "ba8c7a4c215b613e",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 03:58 alle 04:43 del 19 dicembre 2026 tra Svincolo Faenza e Allacciamento Diramazione Per Ravenna in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-19T03:00:00Z",
-   "lat": 44.32394,
-   "lon": 11.90469,
-   "da": "Faenza",
-   "lat2": 44.4107202,
-   "lon2": 12.1078116,
-   "a": "Per Ravenna",
-   "indicativo": true,
-   "km": 22.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "f917095c70b7fc2b",
    "strada": "A14 Ancona-Pescara",
    "testo": "personale su strada causa lavori dalle 03:52 alle 04:37 del 19 dicembre 2026 tra Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni e Svincolo Ancona Sud",
@@ -520,23 +602,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "f4e8573935eea0c7",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa incidente dalle 03:42 del 19 dicembre 2026 tra Svincolo Ronco Scrivia e Svincolo Busalla in direzione Genova",
-   "tipo": "incidente",
-   "quando": "2026-12-19T02:44:00Z",
-   "lat": 44.60227,
-   "lon": 8.95115,
-   "da": "Ronco Scrivia",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 4.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "44b846e0a6686a8c",
@@ -738,13 +803,6 @@
    "indicativo": true
   },
   {
-   "id": "eec91d679f93e968",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "nebbia dalle 23:52 del 18 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Allacciamento A28 Venezia-Belluno",
-   "tipo": "meteo",
-   "quando": "2026-12-19T00:46:00Z"
-  },
-  {
    "id": "494366b8f5698255",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 27 m dopo Incrocio Ponte Zittola - SS83 Marsicana e 2,927 km prima di Incrocio Isernia (tangenziale)",
@@ -933,29 +991,6 @@
    "dirlat": 42.262098,
    "dirlon": 14.5002315,
    "dir": "SS16 Adriatica"
-  },
-  {
-   "id": "95614dc6a9961ac7",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "pioggia dalle 00:20 del 19 dicembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Vittorio Veneto Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-18T23:21:00Z",
-   "lat2": 46.01662,
-   "lon2": 12.28511,
-   "a": "Vittorio Veneto Nord"
-  },
-  {
-   "id": "5e384dc7561e0f76",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "tratto chiuso causa lavori dalle 00:17 alle 06:00 del 19 dicembre 2026 tra Svincolo Secondigliano-Raccordo A1 Capodichino e Svincolo Doganella in direzione Pozzuoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-18T23:18:00Z",
-   "lat2": 40.87205,
-   "lon2": 14.28139,
-   "a": "Doganella",
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "382a3abba441880c",
@@ -1154,24 +1189,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "a81e97f63aa93815",
-   "strada": "SS148 Pontina",
-   "testo": "corsia chiusa causa lavori di manutenzione tra 2,029 km dopo Incrocio Pratica Di Mare/Torvajanica e 1,077 km prima di Incrocio Monte D oro in direzione Incrocio Terracina - SS7 Appia",
-   "tipo": "chiusura",
-   "quando": "2026-12-18T21:21:00Z",
-   "lat": 41.6342664,
-   "lon": 12.4828118,
-   "da": "Pratica Di Mare/Torvajanica",
-   "lat2": 42.0194842,
-   "lon2": 12.6453539,
-   "a": "Monte D oro",
-   "indicativo": true,
-   "km": 53.9,
-   "dirlat": 41.2904769,
-   "dirlon": 13.5323082,
-   "dir": "SS7 Appia"
   },
   {
    "id": "025f47946a0fe593",
@@ -6508,27 +6525,6 @@
    "lat2": 40.8692663678014,
    "lon2": 14.2576543441744,
    "km": 4.3
-  },
-  {
-   "id": "aspi1011126",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Rapallo - Recco (dal km 24.2 al km 22.8) in direzione Genova: corsia unica (pavimentazione altri lavori), limite 60 km/h · dal 18/12 21:00 al 19/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-18T20:00+00:00",
-   "fine": "2026-12-19T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3693507395391,
-   "lon": 9.15760542772441,
-   "da": "Rapallo - Recco",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3767207195813,
-   "lon2": 9.1453544307042,
-   "km": 1.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi1012611",
