@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T02:18+00:00",
+ "aggiornato": "2026-12-19T02:24+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,72 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "c6443ef72416173b",
+   "strada": "SS121 Catanese",
+   "testo": "incidente a Incrocio Nissoria in direzione Incrocio Casello Villabate A19 Pa-Ct - Tangenziale Di Pa",
+   "tipo": "incidente",
+   "quando": "2026-12-19T02:23:00Z",
+   "lat": 36.9122795,
+   "lon": 14.7170377,
+   "da": "Nissoria",
+   "indicativo": true,
+   "dirlat": 40.8469177,
+   "dirlon": 14.2163672,
+   "dir": "Tangenziale Di Pa"
+  },
+  {
+   "id": "45c93b6dbe60560e",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicoli scortati per maltempo causa incidente dalle 03:22 del 19 dicembre 2026 tra Svincolo Vignole Borbera e Svincolo Busalla in direzione Genova",
+   "tipo": "incidente",
+   "quando": "2026-12-19T02:23:00Z",
+   "lat": 44.7099475,
+   "lon": 8.8912621,
+   "da": "Vignole Borbera",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "indicativo": true,
+   "km": 19.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "1bead8443e255747",
+   "strada": "SS67 Tosco Romagnola",
+   "testo": "traffico rallentato causa incidente a Incrocio Sandetole - SS556 Londa-Stia in direzione Incrocio Marina Di Ravenna",
+   "tipo": "incidente",
+   "quando": "2026-12-19T02:21:00Z"
+  },
+  {
+   "id": "714110531b5f17c7",
+   "strada": "R00 Raccordo Siena-Firenze",
+   "testo": "tratto chiuso causa incidente tra Svincolo Colle Val D elsa Nord e Svincolo Colle Val D elsa Sud in direzione Raccordo Siena",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T02:21:00Z",
+   "lat": 43.43791,
+   "lon": 11.14777,
+   "da": "Colle Val D elsa Nord",
+   "lat2": 43.41247,
+   "lon2": 11.16343,
+   "a": "Colle Val D elsa Sud",
+   "km": 3.7,
+   "dirlat": 43.2403773,
+   "dirlon": 11.7243869,
+   "dir": "Raccordo Siena"
+  },
+  {
+   "id": "cf61e77ce6eb36e1",
+   "strada": "A13 Bologna-Padova",
+   "testo": "pioggia dalle 02:35 del 19 dicembre 2026 tra Svincolo Ferrara Sud e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-19T02:19:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud"
+  },
   {
    "id": "d61c0f56617476a3",
    "strada": "A1 Milano-Bologna",
@@ -116,13 +182,6 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
-  },
-  {
-   "id": "50ea258d1332f767",
-   "strada": "R00 Raccordo Siena-Firenze",
-   "testo": "carreggiata chiusa a Svincolo Poggibonsi (Direzione Firenze) in direzione Raccordo Siena",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T02:07:00Z"
   },
   {
    "id": "004893bb7dfcc2b8",
@@ -271,44 +330,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "61d92395eca3dfdd",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 02:38 alle 03:23 del 19 dicembre 2026 tra Svincolo Roseto Degli Abruzzi e Svincolo Atri-Pineto in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-19T01:40:00Z",
-   "lat": 42.64946,
-   "lon": 13.97101,
-   "da": "Roseto Degli Abruzzi",
-   "lat2": 42.60722,
-   "lon2": 14.04496,
-   "a": "Atri-Pineto",
-   "km": 9.2,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "b7c6107c97961ffd",
-   "strada": "SS67 Tosco Romagnola",
-   "testo": "traffico rallentato causa incidente tra 429 m dopo Incrocio Scopeti e 2,823 km prima di Incrocio Sandetole - SS556 Londa-Stia",
-   "tipo": "incidente",
-   "quando": "2026-12-19T01:39:00Z"
-  },
-  {
-   "id": "8205bf49027456ab",
-   "strada": "A13 Bologna-Padova",
-   "testo": "pioggia dalle 02:35 del 19 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Occhiobello",
-   "tipo": "meteo",
-   "quando": "2026-12-19T01:37:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "km": 17.5
   },
   {
    "id": "eec34f47a8b56e6a",
@@ -1264,24 +1285,6 @@
    "dirlat": 37.5023612,
    "dirlon": 15.0873718,
    "dir": "Catania"
-  },
-  {
-   "id": "d0c486e1a22133ad",
-   "strada": "A21 Torino-Brescia",
-   "testo": "lavori tra 15,825 km dopo Barriera Di Villanova D asti e 3,741 km prima di Svincolo Asti Ovest in direzione Brescia",
-   "tipo": "lavori",
-   "quando": "2026-12-18T20:18:00Z",
-   "lat": 44.9418888,
-   "lon": 7.9375025,
-   "da": "Villanova D asti",
-   "lat2": 44.90985,
-   "lon2": 8.17856,
-   "a": "Asti Ovest",
-   "indicativo": true,
-   "km": 23.2,
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "aspi557381",
