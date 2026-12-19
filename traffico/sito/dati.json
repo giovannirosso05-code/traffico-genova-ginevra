@@ -1,29 +1,96 @@
 {
- "aggiornato": "2026-12-19T01:08+00:00",
+ "aggiornato": "2026-12-19T01:24+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (337 cantieri)",
+  "Autostrade (cantieri)": "ok (336 cantieri)",
   "Francia": "ok (175 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "d8050f6d32b2e826",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa incidente dalle 01:05 del 19 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-19T01:08:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
+   "id": "cd7a21d1f080f911",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "personale su strada causa lavori dalle 02:13 alle 02:58 del 19 dicembre 2026 tra Svincolo Civitavecchia Sud e Svincolo S.Severa-S.Marinella in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-19T01:15:00Z",
+   "lat": 42.05639,
+   "lon": 11.82524,
+   "da": "Civitavecchia Sud",
+   "lat2": 42.03539,
+   "lon2": 11.94533,
+   "a": "S.Severa-S.Marinella",
+   "km": 12.2,
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
+  },
+  {
+   "id": "0ea6bf3728909bac",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 01:26 del 19 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
+   "tipo": "meteo",
+   "quando": "2026-12-19T01:15:00Z",
+   "lat": 40.94849,
+   "lon": 14.83345,
+   "da": "Avellino Est",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "39eee50171e37dbf",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "personale su strada causa lavori dalle 02:13 alle 02:58 del 19 dicembre 2026 tra Svincolo Civitavecchia Nord e Svincolo S.Severa-S.Marinella in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-19T01:14:00Z",
+   "lat": 42.10641,
+   "lon": 11.82642,
+   "da": "Civitavecchia Nord",
+   "lat2": 42.03539,
+   "lon2": 11.94533,
+   "a": "S.Severa-S.Marinella",
+   "km": 15.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "1824753f6ffa1dec",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 00:42 del 19 dicembre 2026 tra Svincolo Cormano e Svincolo Sesto San Giovanni-Viale Zara in direzione Brescia",
+   "tipo": "incidente",
+   "quando": "2026-12-19T01:13:00Z",
+   "lat": 45.5381,
+   "lon": 9.16661,
+   "da": "Cormano",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "e76c9e1b8533f777",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 00:58 del 19 dicembre 2026 tra Svincolo Attigliano e Svincolo Orvieto in direzione Firenze",
+   "tipo": "incidente",
+   "quando": "2026-12-19T01:12:00Z",
+   "lat": 42.50959,
+   "lon": 12.29278,
+   "da": "Attigliano",
+   "lat2": 42.71551,
+   "lon2": 12.14887,
+   "a": "Orvieto",
+   "km": 30.9,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "70806017bcb5109f",
+   "strada": "R00 Raccordo Siena-Firenze",
+   "testo": "traffico rallentato a Svincolo Poggibonsi (Direzione Firenze) in direzione Raccordo Siena",
+   "tipo": "code",
+   "quando": "2026-12-19T01:09:00Z"
   },
   {
    "id": "083282d2189a7c46",
@@ -58,13 +125,6 @@
    "testo": "incidente dalle 01:44 del 19 dicembre 2026 tra Allacciamento A1 Nord/Diramazione Capodichino e Allacciamento A1 Sud/Diramazione Capodichino in direzione Napoli",
    "tipo": "incidente",
    "quando": "2026-12-19T01:02:00Z"
-  },
-  {
-   "id": "70806017bcb5109f",
-   "strada": "R00 Raccordo Siena-Firenze",
-   "testo": "traffico rallentato a Svincolo Poggibonsi (Direzione Firenze) in direzione Raccordo Siena",
-   "tipo": "code",
-   "quando": "2026-12-19T00:57:00Z"
   },
   {
    "id": "7e2330df61027e10",
@@ -104,17 +164,6 @@
    "quando": "2026-12-19T00:54:00Z"
   },
   {
-   "id": "562d88026976c73c",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "allagamento a Incrocio S.Damiano",
-   "tipo": "altro",
-   "quando": "2026-12-19T00:53:00Z",
-   "lat": 43.9643838,
-   "lon": 12.1936507,
-   "da": "S.Damiano",
-   "indicativo": true
-  },
-  {
    "id": "bdfc0a3046a866f0",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "veicolo fermo o in avaria dalle 01:39 del 19 dicembre 2026 a Barriera Lago Maggiore in direzione Genova Voltri",
@@ -126,13 +175,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "87b54a4891f1d412",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "traffico rallentato causa trasporto eccezionale dalle 01:49 del 19 dicembre 2026 tra Svincolo A05-SS26DIR e Incrocio Controllo Merci AO / A5 in direzione Torino",
-   "tipo": "code",
-   "quando": "2026-12-19T00:51:00Z"
   },
   {
    "id": "340f81ba46d4925b",
@@ -213,40 +255,6 @@
    "indicativo": true
   },
   {
-   "id": "0936788445cfec75",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 01:39 del 19 dicembre 2026 tra Svincolo Modena Sud e Svincolo Modena Nord in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-19T00:41:00Z",
-   "lat": 44.57894,
-   "lon": 10.98035,
-   "da": "Modena Sud",
-   "lat2": 44.65823,
-   "lon2": 10.86015,
-   "a": "Modena Nord",
-   "km": 15.6,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "8e89896febf2cde2",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 01:35 del 19 dicembre 2026 tra Svincolo Attigliano e Svincolo Orvieto in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-19T00:36:00Z",
-   "lat": 42.50959,
-   "lon": 12.29278,
-   "da": "Attigliano",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 30.9,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "ce5877e34041ad3d",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 01:35 del 19 dicembre 2026 tra Svincolo Colledara-San Gabriele e Svincolo Assergi in direzione Roma",
@@ -298,20 +306,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "7db35dfce546635f",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 01:29 alle 02:14 del 19 dicembre 2026 tra Svincolo Ronco Scrivia e Svincolo Genova Bolzaneto",
-   "tipo": "lavori",
-   "quando": "2026-12-19T00:30:00Z",
-   "lat": 44.60227,
-   "lon": 8.95115,
-   "da": "Ronco Scrivia",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "km": 18.1
-  },
-  {
    "id": "de8ea649cfe331e7",
    "strada": "A32 Torino-Bardonecchia",
    "testo": "prevista neve tra Svincolo Susa-Autoporto e Barriera Di Salbertrand",
@@ -338,56 +332,6 @@
    "lon2": 6.82121,
    "a": "Circonvallazione Oulx",
    "km": 4.9
-  },
-  {
-   "id": "0ea6bf3728909bac",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 01:26 del 19 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
-   "tipo": "meteo",
-   "quando": "2026-12-19T00:28:00Z",
-   "lat": 40.94849,
-   "lon": 14.83345,
-   "da": "Avellino Est",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
-   "id": "66f297ba86a96281",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "traffico rallentato causa trasporto eccezionale dalle 01:24 del 19 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR in direzione Monte Bianco",
-   "tipo": "code",
-   "quando": "2026-12-19T00:26:00Z"
-  },
-  {
-   "id": "e76c9e1b8533f777",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 00:58 del 19 dicembre 2026 tra Svincolo Attigliano e Svincolo Orvieto in direzione Firenze",
-   "tipo": "incidente",
-   "quando": "2026-12-19T00:24:00Z",
-   "lat": 42.50959,
-   "lon": 12.29278,
-   "da": "Attigliano",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 30.9,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "0dcb56944e4454dc",
-   "strada": "A7 Milano-Genova",
-   "testo": "uscita chiusa causa lavori dalle 01:19 del 19 dicembre 2026 a Svincolo Busalla in direzione da Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T00:20:00Z",
-   "lat": 44.5683,
-   "lon": 8.95061,
-   "da": "Busalla",
-   "dirlat": 41.8994358,
-   "dirlon": 12.4918271,
-   "dir": "da Genova"
   },
   {
    "id": "65cd0063c02d9ffc",
@@ -482,19 +426,6 @@
    "dir": "tangenziale"
   },
   {
-   "id": "face2b766ad1dda0",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa lavori dalle 01:06 alle 01:51 del 19 dicembre 2026 tra Svincolo Casale Monferrato Sud e Allacciamento A21 Torino-Piacenza-Brescia in direzione Genova Voltri",
-   "tipo": "lavori",
-   "quando": "2026-12-19T00:08:00Z",
-   "lat": 45.12879,
-   "lon": 8.48688,
-   "da": "Casale Monferrato Sud",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "e32270abce0f7935",
    "strada": "A11 Diramazione Lucca-Viareggio",
    "testo": "mancanza di carburante a Area di servizio Monte Di Quiesa Nord in direzione Viareggio",
@@ -543,16 +474,6 @@
    "lon2": 8.32298,
    "a": "Altare",
    "km": 46.1
-  },
-  {
-   "id": "9c63b3351c84ded1",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 00:58 alle 01:43 del 19 dicembre 2026 tra Svincolo Cattolica e Allacciamento Fano - Raccordo Per Fossombrone",
-   "tipo": "lavori",
-   "quando": "2026-12-18T23:59:00Z",
-   "lat": 43.95238,
-   "lon": 12.72535,
-   "da": "Cattolica"
   },
   {
    "id": "9cfe964b22983d34",
@@ -633,19 +554,6 @@
    "lon2": 15.3598,
    "a": "Poggio Imperiale",
    "km": 163.9
-  },
-  {
-   "id": "1824753f6ffa1dec",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 00:42 del 19 dicembre 2026 tra Svincolo Cormano e Svincolo Sesto San Giovanni-Viale Zara in direzione Brescia",
-   "tipo": "incidente",
-   "quando": "2026-12-18T23:44:00Z",
-   "lat": 45.5381,
-   "lon": 9.16661,
-   "da": "Cormano",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "250853b34282a2ac",
@@ -885,20 +793,6 @@
    "indicativo": true
   },
   {
-   "id": "688e7c4525d79cc0",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "rampa di accesso chiusa causa lavori dalle 23:25 del 18 alle 06:00 del 19 dicembre 2026 a Svincolo Genova Voltri in direzione Ventimiglia",
-   "tipo": "chiusura",
-   "quando": "2026-12-18T22:27:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "indicativo": true,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "6a4b1940dbc66177",
    "strada": "A14 Pescara-Bari",
    "testo": "personale su strada causa lavori dalle 23:23 del 18 alle 00:08 del 19 dicembre 2026 tra Svincolo Lanciano e Svincolo Val Di Sangro in direzione Bari",
@@ -968,23 +862,6 @@
    "testo": "pioggia dalle 17:09 del 18 dicembre 2026 tra Allacciamento A7 Milano-Genova e Allacciamento A10 - A06 al Km 45",
    "tipo": "meteo",
    "quando": "2026-12-18T22:06:00Z"
-  },
-  {
-   "id": "e8ecd11f185ba3b1",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 21:15 del 18 dicembre 2026 tra Svincolo Casauria-Torre De Passeri e Svincolo Bussi-Popoli in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-18T22:04:00Z",
-   "lat": 42.2349,
-   "lon": 13.92111,
-   "da": "Casauria-Torre De Passeri",
-   "lat2": 42.19734,
-   "lon2": 13.85764,
-   "a": "Bussi-Popoli",
-   "km": 8.0,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "9e70364e36b088e6",
@@ -1252,6 +1129,123 @@
    "lon2": 9.21723,
    "a": "Verano Brianza",
    "km": 9.7
+  },
+  {
+   "id": "898ffd9c80e89b00",
+   "strada": "A4 Torino-Milano",
+   "testo": "pioggia tra Svincolo Torino - Corso Giulio Cesare e Svincolo Pero - Diramazione Molino Dorino",
+   "tipo": "meteo",
+   "quando": "2026-12-18T21:05:00Z",
+   "lat": 45.0794066,
+   "lon": 7.685363,
+   "da": "Torino - Corso Giulio Cesare",
+   "indicativo": true
+  },
+  {
+   "id": "22a19c1b95ab2b95",
+   "strada": "Lodovico Il Moro(MI)",
+   "testo": "uscita chiusa causa lavori dalle 22:04 del 18 alle 06:00 del 19 dicembre 2026 a Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani in direzione da Canosa",
+   "tipo": "chiusura",
+   "quando": "2026-12-18T21:05:00Z"
+  },
+  {
+   "id": "804eb02b72174566",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "area di servizio chiusa causa tratto chiuso dalle 22:02 del 18 alle 06:00 del 19 dicembre 2026 a Area di servizio Sant Ilario in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-18T21:04:00Z",
+   "lat": 44.39284,
+   "lon": 9.04663,
+   "da": "Sant Ilario",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "4d2fd3bf240a13a6",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "tratto chiuso causa lavori dalle 22:02 del 18 alle 06:00 del 19 dicembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-18T21:04:00Z",
+   "lat": 44.37668,
+   "lon": 9.14547,
+   "da": "Recco",
+   "lat2": 44.39564,
+   "lon2": 9.01026,
+   "a": "Genova Nervi",
+   "km": 13.1,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "090b6854baa929c2",
+   "strada": "SS514 Di Chiaramonte",
+   "testo": "tratto chiuso causa lavori dalle 16:00 del 17 alle 10:00 del 20 dicembre 2026 tra Incrocio Chiaramonte e Incrocio Licodia Eubea",
+   "tipo": "chiusura",
+   "quando": "2026-12-18T20:59:00Z",
+   "lat": 37.3149801,
+   "lon": 13.6609621,
+   "da": "Chiaramonte",
+   "indicativo": true
+  },
+  {
+   "id": "07034f6464ce649c",
+   "strada": "SS24 Del Monginevro",
+   "testo": "divieto di circolazione dei mezzi pesanti causa neve tra Incrocio Cesana Torinese e Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2026-12-18T20:58:00Z",
+   "lat": 44.9524431,
+   "lon": 6.7906727,
+   "da": "Cesana Torinese",
+   "indicativo": true
+  },
+  {
+   "id": "208e8edb315f89d9",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "problemi in area di servizio dalle 21:51 del 18 alle 06:00 del 19 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-18T20:53:00Z",
+   "lat": 40.9015,
+   "lon": 14.36915,
+   "da": "Vesuvio",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "208e8edb315f89d9",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "problemi in area di servizio dalle 21:51 del 18 alle 06:00 del 19 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-18T20:53:00Z",
+   "lat": 40.9015,
+   "lon": 14.36915,
+   "da": "Vesuvio",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "684710a2567940d8",
+   "strada": "SS33 Del Sempione",
+   "testo": "divieto di circolazione dei mezzi pesanti causa neve a Incrocio Sempione/Svizzera in direzione Svizzera",
+   "tipo": "meteo",
+   "quando": "2026-12-18T20:53:00Z"
+  },
+  {
+   "id": "bafab1afa8af9cfa",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "pioggia dalle 19:41 del 18 dicembre 2026 tra Svincolo Cattolica e Svincolo Senigallia",
+   "tipo": "meteo",
+   "quando": "2026-12-18T20:50:00Z",
+   "lat": 43.95238,
+   "lon": 12.72535,
+   "da": "Cattolica",
+   "lat2": 43.70285,
+   "lon2": 13.21112,
+   "a": "Senigallia",
+   "km": 57.4
   },
   {
    "id": "aspi557381",
@@ -7521,27 +7515,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi1011841",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Genova Pegli - Allac. A26 Ge Pra'-Gravellona T. (dal km 10.0 al km 11.0) in direzione Ventimiglia: corsia unica (barriera antirumore), limite 60 km/h · dal 18/12 21:00 al 19/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-18T20:00+00:00",
-   "fine": "2026-12-19T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4302174175724,
-   "lon": 8.7763455185427,
-   "da": "Genova Pegli - Allac. A26 Ge Pra'-Gravellona T.",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4304899418443,
-   "lon2": 8.76235438240921,
-   "km": 1.0,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "aspi557119",
