@@ -1,13 +1,125 @@
 {
- "aggiornato": "2026-12-19T01:53+00:00",
+ "aggiornato": "2026-12-19T02:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (334 cantieri)",
+  "Autostrade (cantieri)": "ok (330 cantieri)",
   "Francia": "ok (185 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "485f1f66cdef9e4a",
+   "strada": "A25 Torano-Pescara",
+   "testo": "incidente dalle 02:30 del 19 dicembre 2026 tra Svincolo Bussi-Popoli e Svincolo Sulmona-Pratola Peligna in direzione autostrada Roma-Teramo",
+   "tipo": "incidente",
+   "quando": "2026-12-19T02:08:00Z",
+   "lat": 42.19734,
+   "lon": 13.85764,
+   "da": "Bussi-Popoli",
+   "lat2": 42.10791,
+   "lon2": 13.86504,
+   "a": "Sulmona-Pratola Peligna",
+   "km": 12.0,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "50ea258d1332f767",
+   "strada": "R00 Raccordo Siena-Firenze",
+   "testo": "carreggiata chiusa a Svincolo Poggibonsi (Direzione Firenze) in direzione Raccordo Siena",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T02:07:00Z"
+  },
+  {
+   "id": "004893bb7dfcc2b8",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 03:06 alle 03:51 del 19 dicembre 2026 tra Svincolo Varazze e Svincolo Albisola in direzione Ventimiglia",
+   "tipo": "lavori",
+   "quando": "2026-12-19T02:07:00Z",
+   "lat": 44.36659,
+   "lon": 8.60075,
+   "da": "Varazze",
+   "lat2": 44.33489,
+   "lon2": 8.50747,
+   "a": "Albisola",
+   "km": 9.9,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "7751cbc58ba05775",
+   "strada": "A35 BreBeMi",
+   "testo": "pioggia tra Allacciamento A4 - Milano Venezia e Allacciamento A58",
+   "tipo": "meteo",
+   "quando": "2026-12-19T02:03:00Z"
+  },
+  {
+   "id": "921d7f48d7dc2b68",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa ripristino incidente dalle 02:59 del 19 dicembre 2026 tra Svincolo Val Di Sangro e Svincolo Vasto Nord-Casalbordino in direzione Bari",
+   "tipo": "incidente",
+   "quando": "2026-12-19T02:00:00Z",
+   "lat": 42.20968,
+   "lon": 14.49438,
+   "da": "Val Di Sangro",
+   "lat2": 42.15779,
+   "lon2": 14.64282,
+   "a": "Vasto Nord-Casalbordino",
+   "km": 16.2,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "abd90d81e1e02667",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo in fiamme dalle 02:30 del 19 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-19T01:59:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "lat2": 44.57894,
+   "lon2": 10.98035,
+   "a": "Modena Sud",
+   "km": 15.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "9960223837df8287",
+   "strada": "A7 Milano-Genova",
+   "testo": "personale su strada causa lavori dalle 02:57 alle 03:42 del 19 dicembre 2026 tra Barriera Di Genova Ovest e Allacciamento A10 Genova-Ventimiglia in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-19T01:58:00Z",
+   "lat": 44.42195,
+   "lon": 8.89502,
+   "da": "Genova Ovest",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "6f2966785e7e24d2",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 02:54 alle 03:39 del 19 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-19T01:55:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 15.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "d8339fe4be9b696b",
    "strada": "A1 Roma-Napoli",
@@ -37,13 +149,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "70806017bcb5109f",
-   "strada": "R00 Raccordo Siena-Firenze",
-   "testo": "traffico rallentato a Svincolo Poggibonsi (Direzione Firenze) in direzione Raccordo Siena",
-   "tipo": "code",
-   "quando": "2026-12-19T01:49:00Z"
   },
   {
    "id": "9f3c2a6a921acafe",
@@ -91,16 +196,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "083282d2189a7c46",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "incidente dalle 01:48 del 19 dicembre 2026 a Svincolo Romagnano Sesia-Ghemme",
-   "tipo": "incidente",
-   "quando": "2026-12-19T01:40:00Z",
-   "lat": 45.60347,
-   "lon": 8.40368,
-   "da": "Romagnano Sesia-Ghemme"
   },
   {
    "id": "61d92395eca3dfdd",
@@ -162,53 +257,6 @@
    "indicativo": true
   },
   {
-   "id": "485f1f66cdef9e4a",
-   "strada": "A25 Torano-Pescara",
-   "testo": "incidente dalle 02:30 del 19 dicembre 2026 tra Svincolo Bussi-Popoli e Svincolo Sulmona-Pratola Peligna in direzione autostrada Roma-Teramo",
-   "tipo": "incidente",
-   "quando": "2026-12-19T01:32:00Z",
-   "lat": 42.19734,
-   "lon": 13.85764,
-   "da": "Bussi-Popoli",
-   "lat2": 42.10791,
-   "lon2": 13.86504,
-   "a": "Sulmona-Pratola Peligna",
-   "km": 12.0,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
-   "id": "abd90d81e1e02667",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo in fiamme dalle 02:30 del 19 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-19T01:31:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "0ea6bf3728909bac",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 01:26 del 19 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
-   "tipo": "meteo",
-   "quando": "2026-12-19T01:15:00Z",
-   "lat": 40.94849,
-   "lon": 14.83345,
-   "da": "Avellino Est",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "e76c9e1b8533f777",
    "strada": "A1 Firenze-Roma",
    "testo": "incidente dalle 00:58 del 19 dicembre 2026 tra Svincolo Attigliano e Svincolo Orvieto in direzione Firenze",
@@ -224,26 +272,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "70a88d8b8fdfc327",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 01:44 del 19 dicembre 2026 tra Allacciamento A1 Nord/Diramazione Capodichino e Allacciamento A1 Sud/Diramazione Capodichino in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-19T01:02:00Z"
-  },
-  {
-   "id": "bdfc0a3046a866f0",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 01:39 del 19 dicembre 2026 a Barriera Lago Maggiore in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-19T00:52:00Z",
-   "lat": 45.74044,
-   "lon": 8.5036,
-   "da": "Lago Maggiore",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "340f81ba46d4925b",
@@ -602,23 +630,6 @@
    "dir": "tangenziale"
   },
   {
-   "id": "8fc66fe6d7755e69",
-   "strada": "A4 Brescia-Padova",
-   "testo": "code a tratti causa lavori tra Svincolo Padova Ovest e Svincolo Padova Est in direzione Venezia",
-   "tipo": "lavori",
-   "quando": "2026-12-18T23:16:00Z",
-   "lat": 45.44601,
-   "lon": 11.86037,
-   "da": "Padova Ovest",
-   "lat2": 45.42233,
-   "lon2": 11.93193,
-   "a": "Padova Est",
-   "km": 7.4,
-   "dirlat": 45.4371908,
-   "dirlon": 12.3345898,
-   "dir": "Venezia"
-  },
-  {
    "id": "2a79140758c8180f",
    "strada": "SS589 Dei Laghi Di Avigliana",
    "testo": "mezzi spargisale in azione tra 1,24 km dopo Incrocio Pinerolo Est e 2,096 km prima di Incrocio Cavour",
@@ -799,16 +810,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "7558a2009460d9b9",
-   "strada": "A35 BreBeMi",
-   "testo": "pioggia tra Svincolo Romano di Lombardia e Allacciamento A58",
-   "tipo": "meteo",
-   "quando": "2026-12-18T21:56:00Z",
-   "lat": 45.48977,
-   "lon": 9.74133,
-   "da": "Romano di Lombardia"
   },
   {
    "id": "3c04697b6a96ecc2",
@@ -1169,24 +1170,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "d765ee3c4319f6c8",
-   "strada": "A90-GRA Aurelia-Salaria",
-   "testo": "corsia chiusa causa lavori di manutenzione tra 15 m prima di Svincolo 3: SS2 Via Cassia e 1,501 km dopo Area di servizio selva Candida in direzione Aurelia",
-   "tipo": "chiusura",
-   "quando": "2026-12-18T20:35:00Z",
-   "lat": 42.6502801,
-   "lon": 11.9666253,
-   "da": "3: SS2 Via Cassia",
-   "lat2": 41.92924,
-   "lon2": 12.38088,
-   "a": "selva Candida",
-   "indicativo": true,
-   "km": 104.5,
-   "dirlat": 45.5994306,
-   "dirlon": 11.9423149,
-   "dir": "Aurelia"
-  },
-  {
    "id": "e6151acdd98fbb66",
    "strada": "SS113dir Diramazione Settentrionale Sicula",
    "testo": "incidente a Incrocio Villafranca Tirrena - SS113 Sett. Sicula in direzione Incrocio Villafranca Tirrena - SS113 Sett. Sicula",
@@ -1268,6 +1251,27 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
+  },
+  {
+   "id": "d2e444d7f0fe9c7a",
+   "strada": "A24 Roma-Teramo",
+   "testo": "vento forte dalle 20:58 del 18 dicembre 2026 tra Svincolo Tornimparte e Svincolo Colledara-San Gabriele",
+   "tipo": "meteo",
+   "quando": "2026-12-18T20:00:00Z",
+   "lat": 42.25046,
+   "lon": 13.32116,
+   "da": "Tornimparte",
+   "lat2": 42.5303,
+   "lon2": 13.65995,
+   "a": "Colledara-San Gabriele",
+   "km": 50.1
+  },
+  {
+   "id": "4a510dcde0c7ddb5",
+   "strada": "Castions di Strada Via Chiasiellis",
+   "testo": "strada chiusa causa lavori dalle 08:00 del 21 dicembre 2026 alle 17:00 del 15 gennaio 2027 a Via Napoleonica",
+   "tipo": "chiusura",
+   "quando": "2026-12-18T19:58:00Z"
   },
   {
    "id": "aspi557381",
@@ -6012,27 +6016,6 @@
    "km": 2.4
   },
   {
-   "id": "aspi855281",
-   "strada": "A13 Bologna-Padova (Autostrade)",
-   "testo": "cantiere tra Padova Zona Industriale-Interporto - Allac. A4 Torino-Trieste (dal km 113.7 al km 116.7) in direzione Padova: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 18/12 21:00 al 19/12 05:30",
-   "tipo": "lavori",
-   "inizio": "2026-12-18T20:00+00:00",
-   "fine": "2026-12-19T04:30+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.3988349073899,
-   "lon": 11.9611797292775,
-   "da": "Padova Zona Industriale-Interporto - Allac. A4 Torino-Trieste",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.4214288230064,
-   "lon2": 11.955897259462,
-   "km": 3.0,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
    "id": "aspi954404",
    "strada": "A8 Milano-Varese (Autostrade)",
    "testo": "cantiere tra Besnate - Castelletto Ticino (dal km 11.5 al km 13.399) in direzione Autostrada Dei Trafori: riduzione a 2 corsie (viadotto o ponte impalcato), limite 90 km/h · dal 05/09 05:00 al 31/01 06:00",
@@ -6351,27 +6334,6 @@
    "km": 0.6
   },
   {
-   "id": "aspi1012692",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Busalla - Genova Bolzaneto (dal km 111.7 al km 113.9) in direzione Genova: corsia unica (galleria altri interventi), limite 60 km/h · dal 17/12 14:00 al 19/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-17T13:00+00:00",
-   "fine": "2026-12-19T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.5672091334635,
-   "lon": 8.94806052427782,
-   "da": "Busalla - Genova Bolzaneto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.549615704961,
-   "lon2": 8.94453598875216,
-   "km": 2.2,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi855540",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Faenza - Allac. Diramazione Per Ravenna (dal km 62.6 al km 60.35) in direzione Autostrada Milano-Napoli: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 18/12 22:00 al 19/12 06:00",
@@ -6427,27 +6389,6 @@
    "lat2": 44.3694373187283,
    "lon2": 11.8445270864433,
    "km": 2.0
-  },
-  {
-   "id": "aspi36093",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Collesalvetti/Sgc Fi-Pi-Li - Livorno - Raccordo Per Livorno (dal km 176.5 al km 175.1) in direzione Genova: corsia unica (posa e manutenzione cavi), limite 60 km/h · dal 18/12 21:00 al 19/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-18T20:00+00:00",
-   "fine": "2026-12-19T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.620462992388,
-   "lon": 10.4274302346175,
-   "da": "Collesalvetti/Sgc Fi-Pi-Li - Livorno - Raccordo Per Livorno",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.6209865333324,
-   "lon2": 10.4108373371218,
-   "km": 1.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi237752",
@@ -6748,27 +6689,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi495876",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Svincolo Di Civitavecchia Nord - Svincolo Di S.Severa-S.Marinella (dal km 54.1 al km 52.0) in direzione Roma: corsia unica (pavimentazione risanamento), limite 60 km/h · dal 18/12 22:00 al 19/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-18T21:00+00:00",
-   "fine": "2026-12-19T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.0752042536994,
-   "lon": 11.8236026626662,
-   "da": "Svincolo Di Civitavecchia Nord - Svincolo Di S.Severa-S.Marinella",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.0569912146306,
-   "lon2": 11.824903996772,
-   "km": 2.1,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "aspi82423",
