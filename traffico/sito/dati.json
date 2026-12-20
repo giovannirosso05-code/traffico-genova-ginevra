@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T19:29+00:00",
+ "aggiornato": "2026-12-20T19:42+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,96 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9fd5a06e943c32ad",
+   "strada": "A7 Milano-Genova",
+   "testo": "personale su strada causa lavori dalle 20:37 alle 21:22 del 20 dicembre 2026 tra Barriera Di Genova Ovest e Allacciamento A10 Genova-Ventimiglia in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-20T19:39:00Z",
+   "lat": 44.42195,
+   "lon": 8.89502,
+   "da": "Genova Ovest",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "3bf3de22554b4e1f",
+   "strada": "SS259 Vibrata",
+   "testo": "traffico rallentato causa materiali dispersi a Incrocio Maltignano",
+   "tipo": "code",
+   "quando": "2026-12-20T19:37:00Z",
+   "lat": 42.84394,
+   "lon": 13.67001,
+   "da": "Maltignano"
+  },
+  {
+   "id": "4961d9f34a995bb4",
+   "strada": "A7 Milano-Genova",
+   "testo": "pioggia dalle 13:54 del 20 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Genova",
+   "tipo": "meteo",
+   "quando": "2026-12-20T19:37:00Z",
+   "lat": 44.7255798,
+   "lon": 8.8547001,
+   "da": "Serravalle Scrivia",
+   "lat2": 43.77917,
+   "lon2": 10.33574,
+   "a": "Genova",
+   "indicativo": true,
+   "km": 189.7
+  },
+  {
+   "id": "a27b0c6e10449b0c",
+   "strada": "A4 Milano-Brescia",
+   "testo": "code causa tratto chiuso dalle 19:41 del 20 dicembre 2026 tra Svincolo Ospitaletto e Svincolo Rovato in direzione Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T19:35:00Z",
+   "lat": 45.56603,
+   "lon": 10.0661,
+   "da": "Ospitaletto",
+   "lat2": 45.57748,
+   "lon2": 10.00474,
+   "a": "Rovato",
+   "km": 5.9,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "2af6e3feb2158c45",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 20:31 del 20 dicembre 2026 tra Svincolo Castel Madama e Svincolo Tivoli in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-20T19:33:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 41.92609,
+   "lon2": 12.76793,
+   "a": "Tivoli",
+   "km": 10.5,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "30fdd57c90d68436",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo fermo o in avaria dalle 20:05 del 20 dicembre 2026 tra Allacciamento A12 Genova-Rosignano e Allacciamento A10 Genova-Ventimiglia in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-20T19:33:00Z"
+  },
+  {
+   "id": "ae660b569f8e5ce3",
+   "strada": "SS131d-CN Dir/Centr. Nuorese",
+   "testo": "lavori di manutenzione tra 1,673 km dopo Incrocio Nuoro/Incrocio SS389 Del Correboi e 5,373 km prima di Incrocio Ponte Marreri",
+   "tipo": "lavori",
+   "quando": "2026-12-20T19:29:00Z",
+   "lat2": 40.3675262,
+   "lon2": 9.3863576,
+   "a": "Ponte Marreri",
+   "indicativo": true
+  },
   {
    "id": "4a619dcbb5edb208",
    "strada": "A26 Genova-Gravellona Toce",
@@ -205,23 +295,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "a27b0c6e10449b0c",
-   "strada": "A4 Milano-Brescia",
-   "testo": "code causa tratto chiuso dalle 19:41 del 20 dicembre 2026 tra Svincolo Ospitaletto e Svincolo Rovato in direzione Milano",
-   "tipo": "chiusura",
-   "quando": "2026-12-20T19:12:00Z",
-   "lat": 45.56603,
-   "lon": 10.0661,
-   "da": "Ospitaletto",
-   "lat2": 45.57748,
-   "lon2": 10.00474,
-   "a": "Rovato",
-   "km": 5.9,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "97c57705bdfd11be",
    "strada": "A14 Pescara-Bari",
    "testo": "veicolo fermo o in avaria dalle 20:10 del 20 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
@@ -236,23 +309,6 @@
    "dir": "Bari"
   },
   {
-   "id": "4d71b40288486a13",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 20:09 del 20 dicembre 2026 tra Svincolo Frosinone e Svincolo Ceprano in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-20T19:11:00Z",
-   "lat": 41.6187,
-   "lon": 13.31508,
-   "da": "Frosinone",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "75163e32a8d5829d",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia tra Svincolo Pontevico Robecco e Allacciamento A4 Torino-Trieste",
@@ -261,24 +317,6 @@
    "lat": 45.26936,
    "lon": 10.12846,
    "da": "Pontevico Robecco"
-  },
-  {
-   "id": "a74314212802b896",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 20:08 alle 20:53 del 20 dicembre 2026 tra Svincolo Termoli-Molise e Svincolo Poggio Imperiale in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-20T19:10:00Z",
-   "lat": 41.9983273,
-   "lon": 14.9939366,
-   "da": "Termoli-Molise",
-   "lat2": 41.85226,
-   "lon2": 15.3598,
-   "a": "Poggio Imperiale",
-   "indicativo": true,
-   "km": 41.2,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "404dd25374227398",
@@ -299,16 +337,6 @@
    "testo": "corsia chiusa causa lavori di manutenzione tra 454 m dopo Incrocio Bari Santa Fara e 2,369 km prima di Incrocio Ba-Villa De Lilla in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
    "tipo": "chiusura",
    "quando": "2026-12-20T19:05:00Z"
-  },
-  {
-   "id": "39b781c5a317e8d0",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "veicolo in avaria a Svincolo Polla in direzione Svincolo A2 Raccordo di Reggio Calabria",
-   "tipo": "altro",
-   "quando": "2026-12-20T19:05:00Z",
-   "lat": 40.52092,
-   "lon": 15.50405,
-   "da": "Polla"
   },
   {
    "id": "27fd0ed7997959e7",
@@ -382,17 +410,6 @@
    "testo": "traffico rallentato tra 7,143 km prima di Incrocio Siena - SS2/SS73/Tangenziale Siena e 867 m dopo Incrocio S.Salvatore A Pilli in direzione Rotatoria Grosseto",
    "tipo": "code",
    "quando": "2026-12-20T18:57:00Z"
-  },
-  {
-   "id": "3898a096cce9da00",
-   "strada": "A7 Milano-Genova",
-   "testo": "pioggia dalle 13:54 del 20 dicembre 2026 tra Svincolo Serravalle Scrivia e Allacciamento A12 Genova-Rosignano",
-   "tipo": "meteo",
-   "quando": "2026-12-20T18:56:00Z",
-   "lat": 44.7255798,
-   "lon": 8.8547001,
-   "da": "Serravalle Scrivia",
-   "indicativo": true
   },
   {
    "id": "451fa8aae695f23f",
@@ -659,13 +676,6 @@
    "dir": "Roma"
   },
   {
-   "id": "9838de042bc14b3e",
-   "strada": "Vicenza Viale Trento",
-   "testo": "incidente a Viale Trento",
-   "tipo": "incidente",
-   "quando": "2026-12-20T18:09:00Z"
-  },
-  {
    "id": "c5d60cf196f439df",
    "strada": "Genova Via 20 Settembre",
    "testo": "incidente a Via Ettore Vernazza",
@@ -829,17 +839,6 @@
    "quando": "2026-12-20T17:33:00Z"
   },
   {
-   "id": "5b1a0977da033350",
-   "strada": "SS30 Di Val Bormida",
-   "testo": "incidente a Incrocio Acqui Terme",
-   "tipo": "incidente",
-   "quando": "2026-12-20T17:33:00Z",
-   "lat": 44.6743287,
-   "lon": 8.4684633,
-   "da": "Acqui Terme",
-   "indicativo": true
-  },
-  {
    "id": "0215ac667a44eba2",
    "strada": "SS163 Amalfitana",
    "testo": "tratto chiuso causa pioggia tra 3,062 km dopo Incrocio Colli Di Fontanelle - SS145 Sorrentina e 5,384 km prima di Incrocio Positano",
@@ -900,13 +899,6 @@
    "lat2": 44.38706,
    "lon2": 11.90853,
    "a": "Ravenna"
-  },
-  {
-   "id": "3bd688a725d6d064",
-   "strada": "SS156 Dei Monti Lepini",
-   "testo": "fondo stradale dissestato tra 252 m dopo Incrocio Ceccano - SS156 Diramazione Dei Monti Lepini e 1,118 km prima di Incrocio Palombara - SS637 Diramazione Di Frosinone E Gaeta",
-   "tipo": "altro",
-   "quando": "2026-12-20T17:09:00Z"
   },
   {
    "id": "0b1fd5d3308ee542",
@@ -1028,13 +1020,6 @@
    "dirlat": 44.2334238,
    "dirlon": 8.2525727,
    "dir": "Savona"
-  },
-  {
-   "id": "ae639615cf26e1e8",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
-   "tipo": "altro",
-   "quando": "2026-12-20T14:55:00Z"
   },
   {
    "id": "f3fb0d2e040dd4f1",
@@ -1162,6 +1147,34 @@
    "dirlat": 40.4194416,
    "dirlon": 15.3106085,
    "dir": "Salerno"
+  },
+  {
+   "id": "41e45b8f7548f56f",
+   "strada": "A24 Roma-Teramo",
+   "testo": "vento forte dalle 08:14 del 20 dicembre 2026 tra Barriera Di Roma Est e Svincolo Carsoli-Oricola",
+   "tipo": "meteo",
+   "quando": "2026-12-20T11:59:00Z",
+   "lat": 41.92567,
+   "lon": 12.70465,
+   "da": "Roma Est",
+   "lat2": 42.08735,
+   "lon2": 13.05826,
+   "a": "Carsoli-Oricola",
+   "km": 41.2
+  },
+  {
+   "id": "c22bf4c4df675696",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pioggia dalle 12:56 del 20 dicembre 2026 tra Svincolo Frosinone e Barriera Di Napoli Nord",
+   "tipo": "meteo",
+   "quando": "2026-12-20T11:58:00Z",
+   "lat": 41.6187,
+   "lon": 13.31508,
+   "da": "Frosinone",
+   "lat2": 41.02763,
+   "lon2": 14.32127,
+   "a": "Napoli Nord",
+   "km": 128.0
   },
   {
    "id": "aspi557381",
