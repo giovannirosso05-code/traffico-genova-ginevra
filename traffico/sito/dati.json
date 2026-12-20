@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T19:42+00:00",
+ "aggiornato": "2026-12-20T19:44+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,37 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "1fdd9d52827291bd",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "incidente a Incrocio Castel Di Sangro in direzione Sannitico",
+   "tipo": "incidente",
+   "quando": "2026-12-20T19:43:00Z",
+   "lat": 41.79584,
+   "lon": 14.09644,
+   "da": "Castel Di Sangro",
+   "dirlat": 41.337736,
+   "dirlon": 14.3929016,
+   "dir": "Sannitico"
+  },
+  {
+   "id": "53bd4599de888680",
+   "strada": "Roma Via Capo Spartivento",
+   "testo": "strada chiusa causa grondaia pericolante dalle 19:52 del 20 dicembre 2026 tra Viale Ammiraglio Del Bono e Via Alessandro Piola Caselli in direzione Viale dei Promontori",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T19:43:00Z",
+   "lat": 41.736296,
+   "lon": 12.2860936,
+   "da": "Viale Ammiraglio Del Bono",
+   "lat2": 41.7374734,
+   "lon2": 12.2876186,
+   "a": "Via Alessandro Piola Caselli",
+   "indicativo": true,
+   "km": 0.2,
+   "dirlat": 41.7371321,
+   "dirlon": 12.2931807,
+   "dir": "Viale dei Promontori"
+  },
   {
    "id": "9fd5a06e943c32ad",
    "strada": "A7 Milano-Genova",
@@ -204,19 +235,6 @@
    "indicativo": true
   },
   {
-   "id": "d4da590e47674605",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicolo fermo o in avaria dalle 20:19 del 20 dicembre 2026 tra Svincolo Montelupo Fiorentino e Svincolo Lastra A Signa in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-20T19:21:00Z",
-   "lat2": 43.7694,
-   "lon2": 11.1266,
-   "a": "Lastra A Signa",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "428161748897d41b",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 19:13 del 20 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Vicovaro-Mandela in direzione Roma",
@@ -232,16 +250,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "e9c025eef8c8d801",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "incidente dalle 20:04 del 20 dicembre 2026 a Svincolo Fuorigrotta",
-   "tipo": "incidente",
-   "quando": "2026-12-20T19:20:00Z",
-   "lat": 40.8367,
-   "lon": 14.19873,
-   "da": "Fuorigrotta"
   },
   {
    "id": "8eedd6b5a899f4e2",
@@ -278,23 +286,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "eaf3e8b3e6c0d5cc",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 20:12 del 20 dicembre 2026 tra Svincolo Occhiobello e Svincolo Ferrara Sud in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-20T19:14:00Z",
-   "lat": 44.92331,
-   "lon": 11.59147,
-   "da": "Occhiobello",
-   "lat2": 44.79482,
-   "lon2": 11.55278,
-   "a": "Ferrara Sud",
-   "km": 17.5,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "97c57705bdfd11be",
    "strada": "A14 Pescara-Bari",
    "testo": "veicolo fermo o in avaria dalle 20:10 del 20 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
@@ -317,19 +308,6 @@
    "lat": 45.26936,
    "lon": 10.12846,
    "da": "Pontevico Robecco"
-  },
-  {
-   "id": "404dd25374227398",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "traffico rallentato causa incidente a Incrocio Castel Di Sangro in direzione Sannitico",
-   "tipo": "incidente",
-   "quando": "2026-12-20T19:07:00Z",
-   "lat": 41.79584,
-   "lon": 14.09644,
-   "da": "Castel Di Sangro",
-   "dirlat": 41.337736,
-   "dirlon": 14.3929016,
-   "dir": "Sannitico"
   },
   {
    "id": "5ea73af8f7592996",
@@ -374,21 +352,6 @@
    "dirlat": 41.8994358,
    "dirlon": 12.4918271,
    "dir": "da Genova"
-  },
-  {
-   "id": "8cd6987d3e68d135",
-   "strada": "Roma Via Capo Spartivento",
-   "testo": "strada chiusa causa grondaia pericolante dalle 19:52 del 20 dicembre 2026 tra Viale Ammiraglio Del Bono e Via Alessandro Piola Caselli",
-   "tipo": "chiusura",
-   "quando": "2026-12-20T18:59:00Z",
-   "lat": 41.736296,
-   "lon": 12.2860936,
-   "da": "Viale Ammiraglio Del Bono",
-   "lat2": 41.7374734,
-   "lon2": 12.2876186,
-   "a": "Via Alessandro Piola Caselli",
-   "indicativo": true,
-   "km": 0.2
   },
   {
    "id": "8e95a02527632211",
@@ -455,16 +418,6 @@
    "lat": 42.08698,
    "lon": 13.35806,
    "da": "Magliano De Marsi"
-  },
-  {
-   "id": "a18143f59f96f3f4",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 19:39 del 20 dicembre 2026 a Svincolo Vicovaro-Mandela",
-   "tipo": "altro",
-   "quando": "2026-12-20T18:40:00Z",
-   "lat": 42.01929,
-   "lon": 12.9174,
-   "da": "Vicovaro-Mandela"
   },
   {
    "id": "783e7be129c22aee",
@@ -1175,6 +1128,57 @@
    "lon2": 14.32127,
    "a": "Napoli Nord",
    "km": 128.0
+  },
+  {
+   "id": "1b8e6b3a4056ea89",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "lavori a Svincolo Monza-S.Alessandro in direzione A8-A50-RHO",
+   "tipo": "lavori",
+   "quando": "2026-12-20T11:29:00Z",
+   "lat": 45.5895331,
+   "lon": 9.268338,
+   "da": "Monza-S.Alessandro",
+   "indicativo": true,
+   "dirlat": 45.5310355,
+   "dirlon": 9.0463469,
+   "dir": "RHO"
+  },
+  {
+   "id": "4840f313f78d4a6b",
+   "strada": "A14 Bari-Taranto",
+   "testo": "vento forte dalle 10:00 del 20 dicembre 2026 tra Svincolo Termoli-Molise e Svincolo Taranto",
+   "tipo": "meteo",
+   "quando": "2026-12-20T11:26:00Z",
+   "lat2": 41.08916,
+   "lon2": 16.88852,
+   "a": "Taranto"
+  },
+  {
+   "id": "0ce74f62d04c448c",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "mancanza di carburante a Area di servizio Castagnolo in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:55:00Z",
+   "lat": 43.67072,
+   "lon": 10.35671,
+   "da": "Castagnolo",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "1f5906ce014150a5",
+   "strada": "A25 Torano-Pescara",
+   "testo": "vento forte dalle 00:03 del 20 dicembre 2026 tra Svincolo Cocullo e Svincolo Casauria-Torre De Passeri",
+   "tipo": "meteo",
+   "quando": "2026-12-20T10:38:00Z",
+   "lat": 42.02332,
+   "lon": 13.78707,
+   "da": "Cocullo",
+   "lat2": 42.2349,
+   "lon2": 13.92111,
+   "a": "Casauria-Torre De Passeri",
+   "km": 31.2
   },
   {
    "id": "aspi557381",
