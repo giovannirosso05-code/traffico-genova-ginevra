@@ -1,13 +1,125 @@
 {
- "aggiornato": "2026-12-20T00:27+00:00",
+ "aggiornato": "2026-12-20T00:42+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (290 cantieri)",
+  "Autostrade (cantieri)": "ok (288 cantieri)",
   "Francia": "ok (185 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "1fbbbb125d884874",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 01:40 del 20 dicembre 2026 tra Svincolo Orvieto e Svincolo Fabro in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:41:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 25.4,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "165e52de59f74b87",
+   "strada": "SS16 Adriatica",
+   "testo": "mezzi spargisale in azione tra 453 m dopo Incrocio Termoli - SS87 Sannitica e 1,537 km prima di Incrocio Campomarino - SS16 Ter Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:39:00Z"
+  },
+  {
+   "id": "23ac5a5bee3489ac",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicolo fermo o in avaria dalle 01:38 del 20 dicembre 2026 tra Svincolo Cormano e Svincolo Viale Monte Ceneri incrocio Viale Certosa in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:39:00Z",
+   "lat": 45.5381,
+   "lon": 9.16661,
+   "da": "Cormano",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "9280608958a3e34e",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 01:36 del 20 dicembre 2026 tra Svincolo Chiavari e Svincolo Recco in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:37:00Z",
+   "lat": 44.32817,
+   "lon": 9.31866,
+   "da": "Chiavari",
+   "lat2": 44.37668,
+   "lon2": 9.14547,
+   "a": "Recco",
+   "km": 17.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "9898ce13f33ed912",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:35:00Z"
+  },
+  {
+   "id": "9668a18db1d920ec",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "presenza di alberi sulla carreggiata a Incrocio Isola Di Rovegno",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:35:00Z"
+  },
+  {
+   "id": "c2b0a6597925a903",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 01:10 del 20 dicembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Vittorio Veneto Sud in direzione Belluno",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:33:00Z",
+   "lat2": 45.96263,
+   "lon2": 12.28657,
+   "a": "Vittorio Veneto Sud",
+   "dirlat": 46.2805407,
+   "dirlon": 12.0789137,
+   "dir": "Belluno"
+  },
+  {
+   "id": "54e1afd817007e7e",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Svincolo Fornovo e Allacciamento A12 Genova-Rosignano",
+   "tipo": "meteo",
+   "quando": "2026-12-20T00:31:00Z",
+   "lat": 44.69476,
+   "lon": 10.08696,
+   "da": "Fornovo"
+  },
+  {
+   "id": "0d5e098cd807b851",
+   "strada": "SS131d-CN Dir/Centr. Nuorese",
+   "testo": "traffico rallentato causa incidente a Incrocio Nuoro/Incrocio SS389 Del Correboi in direzione Incrocio SS131 Di C. Felice",
+   "tipo": "incidente",
+   "quando": "2026-12-20T00:31:00Z"
+  },
+  {
+   "id": "2cb6efbd78c363d4",
+   "strada": "SS16 Adriatica",
+   "testo": "incidente a Incrocio Tortoreto Lido",
+   "tipo": "incidente",
+   "quando": "2026-12-20T00:31:00Z"
+  },
+  {
+   "id": "f25f704440a1a18e",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "code per 2 km tra Svincolo Baggio-Cusago: Via Zurigo-Zona Ind. e Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "code",
+   "quando": "2026-12-20T00:29:00Z"
+  },
   {
    "id": "aef8834fb22cb15c",
    "strada": "A1 Roma-Napoli",
@@ -36,31 +148,6 @@
    "dir": "Pisa"
   },
   {
-   "id": "318005f635251ea4",
-   "strada": "R01 Ramo Verde Tangenziale Di Bologna",
-   "testo": "veicolo fermo o in avaria dalle 00:47 del 20 dicembre 2026 tra Allacciamento Tangenziale Di Bologna e Svincolo S.Giovanni In Persiceto in direzione Bologna Borgo Panigale",
-   "tipo": "altro",
-   "quando": "2026-12-20T00:18:00Z",
-   "lat": 44.48599,
-   "lon": 11.26376,
-   "da": "Tangenziale Di Bologna",
-   "lat2": 44.6386593,
-   "lon2": 11.1874019,
-   "a": "S.Giovanni In Persiceto",
-   "indicativo": true,
-   "km": 21.6,
-   "dirlat": 44.5150159,
-   "dirlon": 11.2848133,
-   "dir": "Bologna Borgo Panigale"
-  },
-  {
-   "id": "d3f79d84cbcdd428",
-   "strada": "SS45 Di Val Di Trebbia",
-   "testo": "tratto chiuso causa presenza di alberi sulla carreggiata a Incrocio Isola Di Rovegno",
-   "tipo": "chiusura",
-   "quando": "2026-12-20T00:17:00Z"
-  },
-  {
    "id": "868a530b9ea2f332",
    "strada": "A1 Milano-Bologna",
    "testo": "veicolo fermo o in avaria dalle 00:51 del 20 dicembre 2026 tra Svincolo Terre di Canossa - Campegine e Svincolo Parma in direzione Milano",
@@ -76,20 +163,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "bddd1965bb4887be",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "pioggia tra Svincolo Fornovo e 9,6 km prima di Svincolo Pontremoli",
-   "tipo": "meteo",
-   "quando": "2026-12-20T00:14:00Z",
-   "lat": 44.69476,
-   "lon": 10.08696,
-   "da": "Fornovo",
-   "lat2": 44.35359,
-   "lon2": 9.89669,
-   "a": "Pontremoli",
-   "km": 49.0
   },
   {
    "id": "1bd1bc4c787ec2ab",
@@ -114,19 +187,6 @@
    "lon2": 12.6486728,
    "a": "Collarmele",
    "indicativo": true
-  },
-  {
-   "id": "c2b0a6597925a903",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "veicolo fermo o in avaria dalle 01:10 del 20 dicembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Vittorio Veneto Sud in direzione Belluno",
-   "tipo": "altro",
-   "quando": "2026-12-20T00:11:00Z",
-   "lat2": 45.96263,
-   "lon2": 12.28657,
-   "a": "Vittorio Veneto Sud",
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
   },
   {
    "id": "93a68bd1eb901f1e",
@@ -232,39 +292,11 @@
    "quando": "2026-12-19T23:51:00Z"
   },
   {
-   "id": "49cc9dbb64767103",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 00:38 del 20 dicembre 2026 tra Allacciamento A13 Bologna-Padova e Allacciamento Ramo Casalecchio in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-19T23:43:00Z",
-   "lat2": 44.5106595,
-   "lon2": 11.2761027,
-   "a": "Ramo Casalecchio",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "8259121051dfab79",
    "strada": "SS7 Via Appia",
    "testo": "fondo stradale dissestato a Incrocio Capua - A1 Milano-Napoli - SS6 Casilina",
    "tipo": "altro",
    "quando": "2026-12-19T23:31:00Z"
-  },
-  {
-   "id": "b3d0c67b1ba48fb6",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "incidente tra Svincolo V. Rubattino: Segrate-Citta Studi e Svincolo Lambrate: Melzo - Dogana Segrate in direzione Svincolo Lecco",
-   "tipo": "incidente",
-   "quando": "2026-12-19T23:26:00Z",
-   "lat": 45.4805211,
-   "lon": 9.264691,
-   "da": "V. Rubattino: Segrate-Citta Studi",
-   "indicativo": true,
-   "dirlat": 45.8494152,
-   "dirlon": 9.4155496,
-   "dir": "Svincolo Lecco"
   },
   {
    "id": "dde6e1b1a1b9c633",
@@ -721,20 +753,6 @@
    "km": 94.9
   },
   {
-   "id": "c82ab699d7e641dd",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "nebbia a banchi tra 3,8 km dopo Svincolo Borgotaro e 4,6 km prima di Svincolo Pontremoli",
-   "tipo": "meteo",
-   "quando": "2026-12-19T21:04:00Z",
-   "lat": 44.57116,
-   "lon": 9.95151,
-   "da": "Borgotaro",
-   "lat2": 44.35359,
-   "lon2": 9.89669,
-   "a": "Pontremoli",
-   "km": 29.5
-  },
-  {
    "id": "3ac06c19d9bbd3b0",
    "strada": "A7 Milano-Genova",
    "testo": "tratto chiuso causa lavori dalle 22:01 del 19 alle 06:00 del 20 dicembre 2026 tra Svincolo Ronco Scrivia e Svincolo Vignole Borbera in direzione Milano",
@@ -1124,23 +1142,6 @@
    "da": "Quincinetto"
   },
   {
-   "id": "26b14c1e9e1d945a",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "lavori tra 2,806 km prima di Svincolo Pietra Ligure e 3,424 km dopo Svincolo Orco Feglino in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-19T17:00:00Z",
-   "lat": 44.15273,
-   "lon": 8.26249,
-   "da": "Pietra Ligure",
-   "lat2": 44.21392,
-   "lon2": 8.32199,
-   "a": "Orco Feglino",
-   "km": 10.0,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "6e61b9d93e8501f1",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 09:00 alle 16:00 del 21 dicembre 2026 tra Svincolo Sibari e Svincolo Frascineto-Castrovillari in direzione Sud",
@@ -1156,37 +1157,6 @@
    "dirlat": 45.3895321,
    "dirlon": 10.9818382,
    "dir": "Sud"
-  },
-  {
-   "id": "d780754a8bf4f373",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "pioggia tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
-   "tipo": "meteo",
-   "quando": "2026-12-19T16:54:00Z"
-  },
-  {
-   "id": "c85140be471a3309",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "pioggia dalle 09:36 del 19 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo Entrata Courmayeur Sud",
-   "tipo": "meteo",
-   "quando": "2026-12-19T16:53:00Z",
-   "lat2": 45.77933,
-   "lon2": 6.97314,
-   "a": "Courmayeur Sud"
-  },
-  {
-   "id": "55b5dfb8d9b82640",
-   "strada": "A7 Milano-Genova",
-   "testo": "straripamenti causa pioggia dalle 17:37 del 19 dicembre 2026 tra Svincolo Genova Bolzaneto e Barriera Di Genova Ovest",
-   "tipo": "meteo",
-   "quando": "2026-12-19T16:39:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.42195,
-   "lon2": 8.89502,
-   "a": "Genova Ovest",
-   "km": 6.6
   },
   {
    "id": "aspi557381",
@@ -6233,27 +6203,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "aspi969492",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Allacciamento A1 A21 Fiorenzuola - Basso Lodigiano (dal km 60.2 al km 51.5) in direzione Milano: riduzione a 2 corsie (segnaletica orizzontale), limite 90 km/h · dal 19/12 20:00 al 20/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-19T19:00+00:00",
-   "fine": "2026-12-20T04:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 45.0301146873325,
-   "lon": 9.76945370842204,
-   "da": "Allacciamento A1 A21 Fiorenzuola - Basso Lodigiano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.0892343527601,
-   "lon2": 9.71015792470113,
-   "km": 8.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi82265",
    "strada": "A56 Tangenziale Di Napoli (Autostrade)",
    "testo": "cantiere tra Via Campana - Ingresso Arco Felice (dal km 2.45 al km 2.1) in direzione Pozzuoli: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 30/11 20:00 al 12/01 23:59",
@@ -6693,27 +6642,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi969487",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Casalpusterlengo - Bivio A1/Fine Complanare Piacenza (dal km 47.1 al km 56.9) in direzione Napoli: riduzione a 2 corsie (segnaletica orizzontale), limite 90 km/h · dal 19/12 20:00 al 20/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-19T19:00+00:00",
-   "fine": "2026-12-20T04:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 45.117270615982,
-   "lon": 9.67728662629755,
-   "da": "Casalpusterlengo - Bivio A1/Fine Complanare Piacenza",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.0582904158727,
-   "lon2": 9.74143405006956,
-   "km": 9.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi1013745",
