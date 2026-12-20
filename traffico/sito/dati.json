@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T23:57+00:00",
+ "aggiornato": "2026-12-20T00:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,89 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "047bece86feb1a81",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 01:07 del 20 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:08:00Z",
+   "lat": 42.01929,
+   "lon": 12.9174,
+   "da": "Vicovaro-Mandela",
+   "lat2": 42.08735,
+   "lon2": 13.05826,
+   "a": "Carsoli-Oricola",
+   "km": 16.7,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "3bbddf7be4dd83ab",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 1,839 km dopo Incrocio Rocca Di Corno e 2,912 km prima di Incrocio L aquila - SS615 Di Monte Luco",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:07:00Z",
+   "lat": 42.3484296,
+   "lon": 13.3955102,
+   "da": "Rocca Di Corno",
+   "indicativo": true
+  },
+  {
+   "id": "603773b60aa1318b",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa rimozione ostacolo dalle 01:06 del 20 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:07:00Z",
+   "lat": 42.5237485,
+   "lon": 14.1328701,
+   "da": "Pescara N. Citta S.Angelo",
+   "indicativo": true,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "5fca851d16022c70",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "traffico rallentato causa trasporto eccezionale dalle 01:00 del 20 dicembre 2026 tra Svincolo Montecatini e Svincolo Capannori in direzione Pisa",
+   "tipo": "code",
+   "quando": "2026-12-20T00:07:00Z",
+   "lat": 43.87653,
+   "lon": 10.79764,
+   "da": "Montecatini",
+   "lat2": 43.82223,
+   "lon2": 10.60021,
+   "a": "Capannori",
+   "km": 20.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "868a530b9ea2f332",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 00:51 del 20 dicembre 2026 tra Svincolo Terre di Canossa - Campegine e Svincolo Parma in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:06:00Z",
+   "lat": 44.78276,
+   "lon": 10.48831,
+   "da": "Terre di Canossa - Campegine",
+   "lat2": 44.84133,
+   "lon2": 10.33258,
+   "a": "Parma",
+   "km": 16.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "d30d52fc0ccad147",
+   "strada": "SS696 Del Parco Regionale Sirente - Velino",
+   "testo": "mezzi spargisale in azione tra Incrocio A24 - Tornimparte e Incrocio SS5 - A25 - Aielli -Celano",
+   "tipo": "altro",
+   "quando": "2026-12-20T00:03:00Z"
+  },
   {
    "id": "2df449df52f51d0a",
    "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
@@ -30,23 +113,6 @@
    "dirlat": 45.391408,
    "dirlon": 11.8058487,
    "dir": "Padova"
-  },
-  {
-   "id": "868a530b9ea2f332",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 00:51 del 20 dicembre 2026 tra Svincolo Terre di Canossa - Campegine e Svincolo Parma in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-19T23:52:00Z",
-   "lat": 44.78276,
-   "lon": 10.48831,
-   "da": "Terre di Canossa - Campegine",
-   "lat2": 44.84133,
-   "lon2": 10.33258,
-   "a": "Parma",
-   "km": 16.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "788a25a586b07cf1",
@@ -72,17 +138,6 @@
    "dirlat": 44.5150159,
    "dirlon": 11.2848133,
    "dir": "Bologna Borgo Panigale"
-  },
-  {
-   "id": "77b84344d6d19dce",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Verano Brianza-Via Comasina in direzione Incrocio Passo Dello Spluga/Confine Con La Svizzera",
-   "tipo": "code",
-   "quando": "2026-12-19T23:47:00Z",
-   "lat": 45.6753394,
-   "lon": 9.2120212,
-   "da": "Verano Brianza-Via Comasina",
-   "indicativo": true
   },
   {
    "id": "49cc9dbb64767103",
@@ -419,21 +474,6 @@
    "km": 20.6
   },
   {
-   "id": "b5a7d973228a0e62",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "nebbia tra Svincolo Sanremo Ovest e Area di servizio Bordighera",
-   "tipo": "meteo",
-   "quando": "2026-12-19T22:51:00Z",
-   "lat": 43.8170397,
-   "lon": 7.7750646,
-   "da": "Sanremo Ovest",
-   "lat2": 43.79937,
-   "lon2": 7.66929,
-   "a": "Bordighera",
-   "indicativo": true,
-   "km": 10.5
-  },
-  {
    "id": "8fe4969cf2e3c3d0",
    "strada": "A14 Bologna-Ancona",
    "testo": "nebbia a banchi dalle 21:12 del 19 dicembre 2026 tra Svincolo Imola e Svincolo Forli",
@@ -446,23 +486,6 @@
    "lon2": 12.09554,
    "a": "Forli",
    "km": 37.5
-  },
-  {
-   "id": "5a9ca23587b5453d",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 23:35 del 19 alle 00:20 del 20 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-19T22:36:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 30.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "b40accbc12256a89",
@@ -1151,30 +1174,6 @@
    "lat2": 45.77933,
    "lon2": 6.97314,
    "a": "Courmayeur Sud"
-  },
-  {
-   "id": "55b5dfb8d9b82640",
-   "strada": "A7 Milano-Genova",
-   "testo": "straripamenti causa pioggia dalle 17:37 del 19 dicembre 2026 tra Svincolo Genova Bolzaneto e Barriera Di Genova Ovest",
-   "tipo": "meteo",
-   "quando": "2026-12-19T16:39:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.42195,
-   "lon2": 8.89502,
-   "a": "Genova Ovest",
-   "km": 6.6
-  },
-  {
-   "id": "c03bbb4fbfa63f70",
-   "strada": "A21 Torino-Brescia",
-   "testo": "pioggia tra Svincolo Castelvetro e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-19T16:25:00Z",
-   "lat": 45.08742,
-   "lon": 9.99619,
-   "da": "Castelvetro"
   },
   {
    "id": "aspi557381",
