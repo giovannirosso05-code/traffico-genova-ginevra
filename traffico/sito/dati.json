@@ -1,13 +1,114 @@
 {
- "aggiornato": "2026-12-20T06:05+00:00",
+ "aggiornato": "2026-12-20T06:20+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (282 cantieri)",
+  "Autostrade (cantieri)": "ok (283 cantieri)",
   "Francia": "ok (188 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9dccf026938ea917",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "veicolo in panne tra Svincolo SS36 Del Lago Di Como: Lecco-Monza e Svincolo Cinisello B.-Robecco in direzione Allacciamento Tangenziale Est Di Milano",
+   "tipo": "altro",
+   "quando": "2026-12-20T06:17:00Z",
+   "lat2": 45.5593261,
+   "lon2": 9.227222,
+   "a": "Cinisello B.-Robecco",
+   "indicativo": true
+  },
+  {
+   "id": "5f3bf513a3c5a15f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "malore dalle 07:16 del 20 dicembre 2026 a Area di servizio Badia Al Pino in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-20T06:17:00Z",
+   "lat": 43.40572,
+   "lon": 11.7634,
+   "da": "Badia Al Pino",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "eb9c969d3b0ada53",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 07:15 del 20 dicembre 2026 tra Svincolo San Severo e Svincolo Foggia in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-20T06:16:00Z",
+   "lat": 41.69199,
+   "lon": 15.40778,
+   "da": "San Severo",
+   "lat2": 41.5033,
+   "lon2": 15.56694,
+   "a": "Foggia",
+   "km": 29.8,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "fd5c66ce1569ad41",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "perdita di carico dalle 07:13 del 20 dicembre 2026 tra Svincolo Recco e Svincolo Rapallo in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-20T06:15:00Z",
+   "lat": 44.37668,
+   "lon": 9.14547,
+   "da": "Recco",
+   "lat2": 44.35961,
+   "lon2": 9.20682,
+   "a": "Rapallo",
+   "km": 6.3,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "9e92aac60fef475e",
+   "strada": "SS671 Della Val Seriana",
+   "testo": "traffico rallentato causa pulizia del manto stradale a Incrocio SS470 Val Brembana/SS342 Lecco-Como",
+   "tipo": "code",
+   "quando": "2026-12-20T06:13:00Z"
+  },
+  {
+   "id": "d0c6ecad75560c8f",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 652 m dopo Incrocio Sella Fadaldo - SS422 Diramazione Alpago E Cansiglio e 113 m prima di Incrocio Ponte Nelle Alpi - SS50 Grappa E Passo Rolle",
+   "tipo": "altro",
+   "quando": "2026-12-20T06:13:00Z"
+  },
+  {
+   "id": "928343e2ab8fc565",
+   "strada": "SS301 Del Foscagno",
+   "testo": "tratto chiuso causa neve tra Incrocio Semogo e Incrocio Lago di Livigno",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T06:10:00Z"
+  },
+  {
+   "id": "72953dc5187b070a",
+   "strada": "A4 Torino-Milano",
+   "testo": "incidente a Svincolo Marcallo inizio Mesero in direzione Torino",
+   "tipo": "incidente",
+   "quando": "2026-12-20T06:09:00Z"
+  },
+  {
+   "id": "1dad4412fcd6869c",
+   "strada": "Roma Viale della Civiltà del Lavoro",
+   "testo": "manifestazione causa tratto chiuso dalle 06:00 alle 23:59 del 20 dicembre 2026 tra Piazzale Konrad Adenauer e Quadrato della Concordia",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T06:06:00Z",
+   "lat": 41.8371178,
+   "lon": 12.4681445,
+   "da": "Piazzale Konrad Adenauer",
+   "lat2": 41.8366358,
+   "lon2": 12.4662865,
+   "a": "Quadrato della Concordia",
+   "indicativo": true,
+   "km": 0.2
+  },
   {
    "id": "d1f1960dc9811d39",
    "strada": "S10 Strada Grande Comunicazione Jonio-Tirreno",
@@ -17,6 +118,13 @@
    "lat": 38.3579,
    "lon": 16.23222,
    "da": "Mammola"
+  },
+  {
+   "id": "08545c454e3aeb0b",
+   "strada": "Roma Piazzale dello Sport",
+   "testo": "concerto dalle 18:30 alle 23:59 del 20 dicembre 2026 a Piazzale dello Sport",
+   "tipo": "altro",
+   "quando": "2026-12-20T06:02:00Z"
   },
   {
    "id": "2fa5023fb66cfa92",
@@ -146,19 +254,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "12fa13aaad6b7451",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "area di servizio chiusa causa veicolo in fiamme dalle 06:43 del 20 dicembre 2026 a Area di servizio Calaggio in direzione Canosa",
-   "tipo": "chiusura",
-   "quando": "2026-12-20T05:45:00Z",
-   "lat": 41.0633,
-   "lon": 15.3105,
-   "da": "Calaggio",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "a1038c8ba95b3ee5",
@@ -1055,102 +1150,6 @@
    "lat2": 45.70075,
    "lon2": 8.60839,
    "a": "Castelletto Ticino"
-  },
-  {
-   "id": "5a7eb18c063b321d",
-   "strada": "Siena Strada del Linaiolo",
-   "testo": "strada chiusa causa lavori dalle 09:00 alle 18:00 del 29 dicembre 2026 a Strada di Certosa",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T18:54:00Z"
-  },
-  {
-   "id": "3f7e6cbbc3de1808",
-   "strada": "A25 Torano-Pescara",
-   "testo": "pioggia dalle 07:37 del 19 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Bussi-Popoli",
-   "tipo": "meteo",
-   "quando": "2026-12-19T18:53:00Z",
-   "lat2": 42.19734,
-   "lon2": 13.85764,
-   "a": "Bussi-Popoli"
-  },
-  {
-   "id": "61acdb64c63105bb",
-   "strada": "Siena Via Enrico Berlinguer",
-   "testo": "strada chiusa causa lavori di taglio erba dalle 08:30 del 28 alle 17:00 del 30 dicembre 2026 tra Via Pietro Nenni e Strada delle Tolfe",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T18:52:00Z",
-   "lat": 44.4967449,
-   "lon": 11.2977148,
-   "da": "Via Pietro Nenni",
-   "indicativo": true
-  },
-  {
-   "id": "c9aa298d2af2ef57",
-   "strada": "Siena Via di San Quirico",
-   "testo": "strada chiusa causa lavori dalle 09:00 del 21 alle 16:00 del 22 dicembre 2026 tra Via Tommaso Pendola e Via Di Stalloreggi",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T18:50:00Z"
-  },
-  {
-   "id": "d7291e9183af097f",
-   "strada": "Siena Viale Cesare Maccari",
-   "testo": "strada chiusa causa mercato dalle 04:00 alle 17:30 del 31 dicembre 2026 tra Giardini La Lizza e Viale 25 Aprile",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T18:48:00Z",
-   "lat": 43.3229375,
-   "lon": 11.3281155,
-   "da": "Giardini La Lizza",
-   "lat2": 43.3208086,
-   "lon2": 11.3241595,
-   "a": "Viale 25 Aprile",
-   "indicativo": true,
-   "km": 0.5
-  },
-  {
-   "id": "2cc7114a4a1c7fdf",
-   "strada": "Siena Viale Cesare Maccari",
-   "testo": "strada chiusa causa mercato dalle 04:00 alle 17:30 del 24 dicembre 2026 tra Giardini La Lizza e Viale 25 Aprile",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T18:46:00Z",
-   "lat": 43.3229375,
-   "lon": 11.3281155,
-   "da": "Giardini La Lizza",
-   "lat2": 43.3208086,
-   "lon2": 11.3241595,
-   "a": "Viale 25 Aprile",
-   "indicativo": true,
-   "km": 0.5
-  },
-  {
-   "id": "ee69e2c54655b3c2",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "pioggia tra Svincolo Scarmagno e Svincolo Quincinetto",
-   "tipo": "meteo",
-   "quando": "2026-12-19T18:42:00Z",
-   "lat": 45.38675,
-   "lon": 7.847,
-   "da": "Scarmagno",
-   "lat2": 45.56332,
-   "lon2": 7.81027,
-   "a": "Quincinetto",
-   "km": 23.8
-  },
-  {
-   "id": "efce2dc1738f2aff",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "allagamento da straripamento tra Allacciamento A12 Genova-Rosignano e Svincolo La Spezia Porto est -Via Valdilocchi-Interc.Lerici",
-   "tipo": "altro",
-   "quando": "2026-12-19T18:33:00Z"
-  },
-  {
-   "id": "482d05df8bc4d60c",
-   "strada": "A21 Torino-Brescia",
-   "testo": "pioggia tra Svincolo Santena - Tangenziale Sud Torino e Allacciamento A1-A21 Brescia",
-   "tipo": "meteo",
-   "quando": "2026-12-19T18:32:00Z",
-   "lat": 44.9594996,
-   "lon": 7.7772308,
-   "da": "Santena - Tangenziale Sud Torino"
   },
   {
    "id": "aspi557381",
@@ -5819,13 +5818,13 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi855680",
+   "id": "aspi855682",
    "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Allac. Con Ramo Casalecchio - Sasso Marconi Nord (dal km 196.2 al km 198.8) in direzione Napoli: corsia unica (altre cause), limite 60 km/h · dal 19/12 13:18 al 20/12 08:00",
+   "testo": "cantiere tra Allac. Con Ramo Casalecchio - Sasso Marconi Nord (dal km 196.2 al km 198.8) in direzione Napoli: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 19/12 13:18 al 21/12 09:00",
    "tipo": "lavori",
    "inizio": "2026-12-19T12:18+00:00",
-   "fine": "2026-12-20T07:00+00:00",
-   "corsie": "corsia unica",
+   "fine": "2026-12-21T08:00+00:00",
+   "corsie": "riduzione a 2 corsie",
    "lat": 44.4738218128889,
    "lon": 11.2690583581595,
    "da": "Allac. Con Ramo Casalecchio - Sasso Marconi Nord",
@@ -5838,6 +5837,27 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
+  },
+  {
+   "id": "aspi558011",
+   "strada": "A14 Bologna-Taranto (Autostrade)",
+   "testo": "cantiere tra Fano - Raccordo Per Fossombrone - Senigallia (dal km 184.9 al km 192.0) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 60 km/h · dal 19/12 20:00 al 20/12 08:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-19T19:00+00:00",
+   "fine": "2026-12-20T07:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 43.7610128806829,
+   "lon": 13.1326488500102,
+   "da": "Fano - Raccordo Per Fossombrone - Senigallia",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.7200160199584,
+   "lon2": 13.1995755557192,
+   "km": 7.1,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
   },
   {
    "id": "aspi954404",
