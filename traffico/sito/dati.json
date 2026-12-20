@@ -1,43 +1,70 @@
 {
- "aggiornato": "2026-12-20T03:58+00:00",
+ "aggiornato": "2026-12-20T04:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (284 cantieri)",
-  "Francia": "ok (200 eventi)",
+  "Autostrade (cantieri)": "ok (283 cantieri)",
+  "Francia": "ok (198 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "abdcb59d06f7adb7",
-   "strada": "A8 Milano-Varese",
-   "testo": "code causa incidente dalle 04:55 del 20 dicembre 2026 tra Svincolo Solbiate Arno e Svincolo Castronno in direzione Varese",
+   "id": "f2a4b2a6bbaf4cea",
+   "strada": "TG-CT Tangenziale Di Catania",
+   "testo": "traffico rallentato causa incidente a Svincolo Gravina in direzione Svincolo Catania Centro-S.Gregorio-A18 Diramazione",
    "tipo": "incidente",
-   "quando": "2026-12-20T03:57:00Z",
-   "lat": 45.71596,
-   "lon": 8.8089,
-   "da": "Solbiate Arno",
-   "lat2": 45.75644,
-   "lon2": 8.80875,
-   "a": "Castronno",
-   "km": 5.4,
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
+   "quando": "2026-12-20T04:11:00Z",
+   "lat": 37.54946,
+   "lon": 15.06608,
+   "da": "Gravina",
+   "dirlat": 41.1641518,
+   "dirlon": 15.296459,
+   "dir": "A18 Diramazione"
   },
   {
-   "id": "e6a4bf04e7edcc53",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "veicolo contromano a Svincolo SP44 Milano-Meda: Lentate-Bruzzano in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "id": "fc6ff5f0fa232234",
+   "strada": "SS162 Della Valle Caudina",
+   "testo": "incidente a Incrocio Asse Mediano A1 Milano-Napoli in direzione Incrocio Lago Di Patria - SS7 Quater Via Domiziana",
+   "tipo": "incidente",
+   "quando": "2026-12-20T04:11:00Z"
+  },
+  {
+   "id": "37cde42da46e6d74",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 05:03 alle 05:48 del 20 dicembre 2026 tra Svincolo Rapallo e Svincolo Recco in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-20T04:05:00Z",
+   "lat": 44.35961,
+   "lon": 9.20682,
+   "da": "Rapallo",
+   "lat2": 44.37668,
+   "lon2": 9.14547,
+   "a": "Recco",
+   "km": 6.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "26dc61955c50e165",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "veicolo fermo o in avaria dalle 04:47 del 20 dicembre 2026 tra Svincolo 10 Zona Industriale Roveri e Svincolo 9 San Donato in direzione autostrada Milano-Napoli",
    "tipo": "altro",
-   "quando": "2026-12-20T03:56:00Z"
+   "quando": "2026-12-20T04:05:00Z",
+   "lat2": 44.4920228,
+   "lon2": 11.3737911,
+   "a": "9 San Donato",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "1ec75843557217eb",
    "strada": "A8 Milano-Varese",
    "testo": "incidente dalle 04:39 del 20 dicembre 2026 tra Svincolo Solbiate Arno e Svincolo Castronno in direzione Varese",
    "tipo": "incidente",
-   "quando": "2026-12-20T03:52:00Z",
+   "quando": "2026-12-20T04:00:00Z",
    "lat": 45.71596,
    "lon": 8.8089,
    "da": "Solbiate Arno",
@@ -48,6 +75,45 @@
    "dirlat": 45.8399103,
    "dirlon": 8.754179,
    "dir": "Varese"
+  },
+  {
+   "id": "6200f8d219a12ad0",
+   "strada": "A4 Milano-Brescia",
+   "testo": "pedoni dalle 04:58 del 20 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A8(milano V.Le Certosa) e Svincolo Cormano in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-20T04:00:00Z",
+   "lat2": 45.5381,
+   "lon2": 9.16661,
+   "a": "Cormano",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "bf766be3eabadbd4",
+   "strada": "SS7 Via Appia",
+   "testo": "traffico rallentato a Incrocio Matera in direzione Incrocio Brindisi - SS16 Adriatica",
+   "tipo": "code",
+   "quando": "2026-12-20T03:59:00Z",
+   "lat": 41.08709,
+   "lon": 15.59638,
+   "da": "Matera",
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "77b85a7975047ada",
+   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
+   "testo": "incidente dalle 04:57 del 20 dicembre 2026 tra Svincolo Gello - Allacciamento Fi-Pi-Li per Livorno e Svincolo Cascina in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-12-20T03:58:00Z",
+   "lat2": 43.66684,
+   "lon2": 10.52943,
+   "a": "Cascina",
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
   },
   {
    "id": "7a336f3a0387cbfe",
@@ -59,20 +125,6 @@
    "lon2": 9.3365387,
    "a": "Montespluga",
    "indicativo": true
-  },
-  {
-   "id": "26dc61955c50e165",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "veicolo fermo o in avaria dalle 04:47 del 20 dicembre 2026 tra Svincolo 10 Zona Industriale Roveri e Svincolo 9 San Donato in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-20T03:49:00Z",
-   "lat2": 44.4920228,
-   "lon2": 11.3737911,
-   "a": "9 San Donato",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "5039b67522ca5eca",
@@ -152,23 +204,6 @@
    "testo": "tratto chiuso causa misure di sicurezza tra Incrocio Latte - SS1 Aurelia e Incrocio Ponte S.Ludovico/Confine Con La Francia",
    "tipo": "chiusura",
    "quando": "2026-12-20T03:42:00Z"
-  },
-  {
-   "id": "08da477d637eb761",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 04:27 del 20 dicembre 2026 tra Svincolo Seriate e Svincolo Bergamo in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-20T03:40:00Z",
-   "lat": 45.65439,
-   "lon": 9.75478,
-   "da": "Seriate",
-   "lat2": 45.73836,
-   "lon2": 9.75989,
-   "a": "Bergamo",
-   "km": 11.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "23b9b47eb7c150a7",
@@ -350,23 +385,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "b3f02a118091b62f",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada dalle 04:12 del 20 dicembre 2026 tra Svincolo Busalla e Svincolo Ronco Scrivia in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-20T03:14:00Z",
-   "lat": 44.5683,
-   "lon": 8.95061,
-   "da": "Busalla",
-   "lat2": 44.60227,
-   "lon2": 8.95115,
-   "a": "Ronco Scrivia",
-   "km": 4.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "b2c5a108f26c62f0",
    "strada": "SS45 Di Val Di Trebbia",
    "testo": "tratto chiuso causa presenza di alberi sulla carreggiata tra Incrocio Torriglia e Incrocio Montebruno",
@@ -433,19 +451,6 @@
    "lon2": 6.86636,
    "a": "Salbertrand",
    "km": 22.8
-  },
-  {
-   "id": "fadbc25c85eb9463",
-   "strada": "A90-GRA Salaria-Casilina",
-   "testo": "incidente a Area di servizio Settebagni in direzione Salaria",
-   "tipo": "incidente",
-   "quando": "2026-12-20T03:07:00Z",
-   "lat": 42.01824,
-   "lon": 12.52988,
-   "da": "Settebagni",
-   "dirlat": 42.9126816,
-   "dirlon": 13.8853522,
-   "dir": "Salaria"
   },
   {
    "id": "e5c53eb996e7e75a",
@@ -527,13 +532,6 @@
    "a": "Liscate"
   },
   {
-   "id": "7be867938f38aa5a",
-   "strada": "SS162 Della Valle Caudina",
-   "testo": "traffico rallentato causa incidente a Incrocio Asse Mediano A1 Milano-Napoli in direzione Incrocio Lago Di Patria - SS7 Quater Via Domiziana",
-   "tipo": "incidente",
-   "quando": "2026-12-20T02:53:00Z"
-  },
-  {
    "id": "644e2c2c96bab31d",
    "strada": "A6 Torino-Savona",
    "testo": "lavori tra 3,1 km prima di Svincolo Millesimo e 11,1 km dopo Svincolo Ceva in direzione Torino",
@@ -559,16 +557,6 @@
    "lat": 44.3651,
    "lon": 8.19741,
    "da": "Millesimo"
-  },
-  {
-   "id": "8cc2a9fb23f3de92",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia a banchi dalle 03:42 del 20 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Bologna San Lazzaro",
-   "tipo": "meteo",
-   "quando": "2026-12-20T02:43:00Z",
-   "lat2": 44.48067,
-   "lon2": 11.43326,
-   "a": "Bologna San Lazzaro"
   },
   {
    "id": "5f104fdbeac9d513",
@@ -847,36 +835,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "3311130efe9b8cbe",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "tratto chiuso causa lavori dalle 23:01 del 19 alle 06:00 del 20 dicembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T22:02:00Z",
-   "lat": 44.37668,
-   "lon": 9.14547,
-   "da": "Recco",
-   "lat2": 44.39564,
-   "lon2": 9.01026,
-   "a": "Genova Nervi",
-   "km": 13.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "ef4e0d23dd8a225a",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "area di servizio chiusa causa tratto chiuso dalle 23:01 del 19 alle 06:00 del 20 dicembre 2026 a Area di servizio Sant Ilario in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T22:02:00Z",
-   "lat": 44.39284,
-   "lon": 9.04663,
-   "da": "Sant Ilario",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "7d4661250c391ca9",
@@ -1219,11 +1177,39 @@
    "a": "Courmayeur Sud"
   },
   {
+   "id": "6b2a56b677fcbdeb",
+   "strada": "A7 Raccordo Bereguardo-Pavia",
+   "testo": "pioggia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
+   "tipo": "meteo",
+   "quando": "2026-12-19T16:24:00Z",
+   "lat2": 45.1862964,
+   "lon2": 9.2083602,
+   "a": "Tangenziale Di Pavia",
+   "indicativo": true
+  },
+  {
    "id": "40c331fa87a737a8",
    "strada": "TG-PV Tangenziale Di Pavia",
    "testo": "pioggia tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
    "tipo": "meteo",
    "quando": "2026-12-19T16:24:00Z"
+  },
+  {
+   "id": "82257e4721ce8d71",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "pioggia tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "meteo",
+   "quando": "2026-12-19T16:20:00Z",
+   "lat": 45.34132,
+   "lon": 9.32065,
+   "da": "Tangenziale Est Di Milano"
+  },
+  {
+   "id": "ffdcb3d523b4a4b1",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Usmate-Velate Sud: Carnate-Paderno",
+   "tipo": "meteo",
+   "quando": "2026-12-19T16:01:00Z"
   },
   {
    "id": "aspi557381",
@@ -6630,27 +6616,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "aspi1013745",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Rapallo - Recco (dal km 24.2 al km 22.8) in direzione Genova: corsia unica (galleria altri interventi), limite 60 km/h · dal 19/12 22:00 al 20/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-19T21:00+00:00",
-   "fine": "2026-12-20T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3693507395391,
-   "lon": 9.15760542772441,
-   "da": "Rapallo - Recco",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3767207195813,
-   "lon2": 9.1453544307042,
-   "km": 1.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi49471800",
    "strada": "A12 Genova-Roma (Autostrade)",
    "testo": "cantiere tra Svincolo Di Civitavecchia Nord - Svincolo Ss.1 Aurelia (dal km 64.6 al km 65.3) in direzione Ss1 Aurelia: corsia unica (cavalcavia), limite 40 km/h · dal 29/11 22:00 al 23/12 22:00",
@@ -9390,32 +9355,6 @@
    "fine": "",
    "lat": 45.69349,
    "lon": 4.84372,
-   "paese": "Francia"
-  },
-  {
-   "id": "d0a9e2e602872766",
-   "strada": "N19 (Francia)",
-   "testo": "incidente dalle 03:37 del 20 dicembre 2026 alle 05:00 del 20 dicembre 2026 · 267 m a ovest di Héricourt · Direzione Delle - Suisse (da Paris)",
-   "tipo": "incidente",
-   "quando": "2026-12-20T04:13:22.420+01:00",
-   "corsie": "",
-   "inizio": "2026-12-20T03:37:00+01:00",
-   "fine": "2026-12-20T05:00:00+01:00",
-   "lat": 47.58689,
-   "lon": 6.73705,
-   "paese": "Francia"
-  },
-  {
-   "id": "0e939bfcc63128b3",
-   "strada": "N19 (Francia)",
-   "testo": "lavori dalle 04:12 del 20 dicembre 2026 alle 05:00 del 20 dicembre 2026 · Corsia chiusa a destra · 267 m a ovest di Héricourt · Direzione Delle - Suisse (da Paris)",
-   "tipo": "lavori",
-   "quando": "2026-12-20T04:13:22.420+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-20T04:12:00+01:00",
-   "fine": "2026-12-20T05:00:00+01:00",
-   "lat": 47.58689,
-   "lon": 6.73705,
    "paese": "Francia"
   },
   {
