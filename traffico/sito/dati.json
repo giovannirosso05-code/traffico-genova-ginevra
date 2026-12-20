@@ -1,36 +1,33 @@
 {
- "aggiornato": "2026-12-20T10:51+00:00",
+ "aggiornato": "2026-12-20T10:56+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (280 cantieri)",
+  "Autostrade (cantieri)": "ok (281 cantieri)",
   "Francia": "ok (213 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "35ad0096a40e55fd",
-   "strada": "Tangenziale Est (RM)",
-   "testo": "traffico rallentato, lavori, riduzione di carreggiata tra Incrocio Uscita Corso di Francia e Incrocio Galleria Giovanni XXIII in direzione Incrocio Piazzale degli Eroi",
-   "tipo": "lavori",
-   "quando": "2026-12-20T10:49:00Z",
-   "lat": 45.07154,
-   "lon": 7.54604,
-   "da": "Corso di Francia"
+   "id": "9b9116f1eeccefd3",
+   "strada": "R00 Raccordo Siena-Firenze",
+   "testo": "traffico rallentato causa veicolo in avaria a Svincolo San Donato (Direzione Firenze) in direzione Firenze",
+   "tipo": "code",
+   "quando": "2026-12-20T10:55:00Z"
   },
   {
-   "id": "363f8b33d19f3ccc",
-   "strada": "SS16 Adriatica",
-   "testo": "traffico rallentato causa materiali dispersi a Incrocio Variante Di Cozze in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
-   "tipo": "code",
-   "quando": "2026-12-20T10:49:00Z"
+   "id": "8f5f690b198bc237",
+   "strada": "R32 Raccordo Viterbo-Terni (rato)",
+   "testo": "traffico bloccato causa incidente a Svincolo Nera Montoro-SS204 Ortana in direzione Terni (rato)",
+   "tipo": "incidente",
+   "quando": "2026-12-20T10:55:00Z"
   },
   {
    "id": "242641296456ecd6",
    "strada": "A1 Roma-Napoli",
    "testo": "veicolo fermo o in avaria dalle 11:46 del 20 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
    "tipo": "altro",
-   "quando": "2026-12-20T10:48:00Z",
+   "quando": "2026-12-20T10:55:00Z",
    "lat": 41.54494,
    "lon": 13.48605,
    "da": "Ceprano",
@@ -47,7 +44,7 @@
    "strada": "A14 Pescara-Bari",
    "testo": "veicolo fermo o in avaria dalle 11:43 del 20 dicembre 2026 tra Svincolo Ortona e Svincolo Pescara Sud-Francavilla in direzione Pescara",
    "tipo": "altro",
-   "quando": "2026-12-20T10:48:00Z",
+   "quando": "2026-12-20T10:55:00Z",
    "lat": 42.32894,
    "lon": 14.38399,
    "da": "Ortona",
@@ -60,21 +57,181 @@
    "dir": "Pescara"
   },
   {
-   "id": "82b5fb07a8376ba1",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa veicolo fermo o in avaria dalle 10:20 del 20 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Firenze Sud in direzione Firenze",
-   "tipo": "code",
-   "quando": "2026-12-20T10:46:00Z",
-   "lat": 43.66408,
-   "lon": 11.45984,
-   "da": "Incisa - Reggello",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 19.7,
+   "id": "0ce74f62d04c448c",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "mancanza di carburante a Area di servizio Castagnolo in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:55:00Z",
+   "lat": 43.67072,
+   "lon": 10.35671,
+   "da": "Castagnolo",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "d98d3906465fecbd",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "nebbia dalle 11:53 del 20 dicembre 2026 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
+   "tipo": "meteo",
+   "quando": "2026-12-20T10:54:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud"
+  },
+  {
+   "id": "e6dcbc2e18c4e4d9",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 11:52 del 20 dicembre 2026 tra Svincolo Carpugnino e Svincolo Baveno in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:54:00Z",
+   "lat": 45.85493,
+   "lon": 8.53647,
+   "da": "Carpugnino",
+   "lat2": 45.91456,
+   "lon2": 8.48516,
+   "a": "Baveno",
+   "km": 9.3,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "fef1259b5796361f",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 11:53 del 20 dicembre 2026 tra Svincolo Casalpusterlengo - Ospedaletto Lodigiano e Svincolo Piacenza Nord in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:54:00Z",
+   "lat": 45.1799711,
+   "lon": 9.5793471,
+   "da": "Casalpusterlengo - Ospedaletto Lodigiano",
+   "lat2": 45.03488,
+   "lon2": 9.13096,
+   "a": "Piacenza Nord",
+   "km": 46.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "4ca3d93d2c8e6d41",
+   "strada": "A1 Milano-Bologna",
+   "testo": "ripristino incidente dalle 11:51 del 20 dicembre 2026 tra Svincolo Lodi e Svincolo Casalpusterlengo - Ospedaletto Lodigiano in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-20T10:54:00Z",
+   "lat": 45.2753,
+   "lon": 9.44963,
+   "da": "Lodi",
+   "lat2": 45.1799711,
+   "lon2": 9.5793471,
+   "a": "Casalpusterlengo - Ospedaletto Lodigiano",
+   "km": 17.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "055469693c65e0b3",
+   "strada": "SS7 Via Appia",
+   "testo": "materiali dispersi a Incrocio Francavilla Fontana - SS603 S.Giorgio Jonico in direzione Incrocio Brindisi - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:53:00Z"
+  },
+  {
+   "id": "016f65dd3e1ec61c",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 11:51 del 20 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:53:00Z",
+   "lat2": 44.50584,
+   "lon2": 8.70467,
+   "a": "Masone",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "64fbe6fcdd840f97",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 11:51 del 20 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Prato Est in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:53:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest",
+   "lat2": 43.85342,
+   "lon2": 11.11794,
+   "a": "Prato Est",
+   "km": 8.8,
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
+  },
+  {
+   "id": "d780754a8bf4f373",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "pioggia tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
+   "tipo": "meteo",
+   "quando": "2026-12-20T10:53:00Z"
+  },
+  {
+   "id": "68269e73ae1b772c",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "veicolo fermo o in avaria dalle 11:51 del 20 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 4 Aeroporto Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:52:00Z",
+   "lat": 44.5204686,
+   "lon": 11.3228727,
+   "da": "5 Bologna Quartiere Lame",
+   "lat2": 44.5279219,
+   "lon2": 11.2868595,
+   "a": "4 Aeroporto Bologna Borgo Panigale",
+   "indicativo": true,
+   "km": 3.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "3ff841e1b9922b64",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "perdita di carico dalle 11:51 del 20 dicembre 2026 tra Svincolo Lastra A Signa e Svincolo Firenze Scandicci in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:52:00Z",
+   "lat": 43.7694,
+   "lon": 11.1266,
+   "da": "Lastra A Signa",
+   "lat2": 43.77747,
+   "lon2": 11.16126,
+   "a": "Firenze Scandicci",
+   "km": 3.5,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "3a9e0ab11f27cf3c",
+   "strada": "SS640 Di Porto Empedocle",
+   "testo": "veicolo in avaria a Incrocio Staz. Di S.Cataldo in direzione Incrocio Porto Empedocle",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:51:00Z"
+  },
+  {
+   "id": "35ad0096a40e55fd",
+   "strada": "Tangenziale Est (RM)",
+   "testo": "traffico rallentato, lavori, riduzione di carreggiata tra Incrocio Uscita Corso di Francia e Incrocio Galleria Giovanni XXIII in direzione Incrocio Piazzale degli Eroi",
+   "tipo": "lavori",
+   "quando": "2026-12-20T10:49:00Z",
+   "lat": 45.07154,
+   "lon": 7.54604,
+   "da": "Corso di Francia"
+  },
+  {
+   "id": "363f8b33d19f3ccc",
+   "strada": "SS16 Adriatica",
+   "testo": "traffico rallentato causa materiali dispersi a Incrocio Variante Di Cozze in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
+   "tipo": "code",
+   "quando": "2026-12-20T10:49:00Z"
   },
   {
    "id": "d0e6dd5ef4399cb3",
@@ -122,23 +279,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "13520a9fe3057e03",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicoli scortati per maltempo causa incidente dalle 11:42 del 20 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "incidente",
-   "quando": "2026-12-20T10:44:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "58842a082101f6f0",
@@ -203,19 +343,6 @@
    "lon2": 12.56183,
    "a": "Via Fiorentini",
    "km": 2.1
-  },
-  {
-   "id": "6a43fe7449bcd631",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada dalle 11:38 del 20 dicembre 2026 tra Svincolo Bologna Borgo Panigale e Allacciamento A13 Bologna-Padova in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-20T10:40:00Z",
-   "lat": 44.52535,
-   "lon": 11.24702,
-   "da": "Bologna Borgo Panigale",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "a67d4a4b0c2d3c75",
@@ -296,13 +423,6 @@
    "strada": "R00 Raccordo Siena-Firenze",
    "testo": "presenza di alberi sulla carreggiata a Svincolo Poggibonsi (Direzione Firenze) in direzione Firenze",
    "tipo": "altro",
-   "quando": "2026-12-20T10:35:00Z"
-  },
-  {
-   "id": "bad6331b5287695d",
-   "strada": "R32 Raccordo Viterbo-Terni (rato)",
-   "testo": "code causa incidente a Svincolo Nera Montoro-SS204 Ortana in direzione Terni (rato)",
-   "tipo": "incidente",
    "quando": "2026-12-20T10:35:00Z"
   },
   {
@@ -495,19 +615,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "aa8e615d9ac0ae7f",
-   "strada": "A5 Raccordo A4",
-   "testo": "animali morti tra Svincolo Albiano e Allacciamento A5 Torino-Courmayeur in direzione Allacciamento A5 Torino-Courmayeur",
-   "tipo": "altro",
-   "quando": "2026-12-20T10:21:00Z",
-   "lat": 45.42316,
-   "lon": 7.94813,
-   "da": "Albiano",
-   "dirlat": 45.8316548,
-   "dirlon": 6.9461565,
-   "dir": "Courmayeur"
-  },
-  {
    "id": "1a2db68bf6405355",
    "strada": "SS131 Carlo Felice",
    "testo": "traffico rallentato causa fondo stradale dissestato a Incrocio Paulilatino in direzione Incrocio Cagliari",
@@ -555,23 +662,6 @@
    "dir": "Rosignano"
   },
   {
-   "id": "c238727fcb6ae926",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 11:15 del 20 dicembre 2026 tra Svincolo Candela e Svincolo Cerignola in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-20T10:19:00Z",
-   "lat": 41.15044,
-   "lon": 15.52224,
-   "da": "Candela",
-   "lat2": 41.27554,
-   "lon2": 15.86966,
-   "a": "Cerignola",
-   "km": 38.7,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "c83d083bf1dade40",
    "strada": "Genova Via Faliero Vezzani",
    "testo": "presenza di alberi sulla carreggiata a Via Faliero Vezzani",
@@ -610,13 +700,6 @@
    "quando": "2026-12-20T10:07:00Z"
   },
   {
-   "id": "4bbee9b45a83642c",
-   "strada": "SS1 Via Aurelia",
-   "testo": "presenza di alberi sulla carreggiata tra 3,24 km dopo Incrocio Passo Del Bracco e 407 m prima di Incrocio Bracco - Sp35 Moneglia",
-   "tipo": "altro",
-   "quando": "2026-12-20T10:07:00Z"
-  },
-  {
    "id": "5c978aa63e1e6119",
    "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
    "testo": "straripamenti dalle 11:05 del 20 dicembre 2026 a Svincolo Vicarello in direzione Firenze",
@@ -642,19 +725,6 @@
    "testo": "pioggia tra Svincolo Marcallo inizio Mesero e Svincolo Pero - Diramazione Molino Dorino",
    "tipo": "meteo",
    "quando": "2026-12-20T10:02:00Z"
-  },
-  {
-   "id": "a5897d03a4b13de6",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria a Svincolo Berceto in direzione Parma",
-   "tipo": "altro",
-   "quando": "2026-12-20T10:02:00Z",
-   "lat": 44.50691,
-   "lon": 9.9492,
-   "da": "Berceto",
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
   },
   {
    "id": "93e4774f325a04ba",
@@ -816,23 +886,6 @@
    "quando": "2026-12-20T09:31:00Z"
   },
   {
-   "id": "abb3ef5470ed757f",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "veicolo fermo o in avaria dalle 10:28 del 20 dicembre 2026 tra Svincolo Castelletto Ticino e Svincolo Sesto Calende-Vergiate in direzione autostrada Milano-Varese",
-   "tipo": "altro",
-   "quando": "2026-12-20T09:29:00Z",
-   "lat": 45.70075,
-   "lon": 8.60839,
-   "da": "Castelletto Ticino",
-   "lat2": 45.71817,
-   "lon2": 8.66785,
-   "a": "Sesto Calende-Vergiate",
-   "km": 6.0,
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
-  },
-  {
    "id": "cd7fbb91e2b4cdef",
    "strada": "Sannazzaro de  Burgondi Via Roma",
    "testo": "Sannazzaro de Burgondi Via Roma incidente a Via Roma",
@@ -873,23 +926,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "72276172df25a5e7",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 10:14 del 20 dicembre 2026 tra Svincolo Candela e Svincolo Cerignola in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-20T09:15:00Z",
-   "lat": 41.15044,
-   "lon": 15.52224,
-   "da": "Candela",
-   "lat2": 41.27554,
-   "lon2": 15.86966,
-   "a": "Cerignola",
-   "km": 38.7,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "061c0bb37f312f08",
@@ -1157,55 +1193,6 @@
    "lon2": 9.14547,
    "a": "Recco",
    "km": 13.1
-  },
-  {
-   "id": "68c8eab7f1c9633e",
-   "strada": "A24 Roma-Teramo",
-   "testo": "vento forte dalle 08:14 del 20 dicembre 2026 tra Svincolo Tivoli e Svincolo Carsoli-Oricola",
-   "tipo": "meteo",
-   "quando": "2026-12-20T07:15:00Z",
-   "lat": 41.92609,
-   "lon": 12.76793,
-   "da": "Tivoli",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 35.9
-  },
-  {
-   "id": "3516101e503b11d8",
-   "strada": "SS586 Della Valle Dell aveto",
-   "testo": "corsia chiusa causa presenza di alberi sulla carreggiata a Incrocio Carasco - SS225 Della Fontanabuona",
-   "tipo": "chiusura",
-   "quando": "2026-12-20T07:07:00Z",
-   "lat": 44.3546068,
-   "lon": 9.3432499,
-   "da": "Carasco - SS225 Della Fontanabuona",
-   "indicativo": true
-  },
-  {
-   "id": "6501617cb4e5ace8",
-   "strada": "SS27 Del Gran San Bernardo",
-   "testo": "neve tra 4,829 km dopo Incrocio Gignod e 10,86 km prima di Incrocio Gran S.Bernardo/Confine Con La Svizzera",
-   "tipo": "meteo",
-   "quando": "2026-12-20T06:59:00Z"
-  },
-  {
-   "id": "c953a4398b2009cc",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "straripamenti causa pioggia dalle 02:16 del 20 dicembre 2026 tra Svincolo Celle Ligure e Svincolo Varazze in direzione Genova",
-   "tipo": "meteo",
-   "quando": "2026-12-20T06:59:00Z",
-   "lat": 44.34923,
-   "lon": 8.55365,
-   "da": "Celle Ligure",
-   "lat2": 44.36659,
-   "lon2": 8.60075,
-   "a": "Varazze",
-   "km": 5.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi557381",
@@ -6169,6 +6156,27 @@
    "dirlat": 44.2472592,
    "dirlon": 7.5206967,
    "dir": "Monte Bianco"
+  },
+  {
+   "id": "aspi969535",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Lodi - Casalpusterlengo (dal km 23.0 al km 24.5) in direzione Napoli: riduzione a 2 corsie (ripristino urgente x incidente), limite 90 km/h · dal 20/12 11:50 al 20/12 20:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-20T10:50+00:00",
+   "fine": "2026-12-20T19:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 45.2744163612571,
+   "lon": 9.45085920985519,
+   "da": "Lodi - Casalpusterlengo",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.2669434571696,
+   "lon2": 9.46192229091336,
+   "km": 1.5,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi528659",
