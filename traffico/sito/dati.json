@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T05:16+00:00",
+ "aggiornato": "2026-12-20T05:20+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,11 +9,21 @@
  },
  "eventi": [
   {
+   "id": "14bb7415064d5502",
+   "strada": "SS28 Del Colle Di Nava",
+   "testo": "incidente a Incrocio Imperia",
+   "tipo": "incidente",
+   "quando": "2026-12-20T05:19:00Z",
+   "lat": 43.87841,
+   "lon": 7.99771,
+   "da": "Imperia"
+  },
+  {
    "id": "5af8211b16b00111",
    "strada": "A12 Genova-Rosignano",
    "testo": "incidente dalle 05:43 del 20 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Recco in direzione Livorno",
    "tipo": "incidente",
-   "quando": "2026-12-20T05:15:00Z",
+   "quando": "2026-12-20T05:19:00Z",
    "lat": 44.39564,
    "lon": 9.01026,
    "da": "Genova Nervi",
@@ -24,6 +34,44 @@
    "dirlat": 42.7902379,
    "dirlon": 10.3402239,
    "dir": "Livorno"
+  },
+  {
+   "id": "6779191414afe220",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Allacciamento A12 Genova-Rosignano",
+   "tipo": "meteo",
+   "quando": "2026-12-20T05:18:00Z"
+  },
+  {
+   "id": "8e904008108b5da6",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "corsia chiusa causa presenza di alberi sulla carreggiata tra 6,462 km dopo Incrocio Torriglia e 2,477 km prima di Incrocio Montebruno",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T05:17:00Z"
+  },
+  {
+   "id": "55ae470f2122697b",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 06:16 del 20 dicembre 2026 tra Svincolo Entrata Courmayeur Sud e Svincolo Morgex (entrata Direzione Sud) in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-20T05:17:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "80fc398c7a4f5d36",
+   "strada": "T2-TRF SB. Traforo Del Gran S.Bernardo",
+   "testo": "neve tra Svincolo Cerisey - SS27 e Svincolo Inizio Traforo",
+   "tipo": "meteo",
+   "quando": "2026-12-20T05:17:00Z",
+   "lat": 45.818024,
+   "lon": 7.2342717,
+   "da": "Cerisey - SS27",
+   "indicativo": true
   },
   {
    "id": "ddac079210a33891",
@@ -143,20 +191,6 @@
    "dirlat": 44.238366,
    "dirlon": 9.6912326,
    "dir": "La Spezia"
-  },
-  {
-   "id": "7dcd922b388fcf33",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "pioggia tra Svincolo Fornovo e Svincolo Aulla",
-   "tipo": "meteo",
-   "quando": "2026-12-20T05:01:00Z",
-   "lat": 44.69476,
-   "lon": 10.08696,
-   "da": "Fornovo",
-   "lat2": 44.2201,
-   "lon2": 9.95831,
-   "a": "Aulla",
-   "km": 64.5
   },
   {
    "id": "6df298f65a41e8de",
@@ -280,40 +314,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "096a4a916e20f547",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 05:41 del 20 dicembre 2026 tra Svincolo San Vittore e Svincolo Cassino in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-20T04:47:00Z",
-   "lat": 41.43389,
-   "lon": 13.89468,
-   "da": "San Vittore",
-   "lat2": 41.45947,
-   "lon2": 13.79302,
-   "a": "Cassino",
-   "km": 10.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "00aee762b1ac6cad",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "perdita di carico causa perdita accidentale dalle 05:43 del 20 dicembre 2026 tra Svincolo Rimini Nord e Svincolo Rimini Sud in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-20T04:45:00Z",
-   "lat": 44.08676,
-   "lon": 12.46875,
-   "da": "Rimini Nord",
-   "lat2": 44.03793,
-   "lon2": 12.5659,
-   "a": "Rimini Sud",
-   "km": 11.4,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "21337ee94e5ed583",
    "strada": "SS107 Silana Crotonese",
    "testo": "materiali dispersi a Incrocio S.Fili",
@@ -418,16 +418,6 @@
    "lon2": 12.53798,
    "a": "Montecastrilli",
    "km": 5.4
-  },
-  {
-   "id": "9d55ff7495c140af",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Fornovo",
-   "tipo": "meteo",
-   "quando": "2026-12-20T04:13:00Z",
-   "lat2": 44.69476,
-   "lon2": 10.08696,
-   "a": "Fornovo"
   },
   {
    "id": "bf766be3eabadbd4",
@@ -739,17 +729,6 @@
    "lon2": 13.65995,
    "a": "Colledara-San Gabriele",
    "km": 21.0
-  },
-  {
-   "id": "80fc398c7a4f5d36",
-   "strada": "T2-TRF SB. Traforo Del Gran S.Bernardo",
-   "testo": "neve tra Svincolo Cerisey - SS27 e Svincolo Inizio Traforo",
-   "tipo": "meteo",
-   "quando": "2026-12-20T01:08:00Z",
-   "lat": 45.818024,
-   "lon": 7.2342717,
-   "da": "Cerisey - SS27",
-   "indicativo": true
   },
   {
    "id": "75f801d9f34cb16d",
