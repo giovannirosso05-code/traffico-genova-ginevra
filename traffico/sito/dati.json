@@ -1,19 +1,32 @@
 {
- "aggiornato": "2026-12-20T13:46+00:00",
+ "aggiornato": "2026-12-20T14:01+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (281 cantieri)",
+  "Autostrade (cantieri)": "ok (282 cantieri)",
   "Francia": "ok (220 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
+   "id": "85f627b5f2337d6f",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "perdita di carico dalle 14:59 del 20 dicembre 2026 tra Allacciamento A21 Torino-Piacenza-Brescia e Svincolo Casale Monferrato Sud in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-20T14:00:00Z",
+   "lat2": 45.12879,
+   "lon2": 8.48688,
+   "a": "Casale Monferrato Sud",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
    "id": "6556151220192863",
    "strada": "TG-BO Tangenziale Di Bologna",
    "testo": "incidente dalle 14:43 del 20 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 4 Aeroporto Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
    "tipo": "incidente",
-   "quando": "2026-12-20T13:45:00Z",
+   "quando": "2026-12-20T14:00:00Z",
    "lat": 44.5204686,
    "lon": 11.3228727,
    "da": "5 Bologna Quartiere Lame",
@@ -25,6 +38,179 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
+  },
+  {
+   "id": "2f929f14ca46ba9a",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "incidente dalle 14:54 del 20 dicembre 2026 tra Svincolo Genova Pegli e Svincolo Genova Voltri in direzione Ventimiglia",
+   "tipo": "incidente",
+   "quando": "2026-12-20T13:58:00Z",
+   "lat": 44.42974,
+   "lon": 8.8215,
+   "da": "Genova Pegli",
+   "lat2": 44.40726,
+   "lon2": 8.9338624,
+   "a": "Genova Voltri",
+   "indicativo": true,
+   "km": 11.1,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "c166f0221276bf8b",
+   "strada": "A1 Milano-Bologna",
+   "testo": "pedoni dalle 14:57 del 20 dicembre 2026 tra Svincolo Casalpusterlengo - Ospedaletto Lodigiano e Svincolo Piacenza Nord in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-20T13:58:00Z",
+   "lat": 45.1799711,
+   "lon": 9.5793471,
+   "da": "Casalpusterlengo - Ospedaletto Lodigiano",
+   "lat2": 45.03488,
+   "lon2": 9.13096,
+   "a": "Piacenza Nord",
+   "km": 46.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "07763727feb2f876",
+   "strada": "A1 Firenze-Roma",
+   "testo": "temporale dalle 14:53 del 20 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord",
+   "tipo": "altro",
+   "quando": "2026-12-20T13:55:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 15.7
+  },
+  {
+   "id": "763ef428618d805c",
+   "strada": "Roma Viale Angelico",
+   "testo": "incidente traffico rallentato a Viale Giuseppe Mazzini",
+   "tipo": "incidente",
+   "quando": "2026-12-20T13:54:00Z"
+  },
+  {
+   "id": "d47cb4dcc217a6d3",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 14:51 del 20 dicembre 2026 tra Svincolo Genova Aeroporto e Svincolo Genova Pegli in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-20T13:53:00Z",
+   "lat": 44.42433,
+   "lon": 8.86752,
+   "da": "Genova Aeroporto",
+   "lat2": 44.42974,
+   "lon2": 8.8215,
+   "a": "Genova Pegli",
+   "km": 4.4,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "18c02810477201b1",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "code causa incidente dalle 14:45 del 20 dicembre 2026 tra Svincolo Genova Pegli e Svincolo Genova Aeroporto in direzione Genova",
+   "tipo": "incidente",
+   "quando": "2026-12-20T13:53:00Z",
+   "lat": 44.42974,
+   "lon": 8.8215,
+   "da": "Genova Pegli",
+   "lat2": 44.42433,
+   "lon2": 8.86752,
+   "a": "Genova Aeroporto",
+   "km": 4.4,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "bf17b70ae2d6c045",
+   "strada": "A1 Roma-Napoli",
+   "testo": "vento forte dalle 14:51 del 20 dicembre 2026 tra Barriera Di Napoli Nord e Svincolo Asse Mediano",
+   "tipo": "meteo",
+   "quando": "2026-12-20T13:53:00Z",
+   "lat": 41.02763,
+   "lon": 14.32127,
+   "da": "Napoli Nord",
+   "lat2": 40.93162,
+   "lon2": 14.05343,
+   "a": "Asse Mediano",
+   "km": 29.9
+  },
+  {
+   "id": "86f468cfb7c06658",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "code causa incidente dalle 14:51 del 20 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 4 Aeroporto Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-20T13:53:00Z",
+   "lat": 44.5204686,
+   "lon": 11.3228727,
+   "da": "5 Bologna Quartiere Lame",
+   "lat2": 44.5279219,
+   "lon2": 11.2868595,
+   "a": "4 Aeroporto Bologna Borgo Panigale",
+   "indicativo": true,
+   "km": 3.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "12797b94aa931f4e",
+   "strada": "SS113 Settentrionale Sicula",
+   "testo": "materiali dispersi a Incrocio Acquedolci",
+   "tipo": "altro",
+   "quando": "2026-12-20T13:51:00Z"
+  },
+  {
+   "id": "3aeb098f1eed5e99",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "veicolo fermo o in avaria dalle 14:50 del 20 dicembre 2026 tra Allacciamento A90-GRA e Svincolo Settebagni in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-20T13:51:00Z",
+   "lat2": 42.01824,
+   "lon2": 12.52988,
+   "a": "Settebagni",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "07cdcf84bef99b3e",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Sonico in direzione Incrocio Bolzano - SS38 Dello Stelvio",
+   "tipo": "code",
+   "quando": "2026-12-20T13:47:00Z"
+  },
+  {
+   "id": "5ef7bb8aa8806abf",
+   "strada": "SS113 Settentrionale Sicula",
+   "testo": "materiali dispersi a Incrocio Castel Di Tusa in direzione Incrocio Trapani - SS115 Sud Occidentale Sicula",
+   "tipo": "altro",
+   "quando": "2026-12-20T13:47:00Z"
+  },
+  {
+   "id": "7a473fc9d02fb7cd",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "incidente dalle 14:44 del 20 dicembre 2026 tra Svincolo Genova Pegli e Svincolo Genova Aeroporto in direzione Genova",
+   "tipo": "incidente",
+   "quando": "2026-12-20T13:46:00Z",
+   "lat": 44.42974,
+   "lon": 8.8215,
+   "da": "Genova Pegli",
+   "lat2": 44.42433,
+   "lon2": 8.86752,
+   "a": "Genova Aeroporto",
+   "km": 4.4,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
   },
   {
    "id": "4b1db9fa626d0400",
@@ -44,31 +230,11 @@
    "a": "Arenzano"
   },
   {
-   "id": "db3f714b4de656f6",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "incidente dalle 14:41 del 20 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Arenzano in direzione Ventimiglia",
-   "tipo": "incidente",
-   "quando": "2026-12-20T13:43:00Z",
-   "lat2": 44.40006,
-   "lon2": 8.66522,
-   "a": "Arenzano",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "b1c4296053084d68",
    "strada": "SS131 Carlo Felice",
    "testo": "corsia chiusa causa incidente a Incrocio Codrongianos - SS597 Di Logudoro in direzione Incrocio Porto Torres",
    "tipo": "chiusura",
    "quando": "2026-12-20T13:41:00Z"
-  },
-  {
-   "id": "ab7e0f1b09a76e29",
-   "strada": "A4 Torino-Milano",
-   "testo": "incidente a Allacciamento Nodo di Pero in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-20T13:40:00Z"
   },
   {
    "id": "64fc85559faab73a",
@@ -130,13 +296,6 @@
    "lat2": 43.89912,
    "lon2": 12.84169,
    "a": "Pesaro-Urbino"
-  },
-  {
-   "id": "a5d76343d528087e",
-   "strada": "Roma Viale Angelico",
-   "testo": "incidente a Viale Giuseppe Mazzini",
-   "tipo": "incidente",
-   "quando": "2026-12-20T13:36:00Z"
   },
   {
    "id": "4bd869413856cb8e",
@@ -251,23 +410,6 @@
    "quando": "2026-12-20T13:30:00Z"
   },
   {
-   "id": "c40978f715c71905",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa ripristino incidente dalle 14:28 del 20 dicembre 2026 tra Svincolo Lodi e Svincolo Casalpusterlengo - Ospedaletto Lodigiano in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-20T13:29:00Z",
-   "lat": 45.2753,
-   "lon": 9.44963,
-   "da": "Lodi",
-   "lat2": 45.1799711,
-   "lon2": 9.5793471,
-   "a": "Casalpusterlengo - Ospedaletto Lodigiano",
-   "km": 17.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "efa30ae2aa549859",
    "strada": "A1 Roma-Napoli",
    "testo": "incidente dalle 14:04 del 20 dicembre 2026 tra Allacciamento A3 Napoli-Salerno e Svincolo Centro Direzionale in direzione Roma",
@@ -353,36 +495,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "969cbfd29c01ee0c",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 14:08 del 20 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-20T13:19:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
-   "id": "7194d46758c06d9d",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 14:18 del 20 dicembre 2026 tra Svincolo Occhiobello e Svincolo Ferrara Nord in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-20T13:19:00Z",
-   "lat": 44.92331,
-   "lon": 11.59147,
-   "da": "Occhiobello",
-   "lat2": 44.86831,
-   "lon2": 11.56993,
-   "a": "Ferrara Nord",
-   "km": 7.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "8f903065704eea4f",
    "strada": "SS42 Del Tonale E Della Mendola",
    "testo": "lavori di manutenzione a Incrocio Cividate Camuno",
@@ -442,23 +554,6 @@
    "quando": "2026-12-20T13:16:00Z"
   },
   {
-   "id": "1f2c20e8b941bec4",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 14:12 del 20 dicembre 2026 tra Svincolo Grottaminarda e Svincolo Vallata in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-20T13:16:00Z",
-   "lat": 41.06379,
-   "lon": 15.0608,
-   "da": "Grottaminarda",
-   "lat2": 41.06067,
-   "lon2": 15.28744,
-   "a": "Vallata",
-   "km": 22.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "87a04296ea4351a0",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 14:04 del 20 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
@@ -510,23 +605,6 @@
    "testo": "fondo stradale dissestato a Via Alessandro Algardi",
    "tipo": "altro",
    "quando": "2026-12-20T13:13:00Z"
-  },
-  {
-   "id": "51ef3d17e4e18d38",
-   "strada": "A13 Bologna-Padova",
-   "testo": "incidente dalle 14:00 del 20 dicembre 2026 tra Svincolo Ferrara Nord e Svincolo Ferrara Sud in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-20T13:06:00Z",
-   "lat": 44.86831,
-   "lon": 11.56993,
-   "da": "Ferrara Nord",
-   "lat2": 44.79482,
-   "lon2": 11.55278,
-   "a": "Ferrara Sud",
-   "km": 9.9,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "f224e32a9acfe455",
@@ -664,19 +742,6 @@
    "quando": "2026-12-20T12:51:00Z"
   },
   {
-   "id": "c7a45ba1a6178bd2",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada dalle 13:22 del 20 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Ferrara Sud in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-20T12:51:00Z",
-   "lat2": 44.79482,
-   "lon2": 11.55278,
-   "a": "Ferrara Sud",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "1c62b41ed31a8555",
    "strada": "Genova Via Enrico Melen",
    "testo": "allagamento a Via Enrico Melen in direzione autostrada",
@@ -710,19 +775,6 @@
    "dirlat": 40.4194416,
    "dirlon": 15.3106085,
    "dir": "Salerno"
-  },
-  {
-   "id": "4888919090907c97",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "perdita di carico dalle 13:36 del 20 dicembre 2026 tra Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio e Svincolo Cesena in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-20T12:38:00Z",
-   "lat2": 44.16788,
-   "lon2": 12.2888,
-   "a": "Cesena",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "84f19afdb1fb577e",
@@ -959,30 +1011,6 @@
    "quando": "2026-12-20T11:39:00Z"
   },
   {
-   "id": "17545916e11b5edf",
-   "strada": "SS113 Settentrionale Sicula",
-   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Finale",
-   "tipo": "code",
-   "quando": "2026-12-20T11:35:00Z",
-   "lat": 44.18492,
-   "lon": 8.3035,
-   "da": "Finale"
-  },
-  {
-   "id": "225aefde513cecc8",
-   "strada": "SS96 Barese",
-   "testo": "materiali dispersi a Bari Zona Industriale/Allacciamento Tangenziale Bari in direzione Incrocio Tricarico - SS7 Appia",
-   "tipo": "altro",
-   "quando": "2026-12-20T11:33:00Z"
-  },
-  {
-   "id": "1fae1cd77bd2830a",
-   "strada": "SS16 Adriatica",
-   "testo": "materiali dispersi a Incrocio Variante Di Cozze in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
-   "tipo": "altro",
-   "quando": "2026-12-20T11:31:00Z"
-  },
-  {
    "id": "1b8e6b3a4056ea89",
    "strada": "A52 Tangenziale Nord Di Milano",
    "testo": "lavori a Svincolo Monza-S.Alessandro in direzione A8-A50-RHO",
@@ -1034,42 +1062,11 @@
    "quando": "2026-12-20T11:15:00Z"
   },
   {
-   "id": "53e03e8e4943e8ea",
-   "strada": "SS113dir Diramazione Settentrionale Sicula",
-   "testo": "materiali dispersi a Incrocio Sparta in direzione Incrocio Villafranca Tirrena - SS113 Sett. Sicula",
-   "tipo": "altro",
-   "quando": "2026-12-20T11:07:00Z",
-   "lat": 38.2943244,
-   "lon": 15.5418238,
-   "da": "Sparta",
-   "indicativo": true,
-   "dirlat": 38.243761,
-   "dirlon": 15.4484135,
-   "dir": "SS113 Sett. Sicula"
-  },
-  {
    "id": "5c59a94b052ad047",
    "strada": "SS54 Del Friuli",
    "testo": "allagamento tra 4,735 km dopo Incrocio Cave Del Predil e 2,524 km prima di Incrocio Fusine In Valromana",
    "tipo": "altro",
    "quando": "2026-12-20T11:07:00Z"
-  },
-  {
-   "id": "4ca3d93d2c8e6d41",
-   "strada": "A1 Milano-Bologna",
-   "testo": "ripristino incidente dalle 11:51 del 20 dicembre 2026 tra Svincolo Lodi e Svincolo Casalpusterlengo - Ospedaletto Lodigiano in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-20T10:56:00Z",
-   "lat": 45.2753,
-   "lon": 9.44963,
-   "da": "Lodi",
-   "lat2": 45.1799711,
-   "lon2": 9.5793471,
-   "a": "Casalpusterlengo - Ospedaletto Lodigiano",
-   "km": 17.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "0ce74f62d04c448c",
@@ -1142,6 +1139,19 @@
    "a": "Riola Di Vergato",
    "indicativo": true,
    "km": 15.4
+  },
+  {
+   "id": "ecb2575b918db4e2",
+   "strada": "A29 Palermo-Mazara Del Vallo",
+   "testo": "materiali dispersi a Svincolo Balestrate in direzione Palermo",
+   "tipo": "altro",
+   "quando": "2026-12-20T10:25:00Z",
+   "lat": 38.02697,
+   "lon": 13.01045,
+   "da": "Balestrate",
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
   },
   {
    "id": "aspi557381",
@@ -6063,6 +6073,27 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
+  },
+  {
+   "id": "aspi561347",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Badia - Bivio A1/Variante Di Valico (dal km 2.7 al km 1.4) in direzione Bologna: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 20/12 14:40 al 20/12 22:40",
+   "tipo": "lavori",
+   "inizio": "2026-12-20T13:40+00:00",
+   "fine": "2026-12-20T21:40+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.279878199276,
+   "lon": 11.197239369921,
+   "da": "Badia - Bivio A1/Variante Di Valico",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.2885371540692,
+   "lon2": 11.2068550593422,
+   "km": 1.3,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
   },
   {
    "id": "aspi82265",
