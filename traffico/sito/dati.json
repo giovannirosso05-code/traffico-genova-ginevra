@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T16:01+00:00",
+ "aggiornato": "2026-12-20T16:03+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,50 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9b97b07e926f1a7d",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "pioggia dalle 17:00 del 20 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
+   "tipo": "meteo",
+   "quando": "2026-12-20T16:02:00Z"
+  },
+  {
+   "id": "cb856aa225c69ffa",
+   "strada": "A7 Milano-Genova",
+   "testo": "code causa incidente dalle 16:38 del 20 dicembre 2026 tra Svincolo Genova Bolzaneto e Allacciamento A10 Genova-Ventimiglia in direzione Genova",
+   "tipo": "incidente",
+   "quando": "2026-12-20T16:02:00Z",
+   "lat": 44.47016,
+   "lon": 8.90954,
+   "da": "Genova Bolzaneto",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "6e68e43f17f7de6a",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa incidente dalle 16:09 del 20 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Ponzano Romano-Soratte in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-20T16:01:00Z",
+   "lat": 42.38209,
+   "lon": 12.47111,
+   "da": "Magliano Sabina",
+   "lat2": 42.27501,
+   "lon2": 12.54327,
+   "a": "Ponzano Romano-Soratte",
+   "km": 16.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "eb4390354c2dd9f9",
+   "strada": "SS51 Di Alemagna",
+   "testo": "perdita di liquido sull asfalto a Incrocio Variante Di Castello Lavazzo",
+   "tipo": "altro",
+   "quando": "2026-12-20T16:01:00Z"
+  },
   {
    "id": "8d9f242205a7aa84",
    "strada": "A7 Milano-Genova",
@@ -288,19 +332,6 @@
    "quando": "2026-12-20T15:42:00Z"
   },
   {
-   "id": "cb856aa225c69ffa",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa incidente dalle 16:38 del 20 dicembre 2026 tra Svincolo Genova Bolzaneto e Allacciamento A10 Genova-Ventimiglia in direzione Genova",
-   "tipo": "incidente",
-   "quando": "2026-12-20T15:40:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "b54cadff01a19cce",
    "strada": "Roma Via Trionfale",
    "testo": "incidente traffico rallentato a Via Giovanni Gaetano Bottari",
@@ -425,23 +456,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "6e68e43f17f7de6a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa incidente dalle 16:09 del 20 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Ponzano Romano-Soratte in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-20T15:14:00Z",
-   "lat": 42.38209,
-   "lon": 12.47111,
-   "da": "Magliano Sabina",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 16.0,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "19fdc6dd8783525d",
@@ -657,23 +671,6 @@
    "lat": 45.59785,
    "lon": 9.50707,
    "da": "Trezzo"
-  },
-  {
-   "id": "ae88ae42362b710e",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 15:32 del 20 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Tagliacozzo in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-20T14:34:00Z",
-   "lat": 42.08735,
-   "lon": 13.05826,
-   "da": "Carsoli-Oricola",
-   "lat2": 42.13652,
-   "lon2": 13.14214,
-   "a": "Tagliacozzo",
-   "km": 10.6,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "a0d99bd1ffb7ac2d",
@@ -1132,19 +1129,6 @@
    "a": "Riola Di Vergato",
    "indicativo": true,
    "km": 15.4
-  },
-  {
-   "id": "ecb2575b918db4e2",
-   "strada": "A29 Palermo-Mazara Del Vallo",
-   "testo": "materiali dispersi a Svincolo Balestrate in direzione Palermo",
-   "tipo": "altro",
-   "quando": "2026-12-20T10:25:00Z",
-   "lat": 38.02697,
-   "lon": 13.01045,
-   "da": "Balestrate",
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
   },
   {
    "id": "aspi557381",
