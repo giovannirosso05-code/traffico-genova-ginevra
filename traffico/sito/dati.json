@@ -1,13 +1,119 @@
 {
- "aggiornato": "2026-12-20T04:50+00:00",
+ "aggiornato": "2026-12-20T05:05+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (283 cantieri)",
+  "Autostrade (cantieri)": "ok (281 cantieri)",
   "Francia": "ok (200 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e1419b6147ca9f0b",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "straripamenti causa pioggia dalle 06:02 del 20 dicembre 2026 tra Svincolo Carnia e Svincolo Pontebba",
+   "tipo": "meteo",
+   "quando": "2026-12-20T05:03:00Z",
+   "lat": 46.36698,
+   "lon": 13.08116,
+   "da": "Carnia",
+   "lat2": 46.50919,
+   "lon2": 13.32345,
+   "a": "Pontebba",
+   "km": 29.3
+  },
+  {
+   "id": "145b4efc672b5cab",
+   "strada": "A4 Torino-Milano",
+   "testo": "uscita chiusa causa lavori dalle 22:00 del 20 alle 06:00 del 21 dicembre 2026 a Svincolo Marcallo inizio Mesero in direzione Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T05:02:00Z"
+  },
+  {
+   "id": "c8b4f2a1c73be3fa",
+   "strada": "A58 Teem Tangenziale Esterna",
+   "testo": "chiusura nodo causa lavori dalle 21:00 del 21 alle 05:00 del 22 dicembre 2026 a Svincolo A1 - Milano - Napoli in direzione Allacciamento A4 - Torino - Trieste",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T05:01:00Z"
+  },
+  {
+   "id": "453446b9c5280bdd",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
+   "tipo": "lavori",
+   "quando": "2026-12-20T05:01:00Z",
+   "lat2": 44.82158,
+   "lon2": 10.20626,
+   "a": "Parma Ovest",
+   "dirlat": 44.238366,
+   "dirlon": 9.6912326,
+   "dir": "La Spezia"
+  },
+  {
+   "id": "7dcd922b388fcf33",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Svincolo Fornovo e Svincolo Aulla",
+   "tipo": "meteo",
+   "quando": "2026-12-20T05:01:00Z",
+   "lat": 44.69476,
+   "lon": 10.08696,
+   "da": "Fornovo",
+   "lat2": 44.2201,
+   "lon2": 9.95831,
+   "a": "Aulla",
+   "km": 64.5
+  },
+  {
+   "id": "6df298f65a41e8de",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "code causa incidente dalle 06:00 del 20 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Recco in direzione Livorno",
+   "tipo": "incidente",
+   "quando": "2026-12-20T05:01:00Z",
+   "lat": 44.39564,
+   "lon": 9.01026,
+   "da": "Genova Nervi",
+   "lat2": 44.37668,
+   "lon2": 9.14547,
+   "a": "Recco",
+   "km": 13.1,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "953f52d6a6834cc3",
+   "strada": "A4 Brescia-Padova",
+   "testo": "tratto chiuso causa incidente tra Svincolo Desenzano e Svincolo Sirmione in direzione Padova",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T04:57:00Z",
+   "lat": 45.44951,
+   "lon": 10.52225,
+   "da": "Desenzano",
+   "lat2": 45.43362,
+   "lon2": 10.61604,
+   "a": "Sirmione",
+   "km": 9.0,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "6405ba8b17d3ee97",
+   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
+   "testo": "neve dalle 06:49 del 20 dicembre 2026 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
+   "tipo": "meteo",
+   "quando": "2026-12-20T04:56:00Z"
+  },
+  {
+   "id": "6d580f5dfdfa1cdc",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 2,525 km dopo Incrocio Ponte Nelle Alpi e 4,009 km prima di Incrocio Valle Di Cadore",
+   "tipo": "altro",
+   "quando": "2026-12-20T04:55:00Z",
+   "lat": 46.19974,
+   "lon": 12.28987,
+   "da": "Ponte Nelle Alpi"
+  },
   {
    "id": "82fad925a473e956",
    "strada": "SS660 Di Acri",
@@ -137,23 +243,6 @@
    "quando": "2026-12-20T04:41:00Z"
   },
   {
-   "id": "1959b400e0639da6",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa rimozione ostacolo dalle 05:40 del 20 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Vasto Sud in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-20T04:41:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino",
-   "lat2": 42.05791,
-   "lon2": 14.77133,
-   "a": "Vasto Sud",
-   "km": 18.4,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "fa0190b7d4e479e4",
    "strada": "SS13 Pontebbana",
    "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e 811 m prima di Incrocio Thorl/Confine Con L austria",
@@ -202,13 +291,6 @@
    "quando": "2026-12-20T04:33:00Z"
   },
   {
-   "id": "0c4487896a7691c1",
-   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
-   "testo": "neve dalle 05:38 del 20 dicembre 2026 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
-   "tipo": "meteo",
-   "quando": "2026-12-20T04:33:00Z"
-  },
-  {
    "id": "3ee45eaa718876e0",
    "strada": "A24 Tratto Urbano",
    "testo": "pioggia dalle 05:31 del 20 dicembre 2026 tra Allacciamento G.R.A. e Svincolo Tangenziale Est",
@@ -247,20 +329,6 @@
    "lat": 44.50691,
    "lon": 9.9492,
    "da": "Berceto"
-  },
-  {
-   "id": "d88093688af0984d",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "pioggia tra Svincolo Fornovo e 10,6 km prima di Svincolo Pontremoli",
-   "tipo": "meteo",
-   "quando": "2026-12-20T04:28:00Z",
-   "lat": 44.69476,
-   "lon": 10.08696,
-   "da": "Fornovo",
-   "lat2": 44.35359,
-   "lon2": 9.89669,
-   "a": "Pontremoli",
-   "km": 49.0
   },
   {
    "id": "4c3e6e9284b894f9",
@@ -472,23 +540,6 @@
    "dir": "Genova"
   },
   {
-   "id": "e81689748af49ca1",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 04:12 del 20 dicembre 2026 tra Svincolo Occhiobello e Svincolo Ferrara Nord in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-20T03:18:00Z",
-   "lat": 44.92331,
-   "lon": 11.59147,
-   "da": "Occhiobello",
-   "lat2": 44.86831,
-   "lon2": 11.56993,
-   "a": "Ferrara Nord",
-   "km": 7.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "42da139e767c9103",
    "strada": "A14 Pescara-Bari",
    "testo": "perdita di carico dalle 04:08 del 20 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Vasto Sud in direzione Bari",
@@ -559,23 +610,6 @@
    "lon2": 6.71314,
    "a": "Bardonecchia",
    "km": 11.4
-  },
-  {
-   "id": "953f52d6a6834cc3",
-   "strada": "A4 Brescia-Padova",
-   "testo": "tratto chiuso causa incidente tra Svincolo Desenzano e Svincolo Sirmione in direzione Padova",
-   "tipo": "chiusura",
-   "quando": "2026-12-20T03:06:00Z",
-   "lat": 45.44951,
-   "lon": 10.52225,
-   "da": "Desenzano",
-   "lat2": 45.43362,
-   "lon2": 10.61604,
-   "a": "Sirmione",
-   "km": 9.0,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "413810ecadc4d306",
@@ -1147,46 +1181,11 @@
    "a": "Courmayeur Sud"
   },
   {
-   "id": "6b2a56b677fcbdeb",
-   "strada": "A7 Raccordo Bereguardo-Pavia",
-   "testo": "pioggia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
-   "tipo": "meteo",
-   "quando": "2026-12-19T16:24:00Z",
-   "lat2": 45.1862964,
-   "lon2": 9.2083602,
-   "a": "Tangenziale Di Pavia",
-   "indicativo": true
-  },
-  {
    "id": "40c331fa87a737a8",
    "strada": "TG-PV Tangenziale Di Pavia",
    "testo": "pioggia tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
    "tipo": "meteo",
    "quando": "2026-12-19T16:24:00Z"
-  },
-  {
-   "id": "82257e4721ce8d71",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "pioggia tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "meteo",
-   "quando": "2026-12-19T16:20:00Z",
-   "lat": 45.34132,
-   "lon": 9.32065,
-   "da": "Tangenziale Est Di Milano"
-  },
-  {
-   "id": "ffdcb3d523b4a4b1",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Usmate-Velate Sud: Carnate-Paderno",
-   "tipo": "meteo",
-   "quando": "2026-12-19T16:01:00Z"
-  },
-  {
-   "id": "47dba54275e3aaea",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "chiusura notturna, entrata chiusa causa tratto chiuso dalle 23:00 del 30 alle 01:00 del 31 dicembre 2026 a Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione A8-Ramo da Sesto San Giovanni Sud - V.le Italia",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T15:49:00Z"
   },
   {
    "id": "aspi557381",
@@ -5876,27 +5875,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi558011",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Fano - Raccordo Per Fossombrone - Senigallia (dal km 184.9 al km 192.0) in direzione Taranto: corsia unica (riqualifica spartitraffico), limite 60 km/h · dal 19/12 20:00 al 20/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-19T19:00+00:00",
-   "fine": "2026-12-20T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.7610128806829,
-   "lon": 13.1326488500102,
-   "da": "Fano - Raccordo Per Fossombrone - Senigallia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.7200160199584,
-   "lon2": 13.1995755557192,
-   "km": 7.1,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "aspi954404",
    "strada": "A8 Milano-Varese (Autostrade)",
    "testo": "cantiere tra Besnate - Castelletto Ticino (dal km 11.5 al km 13.399) in direzione Autostrada Dei Trafori: riduzione a 2 corsie (viadotto o ponte impalcato), limite 90 km/h · dal 05/09 05:00 al 31/01 06:00",
@@ -5955,27 +5933,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi496819",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Fabro - Orvieto (dal km 449.3 al km 451.4) in direzione Napoli: corsia unica (pavimentazione rappezzo), limite 60 km/h · dal 19/12 23:00 al 20/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-19T22:00+00:00",
-   "fine": "2026-12-20T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.7230505790054,
-   "lon": 12.1353429284787,
-   "da": "Fabro - Orvieto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.7137554575867,
-   "lon2": 12.1508622044625,
-   "km": 2.1,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi751628",
