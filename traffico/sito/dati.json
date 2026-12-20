@@ -1,13 +1,590 @@
 {
- "aggiornato": "2026-12-20T17:31+00:00",
+ "aggiornato": "2026-12-20T17:33+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
-  "Italia": "errore: URLError, mostro i dati precedenti",
+  "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (303 cantieri)",
   "Francia": "ok (239 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "0736d5cbf6f92d69",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo fermo o in avaria dalle 18:22 del 20 dicembre 2026 tra Svincolo Ronco Scrivia e Svincolo Busalla in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:32:00Z",
+   "lat": 44.60227,
+   "lon": 8.95115,
+   "da": "Ronco Scrivia",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "km": 4.5,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "6abedcb44780e169",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "code causa ripristino incidente dalle 17:29 del 20 dicembre 2026 tra Svincolo 10 Zona Industriale Roveri e Svincolo 7 Bis Per Ferrara in direzione autostrada Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-20T17:32:00Z",
+   "lat2": 44.794613,
+   "lon2": 11.560734,
+   "a": "7 Bis Per Ferrara",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "0215ac667a44eba2",
+   "strada": "SS163 Amalfitana",
+   "testo": "tratto chiuso causa pioggia tra 3,062 km dopo Incrocio Colli Di Fontanelle - SS145 Sorrentina e 5,384 km prima di Incrocio Positano",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T17:31:00Z",
+   "lat2": 45.5059371,
+   "lon2": 9.2228967,
+   "a": "Positano",
+   "indicativo": true
+  },
+  {
+   "id": "7044a7e4414eab92",
+   "strada": "A24 Roma-Teramo",
+   "testo": "animali sulla strada dalle 18:28 del 20 dicembre 2026 tra Svincolo Assergi e Svincolo Colledara-San Gabriele",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:30:00Z",
+   "lat": 42.4195,
+   "lon": 13.50895,
+   "da": "Assergi",
+   "lat2": 42.5303,
+   "lon2": 13.65995,
+   "a": "Colledara-San Gabriele",
+   "km": 21.0
+  },
+  {
+   "id": "21d53f608239443c",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "uscita chiusa causa straripamenti dalle 18:28 del 20 dicembre 2026 a Svincolo Via Triumvirato in direzione da autostrada Bologna-Taranto",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T17:30:00Z",
+   "lat": 44.5245,
+   "lon": 11.29631,
+   "da": "Via Triumvirato",
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
+  },
+  {
+   "id": "75647f4021e387ab",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "animali sulla strada dalle 18:28 del 20 dicembre 2026 tra Svincolo Vicarello e Svincolo Lavoria in direzione Firenze",
+   "tipo": "lavori",
+   "quando": "2026-12-20T17:30:00Z",
+   "lat": 43.62315,
+   "lon": 10.46595,
+   "da": "Vicarello",
+   "lat2": 43.62565,
+   "lon2": 10.52835,
+   "a": "Lavoria",
+   "km": 6.0,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "419f1441976456a0",
+   "strada": "SS131 Carlo Felice",
+   "testo": "incidente a Incrocio Codrongianos - SS597 Di Logudoro in direzione Incrocio Porto Torres",
+   "tipo": "incidente",
+   "quando": "2026-12-20T17:29:00Z"
+  },
+  {
+   "id": "bc17b16f58233983",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia dalle 18:27 del 20 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-20T17:29:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "lat2": 44.57894,
+   "lon2": 10.98035,
+   "a": "Modena Sud",
+   "km": 15.6
+  },
+  {
+   "id": "ffd611bf6738f44b",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 18:24 del 20 dicembre 2026 a Svincolo Cassino in direzione da Roma",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:29:00Z",
+   "lat": 41.45947,
+   "lon": 13.79302,
+   "da": "Cassino",
+   "dirlat": 41.4294261,
+   "dirlon": 13.2132272,
+   "dir": "da Roma"
+  },
+  {
+   "id": "95cc2d944f643f51",
+   "strada": "Roma Via Alberto da Giussano",
+   "testo": "incidente traffico rallentato a Via Prenestina",
+   "tipo": "incidente",
+   "quando": "2026-12-20T17:28:00Z"
+  },
+  {
+   "id": "854c3be7aece7054",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 18:26 alle 19:11 del 20 dicembre 2026 tra Svincolo Val Di Sangro e Svincolo Vasto Nord-Casalbordino in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-20T17:28:00Z",
+   "lat": 42.20968,
+   "lon": 14.49438,
+   "da": "Val Di Sangro",
+   "lat2": 42.15779,
+   "lon2": 14.64282,
+   "a": "Vasto Nord-Casalbordino",
+   "km": 16.2,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "e6aa050a12cb82c4",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo in panne tra Svincolo Binasco e Allacciamento Bereguardo - Allacciamento Raccordo Bereguardo-Pv in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:26:00Z",
+   "lat": 45.3386,
+   "lon": 9.09763,
+   "da": "Binasco",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "d061032bdc0708b5",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "incidente dalle 17:59 del 20 dicembre 2026 tra Svincolo Arona e Allacciamento Diramazione Gallarate-Gattico in direzione Genova Voltri",
+   "tipo": "incidente",
+   "quando": "2026-12-20T17:26:00Z",
+   "lat": 45.72778,
+   "lon": 8.51624,
+   "da": "Arona",
+   "lat2": 45.6855609,
+   "lon2": 8.7872799,
+   "a": "Gallarate-Gattico",
+   "indicativo": true,
+   "km": 25.9,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "79ac2e5a81049358",
+   "strada": "A14 Pescara-Bari",
+   "testo": "malore dalle 18:24 del 20 dicembre 2026 tra Svincolo Canosa e Svincolo Andria-Barletta in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:26:00Z",
+   "lat": 41.24041,
+   "lon": 16.10341,
+   "da": "Canosa",
+   "lat2": 41.25478,
+   "lon2": 16.2882,
+   "a": "Andria-Barletta",
+   "km": 18.6,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "f5aabf0154e92665",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 18:24 alle 19:09 del 20 dicembre 2026 tra Svincolo Cerignola e Svincolo Candela in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-20T17:25:00Z",
+   "lat": 41.27554,
+   "lon": 15.86966,
+   "da": "Cerignola",
+   "lat2": 41.15044,
+   "lon2": 15.52224,
+   "a": "Candela",
+   "km": 38.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "3c650b8a404fe774",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 17:39 del 20 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Cerignola in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:25:00Z",
+   "lat2": 41.27554,
+   "lon2": 15.86966,
+   "a": "Cerignola",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "a2bc75c1f1f44537",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "code a tratti causa traffico intenso tra Allacciamento A7 Milano-Genova e Svincolo SS.412 Della Val Tidone: Pavia-Opera in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "code",
+   "quando": "2026-12-20T17:25:00Z"
+  },
+  {
+   "id": "56224a3e942baa42",
+   "strada": "SS621 Della Valle Aurina",
+   "testo": "chiusura al traffico causa misure di sicurezza dalle 18:21 del 20 dicembre 2026 tra Incrocio Campo Tures e Incrocio Lutago",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T17:23:00Z",
+   "lat": 46.9192363,
+   "lon": 11.9551824,
+   "da": "Campo Tures",
+   "lat2": 46.9510586,
+   "lon2": 11.9212229,
+   "a": "Lutago",
+   "indicativo": true,
+   "km": 5.3
+  },
+  {
+   "id": "0fd6306bb5784255",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "incidente a Incrocio Caporciano in direzione Dell appennino Abruzzese E Appulo",
+   "tipo": "incidente",
+   "quando": "2026-12-20T17:23:00Z",
+   "lat": 42.2513326,
+   "lon": 13.6696134,
+   "da": "Caporciano",
+   "indicativo": true,
+   "dirlat": 42.2430506,
+   "dirlon": 13.7029834,
+   "dir": "Dell appennino Abruzzese E Appulo"
+  },
+  {
+   "id": "440227bf17719e76",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "corsia chiusa causa frana a Incrocio La Lima - SS66 Pistoiese in direzione Incrocio Passo Del Brennero/Confine Con L austria",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T17:23:00Z"
+  },
+  {
+   "id": "7a5b59302dcfcc11",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 18:17 del 20 dicembre 2026 tra Svincolo Occhiobello e Svincolo Rovigo Sud - Villa Marzana in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:23:00Z",
+   "lat": 44.92331,
+   "lon": 11.59147,
+   "da": "Occhiobello",
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "d4fe9401e6da75c6",
+   "strada": "A7 Milano-Genova",
+   "testo": "perdita di carico dalle 18:13 del 20 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Vignole Borbera in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:22:00Z",
+   "lat": 44.7255798,
+   "lon": 8.8547001,
+   "da": "Serravalle Scrivia",
+   "lat2": 44.7099475,
+   "lon2": 8.8912621,
+   "a": "Vignole Borbera",
+   "indicativo": true,
+   "km": 4.0,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "fb06f489323a2bd8",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "veicolo in avaria a Area di servizio Rosarno in direzione Svincolo A2 Raccordo di Reggio Calabria",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:21:00Z",
+   "lat": 38.48349,
+   "lon": 16.00224,
+   "da": "Rosarno"
+  },
+  {
+   "id": "40eefcf6d7fa387b",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "mezzi spargisale in azione dalle 16:07 del 20 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:18:00Z"
+  },
+  {
+   "id": "0291705b75b6f273",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "vento forte tra 4,619 km dopo Incrocio Valsavignone e 565 m prima di Incrocio Ravenna",
+   "tipo": "meteo",
+   "quando": "2026-12-20T17:17:00Z",
+   "lat2": 44.38706,
+   "lon2": 11.90853,
+   "a": "Ravenna"
+  },
+  {
+   "id": "d2d7ebe7bf1834db",
+   "strada": "A24 Roma-Teramo",
+   "testo": "code causa incidente dalle 17:48 del 20 dicembre 2026 tra Svincolo Castel Madama e Svincolo Carsoli-Oricola in direzione Teramo",
+   "tipo": "incidente",
+   "quando": "2026-12-20T17:17:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 42.08735,
+   "lon2": 13.05826,
+   "a": "Carsoli-Oricola",
+   "km": 25.9,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "0ff3ad5e27b5ed42",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 18:13 del 20 dicembre 2026 tra Svincolo Occhiobello e Svincolo Rovigo Sud - Villa Marzana in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:17:00Z",
+   "lat": 44.92331,
+   "lon": 11.59147,
+   "da": "Occhiobello",
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "370133dbdd72dc82",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Manerbio e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-20T17:15:00Z",
+   "lat": 45.36253,
+   "lon": 10.16828,
+   "da": "Manerbio"
+  },
+  {
+   "id": "9de73bcf09dff17c",
+   "strada": "Roma Via Dario Niccodemi",
+   "testo": "incidente traffico rallentato a Via Ida Baccini",
+   "tipo": "incidente",
+   "quando": "2026-12-20T17:11:00Z"
+  },
+  {
+   "id": "3c5e6b191a4973b4",
+   "strada": "Roma Via Cristoforo Colombo",
+   "testo": "strada chiusa causa allagamento a Via dei Georgofili in direzione Fuori Roma",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T17:10:00Z"
+  },
+  {
+   "id": "3bd688a725d6d064",
+   "strada": "SS156 Dei Monti Lepini",
+   "testo": "fondo stradale dissestato tra 252 m dopo Incrocio Ceccano - SS156 Diramazione Dei Monti Lepini e 1,118 km prima di Incrocio Palombara - SS637 Diramazione Di Frosinone E Gaeta",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:09:00Z"
+  },
+  {
+   "id": "97b29e3388969a98",
+   "strada": "Bologna Via Francesco Zanardi",
+   "testo": "allagamento a Via Francesco Zanardi",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:07:00Z"
+  },
+  {
+   "id": "acd55b81df89c31a",
+   "strada": "SS77 Della Val Di Chienti",
+   "testo": "incidente tra 4,444 km dopo Rotatoria Camerino e 2,742 km prima di Incrocio Caccamo sul Lago in direzione Incrocio Civitanova Marche",
+   "tipo": "incidente",
+   "quando": "2026-12-20T17:05:00Z"
+  },
+  {
+   "id": "c9ab86b26e8053c9",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 17:54 del 20 dicembre 2026 tra Svincolo Montecatini e Svincolo Chiesina Uzzanese in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-20T17:04:00Z",
+   "lat": 43.87653,
+   "lon": 10.79764,
+   "da": "Montecatini",
+   "lat2": 43.84222,
+   "lon2": 10.71857,
+   "a": "Chiesina Uzzanese",
+   "km": 8.9,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "b9707568ddcfe665",
+   "strada": "A5 Raccordo A4",
+   "testo": "traffico rallentato con code a tratti tra 6,33 km dopo Svincolo Albiano e 9,025 km prima di Allacciamento A4 Torino-Trieste in direzione Allacciamento A4 Torino-Trieste",
+   "tipo": "code",
+   "quando": "2026-12-20T17:03:00Z",
+   "lat": 45.42316,
+   "lon": 7.94813,
+   "da": "Albiano",
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "16d87db43397c7b1",
+   "strada": "A5 Raccordo A4",
+   "testo": "lavori tra 4,83 km dopo Svincolo Albiano e 7,125 km prima di Allacciamento A4 Torino-Trieste in direzione Allacciamento A4 Torino-Trieste",
+   "tipo": "lavori",
+   "quando": "2026-12-20T17:03:00Z",
+   "lat": 45.42316,
+   "lon": 7.94813,
+   "da": "Albiano",
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "5fcb2c426fb9a1b3",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Svincolo Berceto e Svincolo Aulla",
+   "tipo": "meteo",
+   "quando": "2026-12-20T17:01:00Z",
+   "lat": 44.50691,
+   "lon": 9.9492,
+   "da": "Berceto",
+   "lat2": 44.2201,
+   "lon2": 9.95831,
+   "a": "Aulla",
+   "km": 38.3
+  },
+  {
+   "id": "0b1fd5d3308ee542",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "obbligo catene a bordo o pneumatici da neve dalle 00:00 del 15 novembre 2026 alle 23:59 del 15 aprile 2027 tra Svincolo Cosenza e Svincolo S.Mango D aquino",
+   "tipo": "meteo",
+   "quando": "2026-12-20T17:00:00Z",
+   "lat": 39.6284,
+   "lon": 16.2273,
+   "da": "Cosenza"
+  },
+  {
+   "id": "c7ea875a21a105d9",
+   "strada": "A24 Roma-Teramo",
+   "testo": "incidente dalle 17:45 del 20 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
+   "tipo": "incidente",
+   "quando": "2026-12-20T16:58:00Z",
+   "lat": 42.01929,
+   "lon": 12.9174,
+   "da": "Vicovaro-Mandela",
+   "lat2": 42.08735,
+   "lon2": 13.05826,
+   "a": "Carsoli-Oricola",
+   "km": 16.7,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "8ddd4055c8c0c1bb",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "obbligo catene a bordo o pneumatici da neve dalle 00:00 del 15 novembre 2026 alle 23:59 del 15 aprile 2027 tra Area di servizio Sala Consilina e Svincolo Sibari",
+   "tipo": "meteo",
+   "quando": "2026-12-20T16:58:00Z",
+   "lat": 40.41763,
+   "lon": 15.5605,
+   "da": "Sala Consilina",
+   "lat2": 39.72008,
+   "lon2": 16.23996,
+   "a": "Sibari",
+   "km": 116.1
+  },
+  {
+   "id": "be1f45ba417d0bd2",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "code a tratti causa traffico intenso tra Svincolo SS36 Del Lago Di Como: Lecco-Monza e Svincolo Monza-S.Alessandro in direzione Allacciamento Tangenziale Est Di Milano",
+   "tipo": "code",
+   "quando": "2026-12-20T16:56:00Z",
+   "lat2": 45.5895331,
+   "lon2": 9.268338,
+   "a": "Monza-S.Alessandro",
+   "indicativo": true
+  },
+  {
+   "id": "387bf066733d72db",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 17:54 del 20 dicembre 2026 tra Svincolo Occhiobello e Svincolo Rovigo in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-20T16:55:00Z",
+   "lat": 44.92331,
+   "lon": 11.59147,
+   "da": "Occhiobello",
+   "lat2": 45.08004,
+   "lon2": 11.74027,
+   "a": "Rovigo",
+   "km": 25.2,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "d4a293e6aa0ff333",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "traffico rallentato causa viabilità esterna non riceve dalle 17:54 del 20 dicembre 2026 tra Svincolo Settebagni e Allacciamento A90-GRA in direzione G.r.a.",
+   "tipo": "code",
+   "quando": "2026-12-20T16:55:00Z",
+   "lat": 42.01824,
+   "lon": 12.52988,
+   "da": "Settebagni",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "4b9334196eeae69c",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "mezzi spargisale in azione tra 3,921 km dopo Incrocio Casello Venaus A32 Torino-Bardonecchia e 60 m prima di Incrocio Colle Di Moncenisio/Confine Con La Francia",
+   "tipo": "altro",
+   "quando": "2026-12-20T16:51:00Z"
+  },
+  {
+   "id": "0d946ee55c00ab99",
+   "strada": "SS242 Di Val Gardena E Passo Sella",
+   "testo": "tratto chiuso causa misure di sicurezza dalle 17:48 del 20 dicembre 2026 a Incrocio Passo Sella",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T16:51:00Z",
+   "lat": 46.5080689,
+   "lon": 11.7673265,
+   "da": "Passo Sella",
+   "indicativo": true
+  },
+  {
+   "id": "989777e95ac61acb",
+   "strada": "A7 Milano-Genova",
+   "testo": "pioggia dalle 13:54 del 20 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Genova Bolzaneto",
+   "tipo": "meteo",
+   "quando": "2026-12-20T16:48:00Z",
+   "lat": 44.7255798,
+   "lon": 8.8547001,
+   "da": "Serravalle Scrivia",
+   "lat2": 44.47016,
+   "lon2": 8.90954,
+   "a": "Genova Bolzaneto",
+   "indicativo": true,
+   "km": 34.5
+  },
+  {
+   "id": "77eb39dba73ac30b",
+   "strada": "A12 Diramazione Per Viareggio",
+   "testo": "incidente in uscita a Svincolo A12-A11 in direzione Svincolo Viareggio",
+   "tipo": "incidente",
+   "quando": "2026-12-20T16:48:00Z"
+  },
   {
    "id": "bad53fff95acb62f",
    "strada": "A9 Lainate-Chiasso",
@@ -39,57 +616,9 @@
    "dir": "Courmayeur"
   },
   {
-   "id": "fdbf358f2524366f",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 17:41 del 20 dicembre 2026 a Svincolo Ancona Sud",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:43:00Z",
-   "lat": 43.52657,
-   "lon": 13.51987,
-   "da": "Ancona Sud"
-  },
-  {
-   "id": "78ad473a67754f5d",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 17:40 del 20 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:42:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 18.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "16258cbb8a7c6271",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "code causa veicolo fermo o in avaria dalle 17:29 del 20 dicembre 2026 tra Svincolo 10 Zona Industriale Roveri e Svincolo 7 Bis Per Ferrara in direzione autostrada Milano-Napoli",
-   "tipo": "code",
-   "quando": "2026-12-20T16:42:00Z",
-   "lat2": 44.794613,
-   "lon2": 11.560734,
-   "a": "7 Bis Per Ferrara",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "01cb2d6f520077d3",
    "strada": "SS7 Via Appia",
    "testo": "allagamento a Incrocio Ciampino - SS217 Via Dei Laghi",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:41:00Z"
-  },
-  {
-   "id": "cfb215e615bb55df",
-   "strada": "SS156 Dei Monti Lepini",
-   "testo": "fondo stradale dissestato tra 2,252 km dopo Incrocio Ceccano - SS156 Diramazione Dei Monti Lepini e 1,118 km prima di Incrocio Palombara - SS637 Diramazione Di Frosinone E Gaeta",
    "tipo": "altro",
    "quando": "2026-12-20T16:41:00Z"
   },
@@ -99,70 +628,6 @@
    "testo": "materiali dispersi a Incrocio Rupa - SS518 Di Devetaki",
    "tipo": "altro",
    "quando": "2026-12-20T16:41:00Z"
-  },
-  {
-   "id": "8ecae0921c3fc571",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "veicolo fermo o in avaria dalle 17:40 del 20 dicembre 2026 tra Svincolo 8 Fiera-Via Michelino e Svincolo 7 Bis Per Ferrara in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:41:00Z",
-   "lat2": 44.794613,
-   "lon2": 11.560734,
-   "a": "7 Bis Per Ferrara",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "3c650b8a404fe774",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 17:39 del 20 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Cerignola in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:41:00Z",
-   "lat2": 41.27554,
-   "lon2": 15.86966,
-   "a": "Cerignola",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "8be8bc8777237132",
-   "strada": "Roma Viale Regina Margherita",
-   "testo": "incidente traffico rallentato a Via Dalmazia",
-   "tipo": "incidente",
-   "quando": "2026-12-20T16:40:00Z"
-  },
-  {
-   "id": "30a6676b0f069a62",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "code per 3 km causa incidente precedente tra Svincolo Lambrate: Melzo - Dogana Segrate e Svincolo C.A.M.M.: Monlue in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-20T16:39:00Z",
-   "lat2": 45.4494219,
-   "lon2": 9.2587212,
-   "a": "C.A.M.M.: Monlue",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "05a7038395abe72c",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 17:37 del 20 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Sud in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:38:00Z",
-   "lat": 41.96629,
-   "lon": 12.69807,
-   "da": "Guidonia - Montecelio",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "km": 25.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "b5e51c1c96f086ba",
@@ -203,26 +668,6 @@
    "quando": "2026-12-20T16:37:00Z"
   },
   {
-   "id": "fd7df9ec3b0e20c2",
-   "strada": "Roma Via Ardeatina",
-   "testo": "presenza di alberi sulla carreggiata traffico rallentato a Via Andrea Millevoi",
-   "tipo": "code",
-   "quando": "2026-12-20T16:34:00Z"
-  },
-  {
-   "id": "258634798d19c717",
-   "strada": "SS64 Porrettana",
-   "testo": "incidente a Incrocio Ferrara Sud/Raccordo Ferrara - Porto Garibaldi in direzione Incrocio Ferrara",
-   "tipo": "incidente",
-   "quando": "2026-12-20T16:33:00Z",
-   "lat": 44.7901524,
-   "lon": 11.5524582,
-   "da": "Ferrara Sud/Raccordo Ferrara - Porto Garibaldi",
-   "dirlat": 44.7480847,
-   "dirlon": 11.9162379,
-   "dir": "Incrocio Ferrara"
-  },
-  {
    "id": "b410f22a3b3e7f43",
    "strada": "SS379 Egnazia E Delle Terme Di Torre Canne",
    "testo": "traffico rallentato causa fondo stradale dissestato a Incrocio Masseria Apani in direzione Incrocio Brindisi - SS16 Adriatica",
@@ -235,23 +680,6 @@
    "dirlat": 42.262098,
    "dirlon": 14.5002315,
    "dir": "SS16 Adriatica"
-  },
-  {
-   "id": "1dba471baeab413f",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 17:31 alle 18:16 del 20 dicembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Grottaminarda",
-   "tipo": "lavori",
-   "quando": "2026-12-20T16:33:00Z",
-   "lat2": 41.06379,
-   "lon2": 15.0608,
-   "a": "Grottaminarda"
-  },
-  {
-   "id": "987135a2b941ab2e",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 17:15 del 20 dicembre 2026 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:32:00Z"
   },
   {
    "id": "23b9b47eb7c150a7",
@@ -267,19 +695,6 @@
    "dir": "Savona"
   },
   {
-   "id": "676c5dae3287f6aa",
-   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
-   "testo": "perdita di carico dalle 17:29 del 20 dicembre 2026 tra Svincolo Cascina e Svincolo Gello - Allacciamento Fi-Pi-Li per Livorno in direzione Sgc Firenze-Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:31:00Z",
-   "lat": 43.66684,
-   "lon": 10.52943,
-   "da": "Cascina",
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
    "id": "9add4adbed2b97b4",
    "strada": "Roma Largo Preneste",
    "testo": "incidente traffico rallentato a Via Prenestina",
@@ -287,59 +702,11 @@
    "quando": "2026-12-20T16:31:00Z"
   },
   {
-   "id": "cf3b85e77e9654f3",
-   "strada": "Roma Via dell Annunziatella",
-   "testo": "presenza di alberi sulla carreggiata, senso unico alternato a Via Giacomo Brogi",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:30:00Z"
-  },
-  {
    "id": "67aa5ac28f70d4ad",
    "strada": "SS6 Via Casilina",
    "testo": "traffico rallentato causa fondo stradale dissestato a Incrocio Capua - A1 Milano-Napoli - SS7 Via Appia in direzione Incrocio Capua - A1 Milano-Napoli - SS7 Via Appia",
    "tipo": "code",
    "quando": "2026-12-20T16:29:00Z"
-  },
-  {
-   "id": "c59be17128c21206",
-   "strada": "SS2 Via Cassia",
-   "testo": "traffico rallentato causa traffico intenso tra Incrocio La Storta - SS493 Claudia Braccianese e Incrocio Via Trionfale in direzione Incrocio Via Flaminia",
-   "tipo": "code",
-   "quando": "2026-12-20T16:29:00Z",
-   "lat2": 41.97151,
-   "lon2": 12.41469,
-   "a": "Via Trionfale"
-  },
-  {
-   "id": "7d9b3f723606d422",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 17:25 del 20 dicembre 2026 tra Svincolo Torre Del Greco e Svincolo Torre Annunziata Nord in direzione Salerno",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:27:00Z",
-   "lat": 40.78607,
-   "lon": 14.38558,
-   "da": "Torre Del Greco",
-   "lat2": 40.7673495,
-   "lon2": 14.4272407,
-   "a": "Torre Annunziata Nord",
-   "km": 4.9,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
-   "id": "91572e6502cf61d1",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "veicolo in fiamme dalle 17:25 del 20 dicembre 2026 tra Svincolo 8 Fiera-Via Michelino e Svincolo 7 Bis Per Ferrara in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:27:00Z",
-   "lat2": 44.794613,
-   "lon2": 11.560734,
-   "a": "7 Bis Per Ferrara",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "60ed9798753b845a",
@@ -356,23 +723,6 @@
    "km": 509.2
   },
   {
-   "id": "5b0bda1c2491ae0f",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "veicolo fermo o in avaria dalle 17:23 del 20 dicembre 2026 tra Svincolo Castelnuovo di Porto e Svincolo Settebagni in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:25:00Z",
-   "lat": 42.0931,
-   "lon": 12.5725,
-   "da": "Castelnuovo di Porto",
-   "lat2": 42.01824,
-   "lon2": 12.52988,
-   "a": "Settebagni",
-   "km": 10.8,
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
-  },
-  {
    "id": "cae4c145089be6e7",
    "strada": "A14 Bologna-Ancona",
    "testo": "code causa traffico intenso dalle 17:02 del 20 dicembre 2026 a Svincolo Forli",
@@ -381,50 +731,6 @@
    "lat": 44.2508,
    "lon": 12.09554,
    "da": "Forli"
-  },
-  {
-   "id": "3e500adb170fdbb9",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 17:18 del 20 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Prato Est in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:20:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest",
-   "lat2": 43.85342,
-   "lon2": 11.11794,
-   "a": "Prato Est",
-   "km": 8.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "a6654438ed897736",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "veicolo fermo o in avaria dalle 17:05 del 20 dicembre 2026 tra Svincolo Treviso Nord e Allacciamento A28 Venezia-Belluno in direzione Belluno",
-   "tipo": "altro",
-   "quando": "2026-12-20T16:20:00Z",
-   "lat": 45.72494,
-   "lon": 12.28581,
-   "da": "Treviso Nord",
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
-  },
-  {
-   "id": "4b86ab3889901c53",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "traffico rallentato causa incidente a Incrocio Caporciano in direzione Sannitico",
-   "tipo": "incidente",
-   "quando": "2026-12-20T16:15:00Z",
-   "lat": 42.2513326,
-   "lon": 13.6696134,
-   "da": "Caporciano",
-   "indicativo": true,
-   "dirlat": 41.337736,
-   "dirlon": 14.3929016,
-   "dir": "Sannitico"
   },
   {
    "id": "20ecbd1586f94627",
@@ -495,65 +801,11 @@
    "dir": "Bari"
   },
   {
-   "id": "2d09f4c095116843",
-   "strada": "SS162 Della Valle Caudina",
-   "testo": "code causa incidente a Incrocio Asse Mediano A1 Milano-Napoli in direzione Incrocio Arienzo - SS7 Appia",
-   "tipo": "incidente",
-   "quando": "2026-12-20T16:05:00Z"
-  },
-  {
-   "id": "3df122c505f380a7",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 17:02 del 20 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Firenze Sud in direzione Firenze",
-   "tipo": "incidente",
-   "quando": "2026-12-20T16:03:00Z",
-   "lat": 43.66408,
-   "lon": 11.45984,
-   "da": "Incisa - Reggello",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 19.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "eb4390354c2dd9f9",
    "strada": "SS51 Di Alemagna",
    "testo": "perdita di liquido sull asfalto a Incrocio Variante Di Castello Lavazzo",
    "tipo": "altro",
    "quando": "2026-12-20T16:01:00Z"
-  },
-  {
-   "id": "3bc5debf9a543519",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 16:52 del 20 dicembre 2026 tra Svincolo Ferrara Nord e Svincolo Occhiobello in direzione Padova",
-   "tipo": "altro",
-   "quando": "2026-12-20T15:59:00Z",
-   "lat": 44.86831,
-   "lon": 11.56993,
-   "da": "Ferrara Nord",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "km": 7.6,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
-   "id": "d4bf42c72f9aa825",
-   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
-   "testo": "veicolo fermo o in avaria dalle 16:55 del 20 dicembre 2026 tra Svincolo Cascina e Svincolo Gello - Allacciamento Fi-Pi-Li per Livorno in direzione Sgc Firenze-Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-20T15:57:00Z",
-   "lat": 43.66684,
-   "lon": 10.52943,
-   "da": "Cascina",
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "6cfbbac465d50468",
@@ -571,23 +823,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "e58a8069a7a3168c",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 16:51 del 20 dicembre 2026 tra Svincolo Attigliano e Svincolo Orte in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-20T15:52:00Z",
-   "lat": 42.50959,
-   "lon": 12.29278,
-   "da": "Attigliano",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 9.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "32645e22c7b3b7b2",
@@ -610,40 +845,6 @@
    "a": "Pian Di Vedoia-SS51 Di Alemagna",
    "indicativo": true,
    "km": 63.2
-  },
-  {
-   "id": "5ef8ddd39622bbea",
-   "strada": "Bologna Via San Carlo",
-   "testo": "fondo stradale dissestato a Via San Carlo",
-   "tipo": "altro",
-   "quando": "2026-12-20T15:46:00Z"
-  },
-  {
-   "id": "17646c1f6f8c6746",
-   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
-   "testo": "neve dalle 17:40 del 20 dicembre 2026 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
-   "tipo": "meteo",
-   "quando": "2026-12-20T15:42:00Z"
-  },
-  {
-   "id": "b54cadff01a19cce",
-   "strada": "Roma Via Trionfale",
-   "testo": "incidente traffico rallentato a Via Giovanni Gaetano Bottari",
-   "tipo": "incidente",
-   "quando": "2026-12-20T15:38:00Z"
-  },
-  {
-   "id": "6f224d0a73853e24",
-   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
-   "testo": "straripamenti dalle 16:35 del 20 dicembre 2026 tra Svincolo Gello - Allacciamento Fi-Pi-Li per Livorno e Svincolo Cascina in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-20T15:37:00Z",
-   "lat2": 43.66684,
-   "lon2": 10.52943,
-   "a": "Cascina",
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "9bffd02cde7a6dee",
@@ -745,30 +946,6 @@
    "dir": "Livorno"
   },
   {
-   "id": "40eefcf6d7fa387b",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 16:07 del 20 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-20T15:08:00Z"
-  },
-  {
-   "id": "e36a9f11044d8bca",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "vento forte dalle 13:43 del 20 dicembre 2026 tra Svincolo Faenza e Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio",
-   "tipo": "meteo",
-   "quando": "2026-12-20T15:06:00Z",
-   "lat": 44.32482,
-   "lon": 11.90202,
-   "da": "Faenza"
-  },
-  {
-   "id": "69615a921256ceea",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "code causa traffico intenso a Svincolo SP208 Carugate: Brugherio Nord in direzione Svincolo Lecco",
-   "tipo": "code",
-   "quando": "2026-12-20T15:03:00Z"
-  },
-  {
    "id": "671b8a04adcdb147",
    "strada": "Vicenza Via Ferreto De Ferreti",
    "testo": "incidente a Via Alessandro Rossi",
@@ -783,32 +960,11 @@
    "quando": "2026-12-20T14:55:00Z"
   },
   {
-   "id": "5d4a0c371d5cb732",
-   "strada": "A7 Milano-Genova",
-   "testo": "pioggia dalle 13:54 del 20 dicembre 2026 tra Svincolo Isola Del Cantone e Svincolo Genova Bolzaneto",
-   "tipo": "meteo",
-   "quando": "2026-12-20T14:53:00Z",
-   "lat": 44.64092,
-   "lon": 8.95535,
-   "da": "Isola Del Cantone",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "km": 23.2
-  },
-  {
    "id": "9f80c99cb3707b98",
    "strada": "Genova Corso Sardegna",
    "testo": "incidente a Corso Sardegna",
    "tipo": "incidente",
    "quando": "2026-12-20T14:51:00Z"
-  },
-  {
-   "id": "71f18fc72609bce8",
-   "strada": "Bologna Via Odone Belluzzi",
-   "testo": "fondo stradale dissestato a Via Francesco Albergati",
-   "tipo": "altro",
-   "quando": "2026-12-20T14:50:00Z"
   },
   {
    "id": "19bd5e0da7edaf91",
@@ -933,13 +1089,6 @@
    "quando": "2026-12-20T13:47:00Z"
   },
   {
-   "id": "4b1db9fa626d0400",
-   "strada": "Bologna Via del Triumvirato",
-   "testo": "allagamento a Via del Triumvirato",
-   "tipo": "altro",
-   "quando": "2026-12-20T13:44:00Z"
-  },
-  {
    "id": "49ded93e915a10fe",
    "strada": "SS238 Delle Palade",
    "testo": "obbligo catene a bordo o pneumatici da neve tra Incrocio Passo Delle Palade e Incrocio Lana D adige",
@@ -964,13 +1113,6 @@
    "lon": 11.8083893,
    "da": "Passo Gardena",
    "indicativo": true
-  },
-  {
-   "id": "c462ae9c93204124",
-   "strada": "Roma Piazza Ungheria",
-   "testo": "cerimonia pubblica dalle 15:00 alle 18:00 del 20 dicembre 2026 a Piazza Ungheria",
-   "tipo": "altro",
-   "quando": "2026-12-20T13:24:00Z"
   },
   {
    "id": "8f903065704eea4f",
@@ -1013,20 +1155,6 @@
    "km": 12.1
   },
   {
-   "id": "26b903cf7c55fcdf",
-   "strada": "Genova Piazza Giuseppe Verdi",
-   "testo": "incidente a Piazza Giuseppe Verdi",
-   "tipo": "incidente",
-   "quando": "2026-12-20T12:56:00Z"
-  },
-  {
-   "id": "8b33626171bca0ef",
-   "strada": "SS131 Carlo Felice",
-   "testo": "traffico rallentato tra 581 m dopo Incrocio Scala Di Giocca - SS127 Sett. Sarda e 3,127 km prima di Incrocio Sassari/Ippodromo",
-   "tipo": "code",
-   "quando": "2026-12-20T12:55:00Z"
-  },
-  {
    "id": "f44305dee1ee3a9c",
    "strada": "SS85 Venafrana",
    "testo": "fondo stradale dissestato tra Incrocio Staz. Di Vairano - SS6 Casilina - SS608 e 12,278 km prima di Incrocio Venafro",
@@ -1036,80 +1164,6 @@
    "lon2": 14.0578504,
    "a": "Venafro",
    "indicativo": true
-  },
-  {
-   "id": "1c62b41ed31a8555",
-   "strada": "Genova Via Enrico Melen",
-   "testo": "allagamento a Via Enrico Melen in direzione autostrada",
-   "tipo": "altro",
-   "quando": "2026-12-20T12:45:00Z"
-  },
-  {
-   "id": "8107a0d3448a3d31",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "ripristino incidente dalle 13:07 del 20 dicembre 2026 tra Svincolo Nocera Pagani e Svincolo Castel S. Giorgio in direzione Salerno",
-   "tipo": "incidente",
-   "quando": "2026-12-20T12:42:00Z",
-   "lat": 40.78479,
-   "lon": 14.61874,
-   "da": "Nocera Pagani",
-   "lat2": 40.7844003,
-   "lon2": 14.6993869,
-   "a": "Castel S. Giorgio",
-   "indicativo": true,
-   "km": 8.1,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
-   "id": "0bcc81f7c75b31e5",
-   "strada": "SS4 Via Salaria",
-   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Fara In Sabina in direzione Incrocio Porto D ascoli - SS16 Adriatica",
-   "tipo": "code",
-   "quando": "2026-12-20T12:15:00Z",
-   "lat": 42.2095575,
-   "lon": 12.7292119,
-   "da": "Fara In Sabina",
-   "indicativo": true,
-   "dirlat": 42.262098,
-   "dirlon": 14.5002315,
-   "dir": "SS16 Adriatica"
-  },
-  {
-   "id": "4c286d3cd3414bc8",
-   "strada": "SS62 Della Cisa",
-   "testo": "materiali dispersi a Incrocio Fornovo Di Taro - SS308 Fondo Valle Taro",
-   "tipo": "altro",
-   "quando": "2026-12-20T12:11:00Z"
-  },
-  {
-   "id": "01ad4d83faf0eb6c",
-   "strada": "SS9 Via Emilia",
-   "testo": "allagamento a Incrocio Parma Ovest - Tangenziale Di Parma in direzione Incrocio Milano - SS11/SS33/SS35/SS233",
-   "tipo": "altro",
-   "quando": "2026-12-20T12:11:00Z"
-  },
-  {
-   "id": "426a222b9e813373",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "traffico rallentato causa frana a Incrocio La Lima - SS66 Pistoiese in direzione Incrocio Passo Del Brennero/Confine Con L austria",
-   "tipo": "code",
-   "quando": "2026-12-20T12:09:00Z"
-  },
-  {
-   "id": "41e45b8f7548f56f",
-   "strada": "A24 Roma-Teramo",
-   "testo": "vento forte dalle 08:14 del 20 dicembre 2026 tra Barriera Di Roma Est e Svincolo Carsoli-Oricola",
-   "tipo": "meteo",
-   "quando": "2026-12-20T11:59:00Z",
-   "lat": 41.92567,
-   "lon": 12.70465,
-   "da": "Roma Est",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 41.2
   },
   {
    "id": "aspi557381",
