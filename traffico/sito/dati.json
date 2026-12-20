@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T23:15+00:00",
+ "aggiornato": "2026-12-20T23:22+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,98 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "70d0ea84245228ab",
+   "strada": "SS169 Di Genzano",
+   "testo": "lavori di manutenzione a Incrocio Oppido Lucano - SS96 Bis Barese in direzione Incrocio Spinazzola - SS168 Di Venosa",
+   "tipo": "lavori",
+   "quando": "2026-12-20T23:19:00Z"
+  },
+  {
+   "id": "aec2316b934a65c2",
+   "strada": "A14 Pescara-Bari",
+   "testo": "incidente dalle 00:16 del 21 dicembre 2026 tra Svincolo Val Di Sangro e Svincolo Vasto Nord-Casalbordino in direzione Bari",
+   "tipo": "incidente",
+   "quando": "2026-12-20T23:18:00Z",
+   "lat": 42.20968,
+   "lon": 14.49438,
+   "da": "Val Di Sangro",
+   "lat2": 42.15779,
+   "lon2": 14.64282,
+   "a": "Vasto Nord-Casalbordino",
+   "km": 16.2,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "63ec8a837661e342",
+   "strada": "A4 Brescia-Padova",
+   "testo": "pioggia dalle 00:15 del 21 dicembre 2026 tra Svincolo Cavenago e Allacciamento Interconnessione A21",
+   "tipo": "meteo",
+   "quando": "2026-12-20T23:18:00Z",
+   "lat": 45.58016,
+   "lon": 9.42132,
+   "da": "Cavenago",
+   "lat2": 45.5093125,
+   "lon2": 11.6172207,
+   "a": "Interconnessione A21",
+   "km": 205.4
+  },
+  {
+   "id": "6b508765c6cf4c07",
+   "strada": "SS7 Via Appia",
+   "testo": "traffico rallentato causa lavori di manutenzione tra 540 m prima di Incrocio Brindisi - SS16 Adriatica e 80 m dopo Incrocio Grottaglie - SP72 in direzione Incrocio P.zza Re di Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-20T23:17:00Z"
+  },
+  {
+   "id": "ac5a6a3b8d973892",
+   "strada": "R32 Raccordo Viterbo-Terni (rato)",
+   "testo": "incidente tra 676 m prima di Svincolo S.Carlo - Toano - SS3 Flaminia e 3,63 km dopo Svincolo Terni Nord in direzione Raccordo Viterbo",
+   "tipo": "incidente",
+   "quando": "2026-12-20T23:17:00Z",
+   "lat2": 42.57379,
+   "lon2": 12.62804,
+   "a": "Terni Nord",
+   "dirlat": 42.1082331,
+   "dirlon": 11.7925188,
+   "dir": "Raccordo Viterbo"
+  },
+  {
+   "id": "382879c83f62d9e5",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 00:15 del 21 dicembre 2026 tra Svincolo Ceprano e Svincolo Frosinone in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-20T23:17:00Z",
+   "lat": 41.54494,
+   "lon": 13.48605,
+   "da": "Ceprano",
+   "lat2": 41.6187,
+   "lon2": 13.31508,
+   "a": "Frosinone",
+   "km": 19.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "6e68889ccc438cc1",
+   "strada": "A1 Roma-Napoli",
+   "testo": "incidente dalle 00:13 del 21 dicembre 2026 tra Svincolo San Vittore e Svincolo Cassino in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-20T23:15:00Z",
+   "lat": 41.43389,
+   "lon": 13.89468,
+   "da": "San Vittore",
+   "lat2": 41.45947,
+   "lon2": 13.79302,
+   "a": "Cassino",
+   "km": 10.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "973458c18a097742",
    "strada": "A14 Pescara-Bari",
@@ -25,19 +117,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "ac5a6a3b8d973892",
-   "strada": "R32 Raccordo Viterbo-Terni (rato)",
-   "testo": "incidente tra 676 m prima di Svincolo S.Carlo - Toano - SS3 Flaminia e 3,63 km dopo Svincolo Terni Nord in direzione Raccordo Viterbo",
-   "tipo": "incidente",
-   "quando": "2026-12-20T23:09:00Z",
-   "lat2": 42.57379,
-   "lon2": 12.62804,
-   "a": "Terni Nord",
-   "dirlat": 42.1082331,
-   "dirlon": 11.7925188,
-   "dir": "Raccordo Viterbo"
   },
   {
    "id": "bb82b306965ead24",
@@ -315,23 +394,6 @@
    "km": 49.2
   },
   {
-   "id": "61a43fc65d683b8d",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 23:00 del 20 dicembre 2026 tra Svincolo Andria-Barletta e Svincolo Trani in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-20T22:19:00Z",
-   "lat": 41.25478,
-   "lon": 16.2882,
-   "da": "Andria-Barletta",
-   "lat2": 41.21921,
-   "lon2": 16.41196,
-   "a": "Trani",
-   "km": 13.3,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "ee2717e93eb5638c",
    "strada": "A91 Autostrada Aeroporto Di Fiumicino",
    "testo": "traffico rallentato causa incidente a Svincolo Parco Dei Medici in direzione Incrocio Via Laurentina",
@@ -412,13 +474,6 @@
    "quando": "2026-12-20T21:47:00Z"
   },
   {
-   "id": "ba393426f83f89fd",
-   "strada": "SS169 Di Genzano",
-   "testo": "traffico rallentato causa incidente a Incrocio Oppido Lucano - SS96 Bis Barese in direzione Incrocio S.Nicola D avigliano - SS93 - SS658",
-   "tipo": "incidente",
-   "quando": "2026-12-20T21:47:00Z"
-  },
-  {
    "id": "0a5d993557d7b4ac",
    "strada": "A6 Torino-Savona",
    "testo": "lavori tra 756 m prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 7,04 km dopo Svincolo Altare in direzione Torino",
@@ -480,19 +535,6 @@
    "a": "Ronco Scrivia",
    "indicativo": true,
    "km": 18.8
-  },
-  {
-   "id": "14d25d243b2f6a48",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 22:27 alle 23:12 del 20 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Marotta-Mondolfo in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-20T21:28:00Z",
-   "lat2": 43.76419,
-   "lon2": 13.1277,
-   "a": "Marotta-Mondolfo",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "7ca50c93b295bc8f",
@@ -1221,13 +1263,6 @@
    "km": 210.3
   },
   {
-   "id": "c8b4f2a1c73be3fa",
-   "strada": "A58 Teem Tangenziale Esterna",
-   "testo": "chiusura nodo causa lavori dalle 21:00 del 21 alle 05:00 del 22 dicembre 2026 a Svincolo A1 - Milano - Napoli in direzione Allacciamento A4 - Torino - Trieste",
-   "tipo": "chiusura",
-   "quando": "2026-12-20T05:01:00Z"
-  },
-  {
    "id": "453446b9c5280bdd",
    "strada": "A15 Parma-La Spezia",
    "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
@@ -1239,36 +1274,6 @@
    "dirlat": 44.238366,
    "dirlon": 9.6912326,
    "dir": "La Spezia"
-  },
-  {
-   "id": "5039b67522ca5eca",
-   "strada": "SS76 Della Val D esino",
-   "testo": "riduzione di carreggiata causa incidente precedente tra Aeroporto e Incrocio A14 Ancona Nord - Bo-Ta in direzione Incrocio Falconara Alta - SS16 Adriatica",
-   "tipo": "incidente",
-   "quando": "2026-12-20T03:48:00Z",
-   "lat": 43.5941,
-   "lon": 13.35155,
-   "da": "Aeroporto",
-   "dirlat": 42.262098,
-   "dirlon": 14.5002315,
-   "dir": "SS16 Adriatica"
-  },
-  {
-   "id": "644e2c2c96bab31d",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 3,1 km prima di Svincolo Millesimo e 11,1 km dopo Svincolo Ceva in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2026-12-20T02:48:00Z",
-   "lat": 44.3651,
-   "lon": 8.19741,
-   "da": "Millesimo",
-   "lat2": 44.37298,
-   "lon2": 8.04001,
-   "a": "Ceva",
-   "km": 15.1,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "aspi557381",
