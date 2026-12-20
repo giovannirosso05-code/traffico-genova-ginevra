@@ -1,29 +1,132 @@
 {
- "aggiornato": "2026-12-20T20:44+00:00",
+ "aggiornato": "2026-12-20T20:59+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (319 cantieri)",
+  "Autostrade (cantieri)": "ok (318 cantieri)",
   "Francia": "ok (236 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "75e3505f2af5ef01",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "corsia chiusa causa frana a Incrocio Loco",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T20:57:00Z",
+   "lat": 46.4277267,
+   "lon": 10.3561294,
+   "da": "Loco",
+   "indicativo": true
+  },
+  {
+   "id": "d7b361877f201f9b",
+   "strada": "A1 Firenze-Roma",
+   "testo": "traffico rallentato causa veicolo fermo o in avaria dalle 21:54 del 20 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Valdichiana in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T20:55:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 29.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "cf619b9d5d44fc45",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "pioggia dalle 21:51 del 20 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Arenzano",
+   "tipo": "meteo",
+   "quando": "2026-12-20T20:52:00Z",
+   "lat2": 44.40006,
+   "lon2": 8.66522,
+   "a": "Arenzano"
+  },
+  {
+   "id": "3c5a07b975d2d398",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Pontevico Robecco e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-20T20:52:00Z",
+   "lat": 45.26936,
+   "lon": 10.12846,
+   "da": "Pontevico Robecco"
+  },
+  {
+   "id": "8728fc71c0b0fac8",
+   "strada": "A14 Pescara-Bari",
+   "testo": "pioggia dalle 14:26 del 20 dicembre 2026 tra Svincolo Cattolica e Svincolo Poggio Imperiale",
+   "tipo": "meteo",
+   "quando": "2026-12-20T20:50:00Z",
+   "lat": 43.95146,
+   "lon": 12.73038,
+   "da": "Cattolica",
+   "lat2": 41.85226,
+   "lon2": 15.3598,
+   "a": "Poggio Imperiale",
+   "km": 380.1
+  },
+  {
+   "id": "9b9f0aece149fa35",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "incidente dalle 21:48 del 20 dicembre 2026 tra Svincolo Ginestra Fiorentina e Svincolo Lastra A Signa in direzione Firenze",
+   "tipo": "incidente",
+   "quando": "2026-12-20T20:49:00Z",
+   "lat": 43.71198,
+   "lon": 11.05685,
+   "da": "Ginestra Fiorentina",
+   "lat2": 43.7694,
+   "lon2": 11.1266,
+   "a": "Lastra A Signa",
+   "km": 10.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "db7e0415b1b61a8f",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada causa lavori dalle 21:02 alle 22:33 del 20 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Ferrara Nord in direzione Padova",
+   "tipo": "lavori",
+   "quando": "2026-12-20T20:49:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.86831,
+   "lon2": 11.56993,
+   "a": "Ferrara Nord",
+   "km": 9.9,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "a063856efaa426fd",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 21:46 del 20 dicembre 2026 tra Svincolo Candela e Svincolo Cerignola in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-20T20:47:00Z",
+   "lat": 41.15044,
+   "lon": 15.52224,
+   "da": "Candela",
+   "lat2": 41.27554,
+   "lon2": 15.86966,
+   "a": "Cerignola",
+   "km": 38.7,
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
   {
    "id": "850f9ce650b151d1",
    "strada": "A52 Tangenziale Nord Di Milano",
    "testo": "veicolo in avaria a Svincolo SP151 Cinisello B.Nord: Zona Industriale in direzione Allacciamento Tangenziale Est Di Milano",
    "tipo": "altro",
    "quando": "2026-12-20T20:42:00Z"
-  },
-  {
-   "id": "d38de1ce7c467915",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "pedoni tra Svincolo La Loggia-SS20 Del Colle Di Tenda e Svincolo Debouche in direzione Allacciamento Interconnessione Tangenziale Nord",
-   "tipo": "altro",
-   "quando": "2026-12-20T20:41:00Z",
-   "lat2": 44.99672,
-   "lon2": 7.62531,
-   "a": "Debouche"
   },
   {
    "id": "f73e12de54135c80",
@@ -67,23 +170,6 @@
    "da": "Carpugnino"
   },
   {
-   "id": "45f1c1ce7c2c745f",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "incidente dalle 21:16 del 20 dicembre 2026 tra Svincolo Ovada e Svincolo Masone in direzione Genova Voltri",
-   "tipo": "incidente",
-   "quando": "2026-12-20T20:37:00Z",
-   "lat": 44.63081,
-   "lon": 8.66101,
-   "da": "Ovada",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "km": 17.2,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "f871b3d8e6678895",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "neve dalle 22:34 del 20 dicembre 2026 tra Svincolo Piazzale Lato Francese e Svincolo RN205 / Tunnel M.Bianco",
@@ -102,20 +188,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "4fb86325a0cdac50",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "grandine dalle 21:34 del 20 dicembre 2026 tra Svincolo Masone e Svincolo Ovada",
-   "tipo": "altro",
-   "quando": "2026-12-20T20:35:00Z",
-   "lat": 44.50584,
-   "lon": 8.70467,
-   "da": "Masone",
-   "lat2": 44.63081,
-   "lon2": 8.66101,
-   "a": "Ovada",
-   "km": 17.2
   },
   {
    "id": "af092c5e315b4cde",
@@ -152,43 +224,11 @@
    "dir": "Padova"
   },
   {
-   "id": "5392b46ee31316d0",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa lavori dalle 21:31 alle 22:16 del 20 dicembre 2026 tra Allacciamento Diramazione Gallarate-Gattico e Svincolo Arona in direzione Gravellona Toce",
-   "tipo": "lavori",
-   "quando": "2026-12-20T20:32:00Z",
-   "lat": 45.6855609,
-   "lon": 8.7872799,
-   "da": "Gallarate-Gattico",
-   "lat2": 45.72778,
-   "lon2": 8.51624,
-   "a": "Arona",
-   "indicativo": true,
-   "km": 25.9,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
    "id": "cd03a3372b2b83ab",
    "strada": "SS7 Via Appia",
    "testo": "fondo stradale dissestato a Incrocio Le Castella in direzione Incrocio Brindisi - SS16 Adriatica",
    "tipo": "altro",
    "quando": "2026-12-20T20:31:00Z"
-  },
-  {
-   "id": "27c764cc8ef8cdb0",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "pioggia dalle 14:26 del 20 dicembre 2026 tra Svincolo Cattolica e Svincolo Roseto Degli Abruzzi",
-   "tipo": "meteo",
-   "quando": "2026-12-20T20:31:00Z",
-   "lat": 43.95146,
-   "lon": 12.73038,
-   "da": "Cattolica",
-   "lat2": 42.64946,
-   "lon2": 13.97101,
-   "a": "Roseto Degli Abruzzi",
-   "km": 211.4
   },
   {
    "id": "f9ffb5fe7fa519b0",
@@ -203,23 +243,6 @@
    "lon2": 13.36226,
    "a": "L aquila Ovest",
    "km": 26.1
-  },
-  {
-   "id": "e2f97c2cc5d96ec0",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "code causa incidente dalle 21:24 del 20 dicembre 2026 tra Svincolo Ovada e Svincolo Masone in direzione Genova Voltri",
-   "tipo": "incidente",
-   "quando": "2026-12-20T20:26:00Z",
-   "lat": 44.63081,
-   "lon": 8.66101,
-   "da": "Ovada",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "km": 17.2,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "1d9b0936c3dd8d90",
@@ -268,23 +291,6 @@
    "testo": "fondo stradale dissestato a Incrocio S.Croce - SS630 Ausonia in direzione Incrocio P.zza Re di Roma",
    "tipo": "altro",
    "quando": "2026-12-20T20:19:00Z"
-  },
-  {
-   "id": "a63f8d8e648d108f",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 21:15 alle 22:00 del 20 dicembre 2026 tra Svincolo Teramo-Giulianova-Mosciano e Svincolo Roseto Degli Abruzzi in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-20T20:17:00Z",
-   "lat": 42.71665,
-   "lon": 13.91362,
-   "da": "Teramo-Giulianova-Mosciano",
-   "lat2": 42.64946,
-   "lon2": 13.97101,
-   "a": "Roseto Degli Abruzzi",
-   "km": 10.6,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "a7f83bbf58e408d0",
@@ -336,16 +342,6 @@
    "quando": "2026-12-20T20:12:00Z"
   },
   {
-   "id": "d2dc7b141fa100f4",
-   "strada": "A90-GRA Salaria-Casilina",
-   "testo": "veicolo in avaria a Area di servizio Settebagni",
-   "tipo": "altro",
-   "quando": "2026-12-20T20:11:00Z",
-   "lat": 42.01824,
-   "lon": 12.52988,
-   "da": "Settebagni"
-  },
-  {
    "id": "3c04697b6a96ecc2",
    "strada": "A7 Milano-Genova",
    "testo": "pioggia tra Svincolo Milano e Svincolo Serravalle Scrivia",
@@ -359,19 +355,6 @@
    "a": "Serravalle Scrivia",
    "indicativo": true,
    "km": 232.3
-  },
-  {
-   "id": "4eddb14ae747c3ed",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "veicolo fermo o in avaria dalle 21:08 del 20 dicembre 2026 a Svincolo Fiano Romano in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-20T20:10:00Z",
-   "lat": 42.13961,
-   "lon": 12.60514,
-   "da": "Fiano Romano",
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
   },
   {
    "id": "9afd6d945dce22d5",
@@ -434,23 +417,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "da11f9a8bf5410a5",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada causa lavori dalle 21:02 alle 21:47 del 20 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Ferrara Nord in direzione Padova",
-   "tipo": "lavori",
-   "quando": "2026-12-20T20:04:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "lat2": 44.86831,
-   "lon2": 11.56993,
-   "a": "Ferrara Nord",
-   "km": 9.9,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
    "id": "cd8718aaf3f657f4",
    "strada": "SS1 Via Aurelia",
    "testo": "corsia chiusa causa incidente tra 4,674 km dopo Incrocio Gavorrano e 31 m prima di Incrocio Scarlino Scalo in direzione Incrocio Ponte S.Luigi/Allacciamento A10 Genova-Ventimiglia",
@@ -494,24 +460,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "50603214e46a840d",
-   "strada": "SS28 Del Colle Di Nava",
-   "testo": "mezzi spargisale in azione tra 5,007 km dopo Incrocio Priola e 2,621 km prima di Incrocio Case Di Nava",
-   "tipo": "altro",
-   "quando": "2026-12-20T19:49:00Z",
-   "lat": 44.2546482,
-   "lon": 8.0221429,
-   "da": "Priola",
-   "indicativo": true
-  },
-  {
-   "id": "0c9c121cdfe6d6fa",
-   "strada": "SS2 Via Cassia",
-   "testo": "fondo stradale dissestato a Incrocio Viterbo Sud - Raccordo Vetralla-Viterbo in direzione Incrocio Via Flaminia",
-   "tipo": "altro",
-   "quando": "2026-12-20T19:49:00Z"
   },
   {
    "id": "53bd4599de888680",
@@ -614,16 +562,6 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
-  },
-  {
-   "id": "75163e32a8d5829d",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Pontevico Robecco e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-20T19:11:00Z",
-   "lat": 45.26936,
-   "lon": 10.12846,
-   "da": "Pontevico Robecco"
   },
   {
    "id": "5ea73af8f7592996",
@@ -731,13 +669,6 @@
    "quando": "2026-12-20T17:49:00Z"
   },
   {
-   "id": "9b97b07e926f1a7d",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "pioggia dalle 17:00 del 20 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "meteo",
-   "quando": "2026-12-20T17:47:00Z"
-  },
-  {
    "id": "4256cb4f43ba7450",
    "strada": "SS21 Della Maddalena",
    "testo": "tratto chiuso causa chiusura tecnica per neve , tra le progressive km 53+330 (località argentera) e km 59+708 (confine di stato) fino a cessate esigenze. tra Incrocio Argentera e Incrocio Valico Colle Maddalena/Confine Con La Francia",
@@ -776,13 +707,6 @@
    "a": "Montespluga",
    "indicativo": true,
    "km": 11.4
-  },
-  {
-   "id": "183b50c655b722fd",
-   "strada": "SS32 Ticinese",
-   "testo": "fondo stradale dissestato a Incrocio Campagnola - SS32 Diramazione Ticinese",
-   "tipo": "altro",
-   "quando": "2026-12-20T17:39:00Z"
   },
   {
    "id": "0215ac667a44eba2",
@@ -896,16 +820,6 @@
    "testo": "corsia chiusa causa frana a Incrocio Venas Di Cadore",
    "tipo": "chiusura",
    "quando": "2026-12-20T14:41:00Z"
-  },
-  {
-   "id": "d8e66f14284ed203",
-   "strada": "A1 Roma-Napoli",
-   "testo": "pioggia dalle 15:22 del 20 dicembre 2026 tra Barriera Di Napoli Nord e Allacciamento A3 Napoli-Salerno",
-   "tipo": "meteo",
-   "quando": "2026-12-20T14:24:00Z",
-   "lat": 41.02763,
-   "lon": 14.32127,
-   "da": "Napoli Nord"
   },
   {
    "id": "bf17b70ae2d6c045",
@@ -1231,6 +1145,108 @@
    "lon2": 12.53798,
    "a": "Montecastrilli",
    "km": 5.4
+  },
+  {
+   "id": "5039b67522ca5eca",
+   "strada": "SS76 Della Val D esino",
+   "testo": "riduzione di carreggiata causa incidente precedente tra Aeroporto e Incrocio A14 Ancona Nord - Bo-Ta in direzione Incrocio Falconara Alta - SS16 Adriatica",
+   "tipo": "incidente",
+   "quando": "2026-12-20T03:48:00Z",
+   "lat": 43.5941,
+   "lon": 13.35155,
+   "da": "Aeroporto",
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "644e2c2c96bab31d",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 3,1 km prima di Svincolo Millesimo e 11,1 km dopo Svincolo Ceva in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-20T02:48:00Z",
+   "lat": 44.3651,
+   "lon": 8.19741,
+   "da": "Millesimo",
+   "lat2": 44.37298,
+   "lon2": 8.04001,
+   "a": "Ceva",
+   "km": 15.1,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "2a76173c980cced9",
+   "strada": "A24 Roma-Teramo",
+   "testo": "vento forte dalle 02:21 del 20 dicembre 2026 tra Svincolo Assergi e Svincolo Colledara-San Gabriele",
+   "tipo": "meteo",
+   "quando": "2026-12-20T01:23:00Z",
+   "lat": 42.4195,
+   "lon": 13.50895,
+   "da": "Assergi",
+   "lat2": 42.5303,
+   "lon2": 13.65995,
+   "a": "Colledara-San Gabriele",
+   "km": 21.0
+  },
+  {
+   "id": "2df449df52f51d0a",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "pioggia dalle 18:37 del 19 dicembre 2026 tra Svincolo Firenze e Svincolo Gello - Allacciamento Diramazione per Pisa",
+   "tipo": "meteo",
+   "quando": "2026-12-19T23:55:00Z",
+   "lat": 43.77877,
+   "lon": 10.33924,
+   "da": "Firenze"
+  },
+  {
+   "id": "7d4661250c391ca9",
+   "strada": "SS131 Carlo Felice",
+   "testo": "entrata chiusa, uscita chiusa causa lavori dalle 23:00 del 27 aprile 2026 alle 23:00 del 30 giugno 2027 tra Incrocio Macomer - SS129 Bis Trasversale Sarda e Incrocio Bonorva",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T21:33:00Z",
+   "lat2": 40.4048,
+   "lon2": 8.75378,
+   "a": "Bonorva"
+  },
+  {
+   "id": "d6e73658bd7ed12d",
+   "strada": "A14 Pescara-Bari",
+   "testo": "vento forte dalle 00:46 del 19 dicembre 2026 tra Svincolo Cattolica e Svincolo Poggio Imperiale",
+   "tipo": "meteo",
+   "quando": "2026-12-19T20:58:00Z",
+   "lat": 43.95146,
+   "lon": 12.73038,
+   "da": "Cattolica",
+   "lat2": 41.85226,
+   "lon2": 15.3598,
+   "a": "Poggio Imperiale",
+   "km": 380.1
+  },
+  {
+   "id": "b178f66f21ec9159",
+   "strada": "A25 Torano-Pescara",
+   "testo": "animali sulla strada dalle 21:12 del 19 dicembre 2026 tra Svincolo Celano e Svincolo Avezzano in direzione autostrada Roma-Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-19T20:13:00Z",
+   "lat": 42.06133,
+   "lon": 13.55816,
+   "da": "Celano",
+   "lat2": 42.05786,
+   "lon2": 13.41163,
+   "a": "Avezzano",
+   "km": 14.5,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "5a7eb18c063b321d",
+   "strada": "Siena Strada del Linaiolo",
+   "testo": "strada chiusa causa lavori dalle 09:00 alle 18:00 del 29 dicembre 2026 a Strada di Certosa",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T18:54:00Z"
   },
   {
    "id": "aspi557381",
@@ -6485,27 +6501,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi561347",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Badia - Bivio A1/Variante Di Valico (dal km 2.7 al km 1.4) in direzione Bologna: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 20/12 14:40 al 20/12 22:40",
-   "tipo": "lavori",
-   "inizio": "2026-12-20T13:40+00:00",
-   "fine": "2026-12-20T21:40+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.279878199276,
-   "lon": 11.197239369921,
-   "da": "Badia - Bivio A1/Variante Di Valico",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.2885371540692,
-   "lon2": 11.2068550593422,
-   "km": 1.3,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "aspi1011417",
