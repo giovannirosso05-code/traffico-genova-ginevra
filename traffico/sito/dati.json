@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T14:55+00:00",
+ "aggiornato": "2026-12-21T14:59+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,74 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "893cd67afd9e5ad5",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 15:57 del 21 dicembre 2026 tra Svincolo Carpugnino e Svincolo Baveno in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-21T14:58:00Z",
+   "lat": 45.85493,
+   "lon": 8.53647,
+   "da": "Carpugnino",
+   "lat2": 45.91456,
+   "lon2": 8.48516,
+   "a": "Baveno",
+   "km": 9.3,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "93446a374631287b",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "perdita di carico dalle 15:55 del 21 dicembre 2026 tra Svincolo Pontedera Est e Svincolo Gello - Allacciamento Diramazione per Pisa in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-21T14:57:00Z",
+   "lat": 43.6634536,
+   "lon": 10.6354851,
+   "da": "Pontedera Est",
+   "indicativo": true,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "2af9742444c34b25",
+   "strada": "A4 Milano-Brescia",
+   "testo": "perdita di carico causa perdita accidentale dalle 15:55 del 21 dicembre 2026 tra Svincolo Palazzolo e Svincolo Rovato in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-21T14:57:00Z",
+   "lat": 45.61921,
+   "lon": 9.91786,
+   "da": "Palazzolo",
+   "lat2": 45.57748,
+   "lon2": 10.00474,
+   "a": "Rovato",
+   "km": 9.8,
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "7b747e2c2b4957c6",
+   "strada": "Vicenza Contrada Pedemuro San Biagio",
+   "testo": "manifestazione dalle 07:50 del 21 dicembre 2026 a Contrada Pedemuro San Biagio",
+   "tipo": "altro",
+   "quando": "2026-12-21T14:57:00Z"
+  },
+  {
+   "id": "2c36ae020fbcbc80",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "code causa viabilità esterna non riceve dalle 15:55 del 21 dicembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
+   "tipo": "code",
+   "quando": "2026-12-21T14:56:00Z",
+   "lat": 41.83646,
+   "lon": 12.64376,
+   "da": "Torrenova",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
   {
    "id": "4d44adb27e83e169",
    "strada": "A1 Firenze-Roma",
@@ -373,23 +441,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "fd0bd03ac5d24956",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "code causa incidente dalle 14:20 del 21 dicembre 2026 tra Svincolo Lastra A Signa e Svincolo Ginestra Fiorentina in direzione Livorno",
-   "tipo": "incidente",
-   "quando": "2026-12-21T14:36:00Z",
-   "lat": 43.7694,
-   "lon": 11.1266,
-   "da": "Lastra A Signa",
-   "lat2": 43.71198,
-   "lon2": 11.05685,
-   "a": "Ginestra Fiorentina",
-   "km": 10.2,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "e7b7321f448d0069",
@@ -1230,34 +1281,6 @@
    "lon": 14.97734,
    "da": "Foiano Di Val Fortore",
    "indicativo": true
-  },
-  {
-   "id": "290da1f82e453562",
-   "strada": "Perugia Piazzale Giorgio Menghini",
-   "testo": "ostacolo sulla strada a Piazzale Giorgio Menghini",
-   "tipo": "altro",
-   "quando": "2026-12-21T13:38:00Z"
-  },
-  {
-   "id": "59aa6f124999f383",
-   "strada": "Genova Via Sardorella",
-   "testo": "fondo stradale dissestato a Via Sardorella",
-   "tipo": "altro",
-   "quando": "2026-12-21T13:37:00Z"
-  },
-  {
-   "id": "e8c0c416391b44c7",
-   "strada": "Genova Via Antonio Gramsci",
-   "testo": "fondo stradale dissestato a Via Antonio Gramsci",
-   "tipo": "altro",
-   "quando": "2026-12-21T13:36:00Z"
-  },
-  {
-   "id": "8b1c43b536ee04f4",
-   "strada": "Genova Via Giorgio Perlasca",
-   "testo": "incidente a Via Giorgio Perlasca",
-   "tipo": "incidente",
-   "quando": "2026-12-21T13:35:00Z"
   },
   {
    "id": "aspi557381",
