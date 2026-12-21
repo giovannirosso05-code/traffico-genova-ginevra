@@ -1,29 +1,90 @@
 {
- "aggiornato": "2026-12-21T03:30+00:00",
+ "aggiornato": "2026-12-21T03:45+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (315 cantieri)",
+  "Autostrade (cantieri)": "ok (313 cantieri)",
   "Francia": "ok (214 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "c96e4719368b0bac",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 84 m dopo Incrocio Venas Di Cadore - SS347 P. Cereda E P. Duran e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
+   "id": "6f989420c6987390",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "veicolo fermo o in avaria dalle 04:43 del 21 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo San Cesareo in direzione G.r.a.",
    "tipo": "altro",
-   "quando": "2026-12-21T03:29:00Z"
+   "quando": "2026-12-21T03:43:00Z",
+   "lat2": 41.81896,
+   "lon2": 12.76885,
+   "a": "San Cesareo",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "1029800d49d63aa8",
+   "strada": "SS162dir Diramazione Del Centro Direzionale",
+   "testo": "incidente a Incrocio Castello Di Cisterna in direzione Incrocio Maranda/Svincolo Ramo Barra Raccordo A1-A3",
+   "tipo": "incidente",
+   "quando": "2026-12-21T03:41:00Z"
+  },
+  {
+   "id": "6c686f4f4165f781",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 04:37 del 21 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
+   "tipo": "meteo",
+   "quando": "2026-12-21T03:38:00Z",
+   "lat": 40.94849,
+   "lon": 14.83345,
+   "da": "Avellino Est",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "e4c4bc2ef5468302",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Svincolo Fornovo e Svincolo Berceto",
+   "tipo": "meteo",
+   "quando": "2026-12-21T03:38:00Z",
+   "lat": 44.69476,
+   "lon": 10.08696,
+   "da": "Fornovo",
+   "lat2": 44.50691,
+   "lon2": 9.9492,
+   "a": "Berceto",
+   "km": 28.3
+  },
+  {
+   "id": "2a54eed7f00606b3",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "nebbia a banchi dalle 04:33 del 21 dicembre 2026 tra Svincolo Prato Est e Svincolo Pistoia",
+   "tipo": "meteo",
+   "quando": "2026-12-21T03:34:00Z",
+   "lat": 43.85342,
+   "lon": 11.11794,
+   "da": "Prato Est",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 21.2
   },
   {
    "id": "e64f3ede0fb59d31",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 4,177 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e Incrocio Navelli - SS153 Della Valle Del Tirino",
    "tipo": "altro",
-   "quando": "2026-12-21T03:29:00Z",
+   "quando": "2026-12-21T03:31:00Z",
    "lat2": 42.2422111,
    "lon2": 13.7370477,
    "a": "Navelli - SS153 Della Valle Del Tirino"
+  },
+  {
+   "id": "c96e4719368b0bac",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 84 m dopo Incrocio Venas Di Cadore - SS347 P. Cereda E P. Duran e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
+   "tipo": "altro",
+   "quando": "2026-12-21T03:29:00Z"
   },
   {
    "id": "01c1736e97139482",
@@ -115,23 +176,6 @@
    "quando": "2026-12-21T03:19:00Z"
   },
   {
-   "id": "342c6eb42571f545",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "pedoni dalle 04:11 del 21 dicembre 2026 tra Svincolo Pistoia e Svincolo Prato Ovest in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-21T03:12:00Z",
-   "lat": 43.91443,
-   "lon": 10.91479,
-   "da": "Pistoia",
-   "lat2": 43.87863,
-   "lon2": 11.03288,
-   "a": "Prato Ovest",
-   "km": 12.3,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "771f0dd7f04e579b",
    "strada": "SS337 Della Val Vigezzo",
    "testo": "mezzi spargisale in azione tra Incrocio Masera - SS33 Del Sempione e Incrocio Ponte Ribellasca/Confine Con La Svizzera",
@@ -140,16 +184,6 @@
    "lat": 46.1276504,
    "lon": 8.3089655,
    "da": "Masera - SS33 Del Sempione"
-  },
-  {
-   "id": "54e1afd817007e7e",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "pioggia tra Svincolo Fornovo e Allacciamento A12 Genova-Rosignano",
-   "tipo": "meteo",
-   "quando": "2026-12-21T03:05:00Z",
-   "lat": 44.69476,
-   "lon": 10.08696,
-   "da": "Fornovo"
   },
   {
    "id": "9ec6477c367a1b6d",
@@ -221,54 +255,6 @@
    "a": "Candela"
   },
   {
-   "id": "8a3d190c212d855f",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 03:56 alle 04:40 del 21 dicembre 2026 tra Barriera Di Genova Ovest e Allacciamento A10 Genova-Ventimiglia in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-21T02:57:00Z",
-   "lat": 44.42195,
-   "lon": 8.89502,
-   "da": "Genova Ovest",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "0fae3bb0c2101943",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 03:54 alle 04:39 del 21 dicembre 2026 tra Svincolo Faenza e Allacciamento Diramazione Per Ravenna in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-21T02:55:00Z",
-   "lat": 44.32394,
-   "lon": 11.90469,
-   "da": "Faenza",
-   "lat2": 44.4107202,
-   "lon2": 12.1078116,
-   "a": "Per Ravenna",
-   "indicativo": true,
-   "km": 22.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "52a69535e7df550d",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 03:51 alle 04:36 del 21 dicembre 2026 tra Svincolo Roseto Degli Abruzzi e Svincolo Teramo-Giulianova-Mosciano in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-21T02:52:00Z",
-   "lat": 42.64946,
-   "lon": 13.97101,
-   "da": "Roseto Degli Abruzzi",
-   "lat2": 42.71665,
-   "lon2": 13.91362,
-   "a": "Teramo-Giulianova-Mosciano",
-   "km": 10.6,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "a715e2d69b0682c3",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 03:40 del 21 dicembre 2026 tra Svincolo Valdarno e Svincolo Arezzo in direzione Roma",
@@ -298,13 +284,6 @@
    "lon2": 13.48605,
    "a": "Ceprano",
    "km": 19.7
-  },
-  {
-   "id": "d1ca8eec1044e68f",
-   "strada": "SS162dir Diramazione Del Centro Direzionale",
-   "testo": "traffico rallentato causa incidente a Incrocio Castello Di Cisterna in direzione Incrocio Maranda/Svincolo Ramo Barra Raccordo A1-A3",
-   "tipo": "incidente",
-   "quando": "2026-12-21T02:37:00Z"
   },
   {
    "id": "73e4d4035d31e716",
@@ -454,19 +433,6 @@
    "indicativo": true
   },
   {
-   "id": "b4d5438f30324a1f",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 01:55 del 21 dicembre 2026 tra Allacciamento A30 Caserta-Salerno e Svincolo Caserta Nord in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-21T00:56:00Z",
-   "lat2": 41.07892,
-   "lon2": 14.29545,
-   "a": "Caserta Nord",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "6e68889ccc438cc1",
    "strada": "A1 Roma-Napoli",
    "testo": "incidente dalle 00:13 del 21 dicembre 2026 tra Svincolo San Vittore e Svincolo Cassino in direzione Roma",
@@ -541,13 +507,6 @@
    "km": 10.3
   },
   {
-   "id": "7751cbc58ba05775",
-   "strada": "A35 BreBeMi",
-   "testo": "pioggia tra Allacciamento A4 - Milano Venezia e Allacciamento A58",
-   "tipo": "meteo",
-   "quando": "2026-12-20T23:03:00Z"
-  },
-  {
    "id": "33ce15c8cbb5336f",
    "strada": "A24 Roma-Teramo",
    "testo": "pioggia dalle 08:38 del 18 dicembre 2026 tra Allacciamento G.R.A. e Svincolo S.G.C. per Giulianova",
@@ -572,20 +531,6 @@
    "a": "Tangenziale Est",
    "indicativo": true,
    "km": 481.9
-  },
-  {
-   "id": "2030784db88319ae",
-   "strada": "A35Var BreBeMi",
-   "testo": "pioggia tra Svincolo Liscate e Svincolo Vignate - Liscate",
-   "tipo": "meteo",
-   "quando": "2026-12-20T22:29:00Z",
-   "lat": 45.46461,
-   "lon": 9.43424,
-   "da": "Liscate",
-   "lat2": 45.47858,
-   "lon2": 9.38634,
-   "a": "Vignate - Liscate",
-   "km": 4.9
   },
   {
    "id": "9c9880057391a84c",
@@ -1226,6 +1171,56 @@
    "dirlat": 44.238366,
    "dirlon": 9.6912326,
    "dir": "La Spezia"
+  },
+  {
+   "id": "5039b67522ca5eca",
+   "strada": "SS76 Della Val D esino",
+   "testo": "riduzione di carreggiata causa incidente precedente tra Aeroporto e Incrocio A14 Ancona Nord - Bo-Ta in direzione Incrocio Falconara Alta - SS16 Adriatica",
+   "tipo": "incidente",
+   "quando": "2026-12-20T03:48:00Z",
+   "lat": 43.5941,
+   "lon": 13.35155,
+   "da": "Aeroporto",
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "644e2c2c96bab31d",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 3,1 km prima di Svincolo Millesimo e 11,1 km dopo Svincolo Ceva in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-20T02:48:00Z",
+   "lat": 44.3651,
+   "lon": 8.19741,
+   "da": "Millesimo",
+   "lat2": 44.37298,
+   "lon2": 8.04001,
+   "a": "Ceva",
+   "km": 15.1,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "2df449df52f51d0a",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "pioggia dalle 18:37 del 19 dicembre 2026 tra Svincolo Firenze e Svincolo Gello - Allacciamento Diramazione per Pisa",
+   "tipo": "meteo",
+   "quando": "2026-12-19T23:55:00Z",
+   "lat": 43.77877,
+   "lon": 10.33924,
+   "da": "Firenze"
+  },
+  {
+   "id": "7d4661250c391ca9",
+   "strada": "SS131 Carlo Felice",
+   "testo": "entrata chiusa, uscita chiusa causa lavori dalle 23:00 del 27 aprile 2026 alle 23:00 del 30 giugno 2027 tra Incrocio Macomer - SS129 Bis Trasversale Sarda e Incrocio Bonorva",
+   "tipo": "chiusura",
+   "quando": "2026-12-19T21:33:00Z",
+   "lat2": 40.4048,
+   "lon2": 8.75378,
+   "a": "Bonorva"
   },
   {
    "id": "aspi557381",
@@ -3701,11 +3696,11 @@
   {
    "id": "aspi237244",
    "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra Udine Nord - Gemona-Osoppo (dal km 29.9 al km 36.6) in direzione Confine Di Stato: bretella con 1 corsia deviata (viadotto o ponte giunti) · dal 30/11 00:00 al 22/12 19:00",
+   "testo": "cantiere tra Udine Nord - Gemona-Osoppo (dal km 29.9 al km 36.6) in direzione Confine Di Stato: deviazione a 1 corsia (viadotto o ponte giunti) · dal 30/11 00:00 al 22/12 19:00",
    "tipo": "lavori",
    "inizio": "2026-11-29T23:00+00:00",
    "fine": "2026-12-22T18:00+00:00",
-   "corsie": "bretella con 1 corsia deviata",
+   "corsie": "deviazione a 1 corsia",
    "lat": 46.1395492309177,
    "lon": 13.1767264429369,
    "da": "Udine Nord - Gemona-Osoppo",
@@ -6230,24 +6225,6 @@
    "km": 0.8
   },
   {
-   "id": "aspi854979",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Faenza - Allac. Diramazione Per Ravenna (dal km 63.0 al km 60.35) in direzione Autostrada Milano-Napoli: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 20/12 22:00 al 21/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-20T21:00+00:00",
-   "fine": "2026-12-21T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3306835772568,
-   "lon": 11.8877274354184,
-   "da": "Faenza - Allac. Diramazione Per Ravenna",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3386358610512,
-   "lon2": 11.8647508687653,
-   "km": 2.6
-  },
-  {
    "id": "aspi755707",
    "strada": "A30 Caserta-Salerno (Autostrade)",
    "testo": "cantiere tra Barriera Di Salerno M.S.Severino - Nocera Pagani (dal km 45.0 al km 42.5) in direzione Caserta: riduzione a 2 corsie (opere in verde), limite 90 km/h · dal 21/12 07:00 al 21/12 18:00",
@@ -6720,24 +6697,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi557893",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Roseto Degli Abruzzi - Teramo - Giulianova Mosciano S.Angelo (dal km 343.0 al km 340.8) in direzione Autostrada Milano-Napoli: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 20/12 21:00 al 21/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-20T20:00+00:00",
-   "fine": "2026-12-21T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.6514353620741,
-   "lon": 13.9691288252278,
-   "da": "Roseto Degli Abruzzi - Teramo - Giulianova Mosciano S.Angelo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.6621419206873,
-   "lon2": 13.9474479597944,
-   "km": 2.2
   },
   {
    "id": "aspi15126",
