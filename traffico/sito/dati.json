@@ -1,13 +1,117 @@
 {
- "aggiornato": "2026-12-21T05:00+00:00",
+ "aggiornato": "2026-12-21T05:15+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (313 cantieri)",
+  "Autostrade (cantieri)": "ok (314 cantieri)",
   "Francia": "ok (221 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a9837f775b9dbbe2",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "pioggia dalle 06:13 del 21 dicembre 2026 tra Svincolo Lacedonia e Allacciamento A14 Bologna-Taranto",
+   "tipo": "meteo",
+   "quando": "2026-12-21T05:15:00Z",
+   "lat": 41.08162,
+   "lon": 15.3585,
+   "da": "Lacedonia"
+  },
+  {
+   "id": "da55aa9af134fec3",
+   "strada": "SS121 Catanese",
+   "testo": "traffico bloccato causa incidente tra 2,021 km dopo Incrocio Bolognetta - SS118 e Incrocio Misilmeri",
+   "tipo": "incidente",
+   "quando": "2026-12-21T05:15:00Z"
+  },
+  {
+   "id": "43ad46b4b6ca0c11",
+   "strada": "A14 Bari-Taranto",
+   "testo": "pioggia dalle 00:44 del 21 dicembre 2026 tra Svincolo Poggio Imperiale e Svincolo Bari Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-21T05:14:00Z",
+   "lat": 41.85226,
+   "lon": 15.3598,
+   "da": "Poggio Imperiale",
+   "lat2": 41.06264,
+   "lon2": 16.8331,
+   "a": "Bari Sud",
+   "km": 181.1
+  },
+  {
+   "id": "fcdf1cf03a41e27e",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 05:56 del 21 dicembre 2026 tra Svincolo Avellino Est e Svincolo Avellino Ovest in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-21T05:12:00Z",
+   "lat": 40.94849,
+   "lon": 14.83345,
+   "da": "Avellino Est",
+   "lat2": 40.91423,
+   "lon2": 14.74741,
+   "a": "Avellino Ovest",
+   "km": 9.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "3afabbe1c4bd249c",
+   "strada": "SS51bis Bis Di Alemagna",
+   "testo": "mezzi spargisale in azione tra Incrocio Tai Di Cadore - SS51 Di Alemagna e Incrocio Lozzo Di Cadore - SS52 Carnica",
+   "tipo": "altro",
+   "quando": "2026-12-21T05:11:00Z",
+   "lat": 46.4234797,
+   "lon": 12.3622246,
+   "da": "Tai Di Cadore - SS51 Di Alemagna",
+   "indicativo": true
+  },
+  {
+   "id": "c5c3bb189a69c42e",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "code causa viabilità esterna non riceve dalle 06:07 del 21 dicembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
+   "tipo": "code",
+   "quando": "2026-12-21T05:08:00Z",
+   "lat": 41.83646,
+   "lon": 12.64376,
+   "da": "Torrenova",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "d0c6ecad75560c8f",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 652 m dopo Incrocio Sella Fadaldo - SS422 Diramazione Alpago E Cansiglio e 113 m prima di Incrocio Ponte Nelle Alpi - SS50 Grappa E Passo Rolle",
+   "tipo": "altro",
+   "quando": "2026-12-21T05:07:00Z"
+  },
+  {
+   "id": "bc5b80dbe08f2391",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa lavori dalle 06:04 alle 06:49 del 21 dicembre 2026 tra Svincolo Romagnano Sesia-Ghemme e Allacciamento Diramazione Gallarate-Gattico in direzione Gravellona Toce",
+   "tipo": "lavori",
+   "quando": "2026-12-21T05:06:00Z",
+   "lat": 45.60347,
+   "lon": 8.40368,
+   "da": "Romagnano Sesia-Ghemme",
+   "lat2": 45.6855609,
+   "lon2": 8.7872799,
+   "a": "Gallarate-Gattico",
+   "indicativo": true,
+   "km": 37.4,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "f9087dc09084c1d5",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "mezzi spargisale in azione tra 3,921 km dopo Incrocio Casello Venaus A32 Torino-Bardonecchia e 1 m prima di Incrocio Colle Di Moncenisio/Confine Con La Francia",
+   "tipo": "altro",
+   "quando": "2026-12-21T05:05:00Z"
+  },
   {
    "id": "f3a3e73f1d3ee5d4",
    "strada": "A7 Milano-Genova",
@@ -20,53 +124,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "d0fcabb4e1dd4160",
-   "strada": "SS121 Catanese",
-   "testo": "traffico rallentato causa incidente tra 2,021 km dopo Incrocio Bolognetta - SS118 e 4,419 km prima di Incrocio Misilmeri",
-   "tipo": "incidente",
-   "quando": "2026-12-21T04:57:00Z"
-  },
-  {
-   "id": "dac23986e199b896",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 05:56 del 21 dicembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Avellino Est in direzione Napoli",
-   "tipo": "meteo",
-   "quando": "2026-12-21T04:57:00Z",
-   "lat2": 40.94849,
-   "lon2": 14.83345,
-   "a": "Avellino Est",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "2e0cbce64ee465e0",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "nebbia a banchi dalle 04:33 del 21 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia",
-   "tipo": "meteo",
-   "quando": "2026-12-21T04:54:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3
-  },
-  {
-   "id": "c417758503467c50",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "pedoni dalle 05:45 del 21 dicembre 2026 tra Svincolo Porto e Svincolo Napoli Centro-Via G.Ferraris in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-21T04:52:00Z",
-   "lat": 40.84303,
-   "lon": 14.2937,
-   "da": "Porto",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "657d8a0afc1568c2",
@@ -265,19 +322,6 @@
    "testo": "mezzi spargisale in azione tra 6,161 km dopo Incrocio Pian Di Vedoia/A27 Portogruaro-Pordenone e 4,009 km prima di Incrocio Valle Di Cadore",
    "tipo": "altro",
    "quando": "2026-12-21T04:15:00Z"
-  },
-  {
-   "id": "faf416105a6346f0",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "personale su strada causa lavori dalle 05:11 alle 05:56 del 21 dicembre 2026 tra Allacciamento A91 Roma-Fiumicino e Svincolo Torrimpietra in direzione S.s. 1 Aurelia",
-   "tipo": "lavori",
-   "quando": "2026-12-21T04:12:00Z",
-   "lat2": 41.92074,
-   "lon2": 12.20253,
-   "a": "Torrimpietra",
-   "dirlat": 44.1125891,
-   "dirlon": 8.244297,
-   "dir": "S.s. 1 Aurelia"
   },
   {
    "id": "4cdb0c33bb02b7ae",
@@ -539,21 +583,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "cf99bbf9fab4b6ce",
-   "strada": "SS586 Della Valle Dell aveto",
-   "testo": "tratto chiuso causa lavori tra 1,776 km dopo Incrocio Borzonasca e 1,641 km prima di Incrocio Borgonovo Ligure",
-   "tipo": "chiusura",
-   "quando": "2026-12-20T23:31:00Z",
-   "lat": 44.422248,
-   "lon": 9.38657,
-   "da": "Borzonasca",
-   "lat2": 44.3948246,
-   "lon2": 9.3786061,
-   "a": "Borgonovo Ligure",
-   "indicativo": true,
-   "km": 3.7
   },
   {
    "id": "63ec8a837661e342",
@@ -1011,20 +1040,6 @@
    "km": 509.2
   },
   {
-   "id": "bf17b70ae2d6c045",
-   "strada": "A1 Roma-Napoli",
-   "testo": "vento forte dalle 14:51 del 20 dicembre 2026 tra Barriera Di Napoli Nord e Svincolo Asse Mediano",
-   "tipo": "meteo",
-   "quando": "2026-12-20T13:53:00Z",
-   "lat": 41.02763,
-   "lon": 14.32127,
-   "da": "Napoli Nord",
-   "lat2": 40.93162,
-   "lon2": 14.05343,
-   "a": "Asse Mediano",
-   "km": 29.9
-  },
-  {
    "id": "49ded93e915a10fe",
    "strada": "SS238 Delle Palade",
    "testo": "obbligo catene a bordo o pneumatici da neve tra Incrocio Passo Delle Palade e Incrocio Lana D adige",
@@ -1084,16 +1099,6 @@
    "dirlat": 45.5310355,
    "dirlon": 9.0463469,
    "dir": "RHO"
-  },
-  {
-   "id": "4840f313f78d4a6b",
-   "strada": "A14 Bari-Taranto",
-   "testo": "vento forte dalle 10:00 del 20 dicembre 2026 tra Svincolo Termoli-Molise e Svincolo Taranto",
-   "tipo": "meteo",
-   "quando": "2026-12-20T11:26:00Z",
-   "lat2": 41.08916,
-   "lon2": 16.88852,
-   "a": "Taranto"
   },
   {
    "id": "280a9fcce9568d99",
@@ -1230,19 +1235,6 @@
    "dirlat": 44.238366,
    "dirlon": 9.6912326,
    "dir": "La Spezia"
-  },
-  {
-   "id": "5039b67522ca5eca",
-   "strada": "SS76 Della Val D esino",
-   "testo": "riduzione di carreggiata causa incidente precedente tra Aeroporto e Incrocio A14 Ancona Nord - Bo-Ta in direzione Incrocio Falconara Alta - SS16 Adriatica",
-   "tipo": "incidente",
-   "quando": "2026-12-20T03:48:00Z",
-   "lat": 43.5941,
-   "lon": 13.35155,
-   "da": "Aeroporto",
-   "dirlat": 42.262098,
-   "dirlon": 14.5002315,
-   "dir": "SS16 Adriatica"
   },
   {
    "id": "aspi557381",
@@ -6266,6 +6258,24 @@
    "lat2": 44.7883876731431,
    "lon2": 8.72799458096972,
    "km": 0.8
+  },
+  {
+   "id": "aspi82532",
+   "strada": "A56 Tangenziale Di Napoli (Autostrade)",
+   "testo": "cantiere tra Via Campana - Italia '90 (dal km 3.4 al km 8.1) in direzione Allacc. Diramazione Capodichino: riduzione a 2 corsie (barriera di sicurezza), limite 90 km/h · dal 21/12 09:00 al 21/12 17:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-21T08:00+00:00",
+   "fine": "2026-12-21T16:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 40.8376288945039,
+   "lon": 14.1206481259343,
+   "da": "Via Campana - Italia '90",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 40.8393832596181,
+   "lon2": 14.1737633635074,
+   "km": 4.7
   },
   {
    "id": "aspi755707",
