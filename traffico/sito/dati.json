@@ -1,19 +1,43 @@
 {
- "aggiornato": "2026-12-21T03:45+00:00",
+ "aggiornato": "2026-12-21T04:00+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (313 cantieri)",
-  "Francia": "ok (214 eventi)",
+  "Francia": "ok (213 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "66d64f5d50746eca",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 04:54 del 21 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-21T03:55:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 15.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "6fc603ca3c971a61",
+   "strada": "SS162dir Diramazione Del Centro Direzionale",
+   "testo": "incidente a Incrocio Pomigliano D arco/Svincolo Per A16 Napoli-Canosa in direzione Incrocio Maranda/Svincolo Ramo Barra Raccordo A1-A3",
+   "tipo": "incidente",
+   "quando": "2026-12-21T03:51:00Z"
+  },
   {
    "id": "6f989420c6987390",
    "strada": "A1 Diramazione Roma Sud",
    "testo": "veicolo fermo o in avaria dalle 04:43 del 21 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo San Cesareo in direzione G.r.a.",
    "tipo": "altro",
-   "quando": "2026-12-21T03:43:00Z",
+   "quando": "2026-12-21T03:48:00Z",
    "lat2": 41.81896,
    "lon2": 12.76885,
    "a": "San Cesareo",
@@ -22,24 +46,28 @@
    "dir": "G.r.a"
   },
   {
-   "id": "1029800d49d63aa8",
-   "strada": "SS162dir Diramazione Del Centro Direzionale",
-   "testo": "incidente a Incrocio Castello Di Cisterna in direzione Incrocio Maranda/Svincolo Ramo Barra Raccordo A1-A3",
+   "id": "82d390539cd85c0d",
+   "strada": "A25 Torano-Pescara",
+   "testo": "incidente dalle 04:45 del 21 dicembre 2026 tra Svincolo Sulmona-Pratola Peligna e Svincolo Bussi-Popoli in direzione Pescara",
    "tipo": "incidente",
-   "quando": "2026-12-21T03:41:00Z"
+   "quando": "2026-12-21T03:46:00Z",
+   "lat": 42.10791,
+   "lon": 13.86504,
+   "da": "Sulmona-Pratola Peligna",
+   "lat2": 42.19734,
+   "lon2": 13.85764,
+   "a": "Bussi-Popoli",
+   "km": 12.0,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
   },
   {
-   "id": "6c686f4f4165f781",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 04:37 del 21 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
-   "tipo": "meteo",
-   "quando": "2026-12-21T03:38:00Z",
-   "lat": 40.94849,
-   "lon": 14.83345,
-   "da": "Avellino Est",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
+   "id": "12541ac9517e4a78",
+   "strada": "SS13 Pontebbana",
+   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e 1 m prima di Incrocio Thorl/Confine Con L austria",
+   "tipo": "altro",
+   "quando": "2026-12-21T03:45:00Z"
   },
   {
    "id": "e4c4bc2ef5468302",
@@ -116,24 +144,6 @@
    "lon2": 13.10112,
    "a": "Gemona-Osoppo",
    "km": 20.8
-  },
-  {
-   "id": "cc099cee760bda36",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 04:23 alle 05:08 del 21 dicembre 2026 tra Svincolo Isola Del Cantone e Svincolo Vignole Borbera in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-21T03:24:00Z",
-   "lat": 44.64092,
-   "lon": 8.95535,
-   "da": "Isola Del Cantone",
-   "lat2": 44.7099475,
-   "lon2": 8.8912621,
-   "a": "Vignole Borbera",
-   "indicativo": true,
-   "km": 11.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "d8bcda2d4a8e9dbc",
@@ -1211,16 +1221,6 @@
    "lat": 43.77877,
    "lon": 10.33924,
    "da": "Firenze"
-  },
-  {
-   "id": "7d4661250c391ca9",
-   "strada": "SS131 Carlo Felice",
-   "testo": "entrata chiusa, uscita chiusa causa lavori dalle 23:00 del 27 aprile 2026 alle 23:00 del 30 giugno 2027 tra Incrocio Macomer - SS129 Bis Trasversale Sarda e Incrocio Bonorva",
-   "tipo": "chiusura",
-   "quando": "2026-12-19T21:33:00Z",
-   "lat2": 40.4048,
-   "lon2": 8.75378,
-   "a": "Bonorva"
   },
   {
    "id": "aspi557381",
@@ -10198,19 +10198,6 @@
    "fine": "",
    "lat": 46.2014,
    "lon": 1.35561,
-   "paese": "Francia"
-  },
-  {
-   "id": "59dfe8677893b082",
-   "strada": "Strada (Francia)",
-   "testo": "segnalazione dalle 03:58 del 21 dicembre 2026 alle 04:57 del 21 dicembre 2026 · Chute di pierres a la uscita di Flumet en direzione di Megève",
-   "tipo": "altro",
-   "quando": "2026-12-21T03:58:55.876+01:00",
-   "corsie": "",
-   "inizio": "2026-12-21T03:58:53.154000+01:00",
-   "fine": "2026-12-21T04:57:03.095000+01:00",
-   "lat": 45.8208,
-   "lon": 6.52672,
    "paese": "Francia"
   },
   {
