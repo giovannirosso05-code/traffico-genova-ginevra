@@ -1,13 +1,33 @@
 {
- "aggiornato": "2026-12-21T02:33+00:00",
+ "aggiornato": "2026-12-21T02:34+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
-  "Italia": "errore: URLError, mostro i dati precedenti",
+  "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (308 cantieri)",
   "Francia": "ok (195 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f15f562254f91016",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Svincolo Aulla e Allacciamento A12 Genova-Rosignano",
+   "tipo": "meteo",
+   "quando": "2026-12-21T02:31:00Z",
+   "lat": 44.2201,
+   "lon": 9.95831,
+   "da": "Aulla"
+  },
+  {
+   "id": "e3180227f9844078",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Fornovo",
+   "tipo": "meteo",
+   "quando": "2026-12-21T02:31:00Z",
+   "lat2": 44.69476,
+   "lon2": 10.08696,
+   "a": "Fornovo"
+  },
   {
    "id": "f6db58b015a289f3",
    "strada": "A56 Tangenziale Di Napoli",
@@ -100,23 +120,6 @@
    "dir": "Potenza"
   },
   {
-   "id": "677bd55c1972871f",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 02:56 alle 03:41 del 21 dicembre 2026 tra Svincolo Lanciano e Svincolo Ortona in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-21T01:57:00Z",
-   "lat": 42.2668,
-   "lon": 14.43697,
-   "da": "Lanciano",
-   "lat2": 42.32894,
-   "lon2": 14.38399,
-   "a": "Ortona",
-   "km": 9.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "d7ae6b798b63d5fc",
    "strada": "A6 Torino-Savona",
    "testo": "lavori tra 1,284 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare in direzione Torino",
@@ -128,16 +131,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "e3180227f9844078",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Fornovo",
-   "tipo": "meteo",
-   "quando": "2026-12-21T01:55:00Z",
-   "lat2": 44.69476,
-   "lon2": 10.08696,
-   "a": "Fornovo"
   },
   {
    "id": "c855e43c96d1fcd4",
@@ -816,23 +809,6 @@
    "km": 232.3
   },
   {
-   "id": "9afd6d945dce22d5",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 11,7 km dopo Svincolo Millesimo e 300 m prima di Svincolo Altare in direzione Savona",
-   "tipo": "lavori",
-   "quando": "2026-12-20T20:09:00Z",
-   "lat": 44.3651,
-   "lon": 8.19741,
-   "da": "Millesimo",
-   "lat2": 44.34516,
-   "lon2": 8.32298,
-   "a": "Altare",
-   "km": 12.3,
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
    "id": "c9abf43a79fe39fc",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "straripamenti causa pioggia dalle 18:15 del 19 dicembre 2026 tra Svincolo Masone e Svincolo Ovada",
@@ -1214,6 +1190,21 @@
    "lon2": 9.14547,
    "a": "Recco",
    "km": 13.1
+  },
+  {
+   "id": "1dad4412fcd6869c",
+   "strada": "Roma Viale della Civiltà del Lavoro",
+   "testo": "manifestazione causa tratto chiuso dalle 06:00 alle 23:59 del 20 dicembre 2026 tra Piazzale Konrad Adenauer e Quadrato della Concordia",
+   "tipo": "chiusura",
+   "quando": "2026-12-20T06:06:00Z",
+   "lat": 41.8371178,
+   "lon": 12.4681445,
+   "da": "Piazzale Konrad Adenauer",
+   "lat2": 41.8366358,
+   "lon2": 12.4662865,
+   "a": "Quadrato della Concordia",
+   "indicativo": true,
+   "km": 0.2
   },
   {
    "id": "aspi557381",
