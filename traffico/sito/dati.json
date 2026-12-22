@@ -1,13 +1,187 @@
 {
- "aggiornato": "2026-12-22T03:27+00:00",
+ "aggiornato": "2026-12-22T03:42+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (364 cantieri)",
+  "Autostrade (cantieri)": "ok (363 cantieri)",
   "Francia": "ok (174 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9db94fb6709504a8",
+   "strada": "A24 Tratto Urbano",
+   "testo": "personale su strada dalle 04:40 del 22 dicembre 2026 tra Svincolo Via Fiorentini e Svincolo Portonaccio - Galla Placidia in direzione tangenziale Est",
+   "tipo": "altro",
+   "quando": "2026-12-22T03:41:00Z",
+   "lat": 41.90389,
+   "lon": 12.56183,
+   "da": "Via Fiorentini",
+   "dirlat": 45.5801845,
+   "dirlon": 11.5096396,
+   "dir": "tangenziale"
+  },
+  {
+   "id": "2c26ceff39ebd889",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 04:39 alle 05:24 del 22 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-22T03:41:00Z",
+   "lat": 41.16377,
+   "lon": 14.17859,
+   "da": "Capua",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 20.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "8bd7720d78609cb4",
+   "strada": "A24 Tratto Urbano",
+   "testo": "personale su strada causa lavori dalle 04:39 alle 05:24 del 22 dicembre 2026 tra Svincolo Tangenziale Est e Svincolo Portonaccio - Galla Placidia in direzione G.r.a.",
+   "tipo": "lavori",
+   "quando": "2026-12-22T03:40:00Z",
+   "lat": 45.40951,
+   "lon": 11.08996,
+   "da": "Tangenziale Est",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "cbada1d856c56cfb",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "animali sulla strada dalle 04:27 del 22 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 6 Castelmaggiore in direzione autostrada Bologna-Taranto",
+   "tipo": "altro",
+   "quando": "2026-12-22T03:39:00Z",
+   "lat": 44.5204686,
+   "lon": 11.3228727,
+   "da": "5 Bologna Quartiere Lame",
+   "lat2": 44.5475091,
+   "lon2": 11.3374335,
+   "a": "6 Castelmaggiore",
+   "indicativo": true,
+   "km": 3.9,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
+  },
+  {
+   "id": "7d13e82e04b09529",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "personale su strada causa lavori dalle 04:36 alle 05:21 del 22 dicembre 2026 tra Barriera Napoli Est e Svincolo Secondigliano-Raccordo A1 Capodichino in direzione allacciamento diramazione Capodichino",
+   "tipo": "lavori",
+   "quando": "2026-12-22T03:38:00Z",
+   "lat": 40.91634,
+   "lon": 14.47086,
+   "da": "Napoli Est"
+  },
+  {
+   "id": "d3924e4730c4774e",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 04:33 alle 05:18 del 22 dicembre 2026 tra Svincolo Terre di Canossa - Campegine e Svincolo Reggio Emilia in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-22T03:34:00Z",
+   "lat": 44.78276,
+   "lon": 10.48831,
+   "da": "Terre di Canossa - Campegine",
+   "lat2": 44.72938,
+   "lon2": 10.62759,
+   "a": "Reggio Emilia",
+   "km": 15.0,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "3acc97eb3cc097f8",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "personale su strada dalle 04:32 del 22 dicembre 2026 tra Svincolo Settebagni e Svincolo Castelnuovo di Porto in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-22T03:33:00Z",
+   "lat": 42.01824,
+   "lon": 12.52988,
+   "da": "Settebagni",
+   "lat2": 42.0931,
+   "lon2": 12.5725,
+   "a": "Castelnuovo di Porto",
+   "km": 10.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "cdf9f3731096ced4",
+   "strada": "A4 Brescia-Padova",
+   "testo": "nebbia tra Allacciamento A31 della Valdastico e Svincolo Padova Est",
+   "tipo": "meteo",
+   "quando": "2026-12-22T03:33:00Z",
+   "lat2": 45.42233,
+   "lon2": 11.93193,
+   "a": "Padova Est"
+  },
+  {
+   "id": "52906e0c85eaca89",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "personale su strada causa lavori dalle 04:31 alle 05:16 del 22 dicembre 2026 tra Svincolo Settebagni e Svincolo Castelnuovo di Porto in direzione autostrada Milano-Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-22T03:32:00Z",
+   "lat": 42.01824,
+   "lon": 12.52988,
+   "da": "Settebagni",
+   "lat2": 42.0931,
+   "lon2": 12.5725,
+   "a": "Castelnuovo di Porto",
+   "km": 10.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "9826498dd422500f",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 3,493 km dopo Incrocio Urbino e 4,569 km prima di Incrocio Calmazzo - SS3 E Raccordo Fano-Fossombrone",
+   "tipo": "altro",
+   "quando": "2026-12-22T03:31:00Z",
+   "lat": 43.67087,
+   "lon": 12.76061,
+   "da": "Urbino"
+  },
+  {
+   "id": "066ae6ded7720ca0",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada causa lavori dalle 04:27 alle 05:12 del 22 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Ferrara Nord in direzione Padova",
+   "tipo": "lavori",
+   "quando": "2026-12-22T03:28:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.86831,
+   "lon2": 11.56993,
+   "a": "Ferrara Nord",
+   "km": 9.9,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "acedd3937e1bd961",
+   "strada": "SS423 Urbinate",
+   "testo": "mezzi spargisale in azione tra 2,006 km dopo Incrocio Bottega e Incrocio Urbino - SS73bis Di Bocca Trabaria",
+   "tipo": "altro",
+   "quando": "2026-12-22T03:27:00Z",
+   "lat": 43.8428068,
+   "lon": 12.7472712,
+   "da": "Bottega",
+   "lat2": 43.7127556,
+   "lon2": 12.6166223,
+   "a": "Urbino - SS73bis Di Bocca Trabaria",
+   "indicativo": true,
+   "km": 21.4
+  },
   {
    "id": "9fb38a4ded376790",
    "strada": "A14 Diramazione Per Ravenna",
@@ -25,13 +199,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "779d9ade423574b3",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "veicoli in lento movimento tra Svincolo Baggio-Cusago: Via Zurigo-Zona Ind. e Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-22T03:25:00Z"
   },
   {
    "id": "b7ee000ce8d3889c",
@@ -770,21 +937,6 @@
    "km": 59.3
   },
   {
-   "id": "3e06a02371a6ae5f",
-   "strada": "SS63 Del Valico Del Cerreto",
-   "testo": "mezzi spargisale in azione tra 616 m dopo Incrocio Valico Del Cerreto e 1,973 km prima di Incrocio Casina",
-   "tipo": "altro",
-   "quando": "2026-12-22T01:23:00Z",
-   "lat": 44.3074062,
-   "lon": 10.2247601,
-   "da": "Valico Del Cerreto",
-   "lat2": 44.50985,
-   "lon2": 10.49326,
-   "a": "Casina",
-   "indicativo": true,
-   "km": 37.2
-  },
-  {
    "id": "d2155d3bcf347495",
    "strada": "A30 Caserta-Salerno",
    "testo": "personale su strada causa lavori dalle 02:08 del 22 dicembre 2026 tra Svincolo Palma Campania e Allacciamento A1 Milano-Napoli in direzione Caserta",
@@ -873,19 +1025,6 @@
    "lon": 14.2140588,
    "da": "Valico Del Macerone",
    "indicativo": true
-  },
-  {
-   "id": "65d193df10737daa",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "area di servizio chiusa causa tratto chiuso dalle 01:32 alle 05:00 del 22 dicembre 2026 a Area di servizio Riviera in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-22T00:33:00Z",
-   "lat": 44.27515,
-   "lon": 9.42086,
-   "da": "Riviera",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "9898ce13f33ed912",
@@ -1128,23 +1267,6 @@
    "da": "Paulilatino"
   },
   {
-   "id": "4254a437380c5a57",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "tratto chiuso causa lavori dalle 00:03 alle 05:00 del 22 dicembre 2026 tra Svincolo Sestri Levante e Svincolo Chiavari in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-21T23:04:00Z",
-   "lat": 44.27368,
-   "lon": 9.42238,
-   "da": "Sestri Levante",
-   "lat2": 44.32817,
-   "lon2": 9.31866,
-   "a": "Chiavari",
-   "km": 12.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "396f209e732436a7",
    "strada": "A6 Torino-Savona",
    "testo": "nebbia tra Allacciamento Tangenziale Sud Di Torino - DirMoncalieri e Svincolo Carmagnola",
@@ -1167,75 +1289,6 @@
    "lon2": 12.18045,
    "a": "Sarsina Nord",
    "km": 26.8
-  },
-  {
-   "id": "7648eabf06ac4c80",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "veicolo in avaria a Svincolo Altilia-Grimaldi in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "altro",
-   "quando": "2026-12-21T22:57:00Z"
-  },
-  {
-   "id": "6ad7cc37a2fe07e7",
-   "strada": "A55Dir Diramazione Per Moncalieri",
-   "testo": "nebbia a banchi tra Svincolo Torino-C.So Unita D italia-A6 To Sv e Allacciamento A6 Torino-Savona",
-   "tipo": "meteo",
-   "quando": "2026-12-21T22:56:00Z"
-  },
-  {
-   "id": "5a9dd487dba1662b",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "nebbia a banchi tra Svincolo Santena - A21 Torino-Brescia e Allacciamento Interconnessione Tangenziale Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-21T22:56:00Z"
-  },
-  {
-   "id": "0232f33c7ccd2643",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "nebbia a banchi tra Svincolo A05 - Tangenziale di Torino e Svincolo Quincinetto",
-   "tipo": "meteo",
-   "quando": "2026-12-21T22:56:00Z",
-   "lat2": 45.56332,
-   "lon2": 7.81027,
-   "a": "Quincinetto"
-  },
-  {
-   "id": "f57049182de7333c",
-   "strada": "SS11Dir Raccordo Falchera-SS11(diram. Per Mi)",
-   "testo": "nebbia a banchi tra Svincolo Interconnessione Tangenziale Nord e Svincolo Interconnessione SS11 Padana Superiore",
-   "tipo": "meteo",
-   "quando": "2026-12-21T22:56:00Z"
-  },
-  {
-   "id": "2d6f11095f3dec73",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "nebbia a banchi tra Allacciamento Interconnessione Tangenziale Sud e Svincolo Settimo",
-   "tipo": "meteo",
-   "quando": "2026-12-21T22:56:00Z",
-   "lat2": 45.14407,
-   "lon2": 7.73375,
-   "a": "Settimo"
-  },
-  {
-   "id": "739e2e1836b36117",
-   "strada": "A5 Raccordo A4",
-   "testo": "nebbia a banchi tra Allacciamento A5 Torino-Courmayeur e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-21T22:56:00Z"
-  },
-  {
-   "id": "4164b8588718db23",
-   "strada": "A1 Roma-Napoli",
-   "testo": "pioggia dalle 23:52 del 21 dicembre 2026 tra Svincolo Frosinone e Barriera Di Napoli Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-21T22:54:00Z",
-   "lat": 41.6187,
-   "lon": 13.31508,
-   "da": "Frosinone",
-   "lat2": 41.02763,
-   "lon2": 14.32127,
-   "a": "Napoli Nord",
-   "km": 128.0
   },
   {
    "id": "aspi557381",
@@ -8039,24 +8092,6 @@
    "dirlat": 46.5678708,
    "dirlon": 12.1202361,
    "dir": "Ss51 Alemagna"
-  },
-  {
-   "id": "aspi755744",
-   "strada": "A1 (Autostrade)",
-   "testo": "cantiere tra  (dal km 0.0 al km 0.9) in direzione : corsia unica (barriera di sicurezza), limite 60 km/h · dal 21/12 21:00 al 22/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-21T20:00+00:00",
-   "fine": "2026-12-22T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.8970967563896,
-   "lon": 14.3099540965225,
-   "da": "",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.8898130246381,
-   "lon2": 14.309289445171,
-   "km": 0.9
   },
   {
    "id": "aspi237966",
