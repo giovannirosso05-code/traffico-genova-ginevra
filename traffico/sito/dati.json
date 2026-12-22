@@ -1,13 +1,121 @@
 {
- "aggiornato": "2026-12-22T01:27+00:00",
+ "aggiornato": "2026-12-22T01:42+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (365 cantieri)",
+  "Autostrade (cantieri)": "ok (363 cantieri)",
   "Francia": "ok (186 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "b8c663feba9eacbe",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 02:40 alle 03:25 del 22 dicembre 2026 tra Svincolo Albisola e Svincolo Celle Ligure in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-22T01:41:00Z",
+   "lat": 44.33489,
+   "lon": 8.50747,
+   "da": "Albisola",
+   "lat2": 44.34923,
+   "lon2": 8.55365,
+   "a": "Celle Ligure",
+   "km": 4.8,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "5714ac25218f26b8",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 22:42 del 21 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Borgomanero",
+   "tipo": "altro",
+   "quando": "2026-12-22T01:39:00Z",
+   "lat2": 45.65862,
+   "lon2": 8.49195,
+   "a": "Borgomanero"
+  },
+  {
+   "id": "5ffa9ba84e676b86",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 02:38 alle 03:23 del 22 dicembre 2026 tra Svincolo Arezzo e Svincolo Monte San Savino in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-22T01:39:00Z",
+   "lat": 43.42591,
+   "lon": 11.95163,
+   "da": "Arezzo",
+   "lat2": 43.32558,
+   "lon2": 11.76204,
+   "a": "Monte San Savino",
+   "km": 22.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "4826a97bd0ecef4e",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "personale su strada causa lavori dalle 02:36 alle 03:21 del 22 dicembre 2026 tra Svincolo 11 SS253 S.Vitale-Ravenna e Svincolo 7 Bologna Centro-V.Stalingrado in direzione autostrada Milano-Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-22T01:37:00Z"
+  },
+  {
+   "id": "1ac3766016051096",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "personale su strada causa lavori dalle 02:35 alle 03:20 del 22 dicembre 2026 tra Svincolo Carnia e Svincolo Gemona-Osoppo in direzione autostrada Torino-Trieste",
+   "tipo": "lavori",
+   "quando": "2026-12-22T01:37:00Z",
+   "lat": 46.36698,
+   "lon": 13.08116,
+   "da": "Carnia",
+   "lat2": 46.25239,
+   "lon2": 13.10112,
+   "a": "Gemona-Osoppo",
+   "km": 15.4,
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "02d8453fe742de4b",
+   "strada": "SS336dir dell Aeroporto della Malpensa",
+   "testo": "personale su strada causa lavori dalle 02:28 alle 03:13 del 22 dicembre 2026 tra Svincolo Taranto e Incrocio SP117 - Buscate-Cuggiono in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-22T01:30:00Z",
+   "lat": 41.09065,
+   "lon": 16.89294,
+   "da": "Taranto",
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "702d88e41c9bed84",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pioggia dalle 02:27 del 22 dicembre 2026 tra Barriera Di Napoli Nord e Allacciamento A3 Napoli-Salerno",
+   "tipo": "meteo",
+   "quando": "2026-12-22T01:28:00Z",
+   "lat": 41.02763,
+   "lon": 14.32127,
+   "da": "Napoli Nord"
+  },
+  {
+   "id": "e13aee9f7f904656",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 02:26 del 22 dicembre 2026 tra Svincolo Montecatini e Svincolo Chiesina Uzzanese in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-22T01:27:00Z",
+   "lat": 43.87653,
+   "lon": 10.79764,
+   "da": "Montecatini",
+   "lat2": 43.84222,
+   "lon2": 10.71857,
+   "a": "Chiesina Uzzanese",
+   "km": 8.9,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
   {
    "id": "a4c700b72a25f09c",
    "strada": "A55 Tangenziale Nord Di Torino",
@@ -52,20 +160,6 @@
    "lon2": 8.90954,
    "a": "Genova Bolzaneto",
    "km": 18.1
-  },
-  {
-   "id": "8c0a69aacd98404d",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicoli lenti dalle 02:22 del 22 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-22T01:24:00Z",
-   "lat": 42.5237485,
-   "lon": 14.1328701,
-   "da": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "5ad7d1d8478d1e00",
@@ -115,23 +209,6 @@
    "dir": "Milano"
   },
   {
-   "id": "55ad33a5802d7121",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 02:14 del 22 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-22T01:17:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "6197b2dd288363e6",
    "strada": "A13 Bologna-Padova",
    "testo": "personale su strada causa lavori dalle 02:12 alle 02:57 del 22 dicembre 2026 tra Svincolo Altedo e Svincolo Bologna Interporto in direzione Bologna",
@@ -176,34 +253,6 @@
    "dir": "Caserta"
   },
   {
-   "id": "a7210785b67da37d",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "code causa veicolo fermo o in avaria dalle 02:07 del 22 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara N. Citta S.Angelo in direzione Ancona",
-   "tipo": "code",
-   "quando": "2026-12-22T01:09:00Z",
-   "lat2": 42.5237485,
-   "lon2": 14.1328701,
-   "a": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "3545166bdc904ca6",
-   "strada": "A14 Pescara-Bari",
-   "testo": "code causa veicolo fermo o in avaria dalle 02:06 del 22 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
-   "tipo": "code",
-   "quando": "2026-12-22T01:08:00Z",
-   "lat": 42.5237485,
-   "lon": 14.1328701,
-   "da": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "7eb06668c97d6731",
    "strada": "SS653 Della Valle Del Sinni",
    "testo": "incidente a Incrocio Pantano - SS92 Dell app. Merid.Le",
@@ -240,23 +289,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "0ac41c3d00f644b0",
-   "strada": "A14 Bari-Taranto",
-   "testo": "personale su strada causa lavori dalle 02:03 alle 02:48 del 22 dicembre 2026 tra Svincolo Gioia Del Colle e Svincolo Acquaviva Delle Fonti in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-22T01:05:00Z",
-   "lat": 40.80151,
-   "lon": 16.94111,
-   "da": "Gioia Del Colle",
-   "lat2": 40.89296,
-   "lon2": 16.87404,
-   "a": "Acquaviva Delle Fonti",
-   "km": 14.0,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "354be69c98aa3763",
@@ -463,24 +495,6 @@
    "km": 41.4
   },
   {
-   "id": "6519c11442a1ca2f",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 01:44 alle 02:29 del 22 dicembre 2026 tra Svincolo Termoli-Molise e Svincolo Vasto Sud in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-22T00:45:00Z",
-   "lat": 41.9983273,
-   "lon": 14.9939366,
-   "da": "Termoli-Molise",
-   "lat2": 42.05791,
-   "lon2": 14.77133,
-   "a": "Vasto Sud",
-   "indicativo": true,
-   "km": 23.5,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "9522e0f8cf61964a",
    "strada": "A16 Napoli-Canosa",
    "testo": "personale su strada causa lavori dalle 01:38 alle 02:23 del 22 dicembre 2026 tra Svincolo Cerignola e Svincolo Candela in direzione Napoli",
@@ -516,13 +530,6 @@
    "indicativo": true
   },
   {
-   "id": "67f17ca33454719e",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 01:33 alle 02:18 del 22 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Allacciamento A12 Genova-Rosignano in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-22T00:34:00Z"
-  },
-  {
    "id": "65d193df10737daa",
    "strada": "A12 Genova-Rosignano",
    "testo": "area di servizio chiusa causa tratto chiuso dalle 01:32 alle 05:00 del 22 dicembre 2026 a Area di servizio Riviera in direzione Genova",
@@ -548,20 +555,6 @@
    "lon2": 9.27481,
    "a": "Broni-Stradella",
    "km": 142.2
-  },
-  {
-   "id": "9e12cfec92f631a4",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "uscita chiusa causa lavori dalle 01:29 alle 05:00 del 22 dicembre 2026 a Svincolo 7 Bis Per Ferrara in direzione da autostrada Bologna-Taranto",
-   "tipo": "chiusura",
-   "quando": "2026-12-22T00:30:00Z",
-   "lat": 44.794613,
-   "lon": 11.560734,
-   "da": "7 Bis Per Ferrara",
-   "indicativo": true,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "9898ce13f33ed912",
@@ -5882,6 +5875,24 @@
    "dir": "Caserta"
   },
   {
+   "id": "aspi237778",
+   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
+   "testo": "cantiere tra Barriera Di Ugovizza-Tarvisio - Carnia (dal km 93.7 al km 88.5) in direzione Autostrada Torino-Trieste: deviazione a 1 corsia (viadotto o ponte giunti), limite 40 km/h · dal 22/12 00:00 al 24/12 00:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-21T23:00+00:00",
+   "fine": "2026-12-23T23:00+00:00",
+   "corsie": "deviazione a 1 corsia",
+   "lat": 46.5122941188993,
+   "lon": 13.341741776003,
+   "da": "Barriera Di Ugovizza-Tarvisio - Carnia",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 46.4849003280555,
+   "lon2": 13.2938052128551,
+   "km": 5.2
+  },
+  {
    "id": "aspi831359",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Sasso Marconi - Sasso Marconi Nord (dal km 210.1 al km 206.0) in direzione Milano: riduzione a 2 corsie (galleria altri interventi), limite 90 km/h · dal 14/05/2026 21:00 al 31/12/2028 21:00",
@@ -6830,24 +6841,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi558041",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Termoli-Molise - Vasto Sud (dal km 468.1 al km 466.5) in direzione Autostrada Milano-Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 21/12 22:00 al 22/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-21T21:00+00:00",
-   "fine": "2026-12-22T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.0140729315068,
-   "lon": 14.9265797589365,
-   "da": "Termoli-Molise - Vasto Sud",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.0164120732297,
-   "lon2": 14.9088903207621,
-   "km": 1.6
-  },
-  {
    "id": "aspi1013469",
    "strada": "A7 Milano-Genova (Autostrade)",
    "testo": "cantiere tra Allac. A10 Genova-Ventimiglia - Uscita Bolzaneto (dal km 129.5 al km 127.0) in direzione Milano: corsia unica (pavimentazione risanamento), limite 60 km/h · dal 21/12 21:00 al 22/12 06:00",
@@ -7182,27 +7175,6 @@
    "lat2": 42.0572170240205,
    "lon2": 14.7849789773693,
    "km": 2.5,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
-   "id": "aspi557971",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Pedaso - Grottammare (dal km 293.8 al km 298.4) in direzione Taranto: corsia unica (galleria impianto elettrico), limite 60 km/h · dal 21/12 21:00 al 22/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-21T20:00+00:00",
-   "fine": "2026-12-22T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.0464466606998,
-   "lon": 13.8474006314188,
-   "da": "Pedaso - Grottammare",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.0069150512959,
-   "lon2": 13.8608184910349,
-   "km": 4.6,
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
@@ -7883,24 +7855,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi338178",
-   "strada": " Strada Taranto - Bari (Autostrade)",
-   "testo": "cantiere tra Casello Bari Sud A14 Bologna-Taranto in direzione Taranto: corsia unica (barriera di sicurezza), limite 60 km/h · dal 21/12 21:00 al 22/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-21T20:00+00:00",
-   "fine": "2026-12-22T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.07007,
-   "lon": 16.82903,
-   "da": "Casello Bari Sud A14 Bologna-Taranto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "aspi561088",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Bivio A1/Variante Di Valico - Bivio A1/Variante Di Valico (dal km 211.0 al km 220.4) in direzione Napoli: bretella con 1 corsia deviata (pavimentazione risanamento), limite 40 km/h · dal 21/12 22:00 al 22/12 06:00",
@@ -7980,24 +7934,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi338180",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Taranto - Rotatoria Palagianello (dal km 743.3 al km 742.9) in direzione Autostrada Milano-Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 21/12 21:00 al 22/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-21T20:00+00:00",
-   "fine": "2026-12-22T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.5958225074123,
-   "lon": 17.0785251410338,
-   "da": "Taranto - Rotatoria Palagianello",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.5957497247819,
-   "lon2": 17.0783141712401,
-   "km": 0.4
   },
   {
    "id": "aspi969596",
@@ -8155,6 +8091,27 @@
    "dirlat": 40.4194416,
    "dirlon": 15.3106085,
    "dir": "Salerno"
+  },
+  {
+   "id": "aspi23777800",
+   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
+   "testo": "cantiere tra Carnia - Barriera Di Ugovizza-Tarvisio (dal km 89.52 al km 92.15) in direzione Confine Di Stato: corsia unica (viadotto o ponte giunti), limite 40 km/h · dal 22/12 00:00 al 24/12 00:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-21T23:00+00:00",
+   "fine": "2026-12-23T23:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 46.4921001648259,
+   "lon": 13.3020270192385,
+   "da": "Carnia - Barriera Di Ugovizza-Tarvisio",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 46.5086671226285,
+   "lon2": 13.3228009478068,
+   "km": 2.6,
+   "dirlat": 45.9263785,
+   "dirlon": 9.0368772,
+   "dir": "Confine Di Stato"
   },
   {
    "id": "aspi56092400",
