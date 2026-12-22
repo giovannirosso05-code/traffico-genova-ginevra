@@ -1,13 +1,133 @@
 {
- "aggiornato": "2026-12-22T02:27+00:00",
+ "aggiornato": "2026-12-22T02:42+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (379 cantieri)",
+  "Autostrade (cantieri)": "ok (378 cantieri)",
   "Francia": "ok (179 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "44d04fb70f4e1953",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 03:37 alle 04:22 del 22 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Svincolo Pescara Sud-Francavilla",
+   "tipo": "lavori",
+   "quando": "2026-12-22T02:38:00Z",
+   "lat": 42.5237485,
+   "lon": 14.1328701,
+   "da": "Pescara N. Citta S.Angelo",
+   "lat2": 42.39452,
+   "lon2": 14.28882,
+   "a": "Pescara Sud-Francavilla",
+   "indicativo": true,
+   "km": 23.1
+  },
+  {
+   "id": "b92d502fce52e38d",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 03:35 del 22 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Ferrara Nord in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-22T02:36:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.86831,
+   "lon2": 11.56993,
+   "a": "Ferrara Nord",
+   "km": 9.9,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "c8a823c5dc55855c",
+   "strada": "SS24 Del Monginevro",
+   "testo": "mezzi spargisale in azione tra 2,882 km dopo Incrocio Chiomonte e Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "altro",
+   "quando": "2026-12-22T02:35:00Z",
+   "lat": 45.119542,
+   "lon": 6.985306,
+   "da": "Chiomonte",
+   "indicativo": true
+  },
+  {
+   "id": "a99b36734343bf80",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "personale su strada causa lavori dalle 03:33 alle 04:18 del 22 dicembre 2026 tra Svincolo A13 Bo-Pd e Svincolo 8 Fiera-Via Michelino in direzione autostrada Bologna-Taranto",
+   "tipo": "lavori",
+   "quando": "2026-12-22T02:34:00Z"
+  },
+  {
+   "id": "1b9eaa7c82983999",
+   "strada": "A1 Roma-Napoli",
+   "testo": "nebbia a banchi dalle 00:53 del 22 dicembre 2026 tra Svincolo Valmontone e Svincolo Ferentino",
+   "tipo": "meteo",
+   "quando": "2026-12-22T02:34:00Z",
+   "lat": 41.76583,
+   "lon": 12.92644,
+   "da": "Valmontone",
+   "lat2": 41.64453,
+   "lon2": 13.25583,
+   "a": "Ferentino",
+   "km": 36.6
+  },
+  {
+   "id": "1ea16423e67f56c9",
+   "strada": "A24 Roma-Teramo",
+   "testo": "mezzi spargisale in azione dalle 02:53 del 22 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Assergi",
+   "tipo": "altro",
+   "quando": "2026-12-22T02:33:00Z",
+   "lat2": 42.4195,
+   "lon2": 13.50895,
+   "a": "Assergi"
+  },
+  {
+   "id": "ff0009875749654a",
+   "strada": "A4 Torino-Milano",
+   "testo": "tratto chiuso tra Svincolo Marcallo inizio Mesero e Svincolo Arluno in direzione Milano",
+   "tipo": "chiusura",
+   "quando": "2026-12-22T02:32:00Z",
+   "lat2": 45.49865,
+   "lon2": 8.91925,
+   "a": "Arluno",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "95469b895164a618",
+   "strada": "A4 Torino-Milano",
+   "testo": "incidente a Svincolo Arluno in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-22T02:32:00Z",
+   "lat": 45.49865,
+   "lon": 8.91925,
+   "da": "Arluno",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "04a1900c69a39647",
+   "strada": "A24 Roma-Teramo",
+   "testo": "mezzi spargisale in azione dalle 03:31 del 22 dicembre 2026 tra Svincolo Carsoli-Oricola e Allacciamento A25 Torano-Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-22T02:32:00Z",
+   "lat": 42.08735,
+   "lon": 13.05826,
+   "da": "Carsoli-Oricola"
+  },
+  {
+   "id": "f8ac08604cc561b3",
+   "strada": "A24 Roma-Teramo",
+   "testo": "nebbia a banchi dalle 03:30 del 22 dicembre 2026 tra Svincolo Vicovaro-Mandela e Allacciamento A25 Torano-Pescara",
+   "tipo": "meteo",
+   "quando": "2026-12-22T02:31:00Z",
+   "lat": 42.01929,
+   "lon": 12.9174,
+   "da": "Vicovaro-Mandela"
+  },
   {
    "id": "dc4429272c346710",
    "strada": "A1 Roma-Napoli",
@@ -188,20 +308,6 @@
    "km": 35.2
   },
   {
-   "id": "03965248241ec3b4",
-   "strada": "A24 Roma-Teramo",
-   "testo": "mezzi spargisale in azione dalle 02:53 del 22 dicembre 2026 tra Svincolo Carsoli-Oricola e Svincolo Assergi",
-   "tipo": "altro",
-   "quando": "2026-12-22T02:07:00Z",
-   "lat": 42.08735,
-   "lon": 13.05826,
-   "da": "Carsoli-Oricola",
-   "lat2": 42.4195,
-   "lon2": 13.50895,
-   "a": "Assergi",
-   "km": 62.8
-  },
-  {
    "id": "81253d8908e6d685",
    "strada": "A30 Caserta-Salerno",
    "testo": "personale su strada causa lavori dalle 03:06 del 22 dicembre 2026 tra Allacciamento Salerno - Raccordo Salerno-Avellino e Svincolo Mercato S.Severino in direzione Caserta",
@@ -317,19 +423,6 @@
    "km": 43.4
   },
   {
-   "id": "95469b895164a618",
-   "strada": "A4 Torino-Milano",
-   "testo": "incidente a Svincolo Arluno in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-22T01:57:00Z",
-   "lat": 45.49865,
-   "lon": 8.91925,
-   "da": "Arluno",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "ec7b38c34d7a33c3",
    "strada": "A14 Bologna-Ancona",
    "testo": "personale su strada causa lavori dalle 02:54 alle 03:39 del 22 dicembre 2026 tra Svincolo Faenza e Svincolo Forli in direzione Ancona",
@@ -436,23 +529,6 @@
    "km": 118.6
   },
   {
-   "id": "b8c663feba9eacbe",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "personale su strada causa lavori dalle 02:40 alle 03:25 del 22 dicembre 2026 tra Svincolo Albisola e Svincolo Celle Ligure in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-22T01:41:00Z",
-   "lat": 44.33489,
-   "lon": 8.50747,
-   "da": "Albisola",
-   "lat2": 44.34923,
-   "lon2": 8.55365,
-   "a": "Celle Ligure",
-   "km": 4.8,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "702d88e41c9bed84",
    "strada": "A1 Roma-Napoli",
    "testo": "pioggia dalle 02:27 del 22 dicembre 2026 tra Barriera Di Napoli Nord e Allacciamento A3 Napoli-Salerno",
@@ -493,37 +569,6 @@
    "km": 37.2
   },
   {
-   "id": "700ad70ed5def8a6",
-   "strada": "A1 Milano-Bologna",
-   "testo": "incidente dalle 00:39 del 22 dicembre 2026 tra Svincolo Fidenza e Allacciamento Fiorenzuola in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-22T01:19:00Z",
-   "lat": 44.88795,
-   "lon": 10.09872,
-   "da": "Fidenza",
-   "lat2": 44.95754,
-   "lon2": 9.91092,
-   "a": "Fiorenzuola",
-   "km": 20.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "3cbf5fa4e50fdb40",
-   "strada": "A1 Roma-Napoli",
-   "testo": "nebbia a banchi dalle 00:53 del 22 dicembre 2026 tra Svincolo Colleferro e Svincolo Ferentino",
-   "tipo": "meteo",
-   "quando": "2026-12-22T01:11:00Z",
-   "lat": 41.74908,
-   "lon": 12.99594,
-   "da": "Colleferro",
-   "lat2": 41.64453,
-   "lon2": 13.25583,
-   "a": "Ferentino",
-   "km": 29.4
-  },
-  {
    "id": "d2155d3bcf347495",
    "strada": "A30 Caserta-Salerno",
    "testo": "personale su strada causa lavori dalle 02:08 del 22 dicembre 2026 tra Svincolo Palma Campania e Allacciamento A1 Milano-Napoli in direzione Caserta",
@@ -560,19 +605,6 @@
    "dirlat": 43.7917623,
    "dirlon": 7.6033131,
    "dir": "Ventimiglia"
-  },
-  {
-   "id": "6f156061e1f53f69",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 02:06 alle 02:51 del 22 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Allacciamento Diramazione Roma Nord in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-22T01:07:00Z",
-   "lat2": 42.16898,
-   "lon2": 12.61242,
-   "a": "Roma Nord",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "4088d863d3e6054f",
@@ -659,13 +691,6 @@
    "lon2": 13.48249,
    "a": "Malborghetto-Valbruna",
    "km": 41.4
-  },
-  {
-   "id": "4b00b2bea9f4d586",
-   "strada": "A91 Autostrada Aeroporto Di Fiumicino",
-   "testo": "lavori di manutenzione a Allacciamento A12 Roma-Civitavecchia in direzione Incrocio Via Laurentina",
-   "tipo": "lavori",
-   "quando": "2026-12-22T00:39:00Z"
   },
   {
    "id": "afd659108da12ba2",
@@ -970,48 +995,6 @@
    "indicativo": true
   },
   {
-   "id": "780ad50758645477",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "rampa di accesso chiusa causa lavori dalle 00:19 alle 05:00 del 22 dicembre 2026 a Svincolo 9 San Donato in direzione autostrada Bologna-Taranto",
-   "tipo": "chiusura",
-   "quando": "2026-12-21T23:22:00Z",
-   "lat": 44.4920228,
-   "lon": 11.3737911,
-   "da": "9 San Donato",
-   "indicativo": true,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
-   "id": "3431067208ce8704",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "rampa di accesso chiusa causa lavori dalle 00:19 alle 05:00 del 22 dicembre 2026 a Svincolo 8 Bis Viale Europa in direzione autostrada Bologna-Taranto",
-   "tipo": "chiusura",
-   "quando": "2026-12-21T23:21:00Z",
-   "lat": 44.5116556,
-   "lon": 11.3720312,
-   "da": "8 Bis Viale Europa",
-   "indicativo": true,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
-   "id": "b10bfb94705e0d2a",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "rampa di accesso chiusa causa lavori dalle 00:19 alle 05:00 del 22 dicembre 2026 a Svincolo 8 Fiera-Via Michelino in direzione autostrada Bologna-Taranto",
-   "tipo": "chiusura",
-   "quando": "2026-12-21T23:21:00Z"
-  },
-  {
-   "id": "6c38f0b96c820810",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "tratto chiuso causa lavori dalle 00:18 alle 05:00 del 22 dicembre 2026 tra Svincolo 8 Fiera-Via Michelino e Svincolo 10 Zona Industriale Roveri in direzione autostrada Bologna-Taranto",
-   "tipo": "chiusura",
-   "quando": "2026-12-21T23:20:00Z"
-  },
-  {
    "id": "760da48d631b2a51",
    "strada": "A14 Diramazione Per Ravenna",
    "testo": "uscita chiusa causa lavori dalle 00:17 alle 05:00 del 22 dicembre 2026 a Svincolo Ravenna - S.Vitale in direzione da Ravenna",
@@ -1246,6 +1229,13 @@
    "testo": "lavori tra Svincolo SS494 Vigevanese Nuova: Lorenteggio e Svincolo Settimo Milanese-SS11: S.Siro-Fiera in direzione Allacciamento A8 Milano-Varese",
    "tipo": "lavori",
    "quando": "2026-12-21T22:27:00Z"
+  },
+  {
+   "id": "e1a47100972bc7ca",
+   "strada": "A7 Milano-Genova",
+   "testo": "chiusura notturna, uscita chiusa causa lavori dalle 23:00 del 21 alle 05:00 del 22 dicembre 2026 a Q.re Cantalupa in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-21T22:23:00Z"
   },
   {
    "id": "aspi557381",
@@ -5973,27 +5963,6 @@
    "dirlat": 41.2035193,
    "dirlon": 14.1168624,
    "dir": "Caserta"
-  },
-  {
-   "id": "aspi496891",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Allac. A24 Roma-Teramo - Allac. Diramazione Roma Nord (dal km 555.6 al km 551.9) in direzione Milano: riduzione a 2 corsie (barriera di sicurezza), limite 90 km/h · dal 21/12 21:00 al 22/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-21T20:00+00:00",
-   "fine": "2026-12-22T04:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 41.9682254903364,
-   "lon": 12.6976079851545,
-   "da": "Allac. A24 Roma-Teramo - Allac. Diramazione Roma Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.9932760409343,
-   "lon2": 12.6716637275099,
-   "km": 3.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi82488",
