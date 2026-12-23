@@ -1,29 +1,131 @@
 {
- "aggiornato": "2026-12-23T02:59+00:00",
+ "aggiornato": "2026-12-23T03:14+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (327 cantieri)",
+  "Autostrade (cantieri)": "ok (322 cantieri)",
   "Francia": "ok (213 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "296b305e6d798685",
+   "id": "489eded3dcd7bfb9",
+   "strada": "SS83 Marsicana",
+   "testo": "mezzi spargisale in azione tra 839 m dopo Incrocio Gioia Dei Marsi e 1,22 km prima di Incrocio Alfedena",
+   "tipo": "altro",
+   "quando": "2026-12-23T03:13:00Z",
+   "lat": 42.3550585,
+   "lon": 13.3901736,
+   "da": "Gioia Dei Marsi",
+   "indicativo": true
+  },
+  {
+   "id": "03765d104623320d",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "nebbia dalle 04:11 del 23 dicembre 2026 tra Svincolo Casale Monferrato Nord e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-23T03:13:00Z",
+   "lat": 45.16878,
+   "lon": 8.49052,
+   "da": "Casale Monferrato Nord"
+  },
+  {
+   "id": "672b168b9fff199e",
    "strada": "A14 Bologna-Ancona",
-   "testo": "veicoli scortati per maltempo causa incidente dalle 03:55 del 23 dicembre 2026 tra Svincolo Imola e Svincolo Bologna San Lazzaro in direzione Bologna",
+   "testo": "incidente dalle 03:41 del 23 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Bologna San Lazzaro in direzione Bologna",
    "tipo": "incidente",
-   "quando": "2026-12-23T02:57:00Z",
-   "lat": 44.37922,
-   "lon": 11.74643,
-   "da": "Imola",
+   "quando": "2026-12-23T03:12:00Z",
+   "lat": 43.3197151,
+   "lon": 13.1301735,
+   "da": "Castel S.Pietro",
    "lat2": 44.48067,
    "lon2": 11.43326,
    "a": "Bologna San Lazzaro",
-   "km": 32.8,
+   "indicativo": true,
+   "km": 225.0,
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
+  },
+  {
+   "id": "d374a5295d5d82c5",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
+   "tipo": "altro",
+   "quando": "2026-12-23T03:11:00Z"
+  },
+  {
+   "id": "0eb21c93dba1ba1c",
+   "strada": "SS389 Di Budduso  E Del Correboi",
+   "testo": "SS389 Di Budduso E Del Correboi traffico rallentato causa mezzi spargisale in azione tra 74,928 km dopo Incrocio Prato Sardo - SS131Diramazione Centrale e Incrocio Carmine - SS198 Di Seui E Lanusei",
+   "tipo": "code",
+   "quando": "2026-12-23T03:11:00Z"
+  },
+  {
+   "id": "aa601563ef7c9e95",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "code causa incidente dalle 03:42 del 23 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Bologna San Lazzaro in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-23T03:11:00Z",
+   "lat": 43.3197151,
+   "lon": 13.1301735,
+   "da": "Castel S.Pietro",
+   "lat2": 44.48067,
+   "lon2": 11.43326,
+   "a": "Bologna San Lazzaro",
+   "indicativo": true,
+   "km": 225.0,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "4417350a299054bb",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Asti Est - E74 - A33 Cuneo e Svincolo Casteggio",
+   "tipo": "meteo",
+   "quando": "2026-12-23T03:05:00Z",
+   "lat2": 45.03879,
+   "lon2": 9.13709,
+   "a": "Casteggio"
+  },
+  {
+   "id": "51617942350fe189",
+   "strada": "A1 Firenze-Roma",
+   "testo": "perdita di carico causa incidente dalle 04:02 del 23 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-23T03:04:00Z",
+   "lat": 43.32558,
+   "lon": 11.76204,
+   "da": "Monte San Savino",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 15.8,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "8ef5495b67c80ff6",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa lavori dalle 04:01 alle 04:46 del 23 dicembre 2026 tra Svincolo Masone e Svincolo Ovada",
+   "tipo": "lavori",
+   "quando": "2026-12-23T03:04:00Z",
+   "lat": 44.50584,
+   "lon": 8.70467,
+   "da": "Masone",
+   "lat2": 44.63081,
+   "lon2": 8.66101,
+   "a": "Ovada",
+   "km": 17.2
+  },
+  {
+   "id": "99c58817deec72c9",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 7,112 km dopo Incrocio S.Vito Di Cadore e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
+   "tipo": "altro",
+   "quando": "2026-12-23T03:01:00Z"
   },
   {
    "id": "6686eb51f4910e6e",
@@ -77,23 +179,6 @@
    "quando": "2026-12-23T02:53:00Z"
   },
   {
-   "id": "d7afa05b536f5a86",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 03:52 del 23 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-23T02:53:00Z",
-   "lat": 41.43389,
-   "lon": 13.89468,
-   "da": "San Vittore",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 26.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "c5bc3bd2194b646d",
    "strada": "A1 Roma-Napoli",
    "testo": "personale su strada causa lavori dalle 03:52 del 23 dicembre 2026 tra Svincolo Caianello e Svincolo San Vittore in direzione Roma",
@@ -111,19 +196,18 @@
    "dir": "Roma"
   },
   {
-   "id": "c226781dcc62c209",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "pedoni dalle 03:52 del 23 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 4 Aeroporto Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
+   "id": "d7afa05b536f5a86",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 03:52 del 23 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
+   "tipo": "lavori",
    "quando": "2026-12-23T02:53:00Z",
-   "lat": 44.5204686,
-   "lon": 11.3228727,
-   "da": "5 Bologna Quartiere Lame",
-   "lat2": 44.5279219,
-   "lon2": 11.2868595,
-   "a": "4 Aeroporto Bologna Borgo Panigale",
-   "indicativo": true,
-   "km": 3.6,
+   "lat": 41.43389,
+   "lon": 13.89468,
+   "da": "San Vittore",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 26.0,
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
@@ -146,24 +230,6 @@
    "dir": "Genova"
   },
   {
-   "id": "672b168b9fff199e",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "incidente dalle 03:41 del 23 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Bologna San Lazzaro in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-23T02:51:00Z",
-   "lat": 43.3197151,
-   "lon": 13.1301735,
-   "da": "Castel S.Pietro",
-   "lat2": 44.48067,
-   "lon2": 11.43326,
-   "a": "Bologna San Lazzaro",
-   "indicativo": true,
-   "km": 225.0,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "2ab0aa4ce4abdea5",
    "strada": "SS32dir Diramazione Ticinese",
    "testo": "mezzi spargisale in azione tra Incrocio Campagnola - SS32 Ticinese e Incrocio Borgomanero - SS142 Biellese",
@@ -180,24 +246,6 @@
    "lon": 6.985306,
    "da": "Chiomonte",
    "indicativo": true
-  },
-  {
-   "id": "aa601563ef7c9e95",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "code causa incidente dalle 03:42 del 23 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Bologna San Lazzaro in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-23T02:43:00Z",
-   "lat": 43.3197151,
-   "lon": 13.1301735,
-   "da": "Castel S.Pietro",
-   "lat2": 44.48067,
-   "lon2": 11.43326,
-   "a": "Bologna San Lazzaro",
-   "indicativo": true,
-   "km": 225.0,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "26fee431c6db1273",
@@ -299,23 +347,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "43473cded6b67bdf",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 03:37 del 23 dicembre 2026 tra Svincolo Grottaminarda e Svincolo Vallata in direzione Canosa",
-   "tipo": "lavori",
-   "quando": "2026-12-23T02:38:00Z",
-   "lat": 41.06379,
-   "lon": 15.0608,
-   "da": "Grottaminarda",
-   "lat2": 41.06067,
-   "lon2": 15.28744,
-   "a": "Vallata",
-   "km": 22.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "3af209e7a6fddcb2",
    "strada": "A16 Napoli-Canosa",
    "testo": "nebbia a banchi dalle 03:33 del 23 dicembre 2026 tra Svincolo Avellino Ovest e Svincolo Benevento - Raccordo Di Benevento",
@@ -400,23 +431,6 @@
    "a": "Grottaminarda"
   },
   {
-   "id": "f746bccc49df131f",
-   "strada": "A24 Tratto Urbano",
-   "testo": "pedoni dalle 03:29 del 23 dicembre 2026 tra Svincolo Via Fiorentini e Svincolo Via Togliatti in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-23T02:30:00Z",
-   "lat": 41.90389,
-   "lon": 12.56183,
-   "da": "Via Fiorentini",
-   "lat2": 41.91043,
-   "lon2": 12.58158,
-   "a": "Via Togliatti",
-   "km": 2.1,
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
-  },
-  {
    "id": "6593f179c27e67ef",
    "strada": "A1 Milano-Bologna",
    "testo": "personale su strada causa lavori dalle 03:27 alle 04:12 del 23 dicembre 2026 tra Allacciamento Piazzale Corvetto e Allacciamento Milano-Tangenziale Est in direzione Milano",
@@ -453,16 +467,6 @@
    "dir": "SS16 Adriatica"
   },
   {
-   "id": "92f94b620449da6d",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia a banchi tra Svincolo Asti Est - E74 - A33 Cuneo e Svincolo Piacenza Ovest",
-   "tipo": "meteo",
-   "quando": "2026-12-23T02:16:00Z",
-   "lat2": 45.06163,
-   "lon2": 9.64725,
-   "a": "Piacenza Ovest"
-  },
-  {
    "id": "e1aea6cb13aba049",
    "strada": "A12 Genova-Rosignano",
    "testo": "personale su strada causa lavori dalle 03:10 alle 03:55 del 23 dicembre 2026 tra Svincolo Recco e Svincolo Chiavari in direzione Livorno",
@@ -495,16 +499,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "10a47b588c7ed62a",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 23:07 del 22 dicembre 2026 tra Allacciamento A21 Torino-Piacenza-Brescia e Svincolo Vercelli Est",
-   "tipo": "altro",
-   "quando": "2026-12-23T02:10:00Z",
-   "lat2": 45.35968,
-   "lon2": 8.4837,
-   "a": "Vercelli Est"
   },
   {
    "id": "ba16d3840ecb7a13",
@@ -591,30 +585,6 @@
    "indicativo": true
   },
   {
-   "id": "3fcdaf6ad4cf2ada",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "mezzi spargisale in azione dalle 02:39 del 23 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
-   "tipo": "altro",
-   "quando": "2026-12-23T01:41:00Z"
-  },
-  {
-   "id": "308666f7dffc77f8",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "personale su strada causa lavori dalle 02:35 alle 03:20 del 23 dicembre 2026 tra Svincolo Celle Ligure e Svincolo Arenzano in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-23T01:37:00Z",
-   "lat": 44.34923,
-   "lon": 8.55365,
-   "da": "Celle Ligure",
-   "lat2": 44.40006,
-   "lon2": 8.66522,
-   "a": "Arenzano",
-   "km": 12.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "58e20dc3d310aa1c",
    "strada": "SS407 Basentana",
    "testo": "incidente tra 2,849 km prima di Incrocio Staz. Di Albano Di Lucania e 4,332 km dopo Incrocio Brindisi Montagna in direzione Incrocio Staz. Di Vaglio Basilicata - SS7 Appia",
@@ -679,16 +649,6 @@
    "a": "Navelli - SS153 Della Valle Del Tirino"
   },
   {
-   "id": "7142f09e136864d7",
-   "strada": "A4 Torino-Milano",
-   "testo": "nebbia a banchi tra Svincolo Biandrate Vicolungo e Svincolo Marcallo inizio Mesero",
-   "tipo": "meteo",
-   "quando": "2026-12-23T00:53:00Z",
-   "lat": 45.46668,
-   "lon": 8.46813,
-   "da": "Biandrate Vicolungo"
-  },
-  {
    "id": "494366b8f5698255",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 27 m dopo Incrocio Ponte Zittola - SS83 Marsicana e 2,927 km prima di Incrocio Isernia (tangenziale)",
@@ -719,21 +679,6 @@
    "lon2": 14.72773,
    "a": "Santa Croce",
    "km": 223.8
-  },
-  {
-   "id": "75eeaf60c9ba3ad8",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 01:43 del 23 dicembre 2026 tra Svincolo Castel S. Giorgio e Barriera Di Salerno M.S.Severino",
-   "tipo": "lavori",
-   "quando": "2026-12-23T00:44:00Z",
-   "lat": 40.7844003,
-   "lon": 14.6993869,
-   "da": "Castel S. Giorgio",
-   "lat2": 40.0890661,
-   "lon2": 15.3462762,
-   "a": "Salerno M.S.Severino",
-   "indicativo": true,
-   "km": 113.7
   },
   {
    "id": "dcc2ae0db981da89",
@@ -1147,20 +1092,6 @@
    "quando": "2026-12-22T23:28:00Z"
   },
   {
-   "id": "520d2ffb7f7ce5d0",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "nebbia a banchi dalle 19:59 del 22 dicembre 2026 tra Svincolo Udine Sud-Tangenziale e Svincolo Gemona-Osoppo",
-   "tipo": "meteo",
-   "quando": "2026-12-22T23:25:00Z",
-   "lat": 46.01351,
-   "lon": 13.22637,
-   "da": "Udine Sud-Tangenziale",
-   "lat2": 46.25239,
-   "lon2": 13.10112,
-   "a": "Gemona-Osoppo",
-   "km": 33.9
-  },
-  {
    "id": "21018377e2c1c39a",
    "strada": "A1 Bologna-Firenze",
    "testo": "problemi in area di servizio causa lavori dalle 00:19 alle 05:00 del 23 dicembre 2026 a Area di servizio Cantagallo in direzione Firenze",
@@ -1218,20 +1149,6 @@
    "lat2": 45.98222,
    "lon2": 11.67696,
    "a": "Martincelli"
-  },
-  {
-   "id": "bb0bb721cc3fee3d",
-   "strada": "A1 Roma-Napoli",
-   "testo": "mezzi spargisale in azione dalle 23:57 del 22 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ceprano",
-   "tipo": "altro",
-   "quando": "2026-12-22T22:59:00Z",
-   "lat": 42.16625,
-   "lon": 12.61539,
-   "da": "Roma Nord",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 119.8
   },
   {
    "id": "d02286909f7b16ed",
@@ -1305,6 +1222,47 @@
    "lon2": 9.89669,
    "a": "Pontremoli",
    "km": 29.5
+  },
+  {
+   "id": "bc415dae6a492850",
+   "strada": "SS3 Via Flaminia",
+   "testo": "traffico rallentato tra 206 m dopo Incrocio Cagli e 3,021 km prima di Incrocio Cagli - SS424 Della Val Cesano",
+   "tipo": "code",
+   "quando": "2026-12-22T22:35:00Z",
+   "lat": 43.55242,
+   "lon": 12.64354,
+   "da": "Cagli"
+  },
+  {
+   "id": "cdb0b196f3f85782",
+   "strada": "SS106 Jonica",
+   "testo": "riduzione di carreggiata causa lavori dalle 06:00 del 11 gennaio 2027 alle 19:00 del 13 febbraio 2027 tra Incrocio Bellino - SS19 Bis Delle Calabrie e Incrocio Staz. Di Cropani - SS180 Di Cropani",
+   "tipo": "lavori",
+   "quando": "2026-12-22T22:32:00Z"
+  },
+  {
+   "id": "f34d128bca99f42f",
+   "strada": "A1 Roma-Napoli",
+   "testo": "problemi in area di servizio causa esaurimento carburanti dalle 23:28 del 22 dicembre 2026 a Area di servizio Prenestina in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-22T22:30:00Z",
+   "lat": 41.89351,
+   "lon": 12.6154,
+   "da": "Prenestina",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "8760eb8e2322e941",
+   "strada": "SS663 Di Saluzzo",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 28 alle 18:00 del 30 dicembre 2026 tra Incrocio Moretta e Incrocio Saluzzo - SS589 Dei Laghi Di Avigliana E SS662",
+   "tipo": "lavori",
+   "quando": "2026-12-22T22:30:00Z",
+   "lat": 44.7662387,
+   "lon": 7.5409705,
+   "da": "Moretta",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
@@ -5710,27 +5668,6 @@
    "dir": "Rosignano"
   },
   {
-   "id": "aspi755438",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Castel S. Giorgio - Barriera Di Salerno M.S.Severino (dal km 45.2 al km 49.2) in direzione Salerno: bretella con 1 corsia deviata (barriera di sicurezza), limite 40 km/h · dal 22/12 21:00 al 23/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-22T20:00+00:00",
-   "fine": "2026-12-23T05:00+00:00",
-   "corsie": "bretella con 1 corsia deviata",
-   "lat": 40.7678164858387,
-   "lon": 14.6762343737627,
-   "da": "Castel S. Giorgio - Barriera Di Salerno M.S.Severino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7724082140071,
-   "lon2": 14.7194050114089,
-   "km": 4.0,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
    "id": "aspi1011857",
    "strada": "A10 Genova-Ventimiglia (Autostrade)",
    "testo": "cantiere tra Genova Pra' - Allac. A26 Ge Pra'-Gravellona T. (dal km 11.82 al km 12.2) in direzione Ventimiglia: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 22/12 21:00 al 23/12 06:00",
@@ -5969,27 +5906,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi1011854",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Ovada - Masone (dal km 20.05 al km 17.16) in direzione Genova Voltri: deviazione a 1 corsia (transito te), limite 40 km/h · dal 22/12 22:00 al 23/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-22T21:00+00:00",
-   "fine": "2026-12-23T05:00+00:00",
-   "corsie": "deviazione a 1 corsia",
-   "lat": 44.5465328799268,
-   "lon": 8.67278134197445,
-   "da": "Ovada - Masone",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.5322265450284,
-   "lon2": 8.69707093340837,
-   "km": 2.9,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
   },
   {
    "id": "aspi1011856",
@@ -6616,6 +6532,27 @@
    "dir": "Torino"
   },
   {
+   "id": "aspi237992",
+   "strada": "A27 Venezia - Belluno (Autostrade)",
+   "testo": "cantiere tra Barriera Di Belluno - Fadalto-Lago Di S.Croce (dal km 74.0 al km 72.5) in direzione Venezia: corsia unica (galleria altri interventi), limite 60 km/h · dal 23/12 07:00 al 23/12 18:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-23T06:00+00:00",
+   "fine": "2026-12-23T17:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 46.1370669513152,
+   "lon": 12.3152531077948,
+   "da": "Barriera Di Belluno - Fadalto-Lago Di S.Croce",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 46.1240428399217,
+   "lon2": 12.3171103589242,
+   "km": 1.5,
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
    "id": "aspi237991",
    "strada": "A23 Palmanova-Tarvisio (Autostrade)",
    "testo": "cantiere tra Gemona-Osoppo - Carnia (dal km 45.3 al km 48.8) in direzione Confine Di Stato: corsia unica (barriera di sicurezza), limite 60 km/h · dal 23/12 06:00 al 23/12 18:00",
@@ -6674,27 +6611,6 @@
    "lat2": 40.8722475383996,
    "lon2": 14.2788438396814,
    "km": 1.6
-  },
-  {
-   "id": "aspi561316",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Barberino - Loc.Aglio Km 255 (dal km 261.2 al km 258.3) in direzione Milano: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 22/12 21:00 al 23/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-22T20:00+00:00",
-   "fine": "2026-12-23T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.9863635013337,
-   "lon": 11.2114518662119,
-   "da": "Barberino - Loc.Aglio Km 255",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.0089755339483,
-   "lon2": 11.2187768062937,
-   "km": 2.9,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi1001171",
@@ -7135,27 +7051,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi755363",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Barriera Di Salerno M.S.Severino - Nocera Pagani (dal km 45.8 al km 44.0) in direzione Caserta: corsia unica (barriera di sicurezza), limite 60 km/h · dal 22/12 21:00 al 23/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-22T20:00+00:00",
-   "fine": "2026-12-23T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.7670337265013,
-   "lon": 14.6825947024433,
-   "da": "Barriera Di Salerno M.S.Severino - Nocera Pagani",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7721296304391,
-   "lon2": 14.6629042782024,
-   "km": 1.8,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "aspi338614",
    "strada": "A16 Napoli-Canosa (Autostrade)",
    "testo": "cantiere tra Cerignola Ovest - Candela (dal km 129.2 al km 127.9) in direzione Napoli: corsia unica (pavimentazione risanamento), limite 60 km/h · dal 22/12 20:00 al 23/12 06:00",
@@ -7537,27 +7432,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi75543800",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Barriera Di Salerno M.S.Severino - Castel S. Giorgio (dal km 49.1 al km 47.45) in direzione Caserta: riduzione a 2 corsie (barriera di sicurezza), limite 40 km/h · dal 22/12 21:00 al 23/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-22T20:00+00:00",
-   "fine": "2026-12-23T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 40.7726736312407,
-   "lon": 14.7193910614709,
-   "da": "Barriera Di Salerno M.S.Severino - Castel S. Giorgio",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7671970356558,
-   "lon2": 14.7026027390784,
-   "km": 1.6,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "aspi23777800",
    "strada": "A23 Palmanova-Tarvisio (Autostrade)",
    "testo": "cantiere tra Carnia - Barriera Di Ugovizza-Tarvisio (dal km 89.52 al km 92.15) in direzione Confine Di Stato: corsia unica (viadotto o ponte giunti), limite 40 km/h · dal 22/12 00:00 al 24/12 00:00",
@@ -7577,27 +7451,6 @@
    "dirlat": 45.9263785,
    "dirlon": 9.0368772,
    "dir": "Confine Di Stato"
-  },
-  {
-   "id": "aspi101185400",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Masone - Ovada (dal km 17.16 al km 20.0) in direzione Gravellona Toce: riduzione a 2 corsie (transito te), limite 40 km/h · dal 22/12 22:00 al 23/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-22T21:00+00:00",
-   "fine": "2026-12-23T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.5320129913233,
-   "lon": 8.69727103044297,
-   "da": "Masone - Ovada",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.546487282395,
-   "lon2": 8.67322184389958,
-   "km": 2.8,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "aspi75544400",
