@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T05:44+00:00",
+ "aggiornato": "2026-12-23T05:52+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,98 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d4d846861f5e2417",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "perdita di carico dalle 06:50 del 23 dicembre 2026 tra Svincolo Pontedera Ovest-Ponsacco e Svincolo Gello - Allacciamento Diramazione per Pisa in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-23T05:52:00Z"
+  },
+  {
+   "id": "6e53b76ba08af7b7",
+   "strada": "SS62 Della Cisa",
+   "testo": "corsia chiusa causa lavori di manutenzione tra 3,456 km dopo Incrocio Caprigliola - SS330 Di Buonviaggio e 2,774 km prima di Incrocio Aulla - SS63 Del Valico Del Cerreto in direzione Incrocio Verona - SS12 dell Abetone - A22",
+   "tipo": "chiusura",
+   "quando": "2026-12-23T05:51:00Z"
+  },
+  {
+   "id": "711ea292754965ce",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 06:49 del 23 dicembre 2026 a Svincolo Sesto San Giovanni-Viale Zara in direzione da Torino",
+   "tipo": "incidente",
+   "quando": "2026-12-23T05:51:00Z"
+  },
+  {
+   "id": "c6e2b7a82b0b60e8",
+   "strada": "A55 Tangenziale Sud Di Torino",
+   "testo": "veicolo in avaria a Svincolo Autoporto S.I.T.O. in direzione Allacciamento Interconnessione Tangenziale Nord",
+   "tipo": "altro",
+   "quando": "2026-12-23T05:51:00Z"
+  },
+  {
+   "id": "fc424f06ef76877c",
+   "strada": "A24 Tratto Urbano",
+   "testo": "code causa viabilità esterna non riceve dalle 06:48 del 23 dicembre 2026 tra Svincolo Portonaccio - Galla Placidia e Svincolo Tangenziale Est in direzione tangenziale Est",
+   "tipo": "code",
+   "quando": "2026-12-23T05:50:00Z",
+   "lat2": 45.40951,
+   "lon2": 11.08996,
+   "a": "Tangenziale Est",
+   "dirlat": 45.5801845,
+   "dirlon": 11.5096396,
+   "dir": "tangenziale"
+  },
+  {
+   "id": "286799eb96d3b013",
+   "strada": "A1 Milano-Bologna",
+   "testo": "incidente dalle 06:46 del 23 dicembre 2026 tra Svincolo Reggio Emilia e Allacciamento A22 Modena-Brennero in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-23T05:50:00Z",
+   "lat": 44.72938,
+   "lon": 10.62759,
+   "da": "Reggio Emilia",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "4c84e683528fd9b6",
+   "strada": "A1 Milano-Bologna",
+   "testo": "code causa incidente dalle 06:47 del 23 dicembre 2026 tra Svincolo Reggio Emilia e Allacciamento A22 Modena-Brennero in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-23T05:49:00Z",
+   "lat": 44.72938,
+   "lon": 10.62759,
+   "da": "Reggio Emilia",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "fb6830d5f9c19af7",
+   "strada": "TG-PV Tangenziale Di Pavia",
+   "testo": "nebbia tra Svincolo SS35 Dei Giovi (direzione Milano) e Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova)",
+   "tipo": "meteo",
+   "quando": "2026-12-23T05:48:00Z"
+  },
+  {
+   "id": "541dd08642f9441d",
+   "strada": "A7 Raccordo Bereguardo-Pavia",
+   "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
+   "tipo": "meteo",
+   "quando": "2026-12-23T05:48:00Z",
+   "lat2": 45.1862964,
+   "lon2": 9.2083602,
+   "a": "Tangenziale Di Pavia",
+   "indicativo": true
+  },
+  {
+   "id": "37f671a5f092ef81",
+   "strada": "SS126 Sud Occidentale Sarda",
+   "testo": "traffico rallentato a Incrocio S.Nicolo D arcidano in direzione Incrocio Porto di S.Antioco",
+   "tipo": "code",
+   "quando": "2026-12-23T05:45:00Z"
+  },
   {
    "id": "6f8e227254d49199",
    "strada": "A5 Torino-Courmayeur",
@@ -31,23 +123,6 @@
    "lat2": 45.06163,
    "lon2": 9.64725,
    "a": "Piacenza Ovest"
-  },
-  {
-   "id": "1d59a74442d06a24",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicoli lenti dalle 06:36 del 23 dicembre 2026 tra Svincolo Ortona e Svincolo Lanciano in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-23T05:37:00Z",
-   "lat": 42.32894,
-   "lon": 14.38399,
-   "da": "Ortona",
-   "lat2": 42.2668,
-   "lon2": 14.43697,
-   "a": "Lanciano",
-   "km": 9.8,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "7b9f2b0b9830657b",
@@ -276,23 +351,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "20157daf9c081d66",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 05:28 del 23 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Val Di Sangro in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-23T05:15:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 34.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "c8ee634d071e2ba2",
    "strada": "A14 Ancona-Pescara",
    "testo": "personale su strada causa lavori dalle 05:00 del 23 dicembre 2026 tra Svincolo Val Vibrata e Svincolo Roseto Degli Abruzzi",
@@ -449,45 +507,11 @@
    "quando": "2026-12-23T04:41:00Z"
   },
   {
-   "id": "dfbb63331a22dc2b",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 05:40 del 23 dicembre 2026 tra Svincolo Arezzo e Svincolo Monte San Savino in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-23T04:41:00Z",
-   "lat": 43.42591,
-   "lon": 11.95163,
-   "da": "Arezzo",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 22.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "2f0cfecc05fe1de1",
    "strada": "SS162 Della Valle Caudina",
    "testo": "materiali dispersi a Incrocio Quagliano in direzione Incrocio Arienzo - SS7 Appia",
    "tipo": "altro",
    "quando": "2026-12-23T04:37:00Z"
-  },
-  {
-   "id": "f8978a5091c715ea",
-   "strada": "A8 Milano-Varese",
-   "testo": "incidente dalle 05:34 del 23 dicembre 2026 tra Svincolo Castellanza e Svincolo Busto Arsizio in direzione Varese",
-   "tipo": "incidente",
-   "quando": "2026-12-23T04:35:00Z",
-   "lat": 45.60763,
-   "lon": 8.93445,
-   "da": "Castellanza",
-   "lat2": 45.63928,
-   "lon2": 8.85913,
-   "a": "Busto Arsizio",
-   "km": 8.2,
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
   },
   {
    "id": "642ba12c7129e7fb",
@@ -598,19 +622,6 @@
    "lat2": 44.84998,
    "lon2": 7.74906,
    "a": "Carmagnola"
-  },
-  {
-   "id": "aee11d5204e71ed1",
-   "strada": "A1 Firenze-Roma",
-   "testo": "malore dalle 05:01 del 23 dicembre 2026 a Area di servizio Chianti in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-23T04:02:00Z",
-   "lat": 43.72906,
-   "lon": 11.3384,
-   "da": "Chianti",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "f78e706464675788",
@@ -794,20 +805,6 @@
    "testo": "senso unico alternato causa lavori dalle 08:30 del 29 alle 17:00 del 30 dicembre 2026 tra Incrocio SP50-Vidigulfo e Incrocio SS412-Landriano",
    "tipo": "lavori",
    "quando": "2026-12-23T00:29:00Z"
-  },
-  {
-   "id": "199c7bd97094ac4b",
-   "strada": "A1 Firenze-Roma",
-   "testo": "nebbia a banchi dalle 22:46 del 22 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Ponzano Romano-Soratte",
-   "tipo": "chiusura",
-   "quando": "2026-12-23T00:28:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 115.6
   },
   {
    "id": "910d656194ee7da7",
@@ -1159,50 +1156,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "51d34b5c3df4d79f",
-   "strada": "A24 Roma-Teramo",
-   "testo": "nebbia a banchi dalle 21:08 del 22 dicembre 2026 tra Svincolo Carsoli-Oricola e Allacciamento A25 Torano-Pescara",
-   "tipo": "meteo",
-   "quando": "2026-12-22T20:10:00Z",
-   "lat": 42.08735,
-   "lon": 13.05826,
-   "da": "Carsoli-Oricola"
-  },
-  {
-   "id": "e60f07ecb1604b4c",
-   "strada": "A24 Roma-Teramo",
-   "testo": "nebbia a banchi dalle 20:13 del 22 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Valle Del Salto",
-   "tipo": "meteo",
-   "quando": "2026-12-22T19:15:00Z",
-   "lat2": 42.17292,
-   "lon2": 13.28013,
-   "a": "Valle Del Salto"
-  },
-  {
-   "id": "3b08c9cef6a1cb20",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "nebbia a banchi tra Svincolo Carrodano e Svincolo Brugnato-Borghetto Vara",
-   "tipo": "meteo",
-   "quando": "2026-12-22T19:01:00Z",
-   "lat": 44.23585,
-   "lon": 9.65235,
-   "da": "Carrodano",
-   "lat2": 44.22992,
-   "lon2": 9.72454,
-   "a": "Brugnato-Borghetto Vara",
-   "km": 6.9
-  },
-  {
-   "id": "ddf0c446077e3512",
-   "strada": "A25 Torano-Pescara",
-   "testo": "nebbia a banchi dalle 19:41 del 22 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Avezzano",
-   "tipo": "meteo",
-   "quando": "2026-12-22T18:42:00Z",
-   "lat2": 42.05786,
-   "lon2": 13.41163,
-   "a": "Avezzano"
   },
   {
    "id": "aspi557381",
