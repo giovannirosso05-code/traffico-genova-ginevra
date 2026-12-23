@@ -1,22 +1,172 @@
 {
- "aggiornato": "2026-12-23T23:37+00:00",
+ "aggiornato": "2026-12-23T23:52+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (297 cantieri)",
+  "Autostrade (cantieri)": "ok (296 cantieri)",
   "Francia": "ok (167 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "4c72842077ea5199",
-   "strada": "SS652 Di Fondo Valle Sangro",
-   "testo": "lavori tra 400 m dopo Incrocio Cerro Volturno - SS158 Della V. Del Volturno e 1,16 km prima di Incrocio Cupone",
+   "id": "d28bb32dccfed275",
+   "strada": "SS16 Adriatica",
+   "testo": "corsia chiusa causa incidente a Incrocio Incoronata",
+   "tipo": "chiusura",
+   "quando": "2026-12-23T23:51:00Z",
+   "lat": 41.39597,
+   "lon": 15.65831,
+   "da": "Incoronata"
+  },
+  {
+   "id": "5e18f33b9988faf7",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "tipo": "chiusura",
+   "quando": "2026-12-23T23:49:00Z",
+   "lat": 39.94201,
+   "lon": 15.76738,
+   "da": "Maratea"
+  },
+  {
+   "id": "1450d6386e973983",
+   "strada": "SS211 Della Lomellina",
+   "testo": "corsia chiusa tra 2,134 km dopo Incrocio Tortona - SS10 Padana Inferiore e 5,123 km prima di Incrocio Variante Di Sale",
+   "tipo": "chiusura",
+   "quando": "2026-12-23T23:49:00Z"
+  },
+  {
+   "id": "fcf4af22d5cb4078",
+   "strada": "A29 Palermo-Mazara Del Vallo",
+   "testo": "code a Svincolo Zona Industriale Nord in direzione Mazara Del Vallo",
+   "tipo": "code",
+   "quando": "2026-12-23T23:47:00Z",
+   "lat": 38.17014,
+   "lon": 13.30028,
+   "da": "Zona Industriale Nord",
+   "dirlat": 37.6537292,
+   "dirlon": 12.5886912,
+   "dir": "Mazara Del Vallo"
+  },
+  {
+   "id": "7ccc7ceccf64bd92",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 00:40 del 24 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-23T23:42:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro",
+   "lat2": 43.3197151,
+   "lon2": 13.1301735,
+   "a": "Castel S.Pietro",
+   "indicativo": true,
+   "km": 225.0,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "81e1008844beffda",
+   "strada": "A1 Firenze-Roma",
+   "testo": "nebbia a banchi dalle 00:39 del 24 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Valdarno",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:41:00Z",
+   "lat": 43.66408,
+   "lon": 11.45984,
+   "da": "Incisa - Reggello",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 18.4
+  },
+  {
+   "id": "2aa92eee6a458fb8",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 00:38 alle 01:23 del 24 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Rapallo in direzione Livorno",
    "tipo": "lavori",
-   "quando": "2026-12-23T23:33:00Z",
-   "lat2": 41.66822,
-   "lon2": 14.10797,
-   "a": "Cupone"
+   "quando": "2026-12-23T23:40:00Z",
+   "lat": 44.39564,
+   "lon": 9.01026,
+   "da": "Genova Nervi",
+   "lat2": 44.35961,
+   "lon2": 9.20682,
+   "a": "Rapallo",
+   "km": 19.4,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "a00bec5c64c8b273",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 00:38 alle 01:23 del 24 dicembre 2026 tra Svincolo Genova Pegli e Svincolo Genova Voltri in direzione Ventimiglia",
+   "tipo": "lavori",
+   "quando": "2026-12-23T23:40:00Z",
+   "lat": 44.42974,
+   "lon": 8.8215,
+   "da": "Genova Pegli",
+   "lat2": 44.40726,
+   "lon2": 8.9338624,
+   "a": "Genova Voltri",
+   "indicativo": true,
+   "km": 11.1,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "bb30606d1539ef29",
+   "strada": "A1 Milano-Bologna",
+   "testo": "code causa incidente dalle 00:37 del 24 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo S. Giuliano in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-23T23:39:00Z",
+   "lat": 45.33764,
+   "lon": 9.33496,
+   "da": "Milano-Tangenziale Est",
+   "lat2": 45.8124517,
+   "lon2": 9.0903732,
+   "a": "S. Giuliano",
+   "indicativo": true,
+   "km": 67.3,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "292064a0945344c8",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 00:36 alle 01:21 del 24 dicembre 2026 tra Svincolo Attigliano e Svincolo Orvieto in direzione Firenze",
+   "tipo": "lavori",
+   "quando": "2026-12-23T23:38:00Z",
+   "lat": 42.50959,
+   "lon": 12.29278,
+   "da": "Attigliano",
+   "lat2": 42.71551,
+   "lon2": 12.14887,
+   "a": "Orvieto",
+   "km": 30.9,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "001dc6bef196ee18",
+   "strada": "A1 Milano-Bologna",
+   "testo": "incidente dalle 23:56 del 23 dicembre 2026 tra Allacciamento Piazzale Corvetto e Svincolo S. Giuliano in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-23T23:38:00Z",
+   "lat": 45.4450954,
+   "lon": 9.2235656,
+   "da": "Piazzale Corvetto",
+   "lat2": 45.8124517,
+   "lon2": 9.0903732,
+   "a": "S. Giuliano",
+   "indicativo": true,
+   "km": 50.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
   },
   {
    "id": "504ed34f416a4775",
@@ -82,24 +232,6 @@
    "dir": "Ventimiglia"
   },
   {
-   "id": "7120acde1d5e52a2",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicoli scortati per maltempo causa incidente dalle 00:26 del 24 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo S. Giuliano in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-23T23:28:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 45.8124517,
-   "lon2": 9.0903732,
-   "a": "S. Giuliano",
-   "indicativo": true,
-   "km": 67.3,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "a755581af0bc2aa3",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "visibilita ridotta causa foschia tra Allacciamento A1 Milano-Napoli e Barriera Di Agrate Brianza",
@@ -154,13 +286,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "1fd1fe8ff8c4a0b0",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "code causa traffico intenso dalle 00:20 del 24 dicembre 2026 a Barriera Di Napoli Sud-Barra in direzione Salerno",
-   "tipo": "code",
-   "quando": "2026-12-23T23:22:00Z"
-  },
-  {
    "id": "11b1578a7d8bb8ee",
    "strada": "A16 Napoli-Canosa",
    "testo": "veicolo fermo o in avaria dalle 00:17 del 24 dicembre 2026 tra Svincolo Grottaminarda e Svincolo Benevento - Raccordo Di Benevento in direzione Napoli",
@@ -201,23 +326,6 @@
    "lon2": 11.21441,
    "a": "Barberino di Mugello",
    "km": 50.2
-  },
-  {
-   "id": "15085620d05f0229",
-   "strada": "A1 Roma-Napoli",
-   "testo": "traffico rallentato causa traffico intenso dalle 00:12 del 24 dicembre 2026 tra Svincolo Valmontone e Svincolo Colleferro in direzione Napoli",
-   "tipo": "code",
-   "quando": "2026-12-23T23:15:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.74908,
-   "lon2": 12.99594,
-   "a": "Colleferro",
-   "km": 7.3,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "329b7185e4c429ca",
@@ -283,32 +391,6 @@
    "lon2": 12.01636,
    "a": "Fabro",
    "km": 99.5
-  },
-  {
-   "id": "7f73afe12cb1a382",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "mezzi spargisale in azione dalle 00:03 del 24 dicembre 2026 tra Svincolo Fiano Romano e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-23T23:09:00Z",
-   "lat": 42.13961,
-   "lon": 12.60514,
-   "da": "Fiano Romano",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "26501da21a38fbe5",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada causa lavori dalle 00:06 alle 00:51 del 24 dicembre 2026 tra Svincolo Bologna Interporto e Svincolo Bologna Arcoveggio-Raccordo Per La Tangenziale in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-23T23:08:00Z",
-   "lat": 44.58848,
-   "lon": 11.40217,
-   "da": "Bologna Interporto",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "8769dba7c98009bc",
@@ -478,24 +560,6 @@
    "km": 51.1
   },
   {
-   "id": "001dc6bef196ee18",
-   "strada": "A1 Milano-Bologna",
-   "testo": "incidente dalle 23:56 del 23 dicembre 2026 tra Allacciamento Piazzale Corvetto e Svincolo S. Giuliano in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-23T22:58:00Z",
-   "lat": 45.4450954,
-   "lon": 9.2235656,
-   "da": "Piazzale Corvetto",
-   "lat2": 45.8124517,
-   "lon2": 9.0903732,
-   "a": "S. Giuliano",
-   "indicativo": true,
-   "km": 50.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "224bc4b6e5201f1a",
    "strada": "A7 Milano-Genova",
    "testo": "animali sulla strada tra Allacciamento Bereguardo - Allacciamento Raccordo Bereguardo-Pv e Svincolo Gropello Cairoli in direzione Genova",
@@ -561,20 +625,6 @@
    "lon": 10.4550721,
    "da": "Limone",
    "indicativo": true
-  },
-  {
-   "id": "199838ac9b7ac702",
-   "strada": "SS62 Della Cisa",
-   "testo": "mezzi spargisale in azione tra 1,274 km dopo Incrocio S.Stefano Di Magra e 22 m prima di Incrocio Passo Della Cisa",
-   "tipo": "altro",
-   "quando": "2026-12-23T22:45:00Z"
-  },
-  {
-   "id": "04acaa6fa863b9eb",
-   "strada": "SS162 Della Valle Caudina",
-   "testo": "incidente a Incrocio Giugliano In Campania - SS265 Ponti D. Valle in direzione Incrocio Lago Di Patria - SS7 Quater Via Domiziana",
-   "tipo": "incidente",
-   "quando": "2026-12-23T22:45:00Z"
   },
   {
    "id": "ed864c38cd4b3b0c",
@@ -678,23 +728,6 @@
    "lat2": 45.70142,
    "lon2": 8.80754,
    "a": "Cavaria"
-  },
-  {
-   "id": "58e08e9f50dd5534",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada dalle 23:34 del 23 dicembre 2026 tra Svincolo Valdichiana e Svincolo Chiusi-Chianciano in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2026-12-23T22:35:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.00708,
-   "lon2": 11.91386,
-   "a": "Chiusi-Chianciano",
-   "km": 29.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "75ceff428dbef6a2",
@@ -1186,24 +1219,6 @@
    "quando": "2026-12-23T20:55:00Z"
   },
   {
-   "id": "ecda0cec24e27451",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "veicolo fermo o in avaria dalle 21:49 del 23 dicembre 2026 tra Svincolo Pontebba e Barriera Di Ugovizza-Tarvisio in direzione Tarvisio",
-   "tipo": "altro",
-   "quando": "2026-12-23T20:50:00Z",
-   "lat": 46.50919,
-   "lon": 13.32345,
-   "da": "Pontebba",
-   "lat2": 46.502968,
-   "lon2": 13.4951477,
-   "a": "Ugovizza-Tarvisio",
-   "indicativo": true,
-   "km": 15.8,
-   "dirlat": 46.5052624,
-   "dirlon": 13.5783734,
-   "dir": "Tarvisio"
-  },
-  {
    "id": "39c51d57fffbcad3",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 21:31 del 23 dicembre 2026 tra Svincolo Colledara-San Gabriele e Svincolo Assergi in direzione Roma",
@@ -1221,13 +1236,6 @@
    "dir": "Roma"
   },
   {
-   "id": "15becd509cb0000c",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 21:48 del 23 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-23T20:49:00Z"
-  },
-  {
    "id": "338a713610c029c4",
    "strada": "A90-GRA Appia-Aurelia",
    "testo": "riduzione di carreggiata causa lavori dalle 22:00 del 23 alle 06:00 del 30 dicembre 2026 tra Svincolo 29: Parco dei Medici e Svincolo 27: Via C.Colombo in direzione Esterna",
@@ -1240,6 +1248,13 @@
    "dirlat": 45.3462079,
    "dirlon": 9.3377686,
    "dir": "Esterna"
+  },
+  {
+   "id": "0b5250f18c82c31a",
+   "strada": "SS192 Della Valle Del Dittaino",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 9 dicembre 2026 tra Incrocio Staz. S.Martino - SS417 Di Caltagirone e Incrocio Lebrino",
+   "tipo": "lavori",
+   "quando": "2026-12-23T20:44:00Z"
   },
   {
    "id": "aspi557381",
@@ -5866,27 +5881,6 @@
    "dirlat": 43.7917623,
    "dirlon": 7.6033131,
    "dir": "Ventimiglia"
-  },
-  {
-   "id": "aspi855894",
-   "strada": "A13 Bologna-Padova (Autostrade)",
-   "testo": "cantiere tra Bologna Interporto - Bologna Arcoveggio-Racc. Per La Tangenziale (dal km 2.6 al km 1.0) in direzione Bologna: corsia unica (pavimentazione rappezzo), limite 60 km/h · dal 23/12 21:00 al 24/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T20:00+00:00",
-   "fine": "2026-12-24T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.5440981762519,
-   "lon": 11.3690407131872,
-   "da": "Bologna Interporto - Bologna Arcoveggio-Racc. Per La Tangenziale",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.5343898037684,
-   "lon2": 11.3627056087507,
-   "km": 1.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "aspi1014122",
