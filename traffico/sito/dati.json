@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T01:43+00:00",
+ "aggiornato": "2026-12-23T01:44+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,23 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "0b5116a9317bfa75",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 02:42 alle 03:27 del 23 dicembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-23T01:43:00Z",
+   "lat": 44.37668,
+   "lon": 9.14547,
+   "da": "Recco",
+   "lat2": 44.39564,
+   "lon2": 9.01026,
+   "a": "Genova Nervi",
+   "km": 13.1,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
   {
    "id": "707c0b29bcf71524",
    "strada": "SS33 Del Sempione",
@@ -204,23 +221,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "018596ab6f191fcd",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "personale su strada causa lavori dalle 02:13 alle 02:58 del 23 dicembre 2026 tra Svincolo Udine Nord e Svincolo Gemona-Osoppo in direzione Tarvisio",
-   "tipo": "lavori",
-   "quando": "2026-12-23T01:14:00Z",
-   "lat": 46.11451,
-   "lon": 13.20508,
-   "da": "Udine Nord",
-   "lat2": 46.25239,
-   "lon2": 13.10112,
-   "a": "Gemona-Osoppo",
-   "km": 20.8,
-   "dirlat": 46.5052624,
-   "dirlon": 13.5783734,
-   "dir": "Tarvisio"
   },
   {
    "id": "53c4fb71f97ec7fc",
@@ -448,23 +448,6 @@
    "lon2": 14.72773,
    "a": "Santa Croce",
    "km": 223.8
-  },
-  {
-   "id": "f7b5258f0aa182f8",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 01:43 alle 02:28 del 23 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Val Di Sangro in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-23T00:44:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 34.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "75eeaf60c9ba3ad8",
@@ -1261,6 +1244,13 @@
    "lon": 7.5409705,
    "da": "Moretta",
    "indicativo": true
+  },
+  {
+   "id": "1dd7e4796226906e",
+   "strada": "SS340dir Diramazione Regina",
+   "testo": "mezzi spargisale in azione tra Incrocio Menaggio - SS340 Regina e 258 m prima di Incrocio Piantedo - SS36",
+   "tipo": "altro",
+   "quando": "2026-12-22T22:17:00Z"
   },
   {
    "id": "90f4addba2d3e4da",
