@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T20:43+00:00",
+ "aggiornato": "2026-12-24T20:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,41 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "957564aa4a18eece",
+   "strada": "A13 Raccordo Porto Garibaldi",
+   "testo": "mezzi spargisale in azione dalle 21:52 del 24 dicembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo Ferrara-SS 16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-24T20:53:00Z"
+  },
+  {
+   "id": "465d0823760a987e",
+   "strada": "A13 Bologna-Padova",
+   "testo": "mezzi spargisale in azione dalle 21:50 del 24 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2026-12-24T20:51:00Z"
+  },
+  {
+   "id": "9503682ead61e259",
+   "strada": "SS654 Di Val Nure",
+   "testo": "incidente a Incrocio Bettola",
+   "tipo": "incidente",
+   "quando": "2026-12-24T20:45:00Z",
+   "lat": 44.7793185,
+   "lon": 9.5775428,
+   "da": "Bettola",
+   "indicativo": true
+  },
+  {
+   "id": "02d8a4559fbd8ba9",
+   "strada": "R00 Raccordo Siena-Firenze",
+   "testo": "corsia chiusa causa lavori tra 208 m dopo Svincolo Colle Val D elsa Nord e 3,659 km prima di Svincolo Poggibonsi (Direzione Firenze)",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T20:45:00Z",
+   "lat": 43.43791,
+   "lon": 11.14777,
+   "da": "Colle Val D elsa Nord"
+  },
   {
    "id": "5761dde137f51111",
    "strada": "A1 Roma-Napoli",
@@ -92,23 +127,6 @@
    "testo": "traffico rallentato causa incidente a Incrocio Masseria - Sgc Nola-Domitio - SS162 Dir in direzione Incrocio Arienzo - SS7 Appia",
    "tipo": "incidente",
    "quando": "2026-12-24T20:27:00Z"
-  },
-  {
-   "id": "eb451076fc703c88",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code causa incidente dalle 21:23 del 24 dicembre 2026 tra Svincolo Genova Pegli e Svincolo Genova Aeroporto in direzione Genova",
-   "tipo": "incidente",
-   "quando": "2026-12-24T20:25:00Z",
-   "lat": 44.42974,
-   "lon": 8.8215,
-   "da": "Genova Pegli",
-   "lat2": 44.42433,
-   "lon2": 8.86752,
-   "a": "Genova Aeroporto",
-   "km": 4.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "0d68418fce36c165",
@@ -339,17 +357,6 @@
    "dir": "Bari"
   },
   {
-   "id": "92675d84e3411a11",
-   "strada": "SS654 Di Val Nure",
-   "testo": "traffico rallentato causa incidente a Incrocio Bettola",
-   "tipo": "incidente",
-   "quando": "2026-12-24T19:39:00Z",
-   "lat": 44.7793185,
-   "lon": 9.5775428,
-   "da": "Bettola",
-   "indicativo": true
-  },
-  {
    "id": "9d55ff7495c140af",
    "strada": "A15 Parma-La Spezia",
    "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Fornovo",
@@ -407,23 +414,6 @@
    "quando": "2026-12-24T19:11:00Z"
   },
   {
-   "id": "7b952263c741da88",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "veicolo fermo o in avaria dalle 19:48 del 24 dicembre 2026 tra Barriera Aurelia e Svincolo Civitavecchia Nord in direzione S.s. 1 Aurelia",
-   "tipo": "altro",
-   "quando": "2026-12-24T19:06:00Z",
-   "lat": 41.89102,
-   "lon": 12.3811,
-   "da": "Aurelia",
-   "lat2": 42.10641,
-   "lon2": 11.82642,
-   "a": "Civitavecchia Nord",
-   "km": 62.1,
-   "dirlat": 44.1125891,
-   "dirlon": 8.244297,
-   "dir": "S.s. 1 Aurelia"
-  },
-  {
    "id": "8b562578d6877612",
    "strada": "TG-PV Tangenziale Di Pavia",
    "testo": "nebbia, visibilita ridotta tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
@@ -471,16 +461,6 @@
    "testo": "ghiaccio tra 200 m dopo Incrocio Coraci - SS19 E SS616 Di Pedivigliano e 546 m prima di Incrocio Valico Di Bocca Di Piazza",
    "tipo": "altro",
    "quando": "2026-12-24T18:55:00Z"
-  },
-  {
-   "id": "246dfe840e9dbfeb",
-   "strada": "R00 Raccordo Siena-Firenze",
-   "testo": "corsia chiusa causa lavori tra 308 m dopo Svincolo Colle Val D elsa Nord e 3,809 km prima di Svincolo Poggibonsi (Direzione Firenze)",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T18:49:00Z",
-   "lat": 43.43791,
-   "lon": 11.14777,
-   "da": "Colle Val D elsa Nord"
   },
   {
    "id": "64ff93ce901535d6",
