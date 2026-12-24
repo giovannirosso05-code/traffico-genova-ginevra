@@ -1,13 +1,91 @@
 {
- "aggiornato": "2026-12-24T19:28+00:00",
+ "aggiornato": "2026-12-24T19:43+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (254 cantieri)",
+  "Autostrade (cantieri)": "ok (255 cantieri)",
   "Francia": "ok (247 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d1e9e573d9441b19",
+   "strada": "A14 Bari-Taranto",
+   "testo": "ripristino incidente causa incidente dalle 20:31 del 24 dicembre 2026 tra Svincolo Acquaviva Delle Fonti e Svincolo Bari Sud in direzione Bari",
+   "tipo": "incidente",
+   "quando": "2026-12-24T19:42:00Z",
+   "lat": 40.89296,
+   "lon": 16.87404,
+   "da": "Acquaviva Delle Fonti",
+   "lat2": 41.06264,
+   "lon2": 16.8331,
+   "a": "Bari Sud",
+   "km": 23.0,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "92675d84e3411a11",
+   "strada": "SS654 Di Val Nure",
+   "testo": "traffico rallentato causa incidente a Incrocio Bettola",
+   "tipo": "incidente",
+   "quando": "2026-12-24T19:39:00Z",
+   "lat": 44.7793185,
+   "lon": 9.5775428,
+   "da": "Bettola",
+   "indicativo": true
+  },
+  {
+   "id": "f570ded543883140",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "mezzi spargisale in azione dalle 20:37 del 24 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Cattolica in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-24T19:38:00Z",
+   "lat2": 43.95238,
+   "lon2": 12.72535,
+   "a": "Cattolica",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "443c9dc71a998d61",
+   "strada": "A14 Bari-Taranto",
+   "testo": "personale su strada causa ripristino incidente dalle 20:31 del 24 dicembre 2026 tra Svincolo Bari Sud e Svincolo Acquaviva Delle Fonti in direzione Taranto",
+   "tipo": "incidente",
+   "quando": "2026-12-24T19:33:00Z",
+   "lat": 41.06264,
+   "lon": 16.8331,
+   "da": "Bari Sud",
+   "lat2": 40.89296,
+   "lon2": 16.87404,
+   "a": "Acquaviva Delle Fonti",
+   "km": 23.0,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
+  },
+  {
+   "id": "99b2fd4d8f0d0231",
+   "strada": "A35 BreBeMi",
+   "testo": "nebbia tra Svincolo Treviglio e Allacciamento A4 - Milano Venezia",
+   "tipo": "meteo",
+   "quando": "2026-12-24T19:33:00Z",
+   "lat": 45.50812,
+   "lon": 9.55496,
+   "da": "Treviglio"
+  },
+  {
+   "id": "9d55ff7495c140af",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Fornovo",
+   "tipo": "meteo",
+   "quando": "2026-12-24T19:33:00Z",
+   "lat2": 44.69476,
+   "lon2": 10.08696,
+   "a": "Fornovo"
+  },
   {
    "id": "f91e728168829ff5",
    "strada": "A26 Genova-Gravellona Toce",
@@ -35,40 +113,6 @@
    "lat2": 46.01662,
    "lon2": 12.28511,
    "a": "Vittorio Veneto Nord"
-  },
-  {
-   "id": "006face3bc8b291e",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 20:19 del 24 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-24T19:22:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "b9ec2acba9f0a269",
-   "strada": "A1 Milano-Bologna",
-   "testo": "pedoni dalle 20:19 del 24 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-24T19:22:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "85843e1b2be863e3",
@@ -187,37 +231,6 @@
    "dir": "S.s. 1 Aurelia"
   },
   {
-   "id": "f09dc26f62784eef",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "pedoni a Svincolo Pont Saint Martin in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-24T19:01:00Z",
-   "lat": 45.59538,
-   "lon": 7.78505,
-   "da": "Pont Saint Martin",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "92a37334153809d7",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 19:58 del 24 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Imola in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-24T19:00:00Z",
-   "lat": 43.3197151,
-   "lon": 13.1301735,
-   "da": "Castel S.Pietro",
-   "lat2": 44.37922,
-   "lon2": 11.74643,
-   "a": "Imola",
-   "indicativo": true,
-   "km": 194.2,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
    "id": "8b562578d6877612",
    "strada": "TG-PV Tangenziale Di Pavia",
    "testo": "nebbia, visibilita ridotta tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
@@ -273,23 +286,6 @@
    "dir": "Bologna"
   },
   {
-   "id": "fb3a11e76f397ff3",
-   "strada": "A1 Roma-Napoli",
-   "testo": "malore dalle 19:57 del 24 dicembre 2026 tra Svincolo Colleferro e Svincolo Anagni - Fiuggi in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-24T18:58:00Z",
-   "lat": 41.74908,
-   "lon": 12.99594,
-   "da": "Colleferro",
-   "lat2": 41.72172,
-   "lon2": 13.11652,
-   "a": "Anagni - Fiuggi",
-   "km": 12.5,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "c8460116db3f5b07",
    "strada": "SS108 Bis Silana Di Cariati",
    "testo": "ghiaccio tra 200 m dopo Incrocio Coraci - SS19 E SS616 Di Pedivigliano e 546 m prima di Incrocio Valico Di Bocca Di Piazza",
@@ -332,16 +328,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "196d9ab41db5245f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 19:30 del 24 dicembre 2026 a Svincolo Firenze Sud",
-   "tipo": "altro",
-   "quando": "2026-12-24T18:45:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud"
   },
   {
    "id": "9f95285602eee0de",
@@ -560,17 +546,6 @@
    "indicativo": true
   },
   {
-   "id": "3e77378a725cb13b",
-   "strada": "SS434 Transpolesana",
-   "testo": "mezzi spargisale in azione tra Incrocio Tangenziale Sud di Verona - A4 e 217 m prima di Incrocio Opioli E Vangadizza",
-   "tipo": "altro",
-   "quando": "2026-12-24T17:23:00Z",
-   "lat": 45.4073841,
-   "lon": 10.9229598,
-   "da": "Tangenziale Sud di Verona - A4",
-   "indicativo": true
-  },
-  {
    "id": "382a3abba441880c",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -650,16 +625,6 @@
    "quando": "2026-12-24T17:07:00Z"
   },
   {
-   "id": "dc8d087201fda9c1",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "mezzi spargisale in azione dalle 17:42 del 24 dicembre 2026 tra Svincolo Carnia e Svincolo Dogana Di Coccau-Confine Di Stato",
-   "tipo": "altro",
-   "quando": "2026-12-24T16:44:00Z",
-   "lat": 46.36698,
-   "lon": 13.08116,
-   "da": "Carnia"
-  },
-  {
    "id": "44cc77673c52ea1a",
    "strada": "SS640 Di Porto Empedocle",
    "testo": "divieto di circolazione dei mezzi pesanti causa misure di sicurezza dalle 07:00 del 18 febbraio 2026 alle 23:55 del 24 dicembre 2026 tra Incrocio Villaseta - SS115 Quater Sud Occ.Le Sicula e Incrocio Agrigento - SS122 Agrigentina",
@@ -699,27 +664,6 @@
    "da": "Quincinetto"
   },
   {
-   "id": "b260cf3d011366fa",
-   "strada": "SS727 Tangenziale di ForlÃ¬",
-   "testo": "materiali dispersi tra 1,12 km prima di Incrocio SS67 - A14 e 918 m dopo Incrocio SP1 - Quartiere San Benedetto in direzione Incrocio SS9-Villanova",
-   "tipo": "altro",
-   "quando": "2026-12-24T16:03:00Z"
-  },
-  {
-   "id": "84f3f6380c52509c",
-   "strada": "SS146 Di Chianciano",
-   "testo": "traffico rallentato a Incrocio S.Albino in direzione Incrocio S.Quirico D orcia - SS2 Cassia",
-   "tipo": "code",
-   "quando": "2026-12-24T15:51:00Z",
-   "lat": 43.0673041,
-   "lon": 11.8093027,
-   "da": "S.Albino",
-   "indicativo": true,
-   "dirlat": 41.9668406,
-   "dirlon": 12.440139,
-   "dir": "SS2 Cassia"
-  },
-  {
    "id": "45a9e801e6578b22",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
    "testo": "chiusura complanare causa lavori dalle 08:00 del 5 agosto 2026 alle 08:00 del 27 dicembre 2026 tra Incrocio Suello - SS639 Dei Laghi Di Pusiano e Incrocio Civate",
@@ -736,24 +680,6 @@
    "testo": "riduzione di carreggiata, scambio di carreggiata causa lavori di manutenzione dalle 07:00 del 27 agosto 2026 alle 17:00 del 8 gennaio 2027 tra Incrocio Ferrara - Raccordo Ferrara-Porto Garibaldi e Rotatoria Ferrara - SS64 Porrettana",
    "tipo": "lavori",
    "quando": "2026-12-24T15:24:00Z"
-  },
-  {
-   "id": "c9d3fc483cd01ebe",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra 864 m dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e 200 m prima di Incrocio Passo Di Monte Croce Comelico",
-   "tipo": "altro",
-   "quando": "2026-12-24T15:05:00Z"
-  },
-  {
-   "id": "afd659108da12ba2",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,654 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
-   "tipo": "altro",
-   "quando": "2026-12-24T15:03:00Z",
-   "lat": 41.644911,
-   "lon": 14.2140588,
-   "da": "Valico Del Macerone",
-   "indicativo": true
   },
   {
    "id": "3ee0f168e85d2fea",
@@ -1123,6 +1049,76 @@
    "dirlat": 42.6539486,
    "dirlon": 12.4396528,
    "dir": "Terni"
+  },
+  {
+   "id": "5f96c223bfac1181",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "riduzione di carreggiata causa lavori dalle 01:00 del 7 gennaio 2027 alle 20:00 del 27 marzo 2027 tra Svincolo Fossombrone Ovest e Svincolo S.Ippolito",
+   "tipo": "lavori",
+   "quando": "2026-12-24T10:22:00Z",
+   "lat": 43.68269,
+   "lon": 12.79508,
+   "da": "Fossombrone Ovest",
+   "lat2": 43.6218595,
+   "lon2": 13.1558983,
+   "a": "S.Ippolito",
+   "indicativo": true,
+   "km": 35.8
+  },
+  {
+   "id": "718d4ae01a08c9c9",
+   "strada": "Torino Lungo Dora Agrigento",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Ponte Carpanini e Corso Giulio Cesare",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T10:12:00Z",
+   "lat": 45.0822312,
+   "lon": 7.6849821,
+   "da": "Ponte Carpanini",
+   "lat2": 45.1071629,
+   "lon2": 7.7033704,
+   "a": "Corso Giulio Cesare",
+   "indicativo": true,
+   "km": 3.8
+  },
+  {
+   "id": "1ded66c81be31ace",
+   "strada": "Torino Via Vittorio Andreis",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 a Via Borgo Dora",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T10:09:00Z"
+  },
+  {
+   "id": "f8c31ec81c1fc6b4",
+   "strada": "Torino Via San Giuseppe Benedetto Cottolengo",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Via cardinale Giovanni Cagliero e Piazza della Repubblica",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T10:07:00Z",
+   "lat": 45.0781371,
+   "lon": 7.6813616,
+   "da": "Via cardinale Giovanni Cagliero",
+   "lat2": 45.0767555,
+   "lon2": 7.6836141,
+   "a": "Piazza della Repubblica",
+   "indicativo": true,
+   "km": 0.3
+  },
+  {
+   "id": "1c9a4f8437a19ad3",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "senso unico alternato, lavori dalle 00:00 del 23 dicembre 2026 alle 23:59 del 24 aprile 2027 a Svincolo Calcinelli Di Saltara",
+   "tipo": "lavori",
+   "quando": "2026-12-24T10:06:00Z",
+   "lat": 43.7515517,
+   "lon": 12.9196163,
+   "da": "Calcinelli Di Saltara",
+   "indicativo": true
+  },
+  {
+   "id": "ce65499db59dc10c",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 alle 18:00 del 8 gennaio 2027 a Incrocio Bergamo - SS470 Valle Brembana E SS671",
+   "tipo": "lavori",
+   "quando": "2026-12-24T10:01:00Z"
   },
   {
    "id": "aspi557381",
@@ -5563,6 +5559,27 @@
    "dirlat": 45.3222859,
    "dirlon": 8.4063736,
    "dir": "Entrambe"
+  },
+  {
+   "id": "aspi338932",
+   "strada": "A14 Bologna-Taranto (Autostrade)",
+   "testo": "cantiere tra Bari Sud - Acquaviva Delle Fonti (dal km 689.6 al km 690.9) in direzione Taranto: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 24/12 20:29 al 26/12 18:29",
+   "tipo": "lavori",
+   "inizio": "2026-12-24T19:29+00:00",
+   "fine": "2026-12-26T17:29+00:00",
+   "corsie": "corsia unica",
+   "lat": 40.959489416777,
+   "lon": 16.833393617744,
+   "da": "Bari Sud - Acquaviva Delle Fonti",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 40.9516682408346,
+   "lon2": 16.8362067464043,
+   "km": 1.3,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
   },
   {
    "id": "aspi843799",
