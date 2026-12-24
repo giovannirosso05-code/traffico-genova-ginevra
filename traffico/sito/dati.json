@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T15:27+00:00",
+ "aggiornato": "2026-12-24T15:37+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,74 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "4b02b83d0685cfeb",
+   "strada": "Genova Via Fiorenzo Semini",
+   "testo": "incidente possibili rallentamenti a Via Fiorenzo Semini in direzione Mare",
+   "tipo": "incidente",
+   "quando": "2026-12-24T15:32:00Z"
+  },
+  {
+   "id": "918644f1e982003d",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "perdita di carico dalle 16:26 del 24 dicembre 2026 a Svincolo Genova Est",
+   "tipo": "altro",
+   "quando": "2026-12-24T15:32:00Z",
+   "lat": 44.43707,
+   "lon": 8.94385,
+   "da": "Genova Est"
+  },
+  {
+   "id": "d7b9267ac1382560",
+   "strada": "SS616 Di Pedivigliano",
+   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS108 Bis Silana Di Cariati e Incrocio Altilia-Grimaldi A3 Sa-Rc",
+   "tipo": "altro",
+   "quando": "2026-12-24T15:31:00Z"
+  },
+  {
+   "id": "cac034ce97797040",
+   "strada": "A14 Bari-Taranto",
+   "testo": "veicolo fermo o in avaria dalle 16:28 del 24 dicembre 2026 a Svincolo Bari Sud",
+   "tipo": "altro",
+   "quando": "2026-12-24T15:31:00Z",
+   "lat": 41.06264,
+   "lon": 16.8331,
+   "da": "Bari Sud"
+  },
+  {
+   "id": "d6fab576242c839c",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 16:20 del 24 dicembre 2026 tra Svincolo Baveno e Svincolo Carpugnino in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-12-24T15:31:00Z",
+   "lat": 45.91456,
+   "lon": 8.48516,
+   "da": "Baveno",
+   "lat2": 45.85493,
+   "lon2": 8.53647,
+   "a": "Carpugnino",
+   "km": 9.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "35cadad51b6fc81e",
+   "strada": "A26 Diramazione Stroppiana-Santhia",
+   "testo": "nebbia dalle 16:27 del 24 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Vercelli Ovest",
+   "tipo": "meteo",
+   "quando": "2026-12-24T15:29:00Z",
+   "lat2": 45.29168,
+   "lon2": 8.38656,
+   "a": "Vercelli Ovest"
+  },
+  {
+   "id": "f55cc3f7216ec521",
+   "strada": "Bologna Via Giuseppe Garibaldi",
+   "testo": "incidente traffico rallentato a Via Giuseppe Garibaldi",
+   "tipo": "incidente",
+   "quando": "2026-12-24T15:28:00Z"
+  },
   {
    "id": "05e07242c6e4e5d8",
    "strada": "A1 Roma-Napoli",
@@ -24,6 +92,17 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
+  },
+  {
+   "id": "45a9e801e6578b22",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "chiusura complanare causa lavori dalle 08:00 del 5 agosto 2026 alle 08:00 del 27 dicembre 2026 tra Incrocio Suello - SS639 Dei Laghi Di Pusiano e Incrocio Civate",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T15:26:00Z",
+   "lat2": 45.8268262,
+   "lon2": 9.331658,
+   "a": "Civate",
+   "indicativo": true
   },
   {
    "id": "d9530b2361b05ec2",
@@ -80,6 +159,13 @@
    "dir": "Roma"
   },
   {
+   "id": "9b9f60ae2e2c3456",
+   "strada": "SS16 Adriatica",
+   "testo": "riduzione di carreggiata, scambio di carreggiata causa lavori di manutenzione dalle 07:00 del 27 agosto 2026 alle 17:00 del 8 gennaio 2027 tra Incrocio Ferrara - Raccordo Ferrara-Porto Garibaldi e Rotatoria Ferrara - SS64 Porrettana",
+   "tipo": "lavori",
+   "quando": "2026-12-24T15:24:00Z"
+  },
+  {
    "id": "b1782ad7e0f5f40e",
    "strada": "A15 Parma-La Spezia",
    "testo": "incidente a Svincolo Borgotaro in direzione Parma",
@@ -117,23 +203,6 @@
    "dir": "Roma"
   },
   {
-   "id": "d6fab576242c839c",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 16:20 del 24 dicembre 2026 tra Svincolo Baveno e Svincolo Carpugnino in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-24T15:21:00Z",
-   "lat": 45.91456,
-   "lon": 8.48516,
-   "da": "Baveno",
-   "lat2": 45.85493,
-   "lon2": 8.53647,
-   "a": "Carpugnino",
-   "km": 9.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "ce78cfa483c7af28",
    "strada": "USMATE CON VELATE (MB)",
    "testo": "incidente a SP41",
@@ -169,23 +238,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "a34b6074380fb104",
-   "strada": "A7 Milano-Genova",
-   "testo": "animali sulla strada dalle 16:07 del 24 dicembre 2026 tra Svincolo Busalla e Svincolo Genova Bolzaneto in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-24T15:15:00Z",
-   "lat": 44.5683,
-   "lon": 8.95061,
-   "da": "Busalla",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "km": 13.7,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "e2d4941b72c90c79",
    "strada": "A12 Genova-Rosignano",
    "testo": "veicolo fermo o in avaria dalle 16:09 del 24 dicembre 2026 tra Svincolo Rapallo e Svincolo Chiavari in direzione Livorno",
@@ -218,23 +270,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "659ae3e35911e9ec",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "personale su strada causa rimozione ostacolo dalle 16:10 del 24 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-24T15:12:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "7eb47715f0f57f29",
@@ -459,23 +494,6 @@
    "dirlat": 45.6496485,
    "dirlon": 13.7772781,
    "dir": "Trieste"
-  },
-  {
-   "id": "215939a189a3bc96",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 15:40 del 24 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-24T14:47:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 30.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "7bcf0d46be1109de",
@@ -820,13 +838,6 @@
    "km": 478.8
   },
   {
-   "id": "38629800865f6e55",
-   "strada": "Vicenza Strada di Ca  Balbi",
-   "testo": "Vicenza Strada di Ca Balbi incidente possibili rallentamenti a Strada di Ca Balbi",
-   "tipo": "incidente",
-   "quando": "2026-12-24T13:08:00Z"
-  },
-  {
    "id": "81845bf665db567f",
    "strada": "SP107 Via Cà Nova",
    "testo": "senso unico alternato causa lavori dalle 08:30 del 1 alle 17:00 del 12 febbraio 2027 tra Via Roma e Via Madonnetta",
@@ -1088,54 +1099,6 @@
    "a": "S.Ippolito",
    "indicativo": true,
    "km": 35.8
-  },
-  {
-   "id": "718d4ae01a08c9c9",
-   "strada": "Torino Lungo Dora Agrigento",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Ponte Carpanini e Corso Giulio Cesare",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T10:12:00Z",
-   "lat": 45.0822312,
-   "lon": 7.6849821,
-   "da": "Ponte Carpanini",
-   "lat2": 45.1071629,
-   "lon2": 7.7033704,
-   "a": "Corso Giulio Cesare",
-   "indicativo": true,
-   "km": 3.8
-  },
-  {
-   "id": "1ded66c81be31ace",
-   "strada": "Torino Via Vittorio Andreis",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 a Via Borgo Dora",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T10:09:00Z"
-  },
-  {
-   "id": "f8c31ec81c1fc6b4",
-   "strada": "Torino Via San Giuseppe Benedetto Cottolengo",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Via cardinale Giovanni Cagliero e Piazza della Repubblica",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T10:07:00Z",
-   "lat": 45.0781371,
-   "lon": 7.6813616,
-   "da": "Via cardinale Giovanni Cagliero",
-   "lat2": 45.0767555,
-   "lon2": 7.6836141,
-   "a": "Piazza della Repubblica",
-   "indicativo": true,
-   "km": 0.3
-  },
-  {
-   "id": "1c9a4f8437a19ad3",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "senso unico alternato, lavori dalle 00:00 del 23 dicembre 2026 alle 23:59 del 24 aprile 2027 a Svincolo Calcinelli Di Saltara",
-   "tipo": "lavori",
-   "quando": "2026-12-24T10:06:00Z",
-   "lat": 43.7515517,
-   "lon": 12.9196163,
-   "da": "Calcinelli Di Saltara",
-   "indicativo": true
   },
   {
    "id": "aspi557381",
