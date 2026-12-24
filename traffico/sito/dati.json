@@ -1,26 +1,47 @@
 {
- "aggiornato": "2026-12-24T22:47+00:00",
+ "aggiornato": "2026-12-24T23:02+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (254 cantieri)",
-  "Francia": "ok (226 eventi)",
+  "Francia": "ok (225 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "f4278b6a70983650",
-   "strada": "A14 Diramazione Per Ravenna",
-   "testo": "mezzi spargisale in azione dalle 23:45 del 24 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
+   "id": "0cbd16de6a3b8c77",
+   "strada": "SS29 Del Colle Di Cadibona",
+   "testo": "incidente a Incrocio S.Giuseppe Di Cairo Montenotte",
+   "tipo": "incidente",
+   "quando": "2026-12-24T22:57:00Z"
+  },
+  {
+   "id": "7afe63311febe046",
+   "strada": "R01 Ramo Verde Tangenziale Di Bologna",
+   "testo": "mezzi spargisale in azione dalle 23:47 del 24 dicembre 2026 tra Svincolo Bologna Borgo Panigale e Allacciamento Tangenziale Di Bologna",
    "tipo": "altro",
-   "quando": "2026-12-24T22:46:00Z"
+   "quando": "2026-12-24T22:48:00Z",
+   "lat": 44.52535,
+   "lon": 11.24702,
+   "da": "Bologna Borgo Panigale",
+   "lat2": 44.48599,
+   "lon2": 11.26376,
+   "a": "Tangenziale Di Bologna",
+   "km": 5.5
+  },
+  {
+   "id": "17afd1ace1d4f7ee",
+   "strada": "A14 Ramo Casalecchio",
+   "testo": "mezzi spargisale in azione dalle 23:45 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A14 Bologna-Taranto",
+   "tipo": "altro",
+   "quando": "2026-12-24T22:47:00Z"
   },
   {
    "id": "2570de5b9ffd8bac",
    "strada": "A1 Raccordo Sasso Marconi-SS64",
    "testo": "mezzi spargisale in azione dalle 23:39 del 24 dicembre 2026 tra Svincolo Sasso Marconi - SS325 e Svincolo Sasso Marconi - SS64",
    "tipo": "altro",
-   "quando": "2026-12-24T22:40:00Z",
+   "quando": "2026-12-24T22:47:00Z",
    "lat": 44.3508128,
    "lon": 11.2674111,
    "da": "Sasso Marconi - SS325",
@@ -29,6 +50,13 @@
    "a": "Sasso Marconi - SS64",
    "indicativo": true,
    "km": 13.1
+  },
+  {
+   "id": "f4278b6a70983650",
+   "strada": "A14 Diramazione Per Ravenna",
+   "testo": "mezzi spargisale in azione dalle 23:45 del 24 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
+   "tipo": "altro",
+   "quando": "2026-12-24T22:46:00Z"
   },
   {
    "id": "2e44151cc4ab4d57",
@@ -43,23 +71,6 @@
    "lon2": 11.4243695,
    "a": "Bologna S.Lazzaro",
    "km": 14.8
-  },
-  {
-   "id": "4e78b3a5bddb5cc4",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicoli lenti dalle 23:39 del 24 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo Firenze Impruneta in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-24T22:40:00Z",
-   "lat": 43.77666,
-   "lon": 11.1617,
-   "da": "Firenze Scandicci",
-   "lat2": 43.72306,
-   "lon2": 11.22488,
-   "a": "Firenze Impruneta",
-   "km": 9.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "736cf3ae15ca7c11",
@@ -351,17 +362,6 @@
    "testo": "mezzi spargisale in azione dalle 21:50 del 24 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
    "tipo": "altro",
    "quando": "2026-12-24T20:51:00Z"
-  },
-  {
-   "id": "9503682ead61e259",
-   "strada": "SS654 Di Val Nure",
-   "testo": "incidente a Incrocio Bettola",
-   "tipo": "incidente",
-   "quando": "2026-12-24T20:45:00Z",
-   "lat": 44.7793185,
-   "lon": 9.5775428,
-   "da": "Bettola",
-   "indicativo": true
   },
   {
    "id": "fbb457af4b6f6b80",
@@ -1079,21 +1079,6 @@
    "a": "Piazza Valdelsa",
    "indicativo": true,
    "km": 0.3
-  },
-  {
-   "id": "31b0ffd690b0ee56",
-   "strada": "Firenze Via del Ponte Rosso",
-   "testo": "strada chiusa causa lavori dalle 09:00 del 11 alle 17:00 del 16 gennaio 2027 tra Via Mafalda di Savoia e Via Faentina",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T11:16:00Z",
-   "lat": 43.7862361,
-   "lon": 11.2634087,
-   "da": "Via Mafalda di Savoia",
-   "lat2": 43.8395281,
-   "lon2": 11.3175857,
-   "a": "Via Faentina",
-   "indicativo": true,
-   "km": 8.8
   },
   {
    "id": "aspi557381",
@@ -7856,21 +7841,6 @@
    "paese": "Francia",
    "lat2": 43.94057,
    "lon2": 4.61272
-  },
-  {
-   "id": "e4a7a8b5e94211c9",
-   "strada": "N106 (Francia)",
-   "testo": "lavori dalle 23:00 del 26 aprile 2026 · Lavori di costruzione · Rifacimento di un opera idraulica · Da 29283 m a ovest di i Salles-du-Gardon fino a 21415 m a est di Florac centro",
-   "tipo": "lavori",
-   "quando": "2026-12-24T10:56:16.806+01:00",
-   "corsie": "",
-   "inizio": "2026-04-26T23:00:00+01:00",
-   "fine": "2026-12-24T23:59:00+01:00",
-   "lat": 44.28193,
-   "lon": 3.80201,
-   "paese": "Francia",
-   "lat2": 44.285,
-   "lon2": 3.80464
   },
   {
    "id": "cba8eee3dd9b213b",
