@@ -1,19 +1,120 @@
 {
- "aggiornato": "2026-12-24T01:37+00:00",
+ "aggiornato": "2026-12-24T01:52+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (283 cantieri)",
+  "Autostrade (cantieri)": "ok (280 cantieri)",
   "Francia": "ok (167 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
+   "id": "fc0ce56894ee1f12",
+   "strada": "SS172 Dei Trulli",
+   "testo": "incidente a Incrocio Putignano",
+   "tipo": "incidente",
+   "quando": "2026-12-24T01:51:00Z",
+   "lat": 40.85308,
+   "lon": 16.93809,
+   "da": "Putignano"
+  },
+  {
+   "id": "85d2cf31fb26521f",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "mezzi spargisale in azione tra Incrocio Rivoli - Tangenziale Nord Di Torino e 1,079 km prima di Incrocio Casello Venaus A32 Torino-Bardonecchia",
+   "tipo": "altro",
+   "quando": "2026-12-24T01:51:00Z"
+  },
+  {
+   "id": "bca574a0e11ac4aa",
+   "strada": "SS578 Salto Cicolana",
+   "testo": "mezzi spargisale in azione tra Incrocio Rieti - SS4 Salaria e 6,719 km prima di Incrocio Magliano De Marsi",
+   "tipo": "altro",
+   "quando": "2026-12-24T01:49:00Z",
+   "lat": 42.396359,
+   "lon": 12.8601274,
+   "da": "Rieti - SS4 Salaria",
+   "lat2": 42.08698,
+   "lon2": 13.35806,
+   "a": "Magliano De Marsi",
+   "indicativo": true,
+   "km": 64.2
+  },
+  {
+   "id": "c274fb5d5183a964",
+   "strada": "A26 Diramazione Predosa-Bettole",
+   "testo": "mezzi spargisale in azione dalle 22:38 del 23 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Novi Ligure",
+   "tipo": "altro",
+   "quando": "2026-12-24T01:48:00Z",
+   "lat2": 44.79256,
+   "lon2": 8.7352,
+   "a": "Novi Ligure"
+  },
+  {
+   "id": "f0692c8602ac488d",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 02:41 alle 03:26 del 24 dicembre 2026 tra Svincolo Vallata e Svincolo Benevento - Raccordo Di Benevento in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-24T01:42:00Z",
+   "lat": 41.06067,
+   "lon": 15.28744,
+   "da": "Vallata",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "74e3c6ad51096a33",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "incidente dalle 02:40 del 24 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
+   "tipo": "incidente",
+   "quando": "2026-12-24T01:41:00Z",
+   "lat": 40.94849,
+   "lon": 14.83345,
+   "da": "Avellino Est",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "c7ed538cc7b7c941",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "mezzi spargisale in azione dalle 02:39 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
+   "tipo": "altro",
+   "quando": "2026-12-24T01:40:00Z"
+  },
+  {
+   "id": "e6045e6b6f99b839",
+   "strada": "A58 Teem Tangenziale Esterna",
+   "testo": "uscita chiusa causa incidente in uscita a Svincolo Vizzolo - Predabissi - Teem in direzione Svincolo A1 - Milano - Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T01:39:00Z",
+   "lat": 45.3497252,
+   "lon": 9.3517475,
+   "da": "Vizzolo - Predabissi - Teem",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "d7ae6b798b63d5fc",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 1,284 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-24T01:38:00Z",
+   "lat2": 44.34516,
+   "lon2": 8.32298,
+   "a": "Altare",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
    "id": "6357a42886df41e2",
    "strada": "A14 Pescara-Bari",
    "testo": "veicolo fermo o in avaria dalle 02:28 del 24 dicembre 2026 tra Svincolo Val Di Sangro e Svincolo Vasto Nord-Casalbordino in direzione Bari",
    "tipo": "altro",
-   "quando": "2026-12-24T01:35:00Z",
+   "quando": "2026-12-24T01:38:00Z",
    "lat": 42.20968,
    "lon": 14.49438,
    "da": "Val Di Sangro",
@@ -24,20 +125,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "f3feb7ba4e27dddc",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 21:00 del 23 dicembre 2026 tra Allacciamento Fiorenzuola e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:34:00Z",
-   "lat": 44.95754,
-   "lon": 9.91092,
-   "da": "Fiorenzuola",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 59.4
   },
   {
    "id": "1d67f1381de4c783",
@@ -112,19 +199,6 @@
    "dir": "Genova"
   },
   {
-   "id": "d7ae6b798b63d5fc",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 1,284 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2026-12-24T01:29:00Z",
-   "lat2": 44.34516,
-   "lon2": 8.32298,
-   "a": "Altare",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "e9feb8d211619ac5",
    "strada": "A24 Roma-Teramo",
    "testo": "incidente dalle 01:36 del 24 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
@@ -171,19 +245,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "437f6184db6ff60f",
-   "strada": "A58 Teem Tangenziale Esterna",
-   "testo": "incidente in uscita a Svincolo Vizzolo - Predabissi - Teem in direzione Svincolo A1 - Milano - Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-24T01:22:00Z",
-   "lat": 45.3497252,
-   "lon": 9.3517475,
-   "da": "Vizzolo - Predabissi - Teem",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "78947347921d5f9c",
@@ -267,23 +328,6 @@
    "dir": "Genova"
   },
   {
-   "id": "e57be46e60e6d255",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "animali sulla strada dalle 02:08 del 24 dicembre 2026 tra Svincolo Pesaro-Urbino e Svincolo Cattolica in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:09:00Z",
-   "lat": 43.89912,
-   "lon": 12.84169,
-   "da": "Pesaro-Urbino",
-   "lat2": 43.95238,
-   "lon2": 12.72535,
-   "a": "Cattolica",
-   "km": 13.2,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "508b2cf55d0a613b",
    "strada": "A50 Tangenziale Ovest Di Milano",
    "testo": "chiusura area di servizio causa incidente a Area di servizio San Giuliano in direzione Allacciamento A1 Milano-Napoli",
@@ -352,20 +396,6 @@
    "quando": "2026-12-24T01:02:00Z"
   },
   {
-   "id": "6dd1cefed49b9157",
-   "strada": "A1 Firenze-Roma",
-   "testo": "mezzi spargisale in azione dalle 01:59 del 24 dicembre 2026 tra Svincolo Orte e Allacciamento Diramazione Roma Nord",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:01:00Z",
-   "lat": 42.44882,
-   "lon": 12.34699,
-   "da": "Orte",
-   "lat2": 42.16898,
-   "lon2": 12.61242,
-   "a": "Roma Nord",
-   "km": 45.6
-  },
-  {
    "id": "c7827087f88652bb",
    "strada": "A1 Firenze-Roma",
    "testo": "mezzi spargisale in azione dalle 00:20 del 24 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Orte",
@@ -407,23 +437,6 @@
    "a": "Cavaria"
   },
   {
-   "id": "a4785416dd89d989",
-   "strada": "A24 Roma-Teramo",
-   "testo": "code causa incidente dalle 01:54 del 24 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
-   "tipo": "incidente",
-   "quando": "2026-12-24T00:56:00Z",
-   "lat": 42.01929,
-   "lon": 12.9174,
-   "da": "Vicovaro-Mandela",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 16.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "83ae7e55ef95ec15",
    "strada": "A4 Brescia-Padova",
    "testo": "nebbia a banchi dalle 20:48 del 23 dicembre 2026 tra Svincolo Agrate e Allacciamento Interconnessione A21",
@@ -462,16 +475,6 @@
    "a": "S.Giovanni Profiamma - SS3 Flaminia"
   },
   {
-   "id": "e80aa4570611da6f",
-   "strada": "SS10 Padana Inferiore",
-   "testo": "mezzi spargisale in azione tra 5,594 km dopo Incrocio Villanova D asti - SS29 Racc Del C. Di Cadibona e Incrocio Alessandria",
-   "tipo": "altro",
-   "quando": "2026-12-24T00:53:00Z",
-   "lat2": 44.92421,
-   "lon2": 8.69971,
-   "a": "Alessandria"
-  },
-  {
    "id": "309ec3ab6fba2444",
    "strada": "SS4 Via Salaria",
    "testo": "mezzi spargisale in azione tra 6,019 km dopo Incrocio Rocca Sinibalda e 2,28 km prima di Incrocio Cittaducale",
@@ -487,17 +490,6 @@
    "km": 68.3
   },
   {
-   "id": "be92554f39dac105",
-   "strada": "SS11 Padana Superiore",
-   "testo": "mezzi spargisale in azione tra Incrocio Casello Settimo Torinese A4 Torino-Trieste e 42,901 km prima di Incrocio Borgo Vercelli",
-   "tipo": "altro",
-   "quando": "2026-12-24T00:53:00Z",
-   "lat2": 45.349435,
-   "lon2": 8.053102,
-   "a": "Borgo Vercelli",
-   "indicativo": true
-  },
-  {
    "id": "93453a8edbb5ba67",
    "strada": "R24 Raccordo Torino-Aeroporto Caselle",
    "testo": "mezzi spargisale in azione tra Svincolo Torino - Corso Grosseto e Svincolo Caselle Torinese",
@@ -511,19 +503,6 @@
    "a": "Caselle Torinese",
    "indicativo": true,
    "km": 9.7
-  },
-  {
-   "id": "385fe522b8be508c",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "materiali dispersi a Svincolo Spotorno in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-24T00:49:00Z",
-   "lat": 44.22812,
-   "lon": 8.39258,
-   "da": "Spotorno",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "1450d6386e973983",
@@ -826,36 +805,6 @@
    "km": 50.2
   },
   {
-   "id": "329b7185e4c429ca",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 00:09 del 24 dicembre 2026 tra Svincolo Cassino e Svincolo San Vittore in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-23T23:12:00Z",
-   "lat": 41.45947,
-   "lon": 13.79302,
-   "da": "Cassino",
-   "lat2": 41.43389,
-   "lon2": 13.89468,
-   "a": "San Vittore",
-   "km": 10.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "0a5d993557d7b4ac",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 756 m prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 7,04 km dopo Svincolo Altare in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2026-12-23T23:05:00Z",
-   "lat2": 44.34516,
-   "lon2": 8.32298,
-   "a": "Altare",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "7ccc4ef796d2c22f",
    "strada": "A6 Torino-Savona",
    "testo": "tratto chiuso causa lavori tra Svincolo Altare e Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
@@ -1136,13 +1085,6 @@
    "quando": "2026-12-23T21:41:00Z"
   },
   {
-   "id": "54bd58b47f300519",
-   "strada": "A26 Diramazione Predosa-Bettole",
-   "testo": "mezzi spargisale in azione dalle 22:38 del 23 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
-   "tipo": "altro",
-   "quando": "2026-12-23T21:40:00Z"
-  },
-  {
    "id": "16a51efff6ecb41d",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "perdita di carico dalle 22:00 del 23 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
@@ -1196,6 +1138,39 @@
    "lon2": 15.6734133,
    "a": "Acquafredda Di Maratea",
    "indicativo": true
+  },
+  {
+   "id": "315f329767bb803c",
+   "strada": "R32 Raccordo Viterbo-Terni (rato)",
+   "testo": "tratto chiuso causa incidente tra Svincolo Sp Montoro e Svincolo SS205 Amerina in direzione Terni (rato)",
+   "tipo": "chiusura",
+   "quando": "2026-12-23T21:12:00Z"
+  },
+  {
+   "id": "114c934e463373c4",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "problemi in area di servizio dalle 22:07 del 23 alle 06:00 del 24 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-23T21:08:00Z",
+   "lat": 40.9015,
+   "lon": 14.36915,
+   "da": "Vesuvio",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "114c934e463373c4",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "problemi in area di servizio dalle 22:07 del 23 alle 06:00 del 24 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-23T21:08:00Z",
+   "lat": 40.9015,
+   "lon": 14.36915,
+   "da": "Vesuvio",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
   },
   {
    "id": "aspi557381",
@@ -5641,27 +5616,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi756099",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Lacedonia - Candela (dal km 114.0 al km 115.3) in direzione Canosa: corsia unica (barriera di sicurezza), limite 60 km/h · dal 23/12 20:00 al 24/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T19:00+00:00",
-   "fine": "2026-12-24T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0986707701739,
-   "lon": 15.389910885251,
-   "da": "Lacedonia - Candela",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.1060390174976,
-   "lon2": 15.3990177087082,
-   "km": 1.3,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "aspi756131",
    "strada": "A16 Napoli-Canosa (Autostrade)",
    "testo": "cantiere tra Lacedonia - Candela (dal km 117.0 al km 120.0) in direzione Canosa: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 23/12 23:21 al 24/12 06:00",
@@ -5681,27 +5635,6 @@
    "dirlat": 44.5535604,
    "dirlon": 10.4119138,
    "dir": "Canosa"
-  },
-  {
-   "id": "aspi756097",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Lacedonia - Lacedonia (dal km 116.5 al km 113.3) in direzione Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 23/12 20:00 al 24/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T19:00+00:00",
-   "fine": "2026-12-24T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.1144284265869,
-   "lon": 15.4097665065285,
-   "da": "Lacedonia - Lacedonia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0940594982692,
-   "lon2": 15.3849513790939,
-   "km": 3.2,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi843799",
@@ -6473,27 +6406,6 @@
    "lat2": 45.4168298639666,
    "lon2": 9.24883923752382,
    "km": 1.3
-  },
-  {
-   "id": "aspi561472",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Monte San Savino - Valdichiana (dal km 383.6 al km 385.0) in direzione Napoli: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 23/12 23:59 al 24/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T22:59+00:00",
-   "fine": "2026-12-24T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.2229184824005,
-   "lon": 11.7995591539246,
-   "da": "Monte San Savino - Valdichiana",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.2154346008187,
-   "lon2": 11.8061682588959,
-   "km": 1.4,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi845542",
