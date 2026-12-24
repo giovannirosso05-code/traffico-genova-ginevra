@@ -1,19 +1,118 @@
 {
- "aggiornato": "2026-12-24T17:58+00:00",
+ "aggiornato": "2026-12-24T18:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (251 cantieri)",
+  "Autostrade (cantieri)": "ok (252 cantieri)",
   "Francia": "ok (283 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
+   "id": "8b37b88956d75fcb",
+   "strada": "R18 Raccordo Per Benevento",
+   "testo": "veicolo in avaria a Svincolo Benevento Sud - SS7 Appia in direzione Svincolo Benevento-A16 Napoli-Canosa-Castello Del Lago",
+   "tipo": "meteo",
+   "quando": "2026-12-24T18:11:00Z"
+  },
+  {
+   "id": "fcafbbe0c9564cc4",
+   "strada": "A11 Diramazione Lucca-Viareggio",
+   "testo": "materiali dispersi tra 5,465 km dopo Svincolo Lucca S.Donato e Svincolo Massarosa in direzione Viareggio",
+   "tipo": "altro",
+   "quando": "2026-12-24T18:11:00Z",
+   "lat": 43.9350339,
+   "lon": 10.4869349,
+   "da": "Lucca S.Donato",
+   "lat2": 43.88004,
+   "lon2": 10.33705,
+   "a": "Massarosa",
+   "indicativo": true,
+   "km": 16.2,
+   "dirlat": 43.8672392,
+   "dirlon": 10.2506055,
+   "dir": "Viareggio"
+  },
+  {
+   "id": "00e5aa165c95f2cd",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "veicolo in avaria tra 96 m dopo Svincolo Cosenza e 1,305 km prima di Area di servizio Rogliano in direzione Svincolo A2 Raccordo di Reggio Calabria",
+   "tipo": "altro",
+   "quando": "2026-12-24T18:07:00Z",
+   "lat": 39.6284,
+   "lon": 16.2273,
+   "da": "Cosenza",
+   "lat2": 39.20088,
+   "lon2": 16.31171,
+   "a": "Rogliano",
+   "km": 57.7
+  },
+  {
+   "id": "8397cf98b1293807",
+   "strada": "A90-GRA Appia-Aurelia",
+   "testo": "traffico rallentato causa incidente a Svincolo 26: SS148 Via Pontina in direzione Appia",
+   "tipo": "incidente",
+   "quando": "2026-12-24T18:05:00Z",
+   "lat": 41.8152134,
+   "lon": 12.4613736,
+   "da": "26: SS148 Via Pontina",
+   "indicativo": true,
+   "dirlat": 41.1229038,
+   "dirlon": 13.9050383,
+   "dir": "Appia"
+  },
+  {
+   "id": "fbb457af4b6f6b80",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "nebbia dalle 19:04 del 24 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Allacciamento A28 Venezia-Belluno",
+   "tipo": "meteo",
+   "quando": "2026-12-24T18:05:00Z"
+  },
+  {
+   "id": "94d69ece21c19d69",
+   "strada": "SS471 Di Leonessa",
+   "testo": "mezzi spargisale in azione tra Incrocio Cascia - SS320 Di Cascia e 2,477 km prima di Incrocio Gizzi",
+   "tipo": "altro",
+   "quando": "2026-12-24T18:03:00Z",
+   "lat": 42.721741,
+   "lon": 13.0210506,
+   "da": "Cascia - SS320 Di Cascia",
+   "lat2": 42.5996705,
+   "lon2": 12.9527815,
+   "a": "Gizzi",
+   "indicativo": true,
+   "km": 17.6
+  },
+  {
+   "id": "99c58817deec72c9",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 7,112 km dopo Incrocio S.Vito Di Cadore e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
+   "tipo": "altro",
+   "quando": "2026-12-24T18:03:00Z"
+  },
+  {
+   "id": "8d3b5920749bcad1",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 18:59 del 24 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Pedaso in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-24T18:02:00Z",
+   "lat": 43.1576009,
+   "lon": 13.8014971,
+   "da": "Fermo-Porto S.Giorgio",
+   "lat2": 43.0948,
+   "lon2": 13.83754,
+   "a": "Pedaso",
+   "km": 9.1,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
    "id": "218331ea916730a2",
    "strada": "A30 Caserta-Salerno",
    "testo": "veicolo fermo o in avaria dalle 18:54 del 24 dicembre 2026 tra Svincolo Castel S. Giorgio e Barriera Di Salerno M.S.Severino in direzione Salerno",
    "tipo": "altro",
-   "quando": "2026-12-24T17:55:00Z",
+   "quando": "2026-12-24T18:02:00Z",
    "lat": 40.7844003,
    "lon": 14.6993869,
    "da": "Castel S. Giorgio",
@@ -25,6 +124,26 @@
    "dirlat": 40.4194416,
    "dirlon": 15.3106085,
    "dir": "Salerno"
+  },
+  {
+   "id": "53e8ad74b3de0f81",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicoli scortati per maltempo dalle 18:59 del 24 dicembre 2026 tra Svincolo Busalla e Allacciamento A10 Genova-Ventimiglia in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-24T18:00:00Z",
+   "lat": 44.5683,
+   "lon": 8.95061,
+   "da": "Busalla",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "8aff4576cfaac635",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "mezzi spargisale in azione tra 3,562 km dopo Incrocio Torriglia e 12,396 km prima di Incrocio Ottone",
+   "tipo": "altro",
+   "quando": "2026-12-24T17:59:00Z"
   },
   {
    "id": "b898dfcb7b9e2dbd",
@@ -97,23 +216,6 @@
    "lon2": 13.78707,
    "a": "Cocullo",
    "km": 13.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
-   "id": "6c7a07388ef4deca",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 18:28 del 24 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-24T17:44:00Z",
-   "lat": 42.01929,
-   "lon": 12.9174,
-   "da": "Vicovaro-Mandela",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 16.7,
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
@@ -207,13 +309,6 @@
    "dirlat": 45.391408,
    "dirlon": 11.8058487,
    "dir": "Padova"
-  },
-  {
-   "id": "57f4ad436df2d2b4",
-   "strada": "SS292 Nord Occidentale Sarda",
-   "testo": "traffico rallentato causa pulizia del manto stradale a Incrocio S.Vero Milis in direzione Incrocio Alghero - SS127 Bis Settentrionale Sarda",
-   "tipo": "code",
-   "quando": "2026-12-24T17:31:00Z"
   },
   {
    "id": "24a14833b9a8cfc7",
@@ -407,13 +502,6 @@
    "quando": "2026-12-24T17:19:00Z"
   },
   {
-   "id": "9721d74d21442975",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra Incrocio S.Vendemiano - SS13 Pontebbana e 451 m prima di Incrocio Casello Fadalto A27 Mestre-Belluno",
-   "tipo": "altro",
-   "quando": "2026-12-24T17:19:00Z"
-  },
-  {
    "id": "d0cd837217d27457",
    "strada": "SS614 Della Maielletta",
    "testo": "mezzi spargisale in azione tra Incrocio Pretoro - SS539 Di Manoppello e Incrocio Blokhaus",
@@ -499,19 +587,6 @@
    "testo": "veicolo in avaria a Incrocio Fercole in direzione Rotatoria Grosseto",
    "tipo": "altro",
    "quando": "2026-12-24T17:03:00Z"
-  },
-  {
-   "id": "4c4ef12db9fb82a5",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "personale su strada causa lavori dalle 18:01 alle 18:46 del 24 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Arenzano in direzione Ventimiglia",
-   "tipo": "lavori",
-   "quando": "2026-12-24T17:03:00Z",
-   "lat2": 44.40006,
-   "lon2": 8.66522,
-   "a": "Arenzano",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "0aa522a54b275725",
@@ -974,75 +1049,6 @@
    "testo": "lavori dalle 09:00 del 28 dicembre 2026 alle 19:00 del 17 gennaio 2027 a Via Sernaglia in Mestre",
    "tipo": "lavori",
    "quando": "2026-12-24T13:05:00Z"
-  },
-  {
-   "id": "903cee5fa06e75da",
-   "strada": "SP107",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 16:30 del 29 gennaio 2027 tra Strada Provinciale 19 Dorsale dei Berici e Via Palma",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:02:00Z",
-   "lat2": 40.4699317,
-   "lon2": 17.250665,
-   "a": "Via Palma",
-   "indicativo": true
-  },
-  {
-   "id": "d7aa2862645ee390",
-   "strada": "Pistoia Via di Bargi",
-   "testo": "strada chiusa causa lavori dalle 08:00 alle 18:00 del 13 gennaio 2027 tra Via di Montebuono e Via dell Arcale",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T12:55:00Z",
-   "lat": 43.9152344,
-   "lon": 10.8836283,
-   "da": "Via di Montebuono",
-   "lat2": 43.9192818,
-   "lon2": 10.8888723,
-   "a": "Via dell Arcale",
-   "indicativo": true,
-   "km": 0.7
-  },
-  {
-   "id": "8389bcfe523f3320",
-   "strada": "Pistoia Via di Bargi",
-   "testo": "strada chiusa causa lavori dalle 08:00 alle 18:00 del 14 gennaio 2027 tra Via di Montebuono e Via di Collina",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T12:53:00Z",
-   "lat": 43.9152344,
-   "lon": 10.8836283,
-   "da": "Via di Montebuono",
-   "lat2": 43.9060355,
-   "lon2": 10.8829532,
-   "a": "Via di Collina",
-   "indicativo": true,
-   "km": 1.2
-  },
-  {
-   "id": "f86d192d83c6cce5",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "traffico rallentato causa incidente dalle 13:49 del 24 dicembre 2026 tra Svincolo Capodimonte e Svincolo Corso Malta in direzione allacciamento diramazione Capodichino",
-   "tipo": "incidente",
-   "quando": "2026-12-24T12:50:00Z",
-   "lat": 40.86684,
-   "lon": 14.24429,
-   "da": "Capodimonte",
-   "lat2": 40.87229,
-   "lon2": 14.28002,
-   "a": "Corso Malta",
-   "km": 3.7
-  },
-  {
-   "id": "3df1fc4109957c30",
-   "strada": "Roma Piazza Damiano Sauli",
-   "testo": "strada chiusa causa manifestazione dalle 07:00 alle 23:59 del 27 dicembre 2026 a Piazza Damiano Sauli in direzione Via Daniele Comboni",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T12:37:00Z"
-  },
-  {
-   "id": "e3a272c301533b43",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 28 dicembre 2026 alle 23:59 del 14 marzo 2027 a Allacciamento Fisciano - A30-RA02",
-   "tipo": "lavori",
-   "quando": "2026-12-24T12:30:00Z"
   },
   {
    "id": "aspi557381",
@@ -5389,6 +5395,27 @@
    "dir": "Milano"
   },
   {
+   "id": "aspi1011856",
+   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
+   "testo": "cantiere tra Ovada - Masone (dal km 20.9 al km 20.05) in direzione Genova Voltri: corsia unica (transito te), limite 60 km/h · dal 24/12 22:00 al 25/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-24T21:00+00:00",
+   "fine": "2026-12-25T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.5538703123899,
+   "lon": 8.66973491499583,
+   "da": "Ovada - Masone",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.5467473234122,
+   "lon2": 8.67256633605026,
+   "km": 0.8,
+   "dirlat": 44.428369,
+   "dirlon": 8.7586939,
+   "dir": "Genova Voltri"
+  },
+  {
    "id": "aspi751628",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Allac. A1 Milano-Napoli - Allac. A14 Bologna-Taranto (dal km 0.255 al km 1.404) in direzione Autostrada Bologna-Taranto: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 09/08/2024 22:00 al 31/12/2027 22:00",
@@ -5479,27 +5506,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi1014240",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Allac. A26 Ge Pra'-Gravellona T. - Arenzano (dal km 15.9 al km 16.9) in direzione Ventimiglia: riduzione a 2 corsie (viadotto o ponte giunti), limite 90 km/h · dal 23/12 14:09 al 24/12 21:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T13:09+00:00",
-   "fine": "2026-12-24T20:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.4195972436454,
-   "lon": 8.71366189054298,
-   "da": "Allac. A26 Ge Pra'-Gravellona T. - Arenzano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4158920665859,
-   "lon2": 8.70307552833811,
-   "km": 1.0,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "aspi959923",
    "strada": "A9 Lainate-Como Chiasso (Autostrade)",
    "testo": "cantiere tra Chiasso-Dogana Di Brogeda - Como Centro (dal km 41.63 al km 37.0) in direzione Lainate: corsia unica (transito te), limite 60 km/h · dal 24/12 20:00 al 25/12 02:00",
@@ -5540,6 +5546,27 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
+  },
+  {
+   "id": "aspi1011800",
+   "strada": "A7 Milano-Genova (Autostrade)",
+   "testo": "cantiere tra Busalla - Genova Bolzaneto (dal km 120.4 al km 125.0) in direzione Genova: corsia unica (barriera di sicurezza), limite 60 km/h · dal 24/12 22:00 al 25/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-24T21:00+00:00",
+   "fine": "2026-12-25T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.5074807741901,
+   "lon": 8.92590326248637,
+   "da": "Busalla - Genova Bolzaneto",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.4743580844011,
+   "lon2": 8.91084965068794,
+   "km": 4.6,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
   },
   {
    "id": "aspi464691",
