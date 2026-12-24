@@ -1,13 +1,88 @@
 {
- "aggiornato": "2026-12-24T02:22+00:00",
+ "aggiornato": "2026-12-24T02:37+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (278 cantieri)",
+  "Autostrade (cantieri)": "ok (277 cantieri)",
   "Francia": "ok (167 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "820804ad0e1c716c",
+   "strada": "SS24 Del Monginevro",
+   "testo": "mezzi spargisale in azione tra 4,8 km dopo Incrocio Susa e 540 m prima di Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "altro",
+   "quando": "2026-12-24T02:37:00Z",
+   "lat": 45.13601,
+   "lon": 7.09242,
+   "da": "Susa"
+  },
+  {
+   "id": "c3ce1d35eb28fc32",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 03:35 alle 04:20 del 24 dicembre 2026 tra Svincolo A10 - A06 al Km 44 e Svincolo Albisola in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-24T02:36:00Z",
+   "lat2": 44.33489,
+   "lon2": 8.50747,
+   "a": "Albisola",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "c6a1128c29fc4d2b",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "animali sulla strada dalle 03:34 del 24 dicembre 2026 tra Svincolo Mercato S.Severino e Barriera Di Salerno M.S.Severino in direzione Caserta",
+   "tipo": "altro",
+   "quando": "2026-12-24T02:35:00Z",
+   "lat": 40.7831498,
+   "lon": 14.7557301,
+   "da": "Mercato S.Severino",
+   "lat2": 40.0890661,
+   "lon2": 15.3462762,
+   "a": "Salerno M.S.Severino",
+   "indicativo": true,
+   "km": 110.3,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "bcac5ea765fb7e4d",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 03:26 del 24 dicembre 2026 tra Svincolo Foggia e Svincolo San Severo in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-24T02:33:00Z",
+   "lat": 41.5033,
+   "lon": 15.56694,
+   "da": "Foggia",
+   "lat2": 41.69199,
+   "lon2": 15.40778,
+   "a": "San Severo",
+   "km": 29.8,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "258bf5ff8958100e",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 03:26 del 24 dicembre 2026 tra Svincolo Lodi e Svincolo Casalpusterlengo - Ospedaletto Lodigiano in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-24T02:33:00Z",
+   "lat": 45.2753,
+   "lon": 9.44963,
+   "da": "Lodi",
+   "lat2": 45.1799711,
+   "lon2": 9.5793471,
+   "a": "Casalpusterlengo - Ospedaletto Lodigiano",
+   "km": 17.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
   {
    "id": "6d15c2e883a76518",
    "strada": "A12 Genova-Rosignano",
@@ -56,19 +131,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "f0d5a5059045d5e4",
-   "strada": "A4 Torino-Milano",
-   "testo": "materiali dispersi a Svincolo Novara Ovest in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-24T02:16:00Z",
-   "lat": 45.47308,
-   "lon": 8.55558,
-   "da": "Novara Ovest",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "ac24b9c67082641c",
    "strada": "A7 Milano-Genova",
    "testo": "personale su strada causa lavori dalle 03:13 alle 03:58 del 24 dicembre 2026 tra Svincolo Genova e Barriera Di Genova Ovest in direzione Milano",
@@ -84,16 +146,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "45084fb6c129804e",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "perdita di carico causa incidente dalle 03:05 del 24 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento",
-   "tipo": "incidente",
-   "quando": "2026-12-24T02:14:00Z",
-   "lat": 40.94849,
-   "lon": 14.83345,
-   "da": "Avellino Est"
   },
   {
    "id": "bd383ef211ac9c71",
@@ -157,19 +209,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "00c9a9f743e8109b",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "traffico rallentato causa incidente dalle 03:05 del 24 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
-   "tipo": "incidente",
-   "quando": "2026-12-24T02:07:00Z",
-   "lat": 40.94849,
-   "lon": 14.83345,
-   "da": "Avellino Est",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "bafa828508e9d0cd",
@@ -263,17 +302,6 @@
    "lat2": 41.8621848,
    "lon2": 14.0671779,
    "a": "Roccaraso - SS84 Frentana",
-   "indicativo": true
-  },
-  {
-   "id": "07c89d901bb89d13",
-   "strada": "SS537 Di Ghilarza",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Marta Cantoniera - SS129 Trasversale Sarda e 500 m prima di Incrocio Ottana - SS131 Dir/Centr.",
-   "tipo": "code",
-   "quando": "2026-12-24T01:57:00Z",
-   "lat": 40.3223394,
-   "lon": 9.134454,
-   "da": "Marta Cantoniera - SS129 Trasversale Sarda",
    "indicativo": true
   },
   {
@@ -398,23 +426,6 @@
    "testo": "mezzi spargisale in azione tra 1,534 km dopo Incrocio Griante e Incrocio Valsolda/Confine Con La Svizzera",
    "tipo": "altro",
    "quando": "2026-12-24T01:57:00Z"
-  },
-  {
-   "id": "d2dcbaa950662e8f",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicoli scortati per maltempo causa lavori dalle 02:54 del 24 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-24T01:56:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 13.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "9784f9a0249d8984",
@@ -624,21 +635,6 @@
    "da": "Putignano"
   },
   {
-   "id": "bca574a0e11ac4aa",
-   "strada": "SS578 Salto Cicolana",
-   "testo": "mezzi spargisale in azione tra Incrocio Rieti - SS4 Salaria e 6,719 km prima di Incrocio Magliano De Marsi",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:49:00Z",
-   "lat": 42.396359,
-   "lon": 12.8601274,
-   "da": "Rieti - SS4 Salaria",
-   "lat2": 42.08698,
-   "lon2": 13.35806,
-   "a": "Magliano De Marsi",
-   "indicativo": true,
-   "km": 64.2
-  },
-  {
    "id": "f0692c8602ac488d",
    "strada": "A16 Napoli-Canosa",
    "testo": "personale su strada causa lavori dalle 02:41 alle 03:26 del 24 dicembre 2026 tra Svincolo Vallata e Svincolo Benevento - Raccordo Di Benevento in direzione Napoli",
@@ -761,19 +757,6 @@
    "km": 82.0
   },
   {
-   "id": "78947347921d5f9c",
-   "strada": "A13 Diramazione Padova Sud",
-   "testo": "personale su strada dalle 02:20 del 24 dicembre 2026 a Barriera Di Padova Sud in direzione autostrada Bologna Padova",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:22:00Z",
-   "lat": 45.34465,
-   "lon": 11.84831,
-   "da": "Padova Sud",
-   "dirlat": 44.5337835,
-   "dirlon": 11.3623,
-   "dir": "autostrada Bologna Padova"
-  },
-  {
    "id": "5205e7e1742e82aa",
    "strada": "A14 Ancona-Pescara",
    "testo": "personale su strada causa lavori dalle 02:18 alle 03:03 del 24 dicembre 2026 tra Svincolo Grottammare e Svincolo San Benedetto Del Tronto in direzione Pescara",
@@ -808,36 +791,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "c58cce88933e18bd",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 02:13 del 24 dicembre 2026 tra Svincolo Canosa e Svincolo Andria-Barletta in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:17:00Z",
-   "lat": 41.24041,
-   "lon": 16.10341,
-   "da": "Canosa",
-   "lat2": 41.25478,
-   "lon2": 16.2882,
-   "a": "Andria-Barletta",
-   "km": 18.6,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "508b2cf55d0a613b",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "chiusura area di servizio causa incidente a Area di servizio San Giuliano in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T01:09:00Z",
-   "lat": 45.39134,
-   "lon": 9.26156,
-   "da": "San Giuliano",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "18565b87cc7d096a",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "personale su strada causa lavori dalle 02:07 alle 02:52 del 24 dicembre 2026 tra Svincolo Albisola e Svincolo Celle Ligure in direzione Genova",
@@ -855,16 +808,6 @@
    "dir": "Genova"
   },
   {
-   "id": "180cb3979c69d435",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "incidente dalle 02:06 del 24 dicembre 2026 a Svincolo Cesena Nord",
-   "tipo": "incidente",
-   "quando": "2026-12-24T01:06:00Z",
-   "lat": 44.188,
-   "lon": 12.22421,
-   "da": "Cesena Nord"
-  },
-  {
    "id": "e2aaf9d068e05f53",
    "strada": "A11 Firenze-Pisa",
    "testo": "mezzi spargisale in azione dalle 02:04 del 24 dicembre 2026 tra Svincolo Pistoia e Barriera Di Pisa Nord",
@@ -877,13 +820,6 @@
    "lon2": 10.47361,
    "a": "Pisa Nord",
    "km": 43.7
-  },
-  {
-   "id": "ba7dd96bb380ed3a",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "incidente a Svincolo SS.412 Della Val Tidone: Pavia-Opera in direzione A1 Bologna ramo per AdS/San Giuliano",
-   "tipo": "incidente",
-   "quando": "2026-12-24T01:04:00Z"
   },
   {
    "id": "ffd4f1185f04a416",
@@ -905,23 +841,6 @@
    "lon2": 12.34699,
    "a": "Orte",
    "km": 85.7
-  },
-  {
-   "id": "5c9051647e3c6c56",
-   "strada": "A7 Milano-Genova",
-   "testo": "animali sulla strada dalle 01:54 del 24 dicembre 2026 tra Svincolo Busalla e Svincolo Genova Bolzaneto in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-24T00:58:00Z",
-   "lat": 44.5683,
-   "lon": 8.95061,
-   "da": "Busalla",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "km": 13.7,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "5f0eb0d687b91328",
@@ -970,21 +889,6 @@
    "lat2": 42.9811975,
    "lon2": 12.7210308,
    "a": "S.Giovanni Profiamma - SS3 Flaminia"
-  },
-  {
-   "id": "309ec3ab6fba2444",
-   "strada": "SS4 Via Salaria",
-   "testo": "mezzi spargisale in azione tra 6,019 km dopo Incrocio Rocca Sinibalda e 2,28 km prima di Incrocio Cittaducale",
-   "tipo": "altro",
-   "quando": "2026-12-24T00:53:00Z",
-   "lat": 42.32969,
-   "lon": 12.85856,
-   "da": "Rocca Sinibalda",
-   "lat2": 41.8820063,
-   "lon2": 12.5246626,
-   "a": "Cittaducale",
-   "indicativo": true,
-   "km": 68.3
   },
   {
    "id": "93453a8edbb5ba67",
@@ -1098,6 +1002,41 @@
    "km": 69.3
   },
   {
+   "id": "eaf1b5318cc54d6e",
+   "strada": "R06 Raccordo Bettolle-Perugia",
+   "testo": "mezzi spargisale in azione tra Svincolo SS327-Raccordo Siena-Bettolle e 4,813 km prima di Svincolo Tuoro",
+   "tipo": "altro",
+   "quando": "2026-12-23T23:53:00Z",
+   "lat2": 43.19746,
+   "lon2": 12.07962,
+   "a": "Tuoro"
+  },
+  {
+   "id": "647fa77621ef733e",
+   "strada": "SS71 Umbro Casentinese Romagnola",
+   "testo": "mezzi spargisale in azione tra 212 m dopo Incrocio Castiglione Lago/Svincolo Raccordo Bettolle-Pg e 103,464 km prima di Incrocio Bagno Di Romagna - SS3 Bis Tiberina",
+   "tipo": "altro",
+   "quando": "2026-12-23T23:53:00Z"
+  },
+  {
+   "id": "ebb481b9ddbf7a72",
+   "strada": "TG-SI Tangenziale Di Siena",
+   "testo": "mezzi spargisale in azione tra Svincolo Siena Nord-Raccordo Fi-Si-SS222-SS2 e Svincolo SS223/SS2/SS73 Raccordo Si-Bettolle",
+   "tipo": "altro",
+   "quando": "2026-12-23T23:53:00Z"
+  },
+  {
+   "id": "00664df576f1be5a",
+   "strada": "SS715 NSA3 - Raccordo Siena-Bettolle",
+   "testo": "mezzi spargisale in azione tra Svincolo Ruffolo e Svincolo Bettolle-A1-Raccordo Bettolle-Pg-SS327",
+   "tipo": "altro",
+   "quando": "2026-12-23T23:53:00Z",
+   "lat": 43.3021665,
+   "lon": 11.3748672,
+   "da": "Ruffolo",
+   "indicativo": true
+  },
+  {
    "id": "32e403a0d2110ec0",
    "strada": "SS146 Di Chianciano",
    "testo": "mezzi spargisale in azione tra Incrocio Staz. Chiusi - SS71 Umbro Casen. Rom. e Incrocio S.Quirico D orcia - SS2 Cassia",
@@ -1106,16 +1045,6 @@
    "lat2": 43.0614154,
    "lon2": 11.6021541,
    "a": "S.Quirico D orcia - SS2 Cassia"
-  },
-  {
-   "id": "f8babfd1c4f7b3c4",
-   "strada": "SS341 Gallaratese",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra 11,007 km dopo Incrocio SS527 Bustese/Busto Arsizio/Lonate e 9,291 km prima di Incrocio Solbiate Arno",
-   "tipo": "code",
-   "quando": "2026-12-23T23:53:00Z",
-   "lat2": 45.71596,
-   "lon2": 8.8089,
-   "a": "Solbiate Arno"
   },
   {
    "id": "8aff4576cfaac635",
@@ -1132,16 +1061,6 @@
    "quando": "2026-12-23T23:53:00Z"
   },
   {
-   "id": "3f718fcc4d59443e",
-   "strada": "SS494 Vigevanese",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Corsico e Incrocio SP114-SS526-Abbiategrasso",
-   "tipo": "code",
-   "quando": "2026-12-23T23:53:00Z",
-   "lat": 45.41848,
-   "lon": 9.08357,
-   "da": "Corsico"
-  },
-  {
    "id": "58e890b08e0b3624",
    "strada": "SS3 Via Flaminia",
    "testo": "mezzi spargisale in azione tra 8,869 km dopo Incrocio Valico Della Somma e 956 m prima di Incrocio Nocera Umbra",
@@ -1151,6 +1070,71 @@
    "lon2": 12.5284132,
    "a": "Nocera Umbra",
    "indicativo": true
+  },
+  {
+   "id": "5e18f33b9988faf7",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "tipo": "chiusura",
+   "quando": "2026-12-23T23:49:00Z",
+   "lat": 39.94201,
+   "lon": 15.76738,
+   "da": "Maratea"
+  },
+  {
+   "id": "fcf4af22d5cb4078",
+   "strada": "A29 Palermo-Mazara Del Vallo",
+   "testo": "code a Svincolo Zona Industriale Nord in direzione Mazara Del Vallo",
+   "tipo": "code",
+   "quando": "2026-12-23T23:47:00Z",
+   "lat": 38.17014,
+   "lon": 13.30028,
+   "da": "Zona Industriale Nord",
+   "dirlat": 37.6537292,
+   "dirlon": 12.5886912,
+   "dir": "Mazara Del Vallo"
+  },
+  {
+   "id": "81e1008844beffda",
+   "strada": "A1 Firenze-Roma",
+   "testo": "nebbia a banchi dalle 00:39 del 24 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Valdarno",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:41:00Z",
+   "lat": 43.66408,
+   "lon": 11.45984,
+   "da": "Incisa - Reggello",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 18.4
+  },
+  {
+   "id": "504ed34f416a4775",
+   "strada": "TG-PV Tangenziale Di Pavia",
+   "testo": "nebbia tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:31:00Z"
+  },
+  {
+   "id": "541dd08642f9441d",
+   "strada": "A7 Raccordo Bereguardo-Pavia",
+   "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:30:00Z",
+   "lat2": 45.1862964,
+   "lon2": 9.2083602,
+   "a": "Tangenziale Di Pavia",
+   "indicativo": true
+  },
+  {
+   "id": "91ebe14bee6d5268",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Parma Ovest",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:29:00Z",
+   "lat2": 44.82158,
+   "lon2": 10.20626,
+   "a": "Parma Ovest"
   },
   {
    "id": "aspi557381",
@@ -5926,27 +5910,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi1014262",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Allac. A4 Torino-Trieste - Romagnano Sesia-Ghemme (dal km 143.2 al km 144.0) in direzione Gravellona Toce: corsia unica (barriera di sicurezza), limite 60 km/h · dal 23/12 23:00 al 24/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T22:00+00:00",
-   "fine": "2026-12-24T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.5931937467129,
-   "lon": 8.40270392573985,
-   "da": "Allac. A4 Torino-Trieste - Romagnano Sesia-Ghemme",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.5998040340912,
-   "lon2": 8.40234442310723,
-   "km": 0.8,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
    "id": "aspi528659",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Loc.Aglio Km 255 - Roncobilaccio (dal km 245.8 al km 243.4) in direzione Milano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 10/01/2025 16:56 al 20/01 23:00",
@@ -8810,45 +8773,6 @@
    "paese": "Francia"
   },
   {
-   "id": "ce7763c83b52f748",
-   "strada": "A620 (Francia)",
-   "testo": "incidente dalle 23:39 del 23 dicembre 2026 · 596 m a sud di La Cépière · Direzione Toulouse nord (da Toulouse sud)",
-   "tipo": "incidente",
-   "quando": "2026-12-23T23:39:15.821+01:00",
-   "corsie": "",
-   "inizio": "2026-12-23T23:39:02.716000+01:00",
-   "fine": "",
-   "lat": 43.57929,
-   "lon": 1.40645,
-   "paese": "Francia"
-  },
-  {
-   "id": "1ccaec1b92991b01",
-   "strada": "A620 (Francia)",
-   "testo": "segnalazione dalle 23:39 del 23 dicembre 2026 · 596 m a sud di La Cépière · Direzione Toulouse nord (da Toulouse sud)",
-   "tipo": "altro",
-   "quando": "2026-12-23T23:39:15.821+01:00",
-   "corsie": "",
-   "inizio": "2026-12-23T23:39:02.716000+01:00",
-   "fine": "",
-   "lat": 43.57929,
-   "lon": 1.40645,
-   "paese": "Francia"
-  },
-  {
-   "id": "14412900310d43b1",
-   "strada": "A13 (Francia)",
-   "testo": "incidente dalle 01:02 del 24 dicembre 2026 · Su 0 m · 3868 m a nord di Saint-Nom-la-Bretèche · Fuori dalle corsie di marcia · Direzione Paris (da Cherbourg)",
-   "tipo": "incidente",
-   "quando": "2026-12-24T01:04:04.328+01:00",
-   "corsie": "",
-   "inizio": "2026-12-24T01:02:55+01:00",
-   "fine": "",
-   "lat": 48.896,
-   "lon": 2.00679,
-   "paese": "Francia"
-  },
-  {
    "id": "085385a8854a11ca",
    "strada": "N7 (Francia)",
    "testo": "incidente dalle 01:46 del 24 dicembre 2026 · 332 m a est di i Olmes",
@@ -8859,71 +8783,6 @@
    "fine": "",
    "lat": 45.5117,
    "lon": 4.85777,
-   "paese": "Francia"
-  },
-  {
-   "id": "ea8e9fa848389027",
-   "strada": "N10 (Francia)",
-   "testo": "segnalazione dalle 01:54 del 24 dicembre 2026 · 2336 m a sud di Vivonne · Direzione Paris (da Bordeaux)",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:54:13.686+01:00",
-   "corsie": "",
-   "inizio": "2026-12-24T01:54:12.259000+01:00",
-   "fine": "",
-   "lat": 46.40326,
-   "lon": 0.23569,
-   "paese": "Francia"
-  },
-  {
-   "id": "30b1d0eba07e13ac",
-   "strada": "N10 (Francia)",
-   "testo": "incidente dalle 01:57 del 24 dicembre 2026 · 8188 m a sud di Jurignac · Fuori dalle corsie di marcia · Direzione Paris (da Bordeaux)",
-   "tipo": "incidente",
-   "quando": "2026-12-24T01:57:32.106+01:00",
-   "corsie": "",
-   "inizio": "2026-12-24T01:57:30.331000+01:00",
-   "fine": "",
-   "lat": 45.50439,
-   "lon": -0.1178,
-   "paese": "Francia"
-  },
-  {
-   "id": "42b0ff8cea251adc",
-   "strada": "N12 (Francia)",
-   "testo": "incidente dalle 02:04 del 24 dicembre 2026 · 247 m a est di Le Bas-Temple · Direzione Brest (da Paris)",
-   "tipo": "incidente",
-   "quando": "2026-12-24T02:04:30.592+01:00",
-   "corsie": "",
-   "inizio": "2026-12-24T02:04:28.117000+01:00",
-   "fine": "",
-   "lat": 48.38226,
-   "lon": -2.37513,
-   "paese": "Francia"
-  },
-  {
-   "id": "79f6463d0aadcc2d",
-   "strada": "A86 (Francia)",
-   "testo": "incidente dalle 02:16 del 24 dicembre 2026 · Su 0 m · 1114 m a ovest di Maisons-Alfort · Direzione Rueil-Malmaison (da Versailles)",
-   "tipo": "incidente",
-   "quando": "2026-12-24T02:17:03.696+01:00",
-   "corsie": "",
-   "inizio": "2026-12-24T02:16:09+01:00",
-   "fine": "",
-   "lat": 48.79621,
-   "lon": 2.44325,
-   "paese": "Francia"
-  },
-  {
-   "id": "f528b493d93f5fac",
-   "strada": "N10 (Francia)",
-   "testo": "incidente dalle 02:10 del 24 dicembre 2026 · 1315 m a sud di Mansle · Direzione Paris (da Bordeaux)",
-   "tipo": "incidente",
-   "quando": "2026-12-24T02:17:59.401+01:00",
-   "corsie": "",
-   "inizio": "2026-12-24T02:10:26.401000+01:00",
-   "fine": "",
-   "lat": 45.84764,
-   "lon": 0.18672,
    "paese": "Francia"
   },
   {
@@ -8950,6 +8809,112 @@
    "fine": "",
    "lat": 49.22578,
    "lon": -0.56536,
+   "paese": "Francia"
+  },
+  {
+   "id": "42b0ff8cea251adc",
+   "strada": "N12 (Francia)",
+   "testo": "incidente dalle 02:04 del 24 dicembre 2026 · 903 m a est di Le Bas-Temple · Direzione Brest (da Paris)",
+   "tipo": "incidente",
+   "quando": "2026-12-24T02:28:18.831+01:00",
+   "corsie": "",
+   "inizio": "2026-12-24T02:04:28.117000+01:00",
+   "fine": "",
+   "lat": 48.38186,
+   "lon": -2.3744,
+   "paese": "Francia"
+  },
+  {
+   "id": "daa27284228bd28b",
+   "strada": "N12 (Francia)",
+   "testo": "lavori dalle 02:28 del 24 dicembre 2026 · 903 m a est di Le Bas-Temple · Direzione Brest (da Paris)",
+   "tipo": "lavori",
+   "quando": "2026-12-24T02:28:18.831+01:00",
+   "corsie": "corsie ridotte",
+   "inizio": "2026-12-24T02:28:14.979000+01:00",
+   "fine": "",
+   "lat": 48.38186,
+   "lon": -2.3744,
+   "paese": "Francia"
+  },
+  {
+   "id": "b040b67df7fc1259",
+   "strada": "N10 (Francia)",
+   "testo": "segnalazione dalle 02:36 del 24 dicembre 2026 · 2029 m a sud di area di servizio di Maine di Boixe ovest · Fuori dalle corsie di marcia · Direzione Paris (da Bordeaux)",
+   "tipo": "altro",
+   "quando": "2026-12-24T02:38:45.510+01:00",
+   "corsie": "",
+   "inizio": "2026-12-24T02:36:38.883000+01:00",
+   "fine": "",
+   "lat": 45.82112,
+   "lon": 0.19337,
+   "paese": "Francia"
+  },
+  {
+   "id": "1351eca2ca912525",
+   "strada": "N10 (Francia)",
+   "testo": "lavori dalle 02:38 del 24 dicembre 2026 · 2029 m a sud di area di servizio di Maine di Boixe ovest · Direzione Paris (da Bordeaux)",
+   "tipo": "lavori",
+   "quando": "2026-12-24T02:38:45.510+01:00",
+   "corsie": "corsie ridotte",
+   "inizio": "2026-12-24T02:38:24.466000+01:00",
+   "fine": "",
+   "lat": 45.82112,
+   "lon": 0.19337,
+   "paese": "Francia"
+  },
+  {
+   "id": "022fc9afb15da182",
+   "strada": "A16 (Francia)",
+   "testo": "incidente dalle 02:54 del 24 dicembre 2026 · Da 755 m a ovest di Cappelle-la-Grande fino a 1621 m a est di A25 - Lille · Direzione Paris (da Belgique - Oostende)",
+   "tipo": "incidente",
+   "quando": "2026-12-24T02:55:32.857+01:00",
+   "corsie": "",
+   "inizio": "2026-12-24T02:54:48+01:00",
+   "fine": "",
+   "lat": 51.01257,
+   "lon": 2.35089,
+   "paese": "Francia",
+   "lat2": 51.01258,
+   "lon2": 2.3582
+  },
+  {
+   "id": "10cafae051899c1d",
+   "strada": "N88 (Francia)",
+   "testo": "incidente dalle 02:56 del 24 dicembre 2026 · 4960 m a sud di Firminy - Chazeau",
+   "tipo": "incidente",
+   "quando": "2026-12-24T02:56:09.955+01:00",
+   "corsie": "",
+   "inizio": "2026-12-24T02:56:06.674000+01:00",
+   "fine": "",
+   "lat": 45.34733,
+   "lon": 4.25131,
+   "paese": "Francia"
+  },
+  {
+   "id": "37ea56fcff35a41c",
+   "strada": "A75 (Francia)",
+   "testo": "incidente dalle 03:03 del 24 dicembre 2026 · 234 m a sud di Espalem · Direzione Clermont-Ferrand (da Béziers)",
+   "tipo": "incidente",
+   "quando": "2026-12-24T03:04:02.330+01:00",
+   "corsie": "",
+   "inizio": "2026-12-24T03:03:59.489000+01:00",
+   "fine": "",
+   "lat": 45.29562,
+   "lon": 3.24155,
+   "paese": "Francia"
+  },
+  {
+   "id": "20c6668131cf7dcf",
+   "strada": "N24 (Francia)",
+   "testo": "segnalazione dalle 03:16 del 24 dicembre 2026 · 242 m a ovest di Bréal-sous-Monfort i Quatre · Direzione Rennes (da Lorient)",
+   "tipo": "altro",
+   "quando": "2026-12-24T03:16:20.537+01:00",
+   "corsie": "",
+   "inizio": "2026-12-24T03:16:16.789000+01:00",
+   "fine": "",
+   "lat": 48.06118,
+   "lon": -1.87531,
    "paese": "Francia"
   }
  ]
