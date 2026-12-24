@@ -1,88 +1,70 @@
 {
- "aggiornato": "2026-12-24T11:27+00:00",
+ "aggiornato": "2026-12-24T11:41+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (250 cantieri)",
+  "Autostrade (cantieri)": "ok (251 cantieri)",
   "Francia": "ok (188 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "2ec15b1c3a4a7b77",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 12:21 del 24 dicembre 2026 a Svincolo Corso Malta in direzione da Pozzuoli",
+   "id": "5863c527c62d61db",
+   "strada": "A1 Roma-Napoli",
+   "testo": "perdita di carico causa perdita accidentale dalle 12:39 del 24 dicembre 2026 tra Svincolo Caserta Nord e Allacciamento A30 Caserta-Salerno in direzione Napoli",
    "tipo": "altro",
-   "quando": "2026-12-24T11:26:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta",
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "da Pozzuoli"
+   "quando": "2026-12-24T11:40:00Z",
+   "lat": 41.07892,
+   "lon": 14.29545,
+   "da": "Caserta Nord",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
-   "id": "906f97579c5a44c2",
+   "id": "2d4ca2f6c9eab1e2",
+   "strada": "SS9 Via Emilia",
+   "testo": "traffico rallentato causa incidente a Incrocio Villa Cade",
+   "tipo": "incidente",
+   "quando": "2026-12-24T11:39:00Z"
+  },
+  {
+   "id": "215da29d30282bb3",
    "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 12:24 del 24 dicembre 2026 tra Svincolo Pescara Ovest-Chieti e Svincolo Pescara Sud-Francavilla in direzione Bari",
+   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 12:37 del 24 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Termoli-Molise in direzione Bari",
    "tipo": "altro",
-   "quando": "2026-12-24T11:26:00Z",
-   "lat": 42.39754,
-   "lon": 14.16859,
-   "da": "Pescara Ovest-Chieti",
-   "lat2": 42.39452,
-   "lon2": 14.28882,
-   "a": "Pescara Sud-Francavilla",
-   "km": 11.9,
+   "quando": "2026-12-24T11:39:00Z",
+   "lat": 42.05791,
+   "lon": 14.77133,
+   "da": "Vasto Sud",
+   "lat2": 41.9983273,
+   "lon2": 14.9939366,
+   "a": "Termoli-Molise",
+   "indicativo": true,
+   "km": 23.5,
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
   },
   {
-   "id": "09f379bb94f421aa",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 12:22 del 24 dicembre 2026 tra Svincolo Ovada e Svincolo Masone in direzione Genova Voltri",
+   "id": "c13b2f060b802cb3",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 12:35 del 24 dicembre 2026 tra Svincolo Bologna Interporto e Svincolo Bologna Arcoveggio-Raccordo Per La Tangenziale in direzione Bologna",
    "tipo": "altro",
-   "quando": "2026-12-24T11:24:00Z",
-   "lat": 44.63081,
-   "lon": 8.66101,
-   "da": "Ovada",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "km": 17.2,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "0f2d2e9fb19f59a8",
-   "strada": "Roma Via del Fornetto",
-   "testo": "strada riaperta al traffico tra Via Quirino Majorana e Via Gregorio Ricci-Curbastro",
-   "tipo": "altro",
-   "quando": "2026-12-24T11:23:00Z",
-   "lat": 41.8699843,
-   "lon": 12.4611154,
-   "da": "Via Quirino Majorana",
-   "lat2": 41.8705097,
-   "lon2": 12.4633358,
-   "a": "Via Gregorio Ricci-Curbastro",
-   "indicativo": true,
-   "km": 0.2
-  },
-  {
-   "id": "49b9ae289cb35650",
-   "strada": "Bologna Via Domenico Biancolelli",
-   "testo": "fondo stradale dissestato, guidare con attenzione a Via Domenico Biancolelli",
-   "tipo": "altro",
-   "quando": "2026-12-24T11:22:00Z"
+   "quando": "2026-12-24T11:36:00Z",
+   "lat": 44.58848,
+   "lon": 11.40217,
+   "da": "Bologna Interporto",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
   },
   {
    "id": "23c3a5eac3cbf1b4",
    "strada": "A25 Torano-Pescara",
    "testo": "veicolo fermo o in avaria dalle 12:19 del 24 dicembre 2026 tra Svincolo Bussi-Popoli e Svincolo Sulmona-Pratola Peligna in direzione autostrada Roma-Teramo",
    "tipo": "altro",
-   "quando": "2026-12-24T11:21:00Z",
+   "quando": "2026-12-24T11:36:00Z",
    "lat": 42.19734,
    "lon": 13.85764,
    "da": "Bussi-Popoli",
@@ -90,6 +72,83 @@
    "lon2": 13.86504,
    "a": "Sulmona-Pratola Peligna",
    "km": 12.0,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "4192fdc401063559",
+   "strada": "Bologna Via Domenico Biancolelli",
+   "testo": "fondo stradale dissestato, guidare con attenzione a Via della Salute",
+   "tipo": "altro",
+   "quando": "2026-12-24T11:35:00Z"
+  },
+  {
+   "id": "de7346d7a7ac635f",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa ripristino incidente dalle 12:31 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Nola in direzione Salerno",
+   "tipo": "incidente",
+   "quando": "2026-12-24T11:34:00Z",
+   "lat2": 40.93571,
+   "lon2": 14.49396,
+   "a": "Nola",
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "6665aa731d6ceed1",
+   "strada": "A24 Roma-Teramo",
+   "testo": "code causa veicolo fermo o in avaria dalle 12:31 del 24 dicembre 2026 tra Svincolo Tivoli e Svincolo Castel Madama in direzione Teramo",
+   "tipo": "code",
+   "quando": "2026-12-24T11:33:00Z",
+   "lat": 41.92609,
+   "lon": 12.76793,
+   "da": "Tivoli",
+   "lat2": 41.95638,
+   "lon2": 12.86561,
+   "a": "Castel Madama",
+   "km": 10.5,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "3ab62923e4a90e43",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "ripristino incidente causa veicolo in fiamme dalle 12:31 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Nola in direzione Salerno",
+   "tipo": "incidente",
+   "quando": "2026-12-24T11:33:00Z",
+   "lat2": 40.93571,
+   "lon2": 14.49396,
+   "a": "Nola",
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "06f60900134833c1",
+   "strada": "SS71 Umbro Casentinese Romagnola",
+   "testo": "ghiaccio a Incrocio Orvieto",
+   "tipo": "altro",
+   "quando": "2026-12-24T11:29:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto"
+  },
+  {
+   "id": "408ddef229660c14",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 12:26 del 24 dicembre 2026 tra Svincolo Tivoli e Svincolo Castel Madama in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-24T11:27:00Z",
+   "lat": 41.92609,
+   "lon": 12.76793,
+   "da": "Tivoli",
+   "lat2": 41.95638,
+   "lon2": 12.86561,
+   "a": "Castel Madama",
+   "km": 10.5,
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
@@ -138,24 +197,6 @@
    "a": "Largo Adone Zoli",
    "indicativo": true,
    "km": 0.2
-  },
-  {
-   "id": "944fe49820ae4a3b",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 12:17 del 24 dicembre 2026 tra Svincolo Faenza e Allacciamento Diramazione Per Ravenna in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-24T11:20:00Z",
-   "lat": 44.32394,
-   "lon": 11.90469,
-   "da": "Faenza",
-   "lat2": 44.4107202,
-   "lon2": 12.1078116,
-   "a": "Per Ravenna",
-   "indicativo": true,
-   "km": 22.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "d2dc6b62b3bd6cea",
@@ -266,19 +307,6 @@
    "quando": "2026-12-24T11:13:00Z"
   },
   {
-   "id": "e69e52a6566363b2",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "materiali dispersi a Svincolo Verres in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-24T11:13:00Z",
-   "lat": 45.66566,
-   "lon": 7.68527,
-   "da": "Verres",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "761c662bf6d84c08",
    "strada": "A21 Torino-Brescia",
    "testo": "GPL esaurito a Area di servizio Stradella in direzione Brescia",
@@ -290,17 +318,6 @@
    "dirlat": 45.7795805,
    "dirlon": 10.425873,
    "dir": "Brescia"
-  },
-  {
-   "id": "14ce17b448673fe1",
-   "strada": "SS45 Di Val Di Trebbia",
-   "testo": "frana a Incrocio Loco",
-   "tipo": "altro",
-   "quando": "2026-12-24T11:11:00Z",
-   "lat": 46.4277267,
-   "lon": 10.3561294,
-   "da": "Loco",
-   "indicativo": true
   },
   {
    "id": "87b77b03062f6f6b",
@@ -402,13 +419,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "a7b3d98e02d37fa4",
-   "strada": "Bologna Piazza Minghetti",
-   "testo": "incidente traffico rallentato a Piazza Minghetti",
-   "tipo": "incidente",
-   "quando": "2026-12-24T10:56:00Z"
   },
   {
    "id": "8b7ef116d025a36b",
@@ -565,23 +575,6 @@
    "indicativo": true
   },
   {
-   "id": "44ba2d935e375072",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "code causa rallentamenti per curiosi dalle 11:23 del 24 dicembre 2026 tra Svincolo Prato Est e Barriera Di Firenze Ovest in direzione Firenze",
-   "tipo": "code",
-   "quando": "2026-12-24T10:24:00Z",
-   "lat": 43.85342,
-   "lon": 11.11794,
-   "da": "Prato Est",
-   "lat2": 43.82612,
-   "lon2": 11.16172,
-   "a": "Firenze Ovest",
-   "km": 5.6,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "5f96c223bfac1181",
    "strada": "SS73 Bis Di Bocca Trabaria",
    "testo": "riduzione di carreggiata causa lavori dalle 01:00 del 7 gennaio 2027 alle 20:00 del 27 marzo 2027 tra Svincolo Fossombrone Ovest e Svincolo S.Ippolito",
@@ -637,19 +630,6 @@
    "id": "ef8ba1b4d02f0087",
    "strada": "A11 Firenze-Pisa",
    "testo": "veicolo fermo o in avaria dalle 11:15 del 24 dicembre 2026 tra Barriera Di Firenze Ovest e Allacciamento A1 Milano-Napoli in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-24T10:17:00Z",
-   "lat": 43.82612,
-   "lon": 11.16172,
-   "da": "Firenze Ovest",
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
-   "id": "827d7c82d180b2ec",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo in fiamme causa veicolo fermo o in avaria dalle 11:12 del 24 dicembre 2026 tra Barriera Di Firenze Ovest e Allacciamento A1 Milano-Napoli in direzione Pisa",
    "tipo": "altro",
    "quando": "2026-12-24T10:17:00Z",
    "lat": 43.82612,
@@ -766,13 +746,6 @@
    "dir": "Roma"
   },
   {
-   "id": "ce7e0934ccacdc3f",
-   "strada": "A58 Teem Tangenziale Esterna",
-   "testo": "incidente a Svincolo A35 - BreBeMi in direzione Svincolo A1 - Milano - Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-24T10:04:00Z"
-  },
-  {
    "id": "5c076e4c4c3aa8dc",
    "strada": "SS727 Tangenziale di ForlÃ¬",
    "testo": "animali morti a Incrocio Quartiere Cava in direzione Incrocio Viale della Costituzione",
@@ -861,13 +834,6 @@
    "km": 0.1
   },
   {
-   "id": "1ad960b62d893a66",
-   "strada": "Genova Via Giuseppe Casaregis",
-   "testo": "incidente traffico rallentato a Via Giuseppe Casaregis",
-   "tipo": "incidente",
-   "quando": "2026-12-24T09:58:00Z"
-  },
-  {
    "id": "546bb5a03184cae7",
    "strada": "Ferrara Via Fossetta",
    "testo": "strada chiusa causa lavori dalle 07:30 del 11 alle 17:30 del 30 gennaio 2027 a Via Copparo",
@@ -920,19 +886,6 @@
    "testo": "veicolo in avaria a Svincolo Rogliano-Grimaldi in direzione Svincolo A2 Raccordo di Reggio Calabria",
    "tipo": "altro",
    "quando": "2026-12-24T09:51:00Z"
-  },
-  {
-   "id": "87fec3f68e857332",
-   "strada": "A4 Torino-Milano",
-   "testo": "lavori a Svincolo Novara Est in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2026-12-24T09:47:00Z",
-   "lat": 45.46843,
-   "lon": 8.67307,
-   "da": "Novara Est",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "75948814b11fe51f",
@@ -1204,6 +1157,21 @@
    "quando": "2026-12-24T09:13:00Z"
   },
   {
+   "id": "5ebc1977dbf9728f",
+   "strada": "Torino Via del Canale Molassi",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Goffredo Mameli e Via Vittorio Andreis",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T09:12:00Z",
+   "lat": 45.0786622,
+   "lon": 7.683584,
+   "da": "Via Goffredo Mameli",
+   "lat2": 45.0792798,
+   "lon2": 7.6843398,
+   "a": "Via Vittorio Andreis",
+   "indicativo": true,
+   "km": 0.1
+  },
+  {
    "id": "518e65608ef8688b",
    "strada": "A14 Pescara-Bari",
    "testo": "vento forte dalle 08:25 del 24 dicembre 2026 tra Svincolo Termoli-Molise e Allacciamento A16 Napoli-Canosa",
@@ -1213,6 +1181,46 @@
    "lon": 14.9939366,
    "da": "Termoli-Molise",
    "indicativo": true
+  },
+  {
+   "id": "201a814475687b47",
+   "strada": "SS582 Del Colle Di S.Bernardo",
+   "testo": "pulizia del manto stradale tra 613 m dopo Incrocio Garessio e 3,683 km prima di Incrocio Passo Colle Di S.Bernardo",
+   "tipo": "altro",
+   "quando": "2026-12-24T09:11:00Z",
+   "lat": 44.1980273,
+   "lon": 7.9801523,
+   "da": "Garessio",
+   "indicativo": true
+  },
+  {
+   "id": "80be0ebe32784bfd",
+   "strada": "SS195 Sulcitana",
+   "testo": "traffico rallentato causa lavori tra 1,348 km dopo Incrocio Capoterra e 1,344 km prima di Incrocio Villa D orri in direzione Incrocio S.Giovanni Suergiu - SS126 Sud Occ. Sarda",
+   "tipo": "lavori",
+   "quando": "2026-12-24T09:09:00Z",
+   "lat": 39.161,
+   "lon": 9.00359,
+   "da": "Capoterra",
+   "lat2": 39.11745,
+   "lon2": 8.99698,
+   "a": "Villa D orri",
+   "km": 5.9
+  },
+  {
+   "id": "23e7c384465b5d36",
+   "strada": "A14 Pescara-Bari",
+   "testo": "vento forte dalle 13:27 del 23 dicembre 2026 tra Svincolo Termoli-Molise e Svincolo Poggio Imperiale",
+   "tipo": "meteo",
+   "quando": "2026-12-24T09:06:00Z",
+   "lat": 41.9983273,
+   "lon": 14.9939366,
+   "da": "Termoli-Molise",
+   "lat2": 41.85226,
+   "lon2": 15.3598,
+   "a": "Poggio Imperiale",
+   "indicativo": true,
+   "km": 41.2
   },
   {
    "id": "aspi557381",
@@ -5551,6 +5559,27 @@
    "dirlat": 45.3222859,
    "dirlon": 8.4063736,
    "dir": "Entrambe"
+  },
+  {
+   "id": "aspi756133",
+   "strada": "A30 Caserta-Salerno (Autostrade)",
+   "testo": "cantiere tra Maddaloni - Nola (dal km 8.2 al km 9.5) in direzione Salerno: riduzione a 2 corsie (ripristino urgente x incidente), limite 90 km/h · dal 24/12 12:27 al 24/12 20:27",
+   "tipo": "lavori",
+   "inizio": "2026-12-24T11:27+00:00",
+   "fine": "2026-12-24T19:27+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 41.0021635339568,
+   "lon": 14.4058942209687,
+   "da": "Maddaloni - Nola",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 40.9953220322074,
+   "lon2": 14.4082844627683,
+   "km": 1.3,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
   },
   {
    "id": "aspi843799",
