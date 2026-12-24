@@ -1,13 +1,132 @@
 {
- "aggiornato": "2026-12-24T04:38+00:00",
+ "aggiornato": "2026-12-24T04:52+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (260 cantieri)",
+  "Autostrade (cantieri)": "ok (258 cantieri)",
   "Francia": "ok (162 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a4622678b319ee79",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "perdita di carico dalle 05:47 del 24 dicembre 2026 tra Svincolo Vittorio Veneto Sud e Svincolo Vittorio Veneto Nord in direzione Belluno",
+   "tipo": "altro",
+   "quando": "2026-12-24T04:48:00Z",
+   "lat": 45.96263,
+   "lon": 12.28657,
+   "da": "Vittorio Veneto Sud",
+   "lat2": 46.01662,
+   "lon2": 12.28511,
+   "a": "Vittorio Veneto Nord",
+   "km": 7.2,
+   "dirlat": 46.2805407,
+   "dirlon": 12.0789137,
+   "dir": "Belluno"
+  },
+  {
+   "id": "63bcbf5e2f3b4dbb",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 05:46 del 24 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-24T04:47:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "0101104301849d74",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "nebbia a banchi tra Svincolo A05 - Tangenziale di Torino e Allacciamento A4-A5",
+   "tipo": "meteo",
+   "quando": "2026-12-24T04:46:00Z"
+  },
+  {
+   "id": "065569a5be7e1d2c",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "mezzi spargisale in azione tra 1,359 km dopo Incrocio Cimaganda e 415 m prima di Incrocio Montespluga",
+   "tipo": "altro",
+   "quando": "2026-12-24T04:45:00Z",
+   "lat": 46.371186,
+   "lon": 9.3589541,
+   "da": "Cimaganda",
+   "lat2": 46.4892372,
+   "lon2": 9.3365387,
+   "a": "Montespluga",
+   "indicativo": true,
+   "km": 15.9
+  },
+  {
+   "id": "b11ae129e4226729",
+   "strada": "A14 Pescara-Bari",
+   "testo": "pioggia dalle 05:40 del 24 dicembre 2026 tra Svincolo Poggio Imperiale e Svincolo Foggia",
+   "tipo": "meteo",
+   "quando": "2026-12-24T04:42:00Z",
+   "lat": 41.85226,
+   "lon": 15.3598,
+   "da": "Poggio Imperiale",
+   "lat2": 41.5033,
+   "lon2": 15.56694,
+   "a": "Foggia",
+   "km": 50.9
+  },
+  {
+   "id": "9c38e7c794fe7d87",
+   "strada": "SS19 Delle Calabrie",
+   "testo": "mezzi spargisale in azione tra 7,683 km dopo Incrocio Carpanzano e 6,926 km prima di Incrocio Soveria Mannelli",
+   "tipo": "altro",
+   "quando": "2026-12-24T04:41:00Z"
+  },
+  {
+   "id": "1c71dbec5dc56e30",
+   "strada": "TG-CT Tangenziale Di Catania",
+   "testo": "veicolo in avaria a Svincolo Misterbianco - SS121 Catanese in direzione Svincolo Catania Centro-S.Gregorio-A18 Diramazione",
+   "tipo": "altro",
+   "quando": "2026-12-24T04:39:00Z",
+   "lat": 37.5200365,
+   "lon": 14.9981533,
+   "da": "Misterbianco - SS121 Catanese",
+   "dirlat": 41.1641518,
+   "dirlon": 15.296459,
+   "dir": "A18 Diramazione"
+  },
+  {
+   "id": "715d431004a34c1f",
+   "strada": "SS108 Bis Silana Di Cariati",
+   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e 650 m prima di Incrocio Garga - SS107 Silana Crotonese",
+   "tipo": "altro",
+   "quando": "2026-12-24T04:39:00Z",
+   "lat2": 39.2846539,
+   "lon2": 16.6415301,
+   "a": "Garga - SS107 Silana Crotonese",
+   "indicativo": true
+  },
+  {
+   "id": "fc75300e883d4dc7",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 05:05 del 24 dicembre 2026 tra Svincolo Genova Voltri e Svincolo Genova Pegli in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-24T04:38:00Z",
+   "lat": 44.40726,
+   "lon": 8.9338624,
+   "da": "Genova Voltri",
+   "lat2": 44.42974,
+   "lon2": 8.8215,
+   "a": "Genova Pegli",
+   "indicativo": true,
+   "km": 11.1,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
   {
    "id": "1774f7458a9ff70e",
    "strada": "A50 Tangenziale Ovest Di Milano",
@@ -133,24 +252,6 @@
    "a": "Carasco - SS225 Della Fontanabuona",
    "indicativo": true,
    "km": 23.3
-  },
-  {
-   "id": "fc75300e883d4dc7",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo fermo o in avaria dalle 05:05 del 24 dicembre 2026 tra Svincolo Genova Voltri e Svincolo Genova Pegli in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-24T04:22:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "lat2": 44.42974,
-   "lon2": 8.8215,
-   "a": "Genova Pegli",
-   "indicativo": true,
-   "km": 11.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "bba9f2e4f5c63eb5",
@@ -304,19 +405,6 @@
    "testo": "mezzi spargisale in azione tra 2,815 km dopo Incrocio Cureggio e 2,467 km prima di Incrocio Oleggio Castello",
    "tipo": "altro",
    "quando": "2026-12-24T03:49:00Z"
-  },
-  {
-   "id": "edfac0485dbc0309",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "veicolo fermo o in avaria dalle 04:10 del 24 dicembre 2026 a Svincolo San Cesareo in direzione da autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-24T03:46:00Z",
-   "lat": 41.81896,
-   "lon": 12.76885,
-   "da": "San Cesareo",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "2b9ab99710f48ffe",
@@ -489,17 +577,6 @@
    "dir": "Roma"
   },
   {
-   "id": "3bac15a33e0a5e30",
-   "strada": "SS631 Di Valle Cannobina",
-   "testo": "corsia chiusa causa lavori tra 7,058 km dopo Incrocio Orasso e 3,819 km prima di Incrocio Malesco - SS337 Della Val Vigezzo",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T02:03:00Z",
-   "lat": 46.0950212,
-   "lon": 8.5871528,
-   "da": "Orasso",
-   "indicativo": true
-  },
-  {
    "id": "e1d51c9db19f1855",
    "strada": "A4 Torino-Milano",
    "testo": "incidente tra 802 m dopo Svincolo Arluno e 6,459 km prima di Svincolo Rho in direzione Milano",
@@ -661,16 +738,6 @@
    "quando": "2026-12-24T01:55:00Z"
   },
   {
-   "id": "705a5fbad20fa586",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "veicolo in avaria a Svincolo Sibari in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:55:00Z",
-   "lat": 39.72008,
-   "lon": 16.23996,
-   "da": "Sibari"
-  },
-  {
    "id": "34bac48b5b869d07",
    "strada": "SS1 Via Aurelia",
    "testo": "mezzi spargisale in azione tra 13,2 km dopo Incrocio Termo e 760 m prima di Incrocio Passo Del Bracco",
@@ -679,16 +746,6 @@
    "lat": 41.7294045,
    "lon": 12.2908052,
    "da": "Termo"
-  },
-  {
-   "id": "319de1b5754c6d04",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "veicolo in avaria a Svincolo Tarsia Sud in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:55:00Z",
-   "lat": 39.58709,
-   "lon": 16.24572,
-   "da": "Tarsia Sud"
   },
   {
    "id": "3f9ecd83cace212c",
@@ -812,16 +869,6 @@
    "quando": "2026-12-24T01:53:00Z"
   },
   {
-   "id": "fc0ce56894ee1f12",
-   "strada": "SS172 Dei Trulli",
-   "testo": "incidente a Incrocio Putignano",
-   "tipo": "incidente",
-   "quando": "2026-12-24T01:51:00Z",
-   "lat": 40.85308,
-   "lon": 16.93809,
-   "da": "Putignano"
-  },
-  {
    "id": "d7ae6b798b63d5fc",
    "strada": "A6 Torino-Savona",
    "testo": "lavori tra 1,284 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare in direzione Torino",
@@ -833,13 +880,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "1d67f1381de4c783",
-   "strada": "SS389 Di Budduso  E Del Correboi",
-   "testo": "SS389 Di Budduso E Del Correboi traffico rallentato causa animali vaganti a Incrocio Staz. Villagrande",
-   "tipo": "code",
-   "quando": "2026-12-24T01:33:00Z"
   },
   {
    "id": "8c959e4eac6991d7",
@@ -871,13 +911,6 @@
    "lon2": 11.6172207,
    "a": "Interconnessione A21",
    "km": 210.8
-  },
-  {
-   "id": "d24eecee2cafc36c",
-   "strada": "SS42 Del Tonale E Della Mendola",
-   "testo": "traffico rallentato causa animali morti a Incrocio Cividate Camuno in direzione Incrocio Bolzano - SS38 Dello Stelvio",
-   "tipo": "code",
-   "quando": "2026-12-24T00:53:00Z"
   },
   {
    "id": "b808f8a5ce352b7a",
@@ -919,26 +952,6 @@
    "quando": "2026-12-24T00:47:00Z"
   },
   {
-   "id": "d5675867e04f175e",
-   "strada": "SS223 Di Paganico",
-   "testo": "veicolo in avaria a Incrocio Fercole in direzione Incrocio SS715-SS73",
-   "tipo": "altro",
-   "quando": "2026-12-24T00:41:00Z"
-  },
-  {
-   "id": "554eecf497bb9eea",
-   "strada": "SS16 Adriatica",
-   "testo": "incidente a Incrocio Incoronata in direzione Incrocio Padova",
-   "tipo": "incidente",
-   "quando": "2026-12-24T00:27:00Z",
-   "lat": 41.39597,
-   "lon": 15.65831,
-   "da": "Incoronata",
-   "dirlat": 45.6260662,
-   "dirlon": 11.8835439,
-   "dir": "Incrocio Padova"
-  },
-  {
    "id": "72e45de7edb8d94c",
    "strada": "A31 della Valdastico",
    "testo": "nebbia tra Allacciamento Badia Polesine e Svincolo Dueville",
@@ -951,19 +964,6 @@
    "lon2": 11.56535,
    "a": "Dueville",
    "km": 75.1
-  },
-  {
-   "id": "8d7403e8fa6a5d05",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 00:58 alle 02:43 del 24 dicembre 2026 tra Svincolo Genova Nervi e Allacciamento A7 Milano-Genova in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-24T00:00:00Z",
-   "lat": 44.39564,
-   "lon": 9.01026,
-   "da": "Genova Nervi",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "840001447c464001",
@@ -987,24 +987,6 @@
    "km": 69.3
   },
   {
-   "id": "ebb481b9ddbf7a72",
-   "strada": "TG-SI Tangenziale Di Siena",
-   "testo": "mezzi spargisale in azione tra Svincolo Siena Nord-Raccordo Fi-Si-SS222-SS2 e Svincolo SS223/SS2/SS73 Raccordo Si-Bettolle",
-   "tipo": "altro",
-   "quando": "2026-12-23T23:53:00Z"
-  },
-  {
-   "id": "00664df576f1be5a",
-   "strada": "SS715 NSA3 - Raccordo Siena-Bettolle",
-   "testo": "mezzi spargisale in azione tra Svincolo Ruffolo e Svincolo Bettolle-A1-Raccordo Bettolle-Pg-SS327",
-   "tipo": "altro",
-   "quando": "2026-12-23T23:53:00Z",
-   "lat": 43.3021665,
-   "lon": 11.3748672,
-   "da": "Ruffolo",
-   "indicativo": true
-  },
-  {
    "id": "32e403a0d2110ec0",
    "strada": "SS146 Di Chianciano",
    "testo": "mezzi spargisale in azione tra Incrocio Staz. Chiusi - SS71 Umbro Casen. Rom. e Incrocio S.Quirico D orcia - SS2 Cassia",
@@ -1022,13 +1004,6 @@
    "quando": "2026-12-23T23:53:00Z"
   },
   {
-   "id": "f82cf88e230e6fcf",
-   "strada": "SS33 Del Sempione",
-   "testo": "traffico rallentato tra 259 m dopo Incrocio Variante Di Rho e 3,546 km prima di Incrocio Vergiate - SS394 Verbano Orientale",
-   "tipo": "code",
-   "quando": "2026-12-23T23:53:00Z"
-  },
-  {
    "id": "58e890b08e0b3624",
    "strada": "SS3 Via Flaminia",
    "testo": "mezzi spargisale in azione tra 8,869 km dopo Incrocio Valico Della Somma e 956 m prima di Incrocio Nocera Umbra",
@@ -1038,6 +1013,58 @@
    "lon2": 12.5284132,
    "a": "Nocera Umbra",
    "indicativo": true
+  },
+  {
+   "id": "81e1008844beffda",
+   "strada": "A1 Firenze-Roma",
+   "testo": "nebbia a banchi dalle 00:39 del 24 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Valdarno",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:41:00Z",
+   "lat": 43.66408,
+   "lon": 11.45984,
+   "da": "Incisa - Reggello",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 18.4
+  },
+  {
+   "id": "504ed34f416a4775",
+   "strada": "TG-PV Tangenziale Di Pavia",
+   "testo": "nebbia tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:31:00Z"
+  },
+  {
+   "id": "541dd08642f9441d",
+   "strada": "A7 Raccordo Bereguardo-Pavia",
+   "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:30:00Z",
+   "lat2": 45.1862964,
+   "lon2": 9.2083602,
+   "a": "Tangenziale Di Pavia",
+   "indicativo": true
+  },
+  {
+   "id": "a755581af0bc2aa3",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "visibilita ridotta causa foschia tra Allacciamento A1 Milano-Napoli e Barriera Di Agrate Brianza",
+   "tipo": "altro",
+   "quando": "2026-12-23T23:28:00Z",
+   "lat2": 45.57237,
+   "lon2": 9.33967,
+   "a": "Agrate Brianza"
+  },
+  {
+   "id": "cbd182b58a0bf1bc",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "nebbia tra Barriera Di Agrate Brianza e Svincolo SP41 Cascina Morosina: Burago",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:27:00Z",
+   "lat": 45.57237,
+   "lon": 9.33967,
+   "da": "Agrate Brianza"
   },
   {
    "id": "aspi557381",
@@ -5519,27 +5546,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "aspi1011800",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Busalla - Genova Bolzaneto (dal km 120.4 al km 125.0) in direzione Genova: corsia unica (barriera di sicurezza), limite 60 km/h · dal 23/12 22:00 al 24/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T21:00+00:00",
-   "fine": "2026-12-24T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.5074807741901,
-   "lon": 8.92590326248637,
-   "da": "Busalla - Genova Bolzaneto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4743580844011,
-   "lon2": 8.91084965068794,
-   "km": 4.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi464691",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Attigliano - Magliano Sabina (dal km 490.425 al km 491.65) in direzione Napoli: flesso a 2 corsie (altre cause), limite 60 km/h · dal 19/05/2021 10:16 al 30/06/2027 22:00",
@@ -5841,27 +5847,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi1012641",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Svincolo Di Carpugnino - Meina (dal km 181.1 al km 179.7) in direzione Genova Voltri: corsia unica (barriera di sicurezza), limite 60 km/h · dal 23/12 23:00 al 24/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T22:00+00:00",
-   "fine": "2026-12-24T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.857002504932,
-   "lon": 8.53784476085143,
-   "da": "Svincolo Di Carpugnino - Meina",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.8454877521189,
-   "lon2": 8.5342120263939,
-   "km": 1.4,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
   },
   {
    "id": "aspi558157",
