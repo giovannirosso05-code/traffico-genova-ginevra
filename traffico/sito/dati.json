@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T21:43+00:00",
+ "aggiornato": "2026-12-24T21:58+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,57 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f3d3b7466cbc2bec",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 22:54 del 24 dicembre 2026 tra Svincolo Frosinone e Svincolo Ceprano in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-24T21:56:00Z",
+   "lat": 41.6187,
+   "lon": 13.31508,
+   "da": "Frosinone",
+   "lat2": 41.54494,
+   "lon2": 13.48605,
+   "a": "Ceprano",
+   "km": 19.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "6c8f712f255b43bc",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 3,814 km dopo Incrocio SP80 e 16 km prima di Incrocio Verona Nord - SS11 Padana Superiore",
+   "tipo": "altro",
+   "quando": "2026-12-24T21:53:00Z"
+  },
+  {
+   "id": "55308536393cae85",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 22:50 del 24 dicembre 2026 tra Svincolo Arezzo e Svincolo Valdarno in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-24T21:52:00Z",
+   "lat": 43.42591,
+   "lon": 11.95163,
+   "da": "Arezzo",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 41.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "354762158c11b64d",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "nebbia dalle 22:28 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Imola",
+   "tipo": "meteo",
+   "quando": "2026-12-24T21:48:00Z",
+   "lat2": 44.37922,
+   "lon2": 11.74643,
+   "a": "Imola"
+  },
   {
    "id": "c706075ca9384b8a",
    "strada": "A1 Milano-Bologna",
@@ -96,21 +147,6 @@
    "dir": "Aosta"
   },
   {
-   "id": "2a305ead273981ce",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia dalle 22:28 del 24 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Imola",
-   "tipo": "meteo",
-   "quando": "2026-12-24T21:30:00Z",
-   "lat": 43.3197151,
-   "lon": 13.1301735,
-   "da": "Castel S.Pietro",
-   "lat2": 44.37922,
-   "lon2": 11.74643,
-   "a": "Imola",
-   "indicativo": true,
-   "km": 194.2
-  },
-  {
    "id": "306fe1c79fcae7c2",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "traffico rallentato a Incrocio Guardiaregia - SS158 Dir",
@@ -160,19 +196,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "fd1de6790697da72",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 21:18 del 24 dicembre 2026 tra Svincolo Viale Monte Ceneri incrocio Viale Certosa e Svincolo Cormano in direzione Brescia",
-   "tipo": "incidente",
-   "quando": "2026-12-24T21:14:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "0cfdd3a1ed7534da",
@@ -285,19 +308,6 @@
    "quando": "2026-12-24T20:27:00Z"
   },
   {
-   "id": "0d68418fce36c165",
-   "strada": "A4 Milano-Brescia",
-   "testo": "code causa incidente dalle 21:22 del 24 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A8(milano V.Le Certosa) e Svincolo Cormano in direzione Brescia",
-   "tipo": "incidente",
-   "quando": "2026-12-24T20:25:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
-  },
-  {
    "id": "2670283fb483189a",
    "strada": "SS17ter Ter Dell appennino Abruzzese",
    "testo": "pulizia del manto stradale tra 1,092 km dopo Incrocio Bazzano - SS17 Dell appennino Abruzzese e 1,9 km prima di Incrocio S.Veronica - SS17 Bis in direzione Incrocio S.Veronica - SS17 Bis",
@@ -309,20 +319,6 @@
    "dirlat": 42.4136595,
    "dirlon": 13.506578,
    "dir": "SS17 Bis"
-  },
-  {
-   "id": "3b0701b4215a4ab9",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "nebbia dalle 21:16 del 24 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Casale Monferrato Sud",
-   "tipo": "meteo",
-   "quando": "2026-12-24T20:17:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole",
-   "lat2": 45.12879,
-   "lon2": 8.48688,
-   "a": "Casale Monferrato Sud",
-   "km": 51.1
   },
   {
    "id": "0189771e9432900c",
@@ -537,16 +533,6 @@
    "dir": "Bari"
   },
   {
-   "id": "f8405042e3acfc39",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 13:23 del 24 dicembre 2026 a Svincolo Chiavari",
-   "tipo": "altro",
-   "quando": "2026-12-24T18:28:00Z",
-   "lat": 44.32817,
-   "lon": 9.31866,
-   "da": "Chiavari"
-  },
-  {
    "id": "9fe23735b32f26c9",
    "strada": "R00 Raccordo Siena-Firenze",
    "testo": "traffico rallentato a Svincolo Poggibonsi (Direzione Firenze) in direzione Firenze",
@@ -659,13 +645,6 @@
    "lon2": 9.2228967,
    "a": "Positano",
    "indicativo": true
-  },
-  {
-   "id": "1eb11101632cba75",
-   "strada": "A26 Diramazione Stroppiana-Santhia",
-   "testo": "nebbia dalle 18:28 del 24 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5",
-   "tipo": "meteo",
-   "quando": "2026-12-24T17:30:00Z"
   },
   {
    "id": "fbf274c3e11bc512",
@@ -1103,6 +1082,36 @@
    "a": "Largo Adone Zoli",
    "indicativo": true,
    "km": 0.2
+  },
+  {
+   "id": "36ce0b3acbfcc704",
+   "strada": "Firenze Via Giardino della Bizzarria",
+   "testo": "strada chiusa causa lavori dalle 09:00 del 23 gennaio 2026 alle 23:59 del 28 febbraio 2027 tra Via della Torre degli Agli e Piazza Valdelsa",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:17:00Z",
+   "lat": 43.794837,
+   "lon": 11.2199284,
+   "da": "Via della Torre degli Agli",
+   "lat2": 43.7962268,
+   "lon2": 11.2174682,
+   "a": "Piazza Valdelsa",
+   "indicativo": true,
+   "km": 0.3
+  },
+  {
+   "id": "31b0ffd690b0ee56",
+   "strada": "Firenze Via del Ponte Rosso",
+   "testo": "strada chiusa causa lavori dalle 09:00 del 11 alle 17:00 del 16 gennaio 2027 tra Via Mafalda di Savoia e Via Faentina",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:16:00Z",
+   "lat": 43.7862361,
+   "lon": 11.2634087,
+   "da": "Via Mafalda di Savoia",
+   "lat2": 43.8395281,
+   "lon2": 11.3175857,
+   "a": "Via Faentina",
+   "indicativo": true,
+   "km": 8.8
   },
   {
    "id": "aspi557381",
