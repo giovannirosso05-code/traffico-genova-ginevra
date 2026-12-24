@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T20:54+00:00",
+ "aggiornato": "2026-12-24T20:58+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,23 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "57648976b569c6d5",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 21:11 del 24 dicembre 2026 tra Svincolo Orvieto e Svincolo Fabro in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-24T20:55:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 25.4,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "957564aa4a18eece",
    "strada": "A13 Raccordo Porto Garibaldi",
@@ -42,23 +59,6 @@
    "lat": 43.43791,
    "lon": 11.14777,
    "da": "Colle Val D elsa Nord"
-  },
-  {
-   "id": "5761dde137f51111",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 21:39 del 24 dicembre 2026 tra Svincolo Valmontone e Svincolo Colleferro in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-24T20:40:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.74908,
-   "lon2": 12.99594,
-   "a": "Colleferro",
-   "km": 7.3,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "fbb457af4b6f6b80",
@@ -142,23 +142,6 @@
    "dir": "Brescia"
   },
   {
-   "id": "3c1aebfd2f5d5b7a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 21:11 del 24 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-24T20:25:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 25.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "2670283fb483189a",
    "strada": "SS17ter Ter Dell appennino Abruzzese",
    "testo": "pulizia del manto stradale tra 1,092 km dopo Incrocio Bazzano - SS17 Dell appennino Abruzzese e 1,9 km prima di Incrocio S.Veronica - SS17 Bis in direzione Incrocio S.Veronica - SS17 Bis",
@@ -184,19 +167,6 @@
    "lon2": 8.48688,
    "a": "Casale Monferrato Sud",
    "km": 51.1
-  },
-  {
-   "id": "be14035d7e7dec58",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo in avaria a Svincolo Finale Ligure in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-24T20:05:00Z",
-   "lat": 44.18492,
-   "lon": 8.3035,
-   "da": "Finale Ligure",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "0189771e9432900c",
@@ -1114,6 +1084,36 @@
    "dirlat": 42.6539486,
    "dirlon": 12.4396528,
    "dir": "Terni"
+  },
+  {
+   "id": "5f96c223bfac1181",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "riduzione di carreggiata causa lavori dalle 01:00 del 7 gennaio 2027 alle 20:00 del 27 marzo 2027 tra Svincolo Fossombrone Ovest e Svincolo S.Ippolito",
+   "tipo": "lavori",
+   "quando": "2026-12-24T10:22:00Z",
+   "lat": 43.68269,
+   "lon": 12.79508,
+   "da": "Fossombrone Ovest",
+   "lat2": 43.6218595,
+   "lon2": 13.1558983,
+   "a": "S.Ippolito",
+   "indicativo": true,
+   "km": 35.8
+  },
+  {
+   "id": "718d4ae01a08c9c9",
+   "strada": "Torino Lungo Dora Agrigento",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Ponte Carpanini e Corso Giulio Cesare",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T10:12:00Z",
+   "lat": 45.0822312,
+   "lon": 7.6849821,
+   "da": "Ponte Carpanini",
+   "lat2": 45.1071629,
+   "lon2": 7.7033704,
+   "a": "Corso Giulio Cesare",
+   "indicativo": true,
+   "km": 3.8
   },
   {
    "id": "aspi557381",
