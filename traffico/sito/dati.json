@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T05:38+00:00",
+ "aggiornato": "2026-12-24T05:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,111 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f5ff646686557061",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa rimozione ostacolo dalle 06:52 del 24 dicembre 2026 tra Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni e Svincolo Ancona Nord in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-24T05:52:00Z",
+   "lat2": 43.5952,
+   "lon2": 13.45418,
+   "a": "Ancona Nord",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "845af792752addb6",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 06:42 del 24 dicembre 2026 tra Svincolo Cassino e Svincolo Pontecorvo in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-24T05:44:00Z",
+   "lat": 41.45947,
+   "lon": 13.79302,
+   "da": "Cassino",
+   "lat2": 41.5008,
+   "lon2": 13.67471,
+   "a": "Pontecorvo",
+   "km": 13.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "cc38fb3f51e3af4f",
+   "strada": "SS3 Via Flaminia",
+   "testo": "corsia chiusa causa lavori tra 4,428 km dopo Incrocio Pontericcioli - SS452 Della Contessa e 4,564 km prima di Incrocio Cagli in direzione Incrocio Fano - SS16 Adriatica",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T05:41:00Z",
+   "lat2": 43.55242,
+   "lon2": 12.64354,
+   "a": "Cagli",
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "814b078131a268a3",
+   "strada": "SS582 Del Colle Di S.Bernardo",
+   "testo": "mezzi spargisale in azione tra 9,241 km dopo Incrocio Passo Colle Di S.Bernardo e 50 m prima di Incrocio Leca - SS453 Della Valle Arroscia",
+   "tipo": "altro",
+   "quando": "2026-12-24T05:39:00Z"
+  },
+  {
+   "id": "c1015bd0d6b161f7",
+   "strada": "SS453 Della Valle Arroscia",
+   "testo": "mezzi spargisale in azione tra Incrocio Pieve Di Teco - SS28 Del Colle Di Nava e Incrocio Casello Albenga A10 Genova-Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-24T05:39:00Z",
+   "lat": 44.0556722,
+   "lon": 7.9048768,
+   "da": "Pieve Di Teco - SS28 Del Colle Di Nava",
+   "indicativo": true
+  },
+  {
+   "id": "f29c4c26b7200ef8",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "incidente dalle 05:54 del 24 dicembre 2026 tra Svincolo Sarno e Svincolo Palma Campania in direzione Caserta",
+   "tipo": "incidente",
+   "quando": "2026-12-24T05:39:00Z",
+   "lat": 40.80951,
+   "lon": 14.59563,
+   "da": "Sarno",
+   "lat2": 40.8455,
+   "lon2": 14.54639,
+   "a": "Palma Campania",
+   "km": 6.9,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "23c7aa463c45657d",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "traffico bloccato causa incidente dalle 06:37 del 24 dicembre 2026 tra Svincolo Sarno e Svincolo Palma Campania in direzione Caserta",
+   "tipo": "incidente",
+   "quando": "2026-12-24T05:38:00Z",
+   "lat": 40.80951,
+   "lon": 14.59563,
+   "da": "Sarno",
+   "lat2": 40.8455,
+   "lon2": 14.54639,
+   "a": "Palma Campania",
+   "km": 6.9,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "77d582a4962b6af8",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "vento forte dalle 10:42 del 23 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Cadola-Svincolo Di Belluno",
+   "tipo": "meteo",
+   "quando": "2026-12-24T05:38:00Z",
+   "lat": 46.01662,
+   "lon": 12.28511,
+   "da": "Vittorio Veneto Nord"
+  },
   {
    "id": "d0e67a07e729a43b",
    "strada": "A10 Genova-Ventimiglia",
@@ -112,23 +217,6 @@
    "testo": "chiusura notturna causa chiusura invernale al passo dalle 18:00 del 23 dicembre 2026 alle 08:00 del 10 gennaio 2027 tra Incrocio S.Leonardo In Pass. - SS44 Bis Passo Rombo e Incrocio Celice",
    "tipo": "chiusura",
    "quando": "2026-12-24T05:07:00Z"
-  },
-  {
-   "id": "f29c4c26b7200ef8",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "incidente dalle 05:54 del 24 dicembre 2026 tra Svincolo Sarno e Svincolo Palma Campania in direzione Caserta",
-   "tipo": "incidente",
-   "quando": "2026-12-24T05:05:00Z",
-   "lat": 40.80951,
-   "lon": 14.59563,
-   "da": "Sarno",
-   "lat2": 40.8455,
-   "lon2": 14.54639,
-   "a": "Palma Campania",
-   "km": 6.9,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "3ab79fcccc8c5f9d",
@@ -286,20 +374,6 @@
    "a": "Montespluga",
    "indicativo": true,
    "km": 15.9
-  },
-  {
-   "id": "b11ae129e4226729",
-   "strada": "A14 Pescara-Bari",
-   "testo": "pioggia dalle 05:40 del 24 dicembre 2026 tra Svincolo Poggio Imperiale e Svincolo Foggia",
-   "tipo": "meteo",
-   "quando": "2026-12-24T04:42:00Z",
-   "lat": 41.85226,
-   "lon": 15.3598,
-   "da": "Poggio Imperiale",
-   "lat2": 41.5033,
-   "lon2": 15.56694,
-   "a": "Foggia",
-   "km": 50.9
   },
   {
    "id": "9c38e7c794fe7d87",
@@ -553,24 +627,6 @@
    "km": 2.6
   },
   {
-   "id": "deccac27f61887f2",
-   "strada": "A8 Milano-Varese",
-   "testo": "incidente dalle 04:49 del 24 dicembre 2026 tra Allacciamento Tangenziale Ovest Di Milano e Barriera Di Milano Nord in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-24T03:54:00Z",
-   "lat": 45.502787,
-   "lon": 9.066088,
-   "da": "Tangenziale Ovest Di Milano",
-   "lat2": 45.54892,
-   "lon2": 9.06039,
-   "a": "Milano Nord",
-   "indicativo": true,
-   "km": 6.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "8de705481df79139",
    "strada": "SS142 Biellese",
    "testo": "mezzi spargisale in azione tra 2,815 km dopo Incrocio Cureggio e 2,467 km prima di Incrocio Oleggio Castello",
@@ -604,13 +660,6 @@
    "lon2": 10.2247601,
    "a": "Valico Del Cerreto",
    "indicativo": true
-  },
-  {
-   "id": "26b503ad42618780",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "mezzi spargisale in azione tra 214 m dopo Incrocio Lucca - SS12 Var e 4,036 km prima di Incrocio Popiglio",
-   "tipo": "altro",
-   "quando": "2026-12-24T03:25:00Z"
   },
   {
    "id": "14ceaf3087337e9b",
@@ -647,13 +696,6 @@
    "lon2": 8.3371575,
    "a": "Masera - SS337 Della Val Vigezzo",
    "indicativo": true
-  },
-  {
-   "id": "a94ca9881f03e270",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 03:46 del 24 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-24T02:47:00Z"
   },
   {
    "id": "4dd0707b71cc0919",
@@ -1028,42 +1070,6 @@
    "lon2": 11.55982,
    "a": "Valdarno",
    "km": 18.4
-  },
-  {
-   "id": "2e342d642e9423a5",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "nebbia a banchi tra Svincolo Torino - Corso Orbassano e Svincolo S.R. 23",
-   "tipo": "meteo",
-   "quando": "2026-12-23T23:18:00Z",
-   "lat": 45.0321715,
-   "lon": 7.6175613,
-   "da": "Torino - Corso Orbassano",
-   "lat2": 45.22246,
-   "lon2": 11.5508959,
-   "a": "S.R. 23",
-   "indicativo": true,
-   "km": 371.1
-  },
-  {
-   "id": "67380e5a86e65fe0",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "nebbia dalle 19:47 del 23 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Casale Monferrato Sud",
-   "tipo": "meteo",
-   "quando": "2026-12-23T23:00:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole",
-   "lat2": 45.12879,
-   "lon2": 8.48688,
-   "a": "Casale Monferrato Sud",
-   "km": 51.1
-  },
-  {
-   "id": "739e2e1836b36117",
-   "strada": "A5 Raccordo A4",
-   "testo": "nebbia a banchi tra Allacciamento A5 Torino-Courmayeur e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-23T22:44:00Z"
   },
   {
    "id": "aspi557381",
