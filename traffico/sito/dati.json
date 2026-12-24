@@ -1,13 +1,94 @@
 {
- "aggiornato": "2026-12-24T23:02+00:00",
+ "aggiornato": "2026-12-24T23:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (254 cantieri)",
+  "Autostrade (cantieri)": "ok (252 cantieri)",
   "Francia": "ok (225 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "14e0b800d2387a9a",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "nebbia dalle 22:28 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Faenza",
+   "tipo": "meteo",
+   "quando": "2026-12-24T23:16:00Z",
+   "lat2": 44.32394,
+   "lon2": 11.90469,
+   "a": "Faenza"
+  },
+  {
+   "id": "737670be169595a7",
+   "strada": "A4 Brescia-Padova",
+   "testo": "nebbia tra Svincolo Brescia Centro e Svincolo Sommacampagna",
+   "tipo": "meteo",
+   "quando": "2026-12-24T23:16:00Z",
+   "lat": 45.50374,
+   "lon": 10.24341,
+   "da": "Brescia Centro",
+   "lat2": 45.41639,
+   "lon2": 10.85235,
+   "a": "Sommacampagna",
+   "km": 58.2
+  },
+  {
+   "id": "43bf024c822f3ebe",
+   "strada": "SS33 Del Sempione",
+   "testo": "materiali dispersi a Incrocio Domodossola in direzione Incrocio Sempione/Svizzera",
+   "tipo": "altro",
+   "quando": "2026-12-24T23:15:00Z",
+   "lat": 46.08863,
+   "lon": 8.28758,
+   "da": "Domodossola"
+  },
+  {
+   "id": "10ff850fc7cbae02",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "perdita di carico dalle 00:11 del 25 dicembre 2026 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-24T23:15:00Z"
+  },
+  {
+   "id": "f5bdcc3e37c9eac0",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "materiali dispersi tra 1,666 km prima di Svincolo Pietra Ligure e 1,018 km dopo Svincolo Finale Ligure in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-24T23:09:00Z",
+   "lat": 44.15273,
+   "lon": 8.26249,
+   "da": "Pietra Ligure",
+   "lat2": 44.18492,
+   "lon2": 8.3035,
+   "a": "Finale Ligure",
+   "km": 5.8,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "c6de067f35cad572",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "mezzi spargisale in azione dalle 20:37 del 24 dicembre 2026 tra Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni e Svincolo Marotta-Mondolfo in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-24T23:06:00Z",
+   "lat2": 43.76419,
+   "lon2": 13.1277,
+   "a": "Marotta-Mondolfo",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "69467fe5f454dbe4",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia a banchi dalle 22:39 del 24 dicembre 2026 tra Svincolo Parma e Allacciamento A14 Bologna Borgo Panigale",
+   "tipo": "meteo",
+   "quando": "2026-12-24T23:04:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma"
+  },
   {
    "id": "0cbd16de6a3b8c77",
    "strada": "SS29 Del Colle Di Cadibona",
@@ -73,16 +154,6 @@
    "km": 14.8
   },
   {
-   "id": "736cf3ae15ca7c11",
-   "strada": "SS33 Del Sempione",
-   "testo": "materiali dispersi a Incrocio Villadossola in direzione Incrocio Sempione/Svizzera",
-   "tipo": "altro",
-   "quando": "2026-12-24T22:39:00Z",
-   "lat": 46.06969,
-   "lon": 8.27778,
-   "da": "Villadossola"
-  },
-  {
    "id": "48751fc4cb6cc9aa",
    "strada": "A14 Bologna-Ancona",
    "testo": "mezzi spargisale in azione dalle 23:37 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Forli",
@@ -91,19 +162,6 @@
    "lat2": 44.2508,
    "lon2": 12.09554,
    "a": "Forli"
-  },
-  {
-   "id": "50f9485290651daf",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "mezzi spargisale in azione dalle 20:37 del 24 dicembre 2026 tra Svincolo Marotta-Mondolfo e Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-24T22:33:00Z",
-   "lat": 43.76419,
-   "lon": 13.1277,
-   "da": "Marotta-Mondolfo",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "38586c297a8590a2",
@@ -222,23 +280,6 @@
    "quando": "2026-12-24T22:03:00Z"
   },
   {
-   "id": "f3d3b7466cbc2bec",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 22:54 del 24 dicembre 2026 tra Svincolo Frosinone e Svincolo Ceprano in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-24T21:56:00Z",
-   "lat": 41.6187,
-   "lon": 13.31508,
-   "da": "Frosinone",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "6c8f712f255b43bc",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "mezzi spargisale in azione tra 3,814 km dopo Incrocio SP80 e 16 km prima di Incrocio Verona Nord - SS11 Padana Superiore",
@@ -261,30 +302,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "354762158c11b64d",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia dalle 22:28 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Imola",
-   "tipo": "meteo",
-   "quando": "2026-12-24T21:48:00Z",
-   "lat2": 44.37922,
-   "lon2": 11.74643,
-   "a": "Imola"
-  },
-  {
-   "id": "c706075ca9384b8a",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 22:39 del 24 dicembre 2026 tra Svincolo Parma e Svincolo Modena Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-24T21:41:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.65823,
-   "lon2": 10.86015,
-   "a": "Modena Nord",
-   "km": 55.6
   },
   {
    "id": "7c44f9a226a8d453",
@@ -643,28 +660,6 @@
    "indicativo": true
   },
   {
-   "id": "fbf274c3e11bc512",
-   "strada": "SS487 Di Caramanico Terme",
-   "testo": "mezzi spargisale in azione tra 8,659 km dopo Incrocio S.Eufemia A Maiella e Incrocio Variante Di Sulmona",
-   "tipo": "altro",
-   "quando": "2026-12-24T17:25:00Z",
-   "lat": 42.1257347,
-   "lon": 14.0274076,
-   "da": "S.Eufemia A Maiella",
-   "indicativo": true
-  },
-  {
-   "id": "382a3abba441880c",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
-   "tipo": "altro",
-   "quando": "2026-12-24T17:23:00Z",
-   "lat2": 41.8621848,
-   "lon2": 14.0671779,
-   "a": "Roccaraso - SS84 Frentana",
-   "indicativo": true
-  },
-  {
    "id": "dd58799270d73d11",
    "strada": "SS45 Di Val Di Trebbia",
    "testo": "mezzi spargisale in azione tra 13,173 km dopo Incrocio Isola Di Rovegno e 550 m prima di Incrocio Bobbio - SS461 Del Passo Del Penice",
@@ -680,17 +675,6 @@
    "lat2": 37.315587,
    "lon2": 13.6037286,
    "a": "Agrigento - SS122 Agrigentina",
-   "indicativo": true
-  },
-  {
-   "id": "a6fac4e6d99b7ae0",
-   "strada": "SS487 Di Caramanico Terme",
-   "testo": "mezzi spargisale in azione tra Incrocio Scafa Sul Trino - SS5 Tiburtina Valeria e 3,553 km prima di Incrocio Passo S.Leonardo",
-   "tipo": "altro",
-   "quando": "2026-12-24T17:19:00Z",
-   "lat2": 42.0737949,
-   "lon2": 14.0303716,
-   "a": "Passo S.Leonardo",
    "indicativo": true
   },
   {
@@ -715,13 +699,6 @@
    "id": "b0b35affcdca094b",
    "strada": "A13 Raccordo Porto Garibaldi",
    "testo": "mezzi spargisale in azione tra Svincolo Ferrara-SS 16 Adriatica e Svincolo A8 - Porto Garibaldi",
-   "tipo": "altro",
-   "quando": "2026-12-24T17:07:00Z"
-  },
-  {
-   "id": "997aa759a63d0425",
-   "strada": "SS84 Frentana",
-   "testo": "mezzi spargisale in azione tra 280 m dopo Incrocio Valico Della Forchetta e 92 m prima di Incrocio Casoli - SS81 Picena Aprutina",
    "tipo": "altro",
    "quando": "2026-12-24T17:07:00Z"
   },
@@ -1079,6 +1056,34 @@
    "a": "Piazza Valdelsa",
    "indicativo": true,
    "km": 0.3
+  },
+  {
+   "id": "31b0ffd690b0ee56",
+   "strada": "Firenze Via del Ponte Rosso",
+   "testo": "strada chiusa causa lavori dalle 09:00 del 11 alle 17:00 del 16 gennaio 2027 tra Via Mafalda di Savoia e Via Faentina",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:16:00Z",
+   "lat": 43.7862361,
+   "lon": 11.2634087,
+   "da": "Via Mafalda di Savoia",
+   "lat2": 43.8395281,
+   "lon2": 11.3175857,
+   "a": "Via Faentina",
+   "indicativo": true,
+   "km": 8.8
+  },
+  {
+   "id": "59a16a37b5643c7b",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "riduzione di carreggiata causa lavori dalle 09:00 del 29 alle 15:00 del 30 dicembre 2026 a Incrocio Tangenziale Di Cesena in direzione Incrocio Viterbo-Terni",
+   "tipo": "lavori",
+   "quando": "2026-12-24T10:29:00Z",
+   "lat": 44.16353,
+   "lon": 12.21199,
+   "da": "Tangenziale Di Cesena",
+   "dirlat": 42.6539486,
+   "dirlon": 12.4396528,
+   "dir": "Terni"
   },
   {
    "id": "aspi557381",
@@ -5425,27 +5430,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi1011854",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Ovada - Masone (dal km 20.05 al km 17.16) in direzione Genova Voltri: deviazione a 1 corsia (transito te), limite 40 km/h · dal 24/12 23:00 al 25/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-24T22:00+00:00",
-   "fine": "2026-12-25T05:00+00:00",
-   "corsie": "deviazione a 1 corsia",
-   "lat": 44.5465328799268,
-   "lon": 8.67278134197445,
-   "da": "Ovada - Masone",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.5322265450284,
-   "lon2": 8.69707093340837,
-   "km": 2.9,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
-  },
-  {
    "id": "aspi751628",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Allac. A1 Milano-Napoli - Allac. A14 Bologna-Taranto (dal km 0.255 al km 1.404) in direzione Autostrada Bologna-Taranto: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 09/08/2024 22:00 al 31/12/2027 22:00",
@@ -5931,27 +5915,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi101185400",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Masone - Ovada (dal km 17.16 al km 20.0) in direzione Gravellona Toce: riduzione a 2 corsie (transito te), limite 40 km/h · dal 24/12 23:00 al 25/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-24T22:00+00:00",
-   "fine": "2026-12-25T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.5320129913233,
-   "lon": 8.69727103044297,
-   "da": "Masone - Ovada",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.546487282395,
-   "lon2": 8.67322184389958,
-   "km": 2.8,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "aspi100527300",
