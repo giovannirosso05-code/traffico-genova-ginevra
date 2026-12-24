@@ -1,13 +1,110 @@
 {
- "aggiornato": "2026-12-24T02:37+00:00",
+ "aggiornato": "2026-12-24T02:52+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (277 cantieri)",
+  "Autostrade (cantieri)": "ok (275 cantieri)",
   "Francia": "ok (167 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "341895ac940484e9",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "materiali dispersi a Svincolo Aulla in direzione La Spezia",
+   "tipo": "altro",
+   "quando": "2026-12-24T02:50:00Z",
+   "lat": 44.2201,
+   "lon": 9.95831,
+   "da": "Aulla",
+   "dirlat": 44.238366,
+   "dirlon": 9.6912326,
+   "dir": "La Spezia"
+  },
+  {
+   "id": "aacb64aae730bac4",
+   "strada": "A7 Milano-Genova",
+   "testo": "personale su strada causa lavori dalle 03:48 alle 04:33 del 24 dicembre 2026 tra Svincolo Isola Del Cantone e Svincolo Busalla in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-24T02:49:00Z",
+   "lat": 44.64092,
+   "lon": 8.95535,
+   "da": "Isola Del Cantone",
+   "lat2": 44.5683,
+   "lon2": 8.95061,
+   "a": "Busalla",
+   "km": 9.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "e2aaf9d068e05f53",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "mezzi spargisale in azione dalle 02:04 del 24 dicembre 2026 tra Svincolo Pistoia e Barriera Di Pisa Nord",
+   "tipo": "altro",
+   "quando": "2026-12-24T02:49:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.83494,
+   "lon2": 10.47361,
+   "a": "Pisa Nord",
+   "km": 43.7
+  },
+  {
+   "id": "a94ca9881f03e270",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "mezzi spargisale in azione dalle 03:46 del 24 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2026-12-24T02:47:00Z"
+  },
+  {
+   "id": "5b70274a0ff96e81",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 02:17 del 24 dicembre 2026 tra Svincolo Ceprano e Svincolo Cassino in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-24T02:42:00Z",
+   "lat": 41.54494,
+   "lon": 13.48605,
+   "da": "Ceprano",
+   "lat2": 41.45947,
+   "lon2": 13.79302,
+   "a": "Cassino",
+   "km": 32.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "4dd0707b71cc0919",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-12-24T02:41:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
+  {
+   "id": "c6a1128c29fc4d2b",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "animali sulla strada dalle 03:34 del 24 dicembre 2026 tra Svincolo Mercato S.Severino e Barriera Di Salerno M.S.Severino in direzione Caserta",
+   "tipo": "altro",
+   "quando": "2026-12-24T02:39:00Z",
+   "lat": 40.7831498,
+   "lon": 14.7557301,
+   "da": "Mercato S.Severino",
+   "lat2": 40.0890661,
+   "lon2": 15.3462762,
+   "a": "Salerno M.S.Severino",
+   "indicativo": true,
+   "km": 110.3,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
   {
    "id": "820804ad0e1c716c",
    "strada": "SS24 Del Monginevro",
@@ -30,24 +127,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "c6a1128c29fc4d2b",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "animali sulla strada dalle 03:34 del 24 dicembre 2026 tra Svincolo Mercato S.Severino e Barriera Di Salerno M.S.Severino in direzione Caserta",
-   "tipo": "altro",
-   "quando": "2026-12-24T02:35:00Z",
-   "lat": 40.7831498,
-   "lon": 14.7557301,
-   "da": "Mercato S.Severino",
-   "lat2": 40.0890661,
-   "lon2": 15.3462762,
-   "a": "Salerno M.S.Severino",
-   "indicativo": true,
-   "km": 110.3,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "bcac5ea765fb7e4d",
@@ -176,24 +255,6 @@
    "dir": "Canosa"
   },
   {
-   "id": "b13aca41e0da10a2",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "personale su strada causa lavori dalle 03:07 alle 03:52 del 24 dicembre 2026 tra Svincolo Genova Pegli e Svincolo Genova Voltri in direzione Ventimiglia",
-   "tipo": "lavori",
-   "quando": "2026-12-24T02:09:00Z",
-   "lat": 44.42974,
-   "lon": 8.8215,
-   "da": "Genova Pegli",
-   "lat2": 44.40726,
-   "lon2": 8.9338624,
-   "a": "Genova Voltri",
-   "indicativo": true,
-   "km": 11.1,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "ee66bf97d7a9e7c6",
    "strada": "A13 Bologna-Padova",
    "testo": "veicolo fermo o in avaria dalle 03:06 del 24 dicembre 2026 tra Svincolo Ferrara Nord e Svincolo Ferrara Sud in direzione Bologna",
@@ -219,19 +280,6 @@
    "lat": 44.7632379,
    "lon": 8.647828,
    "da": "Predosa-Bettole"
-  },
-  {
-   "id": "3d870f2ed498feac",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "incidente dalle 02:55 del 24 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
-   "tipo": "incidente",
-   "quando": "2026-12-24T02:04:00Z",
-   "lat": 44.50584,
-   "lon": 8.70467,
-   "da": "Masone",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "3bac15a33e0a5e30",
@@ -303,13 +351,6 @@
    "lon2": 14.0671779,
    "a": "Roccaraso - SS84 Frentana",
    "indicativo": true
-  },
-  {
-   "id": "2ab0aa4ce4abdea5",
-   "strada": "SS32dir Diramazione Ticinese",
-   "testo": "mezzi spargisale in azione tra Incrocio Campagnola - SS32 Ticinese e Incrocio Borgomanero - SS142 Biellese",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:57:00Z"
   },
   {
    "id": "fccda11ca7d5cd52",
@@ -635,19 +676,6 @@
    "da": "Putignano"
   },
   {
-   "id": "f0692c8602ac488d",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 02:41 alle 03:26 del 24 dicembre 2026 tra Svincolo Vallata e Svincolo Benevento - Raccordo Di Benevento in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-24T01:42:00Z",
-   "lat": 41.06067,
-   "lon": 15.28744,
-   "da": "Vallata",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "c7ed538cc7b7c941",
    "strada": "A1 Diramazione Roma Nord",
    "testo": "mezzi spargisale in azione dalle 02:39 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
@@ -686,23 +714,6 @@
    "testo": "SS389 Di Budduso E Del Correboi traffico rallentato causa animali vaganti a Incrocio Staz. Villagrande",
    "tipo": "code",
    "quando": "2026-12-24T01:33:00Z"
-  },
-  {
-   "id": "b83e7386f93892fe",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 02:32 alle 03:17 del 24 dicembre 2026 tra Svincolo Lacedonia e Svincolo Candela in direzione Canosa",
-   "tipo": "lavori",
-   "quando": "2026-12-24T01:33:00Z",
-   "lat": 41.08162,
-   "lon": 15.3585,
-   "da": "Lacedonia",
-   "lat2": 41.15044,
-   "lon2": 15.52224,
-   "a": "Candela",
-   "km": 18.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "8c959e4eac6991d7",
@@ -757,40 +768,6 @@
    "km": 82.0
   },
   {
-   "id": "5205e7e1742e82aa",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 02:18 alle 03:03 del 24 dicembre 2026 tra Svincolo Grottammare e Svincolo San Benedetto Del Tronto in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-24T01:20:00Z",
-   "lat": 42.9823,
-   "lon": 13.8621,
-   "da": "Grottammare",
-   "lat2": 42.89536,
-   "lon2": 13.89621,
-   "a": "San Benedetto Del Tronto",
-   "km": 12.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "3b5c937cf67043c5",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 02:17 alle 03:02 del 24 dicembre 2026 tra Svincolo Ceprano e Svincolo Cassino in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-24T01:19:00Z",
-   "lat": 41.54494,
-   "lon": 13.48605,
-   "da": "Ceprano",
-   "lat2": 41.45947,
-   "lon2": 13.79302,
-   "a": "Cassino",
-   "km": 32.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "18565b87cc7d096a",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "personale su strada causa lavori dalle 02:07 alle 02:52 del 24 dicembre 2026 tra Svincolo Albisola e Svincolo Celle Ligure in direzione Genova",
@@ -806,20 +783,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "e2aaf9d068e05f53",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "mezzi spargisale in azione dalle 02:04 del 24 dicembre 2026 tra Svincolo Pistoia e Barriera Di Pisa Nord",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:05:00Z",
-   "lat": 43.91443,
-   "lon": 10.91479,
-   "da": "Pistoia",
-   "lat2": 43.83494,
-   "lon2": 10.47361,
-   "a": "Pisa Nord",
-   "km": 43.7
   },
   {
    "id": "ffd4f1185f04a416",
@@ -952,20 +915,6 @@
    "lon2": 11.56535,
    "a": "Dueville",
    "km": 75.1
-  },
-  {
-   "id": "2bee2b0d7315d2a6",
-   "strada": "A1 Firenze-Roma",
-   "testo": "mezzi spargisale in azione dalle 00:09 del 24 dicembre 2026 tra Svincolo Firenze Impruneta e Svincolo Fabro",
-   "tipo": "altro",
-   "quando": "2026-12-24T00:01:00Z",
-   "lat": 43.72306,
-   "lon": 11.22488,
-   "da": "Firenze Impruneta",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 136.3
   },
   {
    "id": "8d7403e8fa6a5d05",
@@ -1135,6 +1084,41 @@
    "lat2": 44.82158,
    "lon2": 10.20626,
    "a": "Parma Ovest"
+  },
+  {
+   "id": "a755581af0bc2aa3",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "visibilita ridotta causa foschia tra Allacciamento A1 Milano-Napoli e Barriera Di Agrate Brianza",
+   "tipo": "altro",
+   "quando": "2026-12-23T23:28:00Z",
+   "lat2": 45.57237,
+   "lon2": 9.33967,
+   "a": "Agrate Brianza"
+  },
+  {
+   "id": "cbd182b58a0bf1bc",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "nebbia tra Barriera Di Agrate Brianza e Svincolo SP41 Cascina Morosina: Burago",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:27:00Z",
+   "lat": 45.57237,
+   "lon": 9.33967,
+   "da": "Agrate Brianza"
+  },
+  {
+   "id": "2e342d642e9423a5",
+   "strada": "A55 Diramazione Per Pinerolo",
+   "testo": "nebbia a banchi tra Svincolo Torino - Corso Orbassano e Svincolo S.R. 23",
+   "tipo": "meteo",
+   "quando": "2026-12-23T23:18:00Z",
+   "lat": 45.0321715,
+   "lon": 7.6175613,
+   "da": "Torino - Corso Orbassano",
+   "lat2": 45.22246,
+   "lon2": 11.5508959,
+   "a": "S.R. 23",
+   "indicativo": true,
+   "km": 371.1
   },
   {
    "id": "aspi557381",
@@ -5559,27 +5543,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi1013647",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Allacciamento Raccordo A6-Savona Km 44 - Albisola (dal km 42.4 al km 37.0) in direzione Genova: corsia unica (regolazione idraulica), limite 60 km/h · dal 23/12 22:00 al 24/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T21:00+00:00",
-   "fine": "2026-12-24T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3044670815208,
-   "lon": 8.45673533800321,
-   "da": "Allacciamento Raccordo A6-Savona Km 44 - Albisola",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3346157639367,
-   "lon2": 8.50258924654722,
-   "km": 5.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi1013528",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
    "testo": "cantiere tra Allac. A4 Torino-Trieste - Vercelli Est (dal km 127.0 al km 125.0) in direzione Genova Voltri: riduzione a 2 corsie (barriera di sicurezza), limite 90 km/h · dal 24/12 06:00 al 24/12 15:00",
@@ -6028,27 +5991,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aspi561484",
-   "strada": "A11 Firenze-Pisa Nord (Autostrade)",
-   "testo": "cantiere tra Prato Est - Allac. A1 Milano-Napoli (dal km 7.0 al km 5.8) in direzione Firenze: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 23/12 22:22 al 24/12 06:22",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T21:22+00:00",
-   "fine": "2026-12-24T05:22+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.8430621897624,
-   "lon": 11.1356705426549,
-   "da": "Prato Est - Allac. A1 Milano-Napoli",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.8368818378257,
-   "lon2": 11.1452457652184,
-   "km": 1.2,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "aspi973457",
