@@ -1,25 +1,100 @@
 {
- "aggiornato": "2026-12-24T02:52+00:00",
+ "aggiornato": "2026-12-24T03:07+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (275 cantieri)",
+  "Autostrade (cantieri)": "ok (271 cantieri)",
   "Francia": "ok (167 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "341895ac940484e9",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "materiali dispersi a Svincolo Aulla in direzione La Spezia",
+   "id": "51ffb90526467602",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 03:56 del 24 dicembre 2026 tra Svincolo Capriate e Svincolo Dalmine in direzione Brescia",
+   "tipo": "incidente",
+   "quando": "2026-12-24T03:07:00Z",
+   "lat": 45.61165,
+   "lon": 9.54821,
+   "da": "Capriate",
+   "lat2": 45.6476,
+   "lon2": 9.62611,
+   "a": "Dalmine",
+   "km": 8.7,
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "217741cb18e0f9aa",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 04:05 del 24 dicembre 2026 tra Svincolo Fidenza e Allacciamento Fiorenzuola in direzione Milano",
    "tipo": "altro",
-   "quando": "2026-12-24T02:50:00Z",
-   "lat": 44.2201,
-   "lon": 9.95831,
-   "da": "Aulla",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
+   "quando": "2026-12-24T03:06:00Z",
+   "lat": 44.88795,
+   "lon": 10.09872,
+   "da": "Fidenza",
+   "lat2": 44.95754,
+   "lon2": 9.91092,
+   "a": "Fiorenzuola",
+   "km": 20.0,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "f10b656c861eee80",
+   "strada": "A1 Milano-Bologna",
+   "testo": "perdita di carico causa perdita accidentale dalle 04:03 del 24 dicembre 2026 tra Svincolo Fidenza e Allacciamento Fiorenzuola in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-24T03:04:00Z",
+   "lat": 44.88795,
+   "lon": 10.09872,
+   "da": "Fidenza",
+   "lat2": 44.95754,
+   "lon2": 9.91092,
+   "a": "Fiorenzuola",
+   "km": 20.0,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "110f1e1f9183c5ee",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo in avaria tra Svincolo Gropello Cairoli e Allacciamento Bereguardo - Allacciamento Raccordo Bereguardo-Pv in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-24T03:00:00Z",
+   "lat": 45.173,
+   "lon": 9.00385,
+   "da": "Gropello Cairoli",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "5836c600d5c36cc5",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada causa lavori dalle 03:56 alle 04:41 del 24 dicembre 2026 tra Svincolo Genova Est e Svincolo Genova Nervi in direzione Livorno",
+   "tipo": "lavori",
+   "quando": "2026-12-24T02:57:00Z",
+   "lat": 44.43707,
+   "lon": 8.94385,
+   "da": "Genova Est",
+   "lat2": 44.39564,
+   "lon2": 9.01026,
+   "a": "Genova Nervi",
+   "km": 8.4,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "6d01934c5f838ff5",
+   "strada": "A7 Milano-Genova",
+   "testo": "personale su strada causa lavori dalle 03:53 alle 04:38 del 24 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Allacciamento A12 Genova-Rosignano in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-24T02:54:00Z"
   },
   {
    "id": "aacb64aae730bac4",
@@ -86,24 +161,6 @@
    "lon": 14.6572772,
    "da": "Staz. Di Sepino",
    "indicativo": true
-  },
-  {
-   "id": "c6a1128c29fc4d2b",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "animali sulla strada dalle 03:34 del 24 dicembre 2026 tra Svincolo Mercato S.Severino e Barriera Di Salerno M.S.Severino in direzione Caserta",
-   "tipo": "altro",
-   "quando": "2026-12-24T02:39:00Z",
-   "lat": 40.7831498,
-   "lon": 14.7557301,
-   "da": "Mercato S.Severino",
-   "lat2": 40.0890661,
-   "lon2": 15.3462762,
-   "a": "Salerno M.S.Severino",
-   "indicativo": true,
-   "km": 110.3,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "820804ad0e1c716c",
@@ -210,23 +267,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "ac24b9c67082641c",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 03:13 alle 03:58 del 24 dicembre 2026 tra Svincolo Genova e Barriera Di Genova Ovest in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-24T02:14:00Z",
-   "lat": 43.77917,
-   "lon": 10.33574,
-   "da": "Genova",
-   "lat2": 44.42195,
-   "lon2": 8.89502,
-   "a": "Genova Ovest",
-   "km": 162.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "bd383ef211ac9c71",
    "strada": "SS64 Porrettana",
    "testo": "mezzi spargisale in azione tra 893 m dopo Incrocio Pavana Pistoiese e 4,761 km prima di Incrocio Vergato",
@@ -270,16 +310,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "bafa828508e9d0cd",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:37 del 23 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo SS33 Del Sempione",
-   "tipo": "altro",
-   "quando": "2026-12-24T02:04:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole"
   },
   {
    "id": "3bac15a33e0a5e30",
@@ -676,13 +706,6 @@
    "da": "Putignano"
   },
   {
-   "id": "c7ed538cc7b7c941",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "mezzi spargisale in azione dalle 02:39 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:40:00Z"
-  },
-  {
    "id": "e6045e6b6f99b839",
    "strada": "A58 Teem Tangenziale Esterna",
    "testo": "uscita chiusa causa incidente in uscita a Svincolo Vizzolo - Predabissi - Teem in direzione Svincolo A1 - Milano - Napoli",
@@ -792,20 +815,6 @@
    "quando": "2026-12-24T01:02:00Z"
   },
   {
-   "id": "c7827087f88652bb",
-   "strada": "A1 Firenze-Roma",
-   "testo": "mezzi spargisale in azione dalle 00:20 del 24 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Orte",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T01:00:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 85.7
-  },
-  {
    "id": "5f0eb0d687b91328",
    "strada": "A8 Milano-Varese",
    "testo": "nebbia a banchi dalle 01:56 del 24 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Cavaria",
@@ -894,13 +903,6 @@
    "dirlat": 45.6260662,
    "dirlon": 11.8835439,
    "dir": "Incrocio Padova"
-  },
-  {
-   "id": "db7d64b2cda5c3c0",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "nebbia dalle 22:06 del 22 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Allacciamento A28 Venezia-Belluno",
-   "tipo": "meteo",
-   "quando": "2026-12-24T00:26:00Z"
   },
   {
    "id": "72e45de7edb8d94c",
@@ -1119,6 +1121,23 @@
    "a": "S.R. 23",
    "indicativo": true,
    "km": 371.1
+  },
+  {
+   "id": "9afd6d945dce22d5",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 11,7 km dopo Svincolo Millesimo e 300 m prima di Svincolo Altare in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-23T23:05:00Z",
+   "lat": 44.3651,
+   "lon": 8.19741,
+   "da": "Millesimo",
+   "lat2": 44.34516,
+   "lon2": 8.32298,
+   "a": "Altare",
+   "km": 12.3,
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
   },
   {
    "id": "aspi557381",
@@ -5384,48 +5403,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "aspi756127",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Vallata - Benevento - Racc. Di Benevento (dal km 82.4 al km 81.0) in direzione Napoli: corsia unica (segnaletica verticale), limite 60 km/h · dal 23/12 20:00 al 24/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T19:00+00:00",
-   "fine": "2026-12-24T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.066992073973,
-   "lon": 15.071322457948,
-   "da": "Vallata - Benevento - Racc. Di Benevento",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0633260763833,
-   "lon2": 15.0554370937822,
-   "km": 1.4,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "aspi558139",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Grottammare - San Benedetto Del Tronto (dal km 307.1 al km 308.65) in direzione Taranto: corsia unica (altre cause), limite 60 km/h · dal 23/12 23:00 al 24/12 04:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T22:00+00:00",
-   "fine": "2026-12-24T03:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.9338558633075,
-   "lon": 13.8771190399062,
-   "da": "Grottammare - San Benedetto Del Tronto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.9223518908139,
-   "lon2": 13.8818717830802,
-   "km": 1.5,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "aspi831359",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Sasso Marconi - Sasso Marconi Nord (dal km 210.1 al km 206.0) in direzione Milano: riduzione a 2 corsie (galleria altri interventi), limite 90 km/h · dal 14/05/2026 21:00 al 31/12/2028 21:00",
@@ -5562,27 +5539,6 @@
    "dirlat": 44.428369,
    "dirlon": 8.7586939,
    "dir": "Genova Voltri"
-  },
-  {
-   "id": "aspi756131",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Lacedonia - Candela (dal km 117.0 al km 120.0) in direzione Canosa: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 23/12 23:21 al 24/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T22:21+00:00",
-   "fine": "2026-12-24T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.1183081399985,
-   "lon": 15.4126625483421,
-   "da": "Lacedonia - Candela",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.1353455272299,
-   "lon2": 15.4395213902097,
-   "km": 3.0,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "aspi843799",
@@ -5787,27 +5743,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi1014248",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Isola Del Cantone - Busalla (dal km 106.1 al km 107.5) in direzione Genova: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 23/12 22:00 al 24/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T21:00+00:00",
-   "fine": "2026-12-24T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.6038469349234,
-   "lon": 8.9527061123623,
-   "da": "Isola Del Cantone - Busalla",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.5952673136553,
-   "lon2": 8.95234718420233,
-   "km": 1.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi82265",
