@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T05:08+00:00",
+ "aggiornato": "2026-12-24T05:23+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,66 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5080f8928a24eba7",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo in avaria in uscita a Svincolo Spotorno in direzione Decelerazione",
+   "tipo": "altro",
+   "quando": "2026-12-24T05:21:00Z",
+   "lat": 44.22812,
+   "lon": 8.39258,
+   "da": "Spotorno"
+  },
+  {
+   "id": "fbae9f9d6e31e917",
+   "strada": "SS10 Padana Inferiore",
+   "testo": "mezzi spargisale in azione tra 4,67 km dopo Incrocio Alessandria e 4,843 km prima di Incrocio S.Giuliano",
+   "tipo": "altro",
+   "quando": "2026-12-24T05:21:00Z",
+   "lat": 44.92421,
+   "lon": 8.69971,
+   "da": "Alessandria",
+   "lat2": 45.0705789,
+   "lon2": 9.9935058,
+   "a": "S.Giuliano",
+   "indicativo": true,
+   "km": 123.6
+  },
+  {
+   "id": "a4c458de3c598611",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "veicolo fermo o in avaria dalle 06:20 del 24 dicembre 2026 tra Svincolo Sesto Calende-Vergiate e Svincolo Castelletto Ticino in direzione A26 Genova Voltri-Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-24T05:21:00Z",
+   "lat": 45.71817,
+   "lon": 8.66785,
+   "da": "Sesto Calende-Vergiate",
+   "lat2": 45.70075,
+   "lon2": 8.60839,
+   "a": "Castelletto Ticino",
+   "km": 6.0,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "b3a1db3891807603",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "mezzi spargisale in azione tra 4,51 km dopo Incrocio Campodolcino e 19 m prima di Incrocio Passo Dello Spluga/Confine Con La Svizzera",
+   "tipo": "altro",
+   "quando": "2026-12-24T05:15:00Z",
+   "lat": 46.4043271,
+   "lon": 9.3497395,
+   "da": "Campodolcino",
+   "indicativo": true
+  },
+  {
+   "id": "5b0278f0c43d60ff",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 2,573 km dopo Incrocio Valico Dell abetone e 25,036 km prima di Incrocio Lama Mocogno",
+   "tipo": "altro",
+   "quando": "2026-12-24T05:11:00Z"
+  },
   {
    "id": "22624708d8863678",
    "strada": "SS44 Del Passo Di Giovo",
@@ -62,19 +122,6 @@
    "testo": "visibilita ridotta causa foschia tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
    "tipo": "altro",
    "quando": "2026-12-24T05:03:00Z"
-  },
-  {
-   "id": "6a8c10484f8a7a89",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo in avaria a Svincolo Spotorno in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-24T05:03:00Z",
-   "lat": 44.22812,
-   "lon": 8.39258,
-   "da": "Spotorno",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "8b562578d6877612",
@@ -162,19 +209,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "b510bfd3def9936e",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 05:51 del 24 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Genova Est in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-24T04:58:00Z",
-   "lat2": 44.43707,
-   "lon2": 8.94385,
-   "a": "Genova Est",
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "a6457106bcff0e0a",
@@ -272,19 +306,6 @@
    "quando": "2026-12-24T04:41:00Z"
   },
   {
-   "id": "1c71dbec5dc56e30",
-   "strada": "TG-CT Tangenziale Di Catania",
-   "testo": "veicolo in avaria a Svincolo Misterbianco - SS121 Catanese in direzione Svincolo Catania Centro-S.Gregorio-A18 Diramazione",
-   "tipo": "altro",
-   "quando": "2026-12-24T04:39:00Z",
-   "lat": 37.5200365,
-   "lon": 14.9981533,
-   "da": "Misterbianco - SS121 Catanese",
-   "dirlat": 41.1641518,
-   "dirlon": 15.296459,
-   "dir": "A18 Diramazione"
-  },
-  {
    "id": "715d431004a34c1f",
    "strada": "SS108 Bis Silana Di Cariati",
    "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e 650 m prima di Incrocio Garga - SS107 Silana Crotonese",
@@ -294,24 +315,6 @@
    "lon2": 16.6415301,
    "a": "Garga - SS107 Silana Crotonese",
    "indicativo": true
-  },
-  {
-   "id": "fc75300e883d4dc7",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo fermo o in avaria dalle 05:05 del 24 dicembre 2026 tra Svincolo Genova Voltri e Svincolo Genova Pegli in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-24T04:38:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "lat2": 44.42974,
-   "lon2": 8.8215,
-   "a": "Genova Pegli",
-   "indicativo": true,
-   "km": 11.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "f4ce6061ccf68c5a",
@@ -611,17 +614,6 @@
    "lat2": 44.3074062,
    "lon2": 10.2247601,
    "a": "Valico Del Cerreto",
-   "indicativo": true
-  },
-  {
-   "id": "831814e5de49e332",
-   "strada": "SS78 Picena",
-   "testo": "mezzi spargisale in azione tra 4,092 km dopo Incrocio Sarnano e 988 m prima di Incrocio Valico Di Croce Di Casale",
-   "tipo": "altro",
-   "quando": "2026-12-24T03:25:00Z",
-   "lat": 43.0353798,
-   "lon": 13.2983099,
-   "da": "Sarnano",
    "indicativo": true
   },
   {
