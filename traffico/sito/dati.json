@@ -1,13 +1,100 @@
 {
- "aggiornato": "2026-12-24T20:58+00:00",
+ "aggiornato": "2026-12-24T21:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (256 cantieri)",
-  "Francia": "ok (246 eventi)",
+  "Francia": "ok (245 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e01e940b577f8ab8",
+   "strada": "SS33 Del Sempione",
+   "testo": "presenza di alberi sulla carreggiata tra 291 m prima di Incrocio Premosello Chiovenda e 1,04 km dopo Incrocio Cuzzago in direzione Rotatoria Milano - Cascina Merlata Fiera - Via Gallarate",
+   "tipo": "altro",
+   "quando": "2026-12-24T21:11:00Z",
+   "lat": 45.98602,
+   "lon": 8.39025,
+   "da": "Premosello Chiovenda",
+   "lat2": 45.9960159,
+   "lon2": 8.3706355,
+   "a": "Cuzzago",
+   "indicativo": true,
+   "km": 2.3,
+   "dirlat": 41.8878793,
+   "dirlon": 12.5217039,
+   "dir": "Via Gallarate"
+  },
+  {
+   "id": "fd1de6790697da72",
+   "strada": "A4 Milano-Brescia",
+   "testo": "incidente dalle 21:18 del 24 dicembre 2026 tra Svincolo Viale Monte Ceneri incrocio Viale Certosa e Svincolo Cormano in direzione Brescia",
+   "tipo": "incidente",
+   "quando": "2026-12-24T21:10:00Z",
+   "lat2": 45.5381,
+   "lon2": 9.16661,
+   "a": "Cormano",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "2c0998c9bd699e17",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 22:03 del 24 dicembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-24T21:06:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "0cfdd3a1ed7534da",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "problemi in area di servizio dalle 22:05 del 24 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-24T21:06:00Z",
+   "lat": 40.9015,
+   "lon": 14.36915,
+   "da": "Vesuvio",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "0cfdd3a1ed7534da",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "problemi in area di servizio dalle 22:05 del 24 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-24T21:06:00Z",
+   "lat": 40.9015,
+   "lon": 14.36915,
+   "da": "Vesuvio",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "8b5a92b51cbada51",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "mezzi spargisale in azione dalle 20:37 del 24 dicembre 2026 tra Svincolo Pesaro-Urbino e Allacciamento Fano - Raccordo Per Fossombrone in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-24T21:04:00Z",
+   "lat": 43.89912,
+   "lon": 12.84169,
+   "da": "Pesaro-Urbino",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
   {
    "id": "57648976b569c6d5",
    "strada": "A1 Firenze-Roma",
@@ -68,19 +155,6 @@
    "quando": "2026-12-24T20:38:00Z"
   },
   {
-   "id": "fd1de6790697da72",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 21:18 del 24 dicembre 2026 tra Svincolo Viale Monte Ceneri incrocio Viale Certosa e Svincolo Cormano in direzione Brescia",
-   "tipo": "incidente",
-   "quando": "2026-12-24T20:32:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
-  },
-  {
    "id": "b91c63a2f9f1c413",
    "strada": "A1 Milano-Bologna",
    "testo": "mezzi spargisale in azione dalle 20:54 del 24 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
@@ -107,19 +181,6 @@
    "lon2": 9.91092,
    "a": "Fiorenzuola",
    "km": 43.1
-  },
-  {
-   "id": "44a8a8bf0ab2b65b",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 20:37 del 24 dicembre 2026 tra Svincolo Cattolica e Allacciamento Fano - Raccordo Per Fossombrone in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-24T20:28:00Z",
-   "lat": 43.95238,
-   "lon": 12.72535,
-   "da": "Cattolica",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "548756b3b66a68c0",
@@ -450,24 +511,6 @@
    "dir": "Bari"
   },
   {
-   "id": "9f95285602eee0de",
-   "strada": "SS33 Del Sempione",
-   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata tra 291 m prima di Incrocio Premosello Chiovenda e 1,04 km dopo Incrocio Cuzzago in direzione Rotatoria Milano - Cascina Merlata Fiera - Via Gallarate",
-   "tipo": "code",
-   "quando": "2026-12-24T18:37:00Z",
-   "lat": 45.98602,
-   "lon": 8.39025,
-   "da": "Premosello Chiovenda",
-   "lat2": 45.9960159,
-   "lon2": 8.3706355,
-   "a": "Cuzzago",
-   "indicativo": true,
-   "km": 2.3,
-   "dirlat": 41.8878793,
-   "dirlon": 12.5217039,
-   "dir": "Via Gallarate"
-  },
-  {
    "id": "f8405042e3acfc39",
    "strada": "A12 Genova-Rosignano",
    "testo": "veicolo fermo o in avaria dalle 13:23 del 24 dicembre 2026 a Svincolo Chiavari",
@@ -728,13 +771,6 @@
    "dirlat": 44.8476352,
    "dirlon": 9.6665313,
    "dir": "Piacenza"
-  },
-  {
-   "id": "7bcf0d46be1109de",
-   "strada": "Roma Piazzale Roberto Ardigò",
-   "testo": "incidente traffico rallentato a Via Francesco Acri",
-   "tipo": "incidente",
-   "quando": "2026-12-24T14:47:00Z"
   },
   {
    "id": "2d4d0654c4efeec7",
@@ -1084,36 +1120,6 @@
    "dirlat": 42.6539486,
    "dirlon": 12.4396528,
    "dir": "Terni"
-  },
-  {
-   "id": "5f96c223bfac1181",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "riduzione di carreggiata causa lavori dalle 01:00 del 7 gennaio 2027 alle 20:00 del 27 marzo 2027 tra Svincolo Fossombrone Ovest e Svincolo S.Ippolito",
-   "tipo": "lavori",
-   "quando": "2026-12-24T10:22:00Z",
-   "lat": 43.68269,
-   "lon": 12.79508,
-   "da": "Fossombrone Ovest",
-   "lat2": 43.6218595,
-   "lon2": 13.1558983,
-   "a": "S.Ippolito",
-   "indicativo": true,
-   "km": 35.8
-  },
-  {
-   "id": "718d4ae01a08c9c9",
-   "strada": "Torino Lungo Dora Agrigento",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Ponte Carpanini e Corso Giulio Cesare",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T10:12:00Z",
-   "lat": 45.0822312,
-   "lon": 7.6849821,
-   "da": "Ponte Carpanini",
-   "lat2": 45.1071629,
-   "lon2": 7.7033704,
-   "a": "Corso Giulio Cesare",
-   "indicativo": true,
-   "km": 3.8
   },
   {
    "id": "aspi557381",
@@ -9592,19 +9598,6 @@
    "fine": "",
    "lat": 43.38784,
    "lon": 5.30561,
-   "paese": "Francia"
-  },
-  {
-   "id": "e6e4dc02854c588b",
-   "strada": "N83 (Francia)",
-   "testo": "incidente dalle 20:43 del 24 dicembre 2026 alle 22:00 del 24 dicembre 2026 · Carreggiata ristretta · 2125 m a nord di Mouchard · Direzione Sud (da nord)",
-   "tipo": "incidente",
-   "quando": "2026-12-24T21:22:33.887+01:00",
-   "corsie": "",
-   "inizio": "2026-12-24T20:43:00+01:00",
-   "fine": "2026-12-24T22:00:00+01:00",
-   "lat": 46.88009,
-   "lon": 5.71852,
    "paese": "Francia"
   },
   {
