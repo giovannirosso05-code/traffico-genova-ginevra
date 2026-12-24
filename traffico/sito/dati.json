@@ -1,13 +1,219 @@
 {
- "aggiornato": "2026-12-24T06:26+00:00",
+ "aggiornato": "2026-12-24T06:41+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (254 cantieri)",
+  "Autostrade (cantieri)": "ok (253 cantieri)",
   "Francia": "ok (169 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "bf56ef8c73101c8c",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 07:35 del 24 dicembre 2026 tra Svincolo Pedaso e Svincolo Grottammare in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-24T06:39:00Z",
+   "lat": 43.0948,
+   "lon": 13.83754,
+   "da": "Pedaso",
+   "lat2": 42.9823,
+   "lon2": 13.8621,
+   "a": "Grottammare",
+   "km": 15.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "4c98880b4455bff0",
+   "strada": "SS125 Orientale Sarda",
+   "testo": "traffico rallentato causa lavori di manutenzione tra 412 m dopo Incrocio Budditogliu/Straulas e 1,011 km prima di Incrocio Monte Petrosu",
+   "tipo": "lavori",
+   "quando": "2026-12-24T06:37:00Z"
+  },
+  {
+   "id": "cffc3370e2703a0c",
+   "strada": "Bologna Via dei Sabbioni",
+   "testo": "allagamento a Via dei Sabbioni",
+   "tipo": "altro",
+   "quando": "2026-12-24T06:37:00Z"
+  },
+  {
+   "id": "de6185b7f047dbd4",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "pedoni dalle 07:36 del 24 dicembre 2026 tra Svincolo SS33 Del Sempione e Svincolo Gravellona Toce-SS34 Lago Maggiore in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-12-24T06:37:00Z",
+   "lat2": 45.9340701,
+   "lon2": 8.4404364,
+   "a": "Gravellona Toce-SS34 Lago Maggiore",
+   "indicativo": true,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "5c450f7f9409f8a6",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa ripristino incidente dalle 07:34 del 24 dicembre 2026 tra Svincolo Casale Monferrato Sud e Svincolo Alessandria Sud in direzione Genova Voltri",
+   "tipo": "incidente",
+   "quando": "2026-12-24T06:36:00Z",
+   "lat": 45.12879,
+   "lon": 8.48688,
+   "da": "Casale Monferrato Sud",
+   "lat2": 44.87699,
+   "lon2": 8.57041,
+   "a": "Alessandria Sud",
+   "km": 34.5,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "14587c64c449ac09",
+   "strada": "Vicenza Viale Dante",
+   "testo": "incidente a Viale Dante",
+   "tipo": "incidente",
+   "quando": "2026-12-24T06:36:00Z"
+  },
+  {
+   "id": "3691f93afff082fd",
+   "strada": "TG-CT Tangenziale Di Catania",
+   "testo": "traffico rallentato causa lavori di manutenzione a Svincolo Bicocca-Asse Servizi Per Porto-Aeroporto in direzione Svincolo Simeto - SS114",
+   "tipo": "lavori",
+   "quando": "2026-12-24T06:35:00Z"
+  },
+  {
+   "id": "201b42612112ff5d",
+   "strada": "SS80 Del Gran Sasso D italia",
+   "testo": "mezzi spargisale in azione tra 140 m dopo Incrocio Porcinari - SS577 Del Lago Di Campotosto e 397 m prima di Incrocio Montorio Al Vomano",
+   "tipo": "altro",
+   "quando": "2026-12-24T06:33:00Z",
+   "lat2": 42.5827062,
+   "lon2": 13.6325193,
+   "a": "Montorio Al Vomano",
+   "indicativo": true
+  },
+  {
+   "id": "d0c927642c369a55",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "perdita di carico causa perdita accidentale dalle 07:31 del 24 dicembre 2026 tra Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio e Svincolo Cesena in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-24T06:33:00Z",
+   "lat2": 44.16788,
+   "lon2": 12.2888,
+   "a": "Cesena",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "421488fbf4ff8c34",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 07:27 del 24 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
+   "tipo": "meteo",
+   "quando": "2026-12-24T06:32:00Z",
+   "lat": 40.94849,
+   "lon": 14.83345,
+   "da": "Avellino Est",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "a5e4303f76698caf",
+   "strada": "SS115 Sud Occidentale Sicula",
+   "testo": "corsia chiusa causa lavori di manutenzione tra 12,704 km dopo Incrocio Montallegro e 3,002 km prima di Incrocio Siculiana in direzione Incrocio Siracusa - SS114 Or.Sicula E SS124 Siracusana",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T06:31:00Z"
+  },
+  {
+   "id": "4f3904c6f2252785",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "personale su strada dalle 07:29 del 24 dicembre 2026 tra Svincolo Capannori e Svincolo Altopascio in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-24T06:30:00Z",
+   "lat": 43.82223,
+   "lon": 10.60021,
+   "da": "Capannori",
+   "lat2": 43.82479,
+   "lon2": 10.69117,
+   "a": "Altopascio",
+   "km": 8.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "679b322832e1182f",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 07:28 del 24 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-24T06:30:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "lat2": 44.57894,
+   "lon2": 10.98035,
+   "a": "Modena Sud",
+   "km": 15.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "125002b2a9d1f83d",
+   "strada": "SS47 Della Valsugana",
+   "testo": "lavori di manutenzione tra Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
+   "tipo": "lavori",
+   "quando": "2026-12-24T06:29:00Z",
+   "lat2": 45.98222,
+   "lon2": 11.67696,
+   "a": "Martincelli"
+  },
+  {
+   "id": "276a674a30ab39a6",
+   "strada": "SS187 Di Castellammare Del Golfo",
+   "testo": "lavori di manutenzione tra 3,047 km prima di Incrocio Buseto Palizzolo e 79 m dopo Incrocio Casa Santa Di Erice in direzione Incrocio Trapani - SS113 Settentrionale Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-24T06:29:00Z",
+   "lat": 38.012506,
+   "lon": 12.7115858,
+   "da": "Buseto Palizzolo",
+   "lat2": 38.019841,
+   "lon2": 12.5494005,
+   "a": "Casa Santa Di Erice",
+   "indicativo": true,
+   "km": 17.1,
+   "dirlat": 38.2141801,
+   "dirlon": 15.5054992,
+   "dir": "SS113 Settentrionale Sicula"
+  },
+  {
+   "id": "c7db9e5f07a53d73",
+   "strada": "A25 Torano-Pescara",
+   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 07:26 del 24 dicembre 2026 tra Svincolo Cocullo e Svincolo Sulmona-Pratola Peligna in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-24T06:29:00Z",
+   "lat": 42.02332,
+   "lon": 13.78707,
+   "da": "Cocullo",
+   "lat2": 42.10791,
+   "lon2": 13.86504,
+   "a": "Sulmona-Pratola Peligna",
+   "km": 13.7,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "15f3fbf146b80801",
+   "strada": "SS131 Carlo Felice",
+   "testo": "lavori di manutenzione tra 1,959 km dopo Incrocio Monastir - SS128 Cent. Sarda E SS130 e 2,049 km prima di Incrocio Variante Di Serrenti",
+   "tipo": "lavori",
+   "quando": "2026-12-24T06:27:00Z"
+  },
   {
    "id": "dd0521127c8a370f",
    "strada": "SS117 Centrale Sicula",
@@ -785,13 +991,6 @@
    "dir": "Milano"
   },
   {
-   "id": "9df95341447330fc",
-   "strada": "SS361 Septempedana",
-   "testo": "mezzi spargisale in azione tra 209 m dopo Incrocio Valico Del Cornello e Incrocio Nocera Umbra - SS3 Flaminia",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:55:00Z"
-  },
-  {
    "id": "6b746020c08b55fd",
    "strada": "A29 Palermo-Mazara Del Vallo",
    "testo": "non funzionante impianto di illuminazione tunnel a Svincolo Zucco in direzione Palermo",
@@ -804,82 +1003,6 @@
    "dirlat": 38.1112268,
    "dirlon": 13.3524434,
    "dir": "Palermo"
-  },
-  {
-   "id": "732aa28433d710ed",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "mezzi spargisale in azione tra 80 m dopo Incrocio Ponte Rio Di Todi e 467 m prima di Incrocio Bettolle-Perugia",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:55:00Z",
-   "lat2": 43.08403,
-   "lon2": 12.42753,
-   "a": "Bettolle-Perugia"
-  },
-  {
-   "id": "37e2e42a97ffa697",
-   "strada": "SS523 Del Colle Di Cento Croci",
-   "testo": "mezzi spargisale in azione tra 20,398 km dopo Incrocio Borgo Val Di Taro e 5,9 km prima di Incrocio Missano",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:53:00Z",
-   "lat": 44.56778,
-   "lon": 9.95092,
-   "da": "Borgo Val Di Taro",
-   "lat2": 44.2745764,
-   "lon2": 9.5340422,
-   "a": "Missano",
-   "indicativo": true,
-   "km": 55.8
-  },
-  {
-   "id": "94c0020ed624d950",
-   "strada": "SS523 Del Colle Di Cento Croci",
-   "testo": "mezzi spargisale in azione tra 10,046 km dopo Incrocio Roccaprebalza e 13,881 km prima di Incrocio Passo Di Cento Croci",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:53:00Z",
-   "lat": 44.5241147,
-   "lon": 9.9599702,
-   "da": "Roccaprebalza",
-   "lat2": 44.4216232,
-   "lon2": 9.6233346,
-   "a": "Passo Di Cento Croci",
-   "indicativo": true,
-   "km": 34.8
-  },
-  {
-   "id": "001de4ff46fbf4f6",
-   "strada": "SS629 Del Lago Di Monate",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Vergiate - SS33 Del Sempione e Incrocio Gemonio",
-   "tipo": "code",
-   "quando": "2026-12-24T01:53:00Z",
-   "lat2": 45.8792168,
-   "lon2": 8.6753972,
-   "a": "Gemonio",
-   "indicativo": true
-  },
-  {
-   "id": "19f1db053c57699b",
-   "strada": "SS336 Dell aeroporto Della Malpensa",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Casello Busto Arsizio A8 Milano-Varese e 5,634 km prima di Incrocio SS232",
-   "tipo": "code",
-   "quando": "2026-12-24T01:53:00Z"
-  },
-  {
-   "id": "ae17d55c66e3c338",
-   "strada": "SS344 Di Porto Ceresio",
-   "testo": "mezzi spargisale in azione tra Incrocio Induno Olona e Incrocio Porto Ceresio/Confine Con La Svizzera",
-   "tipo": "altro",
-   "quando": "2026-12-24T01:53:00Z",
-   "lat": 45.8524484,
-   "lon": 8.839608,
-   "da": "Induno Olona",
-   "indicativo": true
-  },
-  {
-   "id": "19f1db053c57699b",
-   "strada": "SS336 Dell aeroporto Della Malpensa",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Casello Busto Arsizio A8 Milano-Varese e 5,634 km prima di Incrocio SS232",
-   "tipo": "code",
-   "quando": "2026-12-24T01:53:00Z"
   },
   {
    "id": "d7ae6b798b63d5fc",
@@ -919,52 +1042,6 @@
    "km": 210.8
   },
   {
-   "id": "b808f8a5ce352b7a",
-   "strada": "SS42 Del Tonale E Della Mendola",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra 950 m dopo Incrocio Sonico e 846 m prima di Incrocio Passo Del Tonale",
-   "tipo": "code",
-   "quando": "2026-12-24T00:53:00Z"
-  },
-  {
-   "id": "93453a8edbb5ba67",
-   "strada": "R24 Raccordo Torino-Aeroporto Caselle",
-   "testo": "mezzi spargisale in azione tra Svincolo Torino - Corso Grosseto e Svincolo Caselle Torinese",
-   "tipo": "altro",
-   "quando": "2026-12-24T00:51:00Z",
-   "lat": 45.1054904,
-   "lon": 7.6574318,
-   "da": "Torino - Corso Grosseto",
-   "lat2": 45.1774901,
-   "lon2": 7.6463671,
-   "a": "Caselle Torinese",
-   "indicativo": true,
-   "km": 9.7
-  },
-  {
-   "id": "1450d6386e973983",
-   "strada": "SS211 Della Lomellina",
-   "testo": "corsia chiusa tra 2,134 km dopo Incrocio Tortona - SS10 Padana Inferiore e 5,123 km prima di Incrocio Variante Di Sale",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T00:47:00Z"
-  },
-  {
-   "id": "32e403a0d2110ec0",
-   "strada": "SS146 Di Chianciano",
-   "testo": "mezzi spargisale in azione tra Incrocio Staz. Chiusi - SS71 Umbro Casen. Rom. e Incrocio S.Quirico D orcia - SS2 Cassia",
-   "tipo": "chiusura",
-   "quando": "2026-12-23T23:53:00Z",
-   "lat2": 43.0614154,
-   "lon2": 11.6021541,
-   "a": "S.Quirico D orcia - SS2 Cassia"
-  },
-  {
-   "id": "8aff4576cfaac635",
-   "strada": "SS45 Di Val Di Trebbia",
-   "testo": "mezzi spargisale in azione tra 3,562 km dopo Incrocio Torriglia e 12,396 km prima di Incrocio Ottone",
-   "tipo": "altro",
-   "quando": "2026-12-23T23:53:00Z"
-  },
-  {
    "id": "2e342d642e9423a5",
    "strada": "A55 Diramazione Per Pinerolo",
    "testo": "nebbia a banchi tra Svincolo Torino - Corso Orbassano e Svincolo S.R. 23",
@@ -998,13 +1075,6 @@
    "id": "6ad7cc37a2fe07e7",
    "strada": "A55Dir Diramazione Per Moncalieri",
    "testo": "nebbia a banchi tra Svincolo Torino-C.So Unita D italia-A6 To Sv e Allacciamento A6 Torino-Savona",
-   "tipo": "meteo",
-   "quando": "2026-12-23T22:44:00Z"
-  },
-  {
-   "id": "5a9dd487dba1662b",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "nebbia a banchi tra Svincolo Santena - A21 Torino-Brescia e Allacciamento Interconnessione Tangenziale Nord",
    "tipo": "meteo",
    "quando": "2026-12-23T22:44:00Z"
   },
@@ -1053,23 +1123,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "c6f1caab23e13d4e",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "ripristino incidente dalle 21:18 del 23 dicembre 2026 tra Svincolo Casale Monferrato Sud e Svincolo Alessandria Sud in direzione Genova Voltri",
-   "tipo": "incidente",
-   "quando": "2026-12-23T21:17:00Z",
-   "lat": 45.12879,
-   "lon": 8.48688,
-   "da": "Casale Monferrato Sud",
-   "lat2": 44.87699,
-   "lon2": 8.57041,
-   "a": "Alessandria Sud",
-   "km": 34.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "030e466f3e2b60c6",
    "strada": "SS18 Tirrena Inferiore",
    "testo": "senso unico alternato causa lavori dalle 15:15 del 27 luglio 2026 alle 23:59 del 30 giugno 2027 tra Incrocio Sapri - SS104 Di Sapri e Incrocio Acquafredda Di Maratea",
@@ -1079,13 +1132,6 @@
    "lon2": 15.6734133,
    "a": "Acquafredda Di Maratea",
    "indicativo": true
-  },
-  {
-   "id": "315f329767bb803c",
-   "strada": "R32 Raccordo Viterbo-Terni (rato)",
-   "testo": "tratto chiuso causa incidente tra Svincolo Sp Montoro e Svincolo SS205 Amerina in direzione Terni (rato)",
-   "tipo": "chiusura",
-   "quando": "2026-12-23T21:12:00Z"
   },
   {
    "id": "1b1dc2555bb1f73a",
@@ -1128,16 +1174,6 @@
    "lat": 41.25641,
    "lon": 13.73982,
    "da": "Marina Di Minturno"
-  },
-  {
-   "id": "652f46d3660d1864",
-   "strada": "SS76 Della Val D esino",
-   "testo": "riduzione di carreggiata causa incidente precedente tra Aeroporto e Incrocio A14 Ancona Nord - Bo-Ta",
-   "tipo": "incidente",
-   "quando": "2026-12-23T20:56:00Z",
-   "lat": 43.5941,
-   "lon": 13.35155,
-   "da": "Aeroporto"
   },
   {
    "id": "aspi557381",
@@ -5698,27 +5734,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi1014273",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Casale Monferrato Sud - Alessandria Sud (dal km 67.3 al km 66.4) in direzione Genova Voltri: riduzione a 2 corsie (ripristino urgente x incidente), limite 90 km/h · dal 23/12 21:16 al 24/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-23T20:16+00:00",
-   "fine": "2026-12-24T17:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.9404545627026,
-   "lon": 8.56928059724508,
-   "da": "Casale Monferrato Sud - Alessandria Sud",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.9349865869582,
-   "lon2": 8.5721110786617,
-   "km": 0.9,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
   },
   {
    "id": "aspi81512",
