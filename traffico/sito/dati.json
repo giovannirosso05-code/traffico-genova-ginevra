@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T00:32+00:00",
+ "aggiornato": "2026-12-25T00:48+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,92 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "adebe059078eaa04",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 01:44 del 25 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Prato Est in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-25T00:46:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest",
+   "lat2": 43.85342,
+   "lon2": 11.11794,
+   "a": "Prato Est",
+   "km": 8.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "060037bd0e3f3715",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "impianto di distribuzione carburante chiuso causa guasto impianto dalle 01:43 del 25 dicembre 2026 a Area di servizio Salaria in direzione G.r.a.",
+   "tipo": "chiusura",
+   "quando": "2026-12-25T00:45:00Z",
+   "lat": 41.98894,
+   "lon": 12.51363,
+   "da": "Salaria",
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "6515563cfecf5626",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "impianto di distribuzione carburante chiuso causa guasto impianto dalle 01:43 del 25 dicembre 2026 a Area di servizio Salaria in direzione autostrada Milano-Napoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-25T00:45:00Z",
+   "lat": 41.98894,
+   "lon": 12.51363,
+   "da": "Salaria",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "61e77be8daad87b7",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicoli lenti dalle 01:39 del 25 dicembre 2026 a Svincolo Firenze Sud in direzione da Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-25T00:43:00Z",
+   "lat": 43.74045,
+   "lon": 11.28486,
+   "da": "Firenze Sud",
+   "dirlat": 41.913637,
+   "dirlon": 12.5208131,
+   "dir": "da Bologna"
+  },
+  {
+   "id": "4c76a30c84f9ddf8",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "pedoni dalle 01:41 del 25 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Arenzano in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-25T00:42:00Z",
+   "lat2": 44.40006,
+   "lon2": 8.66522,
+   "a": "Arenzano",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "bd407275d2c89775",
+   "strada": "Cerchia Dei Bastioni(MI)",
+   "testo": "nebbia dalle 22:28 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio",
+   "tipo": "meteo",
+   "quando": "2026-12-25T00:39:00Z"
+  },
+  {
+   "id": "a19c5c005a2bbaea",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "pioggia dalle 01:33 del 25 dicembre 2026 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
+   "tipo": "meteo",
+   "quando": "2026-12-25T00:34:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud"
+  },
   {
    "id": "ac93f7d0ff988048",
    "strada": "A25 Torano-Pescara",
@@ -117,23 +203,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "763c8d6a1b9eda26",
-   "strada": "A13 Bologna-Padova",
-   "testo": "personale su strada causa ripristino incidente dalle 01:11 del 25 dicembre 2026 tra Svincolo Monselice e Svincolo Terme Euganee in direzione Padova",
-   "tipo": "incidente",
-   "quando": "2026-12-25T00:12:00Z",
-   "lat": 45.23592,
-   "lon": 11.77464,
-   "da": "Monselice",
-   "lat2": 45.28979,
-   "lon2": 11.80101,
-   "a": "Terme Euganee",
-   "km": 7.6,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "c7b8c50c3721b01f",
@@ -267,16 +336,6 @@
    "testo": "mezzi spargisale in azione dalle 21:50 del 24 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
    "tipo": "altro",
    "quando": "2026-12-24T23:20:00Z"
-  },
-  {
-   "id": "14e0b800d2387a9a",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia dalle 22:28 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Faenza",
-   "tipo": "meteo",
-   "quando": "2026-12-24T23:16:00Z",
-   "lat2": 44.32394,
-   "lon2": 11.90469,
-   "a": "Faenza"
   },
   {
    "id": "737670be169595a7",
@@ -1036,81 +1095,6 @@
    "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 28 dicembre 2026 alle 23:59 del 14 marzo 2027 a Allacciamento Fisciano - A30-RA02",
    "tipo": "lavori",
    "quando": "2026-12-24T12:30:00Z"
-  },
-  {
-   "id": "192033cac2aa1d43",
-   "strada": "Firenze Via dei Neri",
-   "testo": "strada chiusa causa lavori dalle 09:00 alle 13:00 del 30 dicembre 2026 tra Via dei Rustici e Via delle Brache",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T11:21:00Z",
-   "lat": 43.7685538,
-   "lon": 11.2588318,
-   "da": "Via dei Rustici",
-   "lat2": 43.7682689,
-   "lon2": 11.2592799,
-   "a": "Via delle Brache",
-   "indicativo": true,
-   "km": 0.1
-  },
-  {
-   "id": "fea4f889215dc909",
-   "strada": "Firenze Via de  Federighi",
-   "testo": "Firenze Via de Federighi strada chiusa causa lavori dalle 09:00 del 13 alle 17:30 del 14 gennaio 2027 tra Via della Vigna Nuova e Via dei Palchetti",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T11:20:00Z",
-   "lat": 43.7712147,
-   "lon": 11.2497465,
-   "da": "Via della Vigna Nuova",
-   "lat2": 43.771578,
-   "lon2": 11.2492871,
-   "a": "Via dei Palchetti",
-   "indicativo": true,
-   "km": 0.1
-  },
-  {
-   "id": "4bc3a5710b1b9dd9",
-   "strada": "Firenze Via Faentina",
-   "testo": "strada chiusa causa lavori dalle 09:00 del 11 alle 17:00 del 16 gennaio 2027 tra Ponte Rosso e Largo Adone Zoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T11:20:00Z",
-   "lat": 43.7861921,
-   "lon": 11.2622994,
-   "da": "Ponte Rosso",
-   "lat2": 43.7853961,
-   "lon2": 11.2638194,
-   "a": "Largo Adone Zoli",
-   "indicativo": true,
-   "km": 0.2
-  },
-  {
-   "id": "36ce0b3acbfcc704",
-   "strada": "Firenze Via Giardino della Bizzarria",
-   "testo": "strada chiusa causa lavori dalle 09:00 del 23 gennaio 2026 alle 23:59 del 28 febbraio 2027 tra Via della Torre degli Agli e Piazza Valdelsa",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T11:17:00Z",
-   "lat": 43.794837,
-   "lon": 11.2199284,
-   "da": "Via della Torre degli Agli",
-   "lat2": 43.7962268,
-   "lon2": 11.2174682,
-   "a": "Piazza Valdelsa",
-   "indicativo": true,
-   "km": 0.3
-  },
-  {
-   "id": "31b0ffd690b0ee56",
-   "strada": "Firenze Via del Ponte Rosso",
-   "testo": "strada chiusa causa lavori dalle 09:00 del 11 alle 17:00 del 16 gennaio 2027 tra Via Mafalda di Savoia e Via Faentina",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T11:16:00Z",
-   "lat": 43.7862361,
-   "lon": 11.2634087,
-   "da": "Via Mafalda di Savoia",
-   "lat2": 43.8395281,
-   "lon2": 11.3175857,
-   "a": "Via Faentina",
-   "indicativo": true,
-   "km": 8.8
   },
   {
    "id": "aspi557381",
