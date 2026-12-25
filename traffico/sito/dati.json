@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T01:32+00:00",
+ "aggiornato": "2026-12-25T01:47+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,37 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "349ba0ed18d0e988",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "personale su strada dalle 02:41 del 25 dicembre 2026 tra Svincolo Prato Est e Svincolo Prato Ovest in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-25T01:42:00Z",
+   "lat": 43.85342,
+   "lon": 11.11794,
+   "da": "Prato Est",
+   "lat2": 43.87863,
+   "lon2": 11.03288,
+   "a": "Prato Ovest",
+   "km": 8.8,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "fce732a663297d80",
+   "strada": "A1 Roma-Napoli",
+   "testo": "nebbia a banchi dalle 01:59 del 25 dicembre 2026 tra Svincolo Ceprano e Svincolo Cassino",
+   "tipo": "meteo",
+   "quando": "2026-12-25T01:37:00Z",
+   "lat": 41.54494,
+   "lon": 13.48605,
+   "da": "Ceprano",
+   "lat2": 41.45947,
+   "lon2": 13.79302,
+   "a": "Cassino",
+   "km": 32.7
+  },
   {
    "id": "c237721879f10ebd",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
@@ -236,20 +267,6 @@
    "km": 165.8
   },
   {
-   "id": "72d8ecb997efa637",
-   "strada": "A1 Roma-Napoli",
-   "testo": "nebbia a banchi dalle 01:59 del 25 dicembre 2026 tra Svincolo Pontecorvo e Svincolo Cassino",
-   "tipo": "meteo",
-   "quando": "2026-12-25T01:01:00Z",
-   "lat": 41.5008,
-   "lon": 13.67471,
-   "da": "Pontecorvo",
-   "lat2": 41.45947,
-   "lon2": 13.79302,
-   "a": "Cassino",
-   "km": 13.0
-  },
-  {
    "id": "de83e38e8bd1398d",
    "strada": "A55 Tangenziale Nord Di Torino",
    "testo": "veicolo in avaria a Svincolo Venaria-Stadio in direzione Torino Nord - A5 To-Aosta",
@@ -262,23 +279,6 @@
    "dirlat": 45.7373075,
    "dirlon": 7.3204025,
    "dir": "Aosta"
-  },
-  {
-   "id": "7ce2e5efb87cb6d6",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "incidente dalle 01:25 del 25 dicembre 2026 tra Svincolo Prato Est e Svincolo Prato Ovest in direzione Pisa",
-   "tipo": "incidente",
-   "quando": "2026-12-25T00:52:00Z",
-   "lat": 43.85342,
-   "lon": 11.11794,
-   "da": "Prato Est",
-   "lat2": 43.87863,
-   "lon2": 11.03288,
-   "a": "Prato Ovest",
-   "km": 8.8,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "adebe059078eaa04",
@@ -349,24 +349,6 @@
    "lat": 42.10791,
    "lon": 13.86504,
    "da": "Sulmona-Pratola Peligna"
-  },
-  {
-   "id": "01a9639350be876d",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "incidente dalle 00:35 del 25 dicembre 2026 tra Svincolo Mercato S.Severino e Allacciamento Salerno - Raccordo Salerno-Avellino in direzione Salerno",
-   "tipo": "incidente",
-   "quando": "2026-12-25T00:20:00Z",
-   "lat": 40.7831498,
-   "lon": 14.7557301,
-   "da": "Mercato S.Severino",
-   "lat2": 40.7810263,
-   "lon2": 14.7818498,
-   "a": "Salerno - Raccordo Salerno-Avellino",
-   "indicativo": true,
-   "km": 2.7,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "0cbd16de6a3b8c77",
@@ -1056,6 +1038,17 @@
    "a": "S.Cipirello",
    "indicativo": true,
    "km": 10.5
+  },
+  {
+   "id": "ffd3b724c78e8057",
+   "strada": "SP34(TN) SS239-Villa Rendena-SS421-Tavodo",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 24 alle 17:00 del 28 dicembre 2026 tra Incrocio SP34dir-Seo e Incrocio SS421-Tavodo",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:28:00Z",
+   "lat": 46.0561315,
+   "lon": 10.8704377,
+   "da": "SP34dir-Seo",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
