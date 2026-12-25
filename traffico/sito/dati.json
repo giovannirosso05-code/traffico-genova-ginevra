@@ -1,36 +1,98 @@
 {
- "aggiornato": "2026-12-25T06:50+00:00",
+ "aggiornato": "2026-12-25T07:05+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (249 cantieri)",
-  "Francia": "ok (229 eventi)",
+  "Francia": "ok (227 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "82ead23729d606c4",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada dalle 07:59 del 25 dicembre 2026 tra Svincolo Cerignola e Allacciamento A14 Bologna-Taranto in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:01:00Z",
+   "lat": 41.27554,
+   "lon": 15.86966,
+   "da": "Cerignola",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "64e750b4a0441716",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "perdita di carico dalle 07:59 del 25 dicembre 2026 tra Svincolo Cerignola e Allacciamento A14 Bologna-Taranto in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:00:00Z",
+   "lat": 41.27554,
+   "lon": 15.86966,
+   "da": "Cerignola",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "b4cecfd37a1a1547",
+   "strada": "A24 Tratto Urbano",
+   "testo": "pedoni dalle 07:57 del 25 dicembre 2026 tra Svincolo Via Fiorentini e Allacciamento G.R.A. in direzione G.r.a.",
+   "tipo": "altro",
+   "quando": "2026-12-25T06:58:00Z",
+   "lat": 41.90389,
+   "lon": 12.56183,
+   "da": "Via Fiorentini",
+   "lat2": 42.0860732,
+   "lon2": 13.0489388,
+   "a": "G.R.A",
+   "indicativo": true,
+   "km": 54.1,
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "3d66fcb1ce8e2f4b",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "nebbia a banchi tra Svincolo Pontremoli e Svincolo Aulla",
+   "tipo": "meteo",
+   "quando": "2026-12-25T06:56:00Z",
+   "lat": 44.35359,
+   "lon": 9.89669,
+   "da": "Pontremoli",
+   "lat2": 44.2201,
+   "lon2": 9.95831,
+   "a": "Aulla",
+   "km": 18.8
+  },
+  {
+   "id": "c165029a0e488e1b",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "nebbia dalle 22:28 del 24 dicembre 2026 tra Svincolo Faenza e Svincolo Cesena",
+   "tipo": "meteo",
+   "quando": "2026-12-25T06:55:00Z",
+   "lat": 44.32394,
+   "lon": 11.90469,
+   "da": "Faenza",
+   "lat2": 44.16788,
+   "lon2": 12.2888,
+   "a": "Cesena",
+   "km": 42.2
+  },
+  {
+   "id": "df1a8b1722c5c63a",
+   "strada": "SS51 Di Alemagna",
+   "testo": "incidente a Incrocio Variante Di Pian Di Vedoia",
+   "tipo": "incidente",
+   "quando": "2026-12-25T06:51:00Z"
+  },
   {
    "id": "3747a7249a7d6c8b",
    "strada": "SS52 Carnica",
    "testo": "mezzi spargisale in azione tra 864 m dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
    "tipo": "altro",
    "quando": "2026-12-25T06:41:00Z"
-  },
-  {
-   "id": "8a447bb454a74848",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 07:23 del 25 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Val Di Sangro in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-25T06:26:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 16.2,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "d1e9e573d9441b19",
@@ -202,16 +264,6 @@
    "da": "Courmayeur Sud"
   },
   {
-   "id": "4f38a350e28d278d",
-   "strada": "SS177 Silana Di Rossano",
-   "testo": "mezzi spargisale in azione tra Incrocio Camigliatello Silano - SS107 Silana Crotonese e 2,571 km prima di Incrocio Valico Di Monte Altare",
-   "tipo": "altro",
-   "quando": "2026-12-25T04:59:00Z",
-   "lat": 39.3386375,
-   "lon": 16.455775,
-   "da": "Camigliatello Silano - SS107 Silana Crotonese"
-  },
-  {
    "id": "9cb107ea9f4512fe",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
    "testo": "traffico rallentato causa mezzi spargisale in azione tra 4,51 km dopo Incrocio Campodolcino e 415 m prima di Incrocio Montespluga",
@@ -265,16 +317,6 @@
    "a": "Pizzone",
    "indicativo": true,
    "km": 9.1
-  },
-  {
-   "id": "b976a1ee87df7621",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia dalle 22:28 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Cesena",
-   "tipo": "meteo",
-   "quando": "2026-12-25T04:24:00Z",
-   "lat2": 44.16788,
-   "lon2": 12.2888,
-   "a": "Cesena"
   },
   {
    "id": "c7b8c50c3721b01f",
@@ -1162,43 +1204,6 @@
    "a": "Via San Simone",
    "indicativo": true,
    "km": 0.1
-  },
-  {
-   "id": "9850cc8b24f7aee5",
-   "strada": "Torino Piazza Borgo Dora",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Borgo Dora e Lungo Dora Agrigento",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T08:48:00Z",
-   "lat": 45.0800596,
-   "lon": 7.6838718,
-   "da": "Via Borgo Dora",
-   "lat2": 45.0851286,
-   "lon2": 7.6797494,
-   "a": "Lungo Dora Agrigento",
-   "indicativo": true,
-   "km": 0.8
-  },
-  {
-   "id": "80255e1d9de3c0a7",
-   "strada": "Torino Via Borgo Dora",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Goffredo Mameli e Piazza Borgo Dora",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T08:46:00Z",
-   "lat": 45.0786622,
-   "lon": 7.683584,
-   "da": "Via Goffredo Mameli",
-   "lat2": 45.0814887,
-   "lon2": 7.6845649,
-   "a": "Piazza Borgo Dora",
-   "indicativo": true,
-   "km": 0.4
-  },
-  {
-   "id": "cfd0f4f80c249189",
-   "strada": "Torino Via Goffredo Mameli",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Bernardino Lanino e Via Borgo Dora",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T08:44:00Z"
   },
   {
    "id": "aspi557381",
@@ -9223,34 +9228,6 @@
    "fine": "2026-12-25T09:00:00+01:00",
    "lat": 45.84871,
    "lon": 4.1655,
-   "paese": "Francia"
-  },
-  {
-   "id": "414ce80681a352f2",
-   "strada": "N57 (Francia)",
-   "testo": "lavori dalle 06:57 del 25 dicembre 2026 alle 08:00 del 25 dicembre 2026 · Corsia chiusa a destra · Da 8107 m a nord di École-Valentin fino a 11478 m a sud di Rioz · Direzione Metz (da Suisse - Lausanne)",
-   "tipo": "lavori",
-   "quando": "2026-12-25T06:59:03.808+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-25T06:57:00+01:00",
-   "fine": "2026-12-25T08:00:00+01:00",
-   "lat": 47.34467,
-   "lon": 6.01317,
-   "paese": "Francia",
-   "lat2": 47.34214,
-   "lon2": 6.01082
-  },
-  {
-   "id": "fd211e02df82d031",
-   "strada": "N57 (Francia)",
-   "testo": "incidente dalle 05:48 del 25 dicembre 2026 alle 08:00 del 25 dicembre 2026 · 11656 m a sud di Rioz · Direzione Metz (da Suisse - Lausanne)",
-   "tipo": "incidente",
-   "quando": "2026-12-25T06:59:03.808+01:00",
-   "corsie": "",
-   "inizio": "2026-12-25T05:48:00+01:00",
-   "fine": "2026-12-25T08:00:00+01:00",
-   "lat": 47.34334,
-   "lon": 6.01177,
    "paese": "Francia"
   },
   {
