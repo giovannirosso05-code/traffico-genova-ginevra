@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T22:48+00:00",
+ "aggiornato": "2026-12-25T23:02+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,57 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "4a47dd2e8f0f3a89",
+   "strada": "A31 della Valdastico",
+   "testo": "nebbia tra Piovene Rocchette - SS434 e Svincolo Santa Margherita d Adige",
+   "tipo": "meteo",
+   "quando": "2026-12-25T23:02:00Z",
+   "lat2": 45.22487,
+   "lon2": 11.5514,
+   "a": "Santa Margherita d Adige"
+  },
+  {
+   "id": "c267fd900b75ba4d",
+   "strada": "A1 Roma-Napoli",
+   "testo": "perdita di carico dalle 23:54 del 25 dicembre 2026 tra Svincolo Anagni - Fiuggi e Svincolo Ferentino in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-25T22:56:00Z",
+   "lat": 41.72172,
+   "lon": 13.11652,
+   "da": "Anagni - Fiuggi",
+   "lat2": 41.64453,
+   "lon2": 13.25583,
+   "a": "Ferentino",
+   "km": 17.3,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "5cc77e359758cb23",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 23:51 del 25 dicembre 2026 a Svincolo S. Giuliano in direzione da Milano",
+   "tipo": "altro",
+   "quando": "2026-12-25T22:54:00Z",
+   "lat": 45.8124517,
+   "lon": 9.0903732,
+   "da": "S. Giuliano",
+   "indicativo": true,
+   "dirlat": 45.4641669,
+   "dirlon": 9.1916121,
+   "dir": "da Milano"
+  },
+  {
+   "id": "f50eb0017b30f69c",
+   "strada": "SS3 Via Flaminia",
+   "testo": "mezzi spargisale in azione tra 19,152 km dopo Incrocio Narni e 1,337 km prima di Incrocio Foligno - SS77 Della Val Di Chienti",
+   "tipo": "altro",
+   "quando": "2026-12-25T22:53:00Z",
+   "lat": 42.48788,
+   "lon": 12.45824,
+   "da": "Narni"
+  },
   {
    "id": "4577c095dcc578f4",
    "strada": "A25 Torano-Pescara",
@@ -96,23 +147,6 @@
    "lat2": 44.48067,
    "lon2": 11.43326,
    "a": "Bologna San Lazzaro"
-  },
-  {
-   "id": "bf2074a876856a41",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 23:12 del 25 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-25T22:14:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "8897d5db96da6276",
@@ -356,17 +390,6 @@
    "testo": "non funzionante impianto di illuminazione tunnel a Incrocio Stombi - SS106 Jonica in direzione Incrocio Stombi - SS106 Jonica",
    "tipo": "altro",
    "quando": "2026-12-25T19:47:00Z"
-  },
-  {
-   "id": "ab3eea4f191a75a4",
-   "strada": "SS64 Porrettana",
-   "testo": "mezzi spargisale in azione tra 893 m dopo Incrocio Pavana Pistoiese e 15,103 km prima di Incrocio Casenuove",
-   "tipo": "altro",
-   "quando": "2026-12-25T19:47:00Z",
-   "lat": 44.1209647,
-   "lon": 11.0007563,
-   "da": "Pavana Pistoiese",
-   "indicativo": true
   },
   {
    "id": "c7d1006561f9f74a",
@@ -1156,24 +1179,6 @@
    "testo": "senso unico alternato causa lavori dalle 07:00 del 4 alle 18:00 del 8 gennaio 2027 a Incrocio Bergamo - SS470 Valle Brembana E SS671",
    "tipo": "lavori",
    "quando": "2026-12-24T10:01:00Z"
-  },
-  {
-   "id": "502bbb0c5bb8b8d5",
-   "strada": "Ferrara Via San Romano",
-   "testo": "strada chiusa causa lavori dalle 13:30 del 14 gennaio 2027 alle 18:00 del 14 ottobre 2027 tra Vicolo Mozzo delle Agucchie e Via Ragno",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T09:59:00Z",
-   "lat2": 45.4929947,
-   "lon2": 9.272128,
-   "a": "Via Ragno",
-   "indicativo": true
-  },
-  {
-   "id": "546bb5a03184cae7",
-   "strada": "Ferrara Via Fossetta",
-   "testo": "strada chiusa causa lavori dalle 07:30 del 11 alle 17:30 del 30 gennaio 2027 a Via Copparo",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T09:58:00Z"
   },
   {
    "id": "aspi557381",
