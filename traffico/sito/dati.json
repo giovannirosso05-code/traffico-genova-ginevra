@@ -1,61 +1,102 @@
 {
- "aggiornato": "2026-12-25T00:02+00:00",
+ "aggiornato": "2026-12-25T00:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (251 cantieri)",
+  "Autostrade (cantieri)": "ok (249 cantieri)",
   "Francia": "ok (229 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "dda01c83049b4aeb",
+   "id": "0cbd16de6a3b8c77",
+   "strada": "SS29 Del Colle Di Cadibona",
+   "testo": "incidente a Incrocio S.Giuseppe Di Cairo Montenotte",
+   "tipo": "incidente",
+   "quando": "2026-12-25T00:17:00Z"
+  },
+  {
+   "id": "5db0162b38d55a01",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "materiali dispersi tra 2,12 km prima di Svincolo Confine Di Stato e 3,14 km dopo Barriera Di Ventimiglia in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-25T00:15:00Z",
+   "lat": 43.79997,
+   "lon": 7.59369,
+   "da": "Confine Di Stato",
+   "lat2": 43.80098,
+   "lon2": 7.59639,
+   "a": "Ventimiglia",
+   "km": 0.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "763c8d6a1b9eda26",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada causa ripristino incidente dalle 01:11 del 25 dicembre 2026 tra Svincolo Monselice e Svincolo Terme Euganee in direzione Padova",
+   "tipo": "incidente",
+   "quando": "2026-12-25T00:12:00Z",
+   "lat": 45.23592,
+   "lon": 11.77464,
+   "da": "Monselice",
+   "lat2": 45.28979,
+   "lon2": 11.80101,
+   "a": "Terme Euganee",
+   "km": 7.6,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "c7b8c50c3721b01f",
    "strada": "A32 Torino-Bardonecchia",
-   "testo": "vento forte tra Svincolo Chianocco-Bussoleno e Svincolo Bardonecchia",
+   "testo": "vento forte tra Svincolo Avigliana Ovest e Svincolo Bardonecchia",
    "tipo": "meteo",
-   "quando": "2026-12-25T00:02:00Z",
-   "lat": 45.1344019,
-   "lon": 7.1711724,
-   "da": "Chianocco-Bussoleno",
+   "quando": "2026-12-25T00:11:00Z",
+   "lat": 45.09378,
+   "lon": 7.39852,
+   "da": "Avigliana Ovest",
    "lat2": 45.07792,
    "lon2": 6.71314,
    "a": "Bardonecchia",
-   "km": 43.8
+   "km": 64.6
   },
   {
-   "id": "1f356b038e608cca",
-   "strada": "A1 Bologna-Firenze",
-   "testo": "mezzi spargisale in azione dalle 01:00 del 25 dicembre 2026 tra Svincolo Fabro e Svincolo Calenzano-Sesto Fiorentino in direzione Bologna",
+   "id": "39faf34a29b71728",
+   "strada": "A1 Firenze-Roma",
+   "testo": "nebbia a banchi dalle 01:07 del 25 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Valdarno",
+   "tipo": "meteo",
+   "quando": "2026-12-25T00:09:00Z",
+   "lat": 43.66408,
+   "lon": 11.45984,
+   "da": "Incisa - Reggello",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 18.4
+  },
+  {
+   "id": "f160be5af1482c9a",
+   "strada": "A1 Firenze-Roma",
+   "testo": "mezzi spargisale in azione dalle 01:00 del 25 dicembre 2026 tra Svincolo Sasso Marconi e Svincolo Fabro",
    "tipo": "altro",
-   "quando": "2026-12-25T00:02:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 43.8544,
-   "lon2": 11.1753,
-   "a": "Calenzano-Sesto Fiorentino",
-   "km": 153.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
+   "quando": "2026-12-25T00:06:00Z",
+   "lat": 44.35801,
+   "lon": 11.26224,
+   "da": "Sasso Marconi",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 210.3
   },
   {
-   "id": "f7117edb0cd4c73a",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "traffico rallentato causa incidente dalle 00:49 del 25 dicembre 2026 tra Svincolo Mercato S.Severino e Allacciamento Salerno - Raccordo Salerno-Avellino in direzione Salerno",
+   "id": "52609b5ffeaa3ec8",
+   "strada": "A55 Tangenziale Sud Di Torino",
+   "testo": "incidente causa imprecisate a Svincolo Autoporto S.I.T.O. in direzione Allacciamento Interconnessione Tangenziale Nord",
    "tipo": "incidente",
-   "quando": "2026-12-24T23:50:00Z",
-   "lat": 40.7831498,
-   "lon": 14.7557301,
-   "da": "Mercato S.Severino",
-   "lat2": 40.7810263,
-   "lon2": 14.7818498,
-   "a": "Salerno - Raccordo Salerno-Avellino",
-   "indicativo": true,
-   "km": 2.7,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
+   "quando": "2026-12-25T00:04:00Z"
   },
   {
    "id": "5e18f33b9988faf7",
@@ -184,16 +225,6 @@
    "km": 58.2
   },
   {
-   "id": "43bf024c822f3ebe",
-   "strada": "SS33 Del Sempione",
-   "testo": "materiali dispersi a Incrocio Domodossola in direzione Incrocio Sempione/Svizzera",
-   "tipo": "altro",
-   "quando": "2026-12-24T23:15:00Z",
-   "lat": 46.08863,
-   "lon": 8.28758,
-   "da": "Domodossola"
-  },
-  {
    "id": "69467fe5f454dbe4",
    "strada": "A1 Milano-Bologna",
    "testo": "nebbia a banchi dalle 22:39 del 24 dicembre 2026 tra Svincolo Parma e Allacciamento A14 Bologna Borgo Panigale",
@@ -202,13 +233,6 @@
    "lat": 44.84133,
    "lon": 10.33258,
    "da": "Parma"
-  },
-  {
-   "id": "0cbd16de6a3b8c77",
-   "strada": "SS29 Del Colle Di Cadibona",
-   "testo": "incidente a Incrocio S.Giuseppe Di Cairo Montenotte",
-   "tipo": "incidente",
-   "quando": "2026-12-24T22:57:00Z"
   },
   {
    "id": "7afe63311febe046",
@@ -299,16 +323,6 @@
    "dirlat": 45.037596,
    "dirlon": 7.6290789,
    "dir": "Corso Orbassano"
-  },
-  {
-   "id": "0d4660e3538d5a78",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "incidente causa imprecisate tra Svincolo Autoporto S.I.T.O. e Svincolo Corso Allamano in direzione Allacciamento Interconnessione Tangenziale Nord",
-   "tipo": "incidente",
-   "quando": "2026-12-24T22:24:00Z",
-   "lat2": 45.06225,
-   "lon2": 7.5435,
-   "a": "Corso Allamano"
   },
   {
    "id": "c3273e1c20c24d81",
@@ -444,51 +458,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 131.5
-  },
-  {
-   "id": "0189771e9432900c",
-   "strada": "SS523 Del Colle Di Cento Croci",
-   "testo": "mezzi spargisale in azione tra 10,346 km dopo Incrocio Roccaprebalza e 13,881 km prima di Incrocio Passo Di Cento Croci",
-   "tipo": "altro",
-   "quando": "2026-12-24T20:05:00Z",
-   "lat": 44.5241147,
-   "lon": 9.9599702,
-   "da": "Roccaprebalza",
-   "lat2": 44.4216232,
-   "lon2": 9.6233346,
-   "a": "Passo Di Cento Croci",
-   "indicativo": true,
-   "km": 34.8
-  },
-  {
-   "id": "9b10a968a52fab4c",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 20:54 del 24 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
-   "tipo": "altro",
-   "quando": "2026-12-24T20:05:00Z",
-   "lat2": 45.70075,
-   "lon2": 8.60839,
-   "a": "Castelletto Ticino"
-  },
-  {
-   "id": "a8fbab0922ca8a18",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "mezzi spargisale in azione dalle 20:53 del 24 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Lago di Como",
-   "tipo": "altro",
-   "quando": "2026-12-24T20:05:00Z",
-   "lat2": 45.83922,
-   "lon2": 9.04488,
-   "a": "Lago di Como"
-  },
-  {
-   "id": "ecf143dc9d258dbb",
-   "strada": "A8 Milano-Varese",
-   "testo": "mezzi spargisale in azione dalle 20:52 del 24 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
-   "tipo": "altro",
-   "quando": "2026-12-24T20:04:00Z",
-   "lat2": 45.64977,
-   "lon2": 8.84437,
-   "a": "Varese"
   },
   {
    "id": "23b36922339a3192",
@@ -1102,6 +1071,39 @@
    "a": "S.Ippolito",
    "indicativo": true,
    "km": 35.8
+  },
+  {
+   "id": "718d4ae01a08c9c9",
+   "strada": "Torino Lungo Dora Agrigento",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Ponte Carpanini e Corso Giulio Cesare",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T10:12:00Z",
+   "lat": 45.0822312,
+   "lon": 7.6849821,
+   "da": "Ponte Carpanini",
+   "lat2": 45.1071629,
+   "lon2": 7.7033704,
+   "a": "Corso Giulio Cesare",
+   "indicativo": true,
+   "km": 3.8
+  },
+  {
+   "id": "1ded66c81be31ace",
+   "strada": "Torino Via Vittorio Andreis",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 a Via Borgo Dora",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T10:09:00Z"
+  },
+  {
+   "id": "1c9a4f8437a19ad3",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "senso unico alternato, lavori dalle 00:00 del 23 dicembre 2026 alle 23:59 del 24 aprile 2027 a Svincolo Calcinelli Di Saltara",
+   "tipo": "lavori",
+   "quando": "2026-12-24T10:06:00Z",
+   "lat": 43.7515517,
+   "lon": 12.9196163,
+   "da": "Calcinelli Di Saltara",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
@@ -5697,27 +5699,6 @@
    "km": 1.2
   },
   {
-   "id": "aspi1012650",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Lavagna - Rapallo (dal km 39.8 al km 38.2) in direzione Genova: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 24/12 23:59 al 25/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-24T22:59+00:00",
-   "fine": "2026-12-25T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3240320946117,
-   "lon": 9.33365236802523,
-   "da": "Lavagna - Rapallo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.328570620242,
-   "lon2": 9.31761359182101,
-   "km": 1.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi973457",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
    "testo": "cantiere tra Borgomanero - Allac. Diramaz. Gallarate-Gattico (dal km 159.4 al km 159.95) in direzione Gravellona Toce: riduzione a 3 corsie (barriera di sicurezza), limite 90 km/h · dal 22/04/2026 20:00 al 22/07/2027 18:00",
@@ -5797,27 +5778,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi1012648",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Rapallo - Lavagna (dal km 37.95 al km 39.0) in direzione Rosignano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 24/12 23:59 al 25/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-24T22:59+00:00",
-   "fine": "2026-12-25T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3294133290003,
-   "lon": 9.31452296952703,
-   "da": "Rapallo - Lavagna",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3257926125122,
-   "lon2": 9.32683699414421,
-   "km": 1.0,
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
   },
   {
    "id": "aspi961583",
