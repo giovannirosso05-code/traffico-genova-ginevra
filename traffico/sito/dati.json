@@ -1,13 +1,213 @@
 {
- "aggiornato": "2026-12-25T02:17+00:00",
+ "aggiornato": "2026-12-25T02:33+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (249 cantieri)",
-  "Francia": "ok (226 eventi)",
+  "Francia": "ok (230 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ca4b51be3c547958",
+   "strada": "A55 Diramazione Per Pinerolo",
+   "testo": "veicolo in avaria a Svincolo Candiolo in direzione Svincolo Torino - Corso Orbassano",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:29:00Z",
+   "lat": 44.959244,
+   "lon": 7.601722,
+   "da": "Candiolo",
+   "indicativo": true,
+   "dirlat": 45.037596,
+   "dirlon": 7.6290789,
+   "dir": "Corso Orbassano"
+  },
+  {
+   "id": "c074bd67fabe21a2",
+   "strada": "SS16 Adriatica",
+   "testo": "mezzi spargisale in azione tra 453 m dopo Incrocio Termoli - SS87 Sannitica e 8,278 km prima di Incrocio Torre Di Ramitelli",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:25:00Z"
+  },
+  {
+   "id": "b2fa8ca2c968c8a1",
+   "strada": "SS260 Picente",
+   "testo": "mezzi spargisale in azione tra 3,815 km dopo Incrocio Aringo e 330 m prima di Incrocio Ponte Scandarello - SS4 Salaria",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:25:00Z",
+   "lat": 42.5553606,
+   "lon": 13.2671757,
+   "da": "Aringo",
+   "indicativo": true
+  },
+  {
+   "id": "4e292e7fcafe06db",
+   "strada": "SS4 Via Salaria",
+   "testo": "mezzi spargisale in azione tra 141 m dopo Incrocio Santa Rufina e 2,631 km prima di Incrocio Santa Croce",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:25:00Z",
+   "lat": 42.39363,
+   "lon": 12.92305,
+   "da": "Santa Rufina",
+   "lat2": 41.38907,
+   "lon2": 14.72773,
+   "a": "Santa Croce",
+   "km": 223.8
+  },
+  {
+   "id": "55bdfacf5d0b2bb9",
+   "strada": "SS471 Di Leonessa",
+   "testo": "mezzi spargisale in azione tra 4,123 km dopo Incrocio Monteleone Di Spoleto e Incrocio Posta - SS4 Via Salaria",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:25:00Z",
+   "lat": 42.6510059,
+   "lon": 12.9515599,
+   "da": "Monteleone Di Spoleto",
+   "lat2": 42.5307386,
+   "lon2": 13.1010521,
+   "a": "Posta - SS4 Via Salaria",
+   "indicativo": true,
+   "km": 21.8
+  },
+  {
+   "id": "00f20b5fabefd5b5",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "veicolo in avaria a Area di servizio Settebagni in direzione Salaria",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:25:00Z",
+   "lat": 42.01824,
+   "lon": 12.52988,
+   "da": "Settebagni",
+   "dirlat": 42.9126816,
+   "dirlon": 13.8853522,
+   "dir": "Salaria"
+  },
+  {
+   "id": "025fa580fcf21090",
+   "strada": "SS52 Carnica",
+   "testo": "neve tra 864 m dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
+   "tipo": "meteo",
+   "quando": "2026-12-25T02:25:00Z"
+  },
+  {
+   "id": "89a38e3af7fd29e7",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra Incrocio Antrodoco - SS4 Salaria e 1,338 km prima di Incrocio Sella Di Corno",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:25:00Z",
+   "lat2": 42.4670131,
+   "lon2": 14.1939456,
+   "a": "Sella Di Corno",
+   "indicativo": true
+  },
+  {
+   "id": "3906bfc5c820fc10",
+   "strada": "SS47 Della Valsugana",
+   "testo": "mezzi spargisale in azione tra 50 m dopo Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:25:00Z",
+   "lat2": 45.98222,
+   "lon2": 11.67696,
+   "a": "Martincelli"
+  },
+  {
+   "id": "254fe0bd20cbdc16",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 9,045 km dopo Incrocio Avezzano - SS82 Della Valle Del Liri e 3,545 km prima di Incrocio Collarmele",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:23:00Z",
+   "lat2": 41.9367193,
+   "lon2": 12.6486728,
+   "a": "Collarmele",
+   "indicativo": true
+  },
+  {
+   "id": "9c35643dd67b89f3",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 13,503 km dopo Incrocio S.Vito - SS87 Var Ovest Di Campobasso e Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:23:00Z"
+  },
+  {
+   "id": "afd659108da12ba2",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,654 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:23:00Z",
+   "lat": 41.644911,
+   "lon": 14.2140588,
+   "da": "Valico Del Macerone",
+   "indicativo": true
+  },
+  {
+   "id": "9b6fa910542f8971",
+   "strada": "SS212 Della Val Fortore",
+   "testo": "mezzi spargisale in azione tra 1,644 km dopo Incrocio Valico Sella Canala e Incrocio S.Elia A Pianisi",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:23:00Z",
+   "lat2": 41.6696725,
+   "lon2": 14.8442845,
+   "a": "S.Elia A Pianisi",
+   "indicativo": true
+  },
+  {
+   "id": "4dd0707b71cc0919",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:23:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
+  {
+   "id": "31efa47cc75da24d",
+   "strada": "SS158 Della Valle Del Volturno",
+   "testo": "mezzi spargisale in azione tra 1,997 km dopo Incrocio Valico Di S.Francesco e Incrocio Volturno Ponte",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:23:00Z",
+   "lat2": 41.4670393,
+   "lon2": 14.1331214,
+   "a": "Volturno Ponte",
+   "indicativo": true
+  },
+  {
+   "id": "2fc7f90b28248f3d",
+   "strada": "SS6dir Diramazione Via Casilina",
+   "testo": "mezzi spargisale in azione tra Incrocio S.Pietro - SS6 Casilina e Incrocio Venafro - SS85 Venafrana",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:23:00Z"
+  },
+  {
+   "id": "7eb47715f0f57f29",
+   "strada": "SS711 NSA277 Tangenziale Ovest di Campobasso",
+   "testo": "mezzi spargisale in azione tra Svincolo San Vito - SS87 e Svincolo Santa Maria de Foras",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:23:00Z",
+   "lat": 39.443245,
+   "lon": 9.540751,
+   "da": "San Vito - SS87",
+   "lat2": 41.5638562,
+   "lon2": 14.6302137,
+   "a": "Santa Maria de Foras",
+   "indicativo": true,
+   "km": 588.7
+  },
+  {
+   "id": "9898ce13f33ed912",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:23:00Z"
+  },
+  {
+   "id": "1d3607e46fea2195",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 1,95 km dopo Incrocio Sonico e 846 m prima di Incrocio Passo Del Tonale",
+   "tipo": "code",
+   "quando": "2026-12-25T02:23:00Z"
+  },
   {
    "id": "aaa6cce6921e30a5",
    "strada": "A21 Torino-Brescia",
@@ -53,24 +253,6 @@
    "km": 158.4
   },
   {
-   "id": "df1b64df80a60e60",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "incidente dalle 02:51 del 25 dicembre 2026 tra Svincolo Genova Voltri e Svincolo Genova Pegli in direzione Genova",
-   "tipo": "incidente",
-   "quando": "2026-12-25T01:53:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "lat2": 44.42974,
-   "lon2": 8.8215,
-   "a": "Genova Pegli",
-   "indicativo": true,
-   "km": 11.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "fce732a663297d80",
    "strada": "A1 Roma-Napoli",
    "testo": "nebbia a banchi dalle 01:59 del 25 dicembre 2026 tra Svincolo Ceprano e Svincolo Cassino",
@@ -94,13 +276,6 @@
    "lon2": 14.1253519,
    "a": "Rionero Sannitico - SS652",
    "indicativo": true
-  },
-  {
-   "id": "eda69761dcadc9f8",
-   "strada": "SS27 Del Gran San Bernardo",
-   "testo": "materiali dispersi a Incrocio Fine Variante Di Etroubles",
-   "tipo": "altro",
-   "quando": "2026-12-25T01:31:00Z"
   },
   {
    "id": "e446fcdcc3bca67b",
@@ -171,13 +346,6 @@
    "km": 31.3
   },
   {
-   "id": "f31c7b0e152112e8",
-   "strada": "SS11 Padana Superiore",
-   "testo": "traffico rallentato causa incidente a Incrocio Bedizzole",
-   "tipo": "incidente",
-   "quando": "2026-12-25T01:23:00Z"
-  },
-  {
    "id": "4f64736e1f49fcd0",
    "strada": "SS5 Via Tiburtina Valeria",
    "testo": "mezzi spargisale in azione tra 4,52 km dopo Incrocio Arsoli e 55 m prima di Incrocio Avezzano - SS82 Della Valle Del Liri",
@@ -236,20 +404,6 @@
    "lat": 42.2422111,
    "lon": 13.7370477,
    "da": "Navelli - SS153 Della Valle Del Tirino"
-  },
-  {
-   "id": "ad9bcd96dc0890a8",
-   "strada": "SS24 Del Monginevro",
-   "testo": "presenza di alberi sulla carreggiata a Incrocio Chiomonte in direzione Incrocio Torino",
-   "tipo": "altro",
-   "quando": "2026-12-25T01:19:00Z",
-   "lat": 45.119542,
-   "lon": 6.985306,
-   "da": "Chiomonte",
-   "indicativo": true,
-   "dirlat": 45.4833526,
-   "dirlon": 12.2422779,
-   "dir": "Incrocio Torino"
   },
   {
    "id": "c3ab81eac675b7a1",
@@ -407,21 +561,6 @@
    "km": 62.0
   },
   {
-   "id": "e834a090ee1d1e30",
-   "strada": "SS361 Septempedana",
-   "testo": "mezzi spargisale in azione tra 2,756 km dopo Incrocio S.Severino Marche - SS502 Di Cingoli e 3,817 km prima di Incrocio Bagnara",
-   "tipo": "altro",
-   "quando": "2026-12-24T23:27:00Z",
-   "lat": 43.236107,
-   "lon": 13.1890397,
-   "da": "S.Severino Marche - SS502 Di Cingoli",
-   "lat2": 38.31438,
-   "lon2": 15.84254,
-   "a": "Bagnara",
-   "indicativo": true,
-   "km": 709.2
-  },
-  {
    "id": "346e12de868506be",
    "strada": "A13 Bologna-Padova",
    "testo": "nebbia a banchi dalle 00:19 del 25 dicembre 2026 tra Svincolo Monselice e Allacciamento A4 Torino-Trieste",
@@ -526,19 +665,6 @@
    "da": "Pontebba"
   },
   {
-   "id": "ad7b3fa3be655fff",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "animali morti a Svincolo Gerbole in direzione Svincolo Torino - Corso Orbassano",
-   "tipo": "altro",
-   "quando": "2026-12-24T22:24:00Z",
-   "lat": 44.97361,
-   "lon": 7.51951,
-   "da": "Gerbole",
-   "dirlat": 45.037596,
-   "dirlon": 7.6290789,
-   "dir": "Corso Orbassano"
-  },
-  {
    "id": "c3273e1c20c24d81",
    "strada": "A1 Firenze-Roma",
    "testo": "ripristino incidente causa incidente dalle 23:18 del 24 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Nord in direzione Firenze",
@@ -567,13 +693,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "05285ecb0bec274a",
-   "strada": "SS35 Dei Giovi",
-   "testo": "mezzi spargisale in azione tra 388 m dopo Incrocio Pietrabissarra e 176 m prima di Incrocio Serravalle - SS35 Bis Dei Giovi",
-   "tipo": "altro",
-   "quando": "2026-12-24T22:03:00Z"
   },
   {
    "id": "7c44f9a226a8d453",
@@ -700,54 +819,11 @@
    "quando": "2026-12-24T19:11:00Z"
   },
   {
-   "id": "c68328d3cfec1e2c",
-   "strada": "SS47 Della Valsugana",
-   "testo": "mezzi spargisale in azione tra Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
-   "tipo": "altro",
-   "quando": "2026-12-24T18:59:00Z",
-   "lat2": 45.98222,
-   "lon2": 11.67696,
-   "a": "Martincelli"
-  },
-  {
    "id": "05fed79dfd7bbae3",
    "strada": "SS13 Pontebbana",
    "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
    "tipo": "altro",
    "quando": "2026-12-24T18:19:00Z"
-  },
-  {
-   "id": "3109ee60373ad585",
-   "strada": "SS158 Della Valle Del Volturno",
-   "testo": "mezzi spargisale in azione tra Incrocio Alfedena - SS83 Marsicana e 8,813 km prima di Incrocio Pizzone",
-   "tipo": "altro",
-   "quando": "2026-12-24T18:17:00Z",
-   "lat": 41.7418239,
-   "lon": 14.0451415,
-   "da": "Alfedena - SS83 Marsicana",
-   "lat2": 41.678523,
-   "lon2": 14.0102759,
-   "a": "Pizzone",
-   "indicativo": true,
-   "km": 9.1
-  },
-  {
-   "id": "d5924d886514c8a7",
-   "strada": "SS83 Marsicana",
-   "testo": "mezzi spargisale in azione tra 839 m dopo Incrocio Gioia Dei Marsi e 5,185 km prima di Incrocio Ponte Zittola - SS17 Dell app. Abruzzese",
-   "tipo": "altro",
-   "quando": "2026-12-24T18:15:00Z",
-   "lat": 42.3550585,
-   "lon": 13.3901736,
-   "da": "Gioia Dei Marsi",
-   "indicativo": true
-  },
-  {
-   "id": "d3349785a009e93a",
-   "strada": "SS5 Via Tiburtina Valeria",
-   "testo": "mezzi spargisale in azione tra 841 m dopo Incrocio Cerchio - SS83 Marsicana e 815 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
-   "tipo": "altro",
-   "quando": "2026-12-24T18:13:00Z"
   },
   {
    "id": "99c58817deec72c9",
@@ -967,86 +1043,6 @@
    "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 1 gennaio 2027 alle 17:30 del 19 luglio 2027 tra Incrocio Casello Castellammare Di Stabia A3 Na-Sa e Incrocio Colli Di Fontanelle - SS163 Amalfitana",
    "tipo": "lavori",
    "quando": "2026-12-24T14:05:00Z"
-  },
-  {
-   "id": "4a942b66b1f33ccd",
-   "strada": "SS163 Amalfitana",
-   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 1 gennaio 2027 alle 17:30 del 19 luglio 2027 tra Incrocio Meta Di Sorrento - SS145 Sorrentina e Incrocio Vietri Sul Mare - SS18 Tirrena Inferiore",
-   "tipo": "lavori",
-   "quando": "2026-12-24T14:01:00Z"
-  },
-  {
-   "id": "b219eaa64f7f7c77",
-   "strada": "SS 640 DIR RACCORDO DI PIETRAPERZIA",
-   "testo": "senso unico alternato causa lavori dalle 23:00 del 10 gennaio 2027 alle 17:00 del 11 agosto 2027 tra galleria artificiale Gabil Gabel e .",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:56:00Z"
-  },
-  {
-   "id": "a2e8e8393c7657ec",
-   "strada": "SS189 Della Valle Dei Platani",
-   "testo": "riduzione di carreggiata causa lavori dalle 00:01 del 29 dicembre 2026 alle 23:00 del 28 febbraio 2027 tra Incrocio Manganaro - SS121 Catanese e Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:49:00Z"
-  },
-  {
-   "id": "14dbb4d72a8fab69",
-   "strada": "SS189 Della Valle Dei Platani",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 31 agosto alle 23:59 del 28 dicembre 2026 a Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:48:00Z"
-  },
-  {
-   "id": "cf5001f60615a7fb",
-   "strada": "SS190 Delle Solfare",
-   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 7 alle 17:00 del 23 gennaio 2027 tra Incrocio Butera e Incrocio Lago Di Disueri",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:43:00Z",
-   "lat": 37.1863903,
-   "lon": 14.1862717,
-   "da": "Butera",
-   "indicativo": true
-  },
-  {
-   "id": "238e8f7baec2c25d",
-   "strada": "SS624 Palermo-Sciacca",
-   "testo": "divieto di circolazione dei mezzi con peso superiore a 26 tonnellate, riduzione di carreggiata causa lavori di manutenzione dalle 20:00 del 24 dicembre 2026 alle 23:59 del 7 gennaio 2027 tra Incrocio Giacalone e Incrocio S.Cipirello",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:41:00Z",
-   "lat": 38.01786,
-   "lon": 13.24755,
-   "da": "Giacalone",
-   "lat2": 37.96296,
-   "lon2": 13.1753795,
-   "a": "S.Cipirello",
-   "indicativo": true,
-   "km": 10.5
-  },
-  {
-   "id": "ffd3b724c78e8057",
-   "strada": "SP34(TN) SS239-Villa Rendena-SS421-Tavodo",
-   "testo": "senso unico alternato causa lavori dalle 08:00 del 24 alle 17:00 del 28 dicembre 2026 tra Incrocio SP34dir-Seo e Incrocio SS421-Tavodo",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:28:00Z",
-   "lat": 46.0561315,
-   "lon": 10.8704377,
-   "da": "SP34dir-Seo",
-   "indicativo": true
-  },
-  {
-   "id": "de86ff1ede1062df",
-   "strada": "SP241 Strada Riccomassimo",
-   "testo": "tratto chiuso causa lavori dalle 17:00 del 24 dicembre 2026 alle 23:59 del 8 gennaio 2027 tra Via San Carlo Borromeo e Via al Ruch",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T13:25:00Z",
-   "lat": 45.5333425,
-   "lon": 10.5137203,
-   "da": "Via San Carlo Borromeo",
-   "lat2": 45.8299577,
-   "lon2": 10.5037417,
-   "a": "Via al Ruch",
-   "indicativo": true,
-   "km": 39.6
   },
   {
    "id": "aspi557381",
@@ -8990,32 +8986,6 @@
    "paese": "Francia"
   },
   {
-   "id": "a3ebdfc4fc2572bc",
-   "strada": "N104 (Francia)",
-   "testo": "incidente dalle 01:22 del 25 dicembre 2026 · Su 0 m · 1582 m a ovest di Sainte-Geneviève-des-Bois · Direzione Villiers-Adam (da i Ulis)",
-   "tipo": "incidente",
-   "quando": "2026-12-25T01:24:04.535+01:00",
-   "corsie": "",
-   "inizio": "2026-12-25T01:22:50+01:00",
-   "fine": "",
-   "lat": 48.62502,
-   "lon": 2.32046,
-   "paese": "Francia"
-  },
-  {
-   "id": "6224524e13993d03",
-   "strada": "N89 (Francia)",
-   "testo": "incidente dalle 01:37 del 25 dicembre 2026 · 3165 m a est di Yvrac · Fuori dalle corsie di marcia · Direzione Bordeaux (da Libourne)",
-   "tipo": "incidente",
-   "quando": "2026-12-25T01:37:49.875+01:00",
-   "corsie": "",
-   "inizio": "2026-12-25T01:37:48.142000+01:00",
-   "fine": "",
-   "lat": 44.87392,
-   "lon": -0.43177,
-   "paese": "Francia"
-  },
-  {
    "id": "ed51f75d79ac6aba",
    "strada": "N12 (Francia)",
    "testo": "incidente dalle 01:39 del 25 dicembre 2026 · 8065 m a est di La Jarretière · Fuori dalle corsie di marcia · Direzione Rennes (da Paris)",
@@ -9055,19 +9025,6 @@
    "paese": "Francia"
   },
   {
-   "id": "4098b70809b7a594",
-   "strada": "N12 (Francia)",
-   "testo": "incidente dalle 01:58 del 25 dicembre 2026 · Su 0 m · 897 m a ovest di 13600 · Fuori dalle corsie di marcia · Direzione Paris (da Brest)",
-   "tipo": "incidente",
-   "quando": "2026-12-25T01:59:06.063+01:00",
-   "corsie": "",
-   "inizio": "2026-12-25T01:58:34+01:00",
-   "fine": "",
-   "lat": 48.80109,
-   "lon": 1.94204,
-   "paese": "Francia"
-  },
-  {
    "id": "15f87b17629349d8",
    "strada": "N12 (Francia)",
    "testo": "incidente dalle 01:26 del 25 dicembre 2026 · 251 m a est di Kériel · Direzione Brest (da Paris)",
@@ -9096,42 +9053,133 @@
    "lon2": -4.26055
   },
   {
-   "id": "3b01df04613c9618",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 02:09 del 25 dicembre 2026 · 307 m a ovest di Foussignac · Su rampa di uscita · Direzione Limoges (da Saintes)",
+   "id": "30c496a8b797ec7a",
+   "strada": "A84 (Francia)",
+   "testo": "incidente dalle 02:53 del 25 dicembre 2026 · 5221 m a est di Guilberville · Fuori dalle corsie di marcia · Direzione Rennes (da Caen)",
    "tipo": "incidente",
-   "quando": "2026-12-25T02:09:20.886+01:00",
+   "quando": "2026-12-25T02:53:11.197+01:00",
    "corsie": "",
-   "inizio": "2026-12-25T02:09:19.750000+01:00",
+   "inizio": "2026-12-25T02:53:08.420000+01:00",
    "fine": "",
-   "lat": 45.68967,
-   "lon": -0.13709,
+   "lat": 49.00944,
+   "lon": -0.89555,
    "paese": "Francia"
   },
   {
-   "id": "b900dd7c73e4e3f6",
-   "strada": "A1 (Francia)",
-   "testo": "incidente dalle 02:19 del 25 dicembre 2026 · 5128 m a sud di area di servizio di Phalempin Est · Fuori dalle corsie di marcia · Direzione Lille (da Paris)",
+   "id": "8d5746bf72e90b65",
+   "strada": "N184 (Francia)",
+   "testo": "incidente dalle 02:55 del 25 dicembre 2026 · Su 0 m · 32 m a ovest di 23039 · Direzione L'Isle-Adam (da Saint-Germain-en-Laye (N13))",
    "tipo": "incidente",
-   "quando": "2026-12-25T02:20:44.295+01:00",
+   "quando": "2026-12-25T02:56:02.924+01:00",
    "corsie": "",
-   "inizio": "2026-12-25T02:19:23+01:00",
+   "inizio": "2026-12-25T02:55:37+01:00",
    "fine": "",
-   "lat": 50.49428,
-   "lon": 2.99745,
+   "lat": 49.07017,
+   "lon": 2.2211,
    "paese": "Francia"
   },
   {
-   "id": "4a7dd86ad2a91932",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 02:21 del 25 dicembre 2026",
-   "tipo": "incidente",
-   "quando": "2026-12-25T02:21:37.879+01:00",
+   "id": "f16c7c736d5d807d",
+   "strada": "N10 (Francia)",
+   "testo": "segnalazione dalle 03:01 del 25 dicembre 2026 · 932 m a sud di Ruffec sud · Fuori dalle corsie di marcia · Direzione Paris (da Bordeaux)",
+   "tipo": "altro",
+   "quando": "2026-12-25T03:01:10.170+01:00",
    "corsie": "",
-   "inizio": "2026-12-25T02:21:35.372000+01:00",
+   "inizio": "2026-12-25T03:01:07.201000+01:00",
    "fine": "",
-   "lat": 43.58781,
-   "lon": 1.17295,
+   "lat": 45.99689,
+   "lon": 0.20035,
+   "paese": "Francia"
+  },
+  {
+   "id": "a2687c1f6d10aef8",
+   "strada": "N10 (Francia)",
+   "testo": "incidente dalle 02:33 del 25 dicembre 2026 · 2423 m a sud di 17547 · Fuori dalle corsie di marcia · Direzione Paris (da Bordeaux)",
+   "tipo": "incidente",
+   "quando": "2026-12-25T03:07:48.057+01:00",
+   "corsie": "",
+   "inizio": "2026-12-25T02:33:35.185000+01:00",
+   "fine": "",
+   "lat": 45.54597,
+   "lon": -0.02337,
+   "paese": "Francia"
+  },
+  {
+   "id": "35145b3c8ec0bc05",
+   "strada": "N10 (Francia)",
+   "testo": "lavori dalle 03:07 del 25 dicembre 2026 · 2423 m a sud di 17547 · Direzione Paris (da Bordeaux)",
+   "tipo": "lavori",
+   "quando": "2026-12-25T03:07:48.057+01:00",
+   "corsie": "corsie ridotte",
+   "inizio": "2026-12-25T03:07:46.075000+01:00",
+   "fine": "",
+   "lat": 45.54597,
+   "lon": -0.02337,
+   "paese": "Francia"
+  },
+  {
+   "id": "262e2181b458ff1b",
+   "strada": "N165 (Francia)",
+   "testo": "segnalazione dalle 03:13 del 25 dicembre 2026 · 2901 m a sud di Kerlez · Direzione Brest (da Nantes)",
+   "tipo": "altro",
+   "quando": "2026-12-25T03:13:46.589+01:00",
+   "corsie": "",
+   "inizio": "2026-12-25T03:13:43.387000+01:00",
+   "fine": "",
+   "lat": 48.07454,
+   "lon": -4.0461,
+   "paese": "Francia"
+  },
+  {
+   "id": "928049c75f5dc65f",
+   "strada": "N88 (Francia)",
+   "testo": "incidente dalle 03:14 del 25 dicembre 2026 · 6476 m a nord di Albi nord · Direzione Toulouse (da Séverac-le-Château)",
+   "tipo": "incidente",
+   "quando": "2026-12-25T03:14:29.391+01:00",
+   "corsie": "",
+   "inizio": "2026-12-25T03:14:26.384000+01:00",
+   "fine": "",
+   "lat": 43.99394,
+   "lon": 2.17286,
+   "paese": "Francia"
+  },
+  {
+   "id": "5fa516521568a7a6",
+   "strada": "A6A (Francia)",
+   "testo": "incidente dalle 03:14 del 25 dicembre 2026 · Su 400 m · Direzione Wissous (A6) (da Paris - Porte di Orléans)",
+   "tipo": "incidente",
+   "quando": "2026-12-25T03:16:03.361+01:00",
+   "corsie": "",
+   "inizio": "2026-12-25T03:14:19+01:00",
+   "fine": "",
+   "lat": 48.81443,
+   "lon": 2.33606,
+   "paese": "Francia"
+  },
+  {
+   "id": "59cf95b364218c33",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 03:18 del 25 dicembre 2026 · 269 m a ovest di Lanester · Direzione Nantes (da Brest)",
+   "tipo": "incidente",
+   "quando": "2026-12-25T03:18:05.137+01:00",
+   "corsie": "",
+   "inizio": "2026-12-25T03:18:02.625000+01:00",
+   "fine": "",
+   "lat": 47.7817,
+   "lon": -3.34163,
+   "paese": "Francia"
+  },
+  {
+   "id": "bc82d7fac25b410b",
+   "strada": "A51 (Francia)",
+   "testo": "incidente dalle 03:17 del 25 dicembre 2026 · 637 m a sud di Aix-en-Provence - Jas di Bouff · Direzione Grenoble (da Marseille)",
+   "tipo": "incidente",
+   "quando": "2026-12-25T03:18:11.254+01:00",
+   "corsie": "",
+   "inizio": "2026-12-25T03:17:36.510000+01:00",
+   "fine": "",
+   "lat": 43.52436,
+   "lon": 5.4267,
    "paese": "Francia"
   }
  ]
