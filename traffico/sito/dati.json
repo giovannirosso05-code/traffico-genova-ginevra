@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T02:47+00:00",
+ "aggiornato": "2026-12-25T03:03+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,33 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "079db1dbbc9e7504",
+   "strada": "A13 Bologna-Padova",
+   "testo": "mezzi spargisale in azione dalle 21:50 del 24 dicembre 2026 tra Svincolo Occhiobello e Allacciamento A4 Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2026-12-25T03:02:00Z",
+   "lat": 44.92331,
+   "lon": 11.59147,
+   "da": "Occhiobello"
+  },
+  {
+   "id": "daec79754bcdfa15",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 03:50 del 25 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-25T02:52:00Z",
+   "lat": 41.54494,
+   "lon": 13.48605,
+   "da": "Ceprano",
+   "lat2": 41.5008,
+   "lon2": 13.67471,
+   "a": "Pontecorvo",
+   "km": 19.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "57510983193978cd",
    "strada": "SS24 Del Monginevro",
@@ -530,20 +557,6 @@
    "km": 64.6
   },
   {
-   "id": "f160be5af1482c9a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "mezzi spargisale in azione dalle 01:00 del 25 dicembre 2026 tra Svincolo Sasso Marconi e Svincolo Fabro",
-   "tipo": "altro",
-   "quando": "2026-12-25T00:06:00Z",
-   "lat": 44.35801,
-   "lon": 11.26224,
-   "da": "Sasso Marconi",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 210.3
-  },
-  {
    "id": "5e18f33b9988faf7",
    "strada": "SS18 Tirrena Inferiore",
    "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
@@ -578,13 +591,6 @@
    "da": "Monselice"
   },
   {
-   "id": "465d0823760a987e",
-   "strada": "A13 Bologna-Padova",
-   "testo": "mezzi spargisale in azione dalle 21:50 del 24 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
-   "tipo": "altro",
-   "quando": "2026-12-24T23:20:00Z"
-  },
-  {
    "id": "69467fe5f454dbe4",
    "strada": "A1 Milano-Bologna",
    "testo": "nebbia a banchi dalle 22:39 del 24 dicembre 2026 tra Svincolo Parma e Allacciamento A14 Bologna Borgo Panigale",
@@ -614,21 +620,6 @@
    "testo": "mezzi spargisale in azione dalle 23:45 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A14 Bologna-Taranto",
    "tipo": "altro",
    "quando": "2026-12-24T22:47:00Z"
-  },
-  {
-   "id": "2570de5b9ffd8bac",
-   "strada": "A1 Raccordo Sasso Marconi-SS64",
-   "testo": "mezzi spargisale in azione dalle 23:39 del 24 dicembre 2026 tra Svincolo Sasso Marconi - SS325 e Svincolo Sasso Marconi - SS64",
-   "tipo": "altro",
-   "quando": "2026-12-24T22:47:00Z",
-   "lat": 44.3508128,
-   "lon": 11.2674111,
-   "da": "Sasso Marconi - SS325",
-   "lat2": 44.4488095,
-   "lon2": 11.2722551,
-   "a": "Sasso Marconi - SS64",
-   "indicativo": true,
-   "km": 13.1
   },
   {
    "id": "f4278b6a70983650",
@@ -734,13 +725,6 @@
    "lat": 43.43791,
    "lon": 11.14777,
    "da": "Colle Val D elsa Nord"
-  },
-  {
-   "id": "957564aa4a18eece",
-   "strada": "A13 Raccordo Porto Garibaldi",
-   "testo": "mezzi spargisale in azione dalle 21:52 del 24 dicembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo Ferrara-SS 16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-12-24T20:53:00Z"
   },
   {
    "id": "23b36922339a3192",
@@ -1032,6 +1016,20 @@
    "testo": "senso unico alternato causa lavori dalle 23:00 del 10 gennaio 2027 alle 17:00 del 11 agosto 2027 tra galleria artificiale Gabil Gabel e .",
    "tipo": "lavori",
    "quando": "2026-12-24T13:56:00Z"
+  },
+  {
+   "id": "a2e8e8393c7657ec",
+   "strada": "SS189 Della Valle Dei Platani",
+   "testo": "riduzione di carreggiata causa lavori dalle 00:01 del 29 dicembre 2026 alle 23:00 del 28 febbraio 2027 tra Incrocio Manganaro - SS121 Catanese e Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:49:00Z"
+  },
+  {
+   "id": "14dbb4d72a8fab69",
+   "strada": "SS189 Della Valle Dei Platani",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 31 agosto alle 23:59 del 28 dicembre 2026 a Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:48:00Z"
   },
   {
    "id": "aspi557381",
