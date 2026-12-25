@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T16:06+00:00",
+ "aggiornato": "2026-12-25T16:21+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,67 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e4f91d93187e9805",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "animali sulla strada dalle 17:11 del 25 dicembre 2026 a Svincolo Grottaminarda",
+   "tipo": "altro",
+   "quando": "2026-12-25T16:18:00Z",
+   "lat": 41.06379,
+   "lon": 15.0608,
+   "da": "Grottaminarda"
+  },
+  {
+   "id": "f109a740de73122b",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 17:11 del 25 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-25T16:17:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "9f008c43f464d206",
+   "strada": "Bologna Via Vasco da Gama",
+   "testo": "incidente a Via Vasco da Gama",
+   "tipo": "incidente",
+   "quando": "2026-12-25T16:15:00Z"
+  },
+  {
+   "id": "1f9e8e7d21fe2ab1",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "veicolo in avaria a Incrocio Civate in direzione Incrocio Monza - SS527 Bustese",
+   "tipo": "altro",
+   "quando": "2026-12-25T16:15:00Z",
+   "lat": 45.8268262,
+   "lon": 9.331658,
+   "da": "Civate",
+   "indicativo": true,
+   "dirlat": 45.602631,
+   "dirlon": 8.8117939,
+   "dir": "SS527 Bustese"
+  },
+  {
+   "id": "ace3167099a9a038",
+   "strada": "A21 Torino-Brescia",
+   "testo": "impianto di distribuzione carburante chiuso a Area di servizio Tortona in direzione Torino",
+   "tipo": "chiusura",
+   "quando": "2026-12-25T16:07:00Z",
+   "lat": 44.90977,
+   "lon": 8.8437,
+   "da": "Tortona",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
   {
    "id": "e769928f013c7429",
    "strada": "SS148 Pontina",
@@ -83,33 +144,6 @@
    "indicativo": true
   },
   {
-   "id": "9a4bfa6a697cb554",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicoli scortati per maltempo dalle 16:46 del 25 dicembre 2026 tra Svincolo Occhiobello e Svincolo Ferrara Nord in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-25T15:50:00Z",
-   "lat": 44.92331,
-   "lon": 11.59147,
-   "da": "Occhiobello",
-   "lat2": 44.86831,
-   "lon2": 11.56993,
-   "a": "Ferrara Nord",
-   "km": 7.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "a985a5807ca8968c",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "veicolo in avaria a Incrocio Borello in direzione Incrocio Ravenna",
-   "tipo": "altro",
-   "quando": "2026-12-25T15:43:00Z",
-   "lat": 44.06891,
-   "lon": 12.18594,
-   "da": "Borello"
-  },
-  {
    "id": "120dde5948fc8b5b",
    "strada": "SS170 Dir/A Di Castel Del Monte",
    "testo": "senso unico alternato causa lavori dalle 07:00 del 20 novembre 2026 alle 17:00 del 31 gennaio 2027 tra Incrocio Castel Del Monte - SS170 Dir/B e Incrocio Andria - SS98 Andriese Coratina",
@@ -152,13 +186,6 @@
    "lon": 14.6572772,
    "da": "Staz. Di Sepino",
    "indicativo": true
-  },
-  {
-   "id": "2080665db4967728",
-   "strada": "Genova Via Acquarone",
-   "testo": "olio sulla strada a Via Acquarone",
-   "tipo": "altro",
-   "quando": "2026-12-25T14:46:00Z"
   },
   {
    "id": "02ac1ffe278ccb81",
@@ -1148,32 +1175,6 @@
    "testo": "strada chiusa causa manifestazione dalle 09:00 alle 13:00 del 4 gennaio 2027 a Via Italo Svevo",
    "tipo": "chiusura",
    "quando": "2026-12-24T07:49:00Z"
-  },
-  {
-   "id": "6d9fbf9ae9a48930",
-   "strada": "Bologna Via Italo Svevo",
-   "testo": "strada chiusa causa manifestazione dalle 09:00 alle 13:00 del 4 gennaio 2027 tra Via Tommaso Casini e Via Grazia Deledda",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T07:47:00Z",
-   "lat2": 41.9452009,
-   "lon2": 12.5598743,
-   "a": "Via Grazia Deledda",
-   "indicativo": true
-  },
-  {
-   "id": "efbdfc78a4dda695",
-   "strada": "Bologna Via Tommaso Casini",
-   "testo": "strada chiusa causa manifestazione dalle 09:00 alle 13:00 del 4 gennaio 2027 tra Via Ada Negri e Via Lodovico Frati",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T07:42:00Z",
-   "lat": 44.5130161,
-   "lon": 11.396744,
-   "da": "Via Ada Negri",
-   "lat2": 44.5107669,
-   "lon2": 11.3984964,
-   "a": "Via Lodovico Frati",
-   "indicativo": true,
-   "km": 0.3
   },
   {
    "id": "aspi557381",
