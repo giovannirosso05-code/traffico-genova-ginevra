@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T09:50+00:00",
+ "aggiornato": "2026-12-25T10:05+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,100 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e15748861e09a6b9",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 10:59 del 25 dicembre 2026 tra Svincolo Caianello e Svincolo San Vittore in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-25T10:04:00Z",
+   "lat": 41.30548,
+   "lon": 14.08971,
+   "da": "Caianello",
+   "lat2": 41.43389,
+   "lon2": 13.89468,
+   "a": "San Vittore",
+   "km": 26.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "a2ea3da1b00097cb",
+   "strada": "A4 Milano-Brescia",
+   "testo": "code a tratti causa traffico intenso dalle 11:02 del 25 dicembre 2026 tra Svincolo Sesto San Giovanni-Viale Zara e Svincolo Viale Monte Ceneri incrocio Viale Certosa in direzione Torino",
+   "tipo": "code",
+   "quando": "2026-12-25T10:03:00Z"
+  },
+  {
+   "id": "738d57d1ed6c61ed",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "incidente causa imprecisate a Svincolo Fornovo in direzione Parma",
+   "tipo": "incidente",
+   "quando": "2026-12-25T10:00:00Z",
+   "lat": 44.69476,
+   "lon": 10.08696,
+   "da": "Fornovo",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "04478bad94638f3e",
+   "strada": "A4 Milano-Brescia",
+   "testo": "code a tratti causa traffico intenso dalle 10:58 del 25 dicembre 2026 tra Svincolo Sesto San Giovanni-Viale Zara e Barriera Di Milano Est in direzione Brescia",
+   "tipo": "code",
+   "quando": "2026-12-25T10:00:00Z",
+   "lat2": 45.55581,
+   "lon2": 9.26861,
+   "a": "Milano Est",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "c83f747f36776b48",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 10:58 del 25 dicembre 2026 tra Svincolo Celle Ligure e Svincolo Albisola in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-25T09:59:00Z",
+   "lat": 44.34923,
+   "lon": 8.55365,
+   "da": "Celle Ligure",
+   "lat2": 44.33489,
+   "lon2": 8.50747,
+   "a": "Albisola",
+   "km": 4.8,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "bb80e961347d44d7",
+   "strada": "A24 Tratto Urbano",
+   "testo": "veicolo fermo o in avaria dalle 10:52 del 25 dicembre 2026 tra Svincolo Portonaccio - Galla Placidia e Svincolo Tangenziale Est in direzione tangenziale Est",
+   "tipo": "altro",
+   "quando": "2026-12-25T09:58:00Z",
+   "lat2": 45.40951,
+   "lon2": 11.08996,
+   "a": "Tangenziale Est",
+   "dirlat": 45.5801845,
+   "dirlon": 11.5096396,
+   "dir": "tangenziale"
+  },
+  {
+   "id": "d1a7c5275513b08f",
+   "strada": "A14 Pescara-Bari",
+   "testo": "animali sulla strada dalle 10:53 del 25 dicembre 2026 tra Svincolo Trani e Svincolo Molfetta",
+   "tipo": "altro",
+   "quando": "2026-12-25T09:57:00Z",
+   "lat": 41.21921,
+   "lon": 16.41196,
+   "da": "Trani",
+   "lat2": 41.17653,
+   "lon2": 16.57049,
+   "a": "Molfetta",
+   "km": 16.9
+  },
   {
    "id": "d4f482aaeaecc6d7",
    "strada": "A1 Firenze-Roma",
@@ -47,36 +141,6 @@
    "lat": 45.66566,
    "lon": 7.68527,
    "da": "Verres"
-  },
-  {
-   "id": "533a440502e0393b",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "traffico rallentato con code a tratti tra 9,5 km prima di Svincolo Borgotaro e 9,6 km dopo Svincolo Fornovo in direzione Parma",
-   "tipo": "code",
-   "quando": "2026-12-25T09:44:00Z",
-   "lat": 44.57116,
-   "lon": 9.95151,
-   "da": "Borgotaro",
-   "lat2": 44.69476,
-   "lon2": 10.08696,
-   "a": "Fornovo",
-   "km": 20.9,
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
-  },
-  {
-   "id": "4899b1f1055898ef",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "incidente a Svincolo Fornovo in direzione Parma",
-   "tipo": "incidente",
-   "quando": "2026-12-25T09:44:00Z",
-   "lat": 44.69476,
-   "lon": 10.08696,
-   "da": "Fornovo",
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
   },
   {
    "id": "3bab3ff443f0b06b",
@@ -136,23 +200,6 @@
    "dir": "Brescia"
   },
   {
-   "id": "7d56ff5f96728eb5",
-   "strada": "A14 Bari-Taranto",
-   "testo": "veicolo fermo o in avaria dalle 10:23 del 25 dicembre 2026 tra Svincolo Acquaviva Delle Fonti e Svincolo Bari Sud in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-25T09:27:00Z",
-   "lat": 40.89296,
-   "lon": 16.87404,
-   "da": "Acquaviva Delle Fonti",
-   "lat2": 41.06264,
-   "lon2": 16.8331,
-   "a": "Bari Sud",
-   "km": 23.0,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "f5596add3510f982",
    "strada": "A13 Bologna-Padova",
    "testo": "personale su strada dalle 10:24 del 25 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Ferrara Sud in direzione Bologna",
@@ -194,23 +241,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "a77e6eba6f0d6192",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 10:22 del 25 dicembre 2026 tra Svincolo Teramo-Giulianova-Mosciano e Svincolo Val Vibrata in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-25T09:24:00Z",
-   "lat": 42.71665,
-   "lon": 13.91362,
-   "da": "Teramo-Giulianova-Mosciano",
-   "lat2": 42.84195,
-   "lon2": 13.90283,
-   "a": "Val Vibrata",
-   "km": 16.8,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "b53d7963ed7b4b73",
@@ -258,23 +288,6 @@
    "dir": "Brescia"
   },
   {
-   "id": "01c90fcede494eb2",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 09:48 del 25 dicembre 2026 tra Svincolo Poggio Imperiale e Svincolo San Severo in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-25T09:12:00Z",
-   "lat": 41.85226,
-   "lon": 15.3598,
-   "da": "Poggio Imperiale",
-   "lat2": 41.69199,
-   "lon2": 15.40778,
-   "a": "San Severo",
-   "km": 21.9,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "f67609683dd9eeeb",
    "strada": "A4 Brescia-Padova",
    "testo": "nebbia tra Svincolo Peschiera e Svincolo Soave",
@@ -314,19 +327,6 @@
    "lon2": 6.82935,
    "a": "Oulx Ovest",
    "km": 54.1
-  },
-  {
-   "id": "975448b72d207fb8",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "animali sulla strada dalle 09:48 del 25 dicembre 2026 tra Svincolo Rosignano Marittimo e Svincolo Collesalvetti/Sgc Fi-Pi-Li in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-25T09:04:00Z",
-   "lat": 43.39538,
-   "lon": 10.46829,
-   "da": "Rosignano Marittimo",
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "15a8d49a63471970",
@@ -455,13 +455,6 @@
    "lat": 40.28675,
    "lon": 9.1536,
    "da": "Orotelli"
-  },
-  {
-   "id": "3747a7249a7d6c8b",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra 864 m dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
-   "tipo": "altro",
-   "quando": "2026-12-25T06:41:00Z"
   },
   {
    "id": "2e640cbc45a31172",
