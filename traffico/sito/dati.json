@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T04:33+00:00",
+ "aggiornato": "2026-12-25T04:48+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,75 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "60c73ddddec81a02",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo fermo o in avaria dalle 05:46 del 25 dicembre 2026 tra Svincolo Vignole Borbera e Svincolo Isola Del Cantone in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-25T04:46:00Z",
+   "lat": 44.7099475,
+   "lon": 8.8912621,
+   "da": "Vignole Borbera",
+   "lat2": 44.64092,
+   "lon2": 8.95535,
+   "a": "Isola Del Cantone",
+   "indicativo": true,
+   "km": 11.0,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "9c38e7c794fe7d87",
+   "strada": "SS19 Delle Calabrie",
+   "testo": "mezzi spargisale in azione tra 7,683 km dopo Incrocio Carpanzano e 6,926 km prima di Incrocio Soveria Mannelli",
+   "tipo": "altro",
+   "quando": "2026-12-25T04:45:00Z"
+  },
+  {
+   "id": "85a5881c27531283",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "materiali dispersi a Svincolo Aulla in direzione Parma",
+   "tipo": "altro",
+   "quando": "2026-12-25T04:42:00Z",
+   "lat": 44.2201,
+   "lon": 9.95831,
+   "da": "Aulla",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "956ef544df8ffaa6",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "veicolo in avaria a Svincolo Pontremoli in direzione Parma",
+   "tipo": "altro",
+   "quando": "2026-12-25T04:42:00Z",
+   "lat": 44.35359,
+   "lon": 9.89669,
+   "da": "Pontremoli",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "715d431004a34c1f",
+   "strada": "SS108 Bis Silana Di Cariati",
+   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e 650 m prima di Incrocio Garga - SS107 Silana Crotonese",
+   "tipo": "altro",
+   "quando": "2026-12-25T04:41:00Z",
+   "lat2": 39.2846539,
+   "lon2": 16.6415301,
+   "a": "Garga - SS107 Silana Crotonese",
+   "indicativo": true
+  },
+  {
+   "id": "c571089741fc7867",
+   "strada": "A8 Milano-Varese",
+   "testo": "incidente dalle 05:37 del 25 dicembre 2026 tra Terminal 1 - Aeroporto Malpensa e Allacciamento A9 Lainate-Como Chiasso in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-25T04:40:00Z"
+  },
   {
    "id": "c14baa5a1c086c71",
    "strada": "SS652 Di Fondo Valle Sangro",
@@ -62,19 +131,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "956ef544df8ffaa6",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria a Svincolo Pontremoli in direzione Parma",
-   "tipo": "altro",
-   "quando": "2026-12-25T04:26:00Z",
-   "lat": 44.35359,
-   "lon": 9.89669,
-   "da": "Pontremoli",
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
   },
   {
    "id": "340f81ba46d4925b",
@@ -255,23 +311,6 @@
    "lat2": 44.82158,
    "lon2": 10.20626,
    "a": "Parma Ovest"
-  },
-  {
-   "id": "92b2fd210d1aac6e",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "veicolo fermo o in avaria dalle 04:12 del 25 dicembre 2026 tra Svincolo Settebagni e Svincolo Castelnuovo di Porto in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-25T03:18:00Z",
-   "lat": 42.01824,
-   "lon": 12.52988,
-   "da": "Settebagni",
-   "lat2": 42.0931,
-   "lon2": 12.5725,
-   "a": "Castelnuovo di Porto",
-   "km": 10.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "025fa580fcf21090",
@@ -1119,21 +1158,6 @@
    "km": 0.1
   },
   {
-   "id": "23e7c384465b5d36",
-   "strada": "A14 Pescara-Bari",
-   "testo": "vento forte dalle 13:27 del 23 dicembre 2026 tra Svincolo Termoli-Molise e Svincolo Poggio Imperiale",
-   "tipo": "meteo",
-   "quando": "2026-12-24T09:06:00Z",
-   "lat": 41.9983273,
-   "lon": 14.9939366,
-   "da": "Termoli-Molise",
-   "lat2": 41.85226,
-   "lon2": 15.3598,
-   "a": "Poggio Imperiale",
-   "indicativo": true,
-   "km": 41.2
-  },
-  {
    "id": "345da13ed9b3c2de",
    "strada": "Torino Via San Simone",
    "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Borgo Dora e Via Vittorio Andreis",
@@ -1162,43 +1186,6 @@
    "a": "Via San Simone",
    "indicativo": true,
    "km": 0.1
-  },
-  {
-   "id": "9850cc8b24f7aee5",
-   "strada": "Torino Piazza Borgo Dora",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Borgo Dora e Lungo Dora Agrigento",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T08:48:00Z",
-   "lat": 45.0800596,
-   "lon": 7.6838718,
-   "da": "Via Borgo Dora",
-   "lat2": 45.0851286,
-   "lon2": 7.6797494,
-   "a": "Lungo Dora Agrigento",
-   "indicativo": true,
-   "km": 0.8
-  },
-  {
-   "id": "80255e1d9de3c0a7",
-   "strada": "Torino Via Borgo Dora",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Goffredo Mameli e Piazza Borgo Dora",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T08:46:00Z",
-   "lat": 45.0786622,
-   "lon": 7.683584,
-   "da": "Via Goffredo Mameli",
-   "lat2": 45.0814887,
-   "lon2": 7.6845649,
-   "a": "Piazza Borgo Dora",
-   "indicativo": true,
-   "km": 0.4
-  },
-  {
-   "id": "cfd0f4f80c249189",
-   "strada": "Torino Via Goffredo Mameli",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Bernardino Lanino e Via Borgo Dora",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T08:44:00Z"
   },
   {
    "id": "aspi557381",
