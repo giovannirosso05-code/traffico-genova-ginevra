@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-25T05:50+00:00",
+ "aggiornato": "2026-12-25T06:05+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (249 cantieri)",
-  "Francia": "ok (222 eventi)",
+  "Francia": "ok (221 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "9982fba6167ddc76",
+   "id": "475a69a335a71077",
    "strada": "A1 Firenze-Roma",
-   "testo": "perdita di carico causa perdita accidentale dalle 06:42 del 25 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
+   "testo": "veicolo fermo o in avaria dalle 07:02 del 25 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
    "tipo": "altro",
-   "quando": "2026-12-25T05:44:00Z",
+   "quando": "2026-12-25T06:04:00Z",
    "lat": 42.44882,
    "lon": 12.34699,
    "da": "Orte",
@@ -24,6 +24,61 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
+  },
+  {
+   "id": "54cff5bb5031d196",
+   "strada": "R06 Raccordo Bettolle-Perugia",
+   "testo": "corsia chiusa a Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra in direzione Perugia",
+   "tipo": "chiusura",
+   "quando": "2026-12-25T06:03:00Z"
+  },
+  {
+   "id": "e8d4c3f07e7da909",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "corsia chiusa causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "tipo": "chiusura",
+   "quando": "2026-12-25T05:57:00Z",
+   "lat": 39.94201,
+   "lon": 15.76738,
+   "da": "Maratea"
+  },
+  {
+   "id": "d2a8f75a57c94da4",
+   "strada": "Bologna Rotonda Vigili del Fuoco",
+   "testo": "incidente a Via Ferrarese",
+   "tipo": "incidente",
+   "quando": "2026-12-25T05:57:00Z"
+  },
+  {
+   "id": "2c355cbcf7a12d96",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "straripamenti dalle 06:54 del 25 dicembre 2026 tra Svincolo Genova Pegli e Svincolo Genova Aeroporto in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-25T05:56:00Z",
+   "lat": 44.42974,
+   "lon": 8.8215,
+   "da": "Genova Pegli",
+   "lat2": 44.42433,
+   "lon2": 8.86752,
+   "a": "Genova Aeroporto",
+   "km": 4.4,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "c706075ca9384b8a",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia a banchi dalle 22:39 del 24 dicembre 2026 tra Svincolo Parma e Svincolo Modena Nord",
+   "tipo": "meteo",
+   "quando": "2026-12-25T05:55:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "lat2": 44.65823,
+   "lon2": 10.86015,
+   "a": "Modena Nord",
+   "km": 55.6
   },
   {
    "id": "f5a3891843a03d56",
@@ -37,26 +92,6 @@
    "dirlat": 41.2035193,
    "dirlon": 14.1168624,
    "dir": "Caserta"
-  },
-  {
-   "id": "0473c9760ec829a5",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa rimozione ostacolo dalle 06:36 del 25 dicembre 2026 a Svincolo Vasto Nord-Casalbordino",
-   "tipo": "altro",
-   "quando": "2026-12-25T05:38:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino"
-  },
-  {
-   "id": "db6eaa03f946f7fd",
-   "strada": "A14 Pescara-Bari",
-   "testo": "perdita di carico dalle 06:36 del 25 dicembre 2026 a Svincolo Vasto Nord-Casalbordino",
-   "tipo": "altro",
-   "quando": "2026-12-25T05:38:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino"
   },
   {
    "id": "fbae9f9d6e31e917",
@@ -509,16 +544,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "5e18f33b9988faf7",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T23:49:00Z",
-   "lat": 39.94201,
-   "lon": 15.76738,
-   "da": "Maratea"
-  },
-  {
    "id": "346e12de868506be",
    "strada": "A13 Bologna-Padova",
    "testo": "nebbia a banchi dalle 00:19 del 25 dicembre 2026 tra Svincolo Monselice e Allacciamento A4 Torino-Trieste",
@@ -527,16 +552,6 @@
    "lat": 45.23592,
    "lon": 11.77464,
    "da": "Monselice"
-  },
-  {
-   "id": "69467fe5f454dbe4",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 22:39 del 24 dicembre 2026 tra Svincolo Parma e Allacciamento A14 Bologna Borgo Panigale",
-   "tipo": "meteo",
-   "quando": "2026-12-24T23:04:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma"
   },
   {
    "id": "c3273e1c20c24d81",
@@ -1169,13 +1184,6 @@
    "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Via Bernardino Lanino e Via Borgo Dora",
    "tipo": "chiusura",
    "quando": "2026-12-24T09:37:00Z"
-  },
-  {
-   "id": "27032165348eff4e",
-   "strada": "Torino Piazza Bernardino Lanino",
-   "testo": "tratto chiuso causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 a Via Bernardino Lanino",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T09:34:00Z"
   },
   {
    "id": "aspi557381",
@@ -9123,19 +9131,6 @@
    "paese": "Francia",
    "lat2": 45.07732,
    "lon2": 4.05135
-  },
-  {
-   "id": "fd211e02df82d031",
-   "strada": "N57 (Francia)",
-   "testo": "incidente dalle 05:48 del 25 dicembre 2026 alle 07:00 del 25 dicembre 2026 · 11231 m a sud di Rioz · Direzione Metz (da Suisse - Lausanne)",
-   "tipo": "incidente",
-   "quando": "2026-12-25T05:50:20.918+01:00",
-   "corsie": "",
-   "inizio": "2026-12-25T05:48:00+01:00",
-   "fine": "2026-12-25T07:00:00+01:00",
-   "lat": 47.34626,
-   "lon": 6.01553,
-   "paese": "Francia"
   },
   {
    "id": "7139e9ea31b6a96e",
