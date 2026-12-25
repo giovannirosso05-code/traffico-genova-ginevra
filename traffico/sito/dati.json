@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T01:13+00:00",
+ "aggiornato": "2026-12-25T01:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,52 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "c3ab81eac675b7a1",
+   "strada": "A1 Firenze-Roma",
+   "testo": "nebbia a banchi dalle 01:07 del 25 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Arezzo",
+   "tipo": "meteo",
+   "quando": "2026-12-25T01:17:00Z",
+   "lat": 43.66408,
+   "lon": 11.45984,
+   "da": "Incisa - Reggello",
+   "lat2": 43.42591,
+   "lon2": 11.95163,
+   "a": "Arezzo",
+   "km": 57.2
+  },
+  {
+   "id": "bd2c43f03f6de9c6",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia a banchi dalle 21:30 del 24 dicembre 2026 tra Allacciamento Tangenziale Ovest Di Milano e Svincolo Terre di Canossa - Campegine",
+   "tipo": "meteo",
+   "quando": "2026-12-25T01:17:00Z",
+   "lat": 45.502787,
+   "lon": 9.066088,
+   "da": "Tangenziale Ovest Di Milano",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "indicativo": true,
+   "km": 164.8
+  },
+  {
+   "id": "71caf68bd14a001c",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 02:14 del 25 dicembre 2026 tra Svincolo Fabro e Svincolo Chiusi-Chianciano in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-25T01:16:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 43.00708,
+   "lon2": 11.91386,
+   "a": "Chiusi-Chianciano",
+   "km": 19.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "28f7e86651279005",
    "strada": "A14 Pescara-Bari",
@@ -172,23 +218,6 @@
    "da": "Sulmona-Pratola Peligna"
   },
   {
-   "id": "b5fac7fa5cb52e8e",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 01:30 del 25 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Valmontone in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-25T00:32:00Z",
-   "lat": 41.80258,
-   "lon": 12.82107,
-   "da": "Roma Sud",
-   "lat2": 41.76583,
-   "lon2": 12.92644,
-   "a": "Valmontone",
-   "km": 11.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "5ab27788fe477aab",
    "strada": "A12 Genova-Rosignano",
    "testo": "personale su strada causa lavori dalle 01:28 alle 02:13 del 25 dicembre 2026 tra Svincolo Livorno - Raccordo Per Livorno e Svincolo Collesalvetti/Sgc Fi-Pi-Li in direzione Rosignano",
@@ -233,20 +262,6 @@
    "lon2": 6.71314,
    "a": "Bardonecchia",
    "km": 64.6
-  },
-  {
-   "id": "39faf34a29b71728",
-   "strada": "A1 Firenze-Roma",
-   "testo": "nebbia a banchi dalle 01:07 del 25 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Valdarno",
-   "tipo": "meteo",
-   "quando": "2026-12-25T00:09:00Z",
-   "lat": 43.66408,
-   "lon": 11.45984,
-   "da": "Incisa - Reggello",
-   "lat2": 43.54707,
-   "lon2": 11.55982,
-   "a": "Valdarno",
-   "km": 18.4
   },
   {
    "id": "f160be5af1482c9a",
@@ -294,20 +309,6 @@
    "km": 62.0
   },
   {
-   "id": "7c6204fda413d254",
-   "strada": "A4 Brescia-Padova",
-   "testo": "nebbia tra Svincolo Montebello e Svincolo Padova Est",
-   "tipo": "meteo",
-   "quando": "2026-12-24T23:37:00Z",
-   "lat": 45.43454,
-   "lon": 11.35209,
-   "da": "Montebello",
-   "lat2": 45.42233,
-   "lon2": 11.93193,
-   "a": "Padova Est",
-   "km": 54.3
-  },
-  {
    "id": "e834a090ee1d1e30",
    "strada": "SS361 Septempedana",
    "testo": "mezzi spargisale in azione tra 2,756 km dopo Incrocio S.Severino Marche - SS502 Di Cingoli e 3,817 km prima di Incrocio Bagnara",
@@ -321,20 +322,6 @@
    "a": "Bagnara",
    "indicativo": true,
    "km": 709.2
-  },
-  {
-   "id": "48db36a88f958d54",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 21:30 del 24 dicembre 2026 tra Svincolo Lodi e Svincolo Terre di Canossa - Campegine",
-   "tipo": "meteo",
-   "quando": "2026-12-24T23:24:00Z",
-   "lat": 45.2753,
-   "lon": 9.44963,
-   "da": "Lodi",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 118.0
   },
   {
    "id": "346e12de868506be",
@@ -352,20 +339,6 @@
    "testo": "mezzi spargisale in azione dalle 21:50 del 24 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
    "tipo": "altro",
    "quando": "2026-12-24T23:20:00Z"
-  },
-  {
-   "id": "737670be169595a7",
-   "strada": "A4 Brescia-Padova",
-   "testo": "nebbia tra Svincolo Brescia Centro e Svincolo Sommacampagna",
-   "tipo": "meteo",
-   "quando": "2026-12-24T23:16:00Z",
-   "lat": 45.50374,
-   "lon": 10.24341,
-   "da": "Brescia Centro",
-   "lat2": 45.41639,
-   "lon2": 10.85235,
-   "a": "Sommacampagna",
-   "km": 58.2
   },
   {
    "id": "69467fe5f454dbe4",
@@ -1104,6 +1077,36 @@
    "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 28 dicembre 2026 alle 23:59 del 14 marzo 2027 a Allacciamento Fisciano - A30-RA02",
    "tipo": "lavori",
    "quando": "2026-12-24T12:30:00Z"
+  },
+  {
+   "id": "192033cac2aa1d43",
+   "strada": "Firenze Via dei Neri",
+   "testo": "strada chiusa causa lavori dalle 09:00 alle 13:00 del 30 dicembre 2026 tra Via dei Rustici e Via delle Brache",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:21:00Z",
+   "lat": 43.7685538,
+   "lon": 11.2588318,
+   "da": "Via dei Rustici",
+   "lat2": 43.7682689,
+   "lon2": 11.2592799,
+   "a": "Via delle Brache",
+   "indicativo": true,
+   "km": 0.1
+  },
+  {
+   "id": "4bc3a5710b1b9dd9",
+   "strada": "Firenze Via Faentina",
+   "testo": "strada chiusa causa lavori dalle 09:00 del 11 alle 17:00 del 16 gennaio 2027 tra Ponte Rosso e Largo Adone Zoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:20:00Z",
+   "lat": 43.7861921,
+   "lon": 11.2622994,
+   "da": "Ponte Rosso",
+   "lat2": 43.7853961,
+   "lon2": 11.2638194,
+   "a": "Largo Adone Zoli",
+   "indicativo": true,
+   "km": 0.2
   },
   {
    "id": "aspi557381",
