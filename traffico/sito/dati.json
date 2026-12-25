@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T06:35+00:00",
+ "aggiornato": "2026-12-25T06:50+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,13 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "3747a7249a7d6c8b",
+   "strada": "SS52 Carnica",
+   "testo": "mezzi spargisale in azione tra 864 m dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
+   "tipo": "altro",
+   "quando": "2026-12-25T06:41:00Z"
+  },
   {
    "id": "8a447bb454a74848",
    "strada": "A14 Pescara-Bari",
@@ -95,13 +102,6 @@
    "da": "Maratea"
   },
   {
-   "id": "d2a8f75a57c94da4",
-   "strada": "Bologna Rotonda Vigili del Fuoco",
-   "testo": "incidente a Via Ferrarese",
-   "tipo": "incidente",
-   "quando": "2026-12-25T05:57:00Z"
-  },
-  {
    "id": "2c355cbcf7a12d96",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "straripamenti dalle 06:54 del 25 dicembre 2026 tra Svincolo Genova Pegli e Svincolo Genova Aeroporto in direzione Genova",
@@ -185,19 +185,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "6cd2874c572158d0",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "incidente causa imprecisate a Svincolo Volpiano in direzione Torino",
-   "tipo": "incidente",
-   "quando": "2026-12-25T05:18:00Z",
-   "lat": 45.197,
-   "lon": 7.79256,
-   "da": "Volpiano",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "c0aac59e17ec9bef",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "mezzi spargisale in azione tra 214 m dopo Incrocio Lucca - SS12 Var e 124 m prima di Incrocio La Lima - SS66 Pistoiese",
@@ -213,13 +200,6 @@
    "lat": 45.77933,
    "lon": 6.97314,
    "da": "Courmayeur Sud"
-  },
-  {
-   "id": "d0c6ecad75560c8f",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 652 m dopo Incrocio Sella Fadaldo - SS422 Diramazione Alpago E Cansiglio e 113 m prima di Incrocio Ponte Nelle Alpi - SS50 Grappa E Passo Rolle",
-   "tipo": "altro",
-   "quando": "2026-12-25T04:59:00Z"
   },
   {
    "id": "4f38a350e28d278d",
@@ -381,13 +361,6 @@
    "a": "Ponte Della Venturina - SS632 Pracchia",
    "indicativo": true,
    "km": 29.5
-  },
-  {
-   "id": "025fa580fcf21090",
-   "strada": "SS52 Carnica",
-   "testo": "neve tra 864 m dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
-   "tipo": "meteo",
-   "quando": "2026-12-25T02:25:00Z"
   },
   {
    "id": "b7508e80dcbf7b78",
@@ -1189,6 +1162,43 @@
    "a": "Via San Simone",
    "indicativo": true,
    "km": 0.1
+  },
+  {
+   "id": "9850cc8b24f7aee5",
+   "strada": "Torino Piazza Borgo Dora",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Borgo Dora e Lungo Dora Agrigento",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T08:48:00Z",
+   "lat": 45.0800596,
+   "lon": 7.6838718,
+   "da": "Via Borgo Dora",
+   "lat2": 45.0851286,
+   "lon2": 7.6797494,
+   "a": "Lungo Dora Agrigento",
+   "indicativo": true,
+   "km": 0.8
+  },
+  {
+   "id": "80255e1d9de3c0a7",
+   "strada": "Torino Via Borgo Dora",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Goffredo Mameli e Piazza Borgo Dora",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T08:46:00Z",
+   "lat": 45.0786622,
+   "lon": 7.683584,
+   "da": "Via Goffredo Mameli",
+   "lat2": 45.0814887,
+   "lon2": 7.6845649,
+   "a": "Piazza Borgo Dora",
+   "indicativo": true,
+   "km": 0.4
+  },
+  {
+   "id": "cfd0f4f80c249189",
+   "strada": "Torino Via Goffredo Mameli",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Bernardino Lanino e Via Borgo Dora",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T08:44:00Z"
   },
   {
    "id": "aspi557381",
