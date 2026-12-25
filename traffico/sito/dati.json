@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T15:51+00:00",
+ "aggiornato": "2026-12-25T16:06+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,80 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e769928f013c7429",
+   "strada": "SS148 Pontina",
+   "testo": "materiali dispersi a Incrocio Monte D oro in direzione Incrocio Terracina - SS7 Appia",
+   "tipo": "altro",
+   "quando": "2026-12-25T16:01:00Z",
+   "lat": 42.0194842,
+   "lon": 12.6453539,
+   "da": "Monte D oro",
+   "indicativo": true,
+   "dirlat": 41.2904769,
+   "dirlon": 13.5323082,
+   "dir": "SS7 Appia"
+  },
+  {
+   "id": "24ed34851c4aca87",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "materiali dispersi a Incrocio Pianazzo - SS36 Diramazione Per Madesimo",
+   "tipo": "altro",
+   "quando": "2026-12-25T15:59:00Z"
+  },
+  {
+   "id": "248b9d42ee0f7b2e",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 8 giugno 2026 alle 23:59 del 30 aprile 2027 tra Incrocio Casello Venaus A32 Torino-Bardonecchia e Incrocio Molaretto",
+   "tipo": "lavori",
+   "quando": "2026-12-25T15:56:00Z",
+   "lat2": 45.1729841,
+   "lon2": 7.0028146,
+   "a": "Molaretto",
+   "indicativo": true
+  },
+  {
+   "id": "5c0aa0b58890e910",
+   "strada": "A14 Pescara-Bari",
+   "testo": "pioggia dalle 16:52 del 25 dicembre 2026 tra Svincolo Pedaso e Svincolo Ortona",
+   "tipo": "meteo",
+   "quando": "2026-12-25T15:53:00Z",
+   "lat": 43.0948,
+   "lon": 13.83754,
+   "da": "Pedaso",
+   "lat2": 42.32894,
+   "lon2": 14.38399,
+   "a": "Ortona",
+   "km": 115.4
+  },
+  {
+   "id": "e4dd77f19a1eeb2d",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 16:49 del 25 dicembre 2026 tra Svincolo Colledara-San Gabriele e Svincolo Assergi in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-25T15:51:00Z",
+   "lat": 42.5303,
+   "lon": 13.65995,
+   "da": "Colledara-San Gabriele",
+   "lat2": 42.4195,
+   "lon2": 13.50895,
+   "a": "Assergi",
+   "km": 21.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "c1a0d116e6f8853f",
+   "strada": "T2-TRF SB. Traforo Del Gran S.Bernardo",
+   "testo": "pioggia tra Svincolo Cerisey - SS27 e Svincolo Inizio Traforo",
+   "tipo": "meteo",
+   "quando": "2026-12-25T15:51:00Z",
+   "lat": 45.818024,
+   "lon": 7.2342717,
+   "da": "Cerisey - SS27",
+   "indicativo": true
+  },
   {
    "id": "9a4bfa6a697cb554",
    "strada": "A13 Bologna-Padova",
@@ -24,19 +98,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "b73528d1073d4579",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 16:42 del 25 dicembre 2026 tra Barriera Di Roma Sud e Allacciamento A90-GRA in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-25T15:44:00Z",
-   "lat": 41.80258,
-   "lon": 12.82107,
-   "da": "Roma Sud",
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
   },
   {
    "id": "a985a5807ca8968c",
@@ -60,23 +121,6 @@
    "indicativo": true
   },
   {
-   "id": "bf900ea8183ed3d9",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "perdita di carico dalle 16:33 del 25 dicembre 2026 tra Svincolo Rapallo e Svincolo Recco in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-25T15:37:00Z",
-   "lat": 44.35961,
-   "lon": 9.20682,
-   "da": "Rapallo",
-   "lat2": 44.37668,
-   "lon2": 9.14547,
-   "a": "Recco",
-   "km": 6.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "cd87e382df5137d7",
    "strada": "SS647 Fondo Valle Del Biferno",
    "testo": "senso unico alternato causa lavori dalle 07:30 del 10 novembre 2026 alle 17:00 del 31 gennaio 2027 tra Incrocio Monte Peloso e Incrocio Larino E Guglionesi",
@@ -86,23 +130,6 @@
    "lon2": 14.9072359,
    "a": "Larino E Guglionesi",
    "indicativo": true
-  },
-  {
-   "id": "950413f1361e36f9",
-   "strada": "A13 Bologna-Padova",
-   "testo": "perdita di carico dalle 16:27 del 25 dicembre 2026 tra Svincolo Occhiobello e Svincolo Ferrara Nord in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-25T15:29:00Z",
-   "lat": 44.92331,
-   "lon": 11.59147,
-   "da": "Occhiobello",
-   "lat2": 44.86831,
-   "lon2": 11.56993,
-   "a": "Ferrara Nord",
-   "km": 7.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "032b682022bebc40",
@@ -189,48 +216,6 @@
    "dirlat": 45.8316548,
    "dirlon": 6.9461565,
    "dir": "Courmayeur"
-  },
-  {
-   "id": "95f12ea78f0e5c76",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicolo fermo o in avaria dalle 15:21 del 25 dicembre 2026 tra Svincolo Montelupo Fiorentino e Svincolo Ginestra Fiorentina in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-25T14:22:00Z",
-   "lat2": 43.71198,
-   "lon2": 11.05685,
-   "a": "Ginestra Fiorentina",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "15f3fbf146b80801",
-   "strada": "SS131 Carlo Felice",
-   "testo": "lavori di manutenzione tra 1,959 km dopo Incrocio Monastir - SS128 Cent. Sarda E SS130 e 2,049 km prima di Incrocio Variante Di Serrenti",
-   "tipo": "lavori",
-   "quando": "2026-12-25T14:19:00Z"
-  },
-  {
-   "id": "9878dd91ed69b120",
-   "strada": "SS131 Carlo Felice",
-   "testo": "corsia chiusa causa lavori di manutenzione tra 3,601 km prima di Incrocio Variante Di Serrenti e 2,347 km dopo Incrocio Variante Di Nuraminis in direzione Incrocio Cagliari",
-   "tipo": "chiusura",
-   "quando": "2026-12-25T14:13:00Z"
-  },
-  {
-   "id": "3fbed79a76fa5aba",
-   "strada": "A14 Pescara-Bari",
-   "testo": "pioggia dalle 13:33 del 25 dicembre 2026 tra Svincolo Termoli-Molise e Svincolo Foggia",
-   "tipo": "meteo",
-   "quando": "2026-12-25T13:57:00Z",
-   "lat": 41.9983273,
-   "lon": 14.9939366,
-   "da": "Termoli-Molise",
-   "lat2": 41.5033,
-   "lon2": 15.56694,
-   "a": "Foggia",
-   "indicativo": true,
-   "km": 87.3
   },
   {
    "id": "5c5301a76becc0f7",
@@ -358,17 +343,6 @@
    "dirlat": 36.9257118,
    "dirlon": 14.7307524,
    "dir": "Ragusa"
-  },
-  {
-   "id": "c1a0d116e6f8853f",
-   "strada": "T2-TRF SB. Traforo Del Gran S.Bernardo",
-   "testo": "pioggia tra Svincolo Cerisey - SS27 e Svincolo Inizio Traforo",
-   "tipo": "meteo",
-   "quando": "2026-12-25T05:23:00Z",
-   "lat": 45.818024,
-   "lon": 7.2342717,
-   "da": "Cerisey - SS27",
-   "indicativo": true
   },
   {
    "id": "3bbf321c3eb80d46",
@@ -1174,6 +1148,32 @@
    "testo": "strada chiusa causa manifestazione dalle 09:00 alle 13:00 del 4 gennaio 2027 a Via Italo Svevo",
    "tipo": "chiusura",
    "quando": "2026-12-24T07:49:00Z"
+  },
+  {
+   "id": "6d9fbf9ae9a48930",
+   "strada": "Bologna Via Italo Svevo",
+   "testo": "strada chiusa causa manifestazione dalle 09:00 alle 13:00 del 4 gennaio 2027 tra Via Tommaso Casini e Via Grazia Deledda",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T07:47:00Z",
+   "lat2": 41.9452009,
+   "lon2": 12.5598743,
+   "a": "Via Grazia Deledda",
+   "indicativo": true
+  },
+  {
+   "id": "efbdfc78a4dda695",
+   "strada": "Bologna Via Tommaso Casini",
+   "testo": "strada chiusa causa manifestazione dalle 09:00 alle 13:00 del 4 gennaio 2027 tra Via Ada Negri e Via Lodovico Frati",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T07:42:00Z",
+   "lat": 44.5130161,
+   "lon": 11.396744,
+   "da": "Via Ada Negri",
+   "lat2": 44.5107669,
+   "lon2": 11.3984964,
+   "a": "Via Lodovico Frati",
+   "indicativo": true,
+   "km": 0.3
   },
   {
    "id": "aspi557381",
