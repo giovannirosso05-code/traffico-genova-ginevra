@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T05:33+00:00",
+ "aggiornato": "2026-12-25T05:48+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,88 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9982fba6167ddc76",
+   "strada": "A1 Firenze-Roma",
+   "testo": "perdita di carico causa perdita accidentale dalle 06:42 del 25 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-25T05:44:00Z",
+   "lat": 42.44882,
+   "lon": 12.34699,
+   "da": "Orte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 15.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "f5a3891843a03d56",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "perdita di carico causa perdita accidentale dalle 06:38 del 25 dicembre 2026 tra Svincolo Nola e Allacciamento A1 Milano-Napoli in direzione Caserta",
+   "tipo": "altro",
+   "quando": "2026-12-25T05:39:00Z",
+   "lat": 40.93571,
+   "lon": 14.49396,
+   "da": "Nola",
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "0473c9760ec829a5",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa rimozione ostacolo dalle 06:36 del 25 dicembre 2026 a Svincolo Vasto Nord-Casalbordino",
+   "tipo": "altro",
+   "quando": "2026-12-25T05:38:00Z",
+   "lat": 42.15779,
+   "lon": 14.64282,
+   "da": "Vasto Nord-Casalbordino"
+  },
+  {
+   "id": "db6eaa03f946f7fd",
+   "strada": "A14 Pescara-Bari",
+   "testo": "perdita di carico dalle 06:36 del 25 dicembre 2026 a Svincolo Vasto Nord-Casalbordino",
+   "tipo": "altro",
+   "quando": "2026-12-25T05:38:00Z",
+   "lat": 42.15779,
+   "lon": 14.64282,
+   "da": "Vasto Nord-Casalbordino"
+  },
+  {
+   "id": "fbae9f9d6e31e917",
+   "strada": "SS10 Padana Inferiore",
+   "testo": "mezzi spargisale in azione tra 4,67 km dopo Incrocio Alessandria e 4,843 km prima di Incrocio S.Giuliano",
+   "tipo": "altro",
+   "quando": "2026-12-25T05:35:00Z",
+   "lat": 44.92421,
+   "lon": 8.69971,
+   "da": "Alessandria",
+   "lat2": 45.0705789,
+   "lon2": 9.9935058,
+   "a": "S.Giuliano",
+   "indicativo": true,
+   "km": 123.6
+  },
+  {
+   "id": "d908cfe83381d94c",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "perdita di carico dalle 06:32 del 25 dicembre 2026 tra Svincolo Alessandria Sud e Svincolo Casale Monferrato Sud in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-25T05:34:00Z",
+   "lat": 44.87699,
+   "lon": 8.57041,
+   "da": "Alessandria Sud",
+   "lat2": 45.12879,
+   "lon2": 8.48688,
+   "a": "Casale Monferrato Sud",
+   "km": 34.5,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
   {
    "id": "6b8d3c96e98b8d71",
    "strada": "A25 Torano-Pescara",
@@ -24,33 +106,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "d195581ac1cfadb6",
-   "strada": "A14 Pescara-Bari",
-   "testo": "perdita di carico dalle 06:26 del 25 dicembre 2026 a Svincolo Vasto Sud",
-   "tipo": "altro",
-   "quando": "2026-12-25T05:28:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud"
-  },
-  {
-   "id": "073cd442ba8eac44",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 06:24 del 25 dicembre 2026 tra Svincolo Capriate e Svincolo Cavenago in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-25T05:25:00Z",
-   "lat": 45.61165,
-   "lon": 9.54821,
-   "da": "Capriate",
-   "lat2": 45.58016,
-   "lon2": 9.42132,
-   "a": "Cavenago",
-   "km": 12.6,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "8fbe6b7ad6b01f31",
@@ -107,23 +162,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "b9a4a15e4add20f9",
-   "strada": "A4 Milano-Brescia",
-   "testo": "perdita di carico causa perdita accidentale dalle 06:18 del 25 dicembre 2026 tra Svincolo Trezzo e Svincolo Cavenago in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-25T05:19:00Z",
-   "lat": 45.59785,
-   "lon": 9.50707,
-   "da": "Trezzo",
-   "lat2": 45.58016,
-   "lon2": 9.42132,
-   "a": "Cavenago",
-   "km": 8.3,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "6cd2874c572158d0",
    "strada": "A5 Torino-Courmayeur",
    "testo": "incidente causa imprecisate a Svincolo Volpiano in direzione Torino",
@@ -152,17 +190,6 @@
    "lat": 45.77933,
    "lon": 6.97314,
    "da": "Courmayeur Sud"
-  },
-  {
-   "id": "8019d5d5edb741c2",
-   "strada": "SS65 Della Futa",
-   "testo": "mezzi spargisale in azione tra 3,649 km dopo Incrocio Passo Della Raticosa e 4,193 km prima di Incrocio Liverniano",
-   "tipo": "altro",
-   "quando": "2026-12-25T05:01:00Z",
-   "lat": 44.1729133,
-   "lon": 11.3384155,
-   "da": "Passo Della Raticosa",
-   "indicativo": true
   },
   {
    "id": "d0c6ecad75560c8f",
@@ -364,13 +391,6 @@
    "lon2": 11.59147,
    "a": "Occhiobello",
    "km": 32.8
-  },
-  {
-   "id": "23b36922339a3192",
-   "strada": "A35 BreBeMi",
-   "testo": "nebbia tra Allacciamento A58 e Allacciamento A4 - Milano Venezia",
-   "tipo": "meteo",
-   "quando": "2026-12-25T04:20:00Z"
   },
   {
    "id": "40c8af10144e538b",
@@ -1162,13 +1182,6 @@
    "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Via Bernardino Lanino e Via Borgo Dora",
    "tipo": "chiusura",
    "quando": "2026-12-24T09:37:00Z"
-  },
-  {
-   "id": "27032165348eff4e",
-   "strada": "Torino Piazza Bernardino Lanino",
-   "testo": "tratto chiuso causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 a Via Bernardino Lanino",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T09:34:00Z"
   },
   {
    "id": "aspi557381",
