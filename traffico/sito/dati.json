@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T01:02+00:00",
+ "aggiornato": "2026-12-25T01:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,37 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "28f7e86651279005",
+   "strada": "A14 Pescara-Bari",
+   "testo": "perdita di carico dalle 02:09 del 25 dicembre 2026 tra Svincolo San Severo e Svincolo Poggio Imperiale in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-25T01:12:00Z",
+   "lat": 41.69199,
+   "lon": 15.40778,
+   "da": "San Severo",
+   "lat2": 41.85226,
+   "lon2": 15.3598,
+   "a": "Poggio Imperiale",
+   "km": 21.9,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "bf666c954dfd0cca",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 22:37 del 24 dicembre 2026 tra Svincolo Masone e Barriera Lago Maggiore",
+   "tipo": "altro",
+   "quando": "2026-12-25T01:05:00Z",
+   "lat": 44.50584,
+   "lon": 8.70467,
+   "da": "Masone",
+   "lat2": 45.74044,
+   "lon2": 8.5036,
+   "a": "Lago Maggiore",
+   "km": 165.8
+  },
   {
    "id": "72d8ecb997efa637",
    "strada": "A1 Roma-Napoli",
@@ -52,16 +83,6 @@
    "dirlat": 43.4714722,
    "dirlon": 10.6797912,
    "dir": "Pisa"
-  },
-  {
-   "id": "5cdebbb29a5722f9",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:37 del 24 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Barriera Lago Maggiore",
-   "tipo": "altro",
-   "quando": "2026-12-25T00:50:00Z",
-   "lat2": 45.74044,
-   "lon2": 8.5036,
-   "a": "Lago Maggiore"
   },
   {
    "id": "b9d4846299f1801e",
@@ -124,19 +145,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "4c76a30c84f9ddf8",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "pedoni dalle 01:41 del 25 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Arenzano in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-25T00:42:00Z",
-   "lat2": 44.40006,
-   "lon2": 8.66522,
-   "a": "Arenzano",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "bd407275d2c89775",
    "strada": "Cerchia Dei Bastioni(MI)",
    "testo": "nebbia dalle 22:28 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio",
@@ -162,23 +170,6 @@
    "lat": 42.10791,
    "lon": 13.86504,
    "da": "Sulmona-Pratola Peligna"
-  },
-  {
-   "id": "33d16b9273022241",
-   "strada": "A14 Pescara-Bari",
-   "testo": "perdita di carico dalle 01:31 del 25 dicembre 2026 tra Svincolo San Severo e Svincolo Poggio Imperiale in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-25T00:32:00Z",
-   "lat": 41.69199,
-   "lon": 15.40778,
-   "da": "San Severo",
-   "lat2": 41.85226,
-   "lon2": 15.3598,
-   "a": "Poggio Imperiale",
-   "km": 21.9,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "b5fac7fa5cb52e8e",
@@ -1106,6 +1097,13 @@
    "testo": "strada chiusa causa manifestazione dalle 07:00 alle 23:59 del 27 dicembre 2026 a Piazza Damiano Sauli in direzione Via Daniele Comboni",
    "tipo": "chiusura",
    "quando": "2026-12-24T12:37:00Z"
+  },
+  {
+   "id": "e3a272c301533b43",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 28 dicembre 2026 alle 23:59 del 14 marzo 2027 a Allacciamento Fisciano - A30-RA02",
+   "tipo": "lavori",
+   "quando": "2026-12-24T12:30:00Z"
   },
   {
    "id": "aspi557381",
