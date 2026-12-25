@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T04:03+00:00",
+ "aggiornato": "2026-12-25T04:18+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,31 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "40c8af10144e538b",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "mezzi spargisale in azione dalle 23:37 del 24 dicembre 2026 tra Svincolo Imola e Svincolo Forli",
+   "tipo": "altro",
+   "quando": "2026-12-25T04:16:00Z",
+   "lat": 44.37922,
+   "lon": 11.74643,
+   "da": "Imola",
+   "lat2": 44.2508,
+   "lon2": 12.09554,
+   "a": "Forli",
+   "km": 37.5
+  },
+  {
+   "id": "8f23b378a727422a",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Castel S.Giovanni e Allacciamento A1-A21 Brescia",
+   "tipo": "meteo",
+   "quando": "2026-12-25T04:09:00Z",
+   "lat": 45.0590671,
+   "lon": 9.4341783,
+   "da": "Castel S.Giovanni",
+   "indicativo": true
+  },
   {
    "id": "fe820f5cfcbb592d",
    "strada": "A1 Firenze-Roma",
@@ -86,16 +111,6 @@
    "testo": "neve tra 864 m dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
    "tipo": "meteo",
    "quando": "2026-12-25T02:25:00Z"
-  },
-  {
-   "id": "aaa6cce6921e30a5",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia a banchi tra Svincolo Broni-Stradella e Allacciamento A1-A21 Brescia",
-   "tipo": "meteo",
-   "quando": "2026-12-25T02:12:00Z",
-   "lat": 45.07928,
-   "lon": 9.27481,
-   "da": "Broni-Stradella"
   },
   {
    "id": "8885391af7ee54cc",
@@ -286,16 +301,6 @@
    "da": "Parma"
   },
   {
-   "id": "48751fc4cb6cc9aa",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "mezzi spargisale in azione dalle 23:37 del 24 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Forli",
-   "tipo": "altro",
-   "quando": "2026-12-24T22:39:00Z",
-   "lat2": 44.2508,
-   "lon2": 12.09554,
-   "a": "Forli"
-  },
-  {
    "id": "c3273e1c20c24d81",
    "strada": "A1 Firenze-Roma",
    "testo": "ripristino incidente causa incidente dalle 23:18 del 24 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Nord in direzione Firenze",
@@ -311,19 +316,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "da5665a9b2bebccf",
-   "strada": "A14 Pescara-Bari",
-   "testo": "area di servizio chiusa dalle 23:07 del 24 dicembre 2026 a Area di servizio Sangro in direzione Pescara",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T22:11:00Z",
-   "lat": 42.19944,
-   "lon": 14.56468,
-   "da": "Sangro",
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "02d8a4559fbd8ba9",
@@ -1198,6 +1190,13 @@
    "lon": 12.5435703,
    "da": "Via Italo Svevo",
    "indicativo": true
+  },
+  {
+   "id": "5778b3946f780d3c",
+   "strada": "Bologna Piazza Giuseppe Lipparini",
+   "testo": "strada chiusa causa manifestazione dalle 09:00 alle 13:00 del 4 gennaio 2027 a Via Italo Svevo",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T07:49:00Z"
   },
   {
    "id": "aspi557381",
