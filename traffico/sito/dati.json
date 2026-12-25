@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T07:44+00:00",
+ "aggiornato": "2026-12-25T07:50+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,86 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8c75ce5cf5cbb9a4",
+   "strada": "SS24 Del Monginevro",
+   "testo": "veicolo in avaria a Incrocio Colle Di Monginevro/Confine Con La Francia in direzione Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:49:00Z"
+  },
+  {
+   "id": "41b8d34df291bf76",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicoli scortati per maltempo causa animali sulla strada dalle 08:48 del 25 dicembre 2026 tra Barriera Di Roma Est e Allacciamento A1 Milano Napoli in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:49:00Z",
+   "lat": 41.92567,
+   "lon": 12.70465,
+   "da": "Roma Est",
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "4935f8cdefedf04e",
+   "strada": "A55 Diramazione Per Pinerolo",
+   "testo": "veicolo in avaria a Barriera Beinasco in direzione Svincolo S.R. 23",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:48:00Z",
+   "lat": 45.00944,
+   "lon": 7.57571,
+   "da": "Beinasco",
+   "dirlat": 43.0609009,
+   "dirlon": 11.6022184,
+   "dir": "Svincolo S.R. 23"
+  },
+  {
+   "id": "d0316ab888c0e57d",
+   "strada": "A24 Roma-Teramo",
+   "testo": "animali sulla strada dalle 08:46 del 25 dicembre 2026 tra Barriera Di Roma Est e Allacciamento A1 Milano Napoli in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:47:00Z",
+   "lat": 41.92567,
+   "lon": 12.70465,
+   "da": "Roma Est",
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "63e3550d084976db",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 08:17 del 25 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Valmontone in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:47:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "lat2": 41.76583,
+   "lon2": 12.92644,
+   "a": "Valmontone",
+   "km": 11.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "7febe5cd72cca686",
+   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
+   "testo": "personale su strada dalle 08:43 del 25 dicembre 2026 tra Svincolo Navacchio-Visignano e Svincolo Cascina in direzione Sgc Firenze-Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:44:00Z",
+   "lat": 43.67251,
+   "lon": 10.47095,
+   "da": "Navacchio-Visignano",
+   "lat2": 43.66684,
+   "lon2": 10.52943,
+   "a": "Cascina",
+   "km": 5.7,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
   {
    "id": "5571b999fd15b856",
    "strada": "A14 Pescara-Bari",
@@ -101,23 +181,6 @@
    "lat": 40.28675,
    "lon": 9.1536,
    "da": "Orotelli"
-  },
-  {
-   "id": "c8fc613f2036baf6",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 08:17 del 25 dicembre 2026 tra Svincolo Colleferro e Svincolo Anagni - Fiuggi in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-25T07:20:00Z",
-   "lat": 41.74908,
-   "lon": 12.99594,
-   "da": "Colleferro",
-   "lat2": 41.72172,
-   "lon2": 13.11652,
-   "a": "Anagni - Fiuggi",
-   "km": 12.5,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "7ba68150ee634d73",
@@ -1126,21 +1189,6 @@
    "quando": "2026-12-24T08:40:00Z"
   },
   {
-   "id": "79b2b33bbdbbc686",
-   "strada": "SR89 Treviso Mare",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 18 gennaio 2027 alle 16:30 del 19 febbraio 2027 tra SR89 e Via Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-24T08:38:00Z",
-   "lat": 45.6367907,
-   "lon": 12.4080962,
-   "da": "SR89",
-   "lat2": 41.84023,
-   "lon2": 12.45605,
-   "a": "Via Roma",
-   "indicativo": true,
-   "km": 506.6
-  },
-  {
    "id": "5cb0466f476cebaa",
    "strada": "SS515 Noalese",
    "testo": "senso unico alternato causa lavori dalle 08:30 del 11 alle 16:30 del 29 gennaio 2027 tra Incrocio Scorze - SS245 Castellana e Incrocio Moniego",
@@ -1154,58 +1202,6 @@
    "a": "Moniego",
    "indicativo": true,
    "km": 2.7
-  },
-  {
-   "id": "444fef2ef3dc755d",
-   "strada": "Torino Via Bernardino Lanino",
-   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via San Giuseppe Benedetto Cottolengo e Via Goffredo Mameli",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T08:36:00Z",
-   "lat": 45.5713268,
-   "lon": 9.1464108,
-   "da": "Via San Giuseppe Benedetto Cottolengo",
-   "lat2": 45.4621977,
-   "lon2": 9.2134613,
-   "a": "Via Goffredo Mameli",
-   "indicativo": true,
-   "km": 15.9
-  },
-  {
-   "id": "50fa33be2868e693",
-   "strada": "SS443 Di Adria",
-   "testo": "senso unico alternato causa lavori dalle 08:00 del 11 gennaio 2027 alle 18:00 del 31 maggio 2027 tra Incrocio Villadose e Incrocio Cicese",
-   "tipo": "lavori",
-   "quando": "2026-12-24T08:35:00Z",
-   "lat": 45.0813279,
-   "lon": 11.9072257,
-   "da": "Villadose",
-   "lat2": 45.0613532,
-   "lon2": 11.9909983,
-   "a": "Cicese",
-   "indicativo": true,
-   "km": 8.3
-  },
-  {
-   "id": "7365d2cf5d1b08e5",
-   "strada": "SP72(GE) di Alpepiana",
-   "testo": "tratto chiuso causa lavori dalle 00:00 del 28 alle 23:59 del 29 dicembre 2026 tra Incrocio SP586-Torrini e Incrocio Confine Provincia di Piacenza",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T07:56:00Z",
-   "lat2": 44.5717773,
-   "lon2": 9.450388,
-   "a": "Confine Provincia di Piacenza",
-   "indicativo": true
-  },
-  {
-   "id": "2521a38eac3621fe",
-   "strada": "Bologna Via Grazia Deledda",
-   "testo": "strada chiusa causa manifestazione dalle 09:00 alle 13:00 del 4 gennaio 2027 tra Via Italo Svevo e Via Giovanni Natali",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T07:50:00Z",
-   "lat": 41.9483027,
-   "lon": 12.5435703,
-   "da": "Via Italo Svevo",
-   "indicativo": true
   },
   {
    "id": "aspi557381",
