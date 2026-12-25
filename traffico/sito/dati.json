@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T18:36+00:00",
+ "aggiornato": "2026-12-25T18:51+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,81 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "edd8b7bc6994f0e1",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 19:49 del 25 dicembre 2026 tra Svincolo Pistoia e Svincolo Montecatini in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-25T18:50:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "d5dc3cd9912fafd6",
+   "strada": "A24 Roma-Teramo",
+   "testo": "vento forte dalle 19:48 del 25 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo L aquila Ovest",
+   "tipo": "meteo",
+   "quando": "2026-12-25T18:49:00Z",
+   "lat": 42.17292,
+   "lon": 13.28013,
+   "da": "Valle Del Salto",
+   "lat2": 42.35923,
+   "lon2": 13.36226,
+   "a": "L aquila Ovest",
+   "km": 26.1
+  },
+  {
+   "id": "3e8ae42441c68514",
+   "strada": "SS131 Carlo Felice",
+   "testo": "traffico rallentato causa incidente a Incrocio Cabu Abbas - SS131 Bis Carlo Felice in direzione Incrocio Porto Torres",
+   "tipo": "incidente",
+   "quando": "2026-12-25T18:47:00Z"
+  },
+  {
+   "id": "3b52091aefa8a6d9",
+   "strada": "SS309 Romea",
+   "testo": "tratto chiuso causa incidente a Incrocio Conche",
+   "tipo": "chiusura",
+   "quando": "2026-12-25T18:45:00Z"
+  },
+  {
+   "id": "552c9f42b505d0b9",
+   "strada": "A26 Diramazione Predosa-Bettole",
+   "testo": "veicolo fermo o in avaria dalle 19:42 del 25 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Novi Ligure in direzione A26 Genova Voltri-Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-25T18:45:00Z",
+   "lat2": 44.79256,
+   "lon2": 8.7352,
+   "a": "Novi Ligure",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "39fb36dbe4000532",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 19:41 del 25 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Altedo in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-25T18:43:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.69033,
+   "lon2": 11.48172,
+   "a": "Altedo",
+   "km": 15.5,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
   {
    "id": "e794abe8ec7a003d",
    "strada": "A14 Pescara-Bari",
@@ -153,13 +228,6 @@
    "quando": "2026-12-25T18:17:00Z"
   },
   {
-   "id": "3b52091aefa8a6d9",
-   "strada": "SS309 Romea",
-   "testo": "tratto chiuso causa incidente a Incrocio Conche",
-   "tipo": "chiusura",
-   "quando": "2026-12-25T18:14:00Z"
-  },
-  {
    "id": "5c5301a76becc0f7",
    "strada": "A32 Torino-Bardonecchia",
    "testo": "vento forte tra Svincolo Avigliana Ovest e Svincolo Oulx Ovest",
@@ -211,23 +279,6 @@
    "dirlat": 41.2035193,
    "dirlon": 14.1168624,
    "dir": "Caserta"
-  },
-  {
-   "id": "c42ae6eaaad68ef7",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 18:47 del 25 dicembre 2026 tra Svincolo Anagni - Fiuggi e Svincolo Colleferro in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-25T17:50:00Z",
-   "lat": 41.72172,
-   "lon": 13.11652,
-   "da": "Anagni - Fiuggi",
-   "lat2": 41.74908,
-   "lon2": 12.99594,
-   "a": "Colleferro",
-   "km": 12.5,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "e282fb48692f7ee6",
@@ -298,23 +349,6 @@
    "testo": "incidente a Via dell Indipendenza",
    "tipo": "incidente",
    "quando": "2026-12-25T17:22:00Z"
-  },
-  {
-   "id": "3d14cbd71179fc90",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 18:19 del 25 dicembre 2026 tra Svincolo Montecatini e Svincolo Pistoia in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-25T17:20:00Z",
-   "lat": 43.87653,
-   "lon": 10.79764,
-   "da": "Montecatini",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "1a4e4787fc6767fa",
@@ -425,17 +459,6 @@
    "da": "Sulmona-Pratola Peligna"
   },
   {
-   "id": "8448a8dcea657cf1",
-   "strada": "SS108 Bis Silana Di Cariati",
-   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e Incrocio Garga - SS107 Silana Crotonese",
-   "tipo": "altro",
-   "quando": "2026-12-25T16:43:00Z",
-   "lat2": 39.2846539,
-   "lon2": 16.6415301,
-   "a": "Garga - SS107 Silana Crotonese",
-   "indicativo": true
-  },
-  {
    "id": "453446b9c5280bdd",
    "strada": "A15 Parma-La Spezia",
    "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
@@ -454,28 +477,6 @@
    "testo": "incidente a Via Cornigliano",
    "tipo": "incidente",
    "quando": "2026-12-25T16:37:00Z"
-  },
-  {
-   "id": "5539d4e3b6735a66",
-   "strada": "SS10 Padana Inferiore",
-   "testo": "mezzi spargisale in azione tra 4,67 km dopo Incrocio Alessandria e 843 m prima di Incrocio S.Giuliano",
-   "tipo": "altro",
-   "quando": "2026-12-25T16:35:00Z",
-   "lat": 44.92421,
-   "lon": 8.69971,
-   "da": "Alessandria",
-   "lat2": 45.0705789,
-   "lon2": 9.9935058,
-   "a": "S.Giuliano",
-   "indicativo": true,
-   "km": 123.6
-  },
-  {
-   "id": "9f008c43f464d206",
-   "strada": "Bologna Via Vasco da Gama",
-   "testo": "incidente a Via Vasco da Gama",
-   "tipo": "incidente",
-   "quando": "2026-12-25T16:15:00Z"
   },
   {
    "id": "e769928f013c7429",
@@ -551,17 +552,6 @@
    "lat2": 42.3484296,
    "lon2": 13.3955102,
    "a": "Rocca Di Corno",
-   "indicativo": true
-  },
-  {
-   "id": "e2e046d842caf6a2",
-   "strada": "SS87 Sannitica",
-   "testo": "mezzi spargisale in azione tra Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
-   "tipo": "altro",
-   "quando": "2026-12-25T15:09:00Z",
-   "lat": 41.4139375,
-   "lon": 14.6572772,
-   "da": "Staz. Di Sepino",
    "indicativo": true
   },
   {
@@ -1166,6 +1156,21 @@
    "lon": 12.9196163,
    "da": "Calcinelli Di Saltara",
    "indicativo": true
+  },
+  {
+   "id": "edb71250b02f5574",
+   "strada": "Torino Via del Canale Molassi",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Via Goffredo Mameli e Via Vittorio Andreis",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T10:03:00Z",
+   "lat": 45.0786622,
+   "lon": 7.683584,
+   "da": "Via Goffredo Mameli",
+   "lat2": 45.0792798,
+   "lon2": 7.6843398,
+   "a": "Via Vittorio Andreis",
+   "indicativo": true,
+   "km": 0.1
   },
   {
    "id": "ce65499db59dc10c",
