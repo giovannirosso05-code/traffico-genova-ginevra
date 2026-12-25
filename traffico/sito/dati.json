@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T07:05+00:00",
+ "aggiornato": "2026-12-25T07:20+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,78 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "c8fc613f2036baf6",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 08:17 del 25 dicembre 2026 tra Svincolo Colleferro e Svincolo Anagni - Fiuggi in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:19:00Z",
+   "lat": 41.74908,
+   "lon": 12.99594,
+   "da": "Colleferro",
+   "lat2": 41.72172,
+   "lon2": 13.11652,
+   "a": "Anagni - Fiuggi",
+   "km": 12.5,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "7ba68150ee634d73",
+   "strada": "SS81 Piceno Aprutina",
+   "testo": "pulizia del manto stradale a Incrocio Piano Della Lente",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:15:00Z"
+  },
+  {
+   "id": "71f5cb86e642dc2a",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia a banchi dalle 21:30 del 24 dicembre 2026 tra Svincolo Casalpusterlengo - Ospedaletto Lodigiano e Svincolo Terre di Canossa - Campegine",
+   "tipo": "meteo",
+   "quando": "2026-12-25T07:14:00Z",
+   "lat": 45.1799711,
+   "lon": 9.5793471,
+   "da": "Casalpusterlengo - Ospedaletto Lodigiano",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "km": 100.8
+  },
+  {
+   "id": "bc31b90bb6efcda1",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 08:04 del 25 dicembre 2026 tra Svincolo Monselice e Svincolo Boara in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-25T07:06:00Z",
+   "lat": 45.23592,
+   "lon": 11.77464,
+   "da": "Monselice",
+   "lat2": 45.11573,
+   "lon2": 11.76611,
+   "a": "Boara",
+   "km": 16.1,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "88de728d8aa9e1f6",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 08:04 alle 08:49 del 25 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Val Di Sangro in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-25T07:05:00Z",
+   "lat": 42.15779,
+   "lon": 14.64282,
+   "da": "Vasto Nord-Casalbordino",
+   "lat2": 42.20968,
+   "lon2": 14.49438,
+   "a": "Val Di Sangro",
+   "km": 16.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
   {
    "id": "82ead23729d606c4",
    "strada": "A16 Napoli-Canosa",
@@ -35,24 +107,6 @@
    "dir": "Canosa"
   },
   {
-   "id": "b4cecfd37a1a1547",
-   "strada": "A24 Tratto Urbano",
-   "testo": "pedoni dalle 07:57 del 25 dicembre 2026 tra Svincolo Via Fiorentini e Allacciamento G.R.A. in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-25T06:58:00Z",
-   "lat": 41.90389,
-   "lon": 12.56183,
-   "da": "Via Fiorentini",
-   "lat2": 42.0860732,
-   "lon2": 13.0489388,
-   "a": "G.R.A",
-   "indicativo": true,
-   "km": 54.1,
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
-  },
-  {
    "id": "3d66fcb1ce8e2f4b",
    "strada": "A15 Parma-La Spezia",
    "testo": "nebbia a banchi tra Svincolo Pontremoli e Svincolo Aulla",
@@ -65,20 +119,6 @@
    "lon2": 9.95831,
    "a": "Aulla",
    "km": 18.8
-  },
-  {
-   "id": "c165029a0e488e1b",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia dalle 22:28 del 24 dicembre 2026 tra Svincolo Faenza e Svincolo Cesena",
-   "tipo": "meteo",
-   "quando": "2026-12-25T06:55:00Z",
-   "lat": 44.32394,
-   "lon": 11.90469,
-   "da": "Faenza",
-   "lat2": 44.16788,
-   "lon2": 12.2888,
-   "a": "Cesena",
-   "km": 42.2
   },
   {
    "id": "df1a8b1722c5c63a",
@@ -181,20 +221,6 @@
    "dir": "Genova"
   },
   {
-   "id": "c706075ca9384b8a",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 22:39 del 24 dicembre 2026 tra Svincolo Parma e Svincolo Modena Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-25T05:55:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.65823,
-   "lon2": 10.86015,
-   "a": "Modena Nord",
-   "km": 55.6
-  },
-  {
    "id": "fbae9f9d6e31e917",
    "strada": "SS10 Padana Inferiore",
    "testo": "mezzi spargisale in azione tra 4,67 km dopo Incrocio Alessandria e 4,843 km prima di Incrocio S.Giuliano",
@@ -245,13 +271,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "c0aac59e17ec9bef",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "mezzi spargisale in azione tra 214 m dopo Incrocio Lucca - SS12 Var e 124 m prima di Incrocio La Lima - SS66 Pistoiese",
-   "tipo": "altro",
-   "quando": "2026-12-25T05:13:00Z"
   },
   {
    "id": "a19c5c005a2bbaea",
@@ -430,35 +449,6 @@
    "lon2": 13.79302,
    "a": "Cassino",
    "km": 32.7
-  },
-  {
-   "id": "c3ab81eac675b7a1",
-   "strada": "A1 Firenze-Roma",
-   "testo": "nebbia a banchi dalle 01:07 del 25 dicembre 2026 tra Svincolo Incisa - Reggello e Svincolo Arezzo",
-   "tipo": "meteo",
-   "quando": "2026-12-25T01:17:00Z",
-   "lat": 43.66408,
-   "lon": 11.45984,
-   "da": "Incisa - Reggello",
-   "lat2": 43.42591,
-   "lon2": 11.95163,
-   "a": "Arezzo",
-   "km": 57.2
-  },
-  {
-   "id": "bd2c43f03f6de9c6",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 21:30 del 24 dicembre 2026 tra Allacciamento Tangenziale Ovest Di Milano e Svincolo Terre di Canossa - Campegine",
-   "tipo": "meteo",
-   "quando": "2026-12-25T01:17:00Z",
-   "lat": 45.502787,
-   "lon": 9.066088,
-   "da": "Tangenziale Ovest Di Milano",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "indicativo": true,
-   "km": 164.8
   },
   {
    "id": "060037bd0e3f3715",
@@ -1204,6 +1194,21 @@
    "a": "Via San Simone",
    "indicativo": true,
    "km": 0.1
+  },
+  {
+   "id": "9850cc8b24f7aee5",
+   "strada": "Torino Piazza Borgo Dora",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 10 gennaio 2027 tra Via Borgo Dora e Lungo Dora Agrigento",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T08:48:00Z",
+   "lat": 45.0800596,
+   "lon": 7.6838718,
+   "da": "Via Borgo Dora",
+   "lat2": 45.0851286,
+   "lon2": 7.6797494,
+   "a": "Lungo Dora Agrigento",
+   "indicativo": true,
+   "km": 0.8
   },
   {
    "id": "aspi557381",
