@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T15:06+00:00",
+ "aggiornato": "2026-12-25T15:16+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,41 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "48e48220596f486a",
+   "strada": "SS106 Jonica",
+   "testo": "incidente a Incrocio Isola Capo Rizzuto in direzione Incrocio Taranto",
+   "tipo": "incidente",
+   "quando": "2026-12-25T15:11:00Z"
+  },
+  {
+   "id": "f813e45269cfddf6",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada dalle 15:50 del 25 dicembre 2026 tra Svincolo Firenze Impruneta e Svincolo Firenze Sud in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-25T15:11:00Z",
+   "lat": 43.72306,
+   "lon": 11.22488,
+   "da": "Firenze Impruneta",
+   "lat2": 43.74045,
+   "lon2": 11.28486,
+   "a": "Firenze Sud",
+   "km": 6.2,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "e2e046d842caf6a2",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-12-25T15:09:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
   {
    "id": "b5c36c0a74d3f2d2",
    "strada": "A1 Milano-Bologna",
@@ -24,30 +59,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "fdd649fc8c5c412e",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "veicolo in panne tra Svincolo Baggio-Cusago: Via Zurigo-Zona Ind. e Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-25T14:58:00Z"
-  },
-  {
-   "id": "f813e45269cfddf6",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada dalle 15:50 del 25 dicembre 2026 tra Svincolo Firenze Impruneta e Svincolo Firenze Sud in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-25T14:51:00Z",
-   "lat": 43.72306,
-   "lon": 11.22488,
-   "da": "Firenze Impruneta",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 6.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "2080665db4967728",
@@ -256,13 +267,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "c294d41d170caf5c",
-   "strada": "Genova Viale delle Brigate Partigiane",
-   "testo": "incidente a Viale delle Brigate Partigiane",
-   "tipo": "incidente",
-   "quando": "2026-12-25T12:35:00Z"
   },
   {
    "id": "0ec369a0694828e0",
