@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T02:03+00:00",
+ "aggiornato": "2026-12-25T02:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,16 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "aaa6cce6921e30a5",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Broni-Stradella e Allacciamento A1-A21 Brescia",
+   "tipo": "meteo",
+   "quando": "2026-12-25T02:12:00Z",
+   "lat": 45.07928,
+   "lon": 9.27481,
+   "da": "Broni-Stradella"
+  },
   {
    "id": "8885391af7ee54cc",
    "strada": "A51 Tangenziale Est Di Milano",
@@ -271,23 +281,6 @@
    "km": 164.8
   },
   {
-   "id": "71caf68bd14a001c",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 02:14 del 25 dicembre 2026 tra Svincolo Fabro e Svincolo Chiusi-Chianciano in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-12-25T01:16:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 43.00708,
-   "lon2": 11.91386,
-   "a": "Chiusi-Chianciano",
-   "km": 19.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "bf666c954dfd0cca",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "mezzi spargisale in azione dalle 22:37 del 24 dicembre 2026 tra Svincolo Masone e Barriera Lago Maggiore",
@@ -300,20 +293,6 @@
    "lon2": 8.5036,
    "a": "Lago Maggiore",
    "km": 165.8
-  },
-  {
-   "id": "de83e38e8bd1398d",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "veicolo in avaria a Svincolo Venaria-Stadio in direzione Torino Nord - A5 To-Aosta",
-   "tipo": "altro",
-   "quando": "2026-12-25T00:54:00Z",
-   "lat": 45.1176314,
-   "lon": 7.6479644,
-   "da": "Venaria-Stadio",
-   "indicativo": true,
-   "dirlat": 45.7373075,
-   "dirlon": 7.3204025,
-   "dir": "Aosta"
   },
   {
    "id": "060037bd0e3f3715",
@@ -643,13 +622,6 @@
    "testo": "mezzi spargisale in azione dalle 21:52 del 24 dicembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo Ferrara-SS 16 Adriatica",
    "tipo": "altro",
    "quando": "2026-12-24T20:53:00Z"
-  },
-  {
-   "id": "fbb457af4b6f6b80",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "nebbia dalle 19:04 del 24 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Allacciamento A28 Venezia-Belluno",
-   "tipo": "meteo",
-   "quando": "2026-12-24T20:38:00Z"
   },
   {
    "id": "b91c63a2f9f1c413",
@@ -1049,6 +1021,32 @@
    "a": "S.Cipirello",
    "indicativo": true,
    "km": 10.5
+  },
+  {
+   "id": "ffd3b724c78e8057",
+   "strada": "SP34(TN) SS239-Villa Rendena-SS421-Tavodo",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 24 alle 17:00 del 28 dicembre 2026 tra Incrocio SP34dir-Seo e Incrocio SS421-Tavodo",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:28:00Z",
+   "lat": 46.0561315,
+   "lon": 10.8704377,
+   "da": "SP34dir-Seo",
+   "indicativo": true
+  },
+  {
+   "id": "de86ff1ede1062df",
+   "strada": "SP241 Strada Riccomassimo",
+   "testo": "tratto chiuso causa lavori dalle 17:00 del 24 dicembre 2026 alle 23:59 del 8 gennaio 2027 tra Via San Carlo Borromeo e Via al Ruch",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T13:25:00Z",
+   "lat": 45.5333425,
+   "lon": 10.5137203,
+   "da": "Via San Carlo Borromeo",
+   "lat2": 45.8299577,
+   "lon2": 10.5037417,
+   "a": "Via al Ruch",
+   "indicativo": true,
+   "km": 39.6
   },
   {
    "id": "aspi557381",
