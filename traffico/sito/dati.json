@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T00:47+00:00",
+ "aggiornato": "2026-12-26T01:02+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,79 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "c074bd67fabe21a2",
+   "strada": "SS16 Adriatica",
+   "testo": "mezzi spargisale in azione tra 453 m dopo Incrocio Termoli - SS87 Sannitica e 8,278 km prima di Incrocio Torre Di Ramitelli",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:59:00Z"
+  },
+  {
+   "id": "dcc2ae0db981da89",
+   "strada": "SS647 Fondo Valle Del Biferno",
+   "testo": "mezzi spargisale in azione tra Incrocio Boiano - SS17 Dell app. Abruz. E Appulo Sann. e Incrocio Staz. Di Guglionesi - SS87 Sannitica",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:59:00Z",
+   "lat2": 41.9320153,
+   "lon2": 14.9861424,
+   "a": "Staz. Di Guglionesi - SS87 Sannitica",
+   "indicativo": true
+  },
+  {
+   "id": "6f18047447a49505",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "nebbia tra Svincolo SS.412 Della Val Tidone: Pavia-Opera e Allacciamento A1 Milano-Napoli",
+   "tipo": "meteo",
+   "quando": "2026-12-26T00:57:00Z"
+  },
+  {
+   "id": "b2acb9f009ffa65c",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 01:53 del 26 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:55:00Z",
+   "lat": 40.93162,
+   "lon": 14.05343,
+   "da": "Asse Mediano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "977b30bccf557d27",
+   "strada": "SS16 Adriatica",
+   "testo": "corsia chiusa causa materiali dispersi a Incrocio S.Vito Marina",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T00:53:00Z"
+  },
+  {
+   "id": "afd659108da12ba2",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,654 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:53:00Z",
+   "lat": 41.644911,
+   "lon": 14.2140588,
+   "da": "Valico Del Macerone",
+   "indicativo": true
+  },
+  {
+   "id": "8f7d826bb95b7f7c",
+   "strada": "A24 Roma-Teramo",
+   "testo": "incidente dalle 00:33 del 26 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
+   "tipo": "incidente",
+   "quando": "2026-12-26T00:53:00Z",
+   "lat": 42.01929,
+   "lon": 12.9174,
+   "da": "Vicovaro-Mandela",
+   "lat2": 42.08735,
+   "lon2": 13.05826,
+   "a": "Carsoli-Oricola",
+   "km": 16.7,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
   {
    "id": "6d1707df2bae8d33",
    "strada": "A25 Torano-Pescara",
@@ -48,46 +121,11 @@
    "km": 43.2
   },
   {
-   "id": "1a0ff7b9013eb922",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 01:30 del 26 dicembre 2026 tra Svincolo Pesaro-Urbino e Svincolo Cattolica in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-26T00:31:00Z",
-   "lat": 43.89912,
-   "lon": 12.84169,
-   "da": "Pesaro-Urbino",
-   "lat2": 43.95238,
-   "lon2": 12.72535,
-   "a": "Cattolica",
-   "km": 13.2,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "24385d6ed887dcf2",
    "strada": "SS87 Sannitica",
    "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e 78 m prima di Incrocio Termoli - SS16 Adriatica",
    "tipo": "altro",
    "quando": "2026-12-26T00:27:00Z"
-  },
-  {
-   "id": "0aeef50562431bbb",
-   "strada": "A1 Milano-Bologna",
-   "testo": "malore dalle 01:24 del 26 dicembre 2026 tra Allacciamento Piazzale Corvetto e Svincolo S. Giuliano in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-26T00:25:00Z",
-   "lat": 45.4450954,
-   "lon": 9.2235656,
-   "da": "Piazzale Corvetto",
-   "lat2": 45.8124517,
-   "lon2": 9.0903732,
-   "a": "S. Giuliano",
-   "indicativo": true,
-   "km": 50.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "edc8e5b01fa6d2f8",
@@ -198,24 +236,6 @@
    "indicativo": true
   },
   {
-   "id": "145756f09e22d51d",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "incidente dalle 00:59 del 26 dicembre 2026 tra Svincolo 5 Bologna Quartiere Lame e Svincolo 4 Aeroporto Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-26T00:01:00Z",
-   "lat": 44.5204686,
-   "lon": 11.3228727,
-   "da": "5 Bologna Quartiere Lame",
-   "lat2": 44.5279219,
-   "lon2": 11.2868595,
-   "a": "4 Aeroporto Bologna Borgo Panigale",
-   "indicativo": true,
-   "km": 3.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "3906bfc5c820fc10",
    "strada": "SS47 Della Valsugana",
    "testo": "mezzi spargisale in azione tra 50 m dopo Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
@@ -238,23 +258,6 @@
    "lon2": 11.55982,
    "a": "Valdarno",
    "km": 37.0
-  },
-  {
-   "id": "8f7d826bb95b7f7c",
-   "strada": "A24 Roma-Teramo",
-   "testo": "incidente dalle 00:33 del 26 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
-   "tipo": "incidente",
-   "quando": "2026-12-25T23:34:00Z",
-   "lat": 42.01929,
-   "lon": 12.9174,
-   "da": "Vicovaro-Mandela",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 16.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "fbf274c3e11bc512",
@@ -1126,43 +1129,6 @@
    "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 17:30 del 31 gennaio 2027 tra Incrocio SP456-Rossiglione e Incrocio SP79-Tiglieto",
    "tipo": "lavori",
    "quando": "2026-12-24T13:13:00Z"
-  },
-  {
-   "id": "7e22989cf97d539d",
-   "strada": "SP107 Via Cà Nova",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 15 febbraio 2027 alle 17:30 del 5 marzo 2027 tra Via Roma e Via Madonnetta",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:10:00Z",
-   "lat": 41.84023,
-   "lon": 12.45605,
-   "da": "Via Roma",
-   "lat2": 45.4036212,
-   "lon2": 11.8748947,
-   "a": "Via Madonnetta",
-   "indicativo": true,
-   "km": 478.8
-  },
-  {
-   "id": "81845bf665db567f",
-   "strada": "SP107 Via Cà Nova",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 1 alle 17:00 del 12 febbraio 2027 tra Via Roma e Via Madonnetta",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:06:00Z",
-   "lat": 41.84023,
-   "lon": 12.45605,
-   "da": "Via Roma",
-   "lat2": 45.4036212,
-   "lon2": 11.8748947,
-   "a": "Via Madonnetta",
-   "indicativo": true,
-   "km": 478.8
-  },
-  {
-   "id": "84eec6f029f9eb95",
-   "strada": "Venezia Via Dante Alighieri in Mestre",
-   "testo": "lavori dalle 09:00 del 28 dicembre 2026 alle 19:00 del 17 gennaio 2027 a Via Sernaglia in Mestre",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:05:00Z"
   },
   {
    "id": "aspi557381",
