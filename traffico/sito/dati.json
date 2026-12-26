@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T12:29+00:00",
+ "aggiornato": "2026-12-26T12:44+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,108 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a9b9c0446f664d8c",
+   "strada": "Roma Via Litoranea",
+   "testo": "incidente traffico rallentato a Via del Lido di Castel Porziano",
+   "tipo": "incidente",
+   "quando": "2026-12-26T12:42:00Z"
+  },
+  {
+   "id": "f0e439d598e08a2b",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "code causa traffico intenso dalle 13:25 del 26 dicembre 2026 tra Svincolo Doganella e Svincolo Corso Malta in direzione Pozzuoli",
+   "tipo": "code",
+   "quando": "2026-12-26T12:36:00Z",
+   "lat": 40.87205,
+   "lon": 14.28139,
+   "da": "Doganella",
+   "lat2": 40.87229,
+   "lon2": 14.28002,
+   "a": "Corso Malta",
+   "km": 0.1,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "2300a77ee475805d",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 13:25 del 26 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-26T12:34:00Z",
+   "lat": 42.01929,
+   "lon": 12.9174,
+   "da": "Vicovaro-Mandela",
+   "lat2": 42.08735,
+   "lon2": 13.05826,
+   "a": "Carsoli-Oricola",
+   "km": 16.7,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "2c0867ed27fb0ffd",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 13:20 del 26 dicembre 2026 tra Allacciamento A1 Nord/Diramazione Capodichino e Svincolo Casoria in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-26T12:34:00Z",
+   "lat2": 40.91826,
+   "lon2": 14.2824,
+   "a": "Casoria",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "78327da3f3b7fd72",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 13:30 del 26 dicembre 2026 tra Svincolo Genova Voltri e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-26T12:33:00Z",
+   "lat": 44.40726,
+   "lon": 8.9338624,
+   "da": "Genova Voltri",
+   "indicativo": true,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "449529682fb8d61a",
+   "strada": "A14 Bari-Taranto",
+   "testo": "vento forte dalle 13:31 del 26 dicembre 2026 tra Svincolo Poggio Imperiale e Svincolo Taranto",
+   "tipo": "meteo",
+   "quando": "2026-12-26T12:32:00Z",
+   "lat": 41.85226,
+   "lon": 15.3598,
+   "da": "Poggio Imperiale",
+   "lat2": 41.08916,
+   "lon2": 16.88852,
+   "a": "Taranto",
+   "km": 183.7
+  },
+  {
+   "id": "06e843bd522deb4f",
+   "strada": "Genova Piazza Goffredo Villa",
+   "testo": "incidente a Piazza Goffredo Villa",
+   "tipo": "incidente",
+   "quando": "2026-12-26T12:30:00Z"
+  },
+  {
+   "id": "bf7d292cb73100c2",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 10,7 km dopo Svincolo Altare e 1,944 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-26T12:30:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
   {
    "id": "bd9fc07f7757a530",
    "strada": "A1 Firenze-Roma",
@@ -39,23 +141,6 @@
    "dir": "Salerno"
   },
   {
-   "id": "2300a77ee475805d",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 13:25 del 26 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-26T12:26:00Z",
-   "lat": 42.01929,
-   "lon": 12.9174,
-   "da": "Vicovaro-Mandela",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 16.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "63067f771b2a47d5",
    "strada": "A3 Napoli-Salerno",
    "testo": "perdita di carico dalle 13:25 del 26 dicembre 2026 tra Svincolo Torre Annunziata Nord e Svincolo Torre Del Greco in direzione Napoli",
@@ -73,24 +158,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "06c41e9db1f1b329",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "code causa traffico intenso dalle 13:25 del 26 dicembre 2026 tra Svincolo Viale Maddalena e Svincolo Capodimonte in direzione Pozzuoli",
-   "tipo": "code",
-   "quando": "2026-12-26T12:26:00Z",
-   "lat": 40.9460592,
-   "lon": 14.2542587,
-   "da": "Viale Maddalena",
-   "lat2": 40.86684,
-   "lon2": 14.24429,
-   "a": "Capodimonte",
-   "indicativo": true,
-   "km": 10.6,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
-  },
-  {
    "id": "3d374714fd6bf05a",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "code causa traffico intenso dalle 13:23 del 26 dicembre 2026 a Svincolo Corso Malta in direzione Pozzuoli",
@@ -104,67 +171,11 @@
    "dir": "Pozzuoli"
   },
   {
-   "id": "2c0867ed27fb0ffd",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 13:20 del 26 dicembre 2026 tra Allacciamento A1 Nord/Diramazione Capodichino e Svincolo Casoria in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-26T12:21:00Z",
-   "lat2": 40.91826,
-   "lon2": 14.2824,
-   "a": "Casoria",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "dcede74a0988a83d",
    "strada": "Genova Via Carlo Linneo",
    "testo": "incidente a Via Carlo Linneo",
    "tipo": "incidente",
    "quando": "2026-12-26T12:21:00Z"
-  },
-  {
-   "id": "19ed8b4af456d25b",
-   "strada": "A6 Torino-Savona",
-   "testo": "code a tratti per 1 km tra 5,4 km dopo Svincolo Altare e 7,684 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
-   "tipo": "code",
-   "quando": "2026-12-26T12:21:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
-   "id": "bf7d292cb73100c2",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 10,7 km dopo Svincolo Altare e 1,944 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
-   "tipo": "lavori",
-   "quando": "2026-12-26T12:21:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
-   "id": "54d2ccd8ad02c39b",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "code a tratti per 1 km tra 2,64 km dopo Svincolo Berceto e 19,76 km prima di Svincolo Pontremoli in direzione La Spezia",
-   "tipo": "code",
-   "quando": "2026-12-26T12:15:00Z",
-   "lat": 44.50691,
-   "lon": 9.9492,
-   "da": "Berceto",
-   "lat2": 44.35359,
-   "lon2": 9.89669,
-   "a": "Pontremoli",
-   "km": 21.1,
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
   },
   {
    "id": "895970293978f672",
@@ -224,53 +235,6 @@
    "quando": "2026-12-26T12:05:00Z"
   },
   {
-   "id": "e0f21597cadfdf2f",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "perdita di carico dalle 13:04 del 26 dicembre 2026 tra Svincolo Lavoria e Svincolo Vicarello in direzione Livorno",
-   "tipo": "lavori",
-   "quando": "2026-12-26T12:05:00Z",
-   "lat": 43.62565,
-   "lon": 10.52835,
-   "da": "Lavoria",
-   "lat2": 43.62315,
-   "lon2": 10.46595,
-   "a": "Vicarello",
-   "km": 6.0,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
-   "id": "3f634cbb241af728",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa lavori dalle 11:05 del 26 dicembre 2026 tra Svincolo Ronco Scrivia e Svincolo Busalla in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-26T12:04:00Z",
-   "lat": 44.60227,
-   "lon": 8.95115,
-   "da": "Ronco Scrivia",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 4.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "8b7c4155f401ab24",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo in panne tra Svincolo Castelnuovo Scrivia e Allacciamento A21 Torino-Piacenza-Brescia in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-26T12:03:00Z",
-   "lat": 44.98078,
-   "lon": 8.89974,
-   "da": "Castelnuovo Scrivia",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "b80d4c2858ecaeb2",
    "strada": "SS81 Piceno Aprutina",
    "testo": "traffico rallentato a Incrocio Maltignano - SS259 Vibrata in direzione Incrocio Casoli - SS84 Frentana",
@@ -318,23 +282,6 @@
    "dir": "Milano"
   },
   {
-   "id": "9b287b02661aaf1f",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 12:43 del 26 dicembre 2026 tra Svincolo Tagliacozzo e Svincolo Carsoli-Oricola in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-26T11:58:00Z",
-   "lat": 42.13652,
-   "lon": 13.14214,
-   "da": "Tagliacozzo",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 10.6,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "78e14037748cee1b",
    "strada": "A27 Mestre-Belluno",
    "testo": "veicolo fermo o in avaria dalle 12:56 del 26 dicembre 2026 tra Barriera Di Belluno e Svincolo Cadola-Svincolo Di Belluno in direzione Ss51 Alemagna",
@@ -378,23 +325,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "c197d429fe125b15",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 12:52 del 26 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Vasto Nord-Casalbordino in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-26T11:54:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 42.15779,
-   "lon2": 14.64282,
-   "a": "Vasto Nord-Casalbordino",
-   "km": 18.4,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "a96896131148a6c6",
@@ -480,13 +410,6 @@
    "lat": 45.07154,
    "lon": 7.54604,
    "da": "Corso di Francia"
-  },
-  {
-   "id": "38e1fa815185604a",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "veicolo in panne tra Svincolo SS.35 Dei Giovi: Pavia-Rozzano-Assago e Allacciamento A7 Milano-Genova in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "altro",
-   "quando": "2026-12-26T11:44:00Z"
   },
   {
    "id": "bc10f80b8df58b43",
@@ -609,23 +532,6 @@
    "testo": "code causa traffico intenso a Castelnuovo",
    "tipo": "code",
    "quando": "2026-12-26T11:21:00Z"
-  },
-  {
-   "id": "8297ba99e100bccb",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 12:18 alle 13:03 del 26 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-26T11:20:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 30.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "5b537b17ce636776",
@@ -795,13 +701,6 @@
    "quando": "2026-12-26T10:18:00Z"
   },
   {
-   "id": "5f2020599df59773",
-   "strada": "Roma Clivo Rutario",
-   "testo": "veicolo in avaria possibili rallentamenti a Via San Vittore",
-   "tipo": "code",
-   "quando": "2026-12-26T09:44:00Z"
-  },
-  {
    "id": "c7d1006561f9f74a",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
    "testo": "tratto chiuso causa caduta massi tra 359 m dopo Incrocio Cimaganda e 1,12 km prima di Incrocio Pianazzo - SS36 Diramazione Per Madesimo",
@@ -821,13 +720,6 @@
    "lat": 43.5941,
    "lon": 13.35155,
    "da": "Aeroporto"
-  },
-  {
-   "id": "8c3ee9e1dc5c019d",
-   "strada": "Roma Via Cavour",
-   "testo": "incidente traffico rallentato a Via degli Annibaldi",
-   "tipo": "incidente",
-   "quando": "2026-12-26T09:05:00Z"
   },
   {
    "id": "a329b261aad13d93",
@@ -1233,6 +1125,79 @@
    "testo": "senso unico alternato causa lavori dalle 23:00 del 10 gennaio 2027 alle 17:00 del 11 agosto 2027 tra galleria artificiale Gabil Gabel e .",
    "tipo": "lavori",
    "quando": "2026-12-24T13:56:00Z"
+  },
+  {
+   "id": "a2e8e8393c7657ec",
+   "strada": "SS189 Della Valle Dei Platani",
+   "testo": "riduzione di carreggiata causa lavori dalle 00:01 del 29 dicembre 2026 alle 23:00 del 28 febbraio 2027 tra Incrocio Manganaro - SS121 Catanese e Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:49:00Z"
+  },
+  {
+   "id": "14dbb4d72a8fab69",
+   "strada": "SS189 Della Valle Dei Platani",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 31 agosto alle 23:59 del 28 dicembre 2026 a Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:48:00Z"
+  },
+  {
+   "id": "cf5001f60615a7fb",
+   "strada": "SS190 Delle Solfare",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 7 alle 17:00 del 23 gennaio 2027 tra Incrocio Butera e Incrocio Lago Di Disueri",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:43:00Z",
+   "lat": 37.1863903,
+   "lon": 14.1862717,
+   "da": "Butera",
+   "indicativo": true
+  },
+  {
+   "id": "238e8f7baec2c25d",
+   "strada": "SS624 Palermo-Sciacca",
+   "testo": "divieto di circolazione dei mezzi con peso superiore a 26 tonnellate, riduzione di carreggiata causa lavori di manutenzione dalle 20:00 del 24 dicembre 2026 alle 23:59 del 7 gennaio 2027 tra Incrocio Giacalone e Incrocio S.Cipirello",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:41:00Z",
+   "lat": 38.01786,
+   "lon": 13.24755,
+   "da": "Giacalone",
+   "lat2": 37.96296,
+   "lon2": 13.1753795,
+   "a": "S.Cipirello",
+   "indicativo": true,
+   "km": 10.5
+  },
+  {
+   "id": "ffd3b724c78e8057",
+   "strada": "SP34(TN) SS239-Villa Rendena-SS421-Tavodo",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 24 alle 17:00 del 28 dicembre 2026 tra Incrocio SP34dir-Seo e Incrocio SS421-Tavodo",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:28:00Z",
+   "lat": 46.0561315,
+   "lon": 10.8704377,
+   "da": "SP34dir-Seo",
+   "indicativo": true
+  },
+  {
+   "id": "de86ff1ede1062df",
+   "strada": "SP241 Strada Riccomassimo",
+   "testo": "tratto chiuso causa lavori dalle 17:00 del 24 dicembre 2026 alle 23:59 del 8 gennaio 2027 tra Via San Carlo Borromeo e Via al Ruch",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T13:25:00Z",
+   "lat": 45.5333425,
+   "lon": 10.5137203,
+   "da": "Via San Carlo Borromeo",
+   "lat2": 45.8299577,
+   "lon2": 10.5037417,
+   "a": "Via al Ruch",
+   "indicativo": true,
+   "km": 39.6
+  },
+  {
+   "id": "82e7526ea2673588",
+   "strada": "SP41(GE) di Tiglietto",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 17:30 del 31 gennaio 2027 tra Incrocio SP456-Rossiglione e Incrocio SP79-Tiglieto",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:13:00Z"
   },
   {
    "id": "aspi557381",
