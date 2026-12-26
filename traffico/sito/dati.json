@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T05:33+00:00",
+ "aggiornato": "2026-12-26T05:43+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,11 +9,112 @@
  },
  "eventi": [
   {
+   "id": "1f2176de6a7590c6",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicolo in avaria tra Allacciamento Bereguardo - Allacciamento Raccordo Bereguardo-Pv e Svincolo Gropello Cairoli in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-26T05:41:00Z",
+   "lat2": 45.173,
+   "lon2": 9.00385,
+   "a": "Gropello Cairoli",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "922fbfe0bd7eb65f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "ripristino incidente causa veicolo in fiamme dalle 03:51 del 26 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Valdichiana in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T05:39:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 29.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "f7e9e91457df74d3",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "veicolo fermo o in avaria dalle 06:34 del 26 dicembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Carnia in direzione Tarvisio",
+   "tipo": "altro",
+   "quando": "2026-12-26T05:38:00Z",
+   "lat": 46.25239,
+   "lon": 13.10112,
+   "da": "Gemona-Osoppo",
+   "lat2": 46.36698,
+   "lon2": 13.08116,
+   "a": "Carnia",
+   "km": 15.4,
+   "dirlat": 46.5052624,
+   "dirlon": 13.5783734,
+   "dir": "Tarvisio"
+  },
+  {
+   "id": "5f3f8b3839acf893",
+   "strada": "SS64 Porrettana",
+   "testo": "mezzi spargisale in azione tra Incrocio Pistoia e 122 m prima di Incrocio Ponte Della Venturina - SS632 Pracchia",
+   "tipo": "altro",
+   "quando": "2026-12-26T05:35:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 44.1285958,
+   "lon2": 10.9907273,
+   "a": "Ponte Della Venturina - SS632 Pracchia",
+   "indicativo": true,
+   "km": 29.5
+  },
+  {
+   "id": "e8d4c3f07e7da909",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "corsia chiusa causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T05:35:00Z",
+   "lat": 39.94201,
+   "lon": 15.76738,
+   "da": "Maratea"
+  },
+  {
+   "id": "4ebda9760accc8b8",
+   "strada": "A7 Milano-Genova",
+   "testo": "nebbia tra Svincolo Milano e Svincolo Casei Gerola",
+   "tipo": "meteo",
+   "quando": "2026-12-26T05:35:00Z",
+   "lat": 44.51821,
+   "lon": 11.28293,
+   "da": "Milano",
+   "lat2": 45.01638,
+   "lon2": 8.92525,
+   "a": "Casei Gerola",
+   "km": 233.0
+  },
+  {
+   "id": "6c23a6f15c43a23c",
+   "strada": "SS116 Randazzo - Capo D orlando",
+   "testo": "neve tra 5,782 km dopo Incrocio S.Domenica Vittoria e 7,254 km prima di Incrocio Ucria",
+   "tipo": "meteo",
+   "quando": "2026-12-26T05:33:00Z",
+   "lat": 37.916744,
+   "lon": 14.9625921,
+   "da": "S.Domenica Vittoria",
+   "lat2": 38.0459194,
+   "lon2": 14.8811122,
+   "a": "Ucria",
+   "indicativo": true,
+   "km": 19.2
+  },
+  {
    "id": "0d5154fc464cf7a7",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 06:31 del 26 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Firenze Scandicci in direzione Bologna",
    "tipo": "altro",
-   "quando": "2026-12-26T05:32:00Z",
+   "quando": "2026-12-26T05:33:00Z",
    "lat": 43.74045,
    "lon": 11.28486,
    "da": "Firenze Sud",
@@ -52,19 +153,6 @@
    "dirlat": 45.8316548,
    "dirlon": 6.9461565,
    "dir": "Courmayeur"
-  },
-  {
-   "id": "f1189ef5eaa47bc3",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 06:28 del 26 dicembre 2026 tra Svincolo Sesto San Giovanni-Viale Zara e Svincolo Cormano in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-26T05:30:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "70b4cddcc2f4b07f",
@@ -141,17 +229,6 @@
    "lat": 44.34923,
    "lon": 8.55365,
    "da": "Celle Ligure"
-  },
-  {
-   "id": "11a995aae26a5615",
-   "strada": "SS116 Randazzo - Capo D orlando",
-   "testo": "neve tra Incrocio Randazzo - SS120 Dell etna E Delle Madonie e 254 m prima di Incrocio Ucria",
-   "tipo": "meteo",
-   "quando": "2026-12-26T05:23:00Z",
-   "lat2": 38.0459194,
-   "lon2": 14.8811122,
-   "a": "Ucria",
-   "indicativo": true
   },
   {
    "id": "29225efbc3376c3c",
@@ -423,23 +500,6 @@
    "km": 26.5
   },
   {
-   "id": "922fbfe0bd7eb65f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "ripristino incidente causa veicolo in fiamme dalle 03:51 del 26 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Valdichiana in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-12-26T02:52:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 43.21152,
-   "lon2": 11.8068,
-   "a": "Valdichiana",
-   "km": 29.2,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "541dd08642f9441d",
    "strada": "A7 Raccordo Bereguardo-Pavia",
    "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
@@ -466,16 +526,6 @@
    "lat2": 45.83906,
    "lon2": 9.40158,
    "a": "Lecco"
-  },
-  {
-   "id": "adb2a05f05a6399d",
-   "strada": "A7 Milano-Genova",
-   "testo": "nebbia tra Barriera Di Milano e Allacciamento A21 Torino-Piacenza-Brescia",
-   "tipo": "meteo",
-   "quando": "2026-12-26T02:29:00Z",
-   "lat": 44.51821,
-   "lon": 11.28293,
-   "da": "Milano"
   },
   {
    "id": "652f46d3660d1864",
@@ -1145,43 +1195,6 @@
    "a": "Via al Ruch",
    "indicativo": true,
    "km": 39.6
-  },
-  {
-   "id": "82e7526ea2673588",
-   "strada": "SP41(GE) di Tiglietto",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 17:30 del 31 gennaio 2027 tra Incrocio SP456-Rossiglione e Incrocio SP79-Tiglieto",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:13:00Z"
-  },
-  {
-   "id": "7e22989cf97d539d",
-   "strada": "SP107 Via Cà Nova",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 15 febbraio 2027 alle 17:30 del 5 marzo 2027 tra Via Roma e Via Madonnetta",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:10:00Z",
-   "lat": 41.84023,
-   "lon": 12.45605,
-   "da": "Via Roma",
-   "lat2": 45.4036212,
-   "lon2": 11.8748947,
-   "a": "Via Madonnetta",
-   "indicativo": true,
-   "km": 478.8
-  },
-  {
-   "id": "81845bf665db567f",
-   "strada": "SP107 Via Cà Nova",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 1 alle 17:00 del 12 febbraio 2027 tra Via Roma e Via Madonnetta",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:06:00Z",
-   "lat": 41.84023,
-   "lon": 12.45605,
-   "da": "Via Roma",
-   "lat2": 45.4036212,
-   "lon2": 11.8748947,
-   "a": "Via Madonnetta",
-   "indicativo": true,
-   "km": 478.8
   },
   {
    "id": "aspi557381",
