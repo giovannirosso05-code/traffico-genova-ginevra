@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T13:49+00:00",
+ "aggiornato": "2026-12-26T13:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,53 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "bd2ddaa88c680c95",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 14:46 del 26 dicembre 2026 tra Svincolo Arenzano e Svincolo Varazze in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-26T13:51:00Z",
+   "lat": 44.40006,
+   "lon": 8.66522,
+   "da": "Arenzano",
+   "lat2": 44.36659,
+   "lon2": 8.60075,
+   "a": "Varazze",
+   "km": 7.6,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "5fa0fc35451650a9",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 14:49 del 26 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Nord in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-26T13:51:00Z",
+   "lat": 41.97093,
+   "lon": 12.69643,
+   "da": "Guidonia - Montecelio",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 27.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "cbb635196b8b18b2",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 14:42 del 26 dicembre 2026 a Svincolo Marotta-Mondolfo in direzione da Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-26T13:51:00Z",
+   "lat": 43.76419,
+   "lon": 13.1277,
+   "da": "Marotta-Mondolfo",
+   "dirlat": 41.913637,
+   "dirlon": 12.5208131,
+   "dir": "da Bologna"
+  },
   {
    "id": "ef35902921c4f8c8",
    "strada": "A13 Bologna-Padova",
@@ -21,40 +68,6 @@
    "lon2": 11.59147,
    "a": "Occhiobello",
    "km": 32.8
-  },
-  {
-   "id": "bd2ddaa88c680c95",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo fermo o in avaria dalle 14:46 del 26 dicembre 2026 tra Svincolo Arenzano e Svincolo Varazze in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-26T13:48:00Z",
-   "lat": 44.40006,
-   "lon": 8.66522,
-   "da": "Arenzano",
-   "lat2": 44.36659,
-   "lon2": 8.60075,
-   "a": "Varazze",
-   "km": 7.6,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
-   "id": "8adf1c12a1a629c9",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 14:46 del 26 dicembre 2026 tra Svincolo Lanciano e Svincolo Val Di Sangro in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-26T13:48:00Z",
-   "lat": 42.2668,
-   "lon": 14.43697,
-   "da": "Lanciano",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 9.5,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "c3332565aca0ce46",
@@ -119,19 +132,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "cbb635196b8b18b2",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 14:42 del 26 dicembre 2026 a Svincolo Marotta-Mondolfo in direzione da Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-26T13:44:00Z",
-   "lat": 43.76419,
-   "lon": 13.1277,
-   "da": "Marotta-Mondolfo",
-   "dirlat": 41.913637,
-   "dirlon": 12.5208131,
-   "dir": "da Bologna"
   },
   {
    "id": "eb360afa9ee8c844",
@@ -210,19 +210,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "cdd96414536004e7",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 14:13 del 26 dicembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Grottaminarda in direzione Canosa",
-   "tipo": "meteo",
-   "quando": "2026-12-26T13:34:00Z",
-   "lat2": 41.06379,
-   "lon2": 15.0608,
-   "a": "Grottaminarda",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "9e71b8be91b30997",
@@ -1222,6 +1209,21 @@
    "lat2": 43.7682689,
    "lon2": 11.2592799,
    "a": "Via delle Brache",
+   "indicativo": true,
+   "km": 0.1
+  },
+  {
+   "id": "fea4f889215dc909",
+   "strada": "Firenze Via de  Federighi",
+   "testo": "Firenze Via de Federighi strada chiusa causa lavori dalle 09:00 del 13 alle 17:30 del 14 gennaio 2027 tra Via della Vigna Nuova e Via dei Palchetti",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:20:00Z",
+   "lat": 43.7712147,
+   "lon": 11.2497465,
+   "da": "Via della Vigna Nuova",
+   "lat2": 43.771578,
+   "lon2": 11.2492871,
+   "a": "Via dei Palchetti",
    "indicativo": true,
    "km": 0.1
   },
