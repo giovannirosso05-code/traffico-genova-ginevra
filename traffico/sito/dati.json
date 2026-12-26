@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T22:13+00:00",
+ "aggiornato": "2026-12-26T22:20+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,56 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a99bbe2e774b7a06",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 1,755 km dopo Incrocio Canavaccio e Svincolo SP92 - Fano",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:17:00Z",
+   "lat": 43.6954709,
+   "lon": 12.6992415,
+   "da": "Canavaccio",
+   "indicativo": true
+  },
+  {
+   "id": "1637f6cf57b7e5f1",
+   "strada": "A4 Raccordo Sistiana-Trieste",
+   "testo": "veicolo in avaria a Svincolo Trebiciano in direzione Trieste",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:17:00Z",
+   "lat": 45.67561,
+   "lon": 13.81854,
+   "da": "Trebiciano",
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "ffa42bcb9fcf84fd",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Barriera Di Villanova D asti e Allacciamento A1-A21 Brescia",
+   "tipo": "meteo",
+   "quando": "2026-12-26T22:16:00Z",
+   "lat": 44.9418888,
+   "lon": 7.9375025,
+   "da": "Villanova D asti",
+   "indicativo": true
+  },
+  {
+   "id": "f13e6b51635db6f1",
+   "strada": "SS211 Della Lomellina",
+   "testo": "mezzi spargisale in azione tra 231 m dopo Incrocio Albonese e 1,676 km prima di Incrocio Vespolate",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:13:00Z",
+   "lat": 45.2944385,
+   "lon": 8.706322,
+   "da": "Albonese",
+   "lat2": 45.3495666,
+   "lon2": 8.6690558,
+   "a": "Vespolate",
+   "indicativo": true,
+   "km": 8.1
+  },
   {
    "id": "ac40360d775ae445",
    "strada": "SS457 Di Moncalvo",
@@ -81,16 +131,6 @@
    "lat": 45.23373,
    "lon": 7.94836,
    "da": "Rondissone"
-  },
-  {
-   "id": "147cd630dfb06c24",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Asti Ovest e Allacciamento A1-A21 Brescia",
-   "tipo": "meteo",
-   "quando": "2026-12-26T21:59:00Z",
-   "lat": 44.90985,
-   "lon": 8.17856,
-   "da": "Asti Ovest"
   },
   {
    "id": "88b8fe4fb7d5ba1f",
@@ -706,13 +746,6 @@
    "a": "Solbiate Arno"
   },
   {
-   "id": "adc07ccf24bec88f",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 20:12 del 26 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-26T19:14:00Z"
-  },
-  {
    "id": "8f7e94c74761e3d4",
    "strada": "SS198 Di Seui E Lanusei",
    "testo": "traffico rallentato causa mezzi spargisale in azione tra Incrocio Casa Cantoniera S.Lucia - SS128 Centrale Sarda e 3,387 km prima di Incrocio Lanusei",
@@ -766,17 +799,6 @@
    "lon2": 8.48688,
    "a": "Casale Monferrato Sud",
    "km": 34.5
-  },
-  {
-   "id": "a4bb93d9d05b8afe",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "mezzi spargisale in azione dalle 18:12 del 26 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
-   "tipo": "altro",
-   "quando": "2026-12-26T17:41:00Z",
-   "lat2": 46.1987776,
-   "lon2": 12.2865915,
-   "a": "Pian Di Vedoia-SS51 Di Alemagna",
-   "indicativo": true
   },
   {
    "id": "4a21f58e561b1efd",
@@ -1127,17 +1149,6 @@
    "lat2": 45.1729841,
    "lon2": 7.0028146,
    "a": "Molaretto",
-   "indicativo": true
-  },
-  {
-   "id": "120dde5948fc8b5b",
-   "strada": "SS170 Dir/A Di Castel Del Monte",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 20 novembre 2026 alle 17:00 del 31 gennaio 2027 tra Incrocio Castel Del Monte - SS170 Dir/B e Incrocio Andria - SS98 Andriese Coratina",
-   "tipo": "lavori",
-   "quando": "2026-12-25T15:38:00Z",
-   "lat2": 41.2134259,
-   "lon2": 16.2707731,
-   "a": "Andria - SS98 Andriese Coratina",
    "indicativo": true
   },
   {
