@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T18:29+00:00",
+ "aggiornato": "2026-12-26T18:38+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,69 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "2bf8647ba50c77e7",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicoli lenti dalle 19:33 del 26 dicembre 2026 tra Svincolo Poggio Imperiale e Svincolo Termoli-Molise in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-26T18:34:00Z",
+   "lat": 41.85226,
+   "lon": 15.3598,
+   "da": "Poggio Imperiale",
+   "lat2": 41.9983273,
+   "lon2": 14.9939366,
+   "a": "Termoli-Molise",
+   "indicativo": true,
+   "km": 41.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "3804090acf6000dc",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "code causa traffico congestionato dalle 16:45 del 26 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Varazze in direzione Ventimiglia",
+   "tipo": "code",
+   "quando": "2026-12-26T18:33:00Z",
+   "lat2": 44.36659,
+   "lon2": 8.60075,
+   "a": "Varazze",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "3932432491f707d5",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 19:32 del 26 dicembre 2026 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-26T18:32:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 42.01929,
+   "lon2": 12.9174,
+   "a": "Vicovaro-Mandela",
+   "km": 9.8,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "85843e1b2be863e3",
+   "strada": "SS523 Del Colle Di Cento Croci",
+   "testo": "mezzi spargisale in azione tra 3,558 km dopo Incrocio Borgo Val Di Taro e 3,141 km prima di Incrocio Passo Di Cento Croci",
+   "tipo": "altro",
+   "quando": "2026-12-26T18:31:00Z",
+   "lat": 44.56778,
+   "lon": 9.95092,
+   "da": "Borgo Val Di Taro",
+   "lat2": 44.4216232,
+   "lon2": 9.6233346,
+   "a": "Passo Di Cento Croci",
+   "indicativo": true,
+   "km": 36.8
+  },
   {
    "id": "763f78d3974d0d7a",
    "strada": "SS418 Spoletina",
@@ -90,13 +153,6 @@
    "quando": "2026-12-26T18:24:00Z"
   },
   {
-   "id": "717bae036455d5f6",
-   "strada": "R18 Raccordo Per Benevento",
-   "testo": "incidente a Svincolo Benevento Sud - SS7 Appia in direzione Svincolo Benevento-A16 Napoli-Canosa-Castello Del Lago",
-   "tipo": "incidente",
-   "quando": "2026-12-26T18:23:00Z"
-  },
-  {
    "id": "21cc52a131c7d6b5",
    "strada": "Genova Molo Multedo",
    "testo": "traffico rallentato a Molo Multedo",
@@ -111,37 +167,6 @@
    "quando": "2026-12-26T18:22:00Z"
   },
   {
-   "id": "2d84c00619074aab",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "code causa traffico congestionato dalle 17:39 del 26 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
-   "tipo": "code",
-   "quando": "2026-12-26T18:20:00Z",
-   "lat": 44.50584,
-   "lon": 8.70467,
-   "da": "Masone",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "8cbf708e2917ff7a",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code causa traffico congestionato dalle 16:45 del 26 dicembre 2026 tra Svincolo Genova Voltri e Svincolo Varazze in direzione Ventimiglia",
-   "tipo": "code",
-   "quando": "2026-12-26T18:19:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "lat2": 44.36659,
-   "lon2": 8.60075,
-   "a": "Varazze",
-   "indicativo": true,
-   "km": 32.2,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "057805c4fb90012c",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 19:14 del 26 dicembre 2026 a Svincolo Attigliano in direzione da Firenze",
@@ -153,19 +178,6 @@
    "dirlat": 41.9271375,
    "dirlon": 12.7340204,
    "dir": "da Firenze"
-  },
-  {
-   "id": "dc727eca6e8cfe53",
-   "strada": "A8 Raccordo Milano Nuova Fiera",
-   "testo": "animali sulla strada dalle 19:16 del 26 dicembre 2026 tra Svincolo Accesso Nord Est Fiera e Svincolo Fiera Milano in direzione tangenziale Est",
-   "tipo": "altro",
-   "quando": "2026-12-26T18:18:00Z",
-   "lat2": 45.52775,
-   "lon2": 9.09844,
-   "a": "Fiera Milano",
-   "dirlat": 45.5801845,
-   "dirlon": 11.5096396,
-   "dir": "tangenziale"
   },
   {
    "id": "23bf27f4a60fd704",
@@ -193,23 +205,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "8e812f46bca8dfff",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 19:08 del 26 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Porto Sant Elpidio in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-26T18:12:00Z",
-   "lat": 43.1576009,
-   "lon": 13.8014971,
-   "da": "Fermo-Porto S.Giorgio",
-   "lat2": 43.23204,
-   "lon2": 13.76063,
-   "a": "Porto Sant Elpidio",
-   "km": 10.7,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "1b033d527cf0e923",
@@ -252,23 +247,6 @@
    "lat2": 43.2328,
    "lon2": 12.75475,
    "a": "Gualdo Tadino"
-  },
-  {
-   "id": "3af51001765af4d6",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "pedoni dalle 19:09 del 26 dicembre 2026 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Porto Sant Elpidio in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-26T18:10:00Z",
-   "lat": 43.1576009,
-   "lon": 13.8014971,
-   "da": "Fermo-Porto S.Giorgio",
-   "lat2": 43.23204,
-   "lon2": 13.76063,
-   "a": "Porto Sant Elpidio",
-   "km": 10.7,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "8c5281de15c32cd4",
@@ -341,23 +319,6 @@
    "indicativo": true
   },
   {
-   "id": "a13cdab914ebfdfb",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 18:56 del 26 dicembre 2026 tra Allacciamento Fiorenzuola e Svincolo Fidenza in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-26T17:59:00Z",
-   "lat": 44.95754,
-   "lon": 9.91092,
-   "da": "Fiorenzuola",
-   "lat2": 44.88795,
-   "lon2": 10.09872,
-   "a": "Fidenza",
-   "km": 20.0,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "ddfa0ea8dc706a7a",
    "strada": "A13 Bologna-Padova",
    "testo": "veicolo fermo o in avaria dalle 18:07 del 26 dicembre 2026 tra Svincolo Rovigo e Svincolo Rovigo Sud - Villa Marzana in direzione Bologna",
@@ -411,23 +372,6 @@
    "testo": "mezzi spargisale in azione tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
    "tipo": "altro",
    "quando": "2026-12-26T17:53:00Z"
-  },
-  {
-   "id": "f375212c7af15282",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 18:49 del 26 dicembre 2026 tra Svincolo Montecatini e Svincolo Pistoia in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-26T17:50:00Z",
-   "lat": 43.87653,
-   "lon": 10.79764,
-   "da": "Montecatini",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "eb719e1fa5c99749",
@@ -559,19 +503,6 @@
    "testo": "mezzi spargisale in azione tra Incrocio Madonna Del Ponte - SS219 Di Gubbio E Di P. e 2,485 km prima di Incrocio Pontericcioli - SS3 Flaminia",
    "tipo": "altro",
    "quando": "2026-12-26T17:27:00Z"
-  },
-  {
-   "id": "ec72c36591427dc9",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "veicolo fermo o in avaria dalle 18:23 del 26 dicembre 2026 a Barriera Di Roma Nord in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-26T17:27:00Z",
-   "lat": 42.16625,
-   "lon": 12.61539,
-   "da": "Roma Nord",
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
   },
   {
    "id": "fb169f903d2dfb8b",
@@ -906,24 +837,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "3cb10b2d8f5502b7",
-   "strada": "A22 Brennero-Modena",
-   "testo": "code causa lavori tra Svincolo Vipiteno e Svincolo Bressanone in direzione Modena",
-   "tipo": "lavori",
-   "quando": "2026-12-26T14:57:00Z",
-   "lat": 46.88185,
-   "lon": 11.44482,
-   "da": "Vipiteno",
-   "lat2": 46.716413,
-   "lon2": 11.657792,
-   "a": "Bressanone",
-   "indicativo": true,
-   "km": 29.4,
-   "dirlat": 44.5384728,
-   "dirlon": 10.9359609,
-   "dir": "Modena"
-  },
-  {
    "id": "c7d1006561f9f74a",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
    "testo": "tratto chiuso causa caduta massi tra 359 m dopo Incrocio Cimaganda e 1,12 km prima di Incrocio Pianazzo - SS36 Diramazione Per Madesimo",
@@ -1206,6 +1119,66 @@
    "testo": "tratto chiuso causa misure di sicurezza dalle 00:00 del 25 dicembre 2026 a Incrocio Passo della Fedaia Confine TN-BL",
    "tipo": "chiusura",
    "quando": "2026-12-25T20:55:00Z"
+  },
+  {
+   "id": "5cfd8f596aa515f5",
+   "strada": "Italia",
+   "testo": "maltempo dalle 22:00 del 25 alle 23:59 del 26 dicembre 2026 a UMBRIA, LAZIO, ABRUZZO, MOLISE, CAMPANIA, PUGLIA, BASILICATA, CALABRIA E SICILIA, CON PARTICOLARE RIFERIMENTO ALLE ZONE COSTIERE E AI CRINALI DEI RILIEVI PENINSUALRI E DELLA SICILIA SETTENTRIONALE",
+   "tipo": "altro",
+   "quando": "2026-12-25T20:01:00Z"
+  },
+  {
+   "id": "327d527faff35f1a",
+   "strada": "A21 Torino-Brescia",
+   "testo": "mancanza di carburante a Area di servizio Tortona in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-25T18:21:00Z",
+   "lat": 44.90977,
+   "lon": 8.8437,
+   "da": "Tortona",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "248b9d42ee0f7b2e",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 8 giugno 2026 alle 23:59 del 30 aprile 2027 tra Incrocio Casello Venaus A32 Torino-Bardonecchia e Incrocio Molaretto",
+   "tipo": "lavori",
+   "quando": "2026-12-25T15:56:00Z",
+   "lat2": 45.1729841,
+   "lon2": 7.0028146,
+   "a": "Molaretto",
+   "indicativo": true
+  },
+  {
+   "id": "120dde5948fc8b5b",
+   "strada": "SS170 Dir/A Di Castel Del Monte",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 20 novembre 2026 alle 17:00 del 31 gennaio 2027 tra Incrocio Castel Del Monte - SS170 Dir/B e Incrocio Andria - SS98 Andriese Coratina",
+   "tipo": "lavori",
+   "quando": "2026-12-25T15:38:00Z",
+   "lat2": 41.2134259,
+   "lon2": 16.2707731,
+   "a": "Andria - SS98 Andriese Coratina",
+   "indicativo": true
+  },
+  {
+   "id": "cd87e382df5137d7",
+   "strada": "SS647 Fondo Valle Del Biferno",
+   "testo": "senso unico alternato causa lavori dalle 07:30 del 10 novembre 2026 alle 17:00 del 31 gennaio 2027 tra Incrocio Monte Peloso e Incrocio Larino E Guglionesi",
+   "tipo": "lavori",
+   "quando": "2026-12-25T15:30:00Z",
+   "lat2": 41.8376049,
+   "lon2": 14.9072359,
+   "a": "Larino E Guglionesi",
+   "indicativo": true
+  },
+  {
+   "id": "0ec369a0694828e0",
+   "strada": "Roma Porta Pinciana",
+   "testo": "manifestazione dalle 09:00 alle 13:30 del 6 gennaio 2027 a Porta Pinciana",
+   "tipo": "altro",
+   "quando": "2026-12-25T12:02:00Z"
   },
   {
    "id": "aspi557381",
