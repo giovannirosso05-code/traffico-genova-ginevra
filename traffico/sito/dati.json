@@ -1,13 +1,92 @@
 {
- "aggiornato": "2026-12-26T00:02+00:00",
+ "aggiornato": "2026-12-26T00:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (249 cantieri)",
+  "Autostrade (cantieri)": "ok (247 cantieri)",
   "Francia": "ok (215 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "35de12a3054ce23f",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 190 m dopo Incrocio Raiano e 1,366 km prima di Incrocio Casello Bussi A25 Torano-Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:15:00Z",
+   "lat": 41.9024683,
+   "lon": 12.6983889,
+   "da": "Raiano",
+   "indicativo": true
+  },
+  {
+   "id": "deb451ea8c2b5ef4",
+   "strada": "SS153 Della Valle Del Tirino",
+   "testo": "mezzi spargisale in azione tra Incrocio Staz. Bussi Sul Tirino - SS5 Tiburtina Val. e 158 m prima di Incrocio Navelli - SS17 Dell appen. Abruzzese",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:15:00Z"
+  },
+  {
+   "id": "8fa79da5fad5740c",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 19,608 km dopo Incrocio Navelli - SS153 Della Valle Del Tirino e 258 m prima di Incrocio Sulmona/Incrocio SS487 Di Caramanico Terme",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:13:00Z",
+   "lat": 42.2422111,
+   "lon": 13.7370477,
+   "da": "Navelli - SS153 Della Valle Del Tirino"
+  },
+  {
+   "id": "071f313643f72c1b",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 1,839 km dopo Incrocio Rocca Di Corno e 173 m prima di Incrocio Casello L aquila Ovest A24 Rm-Te - SS80",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:11:00Z",
+   "lat": 42.3484296,
+   "lon": 13.3955102,
+   "da": "Rocca Di Corno",
+   "indicativo": true
+  },
+  {
+   "id": "c07236144f7f206d",
+   "strada": "SS17ter Ter Dell appennino Abruzzese",
+   "testo": "mezzi spargisale in azione tra Incrocio Bazzano - SS17 Dell appennino Abruzzese e Incrocio S.Veronica - SS17 Bis",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:07:00Z",
+   "lat": 42.3383724,
+   "lon": 13.4437673,
+   "da": "Bazzano - SS17 Dell appennino Abruzzese"
+  },
+  {
+   "id": "94e5421c6f722cfc",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo contromano dalle 01:05 del 26 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Boara in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:06:00Z",
+   "lat2": 45.11573,
+   "lon2": 11.76611,
+   "a": "Boara",
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "1acdddb8843ed53e",
+   "strada": "A25 Torano-Pescara",
+   "testo": "vento forte dalle 20:53 del 25 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Casauria-Torre De Passeri",
+   "tipo": "meteo",
+   "quando": "2026-12-26T00:05:00Z",
+   "lat2": 42.2349,
+   "lon2": 13.92111,
+   "a": "Casauria-Torre De Passeri"
+  },
+  {
+   "id": "19a6da944efb3c30",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 4,087 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e 22,539 km prima di Incrocio Pratola Peligna - SS5 Diramazione Tiburtina Valeria",
+   "tipo": "altro",
+   "quando": "2026-12-26T00:03:00Z"
+  },
   {
    "id": "c237721879f10ebd",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
@@ -45,23 +124,6 @@
    "quando": "2026-12-25T23:55:00Z"
   },
   {
-   "id": "6eb54597614a54bf",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "pedoni dalle 00:47 del 26 dicembre 2026 a Svincolo Corso Malta",
-   "tipo": "altro",
-   "quando": "2026-12-25T23:48:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta"
-  },
-  {
-   "id": "a709c4ce2000ad71",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "incidente a Svincolo Paullo: SS415 Paullese-SS10 Padana Inferiore in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-25T23:38:00Z"
-  },
-  {
    "id": "3906bfc5c820fc10",
    "strada": "SS47 Della Valsugana",
    "testo": "mezzi spargisale in azione tra 50 m dopo Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
@@ -70,23 +132,6 @@
    "lat2": 45.98222,
    "lon2": 11.67696,
    "a": "Martincelli"
-  },
-  {
-   "id": "341e5120a6d1cc9a",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 00:34 del 26 dicembre 2026 tra Svincolo Montecatini e Svincolo Pistoia in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-25T23:35:00Z",
-   "lat": 43.87653,
-   "lon": 10.79764,
-   "da": "Montecatini",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "bd387d9b637fa2fe",
@@ -153,23 +198,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "8ed0d729a40afa6d",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 00:18 del 26 dicembre 2026 tra Svincolo Baiano e Svincolo Avellino Ovest in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-25T23:20:00Z",
-   "lat": 40.94132,
-   "lon": 14.6156,
-   "da": "Baiano",
-   "lat2": 40.91423,
-   "lon2": 14.74741,
-   "a": "Avellino Ovest",
-   "km": 13.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "72e1721a9bff00fa",
@@ -360,17 +388,6 @@
    "indicativo": true
   },
   {
-   "id": "5dfb7715cfc515a0",
-   "strada": "SS211 Della Lomellina",
-   "testo": "mezzi spargisale in azione tra 1,114 km dopo Incrocio Tortona - SS10 Padana Inferiore e 938 m prima di Incrocio Pieve Del Cairo",
-   "tipo": "altro",
-   "quando": "2026-12-25T22:35:00Z",
-   "lat2": 45.049957,
-   "lon2": 8.804146,
-   "a": "Pieve Del Cairo",
-   "indicativo": true
-  },
-  {
    "id": "1c34b0c09000db52",
    "strada": "SS107 Silana Crotonese",
    "testo": "traffico rallentato causa neve tra 12,103 km dopo Incrocio Cosenza e 15 m prima di Incrocio Camigliatello Silano - SS648",
@@ -518,36 +535,6 @@
    "a": "Salerno - Raccordo Salerno-Avellino",
    "indicativo": true,
    "km": 35.6
-  },
-  {
-   "id": "c5fbe398f429d089",
-   "strada": "A25 Torano-Pescara",
-   "testo": "vento forte dalle 20:53 del 25 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Cocullo",
-   "tipo": "meteo",
-   "quando": "2026-12-25T20:19:00Z",
-   "lat2": 42.02332,
-   "lon2": 13.78707,
-   "a": "Cocullo"
-  },
-  {
-   "id": "62f08c83f654196e",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 21:07 del 25 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
-   "tipo": "altro",
-   "quando": "2026-12-25T20:09:00Z",
-   "lat2": 45.70075,
-   "lon2": 8.60839,
-   "a": "Castelletto Ticino"
-  },
-  {
-   "id": "99bf3aaad725cfbb",
-   "strada": "A8 Milano-Varese",
-   "testo": "mezzi spargisale in azione dalle 21:06 del 25 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
-   "tipo": "altro",
-   "quando": "2026-12-25T20:08:00Z",
-   "lat2": 45.64977,
-   "lon2": 8.84437,
-   "a": "Varese"
   },
   {
    "id": "698e99feef48c52f",
@@ -863,16 +850,6 @@
    "quando": "2026-12-25T12:02:00Z"
   },
   {
-   "id": "8141620ac4a55699",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "vento forte tra Svincolo Verres e Svincolo Aosta Est-Autoporto",
-   "tipo": "meteo",
-   "quando": "2026-12-25T09:46:00Z",
-   "lat": 45.66566,
-   "lon": 7.68527,
-   "da": "Verres"
-  },
-  {
    "id": "b53d7963ed7b4b73",
    "strada": "SS514 Di Chiaramonte",
    "testo": "senso unico alternato causa lavori dalle 13:00 del 1 dicembre 2026 alle 23:59 del 31 dicembre 2027 tra Incrocio Case Rizza e Incrocio Staz. Di Vizzini/Incrocio SS124 Siracusana",
@@ -1162,6 +1139,21 @@
    "lon2": 17.250665,
    "a": "Via Palma",
    "indicativo": true
+  },
+  {
+   "id": "d7aa2862645ee390",
+   "strada": "Pistoia Via di Bargi",
+   "testo": "strada chiusa causa lavori dalle 08:00 alle 18:00 del 13 gennaio 2027 tra Via di Montebuono e Via dell Arcale",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T12:55:00Z",
+   "lat": 43.9152344,
+   "lon": 10.8836283,
+   "da": "Via di Montebuono",
+   "lat2": 43.9192818,
+   "lon2": 10.8888723,
+   "a": "Via dell Arcale",
+   "indicativo": true,
+   "km": 0.7
   },
   {
    "id": "aspi557381",
@@ -5741,27 +5733,6 @@
    "km": 1.2
   },
   {
-   "id": "aspi1012650",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Lavagna - Rapallo (dal km 39.8 al km 38.2) in direzione Genova: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 25/12 23:59 al 26/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-25T22:59+00:00",
-   "fine": "2026-12-26T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3240320946117,
-   "lon": 9.33365236802523,
-   "da": "Lavagna - Rapallo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.328570620242,
-   "lon2": 9.31761359182101,
-   "km": 1.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi973457",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
    "testo": "cantiere tra Borgomanero - Allac. Diramaz. Gallarate-Gattico (dal km 159.4 al km 159.95) in direzione Gravellona Toce: riduzione a 3 corsie (barriera di sicurezza), limite 90 km/h · dal 22/04/2026 20:00 al 22/07/2027 18:00",
@@ -5841,27 +5812,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi1012648",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Rapallo - Lavagna (dal km 37.95 al km 39.0) in direzione Rosignano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 25/12 23:59 al 26/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-25T22:59+00:00",
-   "fine": "2026-12-26T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3294133290003,
-   "lon": 9.31452296952703,
-   "da": "Rapallo - Lavagna",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3257926125122,
-   "lon2": 9.32683699414421,
-   "km": 1.0,
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
   },
   {
    "id": "aspi961583",
