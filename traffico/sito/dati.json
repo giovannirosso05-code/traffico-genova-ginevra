@@ -1,13 +1,57 @@
 {
- "aggiornato": "2026-12-26T08:28+00:00",
+ "aggiornato": "2026-12-26T08:43+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (247 cantieri)",
+  "Autostrade (cantieri)": "ok (248 cantieri)",
   "Francia": "ok (245 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e76cd2b5b9d5d387",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "veicolo fermo o in avaria dalle 09:37 del 26 dicembre 2026 tra Svincolo Carnia e Svincolo Pontebba in direzione Tarvisio",
+   "tipo": "altro",
+   "quando": "2026-12-26T08:39:00Z",
+   "lat": 46.36698,
+   "lon": 13.08116,
+   "da": "Carnia",
+   "lat2": 46.50919,
+   "lon2": 13.32345,
+   "a": "Pontebba",
+   "km": 29.3,
+   "dirlat": 46.5052624,
+   "dirlon": 13.5783734,
+   "dir": "Tarvisio"
+  },
+  {
+   "id": "0cae5a8f2f001381",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo in avaria a Area di servizio Bordighera in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-26T08:37:00Z",
+   "lat": 43.79937,
+   "lon": 7.66929,
+   "da": "Bordighera",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "125d563ad261ee05",
+   "strada": "A31 della Valdastico",
+   "testo": "nebbia tra Allacciamento Badia Polesine e Svincolo Santa Margherita d Adige",
+   "tipo": "meteo",
+   "quando": "2026-12-26T08:31:00Z",
+   "lat": 45.08424,
+   "lon": 11.46225,
+   "da": "Badia Polesine",
+   "lat2": 45.22487,
+   "lon2": 11.5514,
+   "a": "Santa Margherita d Adige",
+   "km": 20.6
+  },
   {
    "id": "2162f1e3d86225b8",
    "strada": "A11 Firenze-Pisa",
@@ -38,23 +82,6 @@
    "lon2": 8.67307,
    "a": "Novara Est",
    "km": 26.7
-  },
-  {
-   "id": "eeee580ba18efafb",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 09:21 alle 10:06 del 26 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Vasto Sud in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-26T08:21:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino",
-   "lat2": 42.05791,
-   "lon2": 14.77133,
-   "a": "Vasto Sud",
-   "km": 18.4,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "ff6a1e9ae98bf050",
@@ -137,20 +164,6 @@
    "dir": "Genova"
   },
   {
-   "id": "1f0a31695c59f5bf",
-   "strada": "A31 della Valdastico",
-   "testo": "pioggia tra Allacciamento Badia Polesine e Svincolo Santa Margherita d Adige",
-   "tipo": "meteo",
-   "quando": "2026-12-26T07:54:00Z",
-   "lat": 45.08424,
-   "lon": 11.46225,
-   "da": "Badia Polesine",
-   "lat2": 45.22487,
-   "lon2": 11.5514,
-   "a": "Santa Margherita d Adige",
-   "km": 20.6
-  },
-  {
    "id": "b826aba5fbd02b57",
    "strada": "A5 Torino-Courmayeur",
    "testo": "personale su strada dalle 08:47 del 26 dicembre 2026 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR in direzione Monte Bianco",
@@ -209,13 +222,6 @@
    "quando": "2026-12-26T07:32:00Z"
   },
   {
-   "id": "e9ecc288a53b5ee7",
-   "strada": "A8 Milano-Varese",
-   "testo": "nebbia a banchi dalle 08:28 del 26 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Allacciamento A9 Lainate-Como Chiasso",
-   "tipo": "meteo",
-   "quando": "2026-12-26T07:30:00Z"
-  },
-  {
    "id": "3a441b5afb41cf51",
    "strada": "TG-CT Tangenziale Di Catania",
    "testo": "animali vaganti a Svincolo Misterbianco - SS121 Catanese",
@@ -245,20 +251,6 @@
    "testo": "mezzi spargisale in azione dalle 08:13 del 26 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
    "tipo": "altro",
    "quando": "2026-12-26T07:15:00Z"
-  },
-  {
-   "id": "85d52ee7330220cf",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 02:09 del 26 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Piacenza Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-26T07:04:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 45.03488,
-   "lon2": 9.13096,
-   "a": "Piacenza Nord",
-   "km": 44.7
   },
   {
    "id": "d024249245465b0b",
@@ -1144,6 +1136,21 @@
    "a": "S.Ippolito",
    "indicativo": true,
    "km": 35.8
+  },
+  {
+   "id": "718d4ae01a08c9c9",
+   "strada": "Torino Lungo Dora Agrigento",
+   "testo": "strada chiusa causa manifestazione dalle 06:00 alle 18:00 del 14 febbraio 2027 tra Ponte Carpanini e Corso Giulio Cesare",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T10:12:00Z",
+   "lat": 45.0822312,
+   "lon": 7.6849821,
+   "da": "Ponte Carpanini",
+   "lat2": 45.1071629,
+   "lon2": 7.7033704,
+   "a": "Corso Giulio Cesare",
+   "indicativo": true,
+   "km": 3.8
   },
   {
    "id": "aspi557381",
@@ -5643,6 +5650,27 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
+  },
+  {
+   "id": "aspi15129",
+   "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
+   "testo": "cantiere tra Courmayeur Sud - All. A05-Ss26Dir (dal km 138.5 al km 143.05) in direzione Monte Bianco: corsia unica (regolazione traffico), limite 60 km/h · dal 26/12 07:00 al 04/01 17:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-26T06:00+00:00",
+   "fine": "2027-01-04T16:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 45.7796959601587,
+   "lon": 6.97282556737048,
+   "da": "Courmayeur Sud - All. A05-Ss26Dir",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.813743811872,
+   "lon2": 6.95591361074378,
+   "km": 4.6,
+   "dirlat": 44.2472592,
+   "dirlon": 7.5206967,
+   "dir": "Monte Bianco"
   },
   {
    "id": "aspi528659",
