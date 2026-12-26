@@ -1,13 +1,64 @@
 {
- "aggiornato": "2026-12-26T03:03+00:00",
+ "aggiornato": "2026-12-26T03:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (248 cantieri)",
+  "Autostrade (cantieri)": "ok (249 cantieri)",
   "Francia": "ok (211 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "c9d3fc483cd01ebe",
+   "strada": "SS52 Carnica",
+   "testo": "mezzi spargisale in azione tra 864 m dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e 200 m prima di Incrocio Passo Di Monte Croce Comelico",
+   "tipo": "altro",
+   "quando": "2026-12-26T03:15:00Z"
+  },
+  {
+   "id": "c6d924b0802b9a5f",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "vento forte dalle 04:10 del 26 dicembre 2026 tra Svincolo Vallata e Svincolo Candela",
+   "tipo": "meteo",
+   "quando": "2026-12-26T03:11:00Z",
+   "lat": 41.06067,
+   "lon": 15.28744,
+   "da": "Vallata",
+   "lat2": 41.15044,
+   "lon2": 15.52224,
+   "a": "Candela",
+   "km": 26.5
+  },
+  {
+   "id": "09112a01e6681b9d",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "incidente dalle 04:03 del 26 dicembre 2026 tra Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio e Svincolo Rimini Nord in direzione Ancona",
+   "tipo": "incidente",
+   "quando": "2026-12-26T03:06:00Z",
+   "lat2": 44.08676,
+   "lon2": 12.46875,
+   "a": "Rimini Nord",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "5fc6fb3c2eb9779b",
+   "strada": "A1 Firenze-Roma",
+   "testo": "tratto chiuso causa veicolo in fiamme dalle 02:16 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T03:03:00Z",
+   "lat": 43.21152,
+   "lon": 11.8068,
+   "da": "Valdichiana",
+   "lat2": 43.32558,
+   "lon2": 11.76204,
+   "a": "Monte San Savino",
+   "km": 15.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "197bf05a9ad06f81",
    "strada": "A1 Firenze-Roma",
@@ -326,23 +377,6 @@
    "testo": "mezzi spargisale in azione tra 27 m dopo Incrocio Ponte Zittola - SS83 Marsicana e 2,927 km prima di Incrocio Isernia (tangenziale)",
    "tipo": "altro",
    "quando": "2026-12-26T02:11:00Z"
-  },
-  {
-   "id": "5fc6fb3c2eb9779b",
-   "strada": "A1 Firenze-Roma",
-   "testo": "tratto chiuso causa veicolo in fiamme dalle 02:16 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-12-26T01:53:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 15.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "361c00df0b840260",
@@ -1144,27 +1178,6 @@
    "lon2": 13.3100909,
    "a": "Corleone - SS118 Corleonese/Agrigentina",
    "indicativo": true
-  },
-  {
-   "id": "4c8329b9d0ffd701",
-   "strada": "SS145 Sorrentina",
-   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 1 gennaio 2027 alle 17:30 del 19 luglio 2027 tra Incrocio Casello Castellammare Di Stabia A3 Na-Sa e Incrocio Colli Di Fontanelle - SS163 Amalfitana",
-   "tipo": "lavori",
-   "quando": "2026-12-24T14:05:00Z"
-  },
-  {
-   "id": "4a942b66b1f33ccd",
-   "strada": "SS163 Amalfitana",
-   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 1 gennaio 2027 alle 17:30 del 19 luglio 2027 tra Incrocio Meta Di Sorrento - SS145 Sorrentina e Incrocio Vietri Sul Mare - SS18 Tirrena Inferiore",
-   "tipo": "lavori",
-   "quando": "2026-12-24T14:01:00Z"
-  },
-  {
-   "id": "b219eaa64f7f7c77",
-   "strada": "SS 640 DIR RACCORDO DI PIETRAPERZIA",
-   "testo": "senso unico alternato causa lavori dalle 23:00 del 10 gennaio 2027 alle 17:00 del 11 agosto 2027 tra galleria artificiale Gabil Gabel e .",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:56:00Z"
   },
   {
    "id": "aspi557381",
@@ -5685,6 +5698,27 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
+  },
+  {
+   "id": "aspi15129",
+   "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
+   "testo": "cantiere tra Courmayeur Sud - All. A05-Ss26Dir (dal km 138.5 al km 143.05) in direzione Monte Bianco: corsia unica (regolazione traffico), limite 60 km/h · dal 26/12 07:00 al 04/01 17:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-26T06:00+00:00",
+   "fine": "2027-01-04T16:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 45.7796959601587,
+   "lon": 6.97282556737048,
+   "da": "Courmayeur Sud - All. A05-Ss26Dir",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.813743811872,
+   "lon2": 6.95591361074378,
+   "km": 4.6,
+   "dirlat": 44.2472592,
+   "dirlon": 7.5206967,
+   "dir": "Monte Bianco"
   },
   {
    "id": "aspi528659",
