@@ -1,13 +1,71 @@
 {
- "aggiornato": "2026-12-26T06:58+00:00",
+ "aggiornato": "2026-12-26T07:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (248 cantieri)",
+  "Autostrade (cantieri)": "ok (247 cantieri)",
   "Francia": "ok (241 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "7f0f8dfc0e96e984",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "personale su strada dalle 08:06 del 26 dicembre 2026 a Svincolo Empoli in direzione da Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-26T07:08:00Z",
+   "lat": 43.70819,
+   "lon": 10.91773,
+   "da": "Empoli",
+   "dirlat": 41.9271375,
+   "dirlon": 12.7340204,
+   "dir": "da Firenze"
+  },
+  {
+   "id": "85d52ee7330220cf",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia a banchi dalle 02:09 del 26 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Piacenza Nord",
+   "tipo": "meteo",
+   "quando": "2026-12-26T07:04:00Z",
+   "lat": 45.33764,
+   "lon": 9.33496,
+   "da": "Milano-Tangenziale Est",
+   "lat2": 45.03488,
+   "lon2": 9.13096,
+   "a": "Piacenza Nord",
+   "km": 44.7
+  },
+  {
+   "id": "4307edaab63e235e",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicolo fermo o in avaria dalle 08:02 del 26 dicembre 2026 tra Svincolo Genova Est e Svincolo Genova Nervi in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-26T07:03:00Z",
+   "lat": 44.43707,
+   "lon": 8.94385,
+   "da": "Genova Est",
+   "lat2": 44.39564,
+   "lon2": 9.01026,
+   "a": "Genova Nervi",
+   "km": 8.4,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "70626d35ccd4daf1",
+   "strada": "A25 Torano-Pescara",
+   "testo": "pioggia dalle 01:47 del 26 dicembre 2026 tra Svincolo Pescina e Svincolo Sulmona-Pratola Peligna",
+   "tipo": "meteo",
+   "quando": "2026-12-26T07:00:00Z",
+   "lat": 42.04025,
+   "lon": 13.6581,
+   "da": "Pescina",
+   "lat2": 42.10791,
+   "lon2": 13.86504,
+   "a": "Sulmona-Pratola Peligna",
+   "km": 22.4
+  },
   {
    "id": "d024249245465b0b",
    "strada": "SS223 Di Paganico",
@@ -16,45 +74,11 @@
    "quando": "2026-12-26T06:57:00Z"
   },
   {
-   "id": "52f379b4373ecd4e",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "incidente dalle 07:13 del 26 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
-   "tipo": "incidente",
-   "quando": "2026-12-26T06:56:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
    "id": "9d6153cb22e3f8fa",
    "strada": "SS67 Tosco Romagnola",
    "testo": "corsia chiusa causa lavori di manutenzione tra 2,499 km dopo Incrocio S.Godenzo e 2,376 km prima di Incrocio Cavallino - SS9 Ter Del Rabbi in direzione Incrocio Marina Di Ravenna",
    "tipo": "chiusura",
    "quando": "2026-12-26T06:51:00Z"
-  },
-  {
-   "id": "521330196fba7ed6",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada dalle 07:49 del 26 dicembre 2026 tra Svincolo Bologna Fiera e Svincolo Bologna San Lazzaro in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-26T06:50:00Z",
-   "lat": 44.51482,
-   "lon": 11.37741,
-   "da": "Bologna Fiera",
-   "lat2": 44.48067,
-   "lon2": 11.43326,
-   "a": "Bologna San Lazzaro",
-   "km": 7.0,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "eabe552c92d749c6",
@@ -69,23 +93,6 @@
    "dirlat": 44.7480847,
    "dirlon": 11.9162379,
    "dir": "Incrocio Ferrara"
-  },
-  {
-   "id": "d303035d21eb666b",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "perdita di carico causa perdita accidentale dalle 07:47 del 26 dicembre 2026 tra Svincolo Palma Campania e Svincolo Sarno in direzione Salerno",
-   "tipo": "altro",
-   "quando": "2026-12-26T06:48:00Z",
-   "lat": 40.8455,
-   "lon": 14.54639,
-   "da": "Palma Campania",
-   "lat2": 40.80951,
-   "lon2": 14.59563,
-   "a": "Sarno",
-   "km": 6.9,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "e26cda02395153f9",
@@ -226,23 +233,6 @@
    "km": 43.9
   },
   {
-   "id": "3940540c9ee70eb8",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "traffico rallentato causa incidente dalle 07:22 del 26 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
-   "tipo": "incidente",
-   "quando": "2026-12-26T06:25:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
    "id": "05cb7ab045c12333",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia a banchi tra Svincolo Broni-Stradella e Svincolo Castel S.Giovanni",
@@ -285,13 +275,6 @@
    "quando": "2026-12-26T06:11:00Z"
   },
   {
-   "id": "914463fb224792a6",
-   "strada": "SS3 Via Flaminia",
-   "testo": "incidente a Incrocio Borgo Trevi in direzione Incrocio P.le Flaminio",
-   "tipo": "incidente",
-   "quando": "2026-12-26T06:09:00Z"
-  },
-  {
    "id": "ea70496b73d5874b",
    "strada": "SS343 Asolana",
    "testo": "lavori di manutenzione a Incrocio Montichiari - SS668 Lenese",
@@ -332,20 +315,6 @@
    "lon2": 13.75388,
    "a": "Val Vomano",
    "km": 35.2
-  },
-  {
-   "id": "a50d99f12a087b0f",
-   "strada": "A4 Milano-Brescia",
-   "testo": "nebbia a banchi dalle 06:46 del 26 dicembre 2026 tra Barriera Di Milano Est e Svincolo Dalmine",
-   "tipo": "meteo",
-   "quando": "2026-12-26T05:47:00Z",
-   "lat": 45.55581,
-   "lon": 9.26861,
-   "da": "Milano Est",
-   "lat2": 45.6476,
-   "lon2": 9.62611,
-   "a": "Dalmine",
-   "km": 35.6
   },
   {
    "id": "c4f4059a378d5295",
@@ -481,16 +450,6 @@
    "km": 21.6
   },
   {
-   "id": "3be58d576eb8e16d",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "neve tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,15 km prima di Incrocio Castel Di Sangro",
-   "tipo": "meteo",
-   "quando": "2026-12-26T04:41:00Z",
-   "lat2": 41.79584,
-   "lon2": 14.09644,
-   "a": "Castel Di Sangro"
-  },
-  {
    "id": "5e3ee94e22d02eb0",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "neve tra 18,642 km dopo Incrocio Sulmona/Incrocio SS487 Di Caramanico Terme e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -590,13 +549,6 @@
    "a": "Pesaro-Urbino"
   },
   {
-   "id": "8a20c6507174b5d0",
-   "strada": "SS84 Frentana",
-   "testo": "neve tra Incrocio Roccaraso - SS17 Dell app. Abr. E App. Sann. e 10,384 km prima di Incrocio Palena",
-   "tipo": "meteo",
-   "quando": "2026-12-26T03:23:00Z"
-  },
-  {
    "id": "541dd08642f9441d",
    "strada": "A7 Raccordo Bereguardo-Pavia",
    "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
@@ -661,34 +613,6 @@
    "testo": "nebbia a banchi dalle 02:14 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
    "tipo": "meteo",
    "quando": "2026-12-26T01:16:00Z"
-  },
-  {
-   "id": "15c38b69e36601b4",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 02:09 del 26 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
-   "tipo": "meteo",
-   "quando": "2026-12-26T01:10:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 131.5
-  },
-  {
-   "id": "6d1707df2bae8d33",
-   "strada": "A25 Torano-Pescara",
-   "testo": "pioggia dalle 01:47 del 26 dicembre 2026 tra Svincolo Avezzano e Svincolo Sulmona-Pratola Peligna",
-   "tipo": "meteo",
-   "quando": "2026-12-26T00:47:00Z",
-   "lat": 42.05786,
-   "lon": 13.41163,
-   "da": "Avezzano",
-   "lat2": 42.10791,
-   "lon2": 13.86504,
-   "a": "Sulmona-Pratola Peligna",
-   "km": 45.4
   },
   {
    "id": "1acdddb8843ed53e",
@@ -1186,6 +1110,84 @@
    "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 17:30 del 31 gennaio 2027 tra Incrocio SP456-Rossiglione e Incrocio SP79-Tiglieto",
    "tipo": "lavori",
    "quando": "2026-12-24T13:13:00Z"
+  },
+  {
+   "id": "7e22989cf97d539d",
+   "strada": "SP107 Via Cà Nova",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 15 febbraio 2027 alle 17:30 del 5 marzo 2027 tra Via Roma e Via Madonnetta",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:10:00Z",
+   "lat": 41.84023,
+   "lon": 12.45605,
+   "da": "Via Roma",
+   "lat2": 45.4036212,
+   "lon2": 11.8748947,
+   "a": "Via Madonnetta",
+   "indicativo": true,
+   "km": 478.8
+  },
+  {
+   "id": "81845bf665db567f",
+   "strada": "SP107 Via Cà Nova",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 1 alle 17:00 del 12 febbraio 2027 tra Via Roma e Via Madonnetta",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:06:00Z",
+   "lat": 41.84023,
+   "lon": 12.45605,
+   "da": "Via Roma",
+   "lat2": 45.4036212,
+   "lon2": 11.8748947,
+   "a": "Via Madonnetta",
+   "indicativo": true,
+   "km": 478.8
+  },
+  {
+   "id": "84eec6f029f9eb95",
+   "strada": "Venezia Via Dante Alighieri in Mestre",
+   "testo": "lavori dalle 09:00 del 28 dicembre 2026 alle 19:00 del 17 gennaio 2027 a Via Sernaglia in Mestre",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:05:00Z"
+  },
+  {
+   "id": "903cee5fa06e75da",
+   "strada": "SP107",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 16:30 del 29 gennaio 2027 tra Strada Provinciale 19 Dorsale dei Berici e Via Palma",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:02:00Z",
+   "lat2": 40.4699317,
+   "lon2": 17.250665,
+   "a": "Via Palma",
+   "indicativo": true
+  },
+  {
+   "id": "d7aa2862645ee390",
+   "strada": "Pistoia Via di Bargi",
+   "testo": "strada chiusa causa lavori dalle 08:00 alle 18:00 del 13 gennaio 2027 tra Via di Montebuono e Via dell Arcale",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T12:55:00Z",
+   "lat": 43.9152344,
+   "lon": 10.8836283,
+   "da": "Via di Montebuono",
+   "lat2": 43.9192818,
+   "lon2": 10.8888723,
+   "a": "Via dell Arcale",
+   "indicativo": true,
+   "km": 0.7
+  },
+  {
+   "id": "8389bcfe523f3320",
+   "strada": "Pistoia Via di Bargi",
+   "testo": "strada chiusa causa lavori dalle 08:00 alle 18:00 del 14 gennaio 2027 tra Via di Montebuono e Via di Collina",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T12:53:00Z",
+   "lat": 43.9152344,
+   "lon": 10.8836283,
+   "da": "Via di Montebuono",
+   "lat2": 43.9060355,
+   "lon2": 10.8829532,
+   "a": "Via di Collina",
+   "indicativo": true,
+   "km": 1.2
   },
   {
    "id": "aspi557381",
@@ -5685,27 +5687,6 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
-  },
-  {
-   "id": "aspi15129",
-   "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
-   "testo": "cantiere tra Courmayeur Sud - All. A05-Ss26Dir (dal km 138.5 al km 143.05) in direzione Monte Bianco: corsia unica (regolazione traffico), limite 60 km/h · dal 26/12 07:00 al 04/01 17:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-26T06:00+00:00",
-   "fine": "2027-01-04T16:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.7796959601587,
-   "lon": 6.97282556737048,
-   "da": "Courmayeur Sud - All. A05-Ss26Dir",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.813743811872,
-   "lon2": 6.95591361074378,
-   "km": 4.6,
-   "dirlat": 44.2472592,
-   "dirlon": 7.5206967,
-   "dir": "Monte Bianco"
   },
   {
    "id": "aspi528659",
