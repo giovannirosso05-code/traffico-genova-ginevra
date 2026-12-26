@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T12:44+00:00",
+ "aggiornato": "2026-12-26T12:53+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,72 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "040370bea84ca33d",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 13:49 del 26 dicembre 2026 tra Svincolo Andria-Barletta e Svincolo Canosa in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-26T12:51:00Z",
+   "lat": 41.25478,
+   "lon": 16.2882,
+   "da": "Andria-Barletta",
+   "lat2": 41.24041,
+   "lon2": 16.10341,
+   "a": "Canosa",
+   "km": 18.6,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "c4a0b02e293d4430",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 13:30 del 26 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Arenzano in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-26T12:49:00Z",
+   "lat2": 44.40006,
+   "lon2": 8.66522,
+   "a": "Arenzano",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "518322cdc0617bce",
+   "strada": "A21 Torino-Brescia",
+   "testo": "veicolo in avaria a Svincolo Manerbio in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-26T12:48:00Z",
+   "lat": 45.36253,
+   "lon": 10.16828,
+   "da": "Manerbio",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "9909c0bb46cf90bf",
+   "strada": "A14 Bari-Taranto",
+   "testo": "vento forte dalle 13:31 del 26 dicembre 2026 tra Svincolo Termoli-Molise e Svincolo Taranto",
+   "tipo": "meteo",
+   "quando": "2026-12-26T12:48:00Z",
+   "lat2": 41.08916,
+   "lon2": 16.88852,
+   "a": "Taranto"
+  },
+  {
+   "id": "21b5dc38650351eb",
+   "strada": "A1 Milano-Bologna",
+   "testo": "malore dalle 13:41 del 26 dicembre 2026 a Area di servizio San Zenone in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-26T12:45:00Z",
+   "lat": 45.32188,
+   "lon": 9.37644,
+   "da": "San Zenone",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
   {
    "id": "a9b9c0446f664d8c",
    "strada": "Roma Via Litoranea",
@@ -61,34 +127,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "78327da3f3b7fd72",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo fermo o in avaria dalle 13:30 del 26 dicembre 2026 tra Svincolo Genova Voltri e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-26T12:33:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "indicativo": true,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
-   "id": "449529682fb8d61a",
-   "strada": "A14 Bari-Taranto",
-   "testo": "vento forte dalle 13:31 del 26 dicembre 2026 tra Svincolo Poggio Imperiale e Svincolo Taranto",
-   "tipo": "meteo",
-   "quando": "2026-12-26T12:32:00Z",
-   "lat": 41.85226,
-   "lon": 15.3598,
-   "da": "Poggio Imperiale",
-   "lat2": 41.08916,
-   "lon2": 16.88852,
-   "a": "Taranto",
-   "km": 183.7
   },
   {
    "id": "06e843bd522deb4f",
@@ -196,23 +234,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "05200ccaff1fd294",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 13:07 del 26 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-26T12:09:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 18.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "aa2a96475fc21bcd",
@@ -365,13 +386,6 @@
    "dirlat": 41.9119122,
    "dirlon": 12.4762263,
    "dir": "Piazzale Flaminio"
-  },
-  {
-   "id": "1f9588348efb1599",
-   "strada": "Bologna Via Santissima Annunziata",
-   "testo": "incidente a Via Santissima Annunziata",
-   "tipo": "incidente",
-   "quando": "2026-12-26T11:50:00Z"
   },
   {
    "id": "acc7f2c38dd1d9c9",
@@ -738,19 +752,6 @@
    "dirlat": 45.8316548,
    "dirlon": 6.9461565,
    "dir": "Courmayeur"
-  },
-  {
-   "id": "242b599d84225a58",
-   "strada": "A1 Milano-Bologna",
-   "testo": "code causa traffico intenso dalle 09:49 del 26 dicembre 2026 tra Svincolo Modena Sud e Allacciamento A22 Modena-Brennero in direzione Milano",
-   "tipo": "code",
-   "quando": "2026-12-26T08:51:00Z",
-   "lat": 44.57894,
-   "lon": 10.98035,
-   "da": "Modena Sud",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "453446b9c5280bdd",
