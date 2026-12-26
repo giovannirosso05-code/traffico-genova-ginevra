@@ -1,13 +1,154 @@
 {
- "aggiornato": "2026-12-26T23:00+00:00",
+ "aggiornato": "2026-12-26T23:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
-  "Italia": "errore: URLError, mostro i dati precedenti",
+  "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (243 cantieri)",
   "Francia": "ok (220 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "af615f5696a9b094",
+   "strada": "A14 Pescara-Bari",
+   "testo": "mezzi spargisale in azione dalle 00:11 del 27 dicembre 2026 tra Svincolo Val Di Sangro e Svincolo Vasto Sud",
+   "tipo": "altro",
+   "quando": "2026-12-26T23:12:00Z",
+   "lat": 42.20968,
+   "lon": 14.49438,
+   "da": "Val Di Sangro",
+   "lat2": 42.05791,
+   "lon2": 14.77133,
+   "a": "Vasto Sud",
+   "km": 34.1
+  },
+  {
+   "id": "357c9d2bcbefc8e3",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 6,134 km prima di Incrocio Roccaraso - SS84 Frentana",
+   "tipo": "altro",
+   "quando": "2026-12-26T23:11:00Z",
+   "lat2": 41.8621848,
+   "lon2": 14.0671779,
+   "a": "Roccaraso - SS84 Frentana",
+   "indicativo": true
+  },
+  {
+   "id": "553aa3d3a822ba28",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia dalle 23:45 del 26 dicembre 2026 tra Svincolo Parma e Allacciamento Ramo Casalecchio",
+   "tipo": "meteo",
+   "quando": "2026-12-26T23:11:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "lat2": 44.5106595,
+   "lon2": 11.2761027,
+   "a": "Ramo Casalecchio",
+   "indicativo": true,
+   "km": 99.8
+  },
+  {
+   "id": "8051c8bf13e41e39",
+   "strada": "A25 Torano-Pescara",
+   "testo": "mezzi spargisale in azione dalle 00:05 del 27 dicembre 2026 tra Svincolo Avezzano e Svincolo Sulmona-Pratola Peligna",
+   "tipo": "altro",
+   "quando": "2026-12-26T23:07:00Z",
+   "lat": 42.05786,
+   "lon": 13.41163,
+   "da": "Avezzano",
+   "lat2": 42.10791,
+   "lon2": 13.86504,
+   "a": "Sulmona-Pratola Peligna",
+   "km": 45.4
+  },
+  {
+   "id": "5e18f33b9988faf7",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T23:05:00Z",
+   "lat": 39.94201,
+   "lon": 15.76738,
+   "da": "Maratea"
+  },
+  {
+   "id": "ecb2dc1ba07bff16",
+   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
+   "testo": "tratto chiuso tra 6,465 km dopo Incrocio Limone e 22,679 km prima di Incrocio Fanghetto/Confine Con La Francia",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T23:03:00Z",
+   "lat": 45.5745375,
+   "lon": 10.4550721,
+   "da": "Limone",
+   "indicativo": true
+  },
+  {
+   "id": "2f2ef08ec5d5605c",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 23:47 del 26 dicembre 2026 tra Svincolo Caianello e Svincolo Capua in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:56:00Z",
+   "lat": 41.30548,
+   "lon": 14.08971,
+   "da": "Caianello",
+   "lat2": 41.16377,
+   "lon2": 14.17859,
+   "a": "Capua",
+   "km": 20.9,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "7003318392c9ed18",
+   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
+   "testo": "mezzi spargisale in azione tra Incrocio Casello Marene A6 Torino-Savona e 438 m prima di Incrocio Genola - SS28 Del Colle Di Nava",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:49:00Z"
+  },
+  {
+   "id": "30e9ca7af4847423",
+   "strada": "A7 Milano-Genova",
+   "testo": "nebbia a banchi tra Svincolo Milano e Allacciamento Diramazione Predosa-Bettole",
+   "tipo": "meteo",
+   "quando": "2026-12-26T22:45:00Z",
+   "lat": 44.51821,
+   "lon": 11.28293,
+   "da": "Milano",
+   "lat2": 44.7632379,
+   "lon2": 8.647828,
+   "a": "Predosa-Bettole",
+   "km": 252.3
+  },
+  {
+   "id": "9adeaff33545f990",
+   "strada": "SS73 Senese Aretina",
+   "testo": "mezzi spargisale in azione tra 4,281 km dopo Incrocio Arezzo Est - SS71 Umb. Cas. Romagnola e 18,353 km prima di Incrocio Le Ville",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:45:00Z",
+   "lat2": 43.4843611,
+   "lon2": 12.0759952,
+   "a": "Le Ville",
+   "indicativo": true
+  },
+  {
+   "id": "784643b1b6fdaab7",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Lecco",
+   "tipo": "meteo",
+   "quando": "2026-12-26T22:44:00Z",
+   "lat2": 45.83906,
+   "lon2": 9.40158,
+   "a": "Lecco"
+  },
+  {
+   "id": "4c3b95cd68220687",
+   "strada": "TG-PV Tangenziale Di Pavia",
+   "testo": "nebbia a banchi tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
+   "tipo": "meteo",
+   "quando": "2026-12-26T22:43:00Z"
+  },
   {
    "id": "fb169f903d2dfb8b",
    "strada": "A7 Raccordo Bereguardo-Pavia",
@@ -137,23 +278,6 @@
    "quando": "2026-12-26T22:31:00Z"
   },
   {
-   "id": "cafb1a43bc5ea226",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 23:26 del 26 dicembre 2026 tra Svincolo Ortona e Svincolo Lanciano in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-26T22:30:00Z",
-   "lat": 42.32894,
-   "lon": 14.38399,
-   "da": "Ortona",
-   "lat2": 42.2668,
-   "lon2": 14.43697,
-   "a": "Lanciano",
-   "km": 9.8,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "abcab485c5d6cefd",
    "strada": "A14 Bologna-Ancona",
    "testo": "mezzi spargisale in azione dalle 23:27 del 26 dicembre 2026 tra Svincolo Cattolica e Svincolo Senigallia",
@@ -177,19 +301,6 @@
    "lon": 8.443617,
    "da": "Stroppiana-Santhia",
    "indicativo": true
-  },
-  {
-   "id": "23b9b47eb7c150a7",
-   "strada": "A6 Torino-Savona",
-   "testo": "veicolo in avaria a Svincolo Fossano in direzione Savona",
-   "tipo": "altro",
-   "quando": "2026-12-26T22:28:00Z",
-   "lat": 44.53687,
-   "lon": 7.78883,
-   "da": "Fossano",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
   },
   {
    "id": "442c6c064cf20a94",
@@ -458,17 +569,6 @@
    "km": 18.8
   },
   {
-   "id": "831814e5de49e332",
-   "strada": "SS78 Picena",
-   "testo": "mezzi spargisale in azione tra 4,092 km dopo Incrocio Sarnano e 988 m prima di Incrocio Valico Di Croce Di Casale",
-   "tipo": "altro",
-   "quando": "2026-12-26T21:25:00Z",
-   "lat": 43.0353798,
-   "lon": 13.2983099,
-   "da": "Sarnano",
-   "indicativo": true
-  },
-  {
    "id": "d2f30861ea08b50e",
    "strada": "A1 Roma-Napoli",
    "testo": "mezzi spargisale in azione dalle 22:10 del 26 dicembre 2026 tra Svincolo Frosinone e Svincolo Capua",
@@ -551,23 +651,6 @@
    "testo": "mezzi spargisale in azione dalle 22:03 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
    "tipo": "altro",
    "quando": "2026-12-26T21:04:00Z"
-  },
-  {
-   "id": "8fddb0f3989fd30d",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 22:00 del 26 dicembre 2026 tra Svincolo Ospitaletto e Svincolo Rovato in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-26T21:03:00Z",
-   "lat": 45.56603,
-   "lon": 10.0661,
-   "da": "Ospitaletto",
-   "lat2": 45.57748,
-   "lon2": 10.00474,
-   "a": "Rovato",
-   "km": 5.9,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "4aac16370d5255a9",
@@ -681,35 +764,6 @@
    "km": 25.8
   },
   {
-   "id": "f4ce6061ccf68c5a",
-   "strada": "SS433 Della Val D aso",
-   "testo": "mezzi spargisale in azione tra 1,868 km dopo Incrocio Campofilone e 1,291 km prima di Incrocio Ponte Maglio",
-   "tipo": "altro",
-   "quando": "2026-12-26T20:55:00Z",
-   "lat": 43.0794694,
-   "lon": 13.8147864,
-   "da": "Campofilone",
-   "lat2": 42.9922819,
-   "lon2": 13.5081967,
-   "a": "Ponte Maglio",
-   "indicativo": true,
-   "km": 32.1
-  },
-  {
-   "id": "5cba0479ade93440",
-   "strada": "SS7 Via Appia",
-   "testo": "mezzi spargisale in azione tra 18,45 km dopo Incrocio Casello Caserta Nord A1 Milano-Napoli e 5,052 km prima di Incrocio Ponte Sul Fiume Calore - SS90 Delle Puglie",
-   "tipo": "altro",
-   "quando": "2026-12-26T20:53:00Z"
-  },
-  {
-   "id": "d3a9c682fcfd4dbc",
-   "strada": "A21 Torino-Brescia",
-   "testo": "veicolo in avaria a Allacciamento A4 Torino-Trieste in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-26T20:52:00Z"
-  },
-  {
    "id": "469acf8f08b18589",
    "strada": "A14 Pescara-Bari",
    "testo": "vento forte dalle 21:42 del 25 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Poggio Imperiale",
@@ -789,17 +843,6 @@
    "lat2": 45.64977,
    "lon2": 8.84437,
    "a": "Varese"
-  },
-  {
-   "id": "180732d107a24b95",
-   "strada": "SS16 Adriatica",
-   "testo": "mezzi spargisale in azione tra 407 m dopo Incrocio S.Maria Maddalena e 9,759 km prima di Incrocio Glorie",
-   "tipo": "altro",
-   "quando": "2026-12-26T20:07:00Z",
-   "lat": 45.1019745,
-   "lon": 12.0598777,
-   "da": "S.Maria Maddalena",
-   "indicativo": true
   },
   {
    "id": "b66cdff0e76b7fc2",
@@ -908,27 +951,6 @@
    "quando": "2026-12-26T17:34:00Z"
   },
   {
-   "id": "4c3b95cd68220687",
-   "strada": "TG-PV Tangenziale Di Pavia",
-   "testo": "nebbia a banchi tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
-   "tipo": "meteo",
-   "quando": "2026-12-26T17:28:00Z"
-  },
-  {
-   "id": "30e9ca7af4847423",
-   "strada": "A7 Milano-Genova",
-   "testo": "nebbia a banchi tra Svincolo Milano e Allacciamento Diramazione Predosa-Bettole",
-   "tipo": "meteo",
-   "quando": "2026-12-26T17:26:00Z",
-   "lat": 44.51821,
-   "lon": 11.28293,
-   "da": "Milano",
-   "lat2": 44.7632379,
-   "lon2": 8.647828,
-   "a": "Predosa-Bettole",
-   "km": 252.3
-  },
-  {
    "id": "30b83206d865fe63",
    "strada": "A4 Brescia-Padova",
    "testo": "nebbia a banchi tra Allacciamento Interconnessione A21 e Svincolo Padova Ovest",
@@ -959,16 +981,6 @@
    "testo": "riduzione di carreggiata causa lavori dalle 07:30 del 4 gennaio 2027 alle 17:00 del 4 febbraio 2027 a Incrocio Castropignano - SS618 Molesana",
    "tipo": "lavori",
    "quando": "2026-12-26T16:25:00Z"
-  },
-  {
-   "id": "784643b1b6fdaab7",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Lecco",
-   "tipo": "meteo",
-   "quando": "2026-12-26T16:17:00Z",
-   "lat2": 45.83906,
-   "lon2": 9.40158,
-   "a": "Lecco"
   },
   {
    "id": "a2e8e8393c7657ec",
@@ -1140,20 +1152,6 @@
    "lon2": 13.65995,
    "a": "Colledara-San Gabriele",
    "km": 83.8
-  },
-  {
-   "id": "c4f4059a378d5295",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "GPL esaurito a Area di servizio Les Iles De Brissogne Nord in direzione Courmayeur",
-   "tipo": "altro",
-   "quando": "2026-12-26T05:47:00Z",
-   "lat": 45.7370732,
-   "lon": 7.4052885,
-   "da": "Les Iles De Brissogne Nord",
-   "indicativo": true,
-   "dirlat": 45.8316548,
-   "dirlon": 6.9461565,
-   "dir": "Courmayeur"
   },
   {
    "id": "aspi557381",
