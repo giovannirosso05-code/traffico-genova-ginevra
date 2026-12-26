@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T01:32+00:00",
+ "aggiornato": "2026-12-26T01:47+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,11 +9,42 @@
  },
  "eventi": [
   {
+   "id": "1527c950b05440aa",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "veicolo in avaria a Barriera Di Sesto S.Giovanni in direzione A1 Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-26T01:46:00Z",
+   "lat": 45.5347926,
+   "lon": 9.2371764,
+   "da": "Sesto S.Giovanni",
+   "indicativo": true,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "9108bb681025412e",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa veicolo in fiamme dalle 02:44 del 26 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana in direzione Roma",
+   "tipo": "code",
+   "quando": "2026-12-26T01:45:00Z",
+   "lat": 43.32558,
+   "lon": 11.76204,
+   "da": "Monte San Savino",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 15.8,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
    "id": "23f7e567e5ba4761",
    "strada": "A11 Firenze-Pisa",
    "testo": "veicolo fermo o in avaria dalle 02:30 del 26 dicembre 2026 tra Svincolo Lucca e Svincolo Capannori in direzione Firenze",
    "tipo": "altro",
-   "quando": "2026-12-26T01:32:00Z",
+   "quando": "2026-12-26T01:44:00Z",
    "lat": 43.8353,
    "lon": 10.47368,
    "da": "Lucca",
@@ -24,6 +55,68 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
+  },
+  {
+   "id": "f1e9a6ec5932898a",
+   "strada": "A1 Firenze-Roma",
+   "testo": "traffico bloccato causa veicolo in fiamme dalle 02:15 del 26 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana",
+   "tipo": "altro",
+   "quando": "2026-12-26T01:42:00Z",
+   "lat": 43.32558,
+   "lon": 11.76204,
+   "da": "Monte San Savino",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 15.8
+  },
+  {
+   "id": "a715037238f1c636",
+   "strada": "SS13 Pontebbana",
+   "testo": "incidente a Incrocio Ponte Priula",
+   "tipo": "incidente",
+   "quando": "2026-12-26T01:41:00Z"
+  },
+  {
+   "id": "361c00df0b840260",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Felizzano e Allacciamento A21-A1",
+   "tipo": "meteo",
+   "quando": "2026-12-26T01:34:00Z",
+   "lat": 44.90881,
+   "lon": 8.40392,
+   "da": "Felizzano"
+  },
+  {
+   "id": "5fc6fb3c2eb9779b",
+   "strada": "A1 Firenze-Roma",
+   "testo": "tratto chiuso causa veicolo in fiamme dalle 02:16 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T01:34:00Z",
+   "lat": 43.21152,
+   "lon": 11.8068,
+   "da": "Valdichiana",
+   "lat2": 43.32558,
+   "lon2": 11.76204,
+   "a": "Monte San Savino",
+   "km": 15.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "e4beec8151e5f864",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "nebbia a banchi dalle 02:31 del 26 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Casale Monferrato Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-26T01:33:00Z",
+   "lat": 44.7632379,
+   "lon": 8.647828,
+   "da": "Predosa-Bettole",
+   "lat2": 45.12879,
+   "lon2": 8.48688,
+   "a": "Casale Monferrato Sud",
+   "km": 51.1
   },
   {
    "id": "55bdfacf5d0b2bb9",
@@ -79,37 +172,6 @@
    "da": "Corso Malta"
   },
   {
-   "id": "5c9da593fac23480",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 02:02 del 26 dicembre 2026 tra Svincolo Zona Ospedaliera e Svincolo Camaldoli in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-12-26T01:25:00Z",
-   "lat": 40.86186,
-   "lon": 14.23335,
-   "da": "Zona Ospedaliera",
-   "lat2": 40.8562,
-   "lon2": 14.22056,
-   "a": "Camaldoli",
-   "km": 1.5,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
-  },
-  {
-   "id": "7c4b582301ba0e0b",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "nebbia dalle 02:15 del 26 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Casale Monferrato Sud",
-   "tipo": "meteo",
-   "quando": "2026-12-26T01:24:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole",
-   "lat2": 45.12879,
-   "lon2": 8.48688,
-   "a": "Casale Monferrato Sud",
-   "km": 51.1
-  },
-  {
    "id": "541dd08642f9441d",
    "strada": "A7 Raccordo Bereguardo-Pavia",
    "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
@@ -121,23 +183,6 @@
    "indicativo": true
   },
   {
-   "id": "5fc6fb3c2eb9779b",
-   "strada": "A1 Firenze-Roma",
-   "testo": "tratto chiuso causa veicolo in fiamme dalle 02:16 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-12-26T01:21:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 15.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "6b551b87ad5bd68f",
    "strada": "A13 Bologna-Padova",
    "testo": "nebbia a banchi dalle 02:18 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Occhiobello",
@@ -146,23 +191,6 @@
    "lat2": 44.92331,
    "lon2": 11.59147,
    "a": "Occhiobello"
-  },
-  {
-   "id": "a221d97a700ea9b3",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico rallentato causa veicolo in fiamme dalle 02:17 del 26 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana in direzione Roma",
-   "tipo": "code",
-   "quando": "2026-12-26T01:19:00Z",
-   "lat": 43.32558,
-   "lon": 11.76204,
-   "da": "Monte San Savino",
-   "lat2": 43.21152,
-   "lon2": 11.8068,
-   "a": "Valdichiana",
-   "km": 15.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "319c185fd6136916",
@@ -192,45 +220,11 @@
    "a": "Forli"
   },
   {
-   "id": "c19d89443862301c",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico bloccato causa veicolo in fiamme dalle 02:15 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-26T01:17:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 15.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "b1774af21340d2ac",
    "strada": "A14 Diramazione Per Ravenna",
    "testo": "nebbia a banchi dalle 02:14 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
    "tipo": "meteo",
    "quando": "2026-12-26T01:16:00Z"
-  },
-  {
-   "id": "d1ecca5baa4cb806",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 02:13 del 26 dicembre 2026 tra Svincolo Corso Malta e Svincolo Capodimonte in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-12-26T01:14:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta",
-   "lat2": 40.86684,
-   "lon2": 14.24429,
-   "a": "Capodimonte",
-   "km": 3.7,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "5fc51b3cf775f1b0",
@@ -276,20 +270,6 @@
    "lon2": 13.71652,
    "a": "Teramo",
    "km": 60.4
-  },
-  {
-   "id": "698e99feef48c52f",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 21:05 del 25 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-12-26T01:11:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 131.5
   },
   {
    "id": "15c38b69e36601b4",
@@ -445,20 +425,6 @@
    "lat2": 42.06133,
    "lon2": 13.55816,
    "a": "Celano"
-  },
-  {
-   "id": "669425ddbffcbba1",
-   "strada": "A25 Torano-Pescara",
-   "testo": "personale su strada causa lavori dalle 01:18 alle 02:03 del 26 dicembre 2026 tra Svincolo Avezzano e Svincolo Pescina",
-   "tipo": "lavori",
-   "quando": "2026-12-26T00:19:00Z",
-   "lat": 42.05786,
-   "lon": 13.41163,
-   "da": "Avezzano",
-   "lat2": 42.04025,
-   "lon2": 13.6581,
-   "a": "Pescina",
-   "km": 24.5
   },
   {
    "id": "bbeead4e4858a12c",
@@ -929,16 +895,6 @@
    "km": 60.6
   },
   {
-   "id": "9d55ff7495c140af",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Fornovo",
-   "tipo": "meteo",
-   "quando": "2026-12-25T16:58:00Z",
-   "lat2": 44.69476,
-   "lon2": 10.08696,
-   "a": "Fornovo"
-  },
-  {
    "id": "453446b9c5280bdd",
    "strada": "A15 Parma-La Spezia",
    "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
@@ -1204,6 +1160,26 @@
    "testo": "riduzione di carreggiata, scambio di carreggiata causa lavori di manutenzione dalle 07:00 del 27 agosto 2026 alle 17:00 del 8 gennaio 2027 tra Incrocio Ferrara - Raccordo Ferrara-Porto Garibaldi e Rotatoria Ferrara - SS64 Porrettana",
    "tipo": "lavori",
    "quando": "2026-12-24T15:24:00Z"
+  },
+  {
+   "id": "3ee0f168e85d2fea",
+   "strada": "SS9 Via Emilia",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 09:00 alle 17:00 del 8 gennaio 2027 tra Incrocio Lodi e Incrocio Lodi - SS235 Di Orzinuovi in direzione Piacenza",
+   "tipo": "lavori",
+   "quando": "2026-12-24T14:55:00Z",
+   "lat": 45.2753,
+   "lon": 9.44963,
+   "da": "Lodi",
+   "dirlat": 44.8476352,
+   "dirlon": 9.6665313,
+   "dir": "Piacenza"
+  },
+  {
+   "id": "2d4d0654c4efeec7",
+   "strada": "Roma Piazza Bucarest",
+   "testo": "manifestazione dalle 15:00 del 1 gennaio 2027 a Via del Corso in direzione Via del Corso",
+   "tipo": "altro",
+   "quando": "2026-12-24T14:46:00Z"
   },
   {
    "id": "aspi557381",
