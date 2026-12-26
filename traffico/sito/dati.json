@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T05:43+00:00",
+ "aggiornato": "2026-12-26T05:58+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,99 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f85ecd2c7b90e451",
+   "strada": "A14 Pescara-Bari",
+   "testo": "perdita di carico dalle 06:56 del 26 dicembre 2026 tra Svincolo Lanciano e Svincolo Ortona in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-26T05:57:00Z",
+   "lat": 42.2668,
+   "lon": 14.43697,
+   "da": "Lanciano",
+   "lat2": 42.32894,
+   "lon2": 14.38399,
+   "a": "Ortona",
+   "km": 9.8,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "1185b85488c8fd3e",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 06:56 del 26 dicembre 2026 tra Svincolo Lanciano e Svincolo Ortona in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-26T05:57:00Z",
+   "lat": 42.2668,
+   "lon": 14.43697,
+   "da": "Lanciano",
+   "lat2": 42.32894,
+   "lon2": 14.38399,
+   "a": "Ortona",
+   "km": 9.8,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "b588da1ed5b9b30b",
+   "strada": "A24 Roma-Teramo",
+   "testo": "mezzi spargisale in azione dalle 06:48 del 26 dicembre 2026 tra Svincolo Assergi e Svincolo Val Vomano",
+   "tipo": "altro",
+   "quando": "2026-12-26T05:50:00Z",
+   "lat": 42.4195,
+   "lon": 13.50895,
+   "da": "Assergi",
+   "lat2": 42.61202,
+   "lon2": 13.75388,
+   "a": "Val Vomano",
+   "km": 35.2
+  },
+  {
+   "id": "a50d99f12a087b0f",
+   "strada": "A4 Milano-Brescia",
+   "testo": "nebbia a banchi dalle 06:46 del 26 dicembre 2026 tra Barriera Di Milano Est e Svincolo Dalmine",
+   "tipo": "meteo",
+   "quando": "2026-12-26T05:47:00Z",
+   "lat": 45.55581,
+   "lon": 9.26861,
+   "da": "Milano Est",
+   "lat2": 45.6476,
+   "lon2": 9.62611,
+   "a": "Dalmine",
+   "km": 35.6
+  },
+  {
+   "id": "c4f4059a378d5295",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "GPL esaurito a Area di servizio Les Iles De Brissogne Nord in direzione Courmayeur",
+   "tipo": "altro",
+   "quando": "2026-12-26T05:47:00Z",
+   "lat": 45.7370732,
+   "lon": 7.4052885,
+   "da": "Les Iles De Brissogne Nord",
+   "indicativo": true,
+   "dirlat": 45.8316548,
+   "dirlon": 6.9461565,
+   "dir": "Courmayeur"
+  },
+  {
+   "id": "cd1468c016a03196",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa ripristino incidente dalle 06:44 del 26 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Valdichiana in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T05:46:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 29.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "1f2176de6a7590c6",
    "strada": "A7 Milano-Genova",
@@ -141,39 +234,11 @@
    "km": 20.6
   },
   {
-   "id": "c4f4059a378d5295",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "GPL esaurito a Area di servizio Les Iles De Brissogne Nord in direzione Courmayeur",
-   "tipo": "altro",
-   "quando": "2026-12-26T05:31:00Z",
-   "lat": 45.7370732,
-   "lon": 7.4052885,
-   "da": "Les Iles De Brissogne Nord",
-   "indicativo": true,
-   "dirlat": 45.8316548,
-   "dirlon": 6.9461565,
-   "dir": "Courmayeur"
-  },
-  {
    "id": "70b4cddcc2f4b07f",
    "strada": "A50 Tangenziale Ovest Di Milano",
    "testo": "uscita chiusa causa recupero veicolo a Svincolo SS.412 Della Val Tidone: Pavia-Opera in direzione Sud (A1) ramo per Pavia",
    "tipo": "chiusura",
    "quando": "2026-12-26T05:29:00Z"
-  },
-  {
-   "id": "5130bc9b1ee6afe8",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 06:28 del 26 dicembre 2026 tra Svincolo Pontedera Est e Svincolo Pontedera Ovest-Ponsacco in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-26T05:29:00Z",
-   "lat": 43.6634536,
-   "lon": 10.6354851,
-   "da": "Pontedera Est",
-   "indicativo": true,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "4b73d1f17bf6b3a7",
@@ -208,19 +273,6 @@
    "km": 11.4
   },
   {
-   "id": "f52d2d873da418af",
-   "strada": "A25 Torano-Pescara",
-   "testo": "perdita di carico dalle 06:25 del 26 dicembre 2026 tra Svincolo Magliano De Marsi e Allacciamento A24 Roma-Teramo in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-26T05:26:00Z",
-   "lat": 42.08698,
-   "lon": 13.35806,
-   "da": "Magliano De Marsi",
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "2692f48604db5a25",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "vento forte dalle 06:25 del 26 dicembre 2026 tra Svincolo Celle Ligure e Svincolo A10 - A06 al Km 44",
@@ -229,30 +281,6 @@
    "lat": 44.34923,
    "lon": 8.55365,
    "da": "Celle Ligure"
-  },
-  {
-   "id": "29225efbc3376c3c",
-   "strada": "A90-GRA Aurelia-Salaria",
-   "testo": "incidente a Svincolo 7: Castel Giubileo in direzione Aurelia",
-   "tipo": "incidente",
-   "quando": "2026-12-26T05:19:00Z"
-  },
-  {
-   "id": "dccf1f45f8bd3d87",
-   "strada": "A1 Firenze-Roma",
-   "testo": "tratto chiuso causa ripristino incidente dalle 02:16 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-12-26T05:15:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 15.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "288d6c0d3bbf5a0a",
@@ -1180,21 +1208,6 @@
    "lon": 10.8704377,
    "da": "SP34dir-Seo",
    "indicativo": true
-  },
-  {
-   "id": "de86ff1ede1062df",
-   "strada": "SP241 Strada Riccomassimo",
-   "testo": "tratto chiuso causa lavori dalle 17:00 del 24 dicembre 2026 alle 23:59 del 8 gennaio 2027 tra Via San Carlo Borromeo e Via al Ruch",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T13:25:00Z",
-   "lat": 45.5333425,
-   "lon": 10.5137203,
-   "da": "Via San Carlo Borromeo",
-   "lat2": 45.8299577,
-   "lon2": 10.5037417,
-   "a": "Via al Ruch",
-   "indicativo": true,
-   "km": 39.6
   },
   {
    "id": "aspi557381",
