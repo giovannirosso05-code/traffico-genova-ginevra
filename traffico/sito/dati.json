@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T02:33+00:00",
+ "aggiornato": "2026-12-26T02:48+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,73 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "340f81ba46d4925b",
+   "strada": "SS650 Di Fondo Valle Trigno",
+   "testo": "mezzi spargisale in azione tra Incrocio Isernia - SS17 Dell app. Abr. E App. Sann. e 1,161 km prima di Incrocio S.Giovanni Lipioni",
+   "tipo": "altro",
+   "quando": "2026-12-26T02:45:00Z",
+   "lat2": 41.8428544,
+   "lon2": 14.5617344,
+   "a": "S.Giovanni Lipioni",
+   "indicativo": true
+  },
+  {
+   "id": "3d2329e5341fcf65",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "traffico rallentato causa neve tra 2,213 km dopo Svincolo Lagonegro Nord-Maratea e 585 m prima di Svincolo Lauria Nord",
+   "tipo": "code",
+   "quando": "2026-12-26T02:45:00Z",
+   "lat2": 40.07448,
+   "lon2": 15.86059,
+   "a": "Lauria Nord"
+  },
+  {
+   "id": "d46eb8d2c0128e4d",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa veicolo in fiamme dalle 02:44 del 26 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Monte San Savino in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T02:42:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 43.32558,
+   "lon2": 11.76204,
+   "a": "Monte San Savino",
+   "km": 45.0,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "ab054b74e12c75b8",
+   "strada": "SS80 Del Gran Sasso D italia",
+   "testo": "neve tra 140 m dopo Incrocio Porcinari - SS577 Del Lago Di Campotosto e 397 m prima di Incrocio Montorio Al Vomano",
+   "tipo": "meteo",
+   "quando": "2026-12-26T02:35:00Z",
+   "lat2": 42.5827062,
+   "lon2": 13.6325193,
+   "a": "Montorio Al Vomano",
+   "indicativo": true
+  },
+  {
+   "id": "541dd08642f9441d",
+   "strada": "A7 Raccordo Bereguardo-Pavia",
+   "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
+   "tipo": "meteo",
+   "quando": "2026-12-26T02:34:00Z",
+   "lat2": 45.1862964,
+   "lon2": 9.2083602,
+   "a": "Tangenziale Di Pavia",
+   "indicativo": true
+  },
+  {
+   "id": "504ed34f416a4775",
+   "strada": "TG-PV Tangenziale Di Pavia",
+   "testo": "nebbia tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
+   "tipo": "meteo",
+   "quando": "2026-12-26T02:33:00Z"
+  },
   {
    "id": "8e068a9d85100ca5",
    "strada": "A51 Tangenziale Est Di Milano",
@@ -207,23 +274,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "d46eb8d2c0128e4d",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa veicolo in fiamme dalle 02:44 del 26 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Monte San Savino in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-12-26T01:52:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 45.0,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "361c00df0b840260",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia a banchi tra Svincolo Felizzano e Allacciamento A21-A1",
@@ -309,17 +359,6 @@
    "lat": 40.87229,
    "lon": 14.28002,
    "da": "Corso Malta"
-  },
-  {
-   "id": "541dd08642f9441d",
-   "strada": "A7 Raccordo Bereguardo-Pavia",
-   "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
-   "tipo": "meteo",
-   "quando": "2026-12-26T01:23:00Z",
-   "lat2": 45.1862964,
-   "lon2": 9.2083602,
-   "a": "Tangenziale Di Pavia",
-   "indicativo": true
   },
   {
    "id": "6b551b87ad5bd68f",
@@ -542,21 +581,6 @@
    "testo": "mezzi spargisale in azione dalle 00:03 del 26 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
    "tipo": "altro",
    "quando": "2026-12-25T23:04:00Z"
-  },
-  {
-   "id": "552d1907ea5e96b4",
-   "strada": "A7 Milano-Genova",
-   "testo": "mezzi spargisale in azione dalle 00:02 del 26 dicembre 2026 tra Svincolo Vignole Borbera e Svincolo Ronco Scrivia",
-   "tipo": "altro",
-   "quando": "2026-12-25T23:03:00Z",
-   "lat": 44.7099475,
-   "lon": 8.8912621,
-   "da": "Vignole Borbera",
-   "lat2": 44.60227,
-   "lon2": 8.95115,
-   "a": "Ronco Scrivia",
-   "indicativo": true,
-   "km": 15.5
   },
   {
    "id": "4a47dd2e8f0f3a89",
@@ -1143,43 +1167,6 @@
    "a": "Via al Ruch",
    "indicativo": true,
    "km": 39.6
-  },
-  {
-   "id": "82e7526ea2673588",
-   "strada": "SP41(GE) di Tiglietto",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 17:30 del 31 gennaio 2027 tra Incrocio SP456-Rossiglione e Incrocio SP79-Tiglieto",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:13:00Z"
-  },
-  {
-   "id": "7e22989cf97d539d",
-   "strada": "SP107 Via Cà Nova",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 15 febbraio 2027 alle 17:30 del 5 marzo 2027 tra Via Roma e Via Madonnetta",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:10:00Z",
-   "lat": 41.84023,
-   "lon": 12.45605,
-   "da": "Via Roma",
-   "lat2": 45.4036212,
-   "lon2": 11.8748947,
-   "a": "Via Madonnetta",
-   "indicativo": true,
-   "km": 478.8
-  },
-  {
-   "id": "81845bf665db567f",
-   "strada": "SP107 Via Cà Nova",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 1 alle 17:00 del 12 febbraio 2027 tra Via Roma e Via Madonnetta",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:06:00Z",
-   "lat": 41.84023,
-   "lon": 12.45605,
-   "da": "Via Roma",
-   "lat2": 45.4036212,
-   "lon2": 11.8748947,
-   "a": "Via Madonnetta",
-   "indicativo": true,
-   "km": 478.8
   },
   {
    "id": "aspi557381",
