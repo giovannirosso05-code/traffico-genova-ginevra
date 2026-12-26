@@ -1,13 +1,81 @@
 {
- "aggiornato": "2026-12-26T03:17+00:00",
+ "aggiornato": "2026-12-26T03:33+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (249 cantieri)",
-  "Francia": "ok (211 eventi)",
+  "Francia": "ok (212 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "b9509d20f892795a",
+   "strada": "SS554 Cagliaritana",
+   "testo": "traffico rallentato causa incidente a Incrocio Quartucciu - SS125 Orientale Sarda in direzione Incrocio Lungomare Di Cagliari",
+   "tipo": "incidente",
+   "quando": "2026-12-26T03:31:00Z"
+  },
+  {
+   "id": "b2b146d3456412c5",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "nebbia a banchi dalle 23:13 del 25 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Pesaro-Urbino",
+   "tipo": "meteo",
+   "quando": "2026-12-26T03:30:00Z",
+   "lat2": 43.89912,
+   "lon2": 12.84169,
+   "a": "Pesaro-Urbino"
+  },
+  {
+   "id": "8a20c6507174b5d0",
+   "strada": "SS84 Frentana",
+   "testo": "neve tra Incrocio Roccaraso - SS17 Dell app. Abr. E App. Sann. e 10,384 km prima di Incrocio Palena",
+   "tipo": "meteo",
+   "quando": "2026-12-26T03:23:00Z"
+  },
+  {
+   "id": "0e36585f23d688bb",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 04:18 del 26 dicembre 2026 tra Svincolo Attigliano e Svincolo Orvieto in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-26T03:22:00Z",
+   "lat": 42.50959,
+   "lon": 12.29278,
+   "da": "Attigliano",
+   "lat2": 42.71551,
+   "lon2": 12.14887,
+   "a": "Orvieto",
+   "km": 30.9,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "b4b1e22d920e57fe",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "neve tra 18,642 km dopo Incrocio Sulmona/Incrocio SS487 Di Caramanico Terme e 3,15 km prima di Incrocio Castel Di Sangro",
+   "tipo": "meteo",
+   "quando": "2026-12-26T03:19:00Z",
+   "lat2": 41.79584,
+   "lon2": 14.09644,
+   "a": "Castel Di Sangro"
+  },
+  {
+   "id": "982cfb95c42b49c3",
+   "strada": "A1 Firenze-Roma",
+   "testo": "traffico rallentato causa veicolo in fiamme dalle 03:53 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
+   "tipo": "code",
+   "quando": "2026-12-26T03:19:00Z",
+   "lat": 43.21152,
+   "lon": 11.8068,
+   "da": "Valdichiana",
+   "lat2": 43.32558,
+   "lon2": 11.76204,
+   "a": "Monte San Savino",
+   "km": 15.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "c9d3fc483cd01ebe",
    "strada": "SS52 Carnica",
@@ -102,23 +170,6 @@
    "quando": "2026-12-26T02:55:00Z"
   },
   {
-   "id": "982cfb95c42b49c3",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico rallentato causa veicolo in fiamme dalle 03:53 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
-   "tipo": "code",
-   "quando": "2026-12-26T02:54:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 15.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "ead57192354cacf2",
    "strada": "SS5 Via Tiburtina Valeria",
    "testo": "neve tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
@@ -141,13 +192,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "f10b284b17373c79",
-   "strada": "SS554 Cagliaritana",
-   "testo": "traffico rallentato causa incidente a Incrocio Quartucciu - SS125 Orientale Sarda",
-   "tipo": "incidente",
-   "quando": "2026-12-26T02:51:00Z"
   },
   {
    "id": "039a5c6569344d48",
@@ -268,20 +312,6 @@
    "da": "Milano"
   },
   {
-   "id": "6bc5b149d3752bcc",
-   "strada": "A24 Roma-Teramo",
-   "testo": "traffico rallentato causa incidente dalle 03:28 del 26 dicembre 2026 tra Svincolo Val Vomano e Svincolo Teramo Est",
-   "tipo": "incidente",
-   "quando": "2026-12-26T02:29:00Z",
-   "lat": 42.61202,
-   "lon": 13.75388,
-   "da": "Val Vomano",
-   "lat2": 42.6639,
-   "lon2": 13.7281,
-   "a": "Teramo Est",
-   "km": 7.4
-  },
-  {
    "id": "717d051604834816",
    "strada": "A24 Roma-Teramo",
    "testo": "incidente dalle 03:27 del 26 dicembre 2026 a Svincolo Teramo Ovest",
@@ -290,16 +320,6 @@
    "lat": 42.65952,
    "lon": 13.7237,
    "da": "Teramo Ovest"
-  },
-  {
-   "id": "cbff1f3bae4ba5d2",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia a banchi dalle 23:13 del 25 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Cesena",
-   "tipo": "meteo",
-   "quando": "2026-12-26T02:27:00Z",
-   "lat2": 44.16788,
-   "lon2": 12.2888,
-   "a": "Cesena"
   },
   {
    "id": "652f46d3660d1864",
@@ -442,30 +462,6 @@
    "km": 21.8
   },
   {
-   "id": "4d4405e14d052aa5",
-   "strada": "A25 Torano-Pescara",
-   "testo": "personale su strada causa lavori dalle 02:28 alle 03:13 del 26 dicembre 2026 tra Svincolo Cocullo e Svincolo Bussi-Popoli",
-   "tipo": "lavori",
-   "quando": "2026-12-26T01:29:00Z",
-   "lat": 42.02332,
-   "lon": 13.78707,
-   "da": "Cocullo",
-   "lat2": 42.19734,
-   "lon2": 13.85764,
-   "a": "Bussi-Popoli",
-   "km": 24.2
-  },
-  {
-   "id": "3525b3565a5b755f",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "pedoni dalle 02:26 del 26 dicembre 2026 a Svincolo Corso Malta",
-   "tipo": "altro",
-   "quando": "2026-12-26T01:28:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta"
-  },
-  {
    "id": "6b551b87ad5bd68f",
    "strada": "A13 Bologna-Padova",
    "testo": "nebbia a banchi dalle 02:18 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Occhiobello",
@@ -481,20 +477,6 @@
    "testo": "nebbia a banchi dalle 02:14 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
    "tipo": "meteo",
    "quando": "2026-12-26T01:16:00Z"
-  },
-  {
-   "id": "1837dd5fbea2c1b1",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia a banchi dalle 02:11 del 26 dicembre 2026 tra Svincolo Cesena e Svincolo Pesaro-Urbino",
-   "tipo": "meteo",
-   "quando": "2026-12-26T01:13:00Z",
-   "lat": 44.16788,
-   "lon": 12.2888,
-   "da": "Cesena",
-   "lat2": 43.89912,
-   "lon2": 12.84169,
-   "a": "Pesaro-Urbino",
-   "km": 64.0
   },
   {
    "id": "d6f373182f23563c",
@@ -547,38 +529,11 @@
    "indicativo": true
   },
   {
-   "id": "6db961280202ff0d",
-   "strada": "A25 Torano-Pescara",
-   "testo": "perdita di carico dalle 02:07 del 26 dicembre 2026 tra Svincolo Sulmona-Pratola Peligna e Svincolo Cocullo in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-26T01:08:00Z",
-   "lat": 42.10791,
-   "lon": 13.86504,
-   "da": "Sulmona-Pratola Peligna",
-   "lat2": 42.02332,
-   "lon2": 13.78707,
-   "a": "Cocullo",
-   "km": 13.7,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "9c35643dd67b89f3",
    "strada": "SS87 Sannitica",
    "testo": "mezzi spargisale in azione tra 13,503 km dopo Incrocio S.Vito - SS87 Var Ovest Di Campobasso e Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore",
    "tipo": "altro",
    "quando": "2026-12-26T01:07:00Z"
-  },
-  {
-   "id": "b4b1e22d920e57fe",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "neve tra 18,642 km dopo Incrocio Sulmona/Incrocio SS487 Di Caramanico Terme e 3,15 km prima di Incrocio Castel Di Sangro",
-   "tipo": "meteo",
-   "quando": "2026-12-26T01:05:00Z",
-   "lat2": 41.79584,
-   "lon2": 14.09644,
-   "a": "Castel Di Sangro"
   },
   {
    "id": "6d1707df2bae8d33",
@@ -1178,6 +1133,27 @@
    "lon2": 13.3100909,
    "a": "Corleone - SS118 Corleonese/Agrigentina",
    "indicativo": true
+  },
+  {
+   "id": "4c8329b9d0ffd701",
+   "strada": "SS145 Sorrentina",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 1 gennaio 2027 alle 17:30 del 19 luglio 2027 tra Incrocio Casello Castellammare Di Stabia A3 Na-Sa e Incrocio Colli Di Fontanelle - SS163 Amalfitana",
+   "tipo": "lavori",
+   "quando": "2026-12-24T14:05:00Z"
+  },
+  {
+   "id": "4a942b66b1f33ccd",
+   "strada": "SS163 Amalfitana",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 1 gennaio 2027 alle 17:30 del 19 luglio 2027 tra Incrocio Meta Di Sorrento - SS145 Sorrentina e Incrocio Vietri Sul Mare - SS18 Tirrena Inferiore",
+   "tipo": "lavori",
+   "quando": "2026-12-24T14:01:00Z"
+  },
+  {
+   "id": "b219eaa64f7f7c77",
+   "strada": "SS 640 DIR RACCORDO DI PIETRAPERZIA",
+   "testo": "senso unico alternato causa lavori dalle 23:00 del 10 gennaio 2027 alle 17:00 del 11 agosto 2027 tra galleria artificiale Gabil Gabel e .",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:56:00Z"
   },
   {
    "id": "aspi557381",
@@ -9023,45 +8999,60 @@
    "lon2": 2.39868
   },
   {
-   "id": "532079f1756fe648",
-   "strada": "N104 (Francia)",
-   "testo": "incidente dalle 01:23 del 26 dicembre 2026 · Su 0 m · 3690 m a ovest di N104 / A6 (Lyon) · Direzione Villiers-Adam (da i Ulis)",
-   "tipo": "incidente",
-   "quando": "2026-12-26T01:59:03.733+01:00",
-   "corsie": "",
-   "inizio": "2026-12-26T01:23:19+01:00",
-   "fine": "",
-   "lat": 48.63104,
-   "lon": 2.40027,
-   "paese": "Francia"
-  },
-  {
    "id": "dd46c59eae66d320",
    "strada": "N88 (Francia)",
-   "testo": "segnalazione dalle 02:24 del 26 dicembre 2026 · Da 5588 m a nord di Monistrol-sur-Loire fino a 7930 m a sud di Firminy - Chazeau · AURA_DIRMC/District centro AURA/CEI Monistrol",
+   "testo": "segnalazione dalle 02:24 del 26 dicembre 2026 · Da 5588 m a nord di Monistrol-sur-Loire fino a 5955 m a sud di Firminy - Chazeau · AURA_DIRMC/District centro AURA/CEI Monistrol",
    "tipo": "altro",
-   "quando": "2026-12-26T02:24:57.488+01:00",
+   "quando": "2026-12-26T03:40:48.362+01:00",
    "corsie": "",
    "inizio": "2026-12-26T02:24:53.676000+01:00",
    "fine": "",
-   "lat": 45.32511,
-   "lon": 4.2373,
+   "lat": 45.33876,
+   "lon": 4.25142,
    "paese": "Francia",
    "lat2": 45.31709,
    "lon2": 4.23184
   },
   {
-   "id": "5270877c3a6f8f10",
-   "strada": "N157 (Francia)",
-   "testo": "incidente dalle 02:28 del 26 dicembre 2026 · 296 m a est di Mont Moré · Direzione Rennes (da Le Mans)",
+   "id": "e72a59f4e8feb2ee",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 03:49 del 26 dicembre 2026 · 1853 m a nord di Ti Hémon · Direzione Nantes (da Brest)",
    "tipo": "incidente",
-   "quando": "2026-12-26T02:28:59.772+01:00",
+   "quando": "2026-12-26T03:49:50.230+01:00",
    "corsie": "",
-   "inizio": "2026-12-26T02:28:57.316000+01:00",
+   "inizio": "2026-12-26T03:49:47.457000+01:00",
    "fine": "",
-   "lat": 48.10164,
-   "lon": -1.4358,
+   "lat": 48.17483,
+   "lon": -4.04364,
    "paese": "Francia"
+  },
+  {
+   "id": "9613168338dd104f",
+   "strada": "N141 (Francia)",
+   "testo": "incidente dalle 04:02 del 26 dicembre 2026 · 2259 m a ovest di Taponnat-Fleurignac nord · Fuori dalle corsie di marcia · Direzione Limoges (da Saintes)",
+   "tipo": "incidente",
+   "quando": "2026-12-26T04:02:14.251+01:00",
+   "corsie": "",
+   "inizio": "2026-12-26T04:02:12.259000+01:00",
+   "fine": "",
+   "lat": 45.77273,
+   "lon": 0.40184,
+   "paese": "Francia"
+  },
+  {
+   "id": "60161b174d41ad7e",
+   "strada": "A21 (Francia)",
+   "testo": "segnalazione dalle 04:22 del 26 dicembre 2026 · Da 1895 m a est di Courcelles-Leforest fino a 17 m a ovest di Flers-en-Escrebieux · Direzione Douchy-les-Mines (A2) (da Aix-Noulette (A26))",
+   "tipo": "altro",
+   "quando": "2026-12-26T04:23:23.039+01:00",
+   "corsie": "",
+   "inizio": "2026-12-26T04:22:23+01:00",
+   "fine": "",
+   "lat": 50.40947,
+   "lon": 3.03638,
+   "paese": "Francia",
+   "lat2": 50.41143,
+   "lon2": 3.03393
   }
  ]
 }
