@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T00:32+00:00",
+ "aggiornato": "2026-12-26T00:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,20 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "b147485e49288215",
+   "strada": "A24 Roma-Teramo",
+   "testo": "pioggia dalle 01:21 del 26 dicembre 2026 tra Svincolo L aquila Est e Barriera Di Teramo",
+   "tipo": "meteo",
+   "quando": "2026-12-26T00:34:00Z",
+   "lat": 42.35222,
+   "lon": 13.42862,
+   "da": "L aquila Est",
+   "lat2": 42.5966,
+   "lon2": 13.71652,
+   "a": "Teramo",
+   "km": 43.2
+  },
   {
    "id": "1a0ff7b9013eb922",
    "strada": "A14 Bologna-Ancona",
@@ -49,20 +63,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "61776d97cbdba121",
-   "strada": "A24 Roma-Teramo",
-   "testo": "pioggia dalle 01:21 del 26 dicembre 2026 tra Svincolo L aquila Est e Svincolo Assergi",
-   "tipo": "meteo",
-   "quando": "2026-12-26T00:23:00Z",
-   "lat": 42.35222,
-   "lon": 13.42862,
-   "da": "L aquila Est",
-   "lat2": 42.4195,
-   "lon2": 13.50895,
-   "a": "Assergi",
-   "km": 12.0
   },
   {
    "id": "d8fed6b28b9730d9",
@@ -161,19 +161,6 @@
    "lat": 42.3383724,
    "lon": 13.4437673,
    "da": "Bazzano - SS17 Dell appennino Abruzzese"
-  },
-  {
-   "id": "94e5421c6f722cfc",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo contromano dalle 01:05 del 26 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Boara in direzione Padova",
-   "tipo": "altro",
-   "quando": "2026-12-26T00:06:00Z",
-   "lat2": 45.11573,
-   "lon2": 11.76611,
-   "a": "Boara",
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "1acdddb8843ed53e",
@@ -1169,6 +1156,17 @@
    "testo": "lavori dalle 09:00 del 28 dicembre 2026 alle 19:00 del 17 gennaio 2027 a Via Sernaglia in Mestre",
    "tipo": "lavori",
    "quando": "2026-12-24T13:05:00Z"
+  },
+  {
+   "id": "903cee5fa06e75da",
+   "strada": "SP107",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 16:30 del 29 gennaio 2027 tra Strada Provinciale 19 Dorsale dei Berici e Via Palma",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:02:00Z",
+   "lat2": 40.4699317,
+   "lon2": 17.250665,
+   "a": "Via Palma",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
