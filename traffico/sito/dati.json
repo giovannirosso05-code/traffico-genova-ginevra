@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T12:53+00:00",
+ "aggiornato": "2026-12-26T13:08+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,110 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "02d8c3a48df07102",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "veicolo fermo o in avaria dalle 14:05 del 26 dicembre 2026 tra Allacciamento A8 Milano-Varese e Barriera Di Gallarate Ovest in direzione A26 Genova Voltri-Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-26T13:07:00Z",
+   "lat2": 45.68846,
+   "lon2": 8.77645,
+   "a": "Gallarate Ovest",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "6fde38d5d0c6905e",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 14:05 del 26 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Asse Mediano in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-26T13:07:00Z",
+   "lat2": 40.93162,
+   "lon2": 14.05343,
+   "a": "Asse Mediano",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "e386bc0b37f1cd8a",
+   "strada": "A14 Bari-Taranto",
+   "testo": "veicolo fermo o in avaria dalle 14:02 del 26 dicembre 2026 tra Svincolo Acquaviva Delle Fonti e Svincolo Gioia Del Colle in direzione Taranto",
+   "tipo": "altro",
+   "quando": "2026-12-26T13:04:00Z",
+   "lat": 40.89296,
+   "lon": 16.87404,
+   "da": "Acquaviva Delle Fonti",
+   "lat2": 40.80151,
+   "lon2": 16.94111,
+   "a": "Gioia Del Colle",
+   "km": 14.0,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
+  },
+  {
+   "id": "052712592f82a2d5",
+   "strada": "SS49 Della Pusteria",
+   "testo": "code a tratti causa traffico intenso tra Incrocio Bressanone - SS12 Dell abetone E Del Brennero e Incrocio Sciaves - SS49 Bis Della Pusteria in direzione Incrocio Prato Alla Drava/Confine Con L austria",
+   "tipo": "code",
+   "quando": "2026-12-26T13:02:00Z"
+  },
+  {
+   "id": "8f58d9a7955b43b4",
+   "strada": "A4 Brescia-Padova",
+   "testo": "traffico rallentato causa traffico intenso a Castelnuovo",
+   "tipo": "code",
+   "quando": "2026-12-26T13:01:00Z"
+  },
+  {
+   "id": "f4212cca21430b23",
+   "strada": "A1 Milano-Bologna",
+   "testo": "malore dalle 13:56 del 26 dicembre 2026 a Area di servizio Arda in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-26T12:58:00Z",
+   "lat": 44.96158,
+   "lon": 9.9081,
+   "da": "Arda",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "c7d1006561f9f74a",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "tratto chiuso causa caduta massi tra 359 m dopo Incrocio Cimaganda e 1,12 km prima di Incrocio Pianazzo - SS36 Diramazione Per Madesimo",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T12:53:00Z",
+   "lat": 46.371186,
+   "lon": 9.3589541,
+   "da": "Cimaganda",
+   "indicativo": true
+  },
+  {
+   "id": "652f46d3660d1864",
+   "strada": "SS76 Della Val D esino",
+   "testo": "riduzione di carreggiata causa incidente precedente tra Aeroporto e Incrocio A14 Ancona Nord - Bo-Ta",
+   "tipo": "incidente",
+   "quando": "2026-12-26T12:53:00Z",
+   "lat": 43.5941,
+   "lon": 13.35155,
+   "da": "Aeroporto"
+  },
+  {
+   "id": "206ecde7ee851be5",
+   "strada": "SS1 Via Aurelia",
+   "testo": "uscita chiusa causa incidente a Incrocio Aranova in direzione Fregene",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T12:53:00Z",
+   "lat": 41.91808,
+   "lon": 12.23792,
+   "da": "Aranova",
+   "dirlat": 41.8531033,
+   "dirlon": 12.1933898,
+   "dir": "Fregene"
+  },
   {
    "id": "040370bea84ca33d",
    "strada": "A14 Pescara-Bari",
@@ -24,32 +128,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "c4a0b02e293d4430",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo fermo o in avaria dalle 13:30 del 26 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Arenzano in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-26T12:49:00Z",
-   "lat2": 44.40006,
-   "lon2": 8.66522,
-   "a": "Arenzano",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
-   "id": "518322cdc0617bce",
-   "strada": "A21 Torino-Brescia",
-   "testo": "veicolo in avaria a Svincolo Manerbio in direzione Brescia",
-   "tipo": "altro",
-   "quando": "2026-12-26T12:48:00Z",
-   "lat": 45.36253,
-   "lon": 10.16828,
-   "da": "Manerbio",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "9909c0bb46cf90bf",
@@ -73,13 +151,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "a9b9c0446f664d8c",
-   "strada": "Roma Via Litoranea",
-   "testo": "incidente traffico rallentato a Via del Lido di Castel Porziano",
-   "tipo": "incidente",
-   "quando": "2026-12-26T12:42:00Z"
   },
   {
    "id": "f0e439d598e08a2b",
@@ -216,39 +287,6 @@
    "quando": "2026-12-26T12:21:00Z"
   },
   {
-   "id": "895970293978f672",
-   "strada": "Tangenziale Est (RM)",
-   "testo": "traffico rallentato causa traffico intenso tra Incrocio Uscita Via Prenestina-Pigneto e Incrocio Viale Castrense/Via Nola-Inizio Tangenziale in direzione Incrocio Viale Castrense/Via Nola-Inizio Tangenziale",
-   "tipo": "code",
-   "quando": "2026-12-26T12:14:00Z"
-  },
-  {
-   "id": "dbbedf22e2d5f6ae",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 13:09 del 26 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Allacciamento Diramazione Roma Sud in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-26T12:11:00Z",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "aa2a96475fc21bcd",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "code a tratti causa traffico intenso dalle 13:05 del 26 dicembre 2026 tra Svincolo Ovada e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
-   "tipo": "code",
-   "quando": "2026-12-26T12:06:00Z",
-   "lat": 44.63081,
-   "lon": 8.66101,
-   "da": "Ovada",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "23d40c6b4b49000e",
    "strada": "SS696 Del Parco Regionale Sirente - Velino",
    "testo": "incidente tra Incrocio SR584 e Incrocio SS5Bis - Rocca di Cambio in direzione Incrocio SS5 - A25 - Aielli -Celano",
@@ -348,84 +386,6 @@
    "dir": "Milano"
   },
   {
-   "id": "a96896131148a6c6",
-   "strada": "Lungotevere (RM)",
-   "testo": "traffico rallentato causa traffico intenso tra Incrocio Ponte Garibaldi e Incrocio Ponte Cavour in direzione Incrocio Ponte Cavour",
-   "tipo": "code",
-   "quando": "2026-12-26T11:52:00Z",
-   "lat": 41.8910715,
-   "lon": 12.4745225,
-   "da": "Ponte Garibaldi",
-   "lat2": 41.9049771,
-   "lon2": 12.4742818,
-   "a": "Ponte Cavour",
-   "indicativo": true,
-   "km": 1.9
-  },
-  {
-   "id": "9f80c99cb3707b98",
-   "strada": "Genova Corso Sardegna",
-   "testo": "incidente a Corso Sardegna",
-   "tipo": "incidente",
-   "quando": "2026-12-26T11:52:00Z"
-  },
-  {
-   "id": "da29fbeb13079c19",
-   "strada": "Roma Viale del Muro Torto",
-   "testo": "traffico rallentato causa traffico intenso tra Viale dell Obelisco e Piazzale Flaminio in direzione Piazzale Flaminio",
-   "tipo": "code",
-   "quando": "2026-12-26T11:51:00Z",
-   "lat": 41.9110034,
-   "lon": 12.4805539,
-   "da": "Viale dell Obelisco",
-   "lat2": 41.9119122,
-   "lon2": 12.4762263,
-   "a": "Piazzale Flaminio",
-   "indicativo": true,
-   "km": 0.4,
-   "dirlat": 41.9119122,
-   "dirlon": 12.4762263,
-   "dir": "Piazzale Flaminio"
-  },
-  {
-   "id": "acc7f2c38dd1d9c9",
-   "strada": "SS49 Della Pusteria",
-   "testo": "code a tratti causa traffico intenso tra Incrocio Bressanone - SS12 Dell abetone E Del Brennero e Incrocio Rio Pusteria in direzione Incrocio Prato Alla Drava/Confine Con L austria",
-   "tipo": "code",
-   "quando": "2026-12-26T11:47:00Z",
-   "lat2": 46.8339065,
-   "lon2": 11.6656657,
-   "a": "Rio Pusteria",
-   "indicativo": true
-  },
-  {
-   "id": "18781bc52e67af9c",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 12:45 del 26 dicembre 2026 tra Svincolo Forli e Svincolo Faenza in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-26T11:47:00Z",
-   "lat": 44.2508,
-   "lon": 12.09554,
-   "da": "Forli",
-   "lat2": 44.32394,
-   "lon2": 11.90469,
-   "a": "Faenza",
-   "km": 20.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "32b7d16a2738f3fa",
-   "strada": "Tangenziale Est (RM)",
-   "testo": "traffico rallentato causa riduzione di carreggiata tra Incrocio Uscita Corso di Francia e Incrocio Galleria Giovanni XXIII in direzione Incrocio Piazzale degli Eroi",
-   "tipo": "code",
-   "quando": "2026-12-26T11:45:00Z",
-   "lat": 45.07154,
-   "lon": 7.54604,
-   "da": "Corso di Francia"
-  },
-  {
    "id": "bc10f80b8df58b43",
    "strada": "A5 Raccordo A4",
    "testo": "code a tratti per 2 km tra 3,625 km prima di Allacciamento A4 Torino-Trieste e 9,93 km dopo Svincolo Albiano in direzione Allacciamento A5 Torino-Courmayeur",
@@ -437,36 +397,6 @@
    "dirlat": 45.8316548,
    "dirlon": 6.9461565,
    "dir": "Courmayeur"
-  },
-  {
-   "id": "c75a313ee9bf2489",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "code causa viabilità esterna non riceve dalle 12:41 del 26 dicembre 2026 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
-   "tipo": "code",
-   "quando": "2026-12-26T11:42:00Z",
-   "lat": 41.83646,
-   "lon": 12.64376,
-   "da": "Torrenova",
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
-  },
-  {
-   "id": "c9df38b98cc77402",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code a tratti causa traffico intenso dalle 12:38 del 26 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
-   "tipo": "code",
-   "quando": "2026-12-26T11:39:00Z",
-   "lat": 42.38209,
-   "lon": 12.47111,
-   "da": "Magliano Sabina",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 15.1,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "0d80f6b1ca15083b",
@@ -493,40 +423,6 @@
    "dir": "Savona"
   },
   {
-   "id": "f4c5c57c6afae769",
-   "strada": "Roma Via Prenestina",
-   "testo": "incidente traffico rallentato a Via Eboli",
-   "tipo": "incidente",
-   "quando": "2026-12-26T11:31:00Z"
-  },
-  {
-   "id": "206ecde7ee851be5",
-   "strada": "SS1 Via Aurelia",
-   "testo": "uscita chiusa causa incidente a Incrocio Aranova in direzione Fregene",
-   "tipo": "chiusura",
-   "quando": "2026-12-26T11:30:00Z",
-   "lat": 41.91808,
-   "lon": 12.23792,
-   "da": "Aranova",
-   "dirlat": 41.8531033,
-   "dirlon": 12.1933898,
-   "dir": "Fregene"
-  },
-  {
-   "id": "f52d68b1d38d323a",
-   "strada": "SS49 Della Pusteria",
-   "testo": "code a tratti causa traffico intenso tra Incrocio Vandoies Di Sopra e Incrocio Bressanone - SS12 Dell abetone E Del Brennero in direzione Bressanone",
-   "tipo": "code",
-   "quando": "2026-12-26T11:25:00Z",
-   "lat": 46.8131427,
-   "lon": 11.755254,
-   "da": "Vandoies Di Sopra",
-   "indicativo": true,
-   "dirlat": 46.716413,
-   "dirlon": 11.657792,
-   "dir": "Bressanone"
-  },
-  {
    "id": "125d563ad261ee05",
    "strada": "A31 della Valdastico",
    "testo": "nebbia tra Allacciamento Badia Polesine e Svincolo Santa Margherita d Adige",
@@ -539,13 +435,6 @@
    "lon2": 11.5514,
    "a": "Santa Margherita d Adige",
    "km": 20.6
-  },
-  {
-   "id": "3dbe2eea18702f32",
-   "strada": "A4 Brescia-Padova",
-   "testo": "code causa traffico intenso a Castelnuovo",
-   "tipo": "code",
-   "quando": "2026-12-26T11:21:00Z"
   },
   {
    "id": "5b537b17ce636776",
@@ -603,13 +492,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "989edf89690c8931",
-   "strada": "Roma Via 4 Novembre",
-   "testo": "incidente traffico rallentato a Via della Pilotta",
-   "tipo": "incidente",
-   "quando": "2026-12-26T10:48:00Z"
   },
   {
    "id": "e5776adea979e9fa",
@@ -706,34 +588,6 @@
    "dirlat": 44.238366,
    "dirlon": 9.6912326,
    "dir": "La Spezia"
-  },
-  {
-   "id": "31316592ac99dcfd",
-   "strada": "Roma Via degli Orafi",
-   "testo": "incidente traffico rallentato a Via Casilina",
-   "tipo": "incidente",
-   "quando": "2026-12-26T10:18:00Z"
-  },
-  {
-   "id": "c7d1006561f9f74a",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "tratto chiuso causa caduta massi tra 359 m dopo Incrocio Cimaganda e 1,12 km prima di Incrocio Pianazzo - SS36 Diramazione Per Madesimo",
-   "tipo": "chiusura",
-   "quando": "2026-12-26T09:12:00Z",
-   "lat": 46.371186,
-   "lon": 9.3589541,
-   "da": "Cimaganda",
-   "indicativo": true
-  },
-  {
-   "id": "652f46d3660d1864",
-   "strada": "SS76 Della Val D esino",
-   "testo": "riduzione di carreggiata causa incidente precedente tra Aeroporto e Incrocio A14 Ancona Nord - Bo-Ta",
-   "tipo": "incidente",
-   "quando": "2026-12-26T09:12:00Z",
-   "lat": 43.5941,
-   "lon": 13.35155,
-   "da": "Aeroporto"
   },
   {
    "id": "a329b261aad13d93",
@@ -1199,6 +1053,173 @@
    "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 17:30 del 31 gennaio 2027 tra Incrocio SP456-Rossiglione e Incrocio SP79-Tiglieto",
    "tipo": "lavori",
    "quando": "2026-12-24T13:13:00Z"
+  },
+  {
+   "id": "7e22989cf97d539d",
+   "strada": "SP107 Via Cà Nova",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 15 febbraio 2027 alle 17:30 del 5 marzo 2027 tra Via Roma e Via Madonnetta",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:10:00Z",
+   "lat": 41.84023,
+   "lon": 12.45605,
+   "da": "Via Roma",
+   "lat2": 45.4036212,
+   "lon2": 11.8748947,
+   "a": "Via Madonnetta",
+   "indicativo": true,
+   "km": 478.8
+  },
+  {
+   "id": "81845bf665db567f",
+   "strada": "SP107 Via Cà Nova",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 1 alle 17:00 del 12 febbraio 2027 tra Via Roma e Via Madonnetta",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:06:00Z",
+   "lat": 41.84023,
+   "lon": 12.45605,
+   "da": "Via Roma",
+   "lat2": 45.4036212,
+   "lon2": 11.8748947,
+   "a": "Via Madonnetta",
+   "indicativo": true,
+   "km": 478.8
+  },
+  {
+   "id": "84eec6f029f9eb95",
+   "strada": "Venezia Via Dante Alighieri in Mestre",
+   "testo": "lavori dalle 09:00 del 28 dicembre 2026 alle 19:00 del 17 gennaio 2027 a Via Sernaglia in Mestre",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:05:00Z"
+  },
+  {
+   "id": "903cee5fa06e75da",
+   "strada": "SP107",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 16:30 del 29 gennaio 2027 tra Strada Provinciale 19 Dorsale dei Berici e Via Palma",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:02:00Z",
+   "lat2": 40.4699317,
+   "lon2": 17.250665,
+   "a": "Via Palma",
+   "indicativo": true
+  },
+  {
+   "id": "d7aa2862645ee390",
+   "strada": "Pistoia Via di Bargi",
+   "testo": "strada chiusa causa lavori dalle 08:00 alle 18:00 del 13 gennaio 2027 tra Via di Montebuono e Via dell Arcale",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T12:55:00Z",
+   "lat": 43.9152344,
+   "lon": 10.8836283,
+   "da": "Via di Montebuono",
+   "lat2": 43.9192818,
+   "lon2": 10.8888723,
+   "a": "Via dell Arcale",
+   "indicativo": true,
+   "km": 0.7
+  },
+  {
+   "id": "8389bcfe523f3320",
+   "strada": "Pistoia Via di Bargi",
+   "testo": "strada chiusa causa lavori dalle 08:00 alle 18:00 del 14 gennaio 2027 tra Via di Montebuono e Via di Collina",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T12:53:00Z",
+   "lat": 43.9152344,
+   "lon": 10.8836283,
+   "da": "Via di Montebuono",
+   "lat2": 43.9060355,
+   "lon2": 10.8829532,
+   "a": "Via di Collina",
+   "indicativo": true,
+   "km": 1.2
+  },
+  {
+   "id": "3df1fc4109957c30",
+   "strada": "Roma Piazza Damiano Sauli",
+   "testo": "strada chiusa causa manifestazione dalle 07:00 alle 23:59 del 27 dicembre 2026 a Piazza Damiano Sauli in direzione Via Daniele Comboni",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T12:37:00Z"
+  },
+  {
+   "id": "e3a272c301533b43",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 28 dicembre 2026 alle 23:59 del 14 marzo 2027 a Allacciamento Fisciano - A30-RA02",
+   "tipo": "lavori",
+   "quando": "2026-12-24T12:30:00Z"
+  },
+  {
+   "id": "192033cac2aa1d43",
+   "strada": "Firenze Via dei Neri",
+   "testo": "strada chiusa causa lavori dalle 09:00 alle 13:00 del 30 dicembre 2026 tra Via dei Rustici e Via delle Brache",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:21:00Z",
+   "lat": 43.7685538,
+   "lon": 11.2588318,
+   "da": "Via dei Rustici",
+   "lat2": 43.7682689,
+   "lon2": 11.2592799,
+   "a": "Via delle Brache",
+   "indicativo": true,
+   "km": 0.1
+  },
+  {
+   "id": "fea4f889215dc909",
+   "strada": "Firenze Via de  Federighi",
+   "testo": "Firenze Via de Federighi strada chiusa causa lavori dalle 09:00 del 13 alle 17:30 del 14 gennaio 2027 tra Via della Vigna Nuova e Via dei Palchetti",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:20:00Z",
+   "lat": 43.7712147,
+   "lon": 11.2497465,
+   "da": "Via della Vigna Nuova",
+   "lat2": 43.771578,
+   "lon2": 11.2492871,
+   "a": "Via dei Palchetti",
+   "indicativo": true,
+   "km": 0.1
+  },
+  {
+   "id": "4bc3a5710b1b9dd9",
+   "strada": "Firenze Via Faentina",
+   "testo": "strada chiusa causa lavori dalle 09:00 del 11 alle 17:00 del 16 gennaio 2027 tra Ponte Rosso e Largo Adone Zoli",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:20:00Z",
+   "lat": 43.7861921,
+   "lon": 11.2622994,
+   "da": "Ponte Rosso",
+   "lat2": 43.7853961,
+   "lon2": 11.2638194,
+   "a": "Largo Adone Zoli",
+   "indicativo": true,
+   "km": 0.2
+  },
+  {
+   "id": "36ce0b3acbfcc704",
+   "strada": "Firenze Via Giardino della Bizzarria",
+   "testo": "strada chiusa causa lavori dalle 09:00 del 23 gennaio 2026 alle 23:59 del 28 febbraio 2027 tra Via della Torre degli Agli e Piazza Valdelsa",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:17:00Z",
+   "lat": 43.794837,
+   "lon": 11.2199284,
+   "da": "Via della Torre degli Agli",
+   "lat2": 43.7962268,
+   "lon2": 11.2174682,
+   "a": "Piazza Valdelsa",
+   "indicativo": true,
+   "km": 0.3
+  },
+  {
+   "id": "31b0ffd690b0ee56",
+   "strada": "Firenze Via del Ponte Rosso",
+   "testo": "strada chiusa causa lavori dalle 09:00 del 11 alle 17:00 del 16 gennaio 2027 tra Via Mafalda di Savoia e Via Faentina",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T11:16:00Z",
+   "lat": 43.7862361,
+   "lon": 11.2634087,
+   "da": "Via Mafalda di Savoia",
+   "lat2": 43.8395281,
+   "lon2": 11.3175857,
+   "a": "Via Faentina",
+   "indicativo": true,
+   "km": 8.8
   },
   {
    "id": "aspi557381",
