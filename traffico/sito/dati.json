@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T04:48+00:00",
+ "aggiornato": "2026-12-26T05:03+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,64 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "288d6c0d3bbf5a0a",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "veicolo in avaria a Svincolo SS.412 Della Val Tidone: Pavia-Opera in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-26T05:03:00Z"
+  },
+  {
+   "id": "11bc5f590f62ab46",
+   "strada": "SS301 Del Foscagno",
+   "testo": "mezzi spargisale in azione tra Incrocio Bormio - SS38 Dello Stelvio e 567 m prima di Incrocio Passo Del Foscagno",
+   "tipo": "altro",
+   "quando": "2026-12-26T04:59:00Z"
+  },
+  {
+   "id": "de36307d0e2d16ef",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "perdita di carico dalle 05:57 del 26 dicembre 2026 tra Svincolo Romagnano Sesia-Ghemme e Allacciamento A4 Torino-Trieste in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-12-26T04:58:00Z",
+   "lat": 45.60347,
+   "lon": 8.40368,
+   "da": "Romagnano Sesia-Ghemme",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "3670740d742f7b39",
+   "strada": "A1 Firenze-Roma",
+   "testo": "ripristino incidente dalle 05:56 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
+   "tipo": "incidente",
+   "quando": "2026-12-26T04:57:00Z",
+   "lat": 43.21152,
+   "lon": 11.8068,
+   "da": "Valdichiana",
+   "lat2": 43.32558,
+   "lon2": 11.76204,
+   "a": "Monte San Savino",
+   "km": 15.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "10085bd5f9156bab",
+   "strada": "A24 Roma-Teramo",
+   "testo": "mezzi spargisale in azione dalle 05:51 del 26 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo L aquila Est",
+   "tipo": "altro",
+   "quando": "2026-12-26T04:53:00Z",
+   "lat": 42.17292,
+   "lon": 13.28013,
+   "da": "Valle Del Salto",
+   "lat2": 42.35222,
+   "lon2": 13.42862,
+   "a": "L aquila Est",
+   "km": 28.1
+  },
   {
    "id": "977f0b2ef7dbf343",
    "strada": "SS586 Della Valle Dell aveto",
@@ -47,24 +105,6 @@
    "lat2": 41.79584,
    "lon2": 14.09644,
    "a": "Castel Di Sangro"
-  },
-  {
-   "id": "4408bf4818bc471b",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "animali sulla strada dalle 05:36 del 26 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-26T04:41:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 43.3197151,
-   "lon2": 13.1301735,
-   "a": "Castel S.Pietro",
-   "indicativo": true,
-   "km": 225.0,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "d04f571502400f74",
@@ -145,23 +185,6 @@
    "km": 33.4
   },
   {
-   "id": "94eadfab868f1c22",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo in avaria tra Svincolo Casei Gerola e Svincolo Gropello Cairoli in direzione Svincolo Milano",
-   "tipo": "altro",
-   "quando": "2026-12-26T04:04:00Z",
-   "lat": 45.01638,
-   "lon": 8.92525,
-   "da": "Casei Gerola",
-   "lat2": 45.173,
-   "lon2": 9.00385,
-   "a": "Gropello Cairoli",
-   "km": 22.2,
-   "dirlat": 45.5078528,
-   "dirlon": 9.1303007,
-   "dir": "Svincolo Milano"
-  },
-  {
    "id": "f92801495a092af5",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia a banchi tra Svincolo Asti Est - E74 - A33 Cuneo e Allacciamento A21-A1",
@@ -185,23 +208,6 @@
    "lon": 7.2342717,
    "da": "Cerisey - SS27",
    "indicativo": true
-  },
-  {
-   "id": "33bb41c480bdb639",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 04:35 del 26 dicembre 2026 tra Svincolo Lacedonia e Svincolo Candela in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-26T03:40:00Z",
-   "lat": 41.08162,
-   "lon": 15.3585,
-   "da": "Lacedonia",
-   "lat2": 41.15044,
-   "lon2": 15.52224,
-   "a": "Candela",
-   "km": 18.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "a37ce32da0023f00",
@@ -247,23 +253,6 @@
    "testo": "neve tra Incrocio Roccaraso - SS17 Dell app. Abr. E App. Sann. e 10,384 km prima di Incrocio Palena",
    "tipo": "meteo",
    "quando": "2026-12-26T03:23:00Z"
-  },
-  {
-   "id": "982cfb95c42b49c3",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico rallentato causa veicolo in fiamme dalle 03:53 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
-   "tipo": "code",
-   "quando": "2026-12-26T03:19:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 15.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "c9d3fc483cd01ebe",
@@ -1193,13 +1182,6 @@
    "testo": "strada chiusa causa manifestazione dalle 07:00 alle 23:59 del 27 dicembre 2026 a Piazza Damiano Sauli in direzione Via Daniele Comboni",
    "tipo": "chiusura",
    "quando": "2026-12-24T12:37:00Z"
-  },
-  {
-   "id": "e3a272c301533b43",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 28 dicembre 2026 alle 23:59 del 14 marzo 2027 a Allacciamento Fisciano - A30-RA02",
-   "tipo": "lavori",
-   "quando": "2026-12-24T12:30:00Z"
   },
   {
    "id": "aspi557381",
