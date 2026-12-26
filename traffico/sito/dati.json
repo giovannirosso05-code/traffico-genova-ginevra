@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T02:03+00:00",
+ "aggiornato": "2026-12-26T02:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,41 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "c19d89443862301c",
+   "strada": "A1 Firenze-Roma",
+   "testo": "traffico bloccato causa veicolo in fiamme dalle 02:15 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-26T02:15:00Z",
+   "lat": 43.21152,
+   "lon": 11.8068,
+   "da": "Valdichiana",
+   "lat2": 43.32558,
+   "lon2": 11.76204,
+   "a": "Monte San Savino",
+   "km": 15.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "340f81ba46d4925b",
+   "strada": "SS650 Di Fondo Valle Trigno",
+   "testo": "mezzi spargisale in azione tra Incrocio Isernia - SS17 Dell app. Abr. E App. Sann. e 1,161 km prima di Incrocio S.Giovanni Lipioni",
+   "tipo": "altro",
+   "quando": "2026-12-26T02:11:00Z",
+   "lat2": 41.8428544,
+   "lon2": 14.5617344,
+   "a": "S.Giovanni Lipioni",
+   "indicativo": true
+  },
+  {
+   "id": "494366b8f5698255",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 27 m dopo Incrocio Ponte Zittola - SS83 Marsicana e 2,927 km prima di Incrocio Isernia (tangenziale)",
+   "tipo": "altro",
+   "quando": "2026-12-26T02:11:00Z"
+  },
   {
    "id": "5fc6fb3c2eb9779b",
    "strada": "A1 Firenze-Roma",
@@ -70,23 +105,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "319c185fd6136916",
-   "strada": "A1 Firenze-Roma",
-   "testo": "fumo causa veicolo in fiamme dalle 02:17 del 26 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-26T01:51:00Z",
-   "lat": 43.32558,
-   "lon": 11.76204,
-   "da": "Monte San Savino",
-   "lat2": 43.21152,
-   "lon2": 11.8068,
-   "a": "Valdichiana",
-   "km": 15.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "9108bb681025412e",
    "strada": "A1 Firenze-Roma",
    "testo": "code causa veicolo in fiamme dalle 02:44 del 26 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana in direzione Roma",
@@ -104,9 +122,9 @@
    "dir": "Roma"
   },
   {
-   "id": "f1e9a6ec5932898a",
+   "id": "319c185fd6136916",
    "strada": "A1 Firenze-Roma",
-   "testo": "traffico bloccato causa veicolo in fiamme dalle 02:15 del 26 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana",
+   "testo": "fumo causa veicolo in fiamme dalle 02:17 del 26 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana in direzione Roma",
    "tipo": "altro",
    "quando": "2026-12-26T01:51:00Z",
    "lat": 43.32558,
@@ -115,7 +133,10 @@
    "lat2": 43.21152,
    "lon2": 11.8068,
    "a": "Valdichiana",
-   "km": 15.8
+   "km": 15.8,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
   },
   {
    "id": "a715037238f1c636",
@@ -1153,32 +1174,6 @@
    "testo": "manifestazione dalle 15:00 del 1 gennaio 2027 a Via del Corso in direzione Via del Corso",
    "tipo": "altro",
    "quando": "2026-12-24T14:46:00Z"
-  },
-  {
-   "id": "bf7d292cb73100c2",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 10,7 km dopo Svincolo Altare e 1,944 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
-   "tipo": "lavori",
-   "quando": "2026-12-24T14:45:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
-   "id": "d7ae6b798b63d5fc",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 1,284 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2026-12-24T14:45:00Z",
-   "lat2": 44.34516,
-   "lon2": 8.32298,
-   "a": "Altare",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "aspi557381",
