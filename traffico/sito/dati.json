@@ -1,13 +1,118 @@
 {
- "aggiornato": "2026-12-26T02:48+00:00",
+ "aggiornato": "2026-12-26T03:03+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (247 cantieri)",
+  "Autostrade (cantieri)": "ok (248 cantieri)",
   "Francia": "ok (211 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "197bf05a9ad06f81",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa ripristino incidente dalle 03:53 del 26 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Valdichiana in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T03:01:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 29.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "17d52f5659919ec0",
+   "strada": "SS16 Adriatica",
+   "testo": "materiali dispersi a Incrocio S.Vito Marina",
+   "tipo": "altro",
+   "quando": "2026-12-26T02:59:00Z"
+  },
+  {
+   "id": "cb4ed445731fcb4e",
+   "strada": "SS83 Marsicana",
+   "testo": "neve tra 839 m dopo Incrocio Gioia Dei Marsi e 1,22 km prima di Incrocio Alfedena",
+   "tipo": "meteo",
+   "quando": "2026-12-26T02:57:00Z",
+   "lat": 42.3550585,
+   "lon": 13.3901736,
+   "da": "Gioia Dei Marsi",
+   "indicativo": true
+  },
+  {
+   "id": "57510983193978cd",
+   "strada": "SS24 Del Monginevro",
+   "testo": "mezzi spargisale in azione tra 405 m dopo Incrocio Ponte Ventoso - SS335 Diramazione Di Bardonecchia e Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2026-12-26T02:55:00Z"
+  },
+  {
+   "id": "982cfb95c42b49c3",
+   "strada": "A1 Firenze-Roma",
+   "testo": "traffico rallentato causa veicolo in fiamme dalle 03:53 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
+   "tipo": "code",
+   "quando": "2026-12-26T02:54:00Z",
+   "lat": 43.21152,
+   "lon": 11.8068,
+   "da": "Valdichiana",
+   "lat2": 43.32558,
+   "lon2": 11.76204,
+   "a": "Monte San Savino",
+   "km": 15.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "ead57192354cacf2",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "neve tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
+   "tipo": "meteo",
+   "quando": "2026-12-26T02:53:00Z"
+  },
+  {
+   "id": "922fbfe0bd7eb65f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "ripristino incidente causa veicolo in fiamme dalle 03:51 del 26 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Valdichiana in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T02:52:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 29.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "f10b284b17373c79",
+   "strada": "SS554 Cagliaritana",
+   "testo": "traffico rallentato causa incidente a Incrocio Quartucciu - SS125 Orientale Sarda",
+   "tipo": "incidente",
+   "quando": "2026-12-26T02:51:00Z"
+  },
+  {
+   "id": "039a5c6569344d48",
+   "strada": "SS83 Marsicana",
+   "testo": "traffico bloccato causa presenza di alberi sulla carreggiata tra 2,998 km dopo Incrocio Pescina e 390 m prima di Incrocio Venere Di Pescina",
+   "tipo": "altro",
+   "quando": "2026-12-26T02:49:00Z",
+   "lat": 42.04025,
+   "lon": 13.6581,
+   "da": "Pescina",
+   "lat2": 41.9903934,
+   "lon2": 13.6451615,
+   "a": "Venere Di Pescina",
+   "indicativo": true,
+   "km": 6.8
+  },
   {
    "id": "340f81ba46d4925b",
    "strada": "SS650 Di Fondo Valle Trigno",
@@ -28,23 +133,6 @@
    "lat2": 40.07448,
    "lon2": 15.86059,
    "a": "Lauria Nord"
-  },
-  {
-   "id": "d46eb8d2c0128e4d",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa veicolo in fiamme dalle 02:44 del 26 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Monte San Savino in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-12-26T02:42:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 45.0,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "ab054b74e12c75b8",
@@ -220,23 +308,6 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
-  },
-  {
-   "id": "c19d89443862301c",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico bloccato causa veicolo in fiamme dalle 02:15 del 26 dicembre 2026 tra Svincolo Valdichiana e Svincolo Monte San Savino in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-26T02:15:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.32558,
-   "lon2": 11.76204,
-   "a": "Monte San Savino",
-   "km": 15.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "340f81ba46d4925b",
@@ -474,13 +545,6 @@
    "lat2": 41.79584,
    "lon2": 14.09644,
    "a": "Castel Di Sangro"
-  },
-  {
-   "id": "977b30bccf557d27",
-   "strada": "SS16 Adriatica",
-   "testo": "corsia chiusa causa materiali dispersi a Incrocio S.Vito Marina",
-   "tipo": "chiusura",
-   "quando": "2026-12-26T00:53:00Z"
   },
   {
    "id": "6d1707df2bae8d33",
@@ -1101,72 +1165,6 @@
    "testo": "senso unico alternato causa lavori dalle 23:00 del 10 gennaio 2027 alle 17:00 del 11 agosto 2027 tra galleria artificiale Gabil Gabel e .",
    "tipo": "lavori",
    "quando": "2026-12-24T13:56:00Z"
-  },
-  {
-   "id": "a2e8e8393c7657ec",
-   "strada": "SS189 Della Valle Dei Platani",
-   "testo": "riduzione di carreggiata causa lavori dalle 00:01 del 29 dicembre 2026 alle 23:00 del 28 febbraio 2027 tra Incrocio Manganaro - SS121 Catanese e Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:49:00Z"
-  },
-  {
-   "id": "14dbb4d72a8fab69",
-   "strada": "SS189 Della Valle Dei Platani",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 31 agosto alle 23:59 del 28 dicembre 2026 a Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:48:00Z"
-  },
-  {
-   "id": "cf5001f60615a7fb",
-   "strada": "SS190 Delle Solfare",
-   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 7 alle 17:00 del 23 gennaio 2027 tra Incrocio Butera e Incrocio Lago Di Disueri",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:43:00Z",
-   "lat": 37.1863903,
-   "lon": 14.1862717,
-   "da": "Butera",
-   "indicativo": true
-  },
-  {
-   "id": "238e8f7baec2c25d",
-   "strada": "SS624 Palermo-Sciacca",
-   "testo": "divieto di circolazione dei mezzi con peso superiore a 26 tonnellate, riduzione di carreggiata causa lavori di manutenzione dalle 20:00 del 24 dicembre 2026 alle 23:59 del 7 gennaio 2027 tra Incrocio Giacalone e Incrocio S.Cipirello",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:41:00Z",
-   "lat": 38.01786,
-   "lon": 13.24755,
-   "da": "Giacalone",
-   "lat2": 37.96296,
-   "lon2": 13.1753795,
-   "a": "S.Cipirello",
-   "indicativo": true,
-   "km": 10.5
-  },
-  {
-   "id": "ffd3b724c78e8057",
-   "strada": "SP34(TN) SS239-Villa Rendena-SS421-Tavodo",
-   "testo": "senso unico alternato causa lavori dalle 08:00 del 24 alle 17:00 del 28 dicembre 2026 tra Incrocio SP34dir-Seo e Incrocio SS421-Tavodo",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:28:00Z",
-   "lat": 46.0561315,
-   "lon": 10.8704377,
-   "da": "SP34dir-Seo",
-   "indicativo": true
-  },
-  {
-   "id": "de86ff1ede1062df",
-   "strada": "SP241 Strada Riccomassimo",
-   "testo": "tratto chiuso causa lavori dalle 17:00 del 24 dicembre 2026 alle 23:59 del 8 gennaio 2027 tra Via San Carlo Borromeo e Via al Ruch",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T13:25:00Z",
-   "lat": 45.5333425,
-   "lon": 10.5137203,
-   "da": "Via San Carlo Borromeo",
-   "lat2": 45.8299577,
-   "lon2": 10.5037417,
-   "a": "Via al Ruch",
-   "indicativo": true,
-   "km": 39.6
   },
   {
    "id": "aspi557381",
@@ -5567,6 +5565,27 @@
    "dirlat": 45.3222859,
    "dirlon": 8.4063736,
    "dir": "Entrambe"
+  },
+  {
+   "id": "aspi561492",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Chiusi-Chianciano - Valdichiana (dal km 387.0 al km 385.4) in direzione Milano: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 26/12 03:48 al 26/12 11:48",
+   "tipo": "lavori",
+   "inizio": "2026-12-26T02:48+00:00",
+   "fine": "2026-12-26T10:48+00:00",
+   "corsie": "corsia unica",
+   "lat": 43.1989808687238,
+   "lon": 11.8181918572834,
+   "da": "Chiusi-Chianciano - Valdichiana",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.2120018177265,
+   "lon2": 11.808934793739,
+   "km": 1.6,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi843799",
