@@ -1,13 +1,107 @@
 {
- "aggiornato": "2026-12-26T21:57+00:00",
+ "aggiornato": "2026-12-26T22:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (243 cantieri)",
-  "Francia": "ok (225 eventi)",
+  "Francia": "ok (224 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ac40360d775ae445",
+   "strada": "SS457 Di Moncalvo",
+   "testo": "mezzi spargisale in azione tra Incrocio Casale Monferrato - SS31 Del Monferrato e 346 m prima di Incrocio Tangenziale Di Asti",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:11:00Z",
+   "lat": 45.1606457,
+   "lon": 8.4586826,
+   "da": "Casale Monferrato - SS31 Del Monferrato",
+   "lat2": 44.9124518,
+   "lon2": 8.2431418,
+   "a": "Tangenziale Di Asti",
+   "indicativo": true,
+   "km": 38.9
+  },
+  {
+   "id": "da6ec10da6fea3fc",
+   "strada": "T4-TRF Fre Traforo Del Frejus",
+   "testo": "galleria chiusa causa prove tecniche dalle 23:10 del 26 dicembre 2026 tra Galleria Inzio Traforo - versante Italiano e Galleria Inzio Traforo - versante Francese",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T22:10:00Z"
+  },
+  {
+   "id": "634a055a8c63c5fd",
+   "strada": "SS596dir Diramazione Dei Cairoli",
+   "testo": "mezzi spargisale in azione tra 6,478 km dopo Incrocio Cozzo e 842 m prima di Incrocio Casale Monferrato - SS31 Del Monferrato",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:09:00Z"
+  },
+  {
+   "id": "2dff9a29c7f6f7bb",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 23:06 del 26 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-26T22:07:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 42.71551,
+   "lon2": 12.14887,
+   "a": "Orvieto",
+   "km": 25.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "44249981656c695d",
+   "strada": "SS341 Gallaratese",
+   "testo": "mezzi spargisale in azione tra 8,946 km dopo Incrocio SS527 Bustese/Busto Arsizio/Lonate e 18,812 km prima di Incrocio Gallarate - SS336 Dell Aeroporto Della Malpensa",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:05:00Z"
+  },
+  {
+   "id": "e9cf6c810a5fa76b",
+   "strada": "SS596 Dei Cairoli",
+   "testo": "mezzi spargisale in azione tra 1,938 km dopo Incrocio Palestro e 141 m prima di Incrocio Vercelli - SS11 Padana Superiore",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:05:00Z",
+   "lat": 45.4716297,
+   "lon": 9.2021428,
+   "da": "Palestro",
+   "indicativo": true
+  },
+  {
+   "id": "869740b90dd2f595",
+   "strada": "SS11 Padana Superiore",
+   "testo": "mezzi spargisale in azione tra 44,22 km dopo Incrocio Rondissone e 3,168 km prima di Incrocio Ponte Nuovo Di Magenta",
+   "tipo": "altro",
+   "quando": "2026-12-26T22:03:00Z",
+   "lat": 45.23373,
+   "lon": 7.94836,
+   "da": "Rondissone"
+  },
+  {
+   "id": "147cd630dfb06c24",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Asti Ovest e Allacciamento A1-A21 Brescia",
+   "tipo": "meteo",
+   "quando": "2026-12-26T21:59:00Z",
+   "lat": 44.90985,
+   "lon": 8.17856,
+   "da": "Asti Ovest"
+  },
+  {
+   "id": "88b8fe4fb7d5ba1f",
+   "strada": "A24 Roma-Teramo",
+   "testo": "animali sulla strada dalle 22:53 del 26 dicembre 2026 a Svincolo Assergi",
+   "tipo": "altro",
+   "quando": "2026-12-26T21:58:00Z",
+   "lat": 42.4195,
+   "lon": 13.50895,
+   "da": "Assergi"
+  },
   {
    "id": "04f0ef50d860a9d2",
    "strada": "A2 Autostrada del Mediterraneo",
@@ -21,33 +115,6 @@
    "lon2": 16.25635,
    "a": "Frascineto",
    "km": 41.8
-  },
-  {
-   "id": "57b73575d6b94ff4",
-   "strada": "A1 Firenze-Roma",
-   "testo": "animali sulla strada dalle 22:47 del 26 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Nord in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-26T21:55:00Z",
-   "lat": 41.97093,
-   "lon": 12.69643,
-   "da": "Guidonia - Montecelio",
-   "lat2": 42.16898,
-   "lon2": 12.61242,
-   "a": "Roma Nord",
-   "km": 27.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "88b8fe4fb7d5ba1f",
-   "strada": "A24 Roma-Teramo",
-   "testo": "animali sulla strada dalle 22:53 del 26 dicembre 2026 a Svincolo Assergi",
-   "tipo": "altro",
-   "quando": "2026-12-26T21:55:00Z",
-   "lat": 42.4195,
-   "lon": 13.50895,
-   "da": "Assergi"
   },
   {
    "id": "51a6fcd718faaef5",
@@ -97,21 +164,6 @@
    "dirlat": 45.8316548,
    "dirlon": 6.9461565,
    "dir": "Courmayeur"
-  },
-  {
-   "id": "e94b608333b18221",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Voghera e Svincolo Castel S.Giovanni",
-   "tipo": "meteo",
-   "quando": "2026-12-26T21:43:00Z",
-   "lat": 45.00098,
-   "lon": 8.97321,
-   "da": "Voghera",
-   "lat2": 45.0590671,
-   "lon2": 9.4341783,
-   "a": "Castel S.Giovanni",
-   "indicativo": true,
-   "km": 44.2
   },
   {
    "id": "2c60ee804608b1b9",
@@ -177,24 +229,6 @@
    "quando": "2026-12-26T21:41:00Z"
   },
   {
-   "id": "36a1f97c9f8d59e9",
-   "strada": "A25 Torano-Pescara",
-   "testo": "personale su strada causa rimozione ostacolo dalle 22:38 del 26 dicembre 2026 tra Svincolo Pescara-Villanova e Svincolo Chieti-Pescara-Raccordo Ch-Pe in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-26T21:40:00Z",
-   "lat": 42.4055626,
-   "lon": 14.1405521,
-   "da": "Pescara-Villanova",
-   "lat2": 42.4280234,
-   "lon2": 14.1766397,
-   "a": "Chieti-Pescara-Raccordo Ch-Pe",
-   "indicativo": true,
-   "km": 4.6,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "0189771e9432900c",
    "strada": "SS523 Del Colle Di Cento Croci",
    "testo": "mezzi spargisale in azione tra 10,346 km dopo Incrocio Roccaprebalza e 13,881 km prima di Incrocio Passo Di Cento Croci",
@@ -208,13 +242,6 @@
    "a": "Passo Di Cento Croci",
    "indicativo": true,
    "km": 34.8
-  },
-  {
-   "id": "8113984c60b5ab9b",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 22:15 del 26 dicembre 2026 a Svincolo Sesto San Giovanni-Viale Zara in direzione da Torino",
-   "tipo": "altro",
-   "quando": "2026-12-26T21:33:00Z"
   },
   {
    "id": "3d66fcb1ce8e2f4b",
@@ -292,24 +319,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "c880d323675ef41d",
-   "strada": "A25 Torano-Pescara",
-   "testo": "perdita di carico causa incidente dalle 22:10 del 26 dicembre 2026 tra Svincolo Pescara-Villanova e Svincolo Chieti-Pescara-Raccordo Ch-Pe in direzione autostrada Roma-Teramo",
-   "tipo": "incidente",
-   "quando": "2026-12-26T21:12:00Z",
-   "lat": 42.4055626,
-   "lon": 14.1405521,
-   "da": "Pescara-Villanova",
-   "lat2": 42.4280234,
-   "lon2": 14.1766397,
-   "a": "Chieti-Pescara-Raccordo Ch-Pe",
-   "indicativo": true,
-   "km": 4.6,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "20114ebd3831926d",
@@ -515,13 +524,6 @@
    "quando": "2026-12-26T20:53:00Z"
   },
   {
-   "id": "213877189a5080b7",
-   "strada": "SS3 Via Flaminia",
-   "testo": "mezzi spargisale in azione tra 1,908 km dopo Incrocio Casello Magliano Sabina A1 Milano-Napoli e 11,004 km prima di Incrocio Colle Licino - Raccordo Terni-Orte",
-   "tipo": "altro",
-   "quando": "2026-12-26T20:53:00Z"
-  },
-  {
    "id": "d3a9c682fcfd4dbc",
    "strada": "A21 Torino-Brescia",
    "testo": "veicolo in avaria a Allacciamento A4 Torino-Trieste in direzione Torino",
@@ -541,19 +543,6 @@
    "lon2": 15.3598,
    "a": "Poggio Imperiale",
    "km": 82.0
-  },
-  {
-   "id": "36f1f000bd4d6f6f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 21:44 del 26 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Guidonia - Montecelio in direzione Firenze",
-   "tipo": "incidente",
-   "quando": "2026-12-26T20:48:00Z",
-   "lat2": 41.97093,
-   "lon2": 12.69643,
-   "a": "Guidonia - Montecelio",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "e1f85f0726b41c7c",
@@ -578,35 +567,6 @@
    "lat": 45.23852,
    "lon": 7.96116,
    "da": "Rondissone"
-  },
-  {
-   "id": "522f1eb26caafa22",
-   "strada": "A25 Torano-Pescara",
-   "testo": "incidente dalle 21:28 del 26 dicembre 2026 tra Svincolo Pescara-Villanova e Svincolo Chieti-Pescara-Raccordo Ch-Pe in direzione autostrada Roma-Teramo",
-   "tipo": "incidente",
-   "quando": "2026-12-26T20:34:00Z",
-   "lat": 42.4055626,
-   "lon": 14.1405521,
-   "da": "Pescara-Villanova",
-   "lat2": 42.4280234,
-   "lon2": 14.1766397,
-   "a": "Chieti-Pescara-Raccordo Ch-Pe",
-   "indicativo": true,
-   "km": 4.6,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
-   "id": "1be9b12e12f686da",
-   "strada": "SS209 Valnerina",
-   "testo": "mezzi spargisale in azione tra 32,934 km dopo Incrocio Scheggino e Incrocio La Maddalena Di Muccia - SS77",
-   "tipo": "altro",
-   "quando": "2026-12-26T20:19:00Z",
-   "lat": 42.7125563,
-   "lon": 12.8313663,
-   "da": "Scheggino",
-   "indicativo": true
   },
   {
    "id": "f71c06bdb4a5380c",
@@ -703,30 +663,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 131.5
-  },
-  {
-   "id": "043c48e297c963b4",
-   "strada": "SS502 Di Cingoli",
-   "testo": "mezzi spargisale in azione tra Incrocio Pian Del Medico - SS76 Della Val D esino e 1,294 km prima di Incrocio Galleria Artificiale Tassinetta",
-   "tipo": "altro",
-   "quando": "2026-12-26T20:03:00Z"
-  },
-  {
-   "id": "7047784e2aa9e0ba",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 20:44 del 26 dicembre 2026 tra Svincolo Lacedonia e Svincolo Candela in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2026-12-26T19:48:00Z",
-   "lat": 41.08162,
-   "lon": 15.3585,
-   "da": "Lacedonia",
-   "lat2": 41.15044,
-   "lon2": 15.52224,
-   "a": "Candela",
-   "km": 18.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "486457708b2fc716",
@@ -1168,6 +1104,41 @@
    "testo": "tratto chiuso causa misure di sicurezza dalle 00:00 del 25 dicembre 2026 a Incrocio Passo della Fedaia Confine TN-BL",
    "tipo": "chiusura",
    "quando": "2026-12-25T20:55:00Z"
+  },
+  {
+   "id": "327d527faff35f1a",
+   "strada": "A21 Torino-Brescia",
+   "testo": "mancanza di carburante a Area di servizio Tortona in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-25T18:21:00Z",
+   "lat": 44.90977,
+   "lon": 8.8437,
+   "da": "Tortona",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "248b9d42ee0f7b2e",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 8 giugno 2026 alle 23:59 del 30 aprile 2027 tra Incrocio Casello Venaus A32 Torino-Bardonecchia e Incrocio Molaretto",
+   "tipo": "lavori",
+   "quando": "2026-12-25T15:56:00Z",
+   "lat2": 45.1729841,
+   "lon2": 7.0028146,
+   "a": "Molaretto",
+   "indicativo": true
+  },
+  {
+   "id": "120dde5948fc8b5b",
+   "strada": "SS170 Dir/A Di Castel Del Monte",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 20 novembre 2026 alle 17:00 del 31 gennaio 2027 tra Incrocio Castel Del Monte - SS170 Dir/B e Incrocio Andria - SS98 Andriese Coratina",
+   "tipo": "lavori",
+   "quando": "2026-12-25T15:38:00Z",
+   "lat2": 41.2134259,
+   "lon2": 16.2707731,
+   "a": "Andria - SS98 Andriese Coratina",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
@@ -9066,19 +9037,6 @@
    "fine": "",
    "lat": 48.88961,
    "lon": 2.16925,
-   "paese": "Francia"
-  },
-  {
-   "id": "0251aae935ce6558",
-   "strada": "N7 (Francia)",
-   "testo": "incidente dalle 19:19 del 26 dicembre 2026 alle 23:00 del 26 dicembre 2026 · 443 m a ovest di Lapalisse",
-   "tipo": "incidente",
-   "quando": "2026-12-26T21:59:09.441+01:00",
-   "corsie": "",
-   "inizio": "2026-12-26T19:19:00+01:00",
-   "fine": "2026-12-26T23:00:00+01:00",
-   "lat": 46.24764,
-   "lon": 3.60148,
    "paese": "Francia"
   },
   {
