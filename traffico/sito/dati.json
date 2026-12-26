@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T19:38+00:00",
+ "aggiornato": "2026-12-26T19:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,78 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "527ab9c27e8cdfa7",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 1,551 km dopo Incrocio Pavullo Nel Frignano e 2,096 km prima di Incrocio Vaciglio",
+   "tipo": "altro",
+   "quando": "2026-12-26T19:53:00Z"
+  },
+  {
+   "id": "bbba84628d265ed9",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 20:52 del 26 dicembre 2026 tra Barriera Di Napoli Nord e Svincolo Caserta Sud in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-26T19:53:00Z",
+   "lat": 41.02763,
+   "lon": 14.32127,
+   "da": "Napoli Nord",
+   "lat2": 41.03222,
+   "lon2": 14.32228,
+   "a": "Caserta Sud",
+   "km": 0.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "7047784e2aa9e0ba",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 20:44 del 26 dicembre 2026 tra Svincolo Lacedonia e Svincolo Candela in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-26T19:48:00Z",
+   "lat": 41.08162,
+   "lon": 15.3585,
+   "da": "Lacedonia",
+   "lat2": 41.15044,
+   "lon2": 15.52224,
+   "a": "Candela",
+   "km": 18.8,
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "486457708b2fc716",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 14:47 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-26T19:47:00Z"
+  },
+  {
+   "id": "6870d61bd160c289",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 20:44 del 26 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-26T19:46:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 30.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "29d519102e278cca",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "veicolo in avaria tra Allacciamento A7 Milano-Genova e Svincolo SP59 Vigevanese Vecchia: Trezzano in direzione Allacciamento A8 Milano-Varese",
+   "tipo": "altro",
+   "quando": "2026-12-26T19:43:00Z"
+  },
   {
    "id": "c768165017a4a6e0",
    "strada": "SS145 Sorrentina",
@@ -61,19 +133,6 @@
    "indicativo": true
   },
   {
-   "id": "6016811780f61fa3",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "animali morti a Svincolo Confine Di Stato in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-26T19:27:00Z",
-   "lat": 43.79997,
-   "lon": 7.59369,
-   "da": "Confine Di Stato",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
    "id": "50603214e46a840d",
    "strada": "SS28 Del Colle Di Nava",
    "testo": "mezzi spargisale in azione tra 5,007 km dopo Incrocio Priola e 2,621 km prima di Incrocio Case Di Nava",
@@ -93,29 +152,6 @@
    "lat": 45.41848,
    "lon": 9.08357,
    "da": "Corsico"
-  },
-  {
-   "id": "ea756b900758810d",
-   "strada": "SS87 Sannitica",
-   "testo": "incidente a Incrocio Baranello",
-   "tipo": "incidente",
-   "quando": "2026-12-26T19:19:00Z",
-   "lat": 41.5192,
-   "lon": 14.61225,
-   "da": "Baranello"
-  },
-  {
-   "id": "9aee84183d73c446",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "veicolo fermo o in avaria dalle 20:14 del 26 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
-   "tipo": "meteo",
-   "quando": "2026-12-26T19:17:00Z",
-   "lat": 40.94849,
-   "lon": 14.83345,
-   "da": "Avellino Est",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "792c02d6e3746221",
@@ -173,16 +209,6 @@
    "quando": "2026-12-26T19:11:00Z"
   },
   {
-   "id": "20f8e286f94f117d",
-   "strada": "SS1 Via Aurelia",
-   "testo": "materiali dispersi tra 500 m dopo Incrocio Variante Di Ventimiglia e 2,151 km prima di Incrocio Latte",
-   "tipo": "altro",
-   "quando": "2026-12-26T19:11:00Z",
-   "lat2": 41.94706,
-   "lon2": 12.59031,
-   "a": "Latte"
-  },
-  {
    "id": "0a6d5094bec1dffd",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "mezzi spargisale in azione dalle 20:06 del 26 dicembre 2026 tra Svincolo Carnia e Svincolo Dogana Di Coccau-Confine Di Stato",
@@ -229,13 +255,6 @@
    "lat2": 45.98222,
    "lon2": 11.67696,
    "a": "Martincelli"
-  },
-  {
-   "id": "c6e2b7a82b0b60e8",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "veicolo in avaria a Svincolo Autoporto S.I.T.O. in direzione Allacciamento Interconnessione Tangenziale Nord",
-   "tipo": "altro",
-   "quando": "2026-12-26T19:01:00Z"
   },
   {
    "id": "603de88154a32d3d",
@@ -520,16 +539,6 @@
    "indicativo": true
   },
   {
-   "id": "ca8add39f9a38e24",
-   "strada": "A13 Bologna-Padova",
-   "testo": "nebbia a banchi dalle 14:47 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Monselice",
-   "tipo": "meteo",
-   "quando": "2026-12-26T17:36:00Z",
-   "lat2": 45.23592,
-   "lon2": 11.77464,
-   "a": "Monselice"
-  },
-  {
    "id": "4a21f58e561b1efd",
    "strada": "SS16 Adriatica",
    "testo": "riduzione di carreggiata causa lavori dalle 20:00 del 28 dicembre 2026 alle 06:00 del 10 febbraio 2027 tra Incrocio Bari Santa Fara e Incrocio Ba-Villa De Lilla",
@@ -574,13 +583,6 @@
    "lon2": 8.647828,
    "a": "Predosa-Bettole",
    "km": 252.3
-  },
-  {
-   "id": "97fcc4d3fabed6ac",
-   "strada": "Genova Via Antonio Gramsci",
-   "testo": "incidente a Via Antonio Gramsci",
-   "tipo": "incidente",
-   "quando": "2026-12-26T16:51:00Z"
   },
   {
    "id": "80d5ff20ad439c79",
@@ -1146,6 +1148,17 @@
    "dirlat": 45.8316548,
    "dirlon": 6.9461565,
    "dir": "Courmayeur"
+  },
+  {
+   "id": "24a14833b9a8cfc7",
+   "strada": "SS163 Amalfitana",
+   "testo": "tratto chiuso causa ripristino a seguito evento franoso dalle 09:00 del 28 alle 16:00 del 30 dicembre 2026 tra Incrocio Colli Di Fontanelle - SS145 Sorrentina e Incrocio Positano",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T17:31:00Z",
+   "lat2": 45.5059371,
+   "lon2": 9.2228967,
+   "a": "Positano",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
