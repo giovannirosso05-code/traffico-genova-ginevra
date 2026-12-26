@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T06:43+00:00",
+ "aggiornato": "2026-12-26T06:46+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,62 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e26cda02395153f9",
+   "strada": "A26 Diramazione Predosa-Bettole",
+   "testo": "nebbia dalle 07:42 del 26 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
+   "tipo": "meteo",
+   "quando": "2026-12-26T06:44:00Z"
+  },
+  {
+   "id": "e4beec8151e5f864",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "nebbia a banchi dalle 02:31 del 26 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Casale Monferrato Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-26T06:44:00Z",
+   "lat": 44.7632379,
+   "lon": 8.647828,
+   "da": "Predosa-Bettole",
+   "lat2": 45.12879,
+   "lon2": 8.48688,
+   "a": "Casale Monferrato Sud",
+   "km": 51.1
+  },
+  {
+   "id": "52f379b4373ecd4e",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "incidente dalle 07:13 del 26 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-12-26T06:44:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "b38994881fc59579",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "personale su strada dalle 07:41 del 26 dicembre 2026 tra Svincolo Montopoli In Val D arno e Svincolo Pontedera Est in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-26T06:43:00Z",
+   "lat": 43.6702986,
+   "lon": 10.7608316,
+   "da": "Montopoli In Val D arno",
+   "lat2": 43.6634536,
+   "lon2": 10.6354851,
+   "a": "Pontedera Est",
+   "indicativo": true,
+   "km": 12.1,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
   {
    "id": "d66bf3d3aafdbca2",
    "strada": "A24 Roma-Teramo",
@@ -142,23 +198,6 @@
    "id": "3940540c9ee70eb8",
    "strada": "A11 Firenze-Pisa",
    "testo": "traffico rallentato causa incidente dalle 07:22 del 26 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
-   "tipo": "incidente",
-   "quando": "2026-12-26T06:25:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
-   "id": "52f379b4373ecd4e",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "incidente dalle 07:13 del 26 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
    "tipo": "incidente",
    "quando": "2026-12-26T06:25:00Z",
    "lat": 43.87863,
@@ -587,20 +626,6 @@
    "lon": 9.3589541,
    "da": "Cimaganda",
    "indicativo": true
-  },
-  {
-   "id": "e4beec8151e5f864",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "nebbia a banchi dalle 02:31 del 26 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Casale Monferrato Sud",
-   "tipo": "meteo",
-   "quando": "2026-12-26T01:33:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole",
-   "lat2": 45.12879,
-   "lon2": 8.48688,
-   "a": "Casale Monferrato Sud",
-   "km": 51.1
   },
   {
    "id": "6b551b87ad5bd68f",
@@ -1165,28 +1190,6 @@
    "a": "Via Madonnetta",
    "indicativo": true,
    "km": 478.8
-  },
-  {
-   "id": "81845bf665db567f",
-   "strada": "SP107 Via Cà Nova",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 1 alle 17:00 del 12 febbraio 2027 tra Via Roma e Via Madonnetta",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:06:00Z",
-   "lat": 41.84023,
-   "lon": 12.45605,
-   "da": "Via Roma",
-   "lat2": 45.4036212,
-   "lon2": 11.8748947,
-   "a": "Via Madonnetta",
-   "indicativo": true,
-   "km": 478.8
-  },
-  {
-   "id": "84eec6f029f9eb95",
-   "strada": "Venezia Via Dante Alighieri in Mestre",
-   "testo": "lavori dalle 09:00 del 28 dicembre 2026 alle 19:00 del 17 gennaio 2027 a Via Sernaglia in Mestre",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:05:00Z"
   },
   {
    "id": "aspi557381",
