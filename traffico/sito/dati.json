@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T06:46+00:00",
+ "aggiornato": "2026-12-26T06:58+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,85 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d024249245465b0b",
+   "strada": "SS223 Di Paganico",
+   "testo": "carreggiata chiusa causa fondo stradale dissestato a Incrocio Fercole in direzione Incrocio SS715-SS73",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T06:57:00Z"
+  },
+  {
+   "id": "52f379b4373ecd4e",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "incidente dalle 07:13 del 26 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
+   "tipo": "incidente",
+   "quando": "2026-12-26T06:56:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "9d6153cb22e3f8fa",
+   "strada": "SS67 Tosco Romagnola",
+   "testo": "corsia chiusa causa lavori di manutenzione tra 2,499 km dopo Incrocio S.Godenzo e 2,376 km prima di Incrocio Cavallino - SS9 Ter Del Rabbi in direzione Incrocio Marina Di Ravenna",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T06:51:00Z"
+  },
+  {
+   "id": "521330196fba7ed6",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada dalle 07:49 del 26 dicembre 2026 tra Svincolo Bologna Fiera e Svincolo Bologna San Lazzaro in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-26T06:50:00Z",
+   "lat": 44.51482,
+   "lon": 11.37741,
+   "da": "Bologna Fiera",
+   "lat2": 44.48067,
+   "lon2": 11.43326,
+   "a": "Bologna San Lazzaro",
+   "km": 7.0,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "eabe552c92d749c6",
+   "strada": "SS64 Porrettana",
+   "testo": "corsia chiusa causa fondo stradale dissestato a Incrocio Ponte Della Venturina - SS632 Pracchia in direzione Incrocio Ferrara",
+   "tipo": "chiusura",
+   "quando": "2026-12-26T06:49:00Z",
+   "lat": 44.1285958,
+   "lon": 10.9907273,
+   "da": "Ponte Della Venturina - SS632 Pracchia",
+   "indicativo": true,
+   "dirlat": 44.7480847,
+   "dirlon": 11.9162379,
+   "dir": "Incrocio Ferrara"
+  },
+  {
+   "id": "d303035d21eb666b",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "perdita di carico causa perdita accidentale dalle 07:47 del 26 dicembre 2026 tra Svincolo Palma Campania e Svincolo Sarno in direzione Salerno",
+   "tipo": "altro",
+   "quando": "2026-12-26T06:48:00Z",
+   "lat": 40.8455,
+   "lon": 14.54639,
+   "da": "Palma Campania",
+   "lat2": 40.80951,
+   "lon2": 14.59563,
+   "a": "Sarno",
+   "km": 6.9,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
   {
    "id": "e26cda02395153f9",
    "strada": "A26 Diramazione Predosa-Bettole",
@@ -28,41 +107,6 @@
    "lon2": 8.48688,
    "a": "Casale Monferrato Sud",
    "km": 51.1
-  },
-  {
-   "id": "52f379b4373ecd4e",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "incidente dalle 07:13 del 26 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
-   "tipo": "incidente",
-   "quando": "2026-12-26T06:44:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
-   "id": "b38994881fc59579",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 07:41 del 26 dicembre 2026 tra Svincolo Montopoli In Val D arno e Svincolo Pontedera Est in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-26T06:43:00Z",
-   "lat": 43.6702986,
-   "lon": 10.7608316,
-   "da": "Montopoli In Val D arno",
-   "lat2": 43.6634536,
-   "lon2": 10.6354851,
-   "a": "Pontedera Est",
-   "indicativo": true,
-   "km": 12.1,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "d66bf3d3aafdbca2",
@@ -121,19 +165,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "8d5b23d505e7744c",
-   "strada": "SS286 Di Castelbuono",
-   "testo": "neve tra 380 m prima di Incrocio Geraci - SS120 Dell etna E Delle Madonie e 13,485 km dopo Incrocio Castelbuono in direzione Incrocio Staz. Di Castelbuono - SS113 Sett. Sicula",
-   "tipo": "meteo",
-   "quando": "2026-12-26T06:35:00Z",
-   "lat2": 38.01077,
-   "lon2": 14.10991,
-   "a": "Castelbuono",
-   "dirlat": 38.243761,
-   "dirlon": 15.4484135,
-   "dir": "SS113 Sett. Sicula"
   },
   {
    "id": "982dea53d5133793",
@@ -235,19 +266,6 @@
    "lat": 41.21921,
    "lon": 16.41196,
    "da": "Trani"
-  },
-  {
-   "id": "0bc321d26e9db595",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo fermo o in avaria dalle 07:00 del 26 dicembre 2026 tra Barriera Di Genova Ovest e Allacciamento A10 Genova-Ventimiglia in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-26T06:14:00Z",
-   "lat": 44.42195,
-   "lon": 8.89502,
-   "da": "Genova Ovest",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "18d0411ab6c0fc28",
@@ -858,13 +876,6 @@
    "indicativo": true
   },
   {
-   "id": "c56e1d7cc2a76f5c",
-   "strada": "SP48(BZ) Riva di Tures",
-   "testo": "tratto chiuso causa misure di sicurezza a Incrocio SS621-Tures",
-   "tipo": "chiusura",
-   "quando": "2026-12-25T14:42:00Z"
-  },
-  {
    "id": "78db7c5c66681f75",
    "strada": "SS44bis Bis Passo Del Rombo",
    "testo": "tratto chiuso causa misure di sicurezza tra Incrocio Moso e Incrocio Passo Del Rombo/Confine Con L austria in direzione Incrocio Passo Del Rombo/Confine Con L austria",
@@ -1175,21 +1186,6 @@
    "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 17:30 del 31 gennaio 2027 tra Incrocio SP456-Rossiglione e Incrocio SP79-Tiglieto",
    "tipo": "lavori",
    "quando": "2026-12-24T13:13:00Z"
-  },
-  {
-   "id": "7e22989cf97d539d",
-   "strada": "SP107 Via Cà Nova",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 15 febbraio 2027 alle 17:30 del 5 marzo 2027 tra Via Roma e Via Madonnetta",
-   "tipo": "lavori",
-   "quando": "2026-12-24T13:10:00Z",
-   "lat": 41.84023,
-   "lon": 12.45605,
-   "da": "Via Roma",
-   "lat2": 45.4036212,
-   "lon2": 11.8748947,
-   "a": "Via Madonnetta",
-   "indicativo": true,
-   "km": 478.8
   },
   {
    "id": "aspi557381",
