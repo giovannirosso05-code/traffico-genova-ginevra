@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T06:33+00:00",
+ "aggiornato": "2026-12-27T06:49+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,27 +9,50 @@
  },
  "eventi": [
   {
-   "id": "a3fa1c555724d8e6",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "animali sulla strada dalle 07:32 del 27 dicembre 2026 a Svincolo Camaldoli",
-   "tipo": "altro",
-   "quando": "2026-12-27T06:33:00Z",
-   "lat": 40.8562,
-   "lon": 14.22056,
-   "da": "Camaldoli"
+   "id": "e507a90cdcc7d4fe",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 07:43 alle 08:28 del 27 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Vasto Nord-Casalbordino in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-27T06:45:00Z",
+   "lat": 42.05791,
+   "lon": 14.77133,
+   "da": "Vasto Sud",
+   "lat2": 42.15779,
+   "lon2": 14.64282,
+   "a": "Vasto Nord-Casalbordino",
+   "km": 18.4,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
   },
   {
-   "id": "966a020c53c2fd77",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo fermo o in avaria dalle 07:25 del 27 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Arenzano in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-27T06:29:00Z",
-   "lat2": 44.40006,
-   "lon2": 8.66522,
-   "a": "Arenzano",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
+   "id": "dfd45e12593c7f3c",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "nebbia a banchi dalle 23:39 del 26 dicembre 2026 tra Svincolo Cattolica e Svincolo Loreto-Porto Recanati",
+   "tipo": "meteo",
+   "quando": "2026-12-27T06:44:00Z",
+   "lat": 43.95146,
+   "lon": 12.73038,
+   "da": "Cattolica",
+   "lat2": 43.43227,
+   "lon2": 13.64533,
+   "a": "Loreto-Porto Recanati",
+   "km": 112.2
+  },
+  {
+   "id": "bf0c9a7b8d87786a",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "nebbia a banchi dalle 02:45 del 27 dicembre 2026 tra Svincolo Castel S.Pietro e Allacciamento Diramazione Per Ravenna",
+   "tipo": "meteo",
+   "quando": "2026-12-27T06:44:00Z",
+   "lat": 43.3197151,
+   "lon": 13.1301735,
+   "da": "Castel S.Pietro",
+   "lat2": 44.4107202,
+   "lon2": 12.1078116,
+   "a": "Per Ravenna",
+   "indicativo": true,
+   "km": 175.7
   },
   {
    "id": "76fcda9df73658f7",
@@ -42,21 +65,6 @@
    "da": "Salerno"
   },
   {
-   "id": "51dbfe62b8e1b309",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia a banchi dalle 02:45 del 27 dicembre 2026 tra Svincolo Bologna San Lazzaro e Allacciamento Diramazione Per Ravenna",
-   "tipo": "meteo",
-   "quando": "2026-12-27T06:23:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 44.4107202,
-   "lon2": 12.1078116,
-   "a": "Per Ravenna",
-   "indicativo": true,
-   "km": 64.9
-  },
-  {
    "id": "2a120d99964865de",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia tra Svincolo Asti Est - E74 - A33 Cuneo e Svincolo Alessandria Ovest",
@@ -65,20 +73,6 @@
    "lat2": 44.93857,
    "lon2": 8.58071,
    "a": "Alessandria Ovest"
-  },
-  {
-   "id": "46d2b2575985a5a2",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia a banchi dalle 23:39 del 26 dicembre 2026 tra Svincolo Cattolica e Svincolo Pesaro-Urbino",
-   "tipo": "meteo",
-   "quando": "2026-12-27T06:21:00Z",
-   "lat": 43.95238,
-   "lon": 12.72535,
-   "da": "Cattolica",
-   "lat2": 43.89912,
-   "lon2": 12.84169,
-   "a": "Pesaro-Urbino",
-   "km": 13.2
   },
   {
    "id": "71c30e925ee7128c",
@@ -470,13 +464,6 @@
    "km": 9.4
   },
   {
-   "id": "de4ed98beaa857e6",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "mezzi spargisale in azione tra 214 m dopo Incrocio Lucca - SS12 Var e 124 m prima di Incrocio La Lima - SS66 Pistoiese in direzione Incrocio Passo Del Brennero/Confine Con L austria",
-   "tipo": "altro",
-   "quando": "2026-12-27T03:49:00Z"
-  },
-  {
    "id": "04f4f44cecbd5950",
    "strada": "SS289 Di Cesaro",
    "testo": "mezzi spargisale in azione tra 5,666 km dopo Incrocio Grotta Di S.Teodoro e Incrocio Cesaro - SS120",
@@ -600,20 +587,6 @@
    "lon2": 9.2083602,
    "a": "Tangenziale Di Pavia",
    "indicativo": true
-  },
-  {
-   "id": "d5b6c32dfc03065b",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "nebbia dalle 18:55 del 26 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Casale Monferrato Sud",
-   "tipo": "meteo",
-   "quando": "2026-12-26T22:37:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole",
-   "lat2": 45.12879,
-   "lon2": 8.48688,
-   "a": "Casale Monferrato Sud",
-   "km": 51.1
   },
   {
    "id": "4a38e30975cc5f39",
@@ -1138,6 +1111,31 @@
    "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 1 gennaio 2027 alle 17:30 del 19 luglio 2027 tra Incrocio Meta Di Sorrento - SS145 Sorrentina e Incrocio Vietri Sul Mare - SS18 Tirrena Inferiore",
    "tipo": "lavori",
    "quando": "2026-12-24T14:01:00Z"
+  },
+  {
+   "id": "b219eaa64f7f7c77",
+   "strada": "SS 640 DIR RACCORDO DI PIETRAPERZIA",
+   "testo": "senso unico alternato causa lavori dalle 23:00 del 10 gennaio 2027 alle 17:00 del 11 agosto 2027 tra galleria artificiale Gabil Gabel e .",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:56:00Z"
+  },
+  {
+   "id": "14dbb4d72a8fab69",
+   "strada": "SS189 Della Valle Dei Platani",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 31 agosto alle 23:59 del 28 dicembre 2026 a Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:48:00Z"
+  },
+  {
+   "id": "cf5001f60615a7fb",
+   "strada": "SS190 Delle Solfare",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 7 alle 17:00 del 23 gennaio 2027 tra Incrocio Butera e Incrocio Lago Di Disueri",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:43:00Z",
+   "lat": 37.1863903,
+   "lon": 14.1862717,
+   "da": "Butera",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
