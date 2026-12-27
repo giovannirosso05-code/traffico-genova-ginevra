@@ -1,13 +1,94 @@
 {
- "aggiornato": "2026-12-27T21:04+00:00",
+ "aggiornato": "2026-12-27T21:19+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (228 cantieri)",
+  "Autostrade (cantieri)": "ok (227 cantieri)",
   "Francia": "ok (246 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5fd42833b6a362a0",
+   "strada": "A7 Milano-Genova",
+   "testo": "nebbia, visibilita ridotta tra Svincolo Milano e Svincolo Tortona",
+   "tipo": "meteo",
+   "quando": "2026-12-27T21:16:00Z",
+   "lat": 44.51821,
+   "lon": 11.28293,
+   "da": "Milano",
+   "lat2": 44.90977,
+   "lon2": 8.8437,
+   "a": "Tortona",
+   "km": 237.1
+  },
+  {
+   "id": "0e273297de72c59b",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "nebbia a banchi, visibilita ridotta tra Allacciamento A1 Milano-Napoli e Svincolo Usmate-Velate Sud: Carnate-Paderno",
+   "tipo": "meteo",
+   "quando": "2026-12-27T21:16:00Z"
+  },
+  {
+   "id": "85e5aca9d5a26453",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 22:10 del 27 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:11:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.66408,
+   "lon2": 11.45984,
+   "a": "Incisa - Reggello",
+   "km": 18.4,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "eaf1b5318cc54d6e",
+   "strada": "R06 Raccordo Bettolle-Perugia",
+   "testo": "mezzi spargisale in azione tra Svincolo SS327-Raccordo Siena-Bettolle e 4,813 km prima di Svincolo Tuoro",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:09:00Z",
+   "lat2": 43.19746,
+   "lon2": 12.07962,
+   "a": "Tuoro"
+  },
+  {
+   "id": "079a23641db11071",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "mezzi spargisale in azione tra 12,23 km dopo Area di servizio Sala Consilina e 9,312 km prima di Svincolo Mormanno-Scalea",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:09:00Z",
+   "lat": 40.41763,
+   "lon": 15.5605,
+   "da": "Sala Consilina",
+   "lat2": 39.8960862,
+   "lon2": 15.9835258,
+   "a": "Mormanno-Scalea",
+   "indicativo": true,
+   "km": 81.9
+  },
+  {
+   "id": "647fa77621ef733e",
+   "strada": "SS71 Umbro Casentinese Romagnola",
+   "testo": "mezzi spargisale in azione tra 212 m dopo Incrocio Castiglione Lago/Svincolo Raccordo Bettolle-Pg e 103,464 km prima di Incrocio Bagno Di Romagna - SS3 Bis Tiberina",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:07:00Z"
+  },
+  {
+   "id": "00664df576f1be5a",
+   "strada": "SS715 NSA3 - Raccordo Siena-Bettolle",
+   "testo": "mezzi spargisale in azione tra Svincolo Ruffolo e Svincolo Bettolle-A1-Raccordo Bettolle-Pg-SS327",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:05:00Z",
+   "lat": 43.3021665,
+   "lon": 11.3748672,
+   "da": "Ruffolo",
+   "indicativo": true
+  },
   {
    "id": "7450ce4dfa85faf3",
    "strada": "A16 Napoli-Canosa",
@@ -77,23 +158,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "440a2f94449ac475",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 21:54 del 27 dicembre 2026 tra Svincolo L aquila Est e Svincolo Assergi in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:56:00Z",
-   "lat": 42.35222,
-   "lon": 13.42862,
-   "da": "L aquila Est",
-   "lat2": 42.4195,
-   "lon2": 13.50895,
-   "a": "Assergi",
-   "km": 12.0,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "1b3c5ecb8afb9618",
@@ -249,23 +313,6 @@
    "indicativo": true
   },
   {
-   "id": "509ae8725c03592a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico rallentato causa veicolo fermo o in avaria dalle 21:40 del 27 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana in direzione Roma",
-   "tipo": "code",
-   "quando": "2026-12-27T20:42:00Z",
-   "lat": 43.32558,
-   "lon": 11.76204,
-   "da": "Monte San Savino",
-   "lat2": 43.21152,
-   "lon2": 11.8068,
-   "a": "Valdichiana",
-   "km": 15.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "b9eba6f49ba35f46",
    "strada": "SS44 Del Passo Di Giovo",
    "testo": "chiusura notturna causa chiusura invernale al passo dalle 18:00 del 27 dicembre 2026 alle 08:00 del 10 gennaio 2027 tra Incrocio S.Leonardo In Pass. - SS44 Bis Passo Rombo e Incrocio Celice",
@@ -394,23 +441,6 @@
    "a": "Varese"
   },
   {
-   "id": "5a1625b24c403eae",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 21:16 del 27 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:22:00Z",
-   "lat": 43.32558,
-   "lon": 11.76204,
-   "da": "Monte San Savino",
-   "lat2": 43.21152,
-   "lon2": 11.8068,
-   "a": "Valdichiana",
-   "km": 15.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "b44ce474d26d7f26",
    "strada": "A8 Diramazione Per Gallarate-Gattico",
    "testo": "mezzi spargisale in azione dalle 20:54 del 27 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
@@ -419,23 +449,6 @@
    "lat2": 45.70075,
    "lon2": 8.60839,
    "a": "Castelletto Ticino"
-  },
-  {
-   "id": "e5b348cd742ee34d",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 21:11 del 27 dicembre 2026 tra Svincolo Attigliano e Svincolo Orvieto in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:22:00Z",
-   "lat": 42.50959,
-   "lon": 12.29278,
-   "da": "Attigliano",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 30.9,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "476fa4ee68b11ef8",
@@ -510,13 +523,6 @@
    "dir": "Palermo"
   },
   {
-   "id": "0e273297de72c59b",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "nebbia a banchi, visibilita ridotta tra Allacciamento A1 Milano-Napoli e Svincolo Usmate-Velate Sud: Carnate-Paderno",
-   "tipo": "meteo",
-   "quando": "2026-12-27T19:56:00Z"
-  },
-  {
    "id": "57691fda7649c80e",
    "strada": "SS6 Via Casilina",
    "testo": "fondo stradale dissestato a Incrocio Capua - A1 Milano-Napoli - SS7 Via Appia in direzione Incrocio P.zza del Pigneto",
@@ -563,23 +569,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "22c47a5d9c05e779",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa ripristino incidente dalle 20:41 del 27 dicembre 2026 tra Svincolo Macerata e Svincolo Loreto-Porto Recanati in direzione Ancona",
-   "tipo": "incidente",
-   "quando": "2026-12-27T19:42:00Z",
-   "lat": 43.26612,
-   "lon": 13.48932,
-   "da": "Macerata",
-   "lat2": 43.43227,
-   "lon2": 13.64533,
-   "a": "Loreto-Porto Recanati",
-   "km": 26.8,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "309ec3ab6fba2444",
@@ -685,20 +674,6 @@
    "testo": "nebbia a banchi, visibilita ridotta tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
    "tipo": "meteo",
    "quando": "2026-12-27T19:25:00Z"
-  },
-  {
-   "id": "5fd42833b6a362a0",
-   "strada": "A7 Milano-Genova",
-   "testo": "nebbia, visibilita ridotta tra Svincolo Milano e Svincolo Tortona",
-   "tipo": "meteo",
-   "quando": "2026-12-27T19:22:00Z",
-   "lat": 44.51821,
-   "lon": 11.28293,
-   "da": "Milano",
-   "lat2": 44.90977,
-   "lon2": 8.8437,
-   "a": "Tortona",
-   "km": 237.1
   },
   {
    "id": "16d87db43397c7b1",
@@ -5308,27 +5283,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi1011422",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Allac. Diramaz. Gallarate-Gattico - Arona (dal km 164.3 al km 165.2) in direzione Gravellona Toce: corsia unica (transito te), limite 60 km/h · dal 27/12 21:00 al 28/12 04:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-27T20:00+00:00",
-   "fine": "2026-12-28T03:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.7252724978424,
-   "lon": 8.51987092549034,
-   "da": "Allac. Diramaz. Gallarate-Gattico - Arona",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.729176830444,
-   "lon2": 8.51399305410107,
-   "km": 0.9,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "aspi81512",
