@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T05:49+00:00",
+ "aggiornato": "2026-12-27T06:03+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,98 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "71c30e925ee7128c",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 07:01 del 27 dicembre 2026 tra Svincolo Valmontone e Allacciamento Diramazione Roma Sud in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-27T06:02:00Z",
+   "lat": 41.76583,
+   "lon": 12.92644,
+   "da": "Valmontone",
+   "lat2": 41.80258,
+   "lon2": 12.82107,
+   "a": "Roma Sud",
+   "km": 11.6,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "16402d90b3a8ae28",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "nebbia tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "meteo",
+   "quando": "2026-12-27T06:02:00Z",
+   "lat": 45.34132,
+   "lon": 9.32065,
+   "da": "Tangenziale Est Di Milano"
+  },
+  {
+   "id": "1cb789f3e16e6885",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "veicolo in avaria tra Svincolo SP9 Vecchia Valassina e Svincolo SP131 Nova Milanese in direzione Allacciamento Tangenziale Est Di Milano",
+   "tipo": "altro",
+   "quando": "2026-12-27T06:00:00Z"
+  },
+  {
+   "id": "a93ef109236f8b56",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 06:56 del 27 dicembre 2026 tra Svincolo Zona Ospedaliera e Svincolo Camaldoli in direzione Pozzuoli",
+   "tipo": "altro",
+   "quando": "2026-12-27T05:59:00Z",
+   "lat": 40.86186,
+   "lon": 14.23335,
+   "da": "Zona Ospedaliera",
+   "lat2": 40.8562,
+   "lon2": 14.22056,
+   "a": "Camaldoli",
+   "km": 1.5,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "a0d299b4933ef7a4",
+   "strada": "A7 Milano-Genova",
+   "testo": "veicoli scortati per maltempo causa incidente dalle 06:56 del 27 dicembre 2026 tra Svincolo Vignole Borbera e Svincolo Isola Del Cantone in direzione Genova",
+   "tipo": "incidente",
+   "quando": "2026-12-27T05:57:00Z",
+   "lat": 44.7099475,
+   "lon": 8.8912621,
+   "da": "Vignole Borbera",
+   "lat2": 44.64092,
+   "lon2": 8.95535,
+   "a": "Isola Del Cantone",
+   "indicativo": true,
+   "km": 11.0,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "fadbc25c85eb9463",
+   "strada": "A90-GRA Salaria-Casilina",
+   "testo": "incidente a Area di servizio Settebagni in direzione Salaria",
+   "tipo": "incidente",
+   "quando": "2026-12-27T05:55:00Z",
+   "lat": 42.01824,
+   "lon": 12.52988,
+   "da": "Settebagni",
+   "dirlat": 42.9126816,
+   "dirlon": 13.8853522,
+   "dir": "Salaria"
+  },
+  {
+   "id": "5f4ec7843009024b",
+   "strada": "A4 Torino-Milano",
+   "testo": "nebbia a banchi tra Svincolo Greggio e Svincolo Pero - Diramazione Molino Dorino",
+   "tipo": "meteo",
+   "quando": "2026-12-27T05:52:00Z",
+   "lat": 45.46191,
+   "lon": 8.38756,
+   "da": "Greggio"
+  },
   {
    "id": "201b42612112ff5d",
    "strada": "SS80 Del Gran Sasso D italia",
@@ -77,23 +169,6 @@
    "lat": 42.13961,
    "lon": 12.60514,
    "da": "Fiano Romano"
-  },
-  {
-   "id": "cdc7dc75d7c55bcf",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "perdita di carico dalle 06:33 del 27 dicembre 2026 tra Svincolo Torre Del Greco e Svincolo Torre Annunziata Nord in direzione Salerno",
-   "tipo": "altro",
-   "quando": "2026-12-27T05:38:00Z",
-   "lat": 40.78607,
-   "lon": 14.38558,
-   "da": "Torre Del Greco",
-   "lat2": 40.7673495,
-   "lon2": 14.4272407,
-   "a": "Torre Annunziata Nord",
-   "km": 4.9,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "e8d4c3f07e7da909",
@@ -192,23 +267,6 @@
    "km": 23.3
   },
   {
-   "id": "22a3bf54e7b24f2f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 05:05 del 27 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-27T05:06:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "8b2c1588b1909e74",
    "strada": "SS63 Del Valico Del Cerreto",
    "testo": "mezzi spargisale in azione tra 169 m dopo Incrocio Rometta - SS446 Di Fosdinovo e 1,076 km prima di Incrocio Valico Del Cerreto in direzione Incrocio Gualtieri - SS62 Della Cisa",
@@ -253,13 +311,6 @@
    "id": "5b0278f0c43d60ff",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "mezzi spargisale in azione tra 2,573 km dopo Incrocio Valico Dell abetone e 25,036 km prima di Incrocio Lama Mocogno",
-   "tipo": "altro",
-   "quando": "2026-12-27T04:57:00Z"
-  },
-  {
-   "id": "210a5b139ec0b574",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "mezzi spargisale in azione tra 3,167 km dopo Incrocio Valico Bocca Trabaria e 1,255 km prima di Incrocio S.Angelo In Vado",
    "tipo": "altro",
    "quando": "2026-12-27T04:57:00Z"
   },
@@ -628,16 +679,6 @@
    "indicativo": true
   },
   {
-   "id": "cb665b09964d365e",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "nebbia tra Allacciamento Tangenziale Est Di Milano e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-26T22:40:00Z",
-   "lat": 45.34132,
-   "lon": 9.32065,
-   "da": "Tangenziale Est Di Milano"
-  },
-  {
    "id": "d5b6c32dfc03065b",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "nebbia dalle 18:55 del 26 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Casale Monferrato Sud",
@@ -777,16 +818,6 @@
    "lon2": 11.6172207,
    "a": "Interconnessione A21",
    "km": 176.0
-  },
-  {
-   "id": "80d5ff20ad439c79",
-   "strada": "A4 Torino-Milano",
-   "testo": "nebbia a banchi tra 724 m dopo Barriera Di Rondissone e Svincolo Pero - Diramazione Molino Dorino",
-   "tipo": "meteo",
-   "quando": "2026-12-26T20:37:00Z",
-   "lat": 45.23852,
-   "lon": 7.96116,
-   "da": "Rondissone"
   },
   {
    "id": "f539d51948ae752b",
@@ -1144,26 +1175,6 @@
    "testo": "riduzione di carreggiata, scambio di carreggiata causa lavori di manutenzione dalle 07:00 del 27 agosto 2026 alle 17:00 del 8 gennaio 2027 tra Incrocio Ferrara - Raccordo Ferrara-Porto Garibaldi e Rotatoria Ferrara - SS64 Porrettana",
    "tipo": "lavori",
    "quando": "2026-12-24T15:24:00Z"
-  },
-  {
-   "id": "3ee0f168e85d2fea",
-   "strada": "SS9 Via Emilia",
-   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 09:00 alle 17:00 del 8 gennaio 2027 tra Incrocio Lodi e Incrocio Lodi - SS235 Di Orzinuovi in direzione Piacenza",
-   "tipo": "lavori",
-   "quando": "2026-12-24T14:55:00Z",
-   "lat": 45.2753,
-   "lon": 9.44963,
-   "da": "Lodi",
-   "dirlat": 44.8476352,
-   "dirlon": 9.6665313,
-   "dir": "Piacenza"
-  },
-  {
-   "id": "2d4d0654c4efeec7",
-   "strada": "Roma Piazza Bucarest",
-   "testo": "manifestazione dalle 15:00 del 1 gennaio 2027 a Via del Corso in direzione Via del Corso",
-   "tipo": "altro",
-   "quando": "2026-12-24T14:46:00Z"
   },
   {
    "id": "aspi557381",
