@@ -1,13 +1,97 @@
 {
- "aggiornato": "2026-12-27T00:13+00:00",
+ "aggiornato": "2026-12-27T00:28+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (243 cantieri)",
-  "Francia": "ok (219 eventi)",
+  "Francia": "ok (225 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9898ce13f33ed912",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:27:00Z"
+  },
+  {
+   "id": "cef6a6e13667ca1f",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "incidente dalle 01:22 del 27 dicembre 2026 tra Svincolo Candela e Svincolo Cerignola in direzione Canosa",
+   "tipo": "incidente",
+   "quando": "2026-12-27T00:24:00Z",
+   "lat": 41.15044,
+   "lon": 15.52224,
+   "da": "Candela",
+   "lat2": 41.27554,
+   "lon2": 15.86966,
+   "a": "Cerignola",
+   "km": 38.7,
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "0de17bfe9b3332a7",
+   "strada": "SS260 Picente",
+   "testo": "mezzi spargisale in azione tra Incrocio Cermone - SS80 Del Gran Sasso D italia e 5,307 km prima di Incrocio Configno",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:21:00Z",
+   "lat": 42.4050829,
+   "lon": 13.3104252,
+   "da": "Cermone - SS80 Del Gran Sasso D italia",
+   "lat2": 42.6168934,
+   "lon2": 13.2579607,
+   "a": "Configno",
+   "indicativo": true,
+   "km": 28.7
+  },
+  {
+   "id": "c237721879f10ebd",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,224 km prima di Incrocio Rionero Sannitico - SS652",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:21:00Z",
+   "lat2": 41.716479,
+   "lon2": 14.1253519,
+   "a": "Rionero Sannitico - SS652",
+   "indicativo": true
+  },
+  {
+   "id": "741aa1804d564d31",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicolo fermo o in avaria dalle 01:03 del 27 dicembre 2026 tra Svincolo Chiavari e Svincolo Rapallo in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:19:00Z",
+   "lat": 44.32817,
+   "lon": 9.31866,
+   "da": "Chiavari",
+   "lat2": 44.35961,
+   "lon2": 9.20682,
+   "a": "Rapallo",
+   "km": 11.5,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "c6461801f96d7f0d",
+   "strada": "A25 Torano-Pescara",
+   "testo": "mezzi spargisale in azione dalle 01:12 del 27 dicembre 2026 tra Svincolo Sulmona-Pratola Peligna e Allacciamento A14 Bologna-Taranto",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:14:00Z",
+   "lat": 42.10791,
+   "lon": 13.86504,
+   "da": "Sulmona-Pratola Peligna"
+  },
+  {
+   "id": "d30d52fc0ccad147",
+   "strada": "SS696 Del Parco Regionale Sirente - Velino",
+   "testo": "mezzi spargisale in azione tra Incrocio A24 - Tornimparte e Incrocio SS5 - A25 - Aielli -Celano",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:13:00Z"
+  },
   {
    "id": "d2dacae8ebc2c6a9",
    "strada": "SS77 Della Val Di Chienti",
@@ -113,23 +197,6 @@
    "quando": "2026-12-27T00:05:00Z"
   },
   {
-   "id": "741aa1804d564d31",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 01:03 del 27 dicembre 2026 tra Svincolo Chiavari e Svincolo Rapallo in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-27T00:04:00Z",
-   "lat": 44.32817,
-   "lon": 9.31866,
-   "da": "Chiavari",
-   "lat2": 44.35961,
-   "lon2": 9.20682,
-   "a": "Rapallo",
-   "km": 11.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "ff81b46baeb2558b",
    "strada": "R06 Raccordo Bettolle-Perugia",
    "testo": "incidente a Svincolo Perugia Est-Piscille in direzione Raccordo Bettolle",
@@ -146,19 +213,6 @@
    "lon": 13.3955102,
    "da": "Rocca Di Corno",
    "indicativo": true
-  },
-  {
-   "id": "bbaef2b420f3f8fa",
-   "strada": "A7 Milano-Genova",
-   "testo": "code per 1 km causa incidente tra Allacciamento Bereguardo - Allacciamento Raccordo Bereguardo-Pv e Svincolo Gropello Cairoli in direzione Genova",
-   "tipo": "incidente",
-   "quando": "2026-12-27T00:01:00Z",
-   "lat2": 45.173,
-   "lon2": 9.00385,
-   "a": "Gropello Cairoli",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "202d6bd32bfab391",
@@ -223,19 +277,6 @@
    "indicativo": true
   },
   {
-   "id": "fc64c123aa03b368",
-   "strada": "A7 Milano-Genova",
-   "testo": "incidente tra Allacciamento Bereguardo - Allacciamento Raccordo Bereguardo-Pv e Svincolo Gropello Cairoli in direzione Genova",
-   "tipo": "incidente",
-   "quando": "2026-12-26T23:35:00Z",
-   "lat2": 45.173,
-   "lon2": 9.00385,
-   "a": "Gropello Cairoli",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "c538296b883afd65",
    "strada": "A25 Torano-Pescara",
    "testo": "mezzi spargisale in azione dalle 00:33 del 27 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Avezzano",
@@ -246,13 +287,6 @@
    "a": "Avezzano"
   },
   {
-   "id": "1b8ec8b6f04d92cf",
-   "strada": "A90-GRA Salaria-Casilina",
-   "testo": "traffico rallentato causa incidente a Svincolo 16: Via Prenestina in direzione Salaria",
-   "tipo": "incidente",
-   "quando": "2026-12-26T23:31:00Z"
-  },
-  {
    "id": "b9a7bdefa4103fa5",
    "strada": "A5 Torino-Courmayeur",
    "testo": "nebbia a banchi tra Svincolo A05 - Tangenziale di Torino e Svincolo Scarmagno",
@@ -261,20 +295,6 @@
    "lat2": 45.38675,
    "lon2": 7.847,
    "a": "Scarmagno"
-  },
-  {
-   "id": "971cff8b9601cd4f",
-   "strada": "SS106 Jonica",
-   "testo": "incidente a Incrocio Camigliano",
-   "tipo": "incidente",
-   "quando": "2026-12-26T23:21:00Z"
-  },
-  {
-   "id": "61e3af4a809c36f6",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "pedoni a Svincolo Paullo: SS415 Paullese-SS10 Padana Inferiore in direzione A4 Venezia",
-   "tipo": "altro",
-   "quando": "2026-12-26T23:20:00Z"
   },
   {
    "id": "839bcaf8fbdb6830",
@@ -1110,23 +1130,6 @@
    "lat": 44.34516,
    "lon": 8.32298,
    "da": "Altare",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
-   "id": "e41fb71285c534e2",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 4,6 km dopo Svincolo Ceva e 9,956 km prima di Svincolo Millesimo in direzione Savona",
-   "tipo": "lavori",
-   "quando": "2026-12-26T11:31:00Z",
-   "lat": 44.37298,
-   "lon": 8.04001,
-   "da": "Ceva",
-   "lat2": 44.3651,
-   "lon2": 8.19741,
-   "a": "Millesimo",
-   "km": 15.1,
    "dirlat": 44.2334238,
    "dirlon": 8.2525727,
    "dir": "Savona"
@@ -8862,88 +8865,6 @@
    "paese": "Francia"
   },
   {
-   "id": "d74b3dc4d1c41e24",
-   "strada": "N2 (Francia)",
-   "testo": "segnalazione dalle 23:19 del 26 dicembre 2026 · Da 6183 m a nord di Villers Cotterets nord fino a 1367 m a sud di Verte Feuille · Direzione Belgique – Mons (da Paris)",
-   "tipo": "altro",
-   "quando": "2026-12-26T23:20:22.514+01:00",
-   "corsie": "",
-   "inizio": "2026-12-26T23:19:11+01:00",
-   "fine": "",
-   "lat": 49.29675,
-   "lon": 3.19536,
-   "paese": "Francia",
-   "lat2": 49.29675,
-   "lon2": 3.19535
-  },
-  {
-   "id": "3d85ba435e7504a1",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 23:21 del 26 dicembre 2026 · 1162 m a ovest di Drancy - Paris-Porte di Pantin · Su rampa di uscita · Direzione Versailles (da Rueil-Malmaison)",
-   "tipo": "incidente",
-   "quando": "2026-12-26T23:29:03.735+01:00",
-   "corsie": "",
-   "inizio": "2026-12-26T23:21:58+01:00",
-   "fine": "",
-   "lat": 48.9205,
-   "lon": 2.42764,
-   "paese": "Francia"
-  },
-  {
-   "id": "61cfe5c3ea77e32e",
-   "strada": "N88 (Francia)",
-   "testo": "segnalazione dalle 23:33 del 26 dicembre 2026 · 5382 m a nord di Albi nord · Direzione Toulouse (da Séverac-le-Château)",
-   "tipo": "altro",
-   "quando": "2026-12-26T23:33:58.350+01:00",
-   "corsie": "",
-   "inizio": "2026-12-26T23:33:55.122000+01:00",
-   "fine": "",
-   "lat": 43.98441,
-   "lon": 2.17337,
-   "paese": "Francia"
-  },
-  {
-   "id": "daec1d6f36a9f2fb",
-   "strada": "A86 (Francia)",
-   "testo": "incidente dalle 23:42 del 26 dicembre 2026 · Su 0 m · 2889 m a ovest di Choisy-le-Roi · Direzione Rueil-Malmaison (da Versailles)",
-   "tipo": "incidente",
-   "quando": "2026-12-26T23:43:03.315+01:00",
-   "corsie": "",
-   "inizio": "2026-12-26T23:42:31+01:00",
-   "fine": "",
-   "lat": 48.75808,
-   "lon": 2.38413,
-   "paese": "Francia"
-  },
-  {
-   "id": "fc998a7d4fbc7a34",
-   "strada": "A16 (Francia)",
-   "testo": "incidente dalle 23:51 del 26 dicembre 2026 · Da 2037 m a sud di Calais est fino a 986 m a nord di Calais Pénétrante est · Direzione Paris (da Belgique - Oostende)",
-   "tipo": "incidente",
-   "quando": "2026-12-26T23:52:38.994+01:00",
-   "corsie": "",
-   "inizio": "2026-12-26T23:51:43+01:00",
-   "fine": "",
-   "lat": 50.93357,
-   "lon": 1.88715,
-   "paese": "Francia",
-   "lat2": 50.93372,
-   "lon2": 1.88953
-  },
-  {
-   "id": "aa2f3d03e84b04f7",
-   "strada": "A620 (Francia)",
-   "testo": "segnalazione dalle 23:50 del 26 dicembre 2026 · 437 m a ovest di Empalot · Direzione Toulouse sud (da Toulouse nord)",
-   "tipo": "altro",
-   "quando": "2026-12-26T23:55:57.746+01:00",
-   "corsie": "",
-   "inizio": "2026-12-26T23:50:41.431000+01:00",
-   "fine": "",
-   "lat": 43.57288,
-   "lon": 1.43754,
-   "paese": "Francia"
-  },
-  {
    "id": "2b6566c375ec0394",
    "strada": "A75 (Francia)",
    "testo": "incidente dalle 00:02 del 27 dicembre 2026 · 266 m a nord di Espalem · Direzione Béziers (da Clermont-Ferrand)",
@@ -8954,19 +8875,6 @@
    "fine": "",
    "lat": 45.2993,
    "lon": 3.24521,
-   "paese": "Francia"
-  },
-  {
-   "id": "4eb12a9b59d40e1f",
-   "strada": "A6 (Francia)",
-   "testo": "incidente dalle 00:02 del 27 dicembre 2026 · Su 0 m · 397 m a nord di Chilly-Mazarin · Direzione Lyon (da Paris)",
-   "tipo": "incidente",
-   "quando": "2026-12-27T00:03:04.164+01:00",
-   "corsie": "",
-   "inizio": "2026-12-27T00:02:20+01:00",
-   "fine": "",
-   "lat": 48.70212,
-   "lon": 2.30791,
    "paese": "Francia"
   },
   {
@@ -9006,6 +8914,175 @@
    "fine": "",
    "lat": 48.81717,
    "lon": 2.42436,
+   "paese": "Francia"
+  },
+  {
+   "id": "7641e67c06384a61",
+   "strada": "A86 (Francia)",
+   "testo": "incidente dalle 00:33 del 27 dicembre 2026 · Su 0 m · 345 m a est di Vélizy centro · Direzione Versailles (da Rueil-Malmaison)",
+   "tipo": "incidente",
+   "quando": "2026-12-27T00:35:03.443+01:00",
+   "corsie": "",
+   "inizio": "2026-12-27T00:33:49+01:00",
+   "fine": "",
+   "lat": 48.78064,
+   "lon": 2.17857,
+   "paese": "Francia"
+  },
+  {
+   "id": "15a736877732fe97",
+   "strada": "A16 (Francia)",
+   "testo": "strada chiusa dalle 00:44 del 27 dicembre 2026 · Su 500 m · 1912 m a sud di A16 / A86 / A1 · Direzione Belgique - Oostende (da Paris)",
+   "tipo": "chiusura",
+   "quando": "2026-12-27T00:45:04.201+01:00",
+   "corsie": "carreggiata chiusa",
+   "inizio": "2026-12-27T00:44:32+01:00",
+   "fine": "",
+   "lat": 48.928,
+   "lon": 2.40329,
+   "paese": "Francia"
+  },
+  {
+   "id": "2b1c2f0294cc50e9",
+   "strada": "A16 (Francia)",
+   "testo": "incidente dalle 00:34 del 27 dicembre 2026 · Su 500 m · 1912 m a sud di A16 / A86 / A1 · Direzione Belgique - Oostende (da Paris)",
+   "tipo": "incidente",
+   "quando": "2026-12-27T00:45:04.201+01:00",
+   "corsie": "",
+   "inizio": "2026-12-27T00:34:08+01:00",
+   "fine": "",
+   "lat": 48.928,
+   "lon": 2.40329,
+   "paese": "Francia"
+  },
+  {
+   "id": "aa2f3d03e84b04f7",
+   "strada": "A620 (Francia)",
+   "testo": "segnalazione dalle 23:50 del 26 dicembre 2026 · 437 m a ovest di Empalot · Fuori dalle corsie di marcia · Direzione Toulouse sud (da Toulouse nord)",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:47:31.815+01:00",
+   "corsie": "",
+   "inizio": "2026-12-26T23:50:41.431000+01:00",
+   "fine": "",
+   "lat": 43.57288,
+   "lon": 1.43754,
+   "paese": "Francia"
+  },
+  {
+   "id": "958522bfb968a1db",
+   "strada": "A620 (Francia)",
+   "testo": "lavori dalle 00:46 del 27 dicembre 2026 · 437 m a ovest di Empalot · Fuori dalle corsie di marcia · Direzione Toulouse sud (da Toulouse nord)",
+   "tipo": "lavori",
+   "quando": "2026-12-27T00:47:31.815+01:00",
+   "corsie": "corsie ridotte",
+   "inizio": "2026-12-27T00:46:56.506000+01:00",
+   "fine": "",
+   "lat": 43.57288,
+   "lon": 1.43754,
+   "paese": "Francia"
+  },
+  {
+   "id": "330d52ec7b4107e6",
+   "strada": "Strada (Francia)",
+   "testo": "incidente dalle 00:47 del 27 dicembre 2026",
+   "tipo": "incidente",
+   "quando": "2026-12-27T00:47:54.202+01:00",
+   "corsie": "",
+   "inizio": "2026-12-27T00:47:53.019000+01:00",
+   "fine": "",
+   "lat": 45.694,
+   "lon": 4.84456,
+   "paese": "Francia"
+  },
+  {
+   "id": "a17e8de74eae232b",
+   "strada": "A31 (Francia)",
+   "testo": "incidente dalle 00:58 del 27 dicembre 2026 · 2129 m a sud di A30 · Fuori dalle corsie di marcia · GE_DIRE/Service regionale di gestione Grand Est (SREX)/District Metz/CEI Fameck · Direzione Luxembourg (da Lyon)",
+   "tipo": "incidente",
+   "quando": "2026-12-27T00:58:41.772+01:00",
+   "corsie": "",
+   "inizio": "2026-12-27T00:58:39.459000+01:00",
+   "fine": "",
+   "lat": 49.27401,
+   "lon": 6.17406,
+   "paese": "Francia"
+  },
+  {
+   "id": "7f7d5ba7d3392302",
+   "strada": "N137 (Francia)",
+   "testo": "incidente dalle 01:00 del 27 dicembre 2026 · 253 m a sud di area di servizio di La Berlaudais · Direzione Rennes (da Nantes)",
+   "tipo": "incidente",
+   "quando": "2026-12-27T01:00:44.287+01:00",
+   "corsie": "",
+   "inizio": "2026-12-27T01:00:42.263000+01:00",
+   "fine": "",
+   "lat": 47.89482,
+   "lon": -1.68693,
+   "paese": "Francia"
+  },
+  {
+   "id": "47ea944238697aeb",
+   "strada": "N104 (Francia)",
+   "testo": "incidente dalle 01:01 del 27 dicembre 2026 · Su 0 m · 979 m a ovest di Fond dei Prés · Direzione Villiers-Adam (da i Ulis)",
+   "tipo": "incidente",
+   "quando": "2026-12-27T01:02:03.220+01:00",
+   "corsie": "",
+   "inizio": "2026-12-27T01:01:31+01:00",
+   "fine": "",
+   "lat": 48.64447,
+   "lon": 2.19528,
+   "paese": "Francia"
+  },
+  {
+   "id": "a16d953207d1245b",
+   "strada": "N19 (Francia)",
+   "testo": "lavori dalle 01:15 del 27 dicembre 2026 alle 01:30 del 27 dicembre 2026 · Corsia di destra chiusa · 11078 m a ovest di Couthenans · Direzione Delle - Suisse (da Paris)",
+   "tipo": "lavori",
+   "quando": "2026-12-27T01:16:45.042+01:00",
+   "corsie": "corsie ridotte",
+   "inizio": "2026-12-27T01:15:00+01:00",
+   "fine": "2026-12-27T01:30:00+01:00",
+   "lat": 47.64091,
+   "lon": 6.60016,
+   "paese": "Francia"
+  },
+  {
+   "id": "c93a91f23b022fc7",
+   "strada": "N19 (Francia)",
+   "testo": "incidente dalle 00:28 del 27 dicembre 2026 alle 01:30 del 27 dicembre 2026 · 11078 m a ovest di Couthenans · Direzione Delle - Suisse (da Paris)",
+   "tipo": "incidente",
+   "quando": "2026-12-27T01:16:45.042+01:00",
+   "corsie": "",
+   "inizio": "2026-12-27T00:28:00+01:00",
+   "fine": "2026-12-27T01:30:00+01:00",
+   "lat": 47.64091,
+   "lon": 6.60016,
+   "paese": "Francia"
+  },
+  {
+   "id": "dc28794c50c30b18",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 01:21 del 27 dicembre 2026 · 2334 m a est di Locoal-Mendon · Direzione Brest (da Nantes)",
+   "tipo": "incidente",
+   "quando": "2026-12-27T01:21:17.057+01:00",
+   "corsie": "",
+   "inizio": "2026-12-27T01:21:14.735000+01:00",
+   "fine": "",
+   "lat": 47.7172,
+   "lon": -3.06063,
+   "paese": "Francia"
+  },
+  {
+   "id": "3459926dbe6d79c5",
+   "strada": "A31 (Francia)",
+   "testo": "segnalazione dalle 01:01 del 27 dicembre 2026 · 1534 m a sud di A30 · Fuori dalle corsie di marcia · GE_DIRE/Service regionale di gestione Grand Est (SREX)/District Metz/CEI Fameck · Direzione Luxembourg (da Lyon)",
+   "tipo": "altro",
+   "quando": "2026-12-27T01:21:58.104+01:00",
+   "corsie": "",
+   "inizio": "2026-12-27T01:01:31.675000+01:00",
+   "fine": "",
+   "lat": 49.27937,
+   "lon": 6.17306,
    "paese": "Francia"
   }
  ]
