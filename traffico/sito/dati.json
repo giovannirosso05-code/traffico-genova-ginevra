@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T06:49+00:00",
+ "aggiornato": "2026-12-27T07:04+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,121 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "93d0c6f0449a6813",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 08:02 del 27 dicembre 2026 tra Allacciamento A21 Torino-Piacenza-Brescia e Svincolo Casale Monferrato Sud in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-27T07:03:00Z",
+   "lat2": 45.12879,
+   "lon2": 8.48688,
+   "a": "Casale Monferrato Sud",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "0f4b4727860c332c",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicoli scortati per maltempo causa incidente dalle 08:01 del 27 dicembre 2026 tra Svincolo Modena Sud e Allacciamento A14 Bologna Borgo Panigale in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2026-12-27T07:02:00Z",
+   "lat": 44.57894,
+   "lon": 10.98035,
+   "da": "Modena Sud",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "e3fd7636c2715946",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "materiali dispersi a Svincolo Sanremo Ovest in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-27T06:57:00Z",
+   "lat": 43.8170397,
+   "lon": 7.7750646,
+   "da": "Sanremo Ovest",
+   "indicativo": true,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "5b1230e251cd03cc",
+   "strada": "A13 Bologna-Padova",
+   "testo": "perdita di carico causa perdita accidentale dalle 07:55 del 27 dicembre 2026 tra Svincolo Boara e Svincolo Monselice in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-27T06:56:00Z",
+   "lat": 45.11573,
+   "lon": 11.76611,
+   "da": "Boara",
+   "lat2": 45.23592,
+   "lon2": 11.77464,
+   "a": "Monselice",
+   "km": 16.1,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "1f26ab0065b647d8",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 07:55 del 27 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Guidonia - Montecelio in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-27T06:56:00Z",
+   "lat": 42.16898,
+   "lon": 12.61242,
+   "da": "Roma Nord",
+   "lat2": 41.97093,
+   "lon2": 12.69643,
+   "a": "Guidonia - Montecelio",
+   "km": 27.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "48bc67cc59a4b5a8",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 07:51 del 27 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Arezzo in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-27T06:53:00Z",
+   "lat": 43.32558,
+   "lon": 11.76204,
+   "da": "Monte San Savino",
+   "lat2": 43.42591,
+   "lon2": 11.95163,
+   "a": "Arezzo",
+   "km": 22.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "9402eb20001e9ad0",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "mezzi spargisale in azione dalle 07:50 del 27 dicembre 2026 tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato",
+   "tipo": "altro",
+   "quando": "2026-12-27T06:51:00Z",
+   "lat": 46.50919,
+   "lon": 13.32345,
+   "da": "Pontebba"
+  },
+  {
+   "id": "7eb272ff90ae1f27",
+   "strada": "A7 Milano-Genova",
+   "testo": "nebbia a banchi tra Svincolo Milano e Svincolo Tortona",
+   "tipo": "meteo",
+   "quando": "2026-12-27T06:49:00Z",
+   "lat": 44.51821,
+   "lon": 11.28293,
+   "da": "Milano",
+   "lat2": 44.90977,
+   "lon2": 8.8437,
+   "a": "Tortona",
+   "km": 237.1
+  },
   {
    "id": "e507a90cdcc7d4fe",
    "strada": "A14 Pescara-Bari",
@@ -55,16 +170,6 @@
    "km": 175.7
   },
   {
-   "id": "76fcda9df73658f7",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "veicolo in avaria a Area di servizio Salerno in direzione Svincolo A2 Raccordo di Reggio Calabria",
-   "tipo": "altro",
-   "quando": "2026-12-27T06:27:00Z",
-   "lat": 40.68532,
-   "lon": 14.76141,
-   "da": "Salerno"
-  },
-  {
    "id": "2a120d99964865de",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia tra Svincolo Asti Est - E74 - A33 Cuneo e Svincolo Alessandria Ovest",
@@ -73,23 +178,6 @@
    "lat2": 44.93857,
    "lon2": 8.58071,
    "a": "Alessandria Ovest"
-  },
-  {
-   "id": "71c30e925ee7128c",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 07:01 del 27 dicembre 2026 tra Svincolo Valmontone e Allacciamento Diramazione Roma Sud in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-27T06:18:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "km": 11.6,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "009470fa517fef34",
@@ -120,34 +208,11 @@
    "quando": "2026-12-27T06:05:00Z"
   },
   {
-   "id": "16402d90b3a8ae28",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "nebbia tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "meteo",
-   "quando": "2026-12-27T06:02:00Z",
-   "lat": 45.34132,
-   "lon": 9.32065,
-   "da": "Tangenziale Est Di Milano"
-  },
-  {
    "id": "1cb789f3e16e6885",
    "strada": "A52 Tangenziale Nord Di Milano",
    "testo": "veicolo in avaria tra Svincolo SP9 Vecchia Valassina e Svincolo SP131 Nova Milanese in direzione Allacciamento Tangenziale Est Di Milano",
    "tipo": "altro",
    "quando": "2026-12-27T06:00:00Z"
-  },
-  {
-   "id": "fadbc25c85eb9463",
-   "strada": "A90-GRA Salaria-Casilina",
-   "testo": "incidente a Area di servizio Settebagni in direzione Salaria",
-   "tipo": "incidente",
-   "quando": "2026-12-27T05:55:00Z",
-   "lat": 42.01824,
-   "lon": 12.52988,
-   "da": "Settebagni",
-   "dirlat": 42.9126816,
-   "dirlon": 13.8853522,
-   "dir": "Salaria"
   },
   {
    "id": "201b42612112ff5d",
@@ -169,20 +234,6 @@
    "lat": 39.94201,
    "lon": 15.76738,
    "da": "Maratea"
-  },
-  {
-   "id": "7eb272ff90ae1f27",
-   "strada": "A7 Milano-Genova",
-   "testo": "nebbia a banchi tra Svincolo Milano e Svincolo Tortona",
-   "tipo": "meteo",
-   "quando": "2026-12-27T05:29:00Z",
-   "lat": 44.51821,
-   "lon": 11.28293,
-   "da": "Milano",
-   "lat2": 44.90977,
-   "lon2": 8.8437,
-   "a": "Tortona",
-   "km": 237.1
   },
   {
    "id": "c02d796d3064ba86",
@@ -288,13 +339,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "a2d1debe54ebf7d0",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "mezzi spargisale in azione tra 8,745 km dopo Incrocio S.Angelo In Vado e 4,569 km prima di Incrocio Calmazzo - SS3 E Raccordo Fano-Fossombrone",
-   "tipo": "altro",
-   "quando": "2026-12-27T04:53:00Z"
-  },
-  {
    "id": "8448a8dcea657cf1",
    "strada": "SS108 Bis Silana Di Cariati",
    "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e Incrocio Garga - SS107 Silana Crotonese",
@@ -352,13 +396,6 @@
    "testo": "mezzi spargisale in azione tra 741 m dopo Incrocio Cerchio - SS83 Marsicana e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
    "tipo": "altro",
    "quando": "2026-12-27T04:21:00Z"
-  },
-  {
-   "id": "c95cd75c482daba0",
-   "strada": "SS16 Adriatica",
-   "testo": "mezzi spargisale in azione tra 1,952 km dopo Incrocio Casello Cattolica A14 Bologna-Taranto e 19,42 km prima di Incrocio Fano-Madonna del Ponte",
-   "tipo": "altro",
-   "quando": "2026-12-27T04:19:00Z"
   },
   {
    "id": "3ace7b412a64a07c",
@@ -432,21 +469,6 @@
    "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS108 Bis Silana Di Cariati e Incrocio Altilia-Grimaldi A3 Sa-Rc",
    "tipo": "altro",
    "quando": "2026-12-27T03:57:00Z"
-  },
-  {
-   "id": "978bb183609d69c9",
-   "strada": "SS64 Porrettana",
-   "testo": "mezzi spargisale in azione tra 200 m dopo Incrocio Pistoia e 232 m prima di Incrocio Ponte Della Venturina - SS632 Pracchia",
-   "tipo": "altro",
-   "quando": "2026-12-27T03:55:00Z",
-   "lat": 43.91443,
-   "lon": 10.91479,
-   "da": "Pistoia",
-   "lat2": 44.1285958,
-   "lon2": 10.9907273,
-   "a": "Ponte Della Venturina - SS632 Pracchia",
-   "indicativo": true,
-   "km": 29.5
   },
   {
    "id": "1cef299243f0b2eb",
@@ -532,45 +554,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "553aa3d3a822ba28",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia dalle 23:45 del 26 dicembre 2026 tra Svincolo Parma e Allacciamento Ramo Casalecchio",
-   "tipo": "meteo",
-   "quando": "2026-12-26T23:11:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.5106595,
-   "lon2": 11.2761027,
-   "a": "Ramo Casalecchio",
-   "indicativo": true,
-   "km": 99.8
-  },
-  {
-   "id": "30e9ca7af4847423",
-   "strada": "A7 Milano-Genova",
-   "testo": "nebbia a banchi tra Svincolo Milano e Allacciamento Diramazione Predosa-Bettole",
-   "tipo": "meteo",
-   "quando": "2026-12-26T22:45:00Z",
-   "lat": 44.51821,
-   "lon": 11.28293,
-   "da": "Milano",
-   "lat2": 44.7632379,
-   "lon2": 8.647828,
-   "a": "Predosa-Bettole",
-   "km": 252.3
-  },
-  {
-   "id": "784643b1b6fdaab7",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Lecco",
-   "tipo": "meteo",
-   "quando": "2026-12-26T22:44:00Z",
-   "lat2": 45.83906,
-   "lon2": 9.40158,
-   "a": "Lecco"
-  },
-  {
    "id": "4c3b95cd68220687",
    "strada": "TG-PV Tangenziale Di Pavia",
    "testo": "nebbia a banchi tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
@@ -599,29 +582,11 @@
    "a": "Treviso Sud"
   },
   {
-   "id": "f308f57d98809648",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "nebbia a banchi tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
-   "tipo": "meteo",
-   "quando": "2026-12-26T22:34:00Z"
-  },
-  {
    "id": "728e80f066183a83",
    "strada": "A13 Raccordo Porto Garibaldi",
    "testo": "nebbia dalle 23:30 del 26 dicembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo Ferrara-SS 16 Adriatica",
    "tipo": "meteo",
    "quando": "2026-12-26T22:32:00Z"
-  },
-  {
-   "id": "b0b642bb5935f56e",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "nebbia dalle 23:27 del 26 dicembre 2026 tra Allacciamento Diramazione Stroppiana-Santhia e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-26T22:28:00Z",
-   "lat": 45.2544918,
-   "lon": 8.443617,
-   "da": "Stroppiana-Santhia",
-   "indicativo": true
   },
   {
    "id": "51a6fcd718faaef5",
@@ -1136,6 +1101,69 @@
    "lon": 14.1862717,
    "da": "Butera",
    "indicativo": true
+  },
+  {
+   "id": "238e8f7baec2c25d",
+   "strada": "SS624 Palermo-Sciacca",
+   "testo": "divieto di circolazione dei mezzi con peso superiore a 26 tonnellate, riduzione di carreggiata causa lavori di manutenzione dalle 20:00 del 24 dicembre 2026 alle 23:59 del 7 gennaio 2027 tra Incrocio Giacalone e Incrocio S.Cipirello",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:41:00Z",
+   "lat": 38.01786,
+   "lon": 13.24755,
+   "da": "Giacalone",
+   "lat2": 37.96296,
+   "lon2": 13.1753795,
+   "a": "S.Cipirello",
+   "indicativo": true,
+   "km": 10.5
+  },
+  {
+   "id": "ffd3b724c78e8057",
+   "strada": "SP34(TN) SS239-Villa Rendena-SS421-Tavodo",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 24 alle 17:00 del 28 dicembre 2026 tra Incrocio SP34dir-Seo e Incrocio SS421-Tavodo",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:28:00Z",
+   "lat": 46.0561315,
+   "lon": 10.8704377,
+   "da": "SP34dir-Seo",
+   "indicativo": true
+  },
+  {
+   "id": "de86ff1ede1062df",
+   "strada": "SP241 Strada Riccomassimo",
+   "testo": "tratto chiuso causa lavori dalle 17:00 del 24 dicembre 2026 alle 23:59 del 8 gennaio 2027 tra Via San Carlo Borromeo e Via al Ruch",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T13:25:00Z",
+   "lat": 45.5333425,
+   "lon": 10.5137203,
+   "da": "Via San Carlo Borromeo",
+   "lat2": 45.8299577,
+   "lon2": 10.5037417,
+   "a": "Via al Ruch",
+   "indicativo": true,
+   "km": 39.6
+  },
+  {
+   "id": "82e7526ea2673588",
+   "strada": "SP41(GE) di Tiglietto",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 17:30 del 31 gennaio 2027 tra Incrocio SP456-Rossiglione e Incrocio SP79-Tiglieto",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:13:00Z"
+  },
+  {
+   "id": "7e22989cf97d539d",
+   "strada": "SP107 Via Cà Nova",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 15 febbraio 2027 alle 17:30 del 5 marzo 2027 tra Via Roma e Via Madonnetta",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:10:00Z",
+   "lat": 41.84023,
+   "lon": 12.45605,
+   "da": "Via Roma",
+   "lat2": 45.4036212,
+   "lon2": 11.8748947,
+   "a": "Via Madonnetta",
+   "indicativo": true,
+   "km": 478.8
   },
   {
    "id": "aspi557381",
