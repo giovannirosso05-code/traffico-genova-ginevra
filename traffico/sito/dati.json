@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T08:34+00:00",
+ "aggiornato": "2026-12-27T08:38+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,45 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a4538a27a77c6666",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "materiali dispersi a Svincolo Sanremo Ovest in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-27T08:37:00Z",
+   "lat": 43.8170397,
+   "lon": 7.7750646,
+   "da": "Sanremo Ovest",
+   "indicativo": true,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "fc427b767729c821",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "personale su strada dalle 09:33 del 27 dicembre 2026 tra Svincolo 10 Zona Industriale Roveri e Svincolo 11 SS253 S.Vitale-Ravenna in direzione autostrada Bologna-Taranto",
+   "tipo": "altro",
+   "quando": "2026-12-27T08:35:00Z"
+  },
+  {
+   "id": "e24196e579fa0b7e",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "perdita di carico dalle 09:14 del 27 dicembre 2026 tra Barriera Di Salerno M.S.Severino e Svincolo Castel S. Giorgio in direzione Caserta",
+   "tipo": "altro",
+   "quando": "2026-12-27T08:35:00Z",
+   "lat": 40.0890661,
+   "lon": 15.3462762,
+   "da": "Salerno M.S.Severino",
+   "lat2": 40.7844003,
+   "lon2": 14.6993869,
+   "a": "Castel S. Giorgio",
+   "indicativo": true,
+   "km": 113.7,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
   {
    "id": "ed0991d990caf1db",
    "strada": "A14 Bologna-Ancona",
@@ -92,24 +131,6 @@
    "dirlat": 43.7917623,
    "dirlon": 7.6033131,
    "dir": "Ventimiglia"
-  },
-  {
-   "id": "e24196e579fa0b7e",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "perdita di carico dalle 09:14 del 27 dicembre 2026 tra Barriera Di Salerno M.S.Severino e Svincolo Castel S. Giorgio in direzione Caserta",
-   "tipo": "altro",
-   "quando": "2026-12-27T08:16:00Z",
-   "lat": 40.0890661,
-   "lon": 15.3462762,
-   "da": "Salerno M.S.Severino",
-   "lat2": 40.7844003,
-   "lon2": 14.6993869,
-   "a": "Castel S. Giorgio",
-   "indicativo": true,
-   "km": 113.7,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "3790b706bb2a91c6",
@@ -221,23 +242,6 @@
    "quando": "2026-12-27T08:11:00Z"
   },
   {
-   "id": "b3cad0b96630e6d8",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 08:05 del 27 dicembre 2026 tra Svincolo Pontecorvo e Svincolo Ceprano in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-27T08:10:00Z",
-   "lat": 41.5008,
-   "lon": 13.67471,
-   "da": "Pontecorvo",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "b01a339064f54312",
    "strada": "Perugia Via Settevalli",
    "testo": "incidente a Via Settevalli",
@@ -253,13 +257,6 @@
    "lat": 39.96449,
    "lon": 15.93271,
    "da": "Laino Borgo"
-  },
-  {
-   "id": "76c9af143e076333",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo fermo o in avaria dalle 08:54 del 27 dicembre 2026 tra Allacciamento A12 Genova-Rosignano e Allacciamento A10 Genova-Ventimiglia in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-27T07:58:00Z"
   },
   {
    "id": "ca8add39f9a38e24",
@@ -293,32 +290,6 @@
    "dir": "SS16 Adriatica"
   },
   {
-   "id": "4d07f0f4febdd8cd",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "materiali dispersi a Svincolo Imperia Ovest in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-27T07:47:00Z",
-   "lat": 43.87841,
-   "lon": 7.99771,
-   "da": "Imperia Ovest",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
-   "id": "9fe2cfa97415ecc1",
-   "strada": "A6 Torino-Savona",
-   "testo": "veicolo in avaria a Svincolo Niella Tanaro in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-27T07:45:00Z",
-   "lat": 44.40517,
-   "lon": 7.93654,
-   "da": "Niella Tanaro",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "8d14ac3fe89c238b",
    "strada": "A14 Ancona-Pescara",
    "testo": "nebbia a banchi dalle 08:20 del 27 dicembre 2026 tra Svincolo Ancona Nord e Svincolo Loreto-Porto Recanati",
@@ -331,19 +302,6 @@
    "lon2": 13.64533,
    "a": "Loreto-Porto Recanati",
    "km": 28.5
-  },
-  {
-   "id": "141ad3e89999bbbb",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "veicolo in avaria a Svincolo Vado in direzione Svincolo Santena - A21 Torino-Brescia",
-   "tipo": "altro",
-   "quando": "2026-12-27T07:33:00Z",
-   "lat": 44.96786,
-   "lon": 7.72433,
-   "da": "Vado",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "9fca03ba78b41d58",
@@ -371,19 +329,6 @@
    "dirlat": 44.5535604,
    "dirlon": 10.4119138,
    "dir": "Canosa"
-  },
-  {
-   "id": "a5897d03a4b13de6",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria a Svincolo Berceto in direzione Parma",
-   "tipo": "altro",
-   "quando": "2026-12-27T07:13:00Z",
-   "lat": 44.50691,
-   "lon": 9.9492,
-   "da": "Berceto",
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
   },
   {
    "id": "bf0c9a7b8d87786a",
@@ -1170,6 +1115,50 @@
    "testo": "senso unico alternato causa lavori dalle 23:00 del 10 gennaio 2027 alle 17:00 del 11 agosto 2027 tra galleria artificiale Gabil Gabel e .",
    "tipo": "lavori",
    "quando": "2026-12-24T13:56:00Z"
+  },
+  {
+   "id": "14dbb4d72a8fab69",
+   "strada": "SS189 Della Valle Dei Platani",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 31 agosto alle 23:59 del 28 dicembre 2026 a Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:48:00Z"
+  },
+  {
+   "id": "cf5001f60615a7fb",
+   "strada": "SS190 Delle Solfare",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 7 alle 17:00 del 23 gennaio 2027 tra Incrocio Butera e Incrocio Lago Di Disueri",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:43:00Z",
+   "lat": 37.1863903,
+   "lon": 14.1862717,
+   "da": "Butera",
+   "indicativo": true
+  },
+  {
+   "id": "238e8f7baec2c25d",
+   "strada": "SS624 Palermo-Sciacca",
+   "testo": "divieto di circolazione dei mezzi con peso superiore a 26 tonnellate, riduzione di carreggiata causa lavori di manutenzione dalle 20:00 del 24 dicembre 2026 alle 23:59 del 7 gennaio 2027 tra Incrocio Giacalone e Incrocio S.Cipirello",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:41:00Z",
+   "lat": 38.01786,
+   "lon": 13.24755,
+   "da": "Giacalone",
+   "lat2": 37.96296,
+   "lon2": 13.1753795,
+   "a": "S.Cipirello",
+   "indicativo": true,
+   "km": 10.5
+  },
+  {
+   "id": "ffd3b724c78e8057",
+   "strada": "SP34(TN) SS239-Villa Rendena-SS421-Tavodo",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 24 alle 17:00 del 28 dicembre 2026 tra Incrocio SP34dir-Seo e Incrocio SS421-Tavodo",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:28:00Z",
+   "lat": 46.0561315,
+   "lon": 10.8704377,
+   "da": "SP34dir-Seo",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
