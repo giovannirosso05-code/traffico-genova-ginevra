@@ -1,26 +1,36 @@
 {
- "aggiornato": "2026-12-27T00:28+00:00",
+ "aggiornato": "2026-12-27T00:43+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (243 cantieri)",
-  "Francia": "ok (225 eventi)",
+  "Francia": "ok (223 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "9898ce13f33ed912",
-   "strada": "SS87 Sannitica",
-   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-12-27T00:27:00Z"
+   "id": "b3733239a447f08c",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "incidente dalle 01:41 del 27 dicembre 2026 tra Barriera Napoli Est e Svincolo Corso Malta in direzione Pozzuoli",
+   "tipo": "incidente",
+   "quando": "2026-12-27T00:42:00Z",
+   "lat": 40.91634,
+   "lon": 14.47086,
+   "da": "Napoli Est",
+   "lat2": 40.87229,
+   "lon2": 14.28002,
+   "a": "Corso Malta",
+   "km": 20.1,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
   },
   {
    "id": "cef6a6e13667ca1f",
    "strada": "A16 Napoli-Canosa",
    "testo": "incidente dalle 01:22 del 27 dicembre 2026 tra Svincolo Candela e Svincolo Cerignola in direzione Canosa",
    "tipo": "incidente",
-   "quando": "2026-12-27T00:24:00Z",
+   "quando": "2026-12-27T00:41:00Z",
    "lat": 41.15044,
    "lon": 15.52224,
    "da": "Candela",
@@ -31,6 +41,99 @@
    "dirlat": 44.5535604,
    "dirlon": 10.4119138,
    "dir": "Canosa"
+  },
+  {
+   "id": "c0fcdf9d3d684682",
+   "strada": "A14 Pescara-Bari",
+   "testo": "mezzi spargisale in azione dalle 00:11 del 27 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Val Di Sangro in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:37:00Z",
+   "lat": 42.15779,
+   "lon": 14.64282,
+   "da": "Vasto Nord-Casalbordino",
+   "lat2": 42.20968,
+   "lon2": 14.49438,
+   "a": "Val Di Sangro",
+   "km": 16.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "8ddbc014ec55ca09",
+   "strada": "A5 Raccordo A4",
+   "testo": "veicolo in avaria a Allacciamento A4 Torino-Trieste in direzione Allacciamento A4 Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:35:00Z"
+  },
+  {
+   "id": "b1d4cd0f68877ad0",
+   "strada": "A5 Raccordo A4",
+   "testo": "veicolo in avaria a Svincolo Albiano in direzione Allacciamento A5 Torino-Courmayeur",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:35:00Z",
+   "lat": 45.42316,
+   "lon": 7.94813,
+   "da": "Albiano",
+   "dirlat": 45.8316548,
+   "dirlon": 6.9461565,
+   "dir": "Courmayeur"
+  },
+  {
+   "id": "d522c96b7bd0d29d",
+   "strada": "A14 Diramazione Per Ravenna",
+   "testo": "mezzi spargisale in azione dalle 22:03 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:34:00Z"
+  },
+  {
+   "id": "c5267a0965cb8a31",
+   "strada": "A14 Diramazione Per Ravenna",
+   "testo": "nebbia dalle 01:32 del 27 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
+   "tipo": "meteo",
+   "quando": "2026-12-27T00:33:00Z"
+  },
+  {
+   "id": "bd7b61379f5864a8",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "mezzi spargisale in azione dalle 00:31 del 27 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Svincolo Teramo-Giulianova-Mosciano in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:31:00Z",
+   "lat": 42.5237485,
+   "lon": 14.1328701,
+   "da": "Pescara N. Citta S.Angelo",
+   "lat2": 42.71665,
+   "lon2": 13.91362,
+   "a": "Teramo-Giulianova-Mosciano",
+   "indicativo": true,
+   "km": 33.6,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "d15edb9f113cec95",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "tratto chiuso causa trasporto eccezionale dalle 01:04 alle 04:00 del 27 dicembre 2026 tra Svincolo Sestri Levante e Svincolo Chiavari in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-27T00:30:00Z",
+   "lat": 44.27368,
+   "lon": 9.42238,
+   "da": "Sestri Levante",
+   "lat2": 44.32817,
+   "lon2": 9.31866,
+   "a": "Chiavari",
+   "km": 12.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "9898ce13f33ed912",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-27T00:27:00Z"
   },
   {
    "id": "0de17bfe9b3332a7",
@@ -128,53 +231,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "1fdc45ba60f27a5c",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "mezzi spargisale in azione dalle 00:31 del 27 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Teramo-Giulianova-Mosciano in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-27T00:08:00Z",
-   "lat2": 42.71665,
-   "lon2": 13.91362,
-   "a": "Teramo-Giulianova-Mosciano",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "153800cf41a21ac5",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "tratto chiuso causa trasporto eccezionale dalle 01:04 alle 04:00 del 27 dicembre 2026 tra Svincolo Sestri Levante e Svincolo Lavagna in direzione Genova",
-   "tipo": "chiusura",
-   "quando": "2026-12-27T00:07:00Z",
-   "lat": 44.27368,
-   "lon": 9.42238,
-   "da": "Sestri Levante",
-   "lat2": 44.31637,
-   "lon2": 9.3529,
-   "a": "Lavagna",
-   "km": 8.7,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "ff80c756d6de4532",
-   "strada": "A14 Pescara-Bari",
-   "testo": "mezzi spargisale in azione dalle 00:11 del 27 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Val Di Sangro in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-27T00:07:00Z",
-   "lat": 42.05791,
-   "lon": 14.77133,
-   "da": "Vasto Sud",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 34.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "cf640811d8fdd10d",
@@ -314,17 +370,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "a303e92639706a21",
-   "strada": "SS19 Delle Calabrie",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra 6,481 km dopo Incrocio Casalbuono e Incrocio Lagonegro Nord - SS585 Fondo Valle Del Noce",
-   "tipo": "code",
-   "quando": "2026-12-26T23:13:00Z",
-   "lat": 40.2157502,
-   "lon": 15.6815866,
-   "da": "Casalbuono",
-   "indicativo": true
-  },
-  {
    "id": "357c9d2bcbefc8e3",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 6,134 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -349,20 +394,6 @@
    "a": "Ramo Casalecchio",
    "indicativo": true,
    "km": 99.8
-  },
-  {
-   "id": "8051c8bf13e41e39",
-   "strada": "A25 Torano-Pescara",
-   "testo": "mezzi spargisale in azione dalle 00:05 del 27 dicembre 2026 tra Svincolo Avezzano e Svincolo Sulmona-Pratola Peligna",
-   "tipo": "altro",
-   "quando": "2026-12-26T23:07:00Z",
-   "lat": 42.05786,
-   "lon": 13.41163,
-   "da": "Avezzano",
-   "lat2": 42.10791,
-   "lon2": 13.86504,
-   "a": "Sulmona-Pratola Peligna",
-   "km": 45.4
   },
   {
    "id": "5e18f33b9988faf7",
@@ -688,16 +719,6 @@
    "quando": "2026-12-26T21:42:00Z"
   },
   {
-   "id": "f17e7c61c6688008",
-   "strada": "SS16 Adriatica",
-   "testo": "mezzi spargisale in azione tra 1,845 km dopo Incrocio Pinarella - SS71 Bis Umbro Casent. Rom. e 1,435 km prima di Incrocio Cattolica",
-   "tipo": "altro",
-   "quando": "2026-12-26T21:41:00Z",
-   "lat2": 43.95238,
-   "lon2": 12.72535,
-   "a": "Cattolica"
-  },
-  {
    "id": "50e36884315a00b1",
    "strada": "A7 Milano-Genova",
    "testo": "mezzi spargisale in azione dalle 22:39 del 26 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Genova Bolzaneto",
@@ -734,20 +755,6 @@
    "km": 18.8
   },
   {
-   "id": "d2f30861ea08b50e",
-   "strada": "A1 Roma-Napoli",
-   "testo": "mezzi spargisale in azione dalle 22:10 del 26 dicembre 2026 tra Svincolo Frosinone e Svincolo Capua",
-   "tipo": "altro",
-   "quando": "2026-12-26T21:15:00Z",
-   "lat": 41.6187,
-   "lon": 13.31508,
-   "da": "Frosinone",
-   "lat2": 41.16377,
-   "lon2": 14.17859,
-   "a": "Capua",
-   "km": 105.6
-  },
-  {
    "id": "20114ebd3831926d",
    "strada": "SS586 Della Valle Dell aveto",
    "testo": "corsia chiusa causa lavori di manutenzione a Incrocio Carasco - SS225 Della Fontanabuona",
@@ -777,13 +784,6 @@
    "lat2": 44.2508,
    "lon2": 12.09554,
    "a": "Forli"
-  },
-  {
-   "id": "d522c96b7bd0d29d",
-   "strada": "A14 Diramazione Per Ravenna",
-   "testo": "mezzi spargisale in azione dalle 22:03 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
-   "tipo": "altro",
-   "quando": "2026-12-26T21:04:00Z"
   },
   {
    "id": "75a9e5ce25124df9",
@@ -906,26 +906,6 @@
    "dirlat": 45.7795805,
    "dirlon": 10.425873,
    "dir": "Brescia"
-  },
-  {
-   "id": "0904e17726d17bec",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 21:09 del 26 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
-   "tipo": "altro",
-   "quando": "2026-12-26T20:10:00Z",
-   "lat2": 45.70075,
-   "lon2": 8.60839,
-   "a": "Castelletto Ticino"
-  },
-  {
-   "id": "332304697413a950",
-   "strada": "A8 Milano-Varese",
-   "testo": "mezzi spargisale in azione dalle 21:08 del 26 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
-   "tipo": "altro",
-   "quando": "2026-12-26T20:09:00Z",
-   "lat2": 45.64977,
-   "lon2": 8.84437,
-   "a": "Varese"
   },
   {
    "id": "b66cdff0e76b7fc2",
@@ -1133,6 +1113,40 @@
    "dirlat": 44.2334238,
    "dirlon": 8.2525727,
    "dir": "Savona"
+  },
+  {
+   "id": "e41fb71285c534e2",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 4,6 km dopo Svincolo Ceva e 9,956 km prima di Svincolo Millesimo in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-26T11:31:00Z",
+   "lat": 44.37298,
+   "lon": 8.04001,
+   "da": "Ceva",
+   "lat2": 44.3651,
+   "lon2": 8.19741,
+   "a": "Millesimo",
+   "km": 15.1,
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "ebeebe00ddfc8a33",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 12,95 km prima di Svincolo Pontremoli e 6,69 km dopo Svincolo Berceto in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-26T10:18:00Z",
+   "lat": 44.35359,
+   "lon": 9.89669,
+   "da": "Pontremoli",
+   "lat2": 44.50691,
+   "lon2": 9.9492,
+   "a": "Berceto",
+   "km": 21.1,
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
   },
   {
    "id": "aspi557381",
@@ -9031,32 +9045,6 @@
    "fine": "",
    "lat": 48.64447,
    "lon": 2.19528,
-   "paese": "Francia"
-  },
-  {
-   "id": "a16d953207d1245b",
-   "strada": "N19 (Francia)",
-   "testo": "lavori dalle 01:15 del 27 dicembre 2026 alle 01:30 del 27 dicembre 2026 · Corsia di destra chiusa · 11078 m a ovest di Couthenans · Direzione Delle - Suisse (da Paris)",
-   "tipo": "lavori",
-   "quando": "2026-12-27T01:16:45.042+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-27T01:15:00+01:00",
-   "fine": "2026-12-27T01:30:00+01:00",
-   "lat": 47.64091,
-   "lon": 6.60016,
-   "paese": "Francia"
-  },
-  {
-   "id": "c93a91f23b022fc7",
-   "strada": "N19 (Francia)",
-   "testo": "incidente dalle 00:28 del 27 dicembre 2026 alle 01:30 del 27 dicembre 2026 · 11078 m a ovest di Couthenans · Direzione Delle - Suisse (da Paris)",
-   "tipo": "incidente",
-   "quando": "2026-12-27T01:16:45.042+01:00",
-   "corsie": "",
-   "inizio": "2026-12-27T00:28:00+01:00",
-   "fine": "2026-12-27T01:30:00+01:00",
-   "lat": 47.64091,
-   "lon": 6.60016,
    "paese": "Francia"
   },
   {
