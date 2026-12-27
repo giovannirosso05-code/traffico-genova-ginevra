@@ -1,25 +1,224 @@
 {
- "aggiornato": "2026-12-27T18:49+00:00",
+ "aggiornato": "2026-12-27T19:04+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (224 cantieri)",
-  "Francia": "ok (272 eventi)",
+  "Francia": "ok (268 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "23b9b47eb7c150a7",
-   "strada": "A6 Torino-Savona",
-   "testo": "veicolo in avaria a Svincolo Fossano in direzione Savona",
+   "id": "2aa170d76de42925",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 20:02 alle 20:47 del 27 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara N. Citta S.Angelo in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-27T19:03:00Z",
+   "lat2": 42.5237485,
+   "lon2": 14.1328701,
+   "a": "Pescara N. Citta S.Angelo",
+   "indicativo": true,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "2aa170d76de42925",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 20:02 alle 20:47 del 27 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara N. Citta S.Angelo in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-27T19:03:00Z",
+   "lat2": 42.5237485,
+   "lon2": 14.1328701,
+   "a": "Pescara N. Citta S.Angelo",
+   "indicativo": true,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "cd53e6fd5d9dd7a2",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 20:01 alle 20:46 del 27 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara N. Citta S.Angelo in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-27T19:03:00Z",
+   "lat2": 42.5237485,
+   "lon2": 14.1328701,
+   "a": "Pescara N. Citta S.Angelo",
+   "indicativo": true,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "1f30e5265b88da62",
+   "strada": "A7 Milano-Genova",
+   "testo": "nebbia tra Svincolo Milano e Svincolo Tortona",
+   "tipo": "meteo",
+   "quando": "2026-12-27T19:03:00Z",
+   "lat": 44.51821,
+   "lon": 11.28293,
+   "da": "Milano",
+   "lat2": 44.90977,
+   "lon2": 8.8437,
+   "a": "Tortona",
+   "km": 237.1
+  },
+  {
+   "id": "4c3b95cd68220687",
+   "strada": "TG-PV Tangenziale Di Pavia",
+   "testo": "nebbia a banchi tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
+   "tipo": "meteo",
+   "quando": "2026-12-27T19:02:00Z"
+  },
+  {
+   "id": "fb169f903d2dfb8b",
+   "strada": "A7 Raccordo Bereguardo-Pavia",
+   "testo": "nebbia a banchi tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
+   "tipo": "meteo",
+   "quando": "2026-12-27T19:02:00Z",
+   "lat2": 45.1862964,
+   "lon2": 9.2083602,
+   "a": "Tangenziale Di Pavia",
+   "indicativo": true
+  },
+  {
+   "id": "c06017ac8412031a",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "nebbia a banchi tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "meteo",
+   "quando": "2026-12-27T19:02:00Z",
+   "lat": 45.34132,
+   "lon": 9.32065,
+   "da": "Tangenziale Est Di Milano"
+  },
+  {
+   "id": "f308f57d98809648",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "nebbia a banchi tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
+   "tipo": "meteo",
+   "quando": "2026-12-27T19:01:00Z"
+  },
+  {
+   "id": "9218f84dc428bc47",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code a tratti causa traffico intenso dalle 15:23 del 27 dicembre 2026 tra Svincolo Valdarno e Svincolo Firenze Sud in direzione Firenze",
+   "tipo": "code",
+   "quando": "2026-12-27T19:00:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.74045,
+   "lon2": 11.28486,
+   "a": "Firenze Sud",
+   "km": 37.0,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "fcb5262676bfbae3",
+   "strada": "Genova Strada Aldo Moro",
+   "testo": "incidente a Strada Aldo Moro in direzione ponente",
+   "tipo": "incidente",
+   "quando": "2026-12-27T18:59:00Z"
+  },
+  {
+   "id": "56e4561e27a0a122",
+   "strada": "SS195 Sulcitana",
+   "testo": "traffico rallentato causa incidente a Incrocio S.Giovanni Suergiu - SS126 Sud Occ. Sarda",
+   "tipo": "incidente",
+   "quando": "2026-12-27T18:59:00Z"
+  },
+  {
+   "id": "95d77ae0ccf719ed",
+   "strada": "SS52 Carnica",
+   "testo": "mezzi spargisale in azione tra 392 m dopo Incrocio Pelos Di Cadore e 1,751 km prima di Incrocio S.Stefano Di Cadore",
    "tipo": "altro",
-   "quando": "2026-12-27T18:48:00Z",
-   "lat": 44.53687,
-   "lon": 7.78883,
-   "da": "Fossano",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
+   "quando": "2026-12-27T18:57:00Z"
+  },
+  {
+   "id": "e0442a02ca7d8fe6",
+   "strada": "Tangenziale Est (RM)",
+   "testo": "code a tratti causa lavori tra Incrocio Uscita Corso di Francia e Incrocio Galleria Giovanni XXIII in direzione Piazzale Clodio",
+   "tipo": "lavori",
+   "quando": "2026-12-27T18:52:00Z",
+   "lat": 45.07154,
+   "lon": 7.54604,
+   "da": "Corso di Francia",
+   "dirlat": 41.9167564,
+   "dirlon": 12.4549115,
+   "dir": "Piazzale Clodio"
+  },
+  {
+   "id": "6e0078bf9c97e47a",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "incidente a Svincolo Eboli in direzione Svincolo A2 Raccordo di Reggio Calabria",
+   "tipo": "incidente",
+   "quando": "2026-12-27T18:51:00Z",
+   "lat": 40.60781,
+   "lon": 15.04949,
+   "da": "Eboli"
+  },
+  {
+   "id": "7716416d185e7c5a",
+   "strada": "Perugia Strada Vicinale Centova",
+   "testo": "incidente a Strada Vicinale Centova",
+   "tipo": "incidente",
+   "quando": "2026-12-27T18:51:00Z"
+  },
+  {
+   "id": "42388654db64b58b",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 19:50 del 27 dicembre 2026 tra Svincolo Santa Croce Sull arno e Svincolo San Miniato Basso in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-27T18:51:00Z",
+   "lat": 43.69245,
+   "lon": 10.78633,
+   "da": "Santa Croce Sull arno",
+   "lat2": 43.6928368,
+   "lon2": 10.8430038,
+   "a": "San Miniato Basso",
+   "indicativo": true,
+   "km": 5.5,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "0844c65a06b56d8f",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "veicolo fermo o in avaria dalle 19:49 del 27 dicembre 2026 tra Svincolo Santa Croce Sull arno e Svincolo San Miniato Basso in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-27T18:50:00Z",
+   "lat": 43.69245,
+   "lon": 10.78633,
+   "da": "Santa Croce Sull arno",
+   "lat2": 43.6928368,
+   "lon2": 10.8430038,
+   "a": "San Miniato Basso",
+   "indicativo": true,
+   "km": 5.5,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "770048f42cf7290e",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 19:49 del 27 dicembre 2026 tra Svincolo Candela e Svincolo Cerignola in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-27T18:50:00Z",
+   "lat": 41.15044,
+   "lon": 15.52224,
+   "da": "Candela",
+   "lat2": 41.27554,
+   "lon2": 15.86966,
+   "a": "Cerignola",
+   "km": 38.7,
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
   },
   {
    "id": "07906fce739e87d9",
@@ -86,24 +285,6 @@
    "da": "Borgo D ale"
   },
   {
-   "id": "45e522f8507f72d2",
-   "strada": "SS448 Di Baschi",
-   "testo": "corsia chiusa a Incrocio Acqualoreto in direzione Incrocio Ponte Rio - SS3 Bis E SS79 Bis Orvietana",
-   "tipo": "chiusura",
-   "quando": "2026-12-27T18:47:00Z",
-   "lat": 42.7279494,
-   "lon": 12.33563,
-   "da": "Acqualoreto",
-   "indicativo": true
-  },
-  {
-   "id": "c2fcaf4a32f218d1",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "veicolo in avaria tra Svincolo Lambrate: Melzo - Dogana Segrate e Svincolo Gobba: Treviglio-Vimodrone in direzione Svincolo Lecco",
-   "tipo": "altro",
-   "quando": "2026-12-27T18:46:00Z"
-  },
-  {
    "id": "283567b265ba50d8",
    "strada": "A51 Tangenziale Est Di Milano",
    "testo": "code causa traffico intenso a Svincolo Via Mecenate: Ponte Lambro in direzione Allacciamento A1 Milano-Napoli",
@@ -142,23 +323,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "ddaf69003d4af772",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code a tratti causa traffico intenso dalle 15:23 del 27 dicembre 2026 tra Svincolo Arezzo e Svincolo Firenze Sud in direzione Firenze",
-   "tipo": "code",
-   "quando": "2026-12-27T18:37:00Z",
-   "lat": 43.42591,
-   "lon": 11.95163,
-   "da": "Arezzo",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 76.9,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "2b0f46845c4b6c98",
@@ -239,61 +403,6 @@
    "dir": "Stadio Olimpico"
   },
   {
-   "id": "960b736fb0feb63d",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "perdita di carico dalle 19:25 del 27 dicembre 2026 tra Svincolo Prato Est e Svincolo Prato Ovest in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-27T18:27:00Z",
-   "lat": 43.85342,
-   "lon": 11.11794,
-   "da": "Prato Est",
-   "lat2": 43.87863,
-   "lon2": 11.03288,
-   "a": "Prato Ovest",
-   "km": 8.8,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
-   "id": "6cc13f11c0c2d809",
-   "strada": "Tangenziale Est (RM)",
-   "testo": "code a tratti causa lavori tra Incrocio Uscita Viale Tor di Quinto e Incrocio Galleria Giovanni XXIII in direzione Piazzale Clodio",
-   "tipo": "lavori",
-   "quando": "2026-12-27T18:26:00Z",
-   "lat": 41.94025,
-   "lon": 12.48106,
-   "da": "Viale Tor di Quinto",
-   "dirlat": 41.9167564,
-   "dirlon": 12.4549115,
-   "dir": "Piazzale Clodio"
-  },
-  {
-   "id": "90c74d8f936a03a0",
-   "strada": "Genova Strada Aldo Moro",
-   "testo": "veicolo in avaria a Strada Aldo Moro in direzione ponente",
-   "tipo": "altro",
-   "quando": "2026-12-27T18:22:00Z"
-  },
-  {
-   "id": "2e65e276ea997d69",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 19:14 del 27 dicembre 2026 tra Svincolo Vercelli Est e Allacciamento Diramazione Stroppiana-Santhia in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-27T18:20:00Z",
-   "lat": 45.35968,
-   "lon": 8.4837,
-   "da": "Vercelli Est",
-   "lat2": 45.2544918,
-   "lon2": 8.443617,
-   "a": "Stroppiana-Santhia",
-   "indicativo": true,
-   "km": 14.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "34aa3b86244b1e1f",
    "strada": "A1 Firenze-Roma",
    "testo": "personale su strada causa lavori dalle 18:17 alle 20:02 del 27 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Chiusi-Chianciano",
@@ -326,23 +435,6 @@
    "quando": "2026-12-27T18:15:00Z"
   },
   {
-   "id": "7fa3dbab92c8b3d6",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 19:14 del 27 dicembre 2026 tra Svincolo Ferentino e Svincolo Anagni - Fiuggi in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-27T18:15:00Z",
-   "lat": 41.64453,
-   "lon": 13.25583,
-   "da": "Ferentino",
-   "lat2": 41.72172,
-   "lon2": 13.11652,
-   "a": "Anagni - Fiuggi",
-   "km": 17.3,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "6c8f712f255b43bc",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "mezzi spargisale in azione tra 3,814 km dopo Incrocio SP80 e 16 km prima di Incrocio Verona Nord - SS11 Padana Superiore",
@@ -372,23 +464,6 @@
    "dirlat": 41.9180204,
    "dirlon": 12.7456856,
    "dir": "da Teramo"
-  },
-  {
-   "id": "089df9960d863df2",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 19:01 del 27 dicembre 2026 tra Svincolo Valmontone e Allacciamento Diramazione Roma Sud in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-27T18:04:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "km": 11.6,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "31550a99b045cdaa",
@@ -450,23 +525,6 @@
    "lat": 41.76577,
    "lon": 14.77508,
    "da": "Casacalenda"
-  },
-  {
-   "id": "7bed8e05ed6ac805",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 18:43 del 27 dicembre 2026 tra Svincolo Grottammare e Svincolo Pedaso in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-27T17:49:00Z",
-   "lat": 42.9823,
-   "lon": 13.8621,
-   "da": "Grottammare",
-   "lat2": 43.0948,
-   "lon2": 13.83754,
-   "a": "Pedaso",
-   "km": 15.2,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "d0ece17eca9424c8",
@@ -542,20 +600,6 @@
    "quando": "2026-12-27T17:27:00Z"
   },
   {
-   "id": "1f30e5265b88da62",
-   "strada": "A7 Milano-Genova",
-   "testo": "nebbia tra Svincolo Milano e Svincolo Tortona",
-   "tipo": "meteo",
-   "quando": "2026-12-27T17:23:00Z",
-   "lat": 44.51821,
-   "lon": 11.28293,
-   "da": "Milano",
-   "lat2": 44.90977,
-   "lon2": 8.8437,
-   "a": "Tortona",
-   "km": 237.1
-  },
-  {
    "id": "d251c60777035f53",
    "strada": "SS653 Della Valle Del Sinni",
    "testo": "traffico rallentato causa incidente a Incrocio Guardamarina - SS106 Jonica in direzione Incrocio Guardamarina - SS106 Jonica",
@@ -563,36 +607,11 @@
    "quando": "2026-12-27T17:21:00Z"
   },
   {
-   "id": "cbfe8cb83381afe1",
-   "strada": "Gazzaniga SS671",
-   "testo": "incidente a SS671",
-   "tipo": "incidente",
-   "quando": "2026-12-27T17:19:00Z"
-  },
-  {
-   "id": "e7175f849e87b383",
-   "strada": "Toscolano-Maderno Piazza San Marco",
-   "testo": "incidente a Via Roma",
-   "tipo": "incidente",
-   "quando": "2026-12-27T17:19:00Z"
-  },
-  {
    "id": "320bfc985da6ece4",
    "strada": "SS539 Di Manoppello",
    "testo": "mezzi spargisale in azione tra Incrocio Manoppello Nord - SS5 Tiburtina e Incrocio Torre Del Colle - SS263 Di Val Di Foro",
    "tipo": "altro",
    "quando": "2026-12-27T17:15:00Z"
-  },
-  {
-   "id": "2ad8a3362f3c0f60",
-   "strada": "SS54 Del Friuli",
-   "testo": "mezzi spargisale in azione tra 1,065 km dopo Incrocio Pulfero e 47,263 km prima di Incrocio Passo Del Predil/Confine Con La Slovenia",
-   "tipo": "altro",
-   "quando": "2026-12-27T17:15:00Z",
-   "lat": 46.1792746,
-   "lon": 13.4779928,
-   "da": "Pulfero",
-   "indicativo": true
   },
   {
    "id": "ca97bd941b488614",
@@ -630,13 +649,6 @@
    "quando": "2026-12-27T17:09:00Z"
   },
   {
-   "id": "4c3b95cd68220687",
-   "strada": "TG-PV Tangenziale Di Pavia",
-   "testo": "nebbia a banchi tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
-   "tipo": "meteo",
-   "quando": "2026-12-27T17:07:00Z"
-  },
-  {
    "id": "07e2486744a176e8",
    "strada": "A24 Roma-Teramo",
    "testo": "impianto di distribuzione carburante chiuso dalle 18:05 del 27 dicembre 2026 a Area di servizio Valle Aterno in direzione Roma",
@@ -648,17 +660,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "fb169f903d2dfb8b",
-   "strada": "A7 Raccordo Bereguardo-Pavia",
-   "testo": "nebbia a banchi tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
-   "tipo": "meteo",
-   "quando": "2026-12-27T17:06:00Z",
-   "lat2": 45.1862964,
-   "lon2": 9.2083602,
-   "a": "Tangenziale Di Pavia",
-   "indicativo": true
   },
   {
    "id": "fbf274c3e11bc512",
@@ -679,23 +680,6 @@
    "quando": "2026-12-27T17:05:00Z"
   },
   {
-   "id": "bdcc11e5e6988eeb",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 17:39 del 27 dicembre 2026 tra Svincolo Alessandria Sud e Allacciamento Diram. Predosa-Bettole in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-27T17:05:00Z",
-   "lat": 44.87699,
-   "lon": 8.57041,
-   "da": "Alessandria Sud",
-   "lat2": 44.7632379,
-   "lon2": 8.647828,
-   "a": "Predosa-Bettole",
-   "km": 16.9,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "382a3abba441880c",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -705,23 +689,6 @@
    "lon2": 14.0671779,
    "a": "Roccaraso - SS84 Frentana",
    "indicativo": true
-  },
-  {
-   "id": "c06017ac8412031a",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "nebbia a banchi tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "meteo",
-   "quando": "2026-12-27T16:59:00Z",
-   "lat": 45.34132,
-   "lon": 9.32065,
-   "da": "Tangenziale Est Di Milano"
-  },
-  {
-   "id": "f308f57d98809648",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "nebbia a banchi tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
-   "tipo": "meteo",
-   "quando": "2026-12-27T16:58:00Z"
   },
   {
    "id": "b18974ea3a41eede",
@@ -827,23 +794,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "706730400649b4a8",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 17:07 del 27 dicembre 2026 tra Svincolo Attigliano e Svincolo Orte in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-27T16:09:00Z",
-   "lat": 42.50959,
-   "lon": 12.29278,
-   "da": "Attigliano",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 9.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "0883cdf3c21a9024",
@@ -1193,6 +1143,37 @@
    "dirlat": 45.8316548,
    "dirlon": 6.9461565,
    "dir": "Courmayeur"
+  },
+  {
+   "id": "57059d494009af0c",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra Svincolo La Spezia Porto est -Via Valdilocchi-Interc.Lerici e 787 m dopo Area di servizio Melara Est in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-26T03:38:00Z",
+   "lat2": 44.11566,
+   "lon2": 9.87985,
+   "a": "Melara Est",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "c6de19dc658f31af",
+   "strada": "SS641 Del Passo Fedaia",
+   "testo": "tratto chiuso causa misure di sicurezza dalle 00:00 del 25 dicembre 2026 a Incrocio Passo della Fedaia Confine TN-BL",
+   "tipo": "chiusura",
+   "quando": "2026-12-25T20:55:00Z"
+  },
+  {
+   "id": "248b9d42ee0f7b2e",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 8 giugno 2026 alle 23:59 del 30 aprile 2027 tra Incrocio Casello Venaus A32 Torino-Bardonecchia e Incrocio Molaretto",
+   "tipo": "lavori",
+   "quando": "2026-12-25T15:56:00Z",
+   "lat2": 45.1729841,
+   "lon2": 7.0028146,
+   "a": "Molaretto",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
@@ -9221,60 +9202,6 @@
    "fine": "2026-12-27T21:30:00+01:00",
    "lat": 46.10548,
    "lon": 3.96912,
-   "paese": "Francia"
-  },
-  {
-   "id": "19ce6fad772b1fc3",
-   "strada": "N83 (Francia)",
-   "testo": "strada chiusa dalle 19:05 del 27 dicembre 2026 alle 20:00 del 27 dicembre 2026 · Deviazione par Quingey RD13 e RD17 in i 2 direzione · Da 6617 m a nord di 42760 fino a 8952 m a sud di Larnod",
-   "tipo": "chiusura",
-   "quando": "2026-12-27T19:08:37.339+01:00",
-   "corsie": "carreggiata chiusa",
-   "inizio": "2026-12-27T19:05:00+01:00",
-   "fine": "2026-12-27T20:00:00+01:00",
-   "lat": 47.1105,
-   "lon": 5.90526,
-   "paese": "Francia",
-   "lat2": 47.08089,
-   "lon2": 5.88313
-  },
-  {
-   "id": "73c9dfa644c9248b",
-   "strada": "N83 (Francia)",
-   "testo": "incidente dalle 18:33 del 27 dicembre 2026 alle 20:00 del 27 dicembre 2026 · N83 interrotto in i 2 direzione · 11801 m a sud di Larnod",
-   "tipo": "incidente",
-   "quando": "2026-12-27T19:08:37.339+01:00",
-   "corsie": "",
-   "inizio": "2026-12-27T18:33:00+01:00",
-   "fine": "2026-12-27T20:00:00+01:00",
-   "lat": 47.08898,
-   "lon": 5.88634,
-   "paese": "Francia"
-  },
-  {
-   "id": "76e8ef069adb057c",
-   "strada": "A77 (Francia)",
-   "testo": "incidente dalle 16:34 del 27 dicembre 2026 alle 20:00 del 27 dicembre 2026 · 4078 m a sud di Pouilly-sur-Loire · Direzione Paris (da Nevers)",
-   "tipo": "incidente",
-   "quando": "2026-12-27T19:09:11.865+01:00",
-   "corsie": "",
-   "inizio": "2026-12-27T16:34:00+01:00",
-   "fine": "2026-12-27T20:00:00+01:00",
-   "lat": 47.24071,
-   "lon": 3.00558,
-   "paese": "Francia"
-  },
-  {
-   "id": "386e6a0f2ea7b863",
-   "strada": "A77 (Francia)",
-   "testo": "lavori dalle 17:08 del 27 dicembre 2026 alle 20:00 del 27 dicembre 2026 · Corsia chiusa a destra · 4078 m a sud di Pouilly-sur-Loire · Direzione Paris (da Nevers)",
-   "tipo": "lavori",
-   "quando": "2026-12-27T19:09:11.865+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-27T17:08:00+01:00",
-   "fine": "2026-12-27T20:00:00+01:00",
-   "lat": 47.24071,
-   "lon": 3.00558,
    "paese": "Francia"
   },
   {
