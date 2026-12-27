@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T08:38+00:00",
+ "aggiornato": "2026-12-27T08:49+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,81 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ad8843e1b848abe4",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 09:41 del 27 dicembre 2026 tra Svincolo Val Di Sangro e Svincolo Vasto Nord-Casalbordino in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-27T08:46:00Z",
+   "lat": 42.20968,
+   "lon": 14.49438,
+   "da": "Val Di Sangro",
+   "lat2": 42.15779,
+   "lon2": 14.64282,
+   "a": "Vasto Nord-Casalbordino",
+   "km": 16.2,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "5113ce7cda19ddf1",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "personale su strada causa lavori dalle 09:43 alle 10:28 del 27 dicembre 2026 a Svincolo Saronno in direzione da Como",
+   "tipo": "lavori",
+   "quando": "2026-12-27T08:45:00Z",
+   "lat": 45.62147,
+   "lon": 9.01345,
+   "da": "Saronno",
+   "dirlat": 38.2525372,
+   "dirlon": 15.7118677,
+   "dir": "da Como"
+  },
+  {
+   "id": "b2481c9354a36029",
+   "strada": "A13 Bologna-Padova",
+   "testo": "incidente dalle 09:40 del 27 dicembre 2026 tra Svincolo Padova Zona Industriale-Interporto e Allacciamento A4 Torino-Trieste in direzione Padova",
+   "tipo": "incidente",
+   "quando": "2026-12-27T08:43:00Z",
+   "lat": 45.3848726,
+   "lon": 11.9305881,
+   "da": "Padova Zona Industriale-Interporto",
+   "indicativo": true,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "81f00ecee3d8b38f",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada dalle 09:41 del 27 dicembre 2026 tra Svincolo Val Di Sangro e Svincolo Vasto Nord-Casalbordino in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-27T08:42:00Z",
+   "lat": 42.20968,
+   "lon": 14.49438,
+   "da": "Val Di Sangro",
+   "lat2": 42.15779,
+   "lon2": 14.64282,
+   "a": "Vasto Nord-Casalbordino",
+   "km": 16.2,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "880a1229070ba151",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Caorso e Svincolo Manerbio",
+   "tipo": "meteo",
+   "quando": "2026-12-27T08:39:00Z",
+   "lat": 45.05654,
+   "lon": 9.88843,
+   "da": "Caorso",
+   "lat2": 45.36253,
+   "lon2": 10.16828,
+   "a": "Manerbio",
+   "km": 48.6
+  },
   {
    "id": "a4538a27a77c6666",
    "strada": "A10 Genova-Ventimiglia",
@@ -99,23 +174,6 @@
    "dir": "Roma"
   },
   {
-   "id": "5dee01801e3cfbb6",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada dalle 09:22 del 27 dicembre 2026 tra Svincolo Vasto Nord-Casalbordino e Svincolo Val Di Sangro in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-27T08:24:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 16.2,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "19ef28be3ff39153",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "veicolo fermo o in avaria dalle 09:23 del 27 dicembre 2026 tra Svincolo Celle Ligure e Svincolo Albisola in direzione Ventimiglia",
@@ -155,13 +213,6 @@
    "testo": "incidente traffico rallentato a Via Suor Celestina Donati",
    "tipo": "incidente",
    "quando": "2026-12-27T08:14:00Z"
-  },
-  {
-   "id": "9217b30bef82be23",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "incidente a Svincolo SP59 Vigevanese Vecchia: Trezzano in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-27T08:13:00Z"
   },
   {
    "id": "de2aa4cc6103309a",
@@ -249,16 +300,6 @@
    "quando": "2026-12-27T08:09:00Z"
   },
   {
-   "id": "fbffd4c36471716d",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "veicolo in avaria a Svincolo Laino Borgo in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "altro",
-   "quando": "2026-12-27T08:03:00Z",
-   "lat": 39.96449,
-   "lon": 15.93271,
-   "da": "Laino Borgo"
-  },
-  {
    "id": "ca8add39f9a38e24",
    "strada": "A13 Bologna-Padova",
    "testo": "nebbia a banchi dalle 14:47 del 26 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Monselice",
@@ -274,20 +315,6 @@
    "testo": "incidente a Incrocio Villeneuve in direzione Incrocio Piccolo S.Bernardo/Confine Con La Francia",
    "tipo": "incidente",
    "quando": "2026-12-27T07:55:00Z"
-  },
-  {
-   "id": "dd3ae89e4bf61147",
-   "strada": "SS379 Egnazia E Delle Terme Di Torre Canne",
-   "testo": "traffico rallentato causa incidente a Incrocio Brindisi - SS16 Adriatica in direzione Incrocio Brindisi - SS16 Adriatica",
-   "tipo": "incidente",
-   "quando": "2026-12-27T07:49:00Z",
-   "lat": 40.6342662,
-   "lon": 17.9168542,
-   "da": "Brindisi - SS16 Adriatica",
-   "indicativo": true,
-   "dirlat": 42.262098,
-   "dirlon": 14.5002315,
-   "dir": "SS16 Adriatica"
   },
   {
    "id": "8d14ac3fe89c238b",
@@ -434,13 +461,6 @@
    "lat": 40.91634,
    "lon": 14.47086,
    "da": "Napoli Est"
-  },
-  {
-   "id": "5b0278f0c43d60ff",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "mezzi spargisale in azione tra 2,573 km dopo Incrocio Valico Dell abetone e 25,036 km prima di Incrocio Lama Mocogno",
-   "tipo": "altro",
-   "quando": "2026-12-27T04:57:00Z"
   },
   {
    "id": "982ea09bffc6ba73",
