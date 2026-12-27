@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T21:34+00:00",
+ "aggiornato": "2026-12-27T21:49+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,82 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "88d41b8ef9fcc897",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "vento forte tra Svincolo Susa-Autoporto e Svincolo Oulx Est",
+   "tipo": "meteo",
+   "quando": "2026-12-27T21:49:00Z",
+   "lat": 45.1357918,
+   "lon": 7.0820728,
+   "da": "Susa-Autoporto",
+   "lat2": 45.0476,
+   "lon2": 6.85189,
+   "a": "Oulx Est",
+   "km": 24.7
+  },
+  {
+   "id": "a4c700b72a25f09c",
+   "strada": "A55 Tangenziale Nord Di Torino",
+   "testo": "veicolo in avaria a Svincolo Venaria-Stadio in direzione Allacciamento A32 Torino-Bardonecchia",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:48:00Z",
+   "lat": 45.1176314,
+   "lon": 7.6479644,
+   "da": "Venaria-Stadio",
+   "indicativo": true,
+   "dirlat": 45.078339,
+   "dirlon": 6.703205,
+   "dir": "Bardonecchia"
+  },
+  {
+   "id": "2f98d477d4c8da75",
+   "strada": "SS439 Sarzanese Valdera",
+   "testo": "mezzi spargisale in azione tra 10,246 km dopo Incrocio Calcinaia e 12,254 km prima di Incrocio Pomarance",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:47:00Z",
+   "lat": 43.6832014,
+   "lon": 10.6153079,
+   "da": "Calcinaia",
+   "lat2": 43.3340704,
+   "lon2": 10.8562393,
+   "a": "Pomarance",
+   "indicativo": true,
+   "km": 52.1
+  },
+  {
+   "id": "ed5bd3ca283866f5",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "uscita chiusa causa incidente dalle 22:45 del 27 dicembre 2026 a Svincolo Turate in direzione da Lainate",
+   "tipo": "chiusura",
+   "quando": "2026-12-27T21:46:00Z",
+   "lat": 45.6496,
+   "lon": 9.01492,
+   "da": "Turate",
+   "dirlat": 45.5725037,
+   "dirlon": 9.0204531,
+   "dir": "da Lainate"
+  },
+  {
+   "id": "6ffd8d62d15ffa04",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "pioggia dalle 22:41 del 27 dicembre 2026 tra Svincolo Firenze e Svincolo Gello - Allacciamento Diramazione per Pisa",
+   "tipo": "meteo",
+   "quando": "2026-12-27T21:42:00Z",
+   "lat": 43.77877,
+   "lon": 10.33924,
+   "da": "Firenze"
+  },
+  {
+   "id": "016421db6cb6a31e",
+   "strada": "SS68 Di Val Cecina",
+   "testo": "mezzi spargisale in azione tra Incrocio Cecina - SS1 Var. Aurelia e 2,468 km prima di Incrocio Colle Di Val D elsa",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:39:00Z",
+   "lat2": 43.42944,
+   "lon2": 11.14441,
+   "a": "Colle Di Val D elsa"
+  },
   {
    "id": "8cb0db1070af46a1",
    "strada": "A26 Genova-Gravellona Toce",
@@ -105,23 +181,6 @@
    "testo": "nebbia a banchi, visibilita ridotta tra Allacciamento A1 Milano-Napoli e Svincolo Usmate-Velate Sud: Carnate-Paderno",
    "tipo": "meteo",
    "quando": "2026-12-27T21:16:00Z"
-  },
-  {
-   "id": "85e5aca9d5a26453",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 22:10 del 27 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-27T21:11:00Z",
-   "lat": 43.54707,
-   "lon": 11.55982,
-   "da": "Valdarno",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 18.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "eaf1b5318cc54d6e",
@@ -375,20 +434,6 @@
    "lat": 45.38551,
    "lon": 8.14222,
    "da": "Santhia"
-  },
-  {
-   "id": "953284774cd63651",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "vento forte tra Svincolo Susa Est e Svincolo Bardonecchia",
-   "tipo": "meteo",
-   "quando": "2026-12-27T20:35:00Z",
-   "lat": 45.138,
-   "lon": 7.07321,
-   "da": "Susa Est",
-   "lat2": 45.07792,
-   "lon2": 6.71314,
-   "a": "Bardonecchia",
-   "km": 34.8
   },
   {
    "id": "745c650f7eaad099",
@@ -1126,44 +1171,6 @@
    "lon2": 14.9072359,
    "a": "Larino E Guglionesi",
    "indicativo": true
-  },
-  {
-   "id": "0ec369a0694828e0",
-   "strada": "Roma Porta Pinciana",
-   "testo": "manifestazione dalle 09:00 alle 13:30 del 6 gennaio 2027 a Porta Pinciana",
-   "tipo": "altro",
-   "quando": "2026-12-25T12:02:00Z"
-  },
-  {
-   "id": "b53d7963ed7b4b73",
-   "strada": "SS514 Di Chiaramonte",
-   "testo": "senso unico alternato causa lavori dalle 13:00 del 1 dicembre 2026 alle 23:59 del 31 dicembre 2027 tra Incrocio Case Rizza e Incrocio Staz. Di Vizzini/Incrocio SS124 Siracusana",
-   "tipo": "lavori",
-   "quando": "2026-12-25T09:20:00Z"
-  },
-  {
-   "id": "4c71aafc924f057c",
-   "strada": "SS194 Ragusana",
-   "testo": "senso unico alternato causa lavori dalle 06:30 del 7 febbraio 2025 alle 23:59 del 28 febbraio 2027 tra Incrocio Giarratana e Incrocio Ragusa Ibla",
-   "tipo": "lavori",
-   "quando": "2026-12-25T09:19:00Z",
-   "lat": 37.0483272,
-   "lon": 14.7932936,
-   "da": "Giarratana",
-   "indicativo": true
-  },
-  {
-   "id": "3bbf321c3eb80d46",
-   "strada": "A5 Raccordo A4",
-   "testo": "lavori tra 4,225 km prima di Allacciamento A4 Torino-Trieste e 7,38 km dopo Svincolo Albiano in direzione Allacciamento A5 Torino-Courmayeur",
-   "tipo": "lavori",
-   "quando": "2026-12-24T17:40:00Z",
-   "lat2": 45.42316,
-   "lon2": 7.94813,
-   "a": "Albiano",
-   "dirlat": 45.8316548,
-   "dirlon": 6.9461565,
-   "dir": "Courmayeur"
   },
   {
    "id": "aspi557381",
