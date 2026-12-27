@@ -1,25 +1,126 @@
 {
- "aggiornato": "2026-12-27T23:09+00:00",
+ "aggiornato": "2026-12-27T23:24+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (226 cantieri)",
+  "Autostrade (cantieri)": "ok (225 cantieri)",
   "Francia": "ok (222 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "201e6ae825229178",
-   "strada": "A6 Torino-Savona",
-   "testo": "materiali dispersi a Svincolo Altare in direzione Torino",
+   "id": "73923d28d1f16a47",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "incidente dalle 00:21 del 28 dicembre 2026 tra Svincolo Chiesina Uzzanese e Svincolo Montecatini in direzione Firenze",
+   "tipo": "incidente",
+   "quando": "2026-12-27T23:23:00Z",
+   "lat": 43.84222,
+   "lon": 10.71857,
+   "da": "Chiesina Uzzanese",
+   "lat2": 43.87653,
+   "lon2": 10.79764,
+   "a": "Montecatini",
+   "km": 8.9,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "b345918073135129",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 23:09 del 27 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Romagnano Sesia-Ghemme",
    "tipo": "altro",
-   "quando": "2026-12-27T23:07:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
+   "quando": "2026-12-27T23:21:00Z",
+   "lat": 44.7632379,
+   "lon": 8.647828,
+   "da": "Predosa-Bettole",
+   "lat2": 45.60347,
+   "lon2": 8.40368,
+   "a": "Romagnano Sesia-Ghemme",
+   "km": 114.4
+  },
+  {
+   "id": "33094783d42a423e",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 00:20 alle 01:05 del 28 dicembre 2026 tra Svincolo Teramo-Giulianova-Mosciano e Svincolo Val Vibrata in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-27T23:21:00Z",
+   "lat": 42.71665,
+   "lon": 13.91362,
+   "da": "Teramo-Giulianova-Mosciano",
+   "lat2": 42.84195,
+   "lon2": 13.90283,
+   "a": "Val Vibrata",
+   "km": 16.8,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "ef51e9f5ccf194bb",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 23:10 del 27 dicembre 2026 tra Svincolo Romagnano Sesia-Ghemme e Svincolo SS33 Del Sempione",
+   "tipo": "altro",
+   "quando": "2026-12-27T23:21:00Z",
+   "lat": 45.60347,
+   "lon": 8.40368,
+   "da": "Romagnano Sesia-Ghemme"
+  },
+  {
+   "id": "2c6da473d7631fc4",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 00:16 del 28 dicembre 2026 tra Barriera Di Roma Ovest e Svincolo Cerveteri-Ladispoli in direzione S.s. 1 Aurelia",
+   "tipo": "altro",
+   "quando": "2026-12-27T23:17:00Z",
+   "lat": 41.89123,
+   "lon": 12.2267,
+   "da": "Roma Ovest",
+   "lat2": 41.98084,
+   "lon2": 12.08261,
+   "a": "Cerveteri-Ladispoli",
+   "km": 18.6,
+   "dirlat": 44.1125891,
+   "dirlon": 8.244297,
+   "dir": "S.s. 1 Aurelia"
+  },
+  {
+   "id": "4c84b08306852952",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 00:14 del 28 dicembre 2026 tra Svincolo Canosa e Svincolo Andria-Barletta in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-27T23:16:00Z",
+   "lat": 41.24041,
+   "lon": 16.10341,
+   "da": "Canosa",
+   "lat2": 41.25478,
+   "lon2": 16.2882,
+   "a": "Andria-Barletta",
+   "km": 18.6,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "382a3abba441880c",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
+   "tipo": "altro",
+   "quando": "2026-12-27T23:15:00Z",
+   "lat2": 41.8621848,
+   "lon2": 14.0671779,
+   "a": "Roccaraso - SS84 Frentana",
+   "indicativo": true
+  },
+  {
+   "id": "2f768fea446553f0",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 4,521 km dopo Incrocio Arsoli e 15 m prima di Incrocio Avezzano - SS82 Della Valle Del Liri",
+   "tipo": "altro",
+   "quando": "2026-12-27T23:11:00Z",
+   "lat": 42.0297076,
+   "lon": 13.0299616,
+   "da": "Arsoli",
+   "indicativo": true
   },
   {
    "id": "d6a9c2b8e2ec5d3b",
@@ -98,24 +199,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "ce2a18802c499353",
-   "strada": "A8 Milano-Varese",
-   "testo": "veicolo fermo o in avaria dalle 23:25 del 27 dicembre 2026 tra Allacciamento Tangenziale Ovest Di Milano e Barriera Di Milano Nord in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:50:00Z",
-   "lat": 45.502787,
-   "lon": 9.066088,
-   "da": "Tangenziale Ovest Di Milano",
-   "lat2": 45.54892,
-   "lon2": 9.06039,
-   "a": "Milano Nord",
-   "indicativo": true,
-   "km": 6.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "c49096df15771c5e",
    "strada": "A1 Roma-Napoli",
    "testo": "incidente dalle 23:21 del 27 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
@@ -145,53 +228,6 @@
    "lon2": 13.65995,
    "a": "Colledara-San Gabriele",
    "km": 60.6
-  },
-  {
-   "id": "a4e58b48ecd8c415",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 23:42 del 27 dicembre 2026 tra Svincolo Chiesina Uzzanese e Svincolo Montecatini in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:43:00Z",
-   "lat": 43.84222,
-   "lon": 10.71857,
-   "da": "Chiesina Uzzanese",
-   "lat2": 43.87653,
-   "lon2": 10.79764,
-   "a": "Montecatini",
-   "km": 8.9,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "c37fa4a15557c92a",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo fermo o in avaria dalle 23:38 del 27 dicembre 2026 tra Svincolo Genova Bolzaneto e Svincolo Busalla in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:40:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 13.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "1f958b0a96a99c0d",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa ripristino incidente dalle 23:24 del 27 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "incidente",
-   "quando": "2026-12-27T22:26:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "1f77db8b2ee413bd",
@@ -232,23 +268,6 @@
    "quando": "2026-12-27T22:21:00Z"
   },
   {
-   "id": "0ea66a61d6416c77",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 23:19 del 27 dicembre 2026 tra Svincolo San Severo e Svincolo Foggia in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:21:00Z",
-   "lat": 41.69199,
-   "lon": 15.40778,
-   "da": "San Severo",
-   "lat2": 41.5033,
-   "lon2": 15.56694,
-   "a": "Foggia",
-   "km": 29.8,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "bbf906a01acffce6",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "mezzi spargisale in azione dalle 23:09 del 27 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Allacciamento Diram. Predosa-Bettole",
@@ -257,6 +276,13 @@
    "lat2": 44.7632379,
    "lon2": 8.647828,
    "a": "Predosa-Bettole"
+  },
+  {
+   "id": "874380f2444b297f",
+   "strada": "A26 Diramazione Predosa-Bettole",
+   "testo": "mezzi spargisale in azione dalle 23:11 del 27 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
+   "tipo": "altro",
+   "quando": "2026-12-27T22:20:00Z"
   },
   {
    "id": "06770afb13d9b196",
@@ -272,23 +298,6 @@
    "a": "Genova Bolzaneto",
    "indicativo": true,
    "km": 34.5
-  },
-  {
-   "id": "874380f2444b297f",
-   "strada": "A26 Diramazione Predosa-Bettole",
-   "testo": "mezzi spargisale in azione dalle 23:11 del 27 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:20:00Z"
-  },
-  {
-   "id": "92fe2cae92174510",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 23:10 del 27 dicembre 2026 tra Svincolo Casale Monferrato Sud e Svincolo SS33 Del Sempione",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:20:00Z",
-   "lat": 45.12879,
-   "lon": 8.48688,
-   "da": "Casale Monferrato Sud"
   },
   {
    "id": "f000b26ce7fadad6",
@@ -329,20 +338,6 @@
    "lat2": 44.57116,
    "lon2": 9.95151,
    "a": "Borgotaro"
-  },
-  {
-   "id": "d79f268ea049a718",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 23:09 del 27 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Casale Monferrato Sud",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:10:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole",
-   "lat2": 45.12879,
-   "lon2": 8.48688,
-   "a": "Casale Monferrato Sud",
-   "km": 51.1
   },
   {
    "id": "1a5f9912bd421d7b",
@@ -697,28 +692,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 131.5
-  },
-  {
-   "id": "5f51e887c1bbbbc3",
-   "strada": "SS211 Della Lomellina",
-   "testo": "mezzi spargisale in azione tra 1,856 km dopo Incrocio Capraglia e 1,934 km prima di Incrocio Borgo Lavezzaro",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:19:00Z",
-   "lat": 45.0277687,
-   "lon": 8.8284801,
-   "da": "Capraglia",
-   "lat2": 45.3187343,
-   "lon2": 8.7031829,
-   "a": "Borgo Lavezzaro",
-   "indicativo": true,
-   "km": 40.6
-  },
-  {
-   "id": "d0be861eb9d64a9c",
-   "strada": "SS494 Vigevanese",
-   "testo": "mezzi spargisale in azione tra 3,137 km dopo Incrocio SP114-SS526-Abbiategrasso e 1,495 km prima di Incrocio Ponte Di Valenza",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:15:00Z"
   },
   {
    "id": "d52c2265e3f0aa5c",
@@ -1156,6 +1129,30 @@
    "testo": "riduzione di carreggiata causa lavori dalle 00:01 del 29 dicembre 2026 alle 23:00 del 28 febbraio 2027 tra Incrocio Manganaro - SS121 Catanese e Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
    "tipo": "lavori",
    "quando": "2026-12-26T16:15:00Z"
+  },
+  {
+   "id": "1604ff96e4f7a019",
+   "strada": "NSA339 Catania-Siracusa",
+   "testo": "riduzione di carreggiata causa lavori dalle 06:00 del 4 gennaio 2027 alle 17:00 del 26 febbraio 2027 tra Svincolo Augusta - SS114 e Svincolo Lentini-Carlentini-Ragusa",
+   "tipo": "lavori",
+   "quando": "2026-12-26T16:07:00Z",
+   "lat": 37.2029363,
+   "lon": 15.1490101,
+   "da": "Augusta - SS114",
+   "indicativo": true
+  },
+  {
+   "id": "bf7d292cb73100c2",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 10,7 km dopo Svincolo Altare e 1,944 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-26T12:30:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
   },
   {
    "id": "aspi557381",
@@ -5209,24 +5206,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aspi558192",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Civitanova Marche - Loreto-Porto Recanati (dal km 246.9 al km 245.5) in direzione Autostrada Milano-Napoli: riduzione a 2 corsie (ripristino urgente x incidente), limite 90 km/h · dal 26/12 16:15 al 28/12 00:15",
-   "tipo": "lavori",
-   "inizio": "2026-12-26T15:15+00:00",
-   "fine": "2026-12-27T23:15+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 43.4264198290045,
-   "lon": 13.6556237354964,
-   "da": "Civitanova Marche - Loreto-Porto Recanati",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.4340670797092,
-   "lon2": 13.6428054043144,
-   "km": 1.4
   },
   {
    "id": "aspi1010337",
