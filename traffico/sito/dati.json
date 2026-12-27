@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:54+00:00",
+ "aggiornato": "2026-12-27T23:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,64 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "201e6ae825229178",
+   "strada": "A6 Torino-Savona",
+   "testo": "materiali dispersi a Svincolo Altare in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-27T23:07:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "d6a9c2b8e2ec5d3b",
+   "strada": "A4 Torino-Milano",
+   "testo": "nebbia a banchi tra Svincolo Chivasso Est e Svincolo Pero - Diramazione Molino Dorino",
+   "tipo": "meteo",
+   "quando": "2026-12-27T23:07:00Z",
+   "lat": 45.22417,
+   "lon": 7.92465,
+   "da": "Chivasso Est"
+  },
+  {
+   "id": "5d9aeef1758d7869",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "traffico rallentato causa trasporto eccezionale dalle 00:04 del 28 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR in direzione Monte Bianco",
+   "tipo": "code",
+   "quando": "2026-12-27T23:05:00Z"
+  },
+  {
+   "id": "ecb2dc1ba07bff16",
+   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
+   "testo": "tratto chiuso tra 6,465 km dopo Incrocio Limone e 22,679 km prima di Incrocio Fanghetto/Confine Con La Francia",
+   "tipo": "chiusura",
+   "quando": "2026-12-27T23:03:00Z",
+   "lat": 45.5745375,
+   "lon": 10.4550721,
+   "da": "Limone",
+   "indicativo": true
+  },
+  {
+   "id": "12b7600ad49c4796",
+   "strada": "A1 Roma-Napoli",
+   "testo": "traffico bloccato causa incidente dalle 23:58 del 27 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-27T22:59:00Z",
+   "lat": 41.54494,
+   "lon": 13.48605,
+   "da": "Ceprano",
+   "lat2": 41.5008,
+   "lon2": 13.67471,
+   "a": "Pontecorvo",
+   "km": 19.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "6aeb4f3a6581a186",
    "strada": "A26 Genova-Gravellona Toce",
@@ -58,24 +116,6 @@
    "dir": "Milano"
   },
   {
-   "id": "3c56494e34f01252",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 23:47 del 27 dicembre 2026 tra Svincolo Faenza e Allacciamento Diramazione Per Ravenna in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:48:00Z",
-   "lat": 44.32394,
-   "lon": 11.90469,
-   "da": "Faenza",
-   "lat2": 44.4107202,
-   "lon2": 12.1078116,
-   "a": "Per Ravenna",
-   "indicativo": true,
-   "km": 22.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "c49096df15771c5e",
    "strada": "A1 Roma-Napoli",
    "testo": "incidente dalle 23:21 del 27 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
@@ -93,13 +133,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "ff48bdeb39f5e439",
-   "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
-   "testo": "mezzi spargisale in azione tra Incrocio SS4-Arquata del Tronto e 7,408 km prima di Rotatoria SP477",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:47:00Z"
-  },
-  {
    "id": "72d22634611b6332",
    "strada": "A24 Roma-Teramo",
    "testo": "mezzi spargisale in azione dalle 23:46 del 27 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo Colledara-San Gabriele",
@@ -112,16 +145,6 @@
    "lon2": 13.65995,
    "a": "Colledara-San Gabriele",
    "km": 60.6
-  },
-  {
-   "id": "c98c339b4e5c8398",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 23:45 del 27 dicembre 2026 a Svincolo Orvieto",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:47:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto"
   },
   {
    "id": "a4e58b48ecd8c415",
@@ -156,41 +179,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "cacebc0a826b72d2",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicoli scortati per maltempo causa incidente dalle 23:34 del 27 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-27T22:36:00Z",
-   "lat": 41.54494,
-   "lon": 13.48605,
-   "da": "Ceprano",
-   "lat2": 41.5008,
-   "lon2": 13.67471,
-   "a": "Pontecorvo",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "c0d297cf4f2a8789",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "perdita di carico dalle 23:26 del 27 dicembre 2026 tra Svincolo Faenza e Allacciamento Diramazione Per Ravenna in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:31:00Z",
-   "lat": 44.32394,
-   "lon": 11.90469,
-   "da": "Faenza",
-   "lat2": 44.4107202,
-   "lon2": 12.1078116,
-   "a": "Per Ravenna",
-   "indicativo": true,
-   "km": 22.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "1f958b0a96a99c0d",
@@ -502,21 +490,6 @@
    "a": "Tuoro"
   },
   {
-   "id": "079a23641db11071",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "mezzi spargisale in azione tra 12,23 km dopo Area di servizio Sala Consilina e 9,312 km prima di Svincolo Mormanno-Scalea",
-   "tipo": "altro",
-   "quando": "2026-12-27T21:09:00Z",
-   "lat": 40.41763,
-   "lon": 15.5605,
-   "da": "Sala Consilina",
-   "lat2": 39.8960862,
-   "lon2": 15.9835258,
-   "a": "Mormanno-Scalea",
-   "indicativo": true,
-   "km": 81.9
-  },
-  {
    "id": "647fa77621ef733e",
    "strada": "SS71 Umbro Casentinese Romagnola",
    "testo": "mezzi spargisale in azione tra 212 m dopo Incrocio Castiglione Lago/Svincolo Raccordo Bettolle-Pg e 103,464 km prima di Incrocio Bagno Di Romagna - SS3 Bis Tiberina",
@@ -569,13 +542,6 @@
    "lat2": 43.0614154,
    "lon2": 11.6021541,
    "a": "S.Quirico D orcia - SS2 Cassia"
-  },
-  {
-   "id": "05285ecb0bec274a",
-   "strada": "SS35 Dei Giovi",
-   "testo": "mezzi spargisale in azione tra 388 m dopo Incrocio Pietrabissarra e 176 m prima di Incrocio Serravalle - SS35 Bis Dei Giovi",
-   "tipo": "altro",
-   "quando": "2026-12-27T21:01:00Z"
   },
   {
    "id": "ebb481b9ddbf7a72",
@@ -654,16 +620,6 @@
    "testo": "chiusura notturna causa chiusura invernale al passo dalle 18:00 del 27 dicembre 2026 alle 08:00 del 10 gennaio 2027 tra Incrocio S.Leonardo In Pass. - SS44 Bis Passo Rombo e Incrocio Celice",
    "tipo": "chiusura",
    "quando": "2026-12-27T20:41:00Z"
-  },
-  {
-   "id": "e57460c16348e742",
-   "strada": "A4 Torino-Milano",
-   "testo": "nebbia a banchi tra Svincolo Santhia e Svincolo Pero - Diramazione Molino Dorino",
-   "tipo": "meteo",
-   "quando": "2026-12-27T20:37:00Z",
-   "lat": 45.38551,
-   "lon": 8.14222,
-   "da": "Santhia"
   },
   {
    "id": "745c650f7eaad099",
@@ -990,13 +946,6 @@
    "indicativo": true
   },
   {
-   "id": "c10746a758822753",
-   "strada": "SS5 Via Tiburtina Valeria",
-   "testo": "mezzi spargisale in azione tra 234 m dopo Incrocio Bussi Sul Tirino - SS153 Della Valle Del Tirino e Incrocio Villareia - Raccordo Chieti-Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-27T17:27:00Z"
-  },
-  {
    "id": "ca97bd941b488614",
    "strada": "A27 Mestre-Belluno",
    "testo": "pioggia dalle 18:08 del 27 dicembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
@@ -1175,6 +1124,38 @@
    "dirlat": 45.7795805,
    "dirlon": 10.425873,
    "dir": "Brescia"
+  },
+  {
+   "id": "4a21f58e561b1efd",
+   "strada": "SS16 Adriatica",
+   "testo": "riduzione di carreggiata causa lavori dalle 20:00 del 28 dicembre 2026 alle 06:00 del 10 febbraio 2027 tra Incrocio Bari Santa Fara e Incrocio Ba-Villa De Lilla",
+   "tipo": "lavori",
+   "quando": "2026-12-26T17:34:00Z"
+  },
+  {
+   "id": "f08f13eca60cff69",
+   "strada": "SS527 Bustese",
+   "testo": "riduzione di carreggiata causa lavori dalle 00:01 del 23 dicembre 2026 alle 23:59 del 16 dicembre 2027 tra Incrocio Varedo/Incrocio SS35 Dei Giovi e Incrocio Mombello",
+   "tipo": "lavori",
+   "quando": "2026-12-26T16:26:00Z",
+   "lat2": 45.6171519,
+   "lon2": 9.1199044,
+   "a": "Mombello",
+   "indicativo": true
+  },
+  {
+   "id": "72d89da3643ecc9a",
+   "strada": "SS647 Fondo Valle Del Biferno",
+   "testo": "riduzione di carreggiata causa lavori dalle 07:30 del 4 gennaio 2027 alle 17:00 del 4 febbraio 2027 a Incrocio Castropignano - SS618 Molesana",
+   "tipo": "lavori",
+   "quando": "2026-12-26T16:25:00Z"
+  },
+  {
+   "id": "a2e8e8393c7657ec",
+   "strada": "SS189 Della Valle Dei Platani",
+   "testo": "riduzione di carreggiata causa lavori dalle 00:01 del 29 dicembre 2026 alle 23:00 del 28 febbraio 2027 tra Incrocio Manganaro - SS121 Catanese e Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-26T16:15:00Z"
   },
   {
    "id": "aspi557381",
