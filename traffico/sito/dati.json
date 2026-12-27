@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T01:43+00:00",
+ "aggiornato": "2026-12-27T01:51+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,54 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "39af58030e0498f7",
+   "strada": "A24 Roma-Teramo",
+   "testo": "personale su strada dalle 02:48 del 27 dicembre 2026 tra Svincolo Tornimparte e Svincolo Valle Del Salto in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-27T01:50:00Z",
+   "lat": 42.25046,
+   "lon": 13.32116,
+   "da": "Tornimparte",
+   "lat2": 42.17292,
+   "lon2": 13.28013,
+   "a": "Valle Del Salto",
+   "km": 11.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "1b1a8c6511a4cb7e",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "nebbia a banchi dalle 02:45 del 27 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Castel S.Pietro",
+   "tipo": "meteo",
+   "quando": "2026-12-27T01:47:00Z",
+   "lat2": 43.3197151,
+   "lon2": 13.1301735,
+   "a": "Castel S.Pietro",
+   "indicativo": true
+  },
+  {
+   "id": "1f73031aef2f6255",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "pedoni a Svincolo SS494 Vigevanese Nuova: Lorenteggio in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-27T01:45:00Z"
+  },
+  {
+   "id": "948b96bddb22a229",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "mezzi spargisale in azione dalle 23:27 del 26 dicembre 2026 tra Incrocio Viale Gabriele D Annunzio incrocio ZTL Via Gaetano Ronzoni e Svincolo Ancona Sud in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-27T01:44:00Z",
+   "lat2": 43.52657,
+   "lon2": 13.51987,
+   "a": "Ancona Sud",
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
   {
    "id": "afad0a96f66151a0",
    "strada": "A14 Pescara-Bari",
@@ -60,23 +108,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "31abcbfbbcd1d646",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "mezzi spargisale in azione dalle 23:27 del 26 dicembre 2026 tra Svincolo Senigallia e Svincolo Ancona Sud in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-27T01:17:00Z",
-   "lat": 43.70054,
-   "lon": 13.21637,
-   "da": "Senigallia",
-   "lat2": 43.52657,
-   "lon2": 13.51987,
-   "a": "Ancona Sud",
-   "km": 37.4,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "dfd45e12593c7f3c",
    "strada": "A14 Ancona-Pescara",
    "testo": "nebbia a banchi dalle 23:39 del 26 dicembre 2026 tra Svincolo Cattolica e Svincolo Loreto-Porto Recanati",
@@ -89,23 +120,6 @@
    "lon2": 13.64533,
    "a": "Loreto-Porto Recanati",
    "km": 112.2
-  },
-  {
-   "id": "e06493f6c423b4e3",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "incidente dalle 01:41 del 27 dicembre 2026 tra Svincolo Corso Malta e Svincolo Capodimonte in direzione Pozzuoli",
-   "tipo": "incidente",
-   "quando": "2026-12-27T01:10:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta",
-   "lat2": 40.86684,
-   "lon2": 14.24429,
-   "a": "Capodimonte",
-   "km": 3.7,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "28ae4b5cb6d74135",
@@ -151,19 +165,6 @@
    "lat": 40.91634,
    "lon": 14.47086,
    "da": "Napoli Est"
-  },
-  {
-   "id": "b1d4cd0f68877ad0",
-   "strada": "A5 Raccordo A4",
-   "testo": "veicolo in avaria a Svincolo Albiano in direzione Allacciamento A5 Torino-Courmayeur",
-   "tipo": "altro",
-   "quando": "2026-12-27T00:35:00Z",
-   "lat": 45.42316,
-   "lon": 7.94813,
-   "da": "Albiano",
-   "dirlat": 45.8316548,
-   "dirlon": 6.9461565,
-   "dir": "Courmayeur"
   },
   {
    "id": "c5267a0965cb8a31",
@@ -1151,17 +1152,6 @@
    "lat2": 41.2134259,
    "lon2": 16.2707731,
    "a": "Andria - SS98 Andriese Coratina",
-   "indicativo": true
-  },
-  {
-   "id": "cd87e382df5137d7",
-   "strada": "SS647 Fondo Valle Del Biferno",
-   "testo": "senso unico alternato causa lavori dalle 07:30 del 10 novembre 2026 alle 17:00 del 31 gennaio 2027 tra Incrocio Monte Peloso e Incrocio Larino E Guglionesi",
-   "tipo": "lavori",
-   "quando": "2026-12-25T15:30:00Z",
-   "lat2": 41.8376049,
-   "lon2": 14.9072359,
-   "a": "Larino E Guglionesi",
    "indicativo": true
   },
   {
