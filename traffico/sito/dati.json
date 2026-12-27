@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T21:49+00:00",
+ "aggiornato": "2026-12-27T22:04+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,63 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "adcbed88ae6fc691",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 22:29 del 27 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-27T22:00:00Z",
+   "lat2": 44.50584,
+   "lon2": 8.70467,
+   "a": "Masone",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "7a03d36731449dbd",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 22:57 del 27 dicembre 2026 tra Svincolo Parma e Allacciamento A15 Parma-La Spezia in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:58:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "29d519102e278cca",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "veicolo in avaria tra Allacciamento A7 Milano-Genova e Svincolo SP59 Vigevanese Vecchia: Trezzano in direzione Allacciamento A8 Milano-Varese",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:54:00Z"
+  },
+  {
+   "id": "77603f85050e0868",
+   "strada": "SS696 Del Parco Regionale Sirente - Velino",
+   "testo": "veicolo in avaria a Incrocio SP38 - Rocca Di Mezzo in direzione Del Parco Regionale Sirente",
+   "tipo": "altro",
+   "quando": "2026-12-27T21:51:00Z"
+  },
+  {
+   "id": "4ecac9f0d5ea46c3",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "code dalle 22:49 del 27 dicembre 2026 tra Svincolo Como Monte Olimpino e Svincolo Lago di Como in direzione Svizzera",
+   "tipo": "code",
+   "quando": "2026-12-27T21:50:00Z",
+   "lat": 45.82569,
+   "lon": 9.0454,
+   "da": "Como Monte Olimpino",
+   "lat2": 45.83922,
+   "lon2": 9.04488,
+   "a": "Lago di Como",
+   "km": 1.8,
+   "dirlat": 44.1590056,
+   "dirlon": 11.075407,
+   "dir": "Svizzera"
+  },
   {
    "id": "88d41b8ef9fcc897",
    "strada": "A32 Torino-Bardonecchia",
@@ -85,19 +142,6 @@
    "a": "Colle Di Val D elsa"
   },
   {
-   "id": "8cb0db1070af46a1",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "code causa traffico intenso dalle 20:53 del 27 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "code",
-   "quando": "2026-12-27T21:33:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
    "id": "f3c954eed5a07f17",
    "strada": "A1 Roma-Napoli",
    "testo": "veicolo fermo o in avaria dalle 22:30 del 27 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
@@ -109,19 +153,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "adcbed88ae6fc691",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 22:29 del 27 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-27T21:30:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "5229111ce01c494a",
@@ -281,30 +312,6 @@
    "testo": "mezzi spargisale in azione tra 388 m dopo Incrocio Pietrabissarra e 176 m prima di Incrocio Serravalle - SS35 Bis Dei Giovi",
    "tipo": "altro",
    "quando": "2026-12-27T21:01:00Z"
-  },
-  {
-   "id": "db55466e4ad055f1",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 21:56 del 27 dicembre 2026 tra Svincolo Sesto San Giovanni-Viale Zara e Svincolo Cormano in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:58:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "1b3c5ecb8afb9618",
-   "strada": "SS39 Del Passo Di Aprica",
-   "testo": "mezzi spargisale in azione tra Incrocio Tresenda - SS38 Dello Stelvio e 85 m prima di Incrocio Passo Dell aprica",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:55:00Z",
-   "lat2": 46.1543295,
-   "lon2": 10.1541791,
-   "a": "Passo Dell aprica",
-   "indicativo": true
   },
   {
    "id": "ebb481b9ddbf7a72",
@@ -1159,17 +1166,6 @@
    "lat2": 41.2134259,
    "lon2": 16.2707731,
    "a": "Andria - SS98 Andriese Coratina",
-   "indicativo": true
-  },
-  {
-   "id": "cd87e382df5137d7",
-   "strada": "SS647 Fondo Valle Del Biferno",
-   "testo": "senso unico alternato causa lavori dalle 07:30 del 10 novembre 2026 alle 17:00 del 31 gennaio 2027 tra Incrocio Monte Peloso e Incrocio Larino E Guglionesi",
-   "tipo": "lavori",
-   "quando": "2026-12-25T15:30:00Z",
-   "lat2": 41.8376049,
-   "lon2": 14.9072359,
-   "a": "Larino E Guglionesi",
    "indicativo": true
   },
   {
