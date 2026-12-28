@@ -1,29 +1,56 @@
 {
- "aggiornato": "2026-12-28T19:25+00:00",
+ "aggiornato": "2026-12-28T19:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
-  "Italia": "ok (100 eventi)",
+  "Italia": "ok (99 eventi)",
   "Autostrade (cantieri)": "ok (325 cantieri)",
   "Francia": "ok (239 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "08ec23a5988e91ea",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 20:22 del 28 dicembre 2026 a Svincolo Genova Bolzaneto",
-   "tipo": "altro",
-   "quando": "2026-12-28T19:24:00Z",
-   "lat": 44.47016,
-   "lon": 8.90954,
-   "da": "Genova Bolzaneto"
+   "id": "cd47572e43e70630",
+   "strada": "SS1 Via Aurelia",
+   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Gavorrano in direzione Incrocio Roma",
+   "tipo": "code",
+   "quando": "2026-12-28T19:39:00Z",
+   "lat": 42.95032,
+   "lon": 10.8863,
+   "da": "Gavorrano",
+   "dirlat": 41.9308761,
+   "dirlon": 12.5227038,
+   "dir": "Incrocio Roma"
   },
   {
-   "id": "274df12804cd67a2",
+   "id": "4e21120f11e7292f",
+   "strada": "A4 Milano-Brescia",
+   "testo": "personale su strada causa lavori dalle 20:35 alle 21:19 del 28 dicembre 2026 tra Svincolo Rovato e Svincolo Palazzolo in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-28T19:37:00Z",
+   "lat": 45.57748,
+   "lon": 10.00474,
+   "da": "Rovato",
+   "lat2": 45.61921,
+   "lon2": 9.91786,
+   "a": "Palazzolo",
+   "km": 9.8,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "bcb5c33ef35febdd",
+   "strada": "SS6 Via Casilina",
+   "testo": "traffico rallentato causa carichi dispersi a Incrocio Capua - A1 Milano-Napoli - SS7 Via Appia",
+   "tipo": "code",
+   "quando": "2026-12-28T19:35:00Z"
+  },
+  {
+   "id": "d5a451a81855001a",
    "strada": "A1 Milano-Bologna",
-   "testo": "perdita di carico dalle 20:23 del 28 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-28T19:24:00Z",
+   "testo": "personale su strada causa lavori dalle 20:33 alle 21:18 del 28 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-28T19:34:00Z",
    "lat": 44.84133,
    "lon": 10.33258,
    "da": "Parma",
@@ -36,11 +63,98 @@
    "dir": "Bologna"
   },
   {
+   "id": "df0210c511f3d8aa",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 20:32 del 28 dicembre 2026 tra Svincolo Marotta-Mondolfo e Svincolo Senigallia in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-28T19:33:00Z",
+   "lat": 43.76419,
+   "lon": 13.1277,
+   "da": "Marotta-Mondolfo",
+   "lat2": 43.70285,
+   "lon2": 13.21112,
+   "a": "Senigallia",
+   "km": 11.5,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "9a129e0cb2494d98",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa lavori dalle 20:31 alle 21:16 del 28 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Ovada in direzione Genova Voltri",
+   "tipo": "lavori",
+   "quando": "2026-12-28T19:33:00Z",
+   "lat": 44.7632379,
+   "lon": 8.647828,
+   "da": "Predosa-Bettole",
+   "lat2": 44.63081,
+   "lon2": 8.66101,
+   "a": "Ovada",
+   "km": 17.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "f68174637e0a21d4",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 20:30 alle 21:15 del 28 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Arenzano in direzione Ventimiglia",
+   "tipo": "lavori",
+   "quando": "2026-12-28T19:32:00Z",
+   "lat2": 44.40006,
+   "lon2": 8.66522,
+   "a": "Arenzano",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "be92554f39dac105",
+   "strada": "SS11 Padana Superiore",
+   "testo": "mezzi spargisale in azione tra Incrocio Casello Settimo Torinese A4 Torino-Trieste e 42,901 km prima di Incrocio Borgo Vercelli",
+   "tipo": "altro",
+   "quando": "2026-12-28T19:31:00Z",
+   "lat2": 45.349435,
+   "lon2": 8.053102,
+   "a": "Borgo Vercelli",
+   "indicativo": true
+  },
+  {
+   "id": "763f78d3974d0d7a",
+   "strada": "SS418 Spoletina",
+   "testo": "mezzi spargisale in azione tra Incrocio Acquasparta - SS3 Bis Tiberina e Incrocio S.Giovanni Di Baiano",
+   "tipo": "altro",
+   "quando": "2026-12-28T19:31:00Z",
+   "lat2": 42.7304699,
+   "lon2": 12.6775786,
+   "a": "S.Giovanni Di Baiano",
+   "indicativo": true
+  },
+  {
+   "id": "7253de69cf65b51d",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 20:28 alle 21:13 del 28 dicembre 2026 tra Allacciamento Diramazione Per Ravenna e Svincolo Castel S.Pietro in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-28T19:30:00Z",
+   "lat": 44.4107202,
+   "lon": 12.1078116,
+   "da": "Per Ravenna",
+   "lat2": 43.3197151,
+   "lon2": 13.1301735,
+   "a": "Castel S.Pietro",
+   "indicativo": true,
+   "km": 175.7,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
    "id": "4c9eb7e69acac13d",
    "strada": "A1 Firenze-Roma",
    "testo": "incidente dalle 20:15 del 28 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
    "tipo": "incidente",
-   "quando": "2026-12-28T19:23:00Z",
+   "quando": "2026-12-28T19:30:00Z",
    "lat": 43.74045,
    "lon": 11.28486,
    "da": "Firenze Sud",
@@ -53,17 +167,39 @@
    "dir": "Roma"
   },
   {
-   "id": "1e459338aeac853e",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 20:21 del 28 dicembre 2026 tra Svincolo Sesto San Giovanni-Viale Zara e Svincolo Cormano in direzione Torino",
+   "id": "6853006c77850dba",
+   "strada": "SS259 Vibrata",
+   "testo": "incidente con persone a Incrocio Nereto",
+   "tipo": "incidente",
+   "quando": "2026-12-28T19:29:00Z",
+   "lat": 42.8189452,
+   "lon": 13.8160547,
+   "da": "Nereto",
+   "indicativo": true
+  },
+  {
+   "id": "b43b2ec476e2df10",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "veicolo fermo o in avaria dalle 20:10 del 28 dicembre 2026 tra Svincolo 2 Bologna Centro-Bo Borgo Panigale e Svincolo 3 Allacciamento Ramo Verde-Via Emilia in direzione autostrada Bologna-Taranto",
    "tipo": "altro",
-   "quando": "2026-12-28T19:22:00Z",
-   "lat2": 45.5381,
-   "lon2": 9.16661,
-   "a": "Cormano",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
+   "quando": "2026-12-28T19:29:00Z"
+  },
+  {
+   "id": "1b648aa0d07c10bc",
+   "strada": "SS407 Basentana",
+   "testo": "lavori tra 2,748 km prima di Incrocio Trivigno e 632 m dopo Incrocio Brindisi Montagna in direzione Incrocio Staz. Di Vaglio Basilicata - SS7 Appia",
+   "tipo": "lavori",
+   "quando": "2026-12-28T19:25:00Z",
+   "lat": 40.59344,
+   "lon": 15.98886,
+   "da": "Trivigno",
+   "lat2": 40.61373,
+   "lon2": 15.95296,
+   "a": "Brindisi Montagna",
+   "km": 4.5,
+   "dirlat": 41.2904769,
+   "dirlon": 13.5323082,
+   "dir": "SS7 Appia"
   },
   {
    "id": "839bcaf8fbdb6830",
@@ -114,13 +250,6 @@
    "dir": "SS113 Settentrionale Sicula"
   },
   {
-   "id": "b43b2ec476e2df10",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "veicolo fermo o in avaria dalle 20:10 del 28 dicembre 2026 tra Svincolo 2 Bologna Centro-Bo Borgo Panigale e Svincolo 3 Allacciamento Ramo Verde-Via Emilia in direzione autostrada Bologna-Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-28T19:20:00Z"
-  },
-  {
    "id": "fe08b12a2c273230",
    "strada": "A1 Firenze-Roma",
    "testo": "code causa incidente dalle 20:16 del 28 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
@@ -149,23 +278,6 @@
    "dirlat": 41.8577092,
    "dirlon": 12.3767694,
    "dir": "G.r.a"
-  },
-  {
-   "id": "f29691f824a1078f",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "veicolo fermo o in avaria dalle 20:14 del 28 dicembre 2026 tra Svincolo Settebagni e Svincolo Castelnuovo di Porto in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-28T19:17:00Z",
-   "lat": 42.01824,
-   "lon": 12.52988,
-   "da": "Settebagni",
-   "lat2": 42.0931,
-   "lon2": 12.5725,
-   "a": "Castelnuovo di Porto",
-   "km": 10.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aa38e70442247dc9",
@@ -296,19 +408,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "cd47572e43e70630",
-   "strada": "SS1 Via Aurelia",
-   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Gavorrano in direzione Incrocio Roma",
-   "tipo": "code",
-   "quando": "2026-12-28T19:03:00Z",
-   "lat": 42.95032,
-   "lon": 10.8863,
-   "da": "Gavorrano",
-   "dirlat": 41.9308761,
-   "dirlon": 12.5227038,
-   "dir": "Incrocio Roma"
-  },
-  {
    "id": "970f145e2e6ea90d",
    "strada": "SS5 Via Tiburtina Valeria",
    "testo": "mezzi spargisale in azione tra 741 m dopo Incrocio Cerchio - SS83 Marsicana e 2,17 km prima di Incrocio Corfino",
@@ -387,19 +486,6 @@
    "quando": "2026-12-28T18:55:00Z"
   },
   {
-   "id": "800e1df8f92fd5fe",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 19:54 del 28 dicembre 2026 tra Svincolo Nola e Allacciamento A1 Milano-Napoli in direzione Caserta",
-   "tipo": "lavori",
-   "quando": "2026-12-28T18:55:00Z",
-   "lat": 40.93571,
-   "lon": 14.49396,
-   "da": "Nola",
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "bba9f2e4f5c63eb5",
    "strada": "SS456 Del Turchino",
    "testo": "mezzi spargisale in azione tra 15,66 km dopo Incrocio Castel Boglione e 242 m prima di Incrocio Gnocchetto",
@@ -416,23 +502,6 @@
    "lon": 8.0221429,
    "da": "Priola",
    "indicativo": true
-  },
-  {
-   "id": "709cd3d8d665fe0b",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 19:51 alle 20:36 del 28 dicembre 2026 tra Svincolo Porto Sant Elpidio e Svincolo Fermo-Porto S.Giorgio in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-28T18:52:00Z",
-   "lat": 43.23204,
-   "lon": 13.76063,
-   "da": "Porto Sant Elpidio",
-   "lat2": 43.1576009,
-   "lon2": 13.8014971,
-   "a": "Fermo-Porto S.Giorgio",
-   "km": 10.7,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "dca357a487fb9cc2",
@@ -453,19 +522,6 @@
    "testo": "traffico rallentato causa mezzi spargisale in azione tra 259 m dopo Incrocio Variante Di Rho e 3,546 km prima di Incrocio Vergiate - SS394 Verbano Orientale",
    "tipo": "code",
    "quando": "2026-12-28T18:51:00Z"
-  },
-  {
-   "id": "7ff26a229e7e02b7",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "veicolo fermo o in avaria dalle 19:47 del 28 dicembre 2026 tra Svincolo San Cesareo e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-28T18:50:00Z",
-   "lat": 41.81896,
-   "lon": 12.76885,
-   "da": "San Cesareo",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "f8babfd1c4f7b3c4",
@@ -672,23 +728,6 @@
    "quando": "2026-12-28T18:18:00Z"
   },
   {
-   "id": "c26e56e85baaf569",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "veicolo fermo o in avaria dalle 19:17 del 28 dicembre 2026 tra Svincolo Torrimpietra e Svincolo Cerveteri-Ladispoli in direzione S.s. 1 Aurelia",
-   "tipo": "altro",
-   "quando": "2026-12-28T18:18:00Z",
-   "lat": 41.92074,
-   "lon": 12.20253,
-   "da": "Torrimpietra",
-   "lat2": 41.98084,
-   "lon2": 12.08261,
-   "a": "Cerveteri-Ladispoli",
-   "km": 14.4,
-   "dirlat": 44.1125891,
-   "dirlon": 8.244297,
-   "dir": "S.s. 1 Aurelia"
-  },
-  {
    "id": "b6178fec8fe7cd22",
    "strada": "A13 Bologna-Padova",
    "testo": "veicolo fermo o in avaria dalle 18:37 del 28 dicembre 2026 tra Svincolo Occhiobello e Svincolo Rovigo Sud - Villa Marzana in direzione Padova",
@@ -782,17 +821,6 @@
    "km": 18.0
   },
   {
-   "id": "7db05c6410cdad80",
-   "strada": "SS259 Vibrata",
-   "testo": "tratto chiuso causa incidente con persone a Incrocio Nereto",
-   "tipo": "chiusura",
-   "quando": "2026-12-28T17:59:00Z",
-   "lat": 42.8189452,
-   "lon": 13.8160547,
-   "da": "Nereto",
-   "indicativo": true
-  },
-  {
    "id": "fadb8a27a8e2f79f",
    "strada": "SS92 Dell appennino Meridionale (primo Tratto)",
    "testo": "traffico rallentato causa animali morti a Incrocio Anzi",
@@ -862,53 +890,6 @@
    "quando": "2026-12-28T17:35:00Z"
   },
   {
-   "id": "a5897d03a4b13de6",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria a Svincolo Berceto in direzione Parma",
-   "tipo": "altro",
-   "quando": "2026-12-28T17:33:00Z",
-   "lat": 44.50691,
-   "lon": 9.9492,
-   "da": "Berceto",
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
-  },
-  {
-   "id": "898041b111c8402c",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 18:31 del 28 dicembre 2026 tra Svincolo Valmontone e Allacciamento Diramazione Roma Sud in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-28T17:33:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "km": 11.6,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "9ef4abd18afb8019",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 18:29 del 28 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-28T17:32:00Z",
-   "lat": 42.27501,
-   "lon": 12.54327,
-   "da": "Ponzano Romano-Soratte",
-   "lat2": 42.38209,
-   "lon2": 12.47111,
-   "a": "Magliano Sabina",
-   "km": 16.0,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "02b0069764264cf3",
    "strada": "SS151 Della Valle Del Tavo",
    "testo": "mezzi spargisale in azione tra Incrocio Penne - SS81 Picena Aprutina e Incrocio Cappelle Sul Tavo - SS16 Bis Adriatica",
@@ -941,23 +922,6 @@
    "quando": "2026-12-28T17:27:00Z"
   },
   {
-   "id": "3aed44299e1f94c8",
-   "strada": "A1 Diramazione Roma Sud",
-   "testo": "veicolo fermo o in avaria dalle 18:20 del 28 dicembre 2026 tra Barriera Di Roma Sud e Svincolo Monteporzio in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-28T17:22:00Z",
-   "lat": 41.80258,
-   "lon": 12.82107,
-   "da": "Roma Sud",
-   "lat2": 41.82751,
-   "lon2": 12.70923,
-   "a": "Monteporzio",
-   "km": 11.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "320bfc985da6ece4",
    "strada": "SS539 Di Manoppello",
    "testo": "mezzi spargisale in azione tra Incrocio Manoppello Nord - SS5 Tiburtina e Incrocio Torre Del Colle - SS263 Di Val Di Foro",
@@ -985,23 +949,6 @@
    "lon": 14.1445229,
    "da": "Pretoro - SS539 Di Manoppello",
    "indicativo": true
-  },
-  {
-   "id": "4a54ad0824b7e76c",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 18:02 del 28 dicembre 2026 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-28T17:10:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 25.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "a3ba9e7c838a75a8",
@@ -1147,6 +1094,24 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
+  },
+  {
+   "id": "996fc3b8029c9ab5",
+   "strada": "SS340 Regina",
+   "testo": "materiali dispersi a Incrocio Moltrasio in direzione Incrocio Valsolda/Confine Con La Svizzera",
+   "tipo": "altro",
+   "quando": "2026-12-28T16:03:00Z"
+  },
+  {
+   "id": "1411c730988c08f8",
+   "strada": "SS212 Della Val Fortore",
+   "testo": "traffico rallentato causa incidente a Incrocio S.Elia A Pianisi",
+   "tipo": "incidente",
+   "quando": "2026-12-28T15:55:00Z",
+   "lat": 41.6696725,
+   "lon": 14.8442845,
+   "da": "S.Elia A Pianisi",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
@@ -6891,11 +6856,11 @@
   {
    "id": "aspi558225",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Marotta-Mondolfo - Senigallia (dal km 186.0 al km 188.1) in direzione Taranto: riduzione a 2 corsie (pavimentazione altri lavori), limite 90 km/h · dal 28/12 17:29 al 29/12 07:30",
+   "testo": "cantiere tra Marotta-Mondolfo - Senigallia (dal km 186.0 al km 188.1) in direzione Taranto: corsia unica (pavimentazione altri lavori), limite 60 km/h · dal 28/12 17:29 al 29/12 07:30",
    "tipo": "lavori",
    "inizio": "2026-12-28T16:29+00:00",
    "fine": "2026-12-29T06:30+00:00",
-   "corsie": "riduzione a 2 corsie",
+   "corsie": "corsia unica",
    "lat": 43.7556915975147,
    "lon": 13.1439397343921,
    "da": "Marotta-Mondolfo - Senigallia",
