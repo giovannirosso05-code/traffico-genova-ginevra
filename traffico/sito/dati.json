@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T00:54+00:00",
+ "aggiornato": "2026-12-28T01:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,23 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ccf357a505973537",
+   "strada": "SS7QuaDir Lago Patria - SS7 Quater Via Domiziana-Ischitella Lido",
+   "testo": "traffico rallentato causa incidente a Incrocio Varcaturo in direzione SS7 Quater Via Domiziana",
+   "tipo": "incidente",
+   "quando": "2026-12-28T01:01:00Z",
+   "lat": 40.90768,
+   "lon": 14.06799,
+   "da": "Varcaturo"
+  },
+  {
+   "id": "29d519102e278cca",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "veicolo in avaria tra Allacciamento A7 Milano-Genova e Svincolo SP59 Vigevanese Vecchia: Trezzano in direzione Allacciamento A8 Milano-Varese",
+   "tipo": "altro",
+   "quando": "2026-12-28T00:59:00Z"
+  },
   {
    "id": "5b9963450edf0b70",
    "strada": "A5 Torino-Courmayeur",
@@ -166,40 +183,6 @@
    "indicativo": true
   },
   {
-   "id": "c49096df15771c5e",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 23:21 del 27 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-28T00:16:00Z",
-   "lat": 41.54494,
-   "lon": 13.48605,
-   "da": "Ceprano",
-   "lat2": 41.5008,
-   "lon2": 13.67471,
-   "a": "Pontecorvo",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "bcda8121cdc06127",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 00:29 del 28 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-28T00:16:00Z",
-   "lat": 41.54494,
-   "lon": 13.48605,
-   "da": "Ceprano",
-   "lat2": 41.5008,
-   "lon2": 13.67471,
-   "a": "Pontecorvo",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "c237721879f10ebd",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,224 km prima di Incrocio Rionero Sannitico - SS652",
@@ -320,13 +303,6 @@
    "indicativo": true
   },
   {
-   "id": "5d9aeef1758d7869",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "traffico rallentato causa trasporto eccezionale dalle 00:04 del 28 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR in direzione Monte Bianco",
-   "tipo": "code",
-   "quando": "2026-12-27T23:05:00Z"
-  },
-  {
    "id": "6aeb4f3a6581a186",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "nebbia dalle 20:29 del 27 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Romagnano Sesia-Ghemme",
@@ -339,20 +315,6 @@
    "lon2": 8.40368,
    "a": "Romagnano Sesia-Ghemme",
    "km": 114.4
-  },
-  {
-   "id": "72d22634611b6332",
-   "strada": "A24 Roma-Teramo",
-   "testo": "mezzi spargisale in azione dalle 23:46 del 27 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo Colledara-San Gabriele",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:47:00Z",
-   "lat": 42.17292,
-   "lon": 13.28013,
-   "da": "Valle Del Salto",
-   "lat2": 42.5303,
-   "lon2": 13.65995,
-   "a": "Colledara-San Gabriele",
-   "km": 60.6
   },
   {
    "id": "1f77db8b2ee413bd",
@@ -440,16 +402,6 @@
    "testo": "mezzi spargisale in azione dalle 23:11 del 27 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5",
    "tipo": "altro",
    "quando": "2026-12-27T22:20:00Z"
-  },
-  {
-   "id": "05f545d31f30b681",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Borgotaro",
-   "tipo": "meteo",
-   "quando": "2026-12-27T22:16:00Z",
-   "lat2": 44.57116,
-   "lon2": 9.95151,
-   "a": "Borgotaro"
   },
   {
    "id": "e4f872ae49add3cd",
@@ -1148,6 +1100,35 @@
    "dirlat": 45.8316548,
    "dirlon": 6.9461565,
    "dir": "Courmayeur"
+  },
+  {
+   "id": "24a14833b9a8cfc7",
+   "strada": "SS163 Amalfitana",
+   "testo": "tratto chiuso causa ripristino a seguito evento franoso dalle 09:00 del 28 alle 16:00 del 30 dicembre 2026 tra Incrocio Colli Di Fontanelle - SS145 Sorrentina e Incrocio Positano",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T17:31:00Z",
+   "lat2": 45.5059371,
+   "lon2": 9.2228967,
+   "a": "Positano",
+   "indicativo": true
+  },
+  {
+   "id": "63d9e77d93c00f94",
+   "strada": "SS640 Di Porto Empedocle",
+   "testo": "divieto di circolazione dei mezzi con peso superiore a 44 tonnellate, divieto di circolazione dei mezzi con peso superiore a 26 tonnellate causa misure di sicurezza dalle 23:55 del 24 dicembre 2026 alle 23:59 del 24 giugno 2027 tra Incrocio Villaseta - SS115 Quater Sud Occ.Le Sicula e Incrocio Agrigento - SS122 Agrigentina",
+   "tipo": "altro",
+   "quando": "2026-12-24T17:20:00Z",
+   "lat2": 37.315587,
+   "lon2": 13.6037286,
+   "a": "Agrigento - SS122 Agrigentina",
+   "indicativo": true
+  },
+  {
+   "id": "6ed3ad07f41154db",
+   "strada": "SS32 Ticinese",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 07:00 del 11 gennaio 2027 alle 18:00 del 12 febbraio 2027 tra Incrocio Varallo Pombia e Incrocio Variante Di Borgo Ticino in direzione Incrocio Sesto Calende - SS33 Del Sempione",
+   "tipo": "lavori",
+   "quando": "2026-12-24T16:25:00Z"
   },
   {
    "id": "aspi557381",
