@@ -1,13 +1,34 @@
 {
- "aggiornato": "2026-12-28T04:09+00:00",
+ "aggiornato": "2026-12-28T04:24+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (226 cantieri)",
-  "Francia": "ok (214 eventi)",
+  "Francia": "ok (212 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f74b5e748f7c31e1",
+   "strada": "SS50 Del Grappa E Del Passo Rolle",
+   "testo": "mezzi spargisale in azione tra 7,071 km dopo Incrocio S.Giustina Bellunese e Incrocio Variante Di Arten-Fonzaso",
+   "tipo": "altro",
+   "quando": "2026-12-28T04:23:00Z"
+  },
+  {
+   "id": "eb719e1fa5c99749",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "nebbia a banchi tra Svincolo Fornovo e Svincolo Borgotaro",
+   "tipo": "meteo",
+   "quando": "2026-12-28T04:12:00Z",
+   "lat": 44.69476,
+   "lon": 10.08696,
+   "da": "Fornovo",
+   "lat2": 44.57116,
+   "lon2": 9.95151,
+   "a": "Borgotaro",
+   "km": 20.9
+  },
   {
    "id": "5af840719af8e0f6",
    "strada": "SS51 Di Alemagna",
@@ -21,20 +42,6 @@
    "testo": "pulizia del manto stradale a Incrocio Staz. Fossacesia - SS524 Lanciano Fossacesia",
    "tipo": "altro",
    "quando": "2026-12-28T03:55:00Z"
-  },
-  {
-   "id": "c6275cb1d723afaf",
-   "strada": "A4 Torino-Milano",
-   "testo": "nebbia a banchi tra Svincolo Chivasso Est e Svincolo Greggio",
-   "tipo": "meteo",
-   "quando": "2026-12-28T03:54:00Z",
-   "lat": 45.22417,
-   "lon": 7.92465,
-   "da": "Chivasso Est",
-   "lat2": 45.46191,
-   "lon2": 8.38756,
-   "a": "Greggio",
-   "km": 53.8
   },
   {
    "id": "147cd630dfb06c24",
@@ -141,13 +148,6 @@
    "quando": "2026-12-28T03:13:00Z"
   },
   {
-   "id": "57510983193978cd",
-   "strada": "SS24 Del Monginevro",
-   "testo": "mezzi spargisale in azione tra 405 m dopo Incrocio Ponte Ventoso - SS335 Diramazione Di Bardonecchia e Incrocio Colle Di Monginevro/Confine Con La Francia",
-   "tipo": "meteo",
-   "quando": "2026-12-28T02:49:00Z"
-  },
-  {
    "id": "dde7d880cd594118",
    "strada": "SS52 Carnica",
    "testo": "mezzi spargisale in azione tra Incrocio Passo Mauria e 250 m prima di Incrocio Lozzo Di Cadore - SS51 Bis Di Alemagna",
@@ -240,19 +240,6 @@
    "testo": "visibilita ridotta tra Svincolo SS494 Vigevanese Nuova: Lorenteggio e Allacciamento A1 Milano-Napoli",
    "tipo": "altro",
    "quando": "2026-12-28T01:41:00Z"
-  },
-  {
-   "id": "e5407b1e76118e93",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 02:37 del 28 dicembre 2026 tra Allacciamento A25 Torano-Pescara e Svincolo Valle Del Salto in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-28T01:39:00Z",
-   "lat2": 42.17292,
-   "lon2": 13.28013,
-   "a": "Valle Del Salto",
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "ccf357a505973537",
@@ -1113,6 +1100,13 @@
    "dirlat": 44.8476352,
    "dirlon": 9.6665313,
    "dir": "Piacenza"
+  },
+  {
+   "id": "2d4d0654c4efeec7",
+   "strada": "Roma Piazza Bucarest",
+   "testo": "manifestazione dalle 15:00 del 1 gennaio 2027 a Via del Corso in direzione Via del Corso",
+   "tipo": "altro",
+   "quando": "2026-12-24T14:46:00Z"
   },
   {
    "id": "aspi557381",
@@ -8532,32 +8526,6 @@
    "lon2": 5.16554
   },
   {
-   "id": "c4f66007233bf9b8",
-   "strada": "A47 (Francia)",
-   "testo": "incidente dalle 22:33 del 27 dicembre 2026 · 2435 m a est di Saint-Chamond · Fuori dalle corsie di marcia · Direzione Saint-Étienne (da Lyon)",
-   "tipo": "incidente",
-   "quando": "2026-12-27T22:34:10.597+01:00",
-   "corsie": "",
-   "inizio": "2026-12-27T22:33:24.340000+01:00",
-   "fine": "",
-   "lat": 45.48625,
-   "lon": 4.50324,
-   "paese": "Francia"
-  },
-  {
-   "id": "3e905c2d15d8fd1b",
-   "strada": "A47 (Francia)",
-   "testo": "segnalazione dalle 22:33 del 27 dicembre 2026 · 2435 m a est di Saint-Chamond · Fuori dalle corsie di marcia · Direzione Saint-Étienne (da Lyon)",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:34:10.597+01:00",
-   "corsie": "",
-   "inizio": "2026-12-27T22:33:24.340000+01:00",
-   "fine": "",
-   "lat": 45.48625,
-   "lon": 4.50324,
-   "paese": "Francia"
-  },
-  {
    "id": "f6d73ac88c8ba19e",
    "strada": "A84 (Francia)",
    "testo": "segnalazione dalle 22:31 del 27 dicembre 2026 · 1398 m a nord di La Colombe · Direzione Rennes (da Caen)",
@@ -8571,55 +8539,55 @@
    "paese": "Francia"
   },
   {
-   "id": "063d7953acebe699",
-   "strada": "N158 (Francia)",
-   "testo": "incidente dalle 03:47 del 28 dicembre 2026 · 6376 m a sud di Garcelles - Rocquancourt · Direzione Caen (da Falaise)",
-   "tipo": "incidente",
-   "quando": "2026-12-28T03:47:24.198+01:00",
+   "id": "4c3a50d164c7b529",
+   "strada": "N338 (Francia)",
+   "testo": "segnalazione dalle 04:33 del 28 dicembre 2026 · 319 m a sud di Jonction RD418 · Fuori dalle corsie di marcia · Direzione Rouen (da Paris)",
+   "tipo": "altro",
+   "quando": "2026-12-28T04:40:20.878+01:00",
    "corsie": "",
-   "inizio": "2026-12-28T03:47:22.358000+01:00",
+   "inizio": "2026-12-28T04:33:19.616000+01:00",
    "fine": "",
-   "lat": 49.03659,
-   "lon": -0.27653,
+   "lat": 49.38457,
+   "lon": 1.0483,
    "paese": "Francia"
   },
   {
-   "id": "1fbad0dfd7ce2dbb",
-   "strada": "N7 (Francia)",
-   "testo": "incidente dalle 03:42 del 28 dicembre 2026 alle 06:30 del 28 dicembre 2026 · 10938 m a ovest di passo del Pin Bouchain · AURA_DIRCE/District Moulins/CEI Machezal",
+   "id": "6fe69058151f51bd",
+   "strada": "N138 (Francia)",
+   "testo": "incidente dalle 04:48 del 28 dicembre 2026 · 1224 m a nord di Jonction A139 · Fuori dalle corsie di marcia · Direzione Caen (da Rouen)",
    "tipo": "incidente",
-   "quando": "2026-12-28T03:48:18.815+01:00",
+   "quando": "2026-12-28T05:17:46.101+01:00",
    "corsie": "",
-   "inizio": "2026-12-28T03:42:00+01:00",
-   "fine": "2026-12-28T06:30:00+01:00",
-   "lat": 45.94517,
-   "lon": 4.22844,
+   "inizio": "2026-12-28T04:48:43.119000+01:00",
+   "fine": "",
+   "lat": 49.37197,
+   "lon": 1.04363,
    "paese": "Francia"
   },
   {
-   "id": "5cf986398aa658ae",
-   "strada": "A10 (Francia)",
-   "testo": "incidente dalle 04:08 del 28 dicembre 2026 · Su 0 m · 388 m a ovest di area di servizio di Limours Briis-sous-For · Direzione Paris (da Bordeaux)",
-   "tipo": "incidente",
-   "quando": "2026-12-28T04:09:03.787+01:00",
-   "corsie": "",
-   "inizio": "2026-12-28T04:08:41+01:00",
+   "id": "df34e55f9c723edb",
+   "strada": "N138 (Francia)",
+   "testo": "lavori dalle 05:17 del 28 dicembre 2026 · 1224 m a nord di Jonction A139 · Fuori dalle corsie di marcia · Direzione Caen (da Rouen)",
+   "tipo": "lavori",
+   "quando": "2026-12-28T05:17:46.101+01:00",
+   "corsie": "corsie ridotte",
+   "inizio": "2026-12-28T05:17:43.625000+01:00",
    "fine": "",
-   "lat": 48.71256,
-   "lon": 2.28307,
+   "lat": 49.37197,
+   "lon": 1.04363,
    "paese": "Francia"
   },
   {
-   "id": "fc170ef6790f4094",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 04:11 del 28 dicembre 2026 · 225 m a nord di La Ricamarie · Su rampa di uscita",
-   "tipo": "incidente",
-   "quando": "2026-12-28T04:11:05.114+01:00",
+   "id": "805c72b5042ddb70",
+   "strada": "N151 (Francia)",
+   "testo": "segnalazione dalle 05:17 del 28 dicembre 2026 alle 07:30 del 28 dicembre 2026 · 7246 m a ovest di Clamecy sud",
+   "tipo": "altro",
+   "quando": "2026-12-28T05:21:36.456+01:00",
    "corsie": "",
-   "inizio": "2026-12-28T04:11:02.693000+01:00",
-   "fine": "",
-   "lat": 45.40528,
-   "lon": 4.37842,
+   "inizio": "2026-12-28T05:17:00+01:00",
+   "fine": "2026-12-28T07:30:00+01:00",
+   "lat": 47.38584,
+   "lon": 3.44115,
    "paese": "Francia"
   }
  ]
