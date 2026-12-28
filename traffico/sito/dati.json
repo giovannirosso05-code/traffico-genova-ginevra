@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-28T02:24+00:00",
+ "aggiornato": "2026-12-28T02:39+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (228 cantieri)",
-  "Francia": "ok (219 eventi)",
+  "Francia": "ok (211 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
@@ -144,39 +144,11 @@
    "dir": "Teramo"
   },
   {
-   "id": "a7f33fe92b30b1fe",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "veicolo in avaria a Svincolo S.Elia in direzione Svincolo A2 Raccordo di Reggio Calabria",
-   "tipo": "altro",
-   "quando": "2026-12-28T01:29:00Z",
-   "lat": 39.7865437,
-   "lon": 15.9169024,
-   "da": "S.Elia",
-   "indicativo": true
-  },
-  {
    "id": "26b77c34b09cdb80",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia tra Svincolo Asti Est - E74 - A33 Cuneo e Allacciamento A1-A21 Brescia",
    "tipo": "meteo",
    "quando": "2026-12-28T01:20:00Z"
-  },
-  {
-   "id": "fc65cbb69cf9502e",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 02:15 del 28 dicembre 2026 tra Svincolo Torre Annunziata e Svincolo Torre Annunziata Nord in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-28T01:17:00Z",
-   "lat": 40.73763,
-   "lon": 14.48502,
-   "da": "Torre Annunziata",
-   "lat2": 40.7673495,
-   "lon2": 14.4272407,
-   "a": "Torre Annunziata Nord",
-   "km": 7.1,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "ccf357a505973537",
@@ -1138,6 +1110,30 @@
    "testo": "manifestazione dalle 15:00 del 1 gennaio 2027 a Via del Corso in direzione Via del Corso",
    "tipo": "altro",
    "quando": "2026-12-24T14:46:00Z"
+  },
+  {
+   "id": "d7ae6b798b63d5fc",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 1,284 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-24T14:45:00Z",
+   "lat2": 44.34516,
+   "lon2": 8.32298,
+   "a": "Altare",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "483649c3572adaa9",
+   "strada": "SS188dirC Dir/C Centro Occidentale Sicula",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 6 luglio 2026 alle 18:00 del 29 gennaio 2027 tra Incrocio Tortorici - SS188 Centro Occ. Sicula e Incrocio Corleone - SS118 Corleonese/Agrigentina",
+   "tipo": "lavori",
+   "quando": "2026-12-24T14:15:00Z",
+   "lat2": 37.8750472,
+   "lon2": 13.3100909,
+   "a": "Corleone - SS118 Corleonese/Agrigentina",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
@@ -8638,84 +8634,6 @@
    "paese": "Francia"
   },
   {
-   "id": "c4d476968eb8f491",
-   "strada": "A844 (Francia)",
-   "testo": "incidente dalle 01:18 del 28 dicembre 2026 · 929 m a ovest di Porte di Rennes · Fuori dalle corsie di marcia · Direzione Nantes Porte di Orvault (da Nantes Porte di Gesvres)",
-   "tipo": "incidente",
-   "quando": "2026-12-28T01:18:43.231+01:00",
-   "corsie": "",
-   "inizio": "2026-12-28T01:18:40.697000+01:00",
-   "fine": "",
-   "lat": 47.26411,
-   "lon": -1.59964,
-   "paese": "Francia"
-  },
-  {
-   "id": "a1e5332b2849375e",
-   "strada": "A6 (Francia)",
-   "testo": "incidente dalle 01:37 del 28 dicembre 2026 · Su 0 m · 1761 m a sud di A6 / A10 / A6A / A6B · Direzione Paris (da Lyon)",
-   "tipo": "incidente",
-   "quando": "2026-12-28T01:38:03.437+01:00",
-   "corsie": "",
-   "inizio": "2026-12-28T01:37:17+01:00",
-   "fine": "",
-   "lat": 48.72288,
-   "lon": 2.3121,
-   "paese": "Francia"
-  },
-  {
-   "id": "ba56b484f008fc7c",
-   "strada": "N24 (Francia)",
-   "testo": "incidente dalle 01:52 del 28 dicembre 2026 · 6855 m a ovest di La Gare di Baud · Direzione Rennes (da Lorient)",
-   "tipo": "incidente",
-   "quando": "2026-12-28T01:52:56.766+01:00",
-   "corsie": "",
-   "inizio": "2026-12-28T01:52:54.629000+01:00",
-   "fine": "",
-   "lat": 47.84083,
-   "lon": -3.14048,
-   "paese": "Francia"
-  },
-  {
-   "id": "ff08e8409ada7249",
-   "strada": "N249 (Francia)",
-   "testo": "incidente dalle 01:55 del 28 dicembre 2026 · 10475 m a ovest di Vallet · Direzione Poitiers (da Nantes)",
-   "tipo": "incidente",
-   "quando": "2026-12-28T01:55:33.106+01:00",
-   "corsie": "",
-   "inizio": "2026-12-28T01:55:09.084000+01:00",
-   "fine": "",
-   "lat": 47.17781,
-   "lon": -1.40733,
-   "paese": "Francia"
-  },
-  {
-   "id": "c272d386912aa573",
-   "strada": "N249 (Francia)",
-   "testo": "segnalazione dalle 01:55 del 28 dicembre 2026 · 10475 m a ovest di Vallet · Direzione Poitiers (da Nantes)",
-   "tipo": "altro",
-   "quando": "2026-12-28T01:55:33.106+01:00",
-   "corsie": "",
-   "inizio": "2026-12-28T01:55:30.507000+01:00",
-   "fine": "",
-   "lat": 47.17781,
-   "lon": -1.40733,
-   "paese": "Francia"
-  },
-  {
-   "id": "77abb9dbce57783f",
-   "strada": "N104 (Francia)",
-   "testo": "incidente dalle 02:04 del 28 dicembre 2026 · Su 0 m · 23 m a est di Beauvert · Direzione i Ulis (da Villiers-Adam)",
-   "tipo": "incidente",
-   "quando": "2026-12-28T02:06:03.896+01:00",
-   "corsie": "",
-   "inizio": "2026-12-28T02:04:36+01:00",
-   "fine": "",
-   "lat": 48.65624,
-   "lon": 2.1808,
-   "paese": "Francia"
-  },
-  {
    "id": "9c45dc8011c27a13",
    "strada": "N10 (Francia)",
    "testo": "incidente dalle 02:14 del 28 dicembre 2026 · 2276 m a sud di Laruscade · Fuori dalle corsie di marcia · Direzione Paris (da Bordeaux)",
@@ -8726,32 +8644,6 @@
    "fine": "",
    "lat": 45.08998,
    "lon": -0.38197,
-   "paese": "Francia"
-  },
-  {
-   "id": "0cf7a93273fcf051",
-   "strada": "A7 (Francia)",
-   "testo": "lavori dalle 02:16 del 28 dicembre 2026 · 574 m a nord di Marignane · Direzione Marseille (da Lyon)",
-   "tipo": "lavori",
-   "quando": "2026-12-28T02:16:44.248+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-28T02:16:40.253000+01:00",
-   "fine": "",
-   "lat": 43.40626,
-   "lon": 5.29192,
-   "paese": "Francia"
-  },
-  {
-   "id": "85a154b1bb6bc9ba",
-   "strada": "A7 (Francia)",
-   "testo": "incidente dalle 01:55 del 28 dicembre 2026 · 574 m a nord di Marignane · Direzione Marseille (da Lyon)",
-   "tipo": "incidente",
-   "quando": "2026-12-28T02:16:44.248+01:00",
-   "corsie": "",
-   "inizio": "2026-12-28T01:55:43.761000+01:00",
-   "fine": "",
-   "lat": 43.40626,
-   "lon": 5.29192,
    "paese": "Francia"
   }
  ]
