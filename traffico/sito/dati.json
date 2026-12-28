@@ -1,13 +1,262 @@
 {
- "aggiornato": "2026-12-28T14:55+00:00",
+ "aggiornato": "2026-12-28T15:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (225 cantieri)",
+  "Autostrade (cantieri)": "ok (223 cantieri)",
   "Francia": "ok (289 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "7eb47715f0f57f29",
+   "strada": "SS711 NSA277 Tangenziale Ovest di Campobasso",
+   "testo": "mezzi spargisale in azione tra Svincolo San Vito - SS87 e Svincolo Santa Maria de Foras",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:09:00Z",
+   "lat": 39.443245,
+   "lon": 9.540751,
+   "da": "San Vito - SS87",
+   "lat2": 41.5638562,
+   "lon2": 14.6302137,
+   "a": "Santa Maria de Foras",
+   "indicativo": true,
+   "km": 588.7
+  },
+  {
+   "id": "8fd90715d5b61b72",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "code per 3 km causa incidente precedente tra Allacciamento Tangenziale Nord Milano e Svincolo Lambrate: Melzo - Dogana Segrate in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-28T15:08:00Z",
+   "lat": 45.5608521,
+   "lon": 9.175548,
+   "da": "Tangenziale Nord Milano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "e2e046d842caf6a2",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:07:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
+  {
+   "id": "eb05adca333fa67c",
+   "strada": "A19 Palermo-Catania",
+   "testo": "veicolo in avaria tra 7 m prima di Allacciamento Tangenziale Di Catania e 6,396 km dopo Svincolo Motta S.Anastasia in direzione Palermo",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:07:00Z",
+   "lat": 37.4412797,
+   "lon": 15.028679,
+   "da": "Tangenziale Di Catania",
+   "lat2": 37.4577928,
+   "lon2": 14.9444154,
+   "a": "Motta S.Anastasia",
+   "indicativo": true,
+   "km": 9.2,
+   "dirlat": 38.1112268,
+   "dirlon": 13.3524434,
+   "dir": "Palermo"
+  },
+  {
+   "id": "434bb107d65172fd",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 16:05 del 28 dicembre 2026 a Svincolo Fabro",
+   "tipo": "incidente",
+   "quando": "2026-12-28T15:07:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro"
+  },
+  {
+   "id": "ec8e9f96031c855e",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo in avaria a Svincolo S. Giorgio Canavese in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:06:00Z",
+   "lat": 45.334155,
+   "lon": 7.796819,
+   "da": "S. Giorgio Canavese",
+   "indicativo": true,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "afd659108da12ba2",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,654 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:05:00Z",
+   "lat": 41.644911,
+   "lon": 14.2140588,
+   "da": "Valico Del Macerone",
+   "indicativo": true
+  },
+  {
+   "id": "924d842f27ee854b",
+   "strada": "A25 Torano-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 16:02 del 28 dicembre 2026 a Svincolo Pescina",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:05:00Z",
+   "lat": 42.04025,
+   "lon": 13.6581,
+   "da": "Pescina"
+  },
+  {
+   "id": "dffacfe29298d3b3",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicolo fermo o in avaria dalle 16:03 del 28 dicembre 2026 tra Svincolo Chiavari e Svincolo Rapallo in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:05:00Z",
+   "lat": 44.32817,
+   "lon": 9.31866,
+   "da": "Chiavari",
+   "lat2": 44.35961,
+   "lon2": 9.20682,
+   "a": "Rapallo",
+   "km": 11.5,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "597ce4d9e4f04c7f",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "personale su strada dalle 16:04 del 28 dicembre 2026 a Svincolo Recco",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:05:00Z",
+   "lat": 44.37668,
+   "lon": 9.14547,
+   "da": "Recco"
+  },
+  {
+   "id": "a70898ae04a2f852",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 15:44 del 28 dicembre 2026 tra Svincolo Atri-Pineto e Svincolo Pescara N. Citta S.Angelo in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:05:00Z",
+   "lat": 42.60722,
+   "lon": 14.04496,
+   "da": "Atri-Pineto",
+   "lat2": 42.5237485,
+   "lon2": 14.1328701,
+   "a": "Pescara N. Citta S.Angelo",
+   "indicativo": true,
+   "km": 14.1,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "4d17a980d7565711",
+   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
+   "testo": "code dalle 16:48 del 28 dicembre 2026 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
+   "tipo": "code",
+   "quando": "2026-12-28T15:05:00Z"
+  },
+  {
+   "id": "8ca3ddce5503151a",
+   "strada": "A1 Roma-Napoli",
+   "testo": "incidente dalle 15:46 del 28 dicembre 2026 tra Svincolo Valmontone e Svincolo Colleferro in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-28T15:04:00Z",
+   "lat": 41.76583,
+   "lon": 12.92644,
+   "da": "Valmontone",
+   "lat2": 41.74908,
+   "lon2": 12.99594,
+   "a": "Colleferro",
+   "km": 7.3,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "b173b9c6e3819bac",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 15:41 del 28 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:02:00Z",
+   "lat": 41.16377,
+   "lon": 14.17859,
+   "da": "Capua",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 20.9,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "2e229e6b5948021a",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 16:00 del 28 dicembre 2026 tra Svincolo Fadalto-Lago Di S.Croce e Barriera Di Belluno in direzione Belluno",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:01:00Z",
+   "lat": 46.0740572,
+   "lon": 12.3397433,
+   "da": "Fadalto-Lago Di S.Croce",
+   "lat2": 46.16437,
+   "lon2": 12.31264,
+   "a": "Belluno",
+   "km": 12.3,
+   "dirlat": 46.2805407,
+   "dirlon": 12.0789137,
+   "dir": "Belluno"
+  },
+  {
+   "id": "bc934239891ed924",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 15:58 del 28 dicembre 2026 tra Svincolo Montecatini e Svincolo Pistoia in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-28T15:00:00Z",
+   "lat": 43.87653,
+   "lon": 10.79764,
+   "da": "Montecatini",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 12.3,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "cc8040da01603e48",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "veicoli scortati per maltempo causa lavori dalle 15:00 del 28 dicembre 2026 tra Barriera Di Ugovizza-Tarvisio e Svincolo Dogana Di Coccau-Confine Di Stato in direzione Confine di Stato",
+   "tipo": "lavori",
+   "quando": "2026-12-28T14:58:00Z",
+   "lat": 46.502968,
+   "lon": 13.4951477,
+   "da": "Ugovizza-Tarvisio",
+   "indicativo": true,
+   "dirlat": 45.9263785,
+   "dirlon": 9.0368772,
+   "dir": "Confine di Stato"
+  },
+  {
+   "id": "dd79da67566db851",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "code causa traffico intenso dalle 15:55 del 28 dicembre 2026 a Svincolo Corso Malta in direzione Pozzuoli",
+   "tipo": "code",
+   "quando": "2026-12-28T14:57:00Z",
+   "lat": 40.87229,
+   "lon": 14.28002,
+   "da": "Corso Malta",
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
   {
    "id": "ef9ff054662a4627",
    "strada": "A2 Autostrada del Mediterraneo",
@@ -23,16 +272,6 @@
    "quando": "2026-12-28T14:53:00Z"
   },
   {
-   "id": "dee16e662452aae9",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 15:52 del 28 dicembre 2026 a Svincolo Cesena",
-   "tipo": "altro",
-   "quando": "2026-12-28T14:52:00Z",
-   "lat": 44.16788,
-   "lon": 12.2888,
-   "da": "Cesena"
-  },
-  {
    "id": "1a19fe6ae61c55cd",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "veicolo in avaria a Svincolo Rogliano-Grimaldi in direzione Svincolo A2 Raccordo di Reggio Calabria",
@@ -45,20 +284,6 @@
    "testo": "impianto semaforico non funzionante correttamente a Viale Antonio Aldini",
    "tipo": "altro",
    "quando": "2026-12-28T14:51:00Z"
-  },
-  {
-   "id": "ae1ddfb50567cc54",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "traffico rallentato con code a tratti causa lavori tra Svincolo Venaria-Stadio e 2,42 km dopo Allacciamento Interconnessione Tangenziale Sud in direzione Allacciamento A32 Torino-Bardonecchia",
-   "tipo": "lavori",
-   "quando": "2026-12-28T14:50:00Z",
-   "lat": 45.1176314,
-   "lon": 7.6479644,
-   "da": "Venaria-Stadio",
-   "indicativo": true,
-   "dirlat": 45.078339,
-   "dirlon": 6.703205,
-   "dir": "Bardonecchia"
   },
   {
    "id": "7477d421076e9ef4",
@@ -78,23 +303,6 @@
    "dir": "Varese"
   },
   {
-   "id": "2def2453eb7f7aa7",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "personale su strada dalle 15:49 del 28 dicembre 2026 tra Svincolo Montecatini e Svincolo Pistoia in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-28T14:50:00Z",
-   "lat": 43.87653,
-   "lon": 10.79764,
-   "da": "Montecatini",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "a6a2ebf1f4c85900",
    "strada": "A1 Roma-Napoli",
    "testo": "code causa incidente dalle 15:49 del 28 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Colleferro in direzione Napoli",
@@ -112,11 +320,21 @@
    "dir": "Napoli"
   },
   {
-   "id": "4d17a980d7565711",
-   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
-   "testo": "code dalle 16:48 del 28 dicembre 2026 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
-   "tipo": "code",
-   "quando": "2026-12-28T14:50:00Z"
+   "id": "2def2453eb7f7aa7",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "personale su strada dalle 15:49 del 28 dicembre 2026 tra Svincolo Montecatini e Svincolo Pistoia in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-28T14:50:00Z",
+   "lat": 43.87653,
+   "lon": 10.79764,
+   "da": "Montecatini",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 12.3,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
   },
   {
    "id": "75e9fc4902e8a95e",
@@ -136,23 +354,6 @@
    "dir": "Pozzuoli"
   },
   {
-   "id": "8ca3ddce5503151a",
-   "strada": "A1 Roma-Napoli",
-   "testo": "incidente dalle 15:46 del 28 dicembre 2026 tra Svincolo Valmontone e Svincolo Colleferro in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-28T14:47:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.74908,
-   "lon2": 12.99594,
-   "a": "Colleferro",
-   "km": 7.3,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "956ef544df8ffaa6",
    "strada": "A15 Parma-La Spezia",
    "testo": "veicolo in avaria a Svincolo Pontremoli in direzione Parma",
@@ -164,41 +365,6 @@
    "dirlat": 44.6952006,
    "dirlon": 10.0979869,
    "dir": "Parma"
-  },
-  {
-   "id": "abfc7c18df09abf0",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 15:45 del 28 dicembre 2026 tra Svincolo San Benedetto Del Tronto e Svincolo Grottammare in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2026-12-28T14:46:00Z",
-   "lat": 42.89536,
-   "lon": 13.89621,
-   "da": "San Benedetto Del Tronto",
-   "lat2": 42.9823,
-   "lon2": 13.8621,
-   "a": "Grottammare",
-   "km": 12.1,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "a70898ae04a2f852",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 15:44 del 28 dicembre 2026 tra Svincolo Atri-Pineto e Svincolo Pescara N. Citta S.Angelo in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-28T14:45:00Z",
-   "lat": 42.60722,
-   "lon": 14.04496,
-   "da": "Atri-Pineto",
-   "lat2": 42.5237485,
-   "lon2": 14.1328701,
-   "a": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "km": 14.1,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "b28a3901320ec68a",
@@ -236,40 +402,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "1d0a2dd00b7c24f8",
-   "strada": "A13 Bologna-Padova",
-   "testo": "perdita di carico dalle 15:42 del 28 dicembre 2026 tra Svincolo Terme Euganee e Svincolo Monselice in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-28T14:43:00Z",
-   "lat": 45.28979,
-   "lon": 11.80101,
-   "da": "Terme Euganee",
-   "lat2": 45.23592,
-   "lon2": 11.77464,
-   "a": "Monselice",
-   "km": 7.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "64802568cedf1b92",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 15:41 del 28 dicembre 2026 tra Svincolo Caianello e Svincolo San Vittore in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-28T14:43:00Z",
-   "lat": 41.30548,
-   "lon": 14.08971,
-   "da": "Caianello",
-   "lat2": 41.43389,
-   "lon2": 13.89468,
-   "a": "San Vittore",
-   "km": 26.0,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "d9fe7d96816eca70",
@@ -407,19 +539,6 @@
    "quando": "2026-12-28T14:31:00Z"
   },
   {
-   "id": "2d92bc6636922bc0",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa ripristino incidente dalle 15:28 del 28 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "incidente",
-   "quando": "2026-12-28T14:30:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
    "id": "40cc519e7a039095",
    "strada": "Perugia Via Gerardo Dottori",
    "testo": "incidente possibili rallentamenti a Via Gerardo Dottori",
@@ -469,13 +588,6 @@
    "quando": "2026-12-28T14:26:00Z"
   },
   {
-   "id": "ba3caa3134c5bba8",
-   "strada": "SS11 Padana Superiore",
-   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Urago D oglio - SS469 Sebina Occidentale in direzione Incrocio Torino - Corso Vercelli",
-   "tipo": "code",
-   "quando": "2026-12-28T14:25:00Z"
-  },
-  {
    "id": "5e12301b6702669e",
    "strada": "A30 Caserta-Salerno",
    "testo": "personale su strada causa lavori dalle 15:22 alle 16:07 del 28 dicembre 2026 tra Svincolo Palma Campania e Allacciamento A1 Milano-Napoli in direzione Caserta",
@@ -512,19 +624,6 @@
    "da": "Paulilatino"
   },
   {
-   "id": "a05ba6d7b895ce7f",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "incidente dalle 15:17 del 28 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Pesaro-Urbino in direzione Bologna",
-   "tipo": "incidente",
-   "quando": "2026-12-28T14:23:00Z",
-   "lat2": 43.89912,
-   "lon2": 12.84169,
-   "a": "Pesaro-Urbino",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "045af34d6acf0e2b",
    "strada": "SP240(PG) di Casa Castalda",
    "testo": "senso unico alternato causa lavori dalle 07:00 del 11 gennaio 2027 alle 17:30 del 12 febbraio 2027 tra Incrocio SP205-Case Sant Erasmo e Incrocio Colpalombo",
@@ -534,13 +633,6 @@
    "lon2": 12.6140658,
    "a": "Colpalombo",
    "indicativo": true
-  },
-  {
-   "id": "69615a921256ceea",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "code causa traffico intenso a Svincolo SP208 Carugate: Brugherio Nord in direzione Svincolo Lecco",
-   "tipo": "code",
-   "quando": "2026-12-28T14:19:00Z"
   },
   {
    "id": "d2a14346deb7c4a8",
@@ -554,13 +646,6 @@
    "dirlat": 46.2805407,
    "dirlon": 12.0789137,
    "dir": "Belluno"
-  },
-  {
-   "id": "0ff9b738def83bca",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "code per 4 km causa incidente tra Svincolo SP3 Brugherio: Cologno M. Nord e Svincolo Lambrate: Melzo - Dogana Segrate in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-28T14:17:00Z"
   },
   {
    "id": "f0b2f8b74cab7db8",
@@ -628,13 +713,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "48a4c3b351a6ebf9",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "incidente tra Svincolo Gobba: Treviglio-Vimodrone e Svincolo Lambrate: Melzo - Dogana Segrate in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-28T14:08:00Z"
   },
   {
    "id": "e5d7fa2a4b7913cb",
@@ -843,19 +921,6 @@
    "dir": "Torino"
   },
   {
-   "id": "c43711d0de98eb6a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 14:32 del 28 dicembre 2026 tra Allacciamento A11 Firenze-Pisa Nord e Svincolo Firenze Scandicci in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-28T13:33:00Z",
-   "lat2": 43.77666,
-   "lon2": 11.1617,
-   "a": "Firenze Scandicci",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "1fe61322322e823f",
    "strada": "SS523 Del Colle Di Cento Croci",
    "testo": "lavori di manutenzione tra 20,388 km dopo Incrocio Borgo Val Di Taro e 870 m prima di Incrocio Sestri Levante A12 - SS1 Aurelia",
@@ -1005,13 +1070,6 @@
    "da": "Orte"
   },
   {
-   "id": "86b13c48f1dea360",
-   "strada": "SS115 Sud Occidentale Sicula",
-   "testo": "lavori di manutenzione a Incrocio Cattolica Eraclea in direzione Incrocio Siracusa - SS114 Or.Sicula E SS124 Siracusana",
-   "tipo": "lavori",
-   "quando": "2026-12-28T12:39:00Z"
-  },
-  {
    "id": "e440c5bc77490b8d",
    "strada": "SS516 Piovese",
    "testo": "non funzionante impianto di illuminazione tunnel a Incrocio SS309 - Codevigo",
@@ -1068,31 +1126,11 @@
    "dir": "Teramo"
   },
   {
-   "id": "478ad632ea2a6680",
-   "strada": "Genova Corso Solferino",
-   "testo": "incidente traffico rallentato a Corso Solferino",
-   "tipo": "incidente",
-   "quando": "2026-12-28T12:24:00Z"
-  },
-  {
    "id": "d422751282cc5269",
    "strada": "SS231 Di S.Vittoria",
    "testo": "fondo stradale dissestato a Incrocio Cinzano D alba in direzione Incrocio Asti Est A21 To-Pc - SS10 Padana Inferiore",
    "tipo": "altro",
    "quando": "2026-12-28T12:21:00Z"
-  },
-  {
-   "id": "142a410f9d072cdd",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "veicolo in avaria a Svincolo Debouche in direzione Svincolo Santena - A21 Torino-Brescia",
-   "tipo": "altro",
-   "quando": "2026-12-28T12:19:00Z",
-   "lat": 44.99672,
-   "lon": 7.62531,
-   "da": "Debouche",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "f5f88d7e7e55721e",
@@ -4965,27 +5003,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi561498",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Bivio A1/Variante Di Valico - Bivio A1/Variante Di Valico (dal km 212.0 al km 215.0) in direzione Napoli: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 28/12 11:19 al 28/12 19:19",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T10:19+00:00",
-   "fine": "2026-12-28T18:19+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.3439325652752,
-   "lon": 11.2681052110579,
-   "da": "Bivio A1/Variante Di Valico - Bivio A1/Variante Di Valico",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.322564874489,
-   "lon2": 11.2539158679452,
-   "km": 3.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "aspi751628",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Allac. A1 Milano-Napoli - Allac. A14 Bologna-Taranto (dal km 0.255 al km 1.404) in direzione Autostrada Bologna-Taranto: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 09/08/2024 22:00 al 31/12/2027 22:00",
@@ -5356,27 +5373,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "aspi1014307",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Allac. A10 Genova-Ventimiglia - Masone (dal km 11.6 al km 13.5) in direzione Gravellona Toce: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 27/12 23:21 al 29/12 22:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-27T22:21+00:00",
-   "fine": "2026-12-29T21:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.494958438808,
-   "lon": 8.72977973151778,
-   "da": "Allac. A10 Genova-Ventimiglia - Masone",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.5006980281032,
-   "lon2": 8.70821345608039,
-   "km": 1.9,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "aspi961583",
