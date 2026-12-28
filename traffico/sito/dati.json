@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T22:10+00:00",
+ "aggiornato": "2026-12-28T22:21+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,77 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8442eb424f623e53",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "nebbia dalle 23:18 del 28 dicembre 2026 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Svincolo Treviso Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-28T22:19:00Z",
+   "lat2": 45.64841,
+   "lon2": 12.31645,
+   "a": "Treviso Sud"
+  },
+  {
+   "id": "227979a357407408",
+   "strada": "A24 Tratto Urbano",
+   "testo": "veicolo fermo o in avaria dalle 23:15 del 28 dicembre 2026 tra Svincolo Via Fiorentini e Svincolo Tangenziale Est in direzione tangenziale Est",
+   "tipo": "altro",
+   "quando": "2026-12-28T22:18:00Z",
+   "lat": 41.90389,
+   "lon": 12.56183,
+   "da": "Via Fiorentini",
+   "lat2": 45.40951,
+   "lon2": 11.08996,
+   "a": "Tangenziale Est",
+   "km": 488.8,
+   "dirlat": 45.5801845,
+   "dirlon": 11.5096396,
+   "dir": "tangenziale"
+  },
+  {
+   "id": "8ca2bb35fcfd0a45",
+   "strada": "SS74 Maremmana",
+   "testo": "mezzi spargisale in azione tra Incrocio S.Lorenzo Nuovo/Incrocio SS2 Cassia e 4,035 km prima di Incrocio Castel Giorgio",
+   "tipo": "altro",
+   "quando": "2026-12-28T22:17:00Z",
+   "lat2": 40.77183,
+   "lon2": 14.66337,
+   "a": "Castel Giorgio"
+  },
+  {
+   "id": "0b6357639a8ef2f6",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 23:13 alle 23:58 del 28 dicembre 2026 tra Svincolo Loreto-Porto Recanati e Svincolo Ancona Sud in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-28T22:14:00Z",
+   "lat": 43.43227,
+   "lon": 13.64533,
+   "da": "Loreto-Porto Recanati",
+   "lat2": 43.52657,
+   "lon2": 13.51987,
+   "a": "Ancona Sud",
+   "km": 17.5,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "f0b2f8b74cab7db8",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "ripristino incidente causa incidente dalle 10:01 del 24 dicembre 2026 tra Svincolo Sarno e Svincolo Palma Campania in direzione Caserta",
+   "tipo": "incidente",
+   "quando": "2026-12-28T22:13:00Z",
+   "lat": 40.80951,
+   "lon": 14.59563,
+   "da": "Sarno",
+   "lat2": 40.8455,
+   "lon2": 14.54639,
+   "a": "Palma Campania",
+   "km": 6.9,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
   {
    "id": "29e276e26b733b76",
    "strada": "SS3 Via Flaminia",
@@ -32,40 +103,6 @@
    "lon2": 11.55982,
    "a": "Valdarno",
    "km": 55.1
-  },
-  {
-   "id": "ddcfd4d5b6ed1261",
-   "strada": "A24 Roma-Teramo",
-   "testo": "incidente dalle 23:08 del 28 dicembre 2026 tra Svincolo Tornimparte e Svincolo L aquila Ovest in direzione Teramo",
-   "tipo": "incidente",
-   "quando": "2026-12-28T22:09:00Z",
-   "lat": 42.25046,
-   "lon": 13.32116,
-   "da": "Tornimparte",
-   "lat2": 42.35923,
-   "lon2": 13.36226,
-   "a": "L aquila Ovest",
-   "km": 15.1,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
-   "id": "73192ce4a8bccabb",
-   "strada": "A24 Roma-Teramo",
-   "testo": "perdita di carico dalle 23:03 del 28 dicembre 2026 tra Svincolo Tornimparte e Svincolo L aquila Ovest in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-28T22:08:00Z",
-   "lat": 42.25046,
-   "lon": 13.32116,
-   "da": "Tornimparte",
-   "lat2": 42.35923,
-   "lon2": 13.36226,
-   "a": "L aquila Ovest",
-   "km": 15.1,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "69941e36b05221d0",
@@ -137,19 +174,6 @@
    "lon": 9.4974568,
    "da": "Ferriere",
    "indicativo": true
-  },
-  {
-   "id": "a6626ef6d31fb5aa",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 23:00 del 28 dicembre 2026 tra Svincolo Montelupo Fiorentino e Svincolo Empoli Est in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-28T22:02:00Z",
-   "lat2": 43.71832,
-   "lon2": 10.98087,
-   "a": "Empoli Est",
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "f58aacc33dcd7470",
@@ -476,23 +500,6 @@
    "a": "Stagno - SS1 Aurelia",
    "indicativo": true,
    "km": 25.5
-  },
-  {
-   "id": "c2d5300246f6cbba",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 22:15 alle 22:59 del 28 dicembre 2026 tra Svincolo Terre di Canossa - Campegine e Svincolo Parma in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-28T21:17:00Z",
-   "lat": 44.78276,
-   "lon": 10.48831,
-   "da": "Terre di Canossa - Campegine",
-   "lat2": 44.84133,
-   "lon2": 10.33258,
-   "a": "Parma",
-   "km": 16.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "77b6c7005f0c10f3",
@@ -1212,13 +1219,6 @@
    "testo": "mezzi spargisale in azione dalle 21:20 del 28 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
    "tipo": "altro",
    "quando": "2026-12-28T20:21:00Z"
-  },
-  {
-   "id": "d074b95a004f94e5",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "mezzi spargisale in azione tra Incrocio Viterbo-Terni e 1,905 km prima di Incrocio Montemolino",
-   "tipo": "altro",
-   "quando": "2026-12-28T20:19:00Z"
   },
   {
    "id": "264233f75bf2cc58",
