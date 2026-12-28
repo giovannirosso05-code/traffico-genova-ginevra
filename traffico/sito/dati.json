@@ -1,19 +1,234 @@
 {
- "aggiornato": "2026-12-28T16:40+00:00",
+ "aggiornato": "2026-12-28T16:55+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (99 eventi)",
   "Autostrade (cantieri)": "ok (262 cantieri)",
-  "Francia": "ok (261 eventi)",
+  "Francia": "ok (260 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5741c2215b68f538",
+   "strada": "Roma Piazza Bucarest",
+   "testo": "parata, chiusura al traffico, seguire le deviazioni locali del traffico dalle 15:00 alle 23:59 del 1 gennaio 2027 a Piazza Bucarest",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T16:54:00Z"
+  },
+  {
+   "id": "aabd45d8cd8281b9",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 17:52 del 28 dicembre 2026 tra Svincolo Castel Madama e Svincolo Tivoli in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-28T16:54:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 41.92609,
+   "lon2": 12.76793,
+   "a": "Tivoli",
+   "km": 10.5,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "d52d5973531632fb",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicoli lenti dalle 17:53 del 28 dicembre 2026 tra Svincolo Seriate e Svincolo Bergamo in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-28T16:54:00Z",
+   "lat": 45.65439,
+   "lon": 9.75478,
+   "da": "Seriate",
+   "lat2": 45.73836,
+   "lon2": 9.75989,
+   "a": "Bergamo",
+   "km": 11.2,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "5936103cf9aa3c4c",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 17:50 del 28 dicembre 2026 tra Allacciamento A4 Torino-Trieste e Svincolo Romagnano Sesia-Ghemme in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-28T16:54:00Z",
+   "lat2": 45.60347,
+   "lon2": 8.40368,
+   "a": "Romagnano Sesia-Ghemme",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "dd30e3ceb5bb7676",
+   "strada": "SS16 Adriatica",
+   "testo": "materiali dispersi a Incrocio Bari/Svincolo Per Raccordo Con Tangenziale Bari in direzione Incrocio Padova",
+   "tipo": "altro",
+   "quando": "2026-12-28T16:53:00Z"
+  },
+  {
+   "id": "503b856e59e2cb48",
+   "strada": "Roma Viale dell Obelisco",
+   "testo": "parata, chiusura al traffico dalle 15:00 alle 23:59 del 1 gennaio 2027 a Viale dell Obelisco",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T16:53:00Z"
+  },
+  {
+   "id": "04ba378f44300a01",
+   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
+   "testo": "traffico rallentato causa traffico intenso dalle 17:50 del 28 dicembre 2026 tra Svincolo Pisa Nord Est e Svincolo Pisa Aeroporto-SS 1 Aurelia in direzione Pisa",
+   "tipo": "code",
+   "quando": "2026-12-28T16:53:00Z",
+   "lat": 43.68697,
+   "lon": 10.44023,
+   "da": "Pisa Nord Est",
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "9cfc1bbd7dfa8305",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code a tratti causa traffico intenso dalle 14:42 del 28 dicembre 2026 tra Svincolo Valdarno e Svincolo Firenze Sud in direzione Firenze",
+   "tipo": "code",
+   "quando": "2026-12-28T16:53:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.74045,
+   "lon2": 11.28486,
+   "a": "Firenze Sud",
+   "km": 37.0,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "8065791acab3bca8",
+   "strada": "A6 Torino-Savona",
+   "testo": "animali morti a Svincolo Fossano in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-28T16:50:00Z",
+   "lat": 44.53687,
+   "lon": 7.78883,
+   "da": "Fossano",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "0da7683c91c7b790",
+   "strada": "SS76 Della Val D esino",
+   "testo": "perdita di liquido sull asfalto tra 5,585 km dopo Incrocio Castelbellino e 20 m prima di Incrocio Cingoli - SS502 Di Cingoli",
+   "tipo": "altro",
+   "quando": "2026-12-28T16:49:00Z",
+   "lat": 43.49303,
+   "lon": 13.15349,
+   "da": "Castelbellino",
+   "lat2": 43.3725346,
+   "lon2": 13.216772,
+   "a": "Cingoli - SS502 Di Cingoli",
+   "indicativo": true,
+   "km": 17.2
+  },
+  {
+   "id": "a4e2702204d2a399",
+   "strada": "TG-CT Tangenziale Di Catania",
+   "testo": "corsia chiusa causa veicolo in fiamme a Svincolo Zona Industriale Nord in direzione Svincolo Catania Centro-S.Gregorio-A18 Diramazione",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T16:45:00Z",
+   "lat": 37.4509,
+   "lon": 15.03376,
+   "da": "Zona Industriale Nord",
+   "dirlat": 41.1641518,
+   "dirlon": 15.296459,
+   "dir": "A18 Diramazione"
+  },
+  {
+   "id": "403f15d7c2edf212",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 17:44 del 28 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
+   "tipo": "altro",
+   "quando": "2026-12-28T16:44:00Z",
+   "lat": 42.5237485,
+   "lon": 14.1328701,
+   "da": "Pescara N. Citta S.Angelo",
+   "indicativo": true,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "30bbe56decbf616a",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "veicolo in avaria a Incrocio Desio in direzione Incrocio Monza - SS527 Bustese",
+   "tipo": "altro",
+   "quando": "2026-12-28T16:43:00Z",
+   "lat": 45.61647,
+   "lon": 9.16505,
+   "da": "Desio",
+   "dirlat": 45.602631,
+   "dirlon": 8.8117939,
+   "dir": "SS527 Bustese"
+  },
+  {
+   "id": "8dfd7fe66d1a7804",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "veicolo fermo o in avaria dalle 17:43 del 28 dicembre 2026 tra Svincolo Udine Nord e Svincolo Udine Sud-Tangenziale in direzione -",
+   "tipo": "altro",
+   "quando": "2026-12-28T16:43:00Z",
+   "lat": 46.11451,
+   "lon": 13.20508,
+   "da": "Udine Nord",
+   "lat2": 46.01351,
+   "lon2": 13.22637,
+   "a": "Udine Sud-Tangenziale",
+   "km": 13.6
+  },
+  {
+   "id": "b4867ca02cb56956",
+   "strada": "Tangenziale Est (RM)",
+   "testo": "traffico rallentato causa traffico intenso tra Incrocio Uscita Viale Tor di Quinto e Incrocio Uscita Via Salaria-Villa Ada in direzione Incrocio Uscita Via Salaria-Villa Ada",
+   "tipo": "code",
+   "quando": "2026-12-28T16:42:00Z",
+   "lat": 41.94025,
+   "lon": 12.48106,
+   "da": "Viale Tor di Quinto",
+   "dirlat": 41.9319297,
+   "dirlon": 12.5022524,
+   "dir": "Villa Ada"
+  },
+  {
+   "id": "38eef94e9ddca752",
+   "strada": "Roma Via Veientana",
+   "testo": "code a tratti causa incidente a Via della Giustiniana",
+   "tipo": "incidente",
+   "quando": "2026-12-28T16:40:00Z"
+  },
   {
    "id": "f861500dc33568c9",
    "strada": "Roma Via di Santa Cornelia",
    "testo": "incidente possibili rallentamenti a Via Bordolano",
    "tipo": "incidente",
    "quando": "2026-12-28T16:39:00Z"
+  },
+  {
+   "id": "f728f1e42a1ad828",
+   "strada": "SS195 Sulcitana",
+   "testo": "tratto chiuso causa lavori dalle 09:00 del 11 alle 18:00 del 29 gennaio 2027 tra Incrocio Giba - SS293 Di Giba e Incrocio Porto Botte",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T16:38:00Z",
+   "lat": 39.3859563,
+   "lon": 8.8123633,
+   "da": "Giba - SS293 Di Giba",
+   "lat2": 39.2528917,
+   "lon2": 9.1346416,
+   "a": "Porto Botte",
+   "indicativo": true,
+   "km": 37.7
   },
   {
    "id": "caccd681be2d1d42",
@@ -43,13 +258,6 @@
    "a": "Bagni Di Tivoli",
    "indicativo": true,
    "km": 6.5
-  },
-  {
-   "id": "b2abb24c1cf0f23b",
-   "strada": "Roma Via Veientana",
-   "testo": "code a tratti causa traffico intenso a Via della Giustiniana",
-   "tipo": "code",
-   "quando": "2026-12-28T16:33:00Z"
   },
   {
    "id": "1a128ee211985f81",
@@ -121,21 +329,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "8612348fdbdd0633",
-   "strada": "SS76 Della Val D esino",
-   "testo": "materiali dispersi tra 5,585 km dopo Incrocio Castelbellino e 20 m prima di Incrocio Cingoli - SS502 Di Cingoli",
-   "tipo": "altro",
-   "quando": "2026-12-28T16:29:00Z",
-   "lat": 43.49303,
-   "lon": 13.15349,
-   "da": "Castelbellino",
-   "lat2": 43.3725346,
-   "lon2": 13.216772,
-   "a": "Cingoli - SS502 Di Cingoli",
-   "indicativo": true,
-   "km": 17.2
-  },
-  {
    "id": "6b12c16abe2ed2a0",
    "strada": "A25 Torano-Pescara",
    "testo": "pedoni dalle 17:26 del 28 dicembre 2026 tra Svincolo Celano e Svincolo Pescina in direzione Pescara",
@@ -189,54 +382,6 @@
    "dirlat": 41.894578,
    "dirlon": 12.4689222,
    "dir": "Lungotevere"
-  },
-  {
-   "id": "147e84286678de29",
-   "strada": "TG-CT Tangenziale Di Catania",
-   "testo": "traffico rallentato causa veicolo in fiamme a Svincolo Zona Industriale Nord in direzione Svincolo Catania Centro-S.Gregorio-A18 Diramazione",
-   "tipo": "code",
-   "quando": "2026-12-28T16:25:00Z",
-   "lat": 37.4509,
-   "lon": 15.03376,
-   "da": "Zona Industriale Nord",
-   "dirlat": 41.1641518,
-   "dirlon": 15.296459,
-   "dir": "A18 Diramazione"
-  },
-  {
-   "id": "92772cc606cda683",
-   "strada": "A14 Diramazione Per Ravenna",
-   "testo": "veicolo fermo o in avaria dalle 17:20 del 28 dicembre 2026 tra Svincolo Bagnacavallo e Svincolo Ravenna - S.Vitale in direzione Ravenna",
-   "tipo": "altro",
-   "quando": "2026-12-28T16:25:00Z",
-   "lat": 44.40268,
-   "lon": 11.97038,
-   "da": "Bagnacavallo",
-   "lat2": 44.4176734,
-   "lon2": 12.1992379,
-   "a": "Ravenna - S.Vitale",
-   "indicativo": true,
-   "km": 21.9,
-   "dirlat": 44.3640607,
-   "dirlon": 12.0590095,
-   "dir": "Ravenna"
-  },
-  {
-   "id": "82f3867ad1598f05",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 17:18 del 28 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Altedo in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-28T16:25:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "lat2": 44.69033,
-   "lon2": 11.48172,
-   "a": "Altedo",
-   "km": 15.5,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "634ec7f8686f3e04",
@@ -312,23 +457,6 @@
    "testo": "corsia chiusa a Svincolo Porta S.Marco - SS73 Senese Aretina in direzione Svincolo SS223/SS2/SS73 Raccordo Si-Bettolle",
    "tipo": "chiusura",
    "quando": "2026-12-28T16:17:00Z"
-  },
-  {
-   "id": "8d8c1cb58ecedd13",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada causa lavori dalle 17:16 alle 18:01 del 28 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-28T16:17:00Z",
-   "lat": 44.65823,
-   "lon": 10.86015,
-   "da": "Modena Nord",
-   "lat2": 44.57894,
-   "lon2": 10.98035,
-   "a": "Modena Sud",
-   "km": 15.6,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "2ea54ec6efde291c",
@@ -410,19 +538,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "54bf1cf3bf145ef0",
-   "strada": "A4 Milano-Brescia",
-   "testo": "code causa traffico intenso dalle 17:10 del 28 dicembre 2026 a Svincolo Bergamo in direzione da Milano",
-   "tipo": "code",
-   "quando": "2026-12-28T16:11:00Z",
-   "lat": 45.73836,
-   "lon": 9.75989,
-   "da": "Bergamo",
-   "dirlat": 45.4641669,
-   "dirlon": 9.1916121,
-   "dir": "da Milano"
-  },
-  {
    "id": "6f86b7ae19fe5dfe",
    "strada": "A4 Torino-Milano",
    "testo": "lavori tra 7,1 km dopo Svincolo Biandrate Vicolungo e 7,397 km prima di Svincolo Novara Est in direzione Milano",
@@ -438,19 +553,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "63539c4d9ae6c15c",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code a tratti per 0 m a Svincolo Ventimiglia in direzione In Entrata",
-   "tipo": "code",
-   "quando": "2026-12-28T16:08:00Z",
-   "lat": 43.80098,
-   "lon": 7.59639,
-   "da": "Ventimiglia",
-   "dirlat": 43.6691766,
-   "dirlon": 11.4151849,
-   "dir": "In Entrata"
   },
   {
    "id": "69615a921256ceea",
@@ -604,19 +706,6 @@
    "dir": "Autostrada Roma Aeroporto di Fiumicino"
   },
   {
-   "id": "79ce40192f689555",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo in avaria in entrata a Svincolo Spotorno in direzione In Entrata",
-   "tipo": "altro",
-   "quando": "2026-12-28T15:52:00Z",
-   "lat": 44.22812,
-   "lon": 8.39258,
-   "da": "Spotorno",
-   "dirlat": 43.6691766,
-   "dirlon": 11.4151849,
-   "dir": "In Entrata"
-  },
-  {
    "id": "0a8dd628438b9573",
    "strada": "SS239 Di Campiglio",
    "testo": "code causa incidente tra Incrocio S.Antonio Di Mavignola e Incrocio Pinzolo",
@@ -652,41 +741,11 @@
    "dir": "Pisa"
   },
   {
-   "id": "f66f365497c72e12",
-   "strada": "Tangenziale Est (RM)",
-   "testo": "traffico rallentato causa traffico intenso tra Incrocio Uscita Via Salaria-Villa Ada e Incrocio Uscita Viale Tor di Quinto in direzione Viale Castrense (San Giovanni)",
-   "tipo": "code",
-   "quando": "2026-12-28T15:46:00Z",
-   "lat2": 41.94025,
-   "lon2": 12.48106,
-   "a": "Viale Tor di Quinto",
-   "dirlat": 41.885991,
-   "dirlon": 12.510162,
-   "dir": "Viale Castrense (San Giovanni)"
-  },
-  {
    "id": "996fc3b8029c9ab5",
    "strada": "SS340 Regina",
    "testo": "materiali dispersi a Incrocio Moltrasio in direzione Incrocio Valsolda/Confine Con La Svizzera",
    "tipo": "altro",
    "quando": "2026-12-28T15:45:00Z"
-  },
-  {
-   "id": "d7a85e351a413a36",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code a tratti causa traffico intenso dalle 14:42 del 28 dicembre 2026 tra Svincolo Arezzo e Svincolo Firenze Sud in direzione Firenze",
-   "tipo": "code",
-   "quando": "2026-12-28T15:45:00Z",
-   "lat": 43.42591,
-   "lon": 11.95163,
-   "da": "Arezzo",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 76.9,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "3b799b95ca0f5802",
@@ -721,19 +780,6 @@
    "lat": 41.94025,
    "lon": 12.48106,
    "da": "Viale Tor di Quinto"
-  },
-  {
-   "id": "af35fa229c68c42d",
-   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
-   "testo": "veicolo fermo o in avaria dalle 16:35 del 28 dicembre 2026 tra Svincolo Pisa Nord Est e Svincolo Pisa Aeroporto-SS 1 Aurelia in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-28T15:36:00Z",
-   "lat": 43.68697,
-   "lon": 10.44023,
-   "da": "Pisa Nord Est",
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "0e1a74a38518e402",
@@ -1099,62 +1145,6 @@
    "lat": 43.87841,
    "lon": 7.99771,
    "da": "Imperia Ovest"
-  },
-  {
-   "id": "9fab779d0bd272db",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "materiali dispersi a Svincolo Imperia Ovest",
-   "tipo": "altro",
-   "quando": "2026-12-28T14:12:00Z",
-   "lat": 43.87841,
-   "lon": 7.99771,
-   "da": "Imperia Ovest"
-  },
-  {
-   "id": "0d7478c4ea1e8cdc",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "corsia chiusa causa lavori di manutenzione tra 836 m dopo Svincolo S.Ippolito e 2,53 km prima di Svincolo Lucrezia in direzione Svincolo SP92 - Fano",
-   "tipo": "chiusura",
-   "quando": "2026-12-28T13:59:00Z",
-   "lat": 43.6218595,
-   "lon": 13.1558983,
-   "da": "S.Ippolito",
-   "lat2": 43.76914,
-   "lon2": 12.95799,
-   "a": "Lucrezia",
-   "indicativo": true,
-   "km": 27.4,
-   "dirlat": 43.8424173,
-   "dirlon": 13.0146632,
-   "dir": "Fano"
-  },
-  {
-   "id": "4ce377136cd65cc5",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 14:57 del 28 dicembre 2026 a Svincolo Pontedera Ovest-Ponsacco",
-   "tipo": "altro",
-   "quando": "2026-12-28T13:58:00Z"
-  },
-  {
-   "id": "8f5d97d894286c2f",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "lavori tra 1,813 km prima di Svincolo Sibari e 12,105 km dopo Svincolo Frascineto-Castrovillari in direzione Allacciamento Fisciano - A30-RA02",
-   "tipo": "lavori",
-   "quando": "2026-12-28T13:57:00Z",
-   "lat": 39.72008,
-   "lon": 16.23996,
-   "da": "Sibari",
-   "lat2": 39.83477,
-   "lon2": 16.25635,
-   "a": "Frascineto-Castrovillari",
-   "km": 15.4
-  },
-  {
-   "id": "932f98cb6366d59b",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 14:55 del 28 dicembre 2026 a Svincolo Pontedera Ovest-Ponsacco",
-   "tipo": "altro",
-   "quando": "2026-12-28T13:56:00Z"
   },
   {
    "id": "aspi557381",
@@ -9578,19 +9568,6 @@
    "fine": "",
    "lat": 48.81004,
    "lon": -1.25683,
-   "paese": "Francia"
-  },
-  {
-   "id": "a64ba36db2e9a8a3",
-   "strada": "N5 (Francia)",
-   "testo": "incidente dalle 16:32 del 28 dicembre 2026 alle 17:45 del 28 dicembre 2026 · Incidente impliquant 2 veicoli, prudence · 6128 m a nord di i Rousses · Direzione Suisse - Nyon (da Poligny)",
-   "tipo": "incidente",
-   "quando": "2026-12-28T16:56:56.268+01:00",
-   "corsie": "",
-   "inizio": "2026-12-28T16:32:00+01:00",
-   "fine": "2026-12-28T17:45:00+01:00",
-   "lat": 46.50317,
-   "lon": 6.02996,
    "paese": "Francia"
   },
   {
