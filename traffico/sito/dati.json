@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T01:09+00:00",
+ "aggiornato": "2026-12-28T01:24+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,41 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "26b77c34b09cdb80",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Asti Est - E74 - A33 Cuneo e Allacciamento A1-A21 Brescia",
+   "tipo": "meteo",
+   "quando": "2026-12-28T01:20:00Z"
+  },
+  {
+   "id": "fc65cbb69cf9502e",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 02:15 del 28 dicembre 2026 tra Svincolo Torre Annunziata e Svincolo Torre Annunziata Nord in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-28T01:17:00Z",
+   "lat": 40.73763,
+   "lon": 14.48502,
+   "da": "Torre Annunziata",
+   "lat2": 40.7673495,
+   "lon2": 14.4272407,
+   "a": "Torre Annunziata Nord",
+   "km": 7.1,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "0db65f8e39e8f84e",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "visibilita ridotta tra Svincolo Uscita 7bis: Quinto De Stampi e Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-28T01:17:00Z",
+   "lat": 45.3945262,
+   "lon": 9.170027,
+   "da": "7bis: Quinto De Stampi",
+   "indicativo": true
+  },
   {
    "id": "ccf357a505973537",
    "strada": "SS7QuaDir Lago Patria - SS7 Quater Via Domiziana-Ischitella Lido",
@@ -104,19 +139,6 @@
    "lon": 14.6572772,
    "da": "Staz. Di Sepino",
    "indicativo": true
-  },
-  {
-   "id": "73aff22e51bffca9",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 01:33 del 28 dicembre 2026 a Svincolo Genova Est in direzione da Genova",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:34:00Z",
-   "lat": 44.43707,
-   "lon": 8.94385,
-   "da": "Genova Est",
-   "dirlat": 41.8994358,
-   "dirlon": 12.4918271,
-   "dir": "da Genova"
   },
   {
    "id": "edc8e5b01fa6d2f8",
@@ -446,16 +468,6 @@
    "a": "Colle Di Val D elsa"
   },
   {
-   "id": "5229111ce01c494a",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Alessandria Ovest e Allacciamento A1-A21 Brescia",
-   "tipo": "meteo",
-   "quando": "2026-12-27T21:26:00Z",
-   "lat": 44.93857,
-   "lon": 8.58071,
-   "da": "Alessandria Ovest"
-  },
-  {
    "id": "5fd42833b6a362a0",
    "strada": "A7 Milano-Genova",
    "testo": "nebbia, visibilita ridotta tra Svincolo Milano e Svincolo Tortona",
@@ -468,13 +480,6 @@
    "lon2": 8.8437,
    "a": "Tortona",
    "km": 237.1
-  },
-  {
-   "id": "0e273297de72c59b",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "nebbia a banchi, visibilita ridotta tra Allacciamento A1 Milano-Napoli e Svincolo Usmate-Velate Sud: Carnate-Paderno",
-   "tipo": "meteo",
-   "quando": "2026-12-27T21:16:00Z"
   },
   {
    "id": "eaf1b5318cc54d6e",
@@ -552,20 +557,6 @@
    "lat": 43.5941,
    "lon": 13.35155,
    "da": "Aeroporto"
-  },
-  {
-   "id": "476fa4ee68b11ef8",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 20:52 del 27 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:21:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 44.78276,
-   "lon2": 10.48831,
-   "a": "Terre di Canossa - Campegine",
-   "km": 131.5
   },
   {
    "id": "b49b48dbd78e29be",
@@ -1129,6 +1120,13 @@
    "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 07:00 del 11 gennaio 2027 alle 18:00 del 12 febbraio 2027 tra Incrocio Varallo Pombia e Incrocio Variante Di Borgo Ticino in direzione Incrocio Sesto Calende - SS33 Del Sempione",
    "tipo": "lavori",
    "quando": "2026-12-24T16:25:00Z"
+  },
+  {
+   "id": "9b9f60ae2e2c3456",
+   "strada": "SS16 Adriatica",
+   "testo": "riduzione di carreggiata, scambio di carreggiata causa lavori di manutenzione dalle 07:00 del 27 agosto 2026 alle 17:00 del 8 gennaio 2027 tra Incrocio Ferrara - Raccordo Ferrara-Porto Garibaldi e Rotatoria Ferrara - SS64 Porrettana",
+   "tipo": "lavori",
+   "quando": "2026-12-24T15:24:00Z"
   },
   {
    "id": "aspi557381",
