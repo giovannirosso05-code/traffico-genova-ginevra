@@ -1,13 +1,114 @@
 {
- "aggiornato": "2026-12-28T12:54+00:00",
+ "aggiornato": "2026-12-28T13:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (226 cantieri)",
-  "Francia": "ok (289 eventi)",
+  "Autostrade (cantieri)": "ok (225 cantieri)",
+  "Francia": "ok (288 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e5f8680a7f1de640",
+   "strada": "A55 Tangenziale Sud Di Torino",
+   "testo": "animali morti a Svincolo Debouche in direzione Svincolo Santena - A21 Torino-Brescia",
+   "tipo": "altro",
+   "quando": "2026-12-28T13:08:00Z",
+   "lat": 44.99672,
+   "lon": 7.62531,
+   "da": "Debouche",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "27d6f66435fe0fc7",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 14:05 del 28 dicembre 2026 tra Svincolo Fidenza e Allacciamento A15 Parma-La Spezia in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-28T13:07:00Z",
+   "lat": 44.88795,
+   "lon": 10.09872,
+   "da": "Fidenza",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "2136e508136f6dff",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "veicolo in avaria a Svincolo Aulla in direzione La Spezia",
+   "tipo": "altro",
+   "quando": "2026-12-28T13:06:00Z",
+   "lat": 44.2201,
+   "lon": 9.95831,
+   "da": "Aulla",
+   "dirlat": 44.238366,
+   "dirlon": 9.6912326,
+   "dir": "La Spezia"
+  },
+  {
+   "id": "919b2468d4a350be",
+   "strada": "R24 Raccordo Torino-Aeroporto Caselle",
+   "testo": "veicolo in avaria a Allacciamento Caselle - Allacciamento Tangenziale Nord Di Torino in direzione Raccordo Torino",
+   "tipo": "altro",
+   "quando": "2026-12-28T13:03:00Z"
+  },
+  {
+   "id": "bdb9aa3147f37298",
+   "strada": "Genova Via Zara",
+   "testo": "fondo stradale dissestato, guidare con attenzione a Via Zara",
+   "tipo": "altro",
+   "quando": "2026-12-28T13:02:00Z"
+  },
+  {
+   "id": "2d3b6b9a9b24416c",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 7 gennaio alle 23:59 del 15 febbraio 2027 tra Incrocio Prato Isarco e Incrocio Colma",
+   "tipo": "lavori",
+   "quando": "2026-12-28T12:57:00Z",
+   "lat2": 46.1184569,
+   "lon2": 11.2448075,
+   "a": "Colma",
+   "indicativo": true
+  },
+  {
+   "id": "089fd363d79c7728",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "code causa traffico intenso dalle 13:37 del 28 dicembre 2026 tra Barriera Napoli Est e Svincolo Corso Malta in direzione Pozzuoli",
+   "tipo": "code",
+   "quando": "2026-12-28T12:57:00Z",
+   "lat": 40.91634,
+   "lon": 14.47086,
+   "da": "Napoli Est",
+   "lat2": 40.87229,
+   "lon2": 14.28002,
+   "a": "Corso Malta",
+   "km": 20.1,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "70ae324745ea368b",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "incidente dalle 13:52 del 28 dicembre 2026 tra Svincolo Bologna Borgo Panigale e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-28T12:56:00Z",
+   "lat": 44.52535,
+   "lon": 11.24702,
+   "da": "Bologna Borgo Panigale",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "d86995300ddf7e7e",
+   "strada": "SS71 Umbro Casentinese Romagnola",
+   "testo": "lavori di manutenzione a Incrocio Mercato Saraceno - S.G.C. Orte-Ravenna in direzione Incrocio Montefiascone - SS2 Cassia",
+   "tipo": "lavori",
+   "quando": "2026-12-28T12:55:00Z"
+  },
   {
    "id": "1a19fe6ae61c55cd",
    "strada": "A2 Autostrada del Mediterraneo",
@@ -21,19 +122,6 @@
    "testo": "traffico rallentato a Incrocio Mercato Saraceno - S.G.C. Orte-Ravenna in direzione Incrocio Montefiascone - SS2 Cassia",
    "tipo": "code",
    "quando": "2026-12-28T12:53:00Z"
-  },
-  {
-   "id": "70ae324745ea368b",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "incidente dalle 13:52 del 28 dicembre 2026 tra Svincolo Bologna Borgo Panigale e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-28T12:53:00Z",
-   "lat": 44.52535,
-   "lon": 11.24702,
-   "da": "Bologna Borgo Panigale",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "e374812585337ed9",
@@ -99,23 +187,6 @@
    "dir": "Milano"
   },
   {
-   "id": "7390673ab9721d8b",
-   "strada": "A14 Pescara-Bari",
-   "testo": "code causa veicolo fermo o in avaria dalle 13:49 del 28 dicembre 2026 tra Svincolo Lanciano e Svincolo Ortona in direzione Pescara",
-   "tipo": "code",
-   "quando": "2026-12-28T12:50:00Z",
-   "lat": 42.2668,
-   "lon": 14.43697,
-   "da": "Lanciano",
-   "lat2": 42.32894,
-   "lon2": 14.38399,
-   "a": "Ortona",
-   "km": 9.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "2effd28b6794eec1",
    "strada": "A1 Firenze-Roma",
    "testo": "code causa veicolo fermo o in avaria dalle 13:44 del 28 dicembre 2026 tra Svincolo Valdarno e Svincolo Firenze Sud in direzione Firenze",
@@ -144,23 +215,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "8a0c485c67876237",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 13:41 del 28 dicembre 2026 tra Svincolo Lanciano e Svincolo Ortona in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-28T12:47:00Z",
-   "lat": 42.2668,
-   "lon": 14.43697,
-   "da": "Lanciano",
-   "lat2": 42.32894,
-   "lon2": 14.38399,
-   "a": "Ortona",
-   "km": 9.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "beb386100597c303",
@@ -268,40 +322,6 @@
    "quando": "2026-12-28T12:39:00Z"
   },
   {
-   "id": "d530405f1a544f2a",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "code causa traffico intenso dalle 13:37 del 28 dicembre 2026 tra Svincolo Doganella e Svincolo Corso Malta in direzione Pozzuoli",
-   "tipo": "code",
-   "quando": "2026-12-28T12:38:00Z",
-   "lat": 40.87205,
-   "lon": 14.28139,
-   "da": "Doganella",
-   "lat2": 40.87229,
-   "lon2": 14.28002,
-   "a": "Corso Malta",
-   "km": 0.1,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
-  },
-  {
-   "id": "8c840f96f6877e33",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 13:36 del 28 dicembre 2026 tra Svincolo Torre Annunziata e Svincolo Torre Annunziata Nord in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-28T12:37:00Z",
-   "lat": 40.73763,
-   "lon": 14.48502,
-   "da": "Torre Annunziata",
-   "lat2": 40.7673495,
-   "lon2": 14.4272407,
-   "a": "Torre Annunziata Nord",
-   "km": 7.1,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "7a0e039383b3ca22",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 13:34 del 28 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
@@ -349,23 +369,6 @@
    "lon2": 7.54604,
    "a": "Corso di Francia",
    "km": 634.4
-  },
-  {
-   "id": "c6b9b0531c8c5a2d",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 13:32 del 28 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Occhiobello in direzione Padova",
-   "tipo": "altro",
-   "quando": "2026-12-28T12:33:00Z",
-   "lat": 44.79482,
-   "lon": 11.55278,
-   "da": "Ferrara Sud",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "km": 17.5,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
   },
   {
    "id": "ab0b5c497ab78ccc",
@@ -490,19 +493,6 @@
    "dir": "Confine di Stato"
   },
   {
-   "id": "ac9a67ec5f580525",
-   "strada": "A13 Raccordo Porto Garibaldi",
-   "testo": "veicolo in avaria a Svincolo Cona in direzione Svincolo A13 Bologna-Padova",
-   "tipo": "altro",
-   "quando": "2026-12-28T12:13:00Z",
-   "lat": 44.79226,
-   "lon": 11.70604,
-   "da": "Cona",
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
    "id": "f5f88d7e7e55721e",
    "strada": "Genova Via Zella",
    "testo": "incidente traffico rallentato a Via Zella",
@@ -530,16 +520,6 @@
    "dir": "Pozzuoli"
   },
   {
-   "id": "ee760a99676520c6",
-   "strada": "SS434 Transpolesana",
-   "testo": "materiali dispersi a Incrocio Zevio in direzione Incrocio Tangenziale Sud di Verona - A4",
-   "tipo": "altro",
-   "quando": "2026-12-28T12:03:00Z",
-   "lat": 45.34926,
-   "lon": 11.06123,
-   "da": "Zevio"
-  },
-  {
    "id": "06cad2e002cb7c3e",
    "strada": "A11 Firenze-Pisa",
    "testo": "personale su strada dalle 08:36 del 28 dicembre 2026 tra Barriera Di Pisa Nord e Svincolo Capannori in direzione Firenze",
@@ -555,13 +535,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "5fc1c1c3e96c7eca",
-   "strada": "SS117 Bis Centrale Sicula",
-   "testo": "lavori di manutenzione tra 7,109 km dopo Incrocio Ramata - SS561 Pergusina e 635 m prima di Incrocio Gigliotto - SS124 Siracusana in direzione Incrocio Gela - SS115 Sud Occidentale Sicula",
-   "tipo": "lavori",
-   "quando": "2026-12-28T11:47:00Z"
   },
   {
    "id": "b50a7cd33b407a34",
@@ -612,23 +585,6 @@
    "quando": "2026-12-28T11:35:00Z"
   },
   {
-   "id": "97beb0ce37f612e1",
-   "strada": "SS16 Adriatica",
-   "testo": "incidente a Incrocio Gaibana in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
-   "tipo": "incidente",
-   "quando": "2026-12-28T11:33:00Z",
-   "lat": 44.76239,
-   "lon": 11.66564,
-   "da": "Gaibana"
-  },
-  {
-   "id": "5a789981854923f3",
-   "strada": "SS7ter Ter Salentina",
-   "testo": "materiali dispersi a Incrocio Staz. Di Avetrana in direzione Incrocio Staz. Di Surbo - SS16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-12-28T11:33:00Z"
-  },
-  {
    "id": "6011f79040495257",
    "strada": "SS106 Jonica",
    "testo": "senso unico alternato causa lavori di manutenzione dalle 18:00 del 28 alle 08:00 del 29 dicembre 2026 a Incrocio Taranto",
@@ -637,20 +593,6 @@
    "lat": 41.08916,
    "lon": 16.88852,
    "da": "Taranto"
-  },
-  {
-   "id": "09e12d524d9e370e",
-   "strada": "SS33 Del Sempione",
-   "testo": "veicolo in avaria a Incrocio Migiandone in direzione Rotatoria Milano - Cascina Merlata Fiera - Via Gallarate",
-   "tipo": "altro",
-   "quando": "2026-12-28T11:29:00Z",
-   "lat": 45.9816286,
-   "lon": 8.380142,
-   "da": "Migiandone",
-   "indicativo": true,
-   "dirlat": 41.8878793,
-   "dirlon": 12.5217039,
-   "dir": "Via Gallarate"
   },
   {
    "id": "2518bf5599929530",
@@ -709,13 +651,6 @@
    "km": 6.0
   },
   {
-   "id": "29825e43db66e643",
-   "strada": "Milano Via Antonio Aldini",
-   "testo": "incidente a Via Antonio Aldini",
-   "tipo": "incidente",
-   "quando": "2026-12-28T11:10:00Z"
-  },
-  {
    "id": "19fa063d7f790c9e",
    "strada": "SS35 Dei Giovi",
    "testo": "senso unico alternato causa lavori dalle 08:00 del 7 alle 12:00 del 15 gennaio 2027 a Incrocio Voghera",
@@ -724,13 +659,6 @@
    "lat": 45.00098,
    "lon": 8.97321,
    "da": "Voghera"
-  },
-  {
-   "id": "b29368557bf6b809",
-   "strada": "TG-MO Tangenziale Di Modena",
-   "testo": "traffico rallentato a Svincolo Modena Nord - A1 Milano-Napoli in direzione Svincolo Modena Nord - A1 Milano-Napoli",
-   "tipo": "code",
-   "quando": "2026-12-28T11:07:00Z"
   },
   {
    "id": "d0e20f42010f591d",
@@ -875,23 +803,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "3521045a6d679818",
-   "strada": "A7 Milano-Genova",
-   "testo": "code causa lavori dalle 11:22 del 28 dicembre 2026 tra Svincolo Ronco Scrivia e Svincolo Busalla in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-28T10:24:00Z",
-   "lat": 44.60227,
-   "lon": 8.95115,
-   "da": "Ronco Scrivia",
-   "lat2": 44.5683,
-   "lon2": 8.95061,
-   "a": "Busalla",
-   "km": 4.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "f1571c03abeaea8f",
    "strada": "Genova Piazza della Vittoria",
    "testo": "strada chiusa causa eventi di intrattenimento e spettacolo dalle 07:00 del 31 dicembre 2026 alle 07:00 del 1 gennaio 2027 a Piazza della Vittoria",
@@ -922,19 +833,6 @@
    "lon2": 12.53798,
    "a": "Montecastrilli",
    "km": 8.7
-  },
-  {
-   "id": "ad241d97ab2af9a2",
-   "strada": "TG-CT Tangenziale Di Catania",
-   "testo": "traffico rallentato a Svincolo Zona Industriale Nord in direzione Svincolo Catania Centro-S.Gregorio-A18 Diramazione",
-   "tipo": "code",
-   "quando": "2026-12-28T09:57:00Z",
-   "lat": 37.4509,
-   "lon": 15.03376,
-   "da": "Zona Industriale Nord",
-   "dirlat": 41.1641518,
-   "dirlon": 15.296459,
-   "dir": "A18 Diramazione"
   },
   {
    "id": "79ab842a4cfec104",
@@ -983,13 +881,6 @@
    "quando": "2026-12-28T09:40:00Z"
   },
   {
-   "id": "308d4cbeb22dcf8f",
-   "strada": "SS192 Della Valle Del Dittaino",
-   "testo": "traffico rallentato causa lavori di manutenzione tra 6,475 km dopo Incrocio Staz. Motta S.Anastasia e 650 m prima di Incrocio Catania Sud A19 Palermo-Catania in direzione Incrocio Catania - SS114 Orientale Sicula",
-   "tipo": "lavori",
-   "quando": "2026-12-28T09:39:00Z"
-  },
-  {
    "id": "24a14833b9a8cfc7",
    "strada": "SS163 Amalfitana",
    "testo": "tratto chiuso causa ripristino a seguito evento franoso dalle 09:00 del 28 alle 16:00 del 30 dicembre 2026 tra Incrocio Colli Di Fontanelle - SS145 Sorrentina e Incrocio Positano",
@@ -998,17 +889,6 @@
    "lat2": 45.5059371,
    "lon2": 9.2228967,
    "a": "Positano",
-   "indicativo": true
-  },
-  {
-   "id": "2e22475615007d0e",
-   "strada": "R18 Raccordo Per Benevento",
-   "testo": "traffico rallentato causa lavori di manutenzione tra 452 m dopo Svincolo Benevento Centro - SS90 Bis Delle Puglie e 324 m prima di Svincolo Benevento-Stazione",
-   "tipo": "lavori",
-   "quando": "2026-12-28T09:37:00Z",
-   "lat2": 41.2105007,
-   "lon2": 14.5714873,
-   "a": "Benevento-Stazione",
    "indicativo": true
   },
   {
@@ -1117,6 +997,122 @@
    "a": "Scarnafigi",
    "indicativo": true,
    "km": 6.1
+  },
+  {
+   "id": "5fae6c74d2010299",
+   "strada": "SP301 Strada Provinciale San Giacomo",
+   "testo": "tratto chiuso causa lavori dalle 00:00 del 24 dicembre 2026 tra SP301 e Strada Vallone Rovine",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T09:12:00Z",
+   "lat2": 44.2108769,
+   "lon2": 7.3813514,
+   "a": "Strada Vallone Rovine",
+   "indicativo": true
+  },
+  {
+   "id": "fca7512f785c2d51",
+   "strada": "A1 Firenze-Roma",
+   "testo": "ripristino incidente dalle 21:48 del 27 dicembre 2026 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Nord in direzione Firenze",
+   "tipo": "incidente",
+   "quando": "2026-12-28T09:12:00Z",
+   "lat": 41.97093,
+   "lon": 12.69643,
+   "da": "Guidonia - Montecelio",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 27.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "705753c8650e1ec9",
+   "strada": "Milano Piazza Fontana",
+   "testo": "strada chiusa causa eventi di intrattenimento e spettacolo dalle 22:00 del 31 dicembre 2026 alle 02:30 del 1 gennaio 2027 a Piazza Fontana",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T09:10:00Z"
+  },
+  {
+   "id": "29531a83d8d9312a",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "ripristino incidente causa veicolo in fiamme dalle 15:23 del 27 dicembre 2026 tra Svincolo Settebagni e Svincolo Castelnuovo di Porto in direzione autostrada Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-28T09:10:00Z",
+   "lat": 42.01824,
+   "lon": 12.52988,
+   "da": "Settebagni",
+   "lat2": 42.0931,
+   "lon2": 12.5725,
+   "a": "Castelnuovo di Porto",
+   "km": 10.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "5c277d45e8a354c9",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada dalle 08:12 del 28 dicembre 2026 tra Allacciamento A22 Modena-Brennero e Svincolo Reggio Emilia in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-28T09:10:00Z",
+   "lat2": 44.72938,
+   "lon2": 10.62759,
+   "a": "Reggio Emilia",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "6f9e184d5b0cb90e",
+   "strada": "A4 Brescia-Padova",
+   "testo": "GPL esaurito a Area di servizio Scaligera in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-28T09:09:00Z",
+   "lat": 45.41134,
+   "lon": 11.22989,
+   "da": "Scaligera",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "016b1b8ab0b88f6d",
+   "strada": "A1 Roma-Napoli",
+   "testo": "problemi in area di servizio causa lavori dalle 10:08 del 28 dicembre 2026 a Area di servizio San Nicola in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-28T09:09:00Z",
+   "lat": 40.93888,
+   "lon": 9.47807,
+   "da": "San Nicola",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "d3e71f764ab35b45",
+   "strada": "Milano Piazza del Duomo",
+   "testo": "strada chiusa causa eventi di intrattenimento e spettacolo dalle 18:00 del 31 dicembre 2026 alle 02:30 del 1 gennaio 2027 tra Via Torino e Via dell Unione",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T09:07:00Z",
+   "lat": 43.7266921,
+   "lon": 10.4077887,
+   "da": "Via Torino",
+   "lat2": 43.8309193,
+   "lon2": 10.2907582,
+   "a": "Via dell Unione",
+   "indicativo": true,
+   "km": 17.9
+  },
+  {
+   "id": "d3a555e52d6e9add",
+   "strada": "SP298(CN) San Defende-San Benigno",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 11 gennaio alle 23:59 del 28 febbraio 2027 tra Incrocio Borghetto e Incrocio Tetto Coniglio",
+   "tipo": "lavori",
+   "quando": "2026-12-28T09:07:00Z",
+   "lat": 44.12563,
+   "lon": 8.22589,
+   "da": "Borghetto"
   },
   {
    "id": "aspi557381",
@@ -5026,27 +5022,6 @@
    "lat2": 46.1139109260507,
    "lon2": 13.2049835799179,
    "km": 5.5
-  },
-  {
-   "id": "aspi756103",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Palma Campania - Allac. A16 Napoli-Canosa (dal km 22.5 al km 20.5) in direzione Caserta: riduzione a 2 corsie (opere in verde), limite 90 km/h · dal 28/12 13:00 al 28/12 19:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T12:00+00:00",
-   "fine": "2026-12-28T18:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 40.9155996182072,
-   "lon": 14.5219612179333,
-   "da": "Palma Campania - Allac. A16 Napoli-Canosa",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.9241372453179,
-   "lon2": 14.5024230617263,
-   "km": 2.0,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "aspi1001166",
@@ -9175,19 +9150,6 @@
    "fine": "",
    "lat": 44.63025,
    "lon": -0.84189,
-   "paese": "Francia"
-  },
-  {
-   "id": "a00a4f2cbaa619d6",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 12:34 del 28 dicembre 2026 alle 14:00 del 28 dicembre 2026 · 2470 m a sud di La Charité-sur-Loire nord · Su rampa di entrata · Direzione Paris (da Nevers)",
-   "tipo": "incidente",
-   "quando": "2026-12-28T12:41:09.838+01:00",
-   "corsie": "",
-   "inizio": "2026-12-28T12:34:00+01:00",
-   "fine": "2026-12-28T14:00:00+01:00",
-   "lat": 47.18557,
-   "lon": 3.03801,
    "paese": "Francia"
   },
   {
