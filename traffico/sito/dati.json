@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T00:39+00:00",
+ "aggiornato": "2026-12-28T00:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,86 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5b9963450edf0b70",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo in avaria a Svincolo Ivrea in direzione Torino",
+   "tipo": "altro",
+   "quando": "2026-12-28T00:53:00Z",
+   "lat": 45.44461,
+   "lon": 7.84976,
+   "da": "Ivrea",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "cd8bcac706e6b4b6",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 01:39 del 28 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T00:52:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 19.8,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "340f81ba46d4925b",
+   "strada": "SS650 Di Fondo Valle Trigno",
+   "testo": "mezzi spargisale in azione tra Incrocio Isernia - SS17 Dell app. Abr. E App. Sann. e 1,161 km prima di Incrocio S.Giovanni Lipioni",
+   "tipo": "altro",
+   "quando": "2026-12-28T00:51:00Z",
+   "lat2": 41.8428544,
+   "lon2": 14.5617344,
+   "a": "S.Giovanni Lipioni",
+   "indicativo": true
+  },
+  {
+   "id": "5e18f33b9988faf7",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T00:51:00Z",
+   "lat": 39.94201,
+   "lon": 15.76738,
+   "da": "Maratea"
+  },
+  {
+   "id": "1aad69104440026c",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 28 m dopo Incrocio Ponte Zittola - SS83 Marsicana e 2,927 km prima di Incrocio Isernia (tangenziale)",
+   "tipo": "altro",
+   "quando": "2026-12-28T00:49:00Z"
+  },
+  {
+   "id": "dcc2ae0db981da89",
+   "strada": "SS647 Fondo Valle Del Biferno",
+   "testo": "mezzi spargisale in azione tra Incrocio Boiano - SS17 Dell app. Abruz. E Appulo Sann. e Incrocio Staz. Di Guglionesi - SS87 Sannitica",
+   "tipo": "altro",
+   "quando": "2026-12-28T00:41:00Z",
+   "lat2": 41.9320153,
+   "lon2": 14.9861424,
+   "a": "Staz. Di Guglionesi - SS87 Sannitica",
+   "indicativo": true
+  },
+  {
+   "id": "4dd0707b71cc0919",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-12-28T00:41:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
   {
    "id": "73aff22e51bffca9",
    "strada": "A12 Genova-Rosignano",
@@ -58,23 +138,6 @@
    "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e 1 m prima di Incrocio Termoli - SS16 Adriatica",
    "tipo": "altro",
    "quando": "2026-12-28T00:29:00Z"
-  },
-  {
-   "id": "d4cd8b5cfcf017be",
-   "strada": "A1 Roma-Napoli",
-   "testo": "traffico rallentato causa incidente dalle 01:23 del 28 dicembre 2026 tra Svincolo Ceprano e Svincolo Pontecorvo in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-28T00:24:00Z",
-   "lat": 41.54494,
-   "lon": 13.48605,
-   "da": "Ceprano",
-   "lat2": 41.5008,
-   "lon2": 13.67471,
-   "a": "Pontecorvo",
-   "km": 19.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "cdece0594142b768",
@@ -441,20 +504,6 @@
    "da": "Alessandria Ovest"
   },
   {
-   "id": "4525550a649170c2",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "vento forte dalle 22:21 del 27 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Barriera Di Belluno",
-   "tipo": "meteo",
-   "quando": "2026-12-27T21:24:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord",
-   "lat2": 46.16437,
-   "lon2": 12.31264,
-   "a": "Belluno",
-   "km": 19.9
-  },
-  {
    "id": "5fd42833b6a362a0",
    "strada": "A7 Milano-Genova",
    "testo": "nebbia, visibilita ridotta tra Svincolo Milano e Svincolo Tortona",
@@ -553,26 +602,6 @@
    "da": "Aeroporto"
   },
   {
-   "id": "1d4a0a1ece3517c7",
-   "strada": "A8 Milano-Varese",
-   "testo": "mezzi spargisale in azione dalle 20:53 del 27 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:22:00Z",
-   "lat2": 45.64977,
-   "lon2": 8.84437,
-   "a": "Varese"
-  },
-  {
-   "id": "b44ce474d26d7f26",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 20:54 del 27 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:22:00Z",
-   "lat2": 45.70075,
-   "lon2": 8.60839,
-   "a": "Castelletto Ticino"
-  },
-  {
    "id": "476fa4ee68b11ef8",
    "strada": "A1 Milano-Bologna",
    "testo": "mezzi spargisale in azione dalle 20:52 del 27 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Terre di Canossa - Campegine",
@@ -585,16 +614,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 131.5
-  },
-  {
-   "id": "d52c2265e3f0aa5c",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "mezzi spargisale in azione dalle 20:54 del 27 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Lago di Como",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:11:00Z",
-   "lat2": 45.83922,
-   "lon2": 9.04488,
-   "a": "Lago di Como"
   },
   {
    "id": "b49b48dbd78e29be",
@@ -757,17 +776,6 @@
    "lat": 41.8024139,
    "lon": 12.4815639,
    "da": "Via Laurentina",
-   "indicativo": true
-  },
-  {
-   "id": "ca97bd941b488614",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "pioggia dalle 18:08 del 27 dicembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
-   "tipo": "meteo",
-   "quando": "2026-12-27T17:11:00Z",
-   "lat2": 46.1987776,
-   "lon2": 12.2865915,
-   "a": "Pian Di Vedoia-SS51 Di Alemagna",
    "indicativo": true
   },
   {
@@ -1140,17 +1148,6 @@
    "dirlat": 45.8316548,
    "dirlon": 6.9461565,
    "dir": "Courmayeur"
-  },
-  {
-   "id": "24a14833b9a8cfc7",
-   "strada": "SS163 Amalfitana",
-   "testo": "tratto chiuso causa ripristino a seguito evento franoso dalle 09:00 del 28 alle 16:00 del 30 dicembre 2026 tra Incrocio Colli Di Fontanelle - SS145 Sorrentina e Incrocio Positano",
-   "tipo": "chiusura",
-   "quando": "2026-12-24T17:31:00Z",
-   "lat2": 45.5059371,
-   "lon2": 9.2228967,
-   "a": "Positano",
-   "indicativo": true
   },
   {
    "id": "aspi557381",
