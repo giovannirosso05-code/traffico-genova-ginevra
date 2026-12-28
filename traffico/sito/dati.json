@@ -1,13 +1,64 @@
 {
- "aggiornato": "2026-12-28T00:00+00:00",
+ "aggiornato": "2026-12-28T00:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (225 cantieri)",
+  "Autostrade (cantieri)": "ok (223 cantieri)",
   "Francia": "ok (215 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5abaff206f3997c4",
+   "strada": "A1 Roma-Napoli",
+   "testo": "incidente dalle 01:07 del 28 dicembre 2026 tra Svincolo Asse Mediano e Allacciamento A16 Napoli-Canosa in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-28T00:08:00Z",
+   "lat": 40.93162,
+   "lon": 14.05343,
+   "da": "Asse Mediano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "ed1b37cebe86a421",
+   "strada": "SS38 Dello Stelvio",
+   "testo": "mezzi spargisale in azione tra 17,372 km dopo Incrocio Mad. Tirano - SS38 Dir/A Dello Stelvio e 3,108 km prima di Incrocio Bagni Di Bormio",
+   "tipo": "altro",
+   "quando": "2026-12-28T00:05:00Z",
+   "lat2": 46.4924191,
+   "lon2": 10.3609273,
+   "a": "Bagni Di Bormio",
+   "indicativo": true
+  },
+  {
+   "id": "e64f3ede0fb59d31",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 4,177 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e Incrocio Navelli - SS153 Della Valle Del Tirino",
+   "tipo": "altro",
+   "quando": "2026-12-28T00:03:00Z",
+   "lat2": 42.2422111,
+   "lon2": 13.7370477,
+   "a": "Navelli - SS153 Della Valle Del Tirino"
+  },
+  {
+   "id": "7231e920925b4d33",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 00:57 del 28 dicembre 2026 tra Svincolo Ferrara Sud e Svincolo Ferrara Nord in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-28T00:00:00Z",
+   "lat": 44.79482,
+   "lon": 11.55278,
+   "da": "Ferrara Sud",
+   "lat2": 44.86831,
+   "lon2": 11.56993,
+   "a": "Ferrara Nord",
+   "km": 9.9,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
   {
    "id": "d404c2471bc62d71",
    "strada": "SS10 Padana Inferiore",
@@ -153,23 +204,6 @@
    "da": "Romagnano Sesia-Ghemme"
   },
   {
-   "id": "4c84b08306852952",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 00:14 del 28 dicembre 2026 tra Svincolo Canosa e Svincolo Andria-Barletta in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-27T23:16:00Z",
-   "lat": 41.24041,
-   "lon": 16.10341,
-   "da": "Canosa",
-   "lat2": 41.25478,
-   "lon2": 16.2882,
-   "a": "Andria-Barletta",
-   "km": 18.6,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "382a3abba441880c",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -207,17 +241,6 @@
    "testo": "traffico rallentato causa trasporto eccezionale dalle 00:04 del 28 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR in direzione Monte Bianco",
    "tipo": "code",
    "quando": "2026-12-27T23:05:00Z"
-  },
-  {
-   "id": "ecb2dc1ba07bff16",
-   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
-   "testo": "tratto chiuso tra 6,465 km dopo Incrocio Limone e 22,679 km prima di Incrocio Fanghetto/Confine Con La Francia",
-   "tipo": "chiusura",
-   "quando": "2026-12-27T23:03:00Z",
-   "lat": 45.5745375,
-   "lon": 10.4550721,
-   "da": "Limone",
-   "indicativo": true
   },
   {
    "id": "6aeb4f3a6581a186",
@@ -335,19 +358,6 @@
    "quando": "2026-12-27T22:20:00Z"
   },
   {
-   "id": "3ab91a119f5bc6cf",
-   "strada": "RA02 Raccordo Autostradale Salerno-Avellino",
-   "testo": "traffico rallentato a Svincolo Solofra in direzione Raccordo Autostradale Salerno",
-   "tipo": "code",
-   "quando": "2026-12-27T22:17:00Z",
-   "lat": 40.83656,
-   "lon": 14.84051,
-   "da": "Solofra",
-   "dirlat": 40.5962368,
-   "dirlon": 15.3509232,
-   "dir": "Raccordo Autostradale Salerno"
-  },
-  {
    "id": "05f545d31f30b681",
    "strada": "A15 Parma-La Spezia",
    "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Borgotaro",
@@ -363,13 +373,6 @@
    "testo": "nebbia a banchi tra Svincolo La Loggia-SS20 Del Colle Di Tenda e Svincolo Santena - A21 Torino-Brescia in direzione Svincolo Santena - A21 Torino-Brescia",
    "tipo": "meteo",
    "quando": "2026-12-27T22:05:00Z"
-  },
-  {
-   "id": "77603f85050e0868",
-   "strada": "SS696 Del Parco Regionale Sirente - Velino",
-   "testo": "veicolo in avaria a Incrocio SP38 - Rocca Di Mezzo in direzione Del Parco Regionale Sirente",
-   "tipo": "altro",
-   "quando": "2026-12-27T21:51:00Z"
   },
   {
    "id": "2f98d477d4c8da75",
@@ -552,17 +555,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "763f78d3974d0d7a",
-   "strada": "SS418 Spoletina",
-   "testo": "mezzi spargisale in azione tra Incrocio Acquasparta - SS3 Bis Tiberina e Incrocio S.Giovanni Di Baiano",
-   "tipo": "altro",
-   "quando": "2026-12-27T20:43:00Z",
-   "lat2": 42.7304699,
-   "lon2": 12.6775786,
-   "a": "S.Giovanni Di Baiano",
-   "indicativo": true
   },
   {
    "id": "3a0b9b7e3995616f",
@@ -834,31 +826,6 @@
    "dirlat": 41.9339423,
    "dirlon": 12.4547705,
    "dir": "Stadio Olimpico"
-  },
-  {
-   "id": "489eded3dcd7bfb9",
-   "strada": "SS83 Marsicana",
-   "testo": "mezzi spargisale in azione tra 839 m dopo Incrocio Gioia Dei Marsi e 1,22 km prima di Incrocio Alfedena",
-   "tipo": "altro",
-   "quando": "2026-12-27T18:17:00Z",
-   "lat": 42.3550585,
-   "lon": 13.3901736,
-   "da": "Gioia Dei Marsi",
-   "indicativo": true
-  },
-  {
-   "id": "d374a5295d5d82c5",
-   "strada": "SS5 Via Tiburtina Valeria",
-   "testo": "mezzi spargisale in azione tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
-   "tipo": "altro",
-   "quando": "2026-12-27T18:15:00Z"
-  },
-  {
-   "id": "6c8f712f255b43bc",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "mezzi spargisale in azione tra 3,814 km dopo Incrocio SP80 e 16 km prima di Incrocio Verona Nord - SS11 Padana Superiore",
-   "tipo": "altro",
-   "quando": "2026-12-27T18:09:00Z"
   },
   {
    "id": "d0ece17eca9424c8",
@@ -1153,6 +1120,57 @@
    "dirlat": 44.6952006,
    "dirlon": 10.0979869,
    "dir": "Parma"
+  },
+  {
+   "id": "4470e49a0089eaaa",
+   "strada": "A4 Torino-Milano",
+   "testo": "lavori tra 302 m dopo Svincolo Arluno e 6,759 km prima di Svincolo Rho in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-26T08:05:00Z",
+   "lat": 45.49865,
+   "lon": 8.91925,
+   "da": "Arluno",
+   "lat2": 45.50812,
+   "lon2": 9.02329,
+   "a": "Rho",
+   "km": 9.8,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "c4f4059a378d5295",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "GPL esaurito a Area di servizio Les Iles De Brissogne Nord in direzione Courmayeur",
+   "tipo": "altro",
+   "quando": "2026-12-26T05:47:00Z",
+   "lat": 45.7370732,
+   "lon": 7.4052885,
+   "da": "Les Iles De Brissogne Nord",
+   "indicativo": true,
+   "dirlat": 45.8316548,
+   "dirlon": 6.9461565,
+   "dir": "Courmayeur"
+  },
+  {
+   "id": "57059d494009af0c",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra Svincolo La Spezia Porto est -Via Valdilocchi-Interc.Lerici e 787 m dopo Area di servizio Melara Est in direzione Parma",
+   "tipo": "lavori",
+   "quando": "2026-12-26T03:38:00Z",
+   "lat2": 44.11566,
+   "lon2": 9.87985,
+   "a": "Melara Est",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "c6de19dc658f31af",
+   "strada": "SS641 Del Passo Fedaia",
+   "testo": "tratto chiuso causa misure di sicurezza dalle 00:00 del 25 dicembre 2026 a Incrocio Passo della Fedaia Confine TN-BL",
+   "tipo": "chiusura",
+   "quando": "2026-12-25T20:55:00Z"
   },
   {
    "id": "aspi557381",
@@ -5208,27 +5226,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi1010337",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Rapallo - Chiavari (dal km 37.5 al km 38.0) in direzione Rosignano: corsia unica (transito te), limite 60 km/h · dal 27/12 23:59 al 28/12 04:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-27T22:59+00:00",
-   "fine": "2026-12-28T03:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3304754366621,
-   "lon": 9.31067511955083,
-   "da": "Rapallo - Chiavari",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3292949942666,
-   "lon2": 9.31486430418217,
-   "km": 0.5,
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
-  },
-  {
    "id": "aspi967928",
    "strada": "A8 Milano-Varese (Autostrade)",
    "testo": "cantiere tra Barriera Di Gallarate Nord - Allacciamento A8/A36 (dal km 31.0 al km 28.0) in direzione Milano: riduzione a 2 corsie (barriera antirumore), limite 90 km/h · dal 29/09 20:36 al 30/06/2027 23:59",
@@ -5422,27 +5419,6 @@
    "dirlat": 44.428369,
    "dirlon": 8.7586939,
    "dir": "Genova Voltri"
-  },
-  {
-   "id": "aspi1010361",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra C.C. A12 Tronco 1-Cdt A12  - Sestri Levante (dal km 49.3 al km 48.7) in direzione Genova: corsia unica (transito te), limite 60 km/h · dal 27/12 23:59 al 28/12 04:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-27T22:59+00:00",
-   "fine": "2026-12-28T03:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.274994770284,
-   "lon": 9.42080844133154,
-   "da": "C.C. A12 Tronco 1-Cdt A12  - Sestri Levante",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.2754328888124,
-   "lon2": 9.42029210183348,
-   "km": 0.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi956339",
