@@ -1,13 +1,41 @@
 {
- "aggiornato": "2026-12-28T03:54+00:00",
+ "aggiornato": "2026-12-28T04:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (228 cantieri)",
+  "Autostrade (cantieri)": "ok (226 cantieri)",
   "Francia": "ok (214 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5af840719af8e0f6",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 502 m dopo Incrocio Variante Di Longarone e 2,33 km prima di Incrocio Tai Di Cadore",
+   "tipo": "altro",
+   "quando": "2026-12-28T04:07:00Z"
+  },
+  {
+   "id": "a6f67a88a8c6a754",
+   "strada": "SS16 Adriatica",
+   "testo": "pulizia del manto stradale a Incrocio Staz. Fossacesia - SS524 Lanciano Fossacesia",
+   "tipo": "altro",
+   "quando": "2026-12-28T03:55:00Z"
+  },
+  {
+   "id": "c6275cb1d723afaf",
+   "strada": "A4 Torino-Milano",
+   "testo": "nebbia a banchi tra Svincolo Chivasso Est e Svincolo Greggio",
+   "tipo": "meteo",
+   "quando": "2026-12-28T03:54:00Z",
+   "lat": 45.22417,
+   "lon": 7.92465,
+   "da": "Chivasso Est",
+   "lat2": 45.46191,
+   "lon2": 8.38756,
+   "a": "Greggio",
+   "km": 53.8
+  },
   {
    "id": "147cd630dfb06c24",
    "strada": "A21 Torino-Brescia",
@@ -165,20 +193,6 @@
    "indicativo": true
   },
   {
-   "id": "d921ad7b00432ad9",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 03:04 alle 03:49 del 28 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Chiusi-Chianciano",
-   "tipo": "chiusura",
-   "quando": "2026-12-28T02:06:00Z",
-   "lat": 43.32558,
-   "lon": 11.76204,
-   "da": "Monte San Savino",
-   "lat2": 43.00708,
-   "lon2": 11.91386,
-   "a": "Chiusi-Chianciano",
-   "km": 45.0
-  },
-  {
    "id": "14db04869a4da932",
    "strada": "A14 Bologna-Ancona",
    "testo": "nebbia a banchi dalle 03:04 del 28 dicembre 2026 tra Svincolo Faenza e Svincolo Forli",
@@ -320,16 +334,6 @@
    "lon": 15.6734133,
    "da": "Acquafredda Di Maratea",
    "indicativo": true
-  },
-  {
-   "id": "59c1b59dfb3f7f30",
-   "strada": "A4 Torino-Milano",
-   "testo": "nebbia a banchi tra Svincolo Chivasso Est e Svincolo Marcallo inizio Mesero",
-   "tipo": "meteo",
-   "quando": "2026-12-28T00:31:00Z",
-   "lat": 45.22417,
-   "lon": 7.92465,
-   "da": "Chivasso Est"
   },
   {
    "id": "bae2534597163daa",
@@ -1109,13 +1113,6 @@
    "dirlat": 44.8476352,
    "dirlon": 9.6665313,
    "dir": "Piacenza"
-  },
-  {
-   "id": "2d4d0654c4efeec7",
-   "strada": "Roma Piazza Bucarest",
-   "testo": "manifestazione dalle 15:00 del 1 gennaio 2027 a Via del Corso in direzione Via del Corso",
-   "tipo": "altro",
-   "quando": "2026-12-24T14:46:00Z"
   },
   {
    "id": "aspi557381",
@@ -4994,27 +4991,6 @@
    "km": 3.7
   },
   {
-   "id": "aspi561495",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Chiusi-Chianciano - Monte San Savino (dal km 386.0 al km 380.0) in direzione Milano: deviazione a 1 corsia (ripristino a seguito incidente), limite 40 km/h · dal 27/12 18:12 al 28/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-27T17:12+00:00",
-   "fine": "2026-12-28T05:00+00:00",
-   "corsie": "deviazione a 1 corsia",
-   "lat": 43.2068967751807,
-   "lon": 11.8125621405507,
-   "da": "Chiusi-Chianciano - Monte San Savino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.2516445133575,
-   "lon2": 11.7710116540452,
-   "km": 6.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi751628",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Allac. A1 Milano-Napoli - Allac. A14 Bologna-Taranto (dal km 0.255 al km 1.404) in direzione Autostrada Bologna-Taranto: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 09/08/2024 22:00 al 31/12/2027 22:00",
@@ -5499,27 +5475,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi56149500",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Monte San Savino - Chiusi-Chianciano (dal km 381.5 al km 385.1) in direzione Napoli: corsia unica (ripristino a seguito incidente), limite 40 km/h · dal 27/12 18:12 al 28/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-27T17:12+00:00",
-   "fine": "2026-12-28T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.2403582591822,
-   "lon": 11.7810827717983,
-   "da": "Monte San Savino - Chiusi-Chianciano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.2149348578632,
-   "lon2": 11.8065989880491,
-   "km": 3.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi100527300",
