@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T05:54+00:00",
+ "aggiornato": "2026-12-28T06:00+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,43 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "04409c46f917eb48",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "traffico rallentato causa traffico intenso tra Svincolo SP3 Brugherio: Cologno M. Nord e Svincolo Gobba: Treviglio-Vimodrone in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "code",
+   "quando": "2026-12-28T05:58:00Z"
+  },
+  {
+   "id": "0de06d67c6e8cb1a",
+   "strada": "A24 Tratto Urbano",
+   "testo": "code causa viabilità esterna non riceve dalle 06:56 del 28 dicembre 2026 tra Svincolo Portonaccio - Galla Placidia e Svincolo Tangenziale Est in direzione tangenziale Est",
+   "tipo": "code",
+   "quando": "2026-12-28T05:58:00Z",
+   "lat2": 45.40951,
+   "lon2": 11.08996,
+   "a": "Tangenziale Est",
+   "dirlat": 45.5801845,
+   "dirlon": 11.5096396,
+   "dir": "tangenziale"
+  },
+  {
+   "id": "33e077371815f35d",
+   "strada": "A14 Bari-Taranto",
+   "testo": "personale su strada causa lavori dalle 06:56 alle 07:41 del 28 dicembre 2026 tra Svincolo Mottola-Castellaneta e Svincolo Gioia Del Colle in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-28T05:58:00Z",
+   "lat": 40.68281,
+   "lon": 16.95251,
+   "da": "Mottola-Castellaneta",
+   "lat2": 40.80151,
+   "lon2": 16.94111,
+   "a": "Gioia Del Colle",
+   "km": 15.9,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
   {
    "id": "6c042e517c7a8e7b",
    "strada": "Tangenziale Est (RM)",
@@ -23,21 +60,6 @@
    "km": 634.4
   },
   {
-   "id": "a4919a0c3bb2134d",
-   "strada": "SS389 Di Budduso  E Del Correboi",
-   "testo": "SS389 Di Budduso E Del Correboi traffico rallentato causa lavori di manutenzione tra 700 m dopo Incrocio Monti e 3,905 km prima di Incrocio Sos Rueddos",
-   "tipo": "lavori",
-   "quando": "2026-12-28T05:53:00Z",
-   "lat": 40.8009,
-   "lon": 9.2776,
-   "da": "Monti",
-   "lat2": 40.7795795,
-   "lon2": 9.3799044,
-   "a": "Sos Rueddos",
-   "indicativo": true,
-   "km": 10.7
-  },
-  {
    "id": "174ab96b63fef406",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "mezzi spargisale in azione tra 1,435 km prima di Incrocio Dogana Nuova e 1,552 km dopo Incrocio Cutigliano B. in direzione Incrocio Pisa - SS1 Aurelia",
@@ -50,26 +72,6 @@
    "testo": "code per 4 km causa incidente tra Allacciamento A1 Milano-Napoli e Svincolo SS.412 Della Val Tidone: Pavia-Opera in direzione Allacciamento A8 Milano-Varese",
    "tipo": "incidente",
    "quando": "2026-12-28T05:50:00Z"
-  },
-  {
-   "id": "e8d4c3f07e7da909",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "corsia chiusa causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
-   "tipo": "chiusura",
-   "quando": "2026-12-28T05:49:00Z",
-   "lat": 39.94201,
-   "lon": 15.76738,
-   "da": "Maratea"
-  },
-  {
-   "id": "ca45023aee53ea62",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 06:43 del 28 dicembre 2026 a Svincolo Forli",
-   "tipo": "altro",
-   "quando": "2026-12-28T05:44:00Z",
-   "lat": 44.2508,
-   "lon": 12.09554,
-   "da": "Forli"
   },
   {
    "id": "687af9b975727614",
@@ -135,23 +137,6 @@
    "a": "Ponte Della Venturina - SS632 Pracchia",
    "indicativo": true,
    "km": 29.5
-  },
-  {
-   "id": "a87002e44c115ec1",
-   "strada": "A14 Bari-Taranto",
-   "testo": "personale su strada causa lavori dalle 06:21 alle 07:06 del 28 dicembre 2026 tra Svincolo Acquaviva Delle Fonti e Svincolo Mottola-Castellaneta in direzione Taranto",
-   "tipo": "lavori",
-   "quando": "2026-12-28T05:23:00Z",
-   "lat": 40.89296,
-   "lon": 16.87404,
-   "da": "Acquaviva Delle Fonti",
-   "lat2": 40.68281,
-   "lon2": 16.95251,
-   "a": "Mottola-Castellaneta",
-   "km": 29.1,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "bd483f790901b6bc",
@@ -385,13 +370,6 @@
    "km": 20.9
   },
   {
-   "id": "5af840719af8e0f6",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 502 m dopo Incrocio Variante Di Longarone e 2,33 km prima di Incrocio Tai Di Cadore",
-   "tipo": "altro",
-   "quando": "2026-12-28T04:07:00Z"
-  },
-  {
    "id": "147cd630dfb06c24",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia tra Svincolo Asti Ovest e Allacciamento A1-A21 Brescia",
@@ -462,17 +440,6 @@
    "da": "Vittorio Veneto Nord"
   },
   {
-   "id": "3548d1351ea1a72c",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,655 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
-   "tipo": "altro",
-   "quando": "2026-12-28T02:17:00Z",
-   "lat": 41.644911,
-   "lon": 14.2140588,
-   "da": "Valico Del Macerone",
-   "indicativo": true
-  },
-  {
    "id": "22e598bd84af3e89",
    "strada": "A24 Roma-Teramo",
    "testo": "pioggia dalle 02:52 del 28 dicembre 2026 tra Svincolo Colledara-San Gabriele e Barriera Di Teramo",
@@ -494,56 +461,6 @@
    "quando": "2026-12-28T01:41:00Z"
   },
   {
-   "id": "340f81ba46d4925b",
-   "strada": "SS650 Di Fondo Valle Trigno",
-   "testo": "mezzi spargisale in azione tra Incrocio Isernia - SS17 Dell app. Abr. E App. Sann. e 1,161 km prima di Incrocio S.Giovanni Lipioni",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:51:00Z",
-   "lat2": 41.8428544,
-   "lon2": 14.5617344,
-   "a": "S.Giovanni Lipioni",
-   "indicativo": true
-  },
-  {
-   "id": "1aad69104440026c",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 28 m dopo Incrocio Ponte Zittola - SS83 Marsicana e 2,927 km prima di Incrocio Isernia (tangenziale)",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:49:00Z"
-  },
-  {
-   "id": "dcc2ae0db981da89",
-   "strada": "SS647 Fondo Valle Del Biferno",
-   "testo": "mezzi spargisale in azione tra Incrocio Boiano - SS17 Dell app. Abruz. E Appulo Sann. e Incrocio Staz. Di Guglionesi - SS87 Sannitica",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:41:00Z",
-   "lat2": 41.9320153,
-   "lon2": 14.9861424,
-   "a": "Staz. Di Guglionesi - SS87 Sannitica",
-   "indicativo": true
-  },
-  {
-   "id": "4dd0707b71cc0919",
-   "strada": "SS87 Sannitica",
-   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:41:00Z",
-   "lat": 41.4139375,
-   "lon": 14.6572772,
-   "da": "Staz. Di Sepino",
-   "indicativo": true
-  },
-  {
-   "id": "edc8e5b01fa6d2f8",
-   "strada": "SS696 Del Parco Regionale Sirente - Velino",
-   "testo": "mezzi spargisale in azione tra Incrocio A24 - Tornimparte e 2,38 km prima di Incrocio Celano",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:33:00Z",
-   "lat2": 42.06133,
-   "lon2": 13.55816,
-   "a": "Celano"
-  },
-  {
    "id": "12a3ece71efbb2ca",
    "strada": "SS18 Tirrena Inferiore",
    "testo": "tratto chiuso causa caduta massi a Incrocio Acquafredda Di Maratea",
@@ -552,67 +469,6 @@
    "lat": 40.0352297,
    "lon": 15.6734133,
    "da": "Acquafredda Di Maratea",
-   "indicativo": true
-  },
-  {
-   "id": "bae2534597163daa",
-   "strada": "SS87 Sannitica",
-   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e 1 m prima di Incrocio Termoli - SS16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:29:00Z"
-  },
-  {
-   "id": "cdece0594142b768",
-   "strada": "SS260 Picente",
-   "testo": "mezzi spargisale in azione tra Incrocio Cermone - SS80 Del Gran Sasso D italia e 5,308 km prima di Incrocio Configno",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:23:00Z",
-   "lat": 42.4050829,
-   "lon": 13.3104252,
-   "da": "Cermone - SS80 Del Gran Sasso D italia",
-   "lat2": 42.6168934,
-   "lon2": 13.2579607,
-   "a": "Configno",
-   "indicativo": true,
-   "km": 28.7
-  },
-  {
-   "id": "c237721879f10ebd",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 3,485 km dopo Incrocio Piano Delle Cinquemiglia e 3,224 km prima di Incrocio Rionero Sannitico - SS652",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:11:00Z",
-   "lat2": 41.716479,
-   "lon2": 14.1253519,
-   "a": "Rionero Sannitico - SS652",
-   "indicativo": true
-  },
-  {
-   "id": "a27eb7641dee3c80",
-   "strada": "SS153 Della Valle Del Tirino",
-   "testo": "mezzi spargisale in azione tra Incrocio Staz. Bussi Sul Tirino - SS5 Tiburtina Val. e 160 m prima di Incrocio Navelli - SS17 Dell appen. Abruzzese",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:11:00Z"
-  },
-  {
-   "id": "e64f3ede0fb59d31",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 4,177 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e Incrocio Navelli - SS153 Della Valle Del Tirino",
-   "tipo": "altro",
-   "quando": "2026-12-28T00:03:00Z",
-   "lat2": 42.2422111,
-   "lon2": 13.7370477,
-   "a": "Navelli - SS153 Della Valle Del Tirino"
-  },
-  {
-   "id": "1c575e3e7c16810e",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 1,84 km dopo Incrocio Rocca Di Corno e 173 m prima di Incrocio Casello L aquila Ovest A24 Rm-Te - SS80",
-   "tipo": "altro",
-   "quando": "2026-12-27T23:59:00Z",
-   "lat": 42.3484296,
-   "lon": 13.3955102,
-   "da": "Rocca Di Corno",
    "indicativo": true
   },
   {
@@ -629,24 +485,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "2f768fea446553f0",
-   "strada": "SS5 Via Tiburtina Valeria",
-   "testo": "mezzi spargisale in azione tra 4,521 km dopo Incrocio Arsoli e 15 m prima di Incrocio Avezzano - SS82 Della Valle Del Liri",
-   "tipo": "altro",
-   "quando": "2026-12-27T23:11:00Z",
-   "lat": 42.0297076,
-   "lon": 13.0299616,
-   "da": "Arsoli",
-   "indicativo": true
-  },
-  {
-   "id": "3f9ecd83cace212c",
-   "strada": "SS30 Di Val Bormida",
-   "testo": "mezzi spargisale in azione tra 8,67 km dopo Incrocio Spigno Monferrato Var. e 10 m prima di Incrocio Piana Crixia - SS29 Del Colle Di Cadibona",
-   "tipo": "altro",
-   "quando": "2026-12-27T22:23:00Z"
-  },
-  {
    "id": "5fd42833b6a362a0",
    "strada": "A7 Milano-Genova",
    "testo": "nebbia, visibilita ridotta tra Svincolo Milano e Svincolo Tortona",
@@ -659,23 +497,6 @@
    "lon2": 8.8437,
    "a": "Tortona",
    "km": 237.1
-  },
-  {
-   "id": "eaf1b5318cc54d6e",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "mezzi spargisale in azione tra Svincolo SS327-Raccordo Siena-Bettolle e 4,813 km prima di Svincolo Tuoro",
-   "tipo": "altro",
-   "quando": "2026-12-27T21:09:00Z",
-   "lat2": 43.19746,
-   "lon2": 12.07962,
-   "a": "Tuoro"
-  },
-  {
-   "id": "647fa77621ef733e",
-   "strada": "SS71 Umbro Casentinese Romagnola",
-   "testo": "mezzi spargisale in azione tra 212 m dopo Incrocio Castiglione Lago/Svincolo Raccordo Bettolle-Pg e 103,464 km prima di Incrocio Bagno Di Romagna - SS3 Bis Tiberina",
-   "tipo": "altro",
-   "quando": "2026-12-27T21:07:00Z"
   },
   {
    "id": "fca7512f785c2d51",
@@ -710,19 +531,6 @@
    "lat": 43.5941,
    "lon": 13.35155,
    "da": "Aeroporto"
-  },
-  {
-   "id": "b49b48dbd78e29be",
-   "strada": "A19 Palermo-Catania",
-   "testo": "lavori di manutenzione a Svincolo Villabate in direzione Palermo",
-   "tipo": "lavori",
-   "quando": "2026-12-27T20:03:00Z",
-   "lat": 38.0832,
-   "lon": 13.4445,
-   "da": "Villabate",
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
   },
   {
    "id": "57691fda7649c80e",
@@ -863,20 +671,6 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
-  },
-  {
-   "id": "1738a4e4765f9c73",
-   "strada": "SS64 Porrettana",
-   "testo": "lavori di manutenzione a Incrocio Vergato in direzione Incrocio Ferrara",
-   "tipo": "lavori",
-   "quando": "2026-12-27T16:37:00Z",
-   "lat": 44.28266,
-   "lon": 11.10731,
-   "da": "Vergato",
-   "indicativo": true,
-   "dirlat": 44.7480847,
-   "dirlon": 11.9162379,
-   "dir": "Incrocio Ferrara"
   },
   {
    "id": "339d8b30d108f4ca",
@@ -1139,6 +933,192 @@
    "dirlat": 44.6952006,
    "dirlon": 10.0979869,
    "dir": "Parma"
+  },
+  {
+   "id": "c6de19dc658f31af",
+   "strada": "SS641 Del Passo Fedaia",
+   "testo": "tratto chiuso causa misure di sicurezza dalle 00:00 del 25 dicembre 2026 a Incrocio Passo della Fedaia Confine TN-BL",
+   "tipo": "chiusura",
+   "quando": "2026-12-25T20:55:00Z"
+  },
+  {
+   "id": "248b9d42ee0f7b2e",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 8 giugno 2026 alle 23:59 del 30 aprile 2027 tra Incrocio Casello Venaus A32 Torino-Bardonecchia e Incrocio Molaretto",
+   "tipo": "lavori",
+   "quando": "2026-12-25T15:56:00Z",
+   "lat2": 45.1729841,
+   "lon2": 7.0028146,
+   "a": "Molaretto",
+   "indicativo": true
+  },
+  {
+   "id": "120dde5948fc8b5b",
+   "strada": "SS170 Dir/A Di Castel Del Monte",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 20 novembre 2026 alle 17:00 del 31 gennaio 2027 tra Incrocio Castel Del Monte - SS170 Dir/B e Incrocio Andria - SS98 Andriese Coratina",
+   "tipo": "lavori",
+   "quando": "2026-12-25T15:38:00Z",
+   "lat2": 41.2134259,
+   "lon2": 16.2707731,
+   "a": "Andria - SS98 Andriese Coratina",
+   "indicativo": true
+  },
+  {
+   "id": "cd87e382df5137d7",
+   "strada": "SS647 Fondo Valle Del Biferno",
+   "testo": "senso unico alternato causa lavori dalle 07:30 del 10 novembre 2026 alle 17:00 del 31 gennaio 2027 tra Incrocio Monte Peloso e Incrocio Larino E Guglionesi",
+   "tipo": "lavori",
+   "quando": "2026-12-25T15:30:00Z",
+   "lat2": 41.8376049,
+   "lon2": 14.9072359,
+   "a": "Larino E Guglionesi",
+   "indicativo": true
+  },
+  {
+   "id": "0ec369a0694828e0",
+   "strada": "Roma Porta Pinciana",
+   "testo": "manifestazione dalle 09:00 alle 13:30 del 6 gennaio 2027 a Porta Pinciana",
+   "tipo": "altro",
+   "quando": "2026-12-25T12:02:00Z"
+  },
+  {
+   "id": "b53d7963ed7b4b73",
+   "strada": "SS514 Di Chiaramonte",
+   "testo": "senso unico alternato causa lavori dalle 13:00 del 1 dicembre 2026 alle 23:59 del 31 dicembre 2027 tra Incrocio Case Rizza e Incrocio Staz. Di Vizzini/Incrocio SS124 Siracusana",
+   "tipo": "lavori",
+   "quando": "2026-12-25T09:20:00Z"
+  },
+  {
+   "id": "4c71aafc924f057c",
+   "strada": "SS194 Ragusana",
+   "testo": "senso unico alternato causa lavori dalle 06:30 del 7 febbraio 2025 alle 23:59 del 28 febbraio 2027 tra Incrocio Giarratana e Incrocio Ragusa Ibla",
+   "tipo": "lavori",
+   "quando": "2026-12-25T09:19:00Z",
+   "lat": 37.0483272,
+   "lon": 14.7932936,
+   "da": "Giarratana",
+   "indicativo": true
+  },
+  {
+   "id": "3bbf321c3eb80d46",
+   "strada": "A5 Raccordo A4",
+   "testo": "lavori tra 4,225 km prima di Allacciamento A4 Torino-Trieste e 7,38 km dopo Svincolo Albiano in direzione Allacciamento A5 Torino-Courmayeur",
+   "tipo": "lavori",
+   "quando": "2026-12-24T17:40:00Z",
+   "lat2": 45.42316,
+   "lon2": 7.94813,
+   "a": "Albiano",
+   "dirlat": 45.8316548,
+   "dirlon": 6.9461565,
+   "dir": "Courmayeur"
+  },
+  {
+   "id": "24a14833b9a8cfc7",
+   "strada": "SS163 Amalfitana",
+   "testo": "tratto chiuso causa ripristino a seguito evento franoso dalle 09:00 del 28 alle 16:00 del 30 dicembre 2026 tra Incrocio Colli Di Fontanelle - SS145 Sorrentina e Incrocio Positano",
+   "tipo": "chiusura",
+   "quando": "2026-12-24T17:31:00Z",
+   "lat2": 45.5059371,
+   "lon2": 9.2228967,
+   "a": "Positano",
+   "indicativo": true
+  },
+  {
+   "id": "63d9e77d93c00f94",
+   "strada": "SS640 Di Porto Empedocle",
+   "testo": "divieto di circolazione dei mezzi con peso superiore a 44 tonnellate, divieto di circolazione dei mezzi con peso superiore a 26 tonnellate causa misure di sicurezza dalle 23:55 del 24 dicembre 2026 alle 23:59 del 24 giugno 2027 tra Incrocio Villaseta - SS115 Quater Sud Occ.Le Sicula e Incrocio Agrigento - SS122 Agrigentina",
+   "tipo": "altro",
+   "quando": "2026-12-24T17:20:00Z",
+   "lat2": 37.315587,
+   "lon2": 13.6037286,
+   "a": "Agrigento - SS122 Agrigentina",
+   "indicativo": true
+  },
+  {
+   "id": "6ed3ad07f41154db",
+   "strada": "SS32 Ticinese",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 07:00 del 11 gennaio 2027 alle 18:00 del 12 febbraio 2027 tra Incrocio Varallo Pombia e Incrocio Variante Di Borgo Ticino in direzione Incrocio Sesto Calende - SS33 Del Sempione",
+   "tipo": "lavori",
+   "quando": "2026-12-24T16:25:00Z"
+  },
+  {
+   "id": "9b9f60ae2e2c3456",
+   "strada": "SS16 Adriatica",
+   "testo": "riduzione di carreggiata, scambio di carreggiata causa lavori di manutenzione dalle 07:00 del 27 agosto 2026 alle 17:00 del 8 gennaio 2027 tra Incrocio Ferrara - Raccordo Ferrara-Porto Garibaldi e Rotatoria Ferrara - SS64 Porrettana",
+   "tipo": "lavori",
+   "quando": "2026-12-24T15:24:00Z"
+  },
+  {
+   "id": "3ee0f168e85d2fea",
+   "strada": "SS9 Via Emilia",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 09:00 alle 17:00 del 8 gennaio 2027 tra Incrocio Lodi e Incrocio Lodi - SS235 Di Orzinuovi in direzione Piacenza",
+   "tipo": "lavori",
+   "quando": "2026-12-24T14:55:00Z",
+   "lat": 45.2753,
+   "lon": 9.44963,
+   "da": "Lodi",
+   "dirlat": 44.8476352,
+   "dirlon": 9.6665313,
+   "dir": "Piacenza"
+  },
+  {
+   "id": "2d4d0654c4efeec7",
+   "strada": "Roma Piazza Bucarest",
+   "testo": "manifestazione dalle 15:00 del 1 gennaio 2027 a Via del Corso in direzione Via del Corso",
+   "tipo": "altro",
+   "quando": "2026-12-24T14:46:00Z"
+  },
+  {
+   "id": "d7ae6b798b63d5fc",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 1,284 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-24T14:45:00Z",
+   "lat2": 44.34516,
+   "lon2": 8.32298,
+   "a": "Altare",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "483649c3572adaa9",
+   "strada": "SS188dirC Dir/C Centro Occidentale Sicula",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 6 luglio 2026 alle 18:00 del 29 gennaio 2027 tra Incrocio Tortorici - SS188 Centro Occ. Sicula e Incrocio Corleone - SS118 Corleonese/Agrigentina",
+   "tipo": "lavori",
+   "quando": "2026-12-24T14:15:00Z",
+   "lat2": 37.8750472,
+   "lon2": 13.3100909,
+   "a": "Corleone - SS118 Corleonese/Agrigentina",
+   "indicativo": true
+  },
+  {
+   "id": "4c8329b9d0ffd701",
+   "strada": "SS145 Sorrentina",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 1 gennaio 2027 alle 17:30 del 19 luglio 2027 tra Incrocio Casello Castellammare Di Stabia A3 Na-Sa e Incrocio Colli Di Fontanelle - SS163 Amalfitana",
+   "tipo": "lavori",
+   "quando": "2026-12-24T14:05:00Z"
+  },
+  {
+   "id": "4a942b66b1f33ccd",
+   "strada": "SS163 Amalfitana",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 07:00 del 1 gennaio 2027 alle 17:30 del 19 luglio 2027 tra Incrocio Meta Di Sorrento - SS145 Sorrentina e Incrocio Vietri Sul Mare - SS18 Tirrena Inferiore",
+   "tipo": "lavori",
+   "quando": "2026-12-24T14:01:00Z"
+  },
+  {
+   "id": "b219eaa64f7f7c77",
+   "strada": "SS 640 DIR RACCORDO DI PIETRAPERZIA",
+   "testo": "senso unico alternato causa lavori dalle 23:00 del 10 gennaio 2027 alle 17:00 del 11 agosto 2027 tra galleria artificiale Gabil Gabel e .",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:56:00Z"
+  },
+  {
+   "id": "14dbb4d72a8fab69",
+   "strada": "SS189 Della Valle Dei Platani",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 31 agosto alle 23:59 del 28 dicembre 2026 a Incrocio Lercara Friddi - SS188 Centro Occ. Sicula",
+   "tipo": "lavori",
+   "quando": "2026-12-24T13:48:00Z"
   },
   {
    "id": "aspi557381",
