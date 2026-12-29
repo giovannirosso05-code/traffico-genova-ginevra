@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T00:45+00:00",
+ "aggiornato": "2026-12-29T00:51+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,38 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "6c55aeebb8b337ca",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 01:49 alle 02:34 del 29 dicembre 2026 tra Svincolo Ponzano Romano-Soratte e Svincolo Magliano Sabina in direzione Firenze",
+   "tipo": "lavori",
+   "quando": "2026-12-29T00:50:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 16.0,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "0de17bfe9b3332a7",
+   "strada": "SS260 Picente",
+   "testo": "mezzi spargisale in azione tra Incrocio Cermone - SS80 Del Gran Sasso D italia e 5,307 km prima di Incrocio Configno",
+   "tipo": "altro",
+   "quando": "2026-12-29T00:49:00Z",
+   "lat": 42.4050829,
+   "lon": 13.3104252,
+   "da": "Cermone - SS80 Del Gran Sasso D italia",
+   "lat2": 42.6168934,
+   "lon2": 13.2579607,
+   "a": "Configno",
+   "indicativo": true,
+   "km": 28.7
+  },
   {
    "id": "494366b8f5698255",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
@@ -737,19 +769,6 @@
    "a": "Bologna San Lazzaro"
   },
   {
-   "id": "cfd6f291a87420f1",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "lavori tra 4,896 km prima di Svincolo Orco Feglino e 7,919 km dopo Allacciamento A10 - A06 al Km 45 in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-28T21:46:00Z",
-   "lat": 44.21392,
-   "lon": 8.32199,
-   "da": "Orco Feglino",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "36a7ca9f7851f272",
    "strada": "A1 Diramazione Roma Sud",
    "testo": "rampa di accesso chiusa causa lavori dalle 22:44 del 28 alle 05:00 del 29 dicembre 2026 a Svincolo Monteporzio in direzione autostrada Milano-Napoli",
@@ -844,13 +863,6 @@
    "dirlat": 43.7917623,
    "dirlon": 7.6033131,
    "dir": "Ventimiglia"
-  },
-  {
-   "id": "7048c24ac5a7ae29",
-   "strada": "A1 Raccordo Piazzale Corvetto",
-   "testo": "tratto chiuso causa lavori dalle 22:25 del 28 alle 05:00 del 29 dicembre 2026 tra Svincolo Tangenziale Est Mi-Raccordo P.Le Corvetto e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
-   "tipo": "chiusura",
-   "quando": "2026-12-28T21:27:00Z"
   },
   {
    "id": "4bdb2c1f4a6ae5ca",
@@ -949,20 +961,6 @@
    "testo": "mezzi spargisale in azione dalle 22:07 del 28 dicembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo Ferrara-SS 16 Adriatica",
    "tipo": "altro",
    "quando": "2026-12-28T21:09:00Z"
-  },
-  {
-   "id": "21c25c80d440d1e2",
-   "strada": "A1 Roma-Napoli",
-   "testo": "mezzi spargisale in azione dalle 22:08 del 28 dicembre 2026 tra Allacciamento Diramazione Roma Nord e Svincolo Ceprano",
-   "tipo": "altro",
-   "quando": "2026-12-28T21:09:00Z",
-   "lat": 42.16625,
-   "lon": 12.61539,
-   "da": "Roma Nord",
-   "lat2": 41.54494,
-   "lon2": 13.48605,
-   "a": "Ceprano",
-   "km": 119.8
   },
   {
    "id": "3914338a0acee2d2",
@@ -1200,6 +1198,20 @@
    "testo": "tratto chiuso causa caduta massi a Incrocio Moltrasio in direzione Incrocio Valsolda/Confine Con La Svizzera",
    "tipo": "chiusura",
    "quando": "2026-12-28T20:59:00Z"
+  },
+  {
+   "id": "b33674a6942c990d",
+   "strada": "SS33 Del Sempione",
+   "testo": "senso unico alternato causa lavori dalle 21:00 del 28 alle 04:00 del 29 dicembre 2026 tra Incrocio Villadossola e Incrocio Domodossola",
+   "tipo": "lavori",
+   "quando": "2026-12-28T20:54:00Z",
+   "lat": 46.06969,
+   "lon": 8.27778,
+   "da": "Villadossola",
+   "lat2": 46.08863,
+   "lon2": 8.28758,
+   "a": "Domodossola",
+   "km": 2.7
   },
   {
    "id": "aspi557381",
