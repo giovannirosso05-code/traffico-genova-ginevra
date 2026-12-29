@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T07:43+00:00",
+ "aggiornato": "2026-12-29T07:44+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,50 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "3e4b5d8de62e3a59",
+   "strada": "TG-SI Tangenziale Di Siena",
+   "testo": "corsia chiusa a Svincolo Porta S.Marco - SS73 Senese Aretina in direzione Svincolo SS223/SS2/SS73 Raccordo Si-Bettolle",
+   "tipo": "chiusura",
+   "quando": "2026-12-29T07:43:00Z"
+  },
+  {
+   "id": "d933144a0b4235fa",
+   "strada": "SS7 Bis Di Terra Di Lavoro",
+   "testo": "traffico rallentato causa lavori di manutenzione a Incrocio Nola A30 Ce-Sa - Sgc Nola-Domitio in direzione Incrocio Pianodardine - SS7 Via Appia",
+   "tipo": "lavori",
+   "quando": "2026-12-29T07:43:00Z"
+  },
+  {
+   "id": "565c919c15ab40a7",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 08:40 del 29 dicembre 2026 tra Allacciamento A22 Modena-Brennero e Svincolo Reggio Emilia in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-29T07:43:00Z",
+   "lat2": 44.72938,
+   "lon2": 10.62759,
+   "a": "Reggio Emilia",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "8e4918883335a3e1",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicolo fermo o in avaria dalle 08:39 del 29 dicembre 2026 tra Svincolo Genova Est e Svincolo Genova Nervi in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-29T07:43:00Z",
+   "lat": 44.43707,
+   "lon": 8.94385,
+   "da": "Genova Est",
+   "lat2": 44.39564,
+   "lon2": 9.01026,
+   "a": "Genova Nervi",
+   "km": 8.4,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
   {
    "id": "c5e8126fcb32b0ba",
    "strada": "A24 Tratto Urbano",
@@ -48,19 +92,6 @@
    "km": 9.2
   },
   {
-   "id": "565c919c15ab40a7",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 08:40 del 29 dicembre 2026 tra Allacciamento A22 Modena-Brennero e Svincolo Reggio Emilia in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-29T07:41:00Z",
-   "lat2": 44.72938,
-   "lon2": 10.62759,
-   "a": "Reggio Emilia",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "b37437b56519955a",
    "strada": "A14 Pescara-Bari",
    "testo": "perdita di carico dalle 07:47 del 29 dicembre 2026 tra Svincolo Trani e Svincolo Andria-Barletta in direzione Pescara",
@@ -83,23 +114,6 @@
    "testo": "incidente traffico rallentato a Via Litoranea",
    "tipo": "incidente",
    "quando": "2026-12-29T07:40:00Z"
-  },
-  {
-   "id": "8e4918883335a3e1",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 08:39 del 29 dicembre 2026 tra Svincolo Genova Est e Svincolo Genova Nervi in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-29T07:40:00Z",
-   "lat": 44.43707,
-   "lon": 8.94385,
-   "da": "Genova Est",
-   "lat2": 44.39564,
-   "lon2": 9.01026,
-   "a": "Genova Nervi",
-   "km": 8.4,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "0acbbad3ffe54406",
@@ -895,23 +909,6 @@
    "da": "Pianico"
   },
   {
-   "id": "fc42436c64043281",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 06:34 del 29 dicembre 2026 tra Svincolo Santa Maria Capua Vetere e Svincolo Capua in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-29T05:36:00Z",
-   "lat": 41.1059,
-   "lon": 14.25332,
-   "da": "Santa Maria Capua Vetere",
-   "lat2": 41.16377,
-   "lon2": 14.17859,
-   "a": "Capua",
-   "km": 10.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "552cd551ccbb7adc",
    "strada": "SS340 Regina",
    "testo": "tratto chiuso causa caduta massi a Incrocio Moltrasio in direzione Incrocio Valsolda/Confine Con La Svizzera",
@@ -1146,17 +1143,6 @@
    "dirlat": 45.4573421,
    "dirlon": 10.876587,
    "dir": "SS12"
-  },
-  {
-   "id": "7ac7e0c33be623e1",
-   "strada": "SS116 Randazzo - Capo D orlando",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 alle 23:59 del 31 gennaio 2027 tra Incrocio Randazzo - SS120 Dell etna E Delle Madonie e Incrocio Naso",
-   "tipo": "lavori",
-   "quando": "2026-12-28T23:31:00Z",
-   "lat2": 38.1221178,
-   "lon2": 14.7889805,
-   "a": "Naso",
-   "indicativo": true
   },
   {
    "id": "aspi557381",
