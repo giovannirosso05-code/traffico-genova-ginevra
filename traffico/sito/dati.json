@@ -1,13 +1,68 @@
 {
- "aggiornato": "2026-12-29T04:06+00:00",
+ "aggiornato": "2026-12-29T04:21+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (265 cantieri)",
+  "Autostrade (cantieri)": "ok (261 cantieri)",
   "Francia": "ok (214 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8448a8dcea657cf1",
+   "strada": "SS108 Bis Silana Di Cariati",
+   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e Incrocio Garga - SS107 Silana Crotonese",
+   "tipo": "altro",
+   "quando": "2026-12-29T04:19:00Z",
+   "lat2": 39.2846539,
+   "lon2": 16.6415301,
+   "a": "Garga - SS107 Silana Crotonese",
+   "indicativo": true
+  },
+  {
+   "id": "3d66fcb1ce8e2f4b",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "nebbia a banchi tra Svincolo Pontremoli e Svincolo Aulla",
+   "tipo": "meteo",
+   "quando": "2026-12-29T04:11:00Z",
+   "lat": 44.35359,
+   "lon": 9.89669,
+   "da": "Pontremoli",
+   "lat2": 44.2201,
+   "lon2": 9.95831,
+   "a": "Aulla",
+   "km": 18.8
+  },
+  {
+   "id": "af6684befad034d2",
+   "strada": "A13 Bologna-Padova",
+   "testo": "malore dalle 05:07 del 29 dicembre 2026 a Area di servizio Po in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-29T04:09:00Z",
+   "lat": 44.87981,
+   "lon": 11.57124,
+   "da": "Po",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "70cf3dae0c4da2d0",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "personale su strada causa lavori dalle 05:07 alle 05:52 del 29 dicembre 2026 tra Svincolo Casale Monferrato Sud e Svincolo Alessandria Sud in direzione Genova Voltri",
+   "tipo": "lavori",
+   "quando": "2026-12-29T04:08:00Z",
+   "lat": 45.12879,
+   "lon": 8.48688,
+   "da": "Casale Monferrato Sud",
+   "lat2": 44.87699,
+   "lon2": 8.57041,
+   "a": "Alessandria Sud",
+   "km": 34.5,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
   {
    "id": "529a8c909c0abd6a",
    "strada": "A1 Roma-Napoli",
@@ -75,16 +130,6 @@
    "dirlat": 43.4801189,
    "dirlon": 13.2187279,
    "dir": "Ancona"
-  },
-  {
-   "id": "2fc9278c317a4774",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "rampa di accesso chiusa causa lavori dalle 22:30 del 28 alle 05:00 del 29 dicembre 2026 a Svincolo Imola",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T04:02:00Z",
-   "lat": 44.37922,
-   "lon": 11.74643,
-   "da": "Imola"
   },
   {
    "id": "b76e53e4a6e8ad6b",
@@ -233,19 +278,6 @@
    "quando": "2026-12-29T03:39:00Z"
   },
   {
-   "id": "d6dea146b1f6da7c",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "veicolo in avaria a Svincolo Regina Margherita in direzione Allacciamento A32 Torino-Bardonecchia",
-   "tipo": "altro",
-   "quando": "2026-12-29T03:38:00Z",
-   "lat": 45.10471,
-   "lon": 7.59961,
-   "da": "Regina Margherita",
-   "dirlat": 45.078339,
-   "dirlon": 6.703205,
-   "dir": "Bardonecchia"
-  },
-  {
    "id": "cdaa0106b687c0d2",
    "strada": "SS73 Bis Di Bocca Trabaria",
    "testo": "mezzi spargisale in azione tra Incrocio S.Giustino Umbro - SS3 Bis Tiberina e 7,955 km prima di Incrocio Lamoli",
@@ -356,23 +388,6 @@
    "quando": "2026-12-29T03:23:00Z"
   },
   {
-   "id": "5bab6d69de3062d6",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 04:15 del 29 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-29T03:19:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.66408,
-   "lon2": 11.45984,
-   "a": "Incisa - Reggello",
-   "km": 19.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "0d9d537be9a78eed",
    "strada": "SS107 Silana Crotonese",
    "testo": "mezzi spargisale in azione tra 6 km dopo Incrocio Paola - SS18 Tirrena Inferiore e 17,992 km prima di Incrocio Garga - SS108 Bis Silana Di Cariati",
@@ -461,24 +476,6 @@
    "km": 50.9
   },
   {
-   "id": "ff49bd29cc4524f9",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 03:54 del 29 dicembre 2026 tra Svincolo Castel S. Giorgio e Svincolo Mercato S.Severino in direzione Salerno",
-   "tipo": "lavori",
-   "quando": "2026-12-29T02:55:00Z",
-   "lat": 40.7844003,
-   "lon": 14.6993869,
-   "da": "Castel S. Giorgio",
-   "lat2": 40.7831498,
-   "lon2": 14.7557301,
-   "a": "Mercato S.Severino",
-   "indicativo": true,
-   "km": 5.7,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
    "id": "b5a38fbdbbae99b1",
    "strada": "A1 Roma-Napoli",
    "testo": "personale su strada causa lavori dalle 03:52 del 29 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
@@ -512,24 +509,6 @@
    "testo": "mezzi spargisale in azione tra 453 m dopo Incrocio SS16 Adriatica A14dir - SS309 Diramazione Romea e 4,993 km prima di Mirabilandia",
    "tipo": "altro",
    "quando": "2026-12-29T02:33:00Z"
-  },
-  {
-   "id": "92fd38d60a837561",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 03:26 alle 04:11 del 29 dicembre 2026 tra Allacciamento Diramazione Per Ravenna e Svincolo Castel S.Pietro in direzione Bologna",
-   "tipo": "lavori",
-   "quando": "2026-12-29T02:27:00Z",
-   "lat": 44.4107202,
-   "lon": 12.1078116,
-   "da": "Per Ravenna",
-   "lat2": 43.3197151,
-   "lon2": 13.1301735,
-   "a": "Castel S.Pietro",
-   "indicativo": true,
-   "km": 175.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "6a461b764f48b9b2",
@@ -594,26 +573,6 @@
    "lat2": 44.84998,
    "lon2": 7.74906,
    "a": "Carmagnola"
-  },
-  {
-   "id": "dc0bee3539a2b869",
-   "strada": "SS647 Fondo Valle Del Biferno",
-   "testo": "incidente a Incrocio Montagano - 647d/B Fondo V. Del Biferno",
-   "tipo": "incidente",
-   "quando": "2026-12-29T02:23:00Z"
-  },
-  {
-   "id": "60a967c04becfd3f",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 03:22 del 29 dicembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Grottaminarda in direzione Canosa",
-   "tipo": "lavori",
-   "quando": "2026-12-29T02:23:00Z",
-   "lat2": 41.06379,
-   "lon2": 15.0608,
-   "a": "Grottaminarda",
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "5ca59931a49585a4",
@@ -1163,6 +1122,13 @@
    "quando": "2026-12-28T21:11:00Z"
   },
   {
+   "id": "dafac8e6c77791fb",
+   "strada": "A13 Raccordo Porto Garibaldi",
+   "testo": "mezzi spargisale in azione dalle 22:07 del 28 dicembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo Ferrara-SS 16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-28T21:09:00Z"
+  },
+  {
    "id": "3914338a0acee2d2",
    "strada": "A24 Roma-Teramo",
    "testo": "impianto di distribuzione carburante chiuso dalle 22:07 del 28 alle 06:06 del 29 dicembre 2026 a Area di servizio Valle Aterno in direzione Teramo",
@@ -1174,6 +1140,27 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
+  },
+  {
+   "id": "b8078ecb7e91a17e",
+   "strada": "A14 Diramazione Per Ravenna",
+   "testo": "mezzi spargisale in azione dalle 22:05 del 28 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
+   "tipo": "altro",
+   "quando": "2026-12-28T21:06:00Z"
+  },
+  {
+   "id": "2f92b89d68f45c73",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "mezzi spargisale in azione dalle 22:04 del 28 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Forli",
+   "tipo": "altro",
+   "quando": "2026-12-28T21:06:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro",
+   "lat2": 44.2508,
+   "lon2": 12.09554,
+   "a": "Forli",
+   "km": 70.2
   },
   {
    "id": "aspi557381",
@@ -5227,48 +5214,6 @@
    "km": 3.5
   },
   {
-   "id": "aspi756254",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Benevento - Racc. Di Benevento - Avellino Est (dal km 60.5 al km 58.1) in direzione Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 28/12 20:00 al 29/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T19:00+00:00",
-   "fine": "2026-12-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0107454504109,
-   "lon": 14.907040817602,
-   "da": "Benevento - Racc. Di Benevento - Avellino Est",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.9953065232843,
-   "lon2": 14.8976210467018,
-   "km": 2.4,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "aspi756252",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Avellino Est - Benevento - Racc. Di Benevento (dal km 57.0 al km 59.4) in direzione Canosa: corsia unica (barriera di sicurezza), limite 60 km/h · dal 28/12 20:00 al 29/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T19:00+00:00",
-   "fine": "2026-12-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.9902809661533,
-   "lon": 14.8841954692099,
-   "da": "Avellino Est - Benevento - Racc. Di Benevento",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0034413938012,
-   "lon2": 14.9038559395768,
-   "km": 2.4,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "aspi843799",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Ravenna - Allac. A14 Bologna-Taranto (dal km 4.291 al km 2.327) in direzione Autostrada Bologna-Taranto: deviazione a 1 corsia (viadotto o ponte impalcato), limite 40 km/h · dal 22/09 04:00 al 27/02 05:00",
@@ -5473,27 +5418,6 @@
    "dir": "Caserta"
   },
   {
-   "id": "aspi756238",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Benevento - Racc. Di Benevento - Grottaminarda (dal km 69.0 al km 73.3) in direzione Canosa: corsia unica (barriera di sicurezza), limite 60 km/h · dal 28/12 20:00 al 29/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T19:00+00:00",
-   "fine": "2026-12-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0727790033595,
-   "lon": 14.924261334749,
-   "da": "Benevento - Racc. Di Benevento - Grottaminarda",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0710904987681,
-   "lon2": 14.9741156325943,
-   "km": 4.3,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "aspi237921",
    "strada": "A23 Palmanova-Tarvisio (Autostrade)",
    "testo": "cantiere tra Gemona-Osoppo - Carnia (dal km 45.3 al km 48.8) in direzione Confine Di Stato: corsia unica (barriera di sicurezza), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
@@ -5513,27 +5437,6 @@
    "dirlat": 45.9263785,
    "dirlon": 9.0368772,
    "dir": "Confine Di Stato"
-  },
-  {
-   "id": "aspi756195",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Allacc. A3 Napoli-Salerno - All. Capodi. Ramo D - All. A01 (dal km 758.9 al km 757.0) in direzione Milano: corsia unica (opere in verde), limite 60 km/h · dal 28/12 20:00 al 29/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T19:00+00:00",
-   "fine": "2026-12-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.8599059493459,
-   "lon": 14.3191809712834,
-   "da": "Allacc. A3 Napoli-Salerno - All. Capodi. Ramo D - All. A01",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.8748285567246,
-   "lon2": 14.3204026230268,
-   "km": 1.9,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi464691",
@@ -5949,11 +5852,11 @@
   {
    "id": "aspi558225",
    "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Marotta-Mondolfo - Senigallia (dal km 186.0 al km 188.1) in direzione Taranto: corsia unica (pavimentazione altri lavori), limite 60 km/h · dal 28/12 17:29 al 29/12 07:30",
+   "testo": "cantiere tra Marotta-Mondolfo - Senigallia (dal km 186.0 al km 188.1) in direzione Taranto: riduzione a 2 corsie (pavimentazione altri lavori), limite 90 km/h · dal 28/12 17:29 al 29/12 07:30",
    "tipo": "lavori",
    "inizio": "2026-12-28T16:29+00:00",
    "fine": "2026-12-29T06:30+00:00",
-   "corsie": "corsia unica",
+   "corsie": "riduzione a 2 corsie",
    "lat": 43.7556915975147,
    "lon": 13.1439397343921,
    "da": "Marotta-Mondolfo - Senigallia",
@@ -6088,6 +5991,27 @@
    "dir": "Napoli"
   },
   {
+   "id": "aspi969594",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Lodi - Casalpusterlengo (dal km 29.0 al km 30.7) in direzione Napoli: riduzione a 2 corsie (ripristino a seguito incidente), limite 90 km/h · dal 29/12 08:00 al 29/12 17:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-29T07:00+00:00",
+   "fine": "2026-12-29T16:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 45.2351054488136,
+   "lon": 9.50382449525117,
+   "da": "Lodi - Casalpusterlengo",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.2283642337215,
+   "lon2": 9.51264494298231,
+   "km": 1.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
    "id": "aspi1014307",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
    "testo": "cantiere tra Allac. A10 Genova-Ventimiglia - Masone (dal km 11.6 al km 13.5) in direzione Gravellona Toce: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 27/12 23:21 al 29/12 22:00",
@@ -6107,27 +6031,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "aspi1014309",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Lavagna - Rapallo (dal km 39.8 al km 38.2) in direzione Genova: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 28/12 22:00 al 29/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T21:00+00:00",
-   "fine": "2026-12-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3240320946117,
-   "lon": 9.33365236802523,
-   "da": "Lavagna - Rapallo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.328570620242,
-   "lon2": 9.31761359182101,
-   "km": 1.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi1014283",
