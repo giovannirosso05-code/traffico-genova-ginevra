@@ -1,13 +1,102 @@
 {
- "aggiornato": "2026-12-29T02:36+00:00",
+ "aggiornato": "2026-12-29T02:51+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (286 cantieri)",
+  "Autostrade (cantieri)": "ok (284 cantieri)",
   "Francia": "ok (214 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "1f2338e150569e81",
+   "strada": "SS9 Via Emilia",
+   "testo": "traffico rallentato a Incrocio Modena - SS255 Di S.Matteo Decima in direzione Incrocio Rimini - SS16 Adriatica",
+   "tipo": "code",
+   "quando": "2026-12-29T02:45:00Z"
+  },
+  {
+   "id": "c5f63e2f84c937fa",
+   "strada": "A35 BreBeMi",
+   "testo": "nebbia tra Svincolo Chiari Est e Allacciamento Bariano",
+   "tipo": "meteo",
+   "quando": "2026-12-29T02:44:00Z",
+   "lat": 45.52222,
+   "lon": 9.96122,
+   "da": "Chiari Est",
+   "lat2": 45.5085,
+   "lon2": 9.68941,
+   "a": "Bariano",
+   "km": 25.5
+  },
+  {
+   "id": "c374fa8e94f8bbb3",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 22:40 del 28 dicembre 2026 tra Svincolo Alessandria Sud e Svincolo Arona",
+   "tipo": "altro",
+   "quando": "2026-12-29T02:42:00Z",
+   "lat": 44.87699,
+   "lon": 8.57041,
+   "da": "Alessandria Sud",
+   "lat2": 45.72778,
+   "lon2": 8.51624,
+   "a": "Arona",
+   "km": 113.6
+  },
+  {
+   "id": "afd659108da12ba2",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,654 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
+   "tipo": "altro",
+   "quando": "2026-12-29T02:41:00Z",
+   "lat": 41.644911,
+   "lon": 14.2140588,
+   "da": "Valico Del Macerone",
+   "indicativo": true
+  },
+  {
+   "id": "2dc23e901ccd3fbb",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 03:40 del 29 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-29T02:41:00Z",
+   "lat": 41.43389,
+   "lon": 13.89468,
+   "da": "San Vittore",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 26.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "ade12d80667945e3",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 03:37 del 29 dicembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Avellino Est in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-29T02:38:00Z",
+   "lat2": 40.94849,
+   "lon2": 14.83345,
+   "a": "Avellino Est",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "62e3f2adcc599f3b",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 03:37 del 29 dicembre 2026 tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
+   "tipo": "lavori",
+   "quando": "2026-12-29T02:38:00Z",
+   "lat": 40.94849,
+   "lon": 14.83345,
+   "da": "Avellino Est",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
   {
    "id": "fd060afb0b6954aa",
    "strada": "A4 Milano-Brescia",
@@ -62,33 +151,6 @@
    "lon2": 10.329,
    "a": "Brescia Est",
    "km": 18.6
-  },
-  {
-   "id": "8eaf6804076e8689",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 03:29 del 29 dicembre 2026 tra Svincolo Vercelli Est e Allacciamento A4 Torino-Trieste in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-29T02:31:00Z",
-   "lat": 45.35968,
-   "lon": 8.4837,
-   "da": "Vercelli Est",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
-   "id": "42fc0aafe873c857",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "personale su strada causa lavori dalle 03:29 alle 04:14 del 29 dicembre 2026 a Incrocio Viale Papiniano incrocio ZTL Piazza Sant Agostino",
-   "tipo": "lavori",
-   "quando": "2026-12-29T02:30:00Z"
-  },
-  {
-   "id": "42fc0aafe873c857",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "personale su strada causa lavori dalle 03:29 alle 04:14 del 29 dicembre 2026 a Incrocio Viale Papiniano incrocio ZTL Piazza Sant Agostino",
-   "tipo": "lavori",
-   "quando": "2026-12-29T02:30:00Z"
   },
   {
    "id": "89fae2c9c490576e",
@@ -215,13 +277,6 @@
    "lat2": 44.84998,
    "lon2": 7.74906,
    "a": "Carmagnola"
-  },
-  {
-   "id": "769b050598f9677c",
-   "strada": "SS9 Via Emilia",
-   "testo": "traffico rallentato tra 521 m prima di Incrocio Modena - SS255 Di S.Matteo Decima e 1,982 km dopo Incrocio Modena - SS12 dell Abetone e del Brennero in direzione Incrocio Rimini - SS16 Adriatica",
-   "tipo": "code",
-   "quando": "2026-12-29T02:23:00Z"
   },
   {
    "id": "dc0bee3539a2b869",
@@ -368,23 +423,6 @@
    "quando": "2026-12-29T01:59:00Z"
   },
   {
-   "id": "49cf7250dd618afe",
-   "strada": "SS336dir dell Aeroporto della Malpensa",
-   "testo": "veicolo in avaria a Terminal 1 - Aeroporto Malpensa in direzione Incrocio SS11 - Magenta Boffalora",
-   "tipo": "altro",
-   "quando": "2026-12-29T01:59:00Z"
-  },
-  {
-   "id": "8d18ac033359c507",
-   "strada": "A35Var BreBeMi",
-   "testo": "nebbia tra Barriera A35 - Liscate e Svincolo Vignate - Liscate",
-   "tipo": "meteo",
-   "quando": "2026-12-29T01:57:00Z",
-   "lat2": 45.47858,
-   "lon2": 9.38634,
-   "a": "Vignate - Liscate"
-  },
-  {
    "id": "37f66592f025567d",
    "strada": "A14 Bologna-Ancona",
    "testo": "veicolo fermo o in avaria dalle 02:55 del 29 dicembre 2026 tra Allacciamento A13 Bologna-Padova e Allacciamento Ramo Casalecchio in direzione autostrada Milano-Napoli",
@@ -446,23 +484,6 @@
    "indicativo": true
   },
   {
-   "id": "7d0a307dd4d77af1",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "veicolo in avaria a Svincolo Pianezza-Collegno - SS24 Del Monginevro in direzione Torino Nord - A5 To-Aosta",
-   "tipo": "altro",
-   "quando": "2026-12-29T01:45:00Z"
-  },
-  {
-   "id": "b9803bd167bf4d6e",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:40 del 28 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo SS33 Del Sempione",
-   "tipo": "altro",
-   "quando": "2026-12-29T01:44:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole"
-  },
-  {
    "id": "9507d33021e8766a",
    "strada": "SS94 Del Varco Di Pietrastretta",
    "testo": "mezzi spargisale in azione tra Incrocio Balvano Raccordo Sicignano-Potenza e Incrocio Valico Del Marmo",
@@ -488,13 +509,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "e1b4fd533a17da2e",
-   "strada": "A35 BreBeMi",
-   "testo": "nebbia tra Allacciamento SP11 (BS) e Allacciamento A58",
-   "tipo": "meteo",
-   "quando": "2026-12-29T01:40:00Z"
   },
   {
    "id": "c1ef5b754f53cd71",
@@ -526,20 +540,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "2c86118ccc9323ea",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 02:18 alle 03:03 del 29 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano",
-   "tipo": "lavori",
-   "quando": "2026-12-29T01:20:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 30.9
   },
   {
    "id": "f1fc966c3a25fc17",
@@ -645,13 +645,6 @@
    "lon2": 14.72773,
    "a": "Santa Croce",
    "km": 223.8
-  },
-  {
-   "id": "94f8db7ea85cbe7a",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 01:32 alle 02:17 del 29 dicembre 2026 tra Allacciamento A12 Genova-Rosignano e Allacciamento A10 Genova-Ventimiglia in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-29T00:33:00Z"
   },
   {
    "id": "89a38e3af7fd29e7",
@@ -794,21 +787,6 @@
    "quando": "2026-12-28T23:44:00Z"
   },
   {
-   "id": "87307db28a073d01",
-   "strada": "SS92 Dell appennino Meridionale (primo Tratto)",
-   "testo": "mezzi spargisale in azione tra 14,868 km dopo Incrocio Alianello e Incrocio Senise",
-   "tipo": "altro",
-   "quando": "2026-12-28T23:39:00Z",
-   "lat": 40.2808892,
-   "lon": 16.2489775,
-   "da": "Alianello",
-   "lat2": 40.1471732,
-   "lon2": 16.2894742,
-   "a": "Senise",
-   "indicativo": true,
-   "km": 18.3
-  },
-  {
    "id": "c96cbf0357a60cca",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "problemi in area di servizio dalle 00:38 alle 06:00 del 29 dicembre 2026 a Area di servizio Astroni in direzione Pozzuoli",
@@ -901,23 +879,6 @@
    "lat2": 45.64841,
    "lon2": 12.31645,
    "a": "Treviso Sud"
-  },
-  {
-   "id": "b724f0c45c57fc22",
-   "strada": "SS9 Via Emilia",
-   "testo": "mezzi spargisale in azione tra 895 m dopo Incrocio Inizio Variante Di Lavino e 17,5 km prima di Incrocio Rubiera",
-   "tipo": "altro",
-   "quando": "2026-12-28T22:59:00Z",
-   "lat2": 44.56069,
-   "lon2": 10.76526,
-   "a": "Rubiera"
-  },
-  {
-   "id": "47141d80721ef083",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "mezzi spargisale in azione tra 13,172 km dopo Incrocio Modena - SS623 e 2,574 km prima di Incrocio Poggio Rusco - SS496 Virgiliana",
-   "tipo": "altro",
-   "quando": "2026-12-28T22:55:00Z"
   },
   {
    "id": "91a7451654b512d7",
@@ -1079,28 +1040,11 @@
    "a": "Bologna San Lazzaro"
   },
   {
-   "id": "98a393d6e4801431",
-   "strada": "A26 Diramazione Stroppiana-Santhia",
-   "testo": "mezzi spargisale in azione dalle 22:41 del 28 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A4 Torino-Trieste/Raccordo A4-A5",
-   "tipo": "altro",
-   "quando": "2026-12-28T21:43:00Z"
-  },
-  {
    "id": "836b528553e3dd74",
    "strada": "A26 Diramazione Predosa-Bettole",
    "testo": "mezzi spargisale in azione dalle 22:41 del 28 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
    "tipo": "altro",
    "quando": "2026-12-28T21:42:00Z"
-  },
-  {
-   "id": "02fb36b602945ba6",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 22:40 del 28 dicembre 2026 tra Svincolo Sesto Calende-Vergiate e Allacciamento A26 Ge Voltri-Gravellona T.",
-   "tipo": "altro",
-   "quando": "2026-12-28T21:42:00Z",
-   "lat": 45.71817,
-   "lon": 8.66785,
-   "da": "Sesto Calende-Vergiate"
   },
   {
    "id": "b0ec9f89c706f5da",
@@ -1157,6 +1101,13 @@
    "quando": "2026-12-28T21:11:00Z"
   },
   {
+   "id": "dafac8e6c77791fb",
+   "strada": "A13 Raccordo Porto Garibaldi",
+   "testo": "mezzi spargisale in azione dalle 22:07 del 28 dicembre 2026 tra Svincolo A13 Bologna-Padova e Svincolo Ferrara-SS 16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-28T21:09:00Z"
+  },
+  {
    "id": "3914338a0acee2d2",
    "strada": "A24 Roma-Teramo",
    "testo": "impianto di distribuzione carburante chiuso dalle 22:07 del 28 alle 06:06 del 29 dicembre 2026 a Area di servizio Valle Aterno in direzione Teramo",
@@ -1168,6 +1119,104 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
+  },
+  {
+   "id": "069e2a596dc90609",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "problemi in area di servizio dalle 22:07 del 28 alle 06:00 del 29 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-28T21:08:00Z",
+   "lat": 40.9015,
+   "lon": 14.36915,
+   "da": "Vesuvio",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "069e2a596dc90609",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "problemi in area di servizio dalle 22:07 del 28 alle 06:00 del 29 dicembre 2026 a Area di servizio Vesuvio in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2026-12-28T21:08:00Z",
+   "lat": 40.9015,
+   "lon": 14.36915,
+   "da": "Vesuvio",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "b8078ecb7e91a17e",
+   "strada": "A14 Diramazione Per Ravenna",
+   "testo": "mezzi spargisale in azione dalle 22:05 del 28 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
+   "tipo": "altro",
+   "quando": "2026-12-28T21:06:00Z"
+  },
+  {
+   "id": "2f92b89d68f45c73",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "mezzi spargisale in azione dalle 22:04 del 28 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Forli",
+   "tipo": "altro",
+   "quando": "2026-12-28T21:06:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro",
+   "lat2": 44.2508,
+   "lon2": 12.09554,
+   "a": "Forli",
+   "km": 70.2
+  },
+  {
+   "id": "37cf7d98efb78768",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "rampa di accesso chiusa causa lavori dalle 22:03 del 28 alle 05:00 del 29 dicembre 2026 a Svincolo Vallata in direzione Canosa",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T21:05:00Z",
+   "lat": 41.06067,
+   "lon": 15.28744,
+   "da": "Vallata",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "668a2828780d3bb4",
+   "strada": "A13 Raccordo Tangenziale Di Bologna",
+   "testo": "mezzi spargisale in azione dalle 22:02 del 28 dicembre 2026 tra Svincolo TNG Di Bologna e Svincolo Bologna Arcoveggio-A13 Bo-Pd",
+   "tipo": "altro",
+   "quando": "2026-12-28T21:04:00Z"
+  },
+  {
+   "id": "f3a1e13399d7d6d9",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "tratto chiuso causa lavori dalle 22:00 del 28 alle 05:30 del 29 dicembre 2026 tra Svincolo Genova Voltri e Svincolo Genova Aeroporto in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-28T21:03:00Z",
+   "lat": 44.40726,
+   "lon": 8.9338624,
+   "da": "Genova Voltri",
+   "lat2": 44.42433,
+   "lon2": 8.86752,
+   "a": "Genova Aeroporto",
+   "indicativo": true,
+   "km": 6.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "69ce224a1b99b07e",
+   "strada": "A14 Ramo Casalecchio",
+   "testo": "mezzi spargisale in azione dalle 22:01 del 28 dicembre 2026 tra Svincolo Bologna Casalecchio e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-28T21:03:00Z",
+   "lat": 44.48958,
+   "lon": 11.26905,
+   "da": "Bologna Casalecchio",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi557381",
@@ -5425,48 +5474,6 @@
    "dir": "Canosa"
   },
   {
-   "id": "aspi1014106",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Allac. Diram. Predosa-Bettole - Ovada (dal km 33.8 al km 30.6) in direzione Genova Voltri: riduzione a 2 corsie (pavimentazione rappezzo), limite 90 km/h · dal 28/12 21:00 al 29/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T20:00+00:00",
-   "fine": "2026-12-29T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.6627316827677,
-   "lon": 8.65892945818472,
-   "da": "Allac. Diram. Predosa-Bettole - Ovada",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.6349920159016,
-   "lon2": 8.66284038336862,
-   "km": 3.2,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
-  },
-  {
-   "id": "aspi1014108",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Allac. Diram. Predosa-Bettole - Ovada (dal km 33.3 al km 30.6) in direzione Genova Voltri: corsia unica (pavimentazione rappezzo), limite 60 km/h · dal 28/12 22:00 al 29/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T21:00+00:00",
-   "fine": "2026-12-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.6566287613895,
-   "lon": 8.65928481015157,
-   "da": "Allac. Diram. Predosa-Bettole - Ovada",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.6349920159016,
-   "lon2": 8.66284038336862,
-   "km": 2.7,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
-  },
-  {
    "id": "aspi756064",
    "strada": "A16 Napoli-Canosa (Autostrade)",
    "testo": "cantiere tra Baiano - Avellino Ovest (dal km 36.0 al km 39.5) in direzione Canosa: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 29/12 06:00 al 29/12 15:00",
@@ -6412,6 +6419,27 @@
    "dir": "Torino"
   },
   {
+   "id": "aspi1014307",
+   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
+   "testo": "cantiere tra Allac. A10 Genova-Ventimiglia - Masone (dal km 11.6 al km 13.5) in direzione Gravellona Toce: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 27/12 23:21 al 29/12 22:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-27T22:21+00:00",
+   "fine": "2026-12-29T21:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.494958438808,
+   "lon": 8.72977973151778,
+   "da": "Allac. A10 Genova-Ventimiglia - Masone",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.5006980281032,
+   "lon2": 8.70821345608039,
+   "km": 1.9,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
    "id": "aspi1014309",
    "strada": "A12 Genova-Roma (Autostrade)",
    "testo": "cantiere tra Lavagna - Rapallo (dal km 39.8 al km 38.2) in direzione Genova: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 28/12 22:00 al 29/12 06:00",
@@ -6590,27 +6618,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi561471",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Chiusi-Chianciano - Fabro (dal km 414.5 al km 415.8) in direzione Napoli: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 28/12 20:00 al 29/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T19:00+00:00",
-   "fine": "2026-12-29T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.9713789887606,
-   "lon": 11.9350788791093,
-   "da": "Chiusi-Chianciano - Fabro",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.9658426464011,
-   "lon2": 11.9393774228467,
-   "km": 1.3,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi1013467",
