@@ -1,13 +1,67 @@
 {
- "aggiornato": "2026-12-28T23:51+00:00",
+ "aggiornato": "2026-12-29T00:06+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (284 cantieri)",
+  "Autostrade (cantieri)": "ok (285 cantieri)",
   "Francia": "ok (218 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "72d467e7fecef89b",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 4,137 km dopo Incrocio Casello L aquila Ovest A24 Rm-Te - SS80 e 592 m prima di Incrocio Navelli - SS153 Della Valle Del Tirino",
+   "tipo": "altro",
+   "quando": "2026-12-29T00:01:00Z",
+   "lat2": 42.2422111,
+   "lon2": 13.7370477,
+   "a": "Navelli - SS153 Della Valle Del Tirino"
+  },
+  {
+   "id": "13895d6f531ff599",
+   "strada": "A25 Torano-Pescara",
+   "testo": "mezzi spargisale in azione dalle 23:28 del 28 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Chieti-Pescara-Raccordo Ch-Pe",
+   "tipo": "altro",
+   "quando": "2026-12-28T23:59:00Z",
+   "lat2": 42.4280234,
+   "lon2": 14.1766397,
+   "a": "Chieti-Pescara-Raccordo Ch-Pe",
+   "indicativo": true
+  },
+  {
+   "id": "2fc5dd8fd4f968a7",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 00:57 del 29 dicembre 2026 tra Svincolo Avellino Ovest e Svincolo Benevento - Raccordo Di Benevento in direzione Canosa",
+   "tipo": "lavori",
+   "quando": "2026-12-28T23:58:00Z",
+   "lat": 40.91423,
+   "lon": 14.74741,
+   "da": "Avellino Ovest",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "e852afe095843600",
+   "strada": "SS121 Catanese",
+   "testo": "traffico rallentato causa incidente a Incrocio Casello Villabate A19 Pa-Ct - Tangenziale Di Pa in direzione Incrocio Casello Villabate A19 Pa-Ct - Tangenziale Di Pa",
+   "tipo": "incidente",
+   "quando": "2026-12-28T23:57:00Z"
+  },
+  {
+   "id": "afcede5d4b0a4ceb",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 00:52 alle 01:37 del 29 dicembre 2026 tra Svincolo Cerignola Est e Allacciamento A16 Napoli-Canosa in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-28T23:53:00Z",
+   "lat": 41.3248,
+   "lon": 15.893,
+   "da": "Cerignola Est",
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
   {
    "id": "ff0352d70b804c32",
    "strada": "A14 Ancona-Pescara",
@@ -187,23 +241,6 @@
    "dirlat": 40.4194416,
    "dirlon": 15.3106085,
    "dir": "Salerno"
-  },
-  {
-   "id": "300ba2cdc09b16a2",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicolo fermo o in avaria dalle 00:31 del 29 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo Lastra A Signa in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-28T23:32:00Z",
-   "lat": 43.77747,
-   "lon": 11.16126,
-   "da": "Firenze Scandicci",
-   "lat2": 43.7694,
-   "lon2": 11.1266,
-   "a": "Lastra A Signa",
-   "km": 3.5,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "8283a9010157e555",
@@ -443,23 +480,6 @@
    "a": "Martincelli"
   },
   {
-   "id": "11cdce00a4ee31d4",
-   "strada": "A1 Diramazione Roma Nord",
-   "testo": "pedoni dalle 23:43 del 28 dicembre 2026 tra Svincolo Castelnuovo di Porto e Svincolo Settebagni in direzione G.r.a.",
-   "tipo": "altro",
-   "quando": "2026-12-28T22:45:00Z",
-   "lat": 42.0931,
-   "lon": 12.5725,
-   "da": "Castelnuovo di Porto",
-   "lat2": 42.01824,
-   "lon2": 12.52988,
-   "a": "Settebagni",
-   "km": 10.8,
-   "dirlat": 41.8577092,
-   "dirlon": 12.3767694,
-   "dir": "G.r.a"
-  },
-  {
    "id": "4c3b95cd68220687",
    "strada": "TG-PV Tangenziale Di Pavia",
    "testo": "nebbia a banchi tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
@@ -504,16 +524,6 @@
    "lon2": 13.28013,
    "a": "Valle Del Salto",
    "km": 24.7
-  },
-  {
-   "id": "0e1dff3d04b4627e",
-   "strada": "A25 Torano-Pescara",
-   "testo": "mezzi spargisale in azione dalle 23:28 del 28 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Svincolo Sulmona-Pratola Peligna",
-   "tipo": "altro",
-   "quando": "2026-12-28T22:29:00Z",
-   "lat2": 42.10791,
-   "lon2": 13.86504,
-   "a": "Sulmona-Pratola Peligna"
   },
   {
    "id": "f55e61c84484725f",
@@ -1191,20 +1201,6 @@
    "testo": "corsia chiusa tra 186 m dopo Svincolo Perugia Stadio-Madonna Alta e 167 m prima di Svincolo Perugia Staz.-San Faustino in direzione Perugia",
    "tipo": "chiusura",
    "quando": "2026-12-28T20:47:00Z"
-  },
-  {
-   "id": "2ab0aa4ce4abdea5",
-   "strada": "SS32dir Diramazione Ticinese",
-   "testo": "mezzi spargisale in azione tra Incrocio Campagnola - SS32 Ticinese e Incrocio Borgomanero - SS142 Biellese",
-   "tipo": "altro",
-   "quando": "2026-12-28T20:47:00Z"
-  },
-  {
-   "id": "259a003a93268fa7",
-   "strada": "SS142 Biellese",
-   "testo": "mezzi spargisale in azione tra 815 m dopo Incrocio Cureggio e 2,467 km prima di Incrocio Oleggio Castello",
-   "tipo": "altro",
-   "quando": "2026-12-28T20:45:00Z"
   },
   {
    "id": "29531a83d8d9312a",
@@ -5198,6 +5194,27 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
+  },
+  {
+   "id": "aspi338989",
+   "strada": "A14 Bologna-Taranto (Autostrade)",
+   "testo": "cantiere tra Cerignola Est - Allac. A16 Napoli-Canosa (dal km 601.6 al km 602.2) in direzione Taranto: corsia unica (segnaletica verticale), limite 60 km/h · dal 28/12 20:00 al 29/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-28T19:00+00:00",
+   "fine": "2026-12-29T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 41.2538684278054,
+   "lon": 16.0122654181931,
+   "da": "Cerignola Est - Allac. A16 Napoli-Canosa",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 41.2515039297279,
+   "lon2": 16.0148117530531,
+   "km": 0.6,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
   },
   {
    "id": "aspi496895",
