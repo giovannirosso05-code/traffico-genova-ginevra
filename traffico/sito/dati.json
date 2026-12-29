@@ -1,13 +1,85 @@
 {
- "aggiornato": "2026-12-29T05:51+00:00",
+ "aggiornato": "2026-12-29T06:06+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (99 eventi)",
-  "Autostrade (cantieri)": "ok (252 cantieri)",
+  "Autostrade (cantieri)": "ok (249 cantieri)",
   "Francia": "ok (215 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9d2c62487484c855",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 07:04 del 29 dicembre 2026 tra Svincolo Ancona Sud e Svincolo Ancona Nord in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-29T06:06:00Z",
+   "lat": 43.52877,
+   "lon": 13.50989,
+   "da": "Ancona Sud",
+   "lat2": 43.5952,
+   "lon2": 13.45418,
+   "a": "Ancona Nord",
+   "km": 10.4,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "1c8d853e92ceb474",
+   "strada": "SS78 Picena",
+   "testo": "mezzi spargisale in azione tra Incrocio Sforzacosta - SS77 Della Val Di Chienti e 2,728 km prima di Incrocio Valico Di Rustici",
+   "tipo": "altro",
+   "quando": "2026-12-29T06:05:00Z",
+   "lat": 43.2419255,
+   "lon": 13.4142211,
+   "da": "Sforzacosta - SS77 Della Val Di Chienti"
+  },
+  {
+   "id": "9e4e081385affc3b",
+   "strada": "SS47 Della Valsugana",
+   "testo": "mezzi spargisale in azione tra 76 m dopo Incrocio Rosa - Raccordo Bassano-Thiene e Incrocio Martincelli",
+   "tipo": "altro",
+   "quando": "2026-12-29T06:01:00Z",
+   "lat2": 45.98222,
+   "lon2": 11.67696,
+   "a": "Martincelli"
+  },
+  {
+   "id": "364d87cd6b5af6cd",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 06:39 del 29 dicembre 2026 tra Allacciamento Diramazione Stroppiana-Santhia e Svincolo Vercelli Est in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-29T06:00:00Z",
+   "lat": 45.2544918,
+   "lon": 8.443617,
+   "da": "Stroppiana-Santhia",
+   "lat2": 45.35968,
+   "lon2": 8.4837,
+   "a": "Vercelli Est",
+   "indicativo": true,
+   "km": 14.5,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "9fca9e56c685ec47",
+   "strada": "Bologna Via Po",
+   "testo": "incidente a Via Emilia Levante",
+   "tipo": "incidente",
+   "quando": "2026-12-29T06:00:00Z"
+  },
+  {
+   "id": "b9a060e222b4c810",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "tratto chiuso causa incidente a Incrocio Pianico",
+   "tipo": "chiusura",
+   "quando": "2026-12-29T05:57:00Z",
+   "lat": 45.805,
+   "lon": 10.0239,
+   "da": "Pianico"
+  },
   {
    "id": "49012283084724e4",
    "strada": "A11 Firenze-Pisa",
@@ -26,19 +98,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "c67c89cfe857b6f7",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "animali sulla strada dalle 06:46 del 29 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Palma Campania in direzione Salerno",
-   "tipo": "altro",
-   "quando": "2026-12-29T05:47:00Z",
-   "lat2": 40.8455,
-   "lon2": 14.54639,
-   "a": "Palma Campania",
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
    "id": "631e8d731b4a3d88",
    "strada": "A13 Bologna-Padova",
    "testo": "nebbia a banchi dalle 00:43 del 29 dicembre 2026 tra Svincolo Monselice e Allacciamento A4 Torino-Trieste",
@@ -47,24 +106,6 @@
    "lat": 45.23592,
    "lon": 11.77464,
    "da": "Monselice"
-  },
-  {
-   "id": "364d87cd6b5af6cd",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 06:39 del 29 dicembre 2026 tra Allacciamento Diramazione Stroppiana-Santhia e Svincolo Vercelli Est in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2026-12-29T05:41:00Z",
-   "lat": 45.2544918,
-   "lon": 8.443617,
-   "da": "Stroppiana-Santhia",
-   "lat2": 45.35968,
-   "lon2": 8.4837,
-   "a": "Vercelli Est",
-   "indicativo": true,
-   "km": 14.5,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "e8d4c3f07e7da909",
@@ -92,19 +133,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "47387416cbe25839",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 06:35 alle 07:20 del 29 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Cerignola Est in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2026-12-29T05:36:00Z",
-   "lat2": 41.3248,
-   "lon2": 15.893,
-   "a": "Cerignola Est",
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "8809cf34fce5134f",
@@ -241,16 +269,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "b9a060e222b4c810",
-   "strada": "SS42 Del Tonale E Della Mendola",
-   "testo": "tratto chiuso causa incidente a Incrocio Pianico",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T05:13:00Z",
-   "lat": 45.805,
-   "lon": 10.0239,
-   "da": "Pianico"
-  },
-  {
    "id": "e7069cc9fd1265b6",
    "strada": "SS51 Di Alemagna",
    "testo": "mezzi spargisale in azione tra 1,048 km dopo Incrocio Sella Fadaldo - SS422 Diramazione Alpago E Cansiglio e 1,445 km prima di Incrocio Variante Di Ospitale Di Cadore",
@@ -281,19 +299,6 @@
    "testo": "divieto di circolazione dei mezzi pesanti dalle 10:00 del 29 dicembre 2025 alle 10:00 del 15 gennaio 2027 a Incrocio Ceggia",
    "tipo": "altro",
    "quando": "2026-12-29T05:08:00Z"
-  },
-  {
-   "id": "307ad24f7f7d2825",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "personale su strada causa lavori dalle 06:03 alle 06:48 del 29 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Arenzano in direzione Ventimiglia",
-   "tipo": "lavori",
-   "quando": "2026-12-29T05:05:00Z",
-   "lat2": 44.40006,
-   "lon2": 8.66522,
-   "a": "Arenzano",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "d4d22d613e4c1030",
@@ -345,23 +350,6 @@
    "km": 23.3
   },
   {
-   "id": "12db31bea2cb3d84",
-   "strada": "A25 Torano-Pescara",
-   "testo": "personale su strada dalle 05:45 del 29 dicembre 2026 tra Svincolo Celano e Svincolo Avezzano in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-29T04:47:00Z",
-   "lat": 42.06133,
-   "lon": 13.55816,
-   "da": "Celano",
-   "lat2": 42.05786,
-   "lon2": 13.41163,
-   "a": "Avezzano",
-   "km": 14.5,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "83cb1e003bdf2e69",
    "strada": "SS2 Via Cassia",
    "testo": "corsia chiusa causa incidente a Incrocio Sutri in direzione Incrocio Via Flaminia",
@@ -380,39 +368,11 @@
    "quando": "2026-12-29T04:43:00Z"
   },
   {
-   "id": "dcf23a0a8f528f13",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa lavori dalle 05:42 del 29 dicembre 2026 tra Svincolo Baiano e Svincolo Avellino Ovest in direzione Canosa",
-   "tipo": "lavori",
-   "quando": "2026-12-29T04:43:00Z",
-   "lat": 40.94132,
-   "lon": 14.6156,
-   "da": "Baiano",
-   "lat2": 40.91423,
-   "lon2": 14.74741,
-   "a": "Avellino Ovest",
-   "km": 13.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "e9d552d7fbf6cf14",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "mezzi spargisale in azione tra 2,572 km dopo Incrocio Valico Dell abetone e Incrocio Pievepelago - SS324 Passo Delle Radici",
    "tipo": "altro",
    "quando": "2026-12-29T04:39:00Z"
-  },
-  {
-   "id": "5b90ef6d89742b8f",
-   "strada": "SS257 Apecchiese",
-   "testo": "mezzi spargisale in azione tra Incrocio Valico Di Bocca Serriola e Incrocio Acqualagna - SS3 Flaminia",
-   "tipo": "altro",
-   "quando": "2026-12-29T04:37:00Z",
-   "lat2": 43.6359898,
-   "lon2": 12.6876083,
-   "a": "Acqualagna - SS3 Flaminia",
-   "indicativo": true
   },
   {
    "id": "cbfcc66af9d99602",
@@ -561,21 +521,6 @@
    "indicativo": true
   },
   {
-   "id": "58a47970fff441d3",
-   "strada": "SS64 Porrettana",
-   "testo": "mezzi spargisale in azione tra Incrocio Pistoia e 132 m prima di Incrocio Ponte Della Venturina - SS632 Pracchia",
-   "tipo": "altro",
-   "quando": "2026-12-29T03:07:00Z",
-   "lat": 43.91443,
-   "lon": 10.91479,
-   "da": "Pistoia",
-   "lat2": 44.1285958,
-   "lon2": 10.9907273,
-   "a": "Ponte Della Venturina - SS632 Pracchia",
-   "indicativo": true,
-   "km": 29.5
-  },
-  {
    "id": "1796ac3d9c28c1be",
    "strada": "A7 Milano-Genova",
    "testo": "nebbia tra Svincolo Milano e Svincolo Gropello Cairoli",
@@ -602,23 +547,6 @@
    "lon2": 15.56694,
    "a": "Foggia",
    "km": 50.9
-  },
-  {
-   "id": "b5a38fbdbbae99b1",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 03:52 del 29 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-29T02:53:00Z",
-   "lat": 41.43389,
-   "lon": 13.89468,
-   "da": "San Vittore",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 26.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "afd659108da12ba2",
@@ -650,20 +578,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "ac0e3b9af8bfbc69",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa rimozione ostacolo dalle 03:23 del 29 dicembre 2026 tra Allacciamento A13 Bologna-Padova e Allacciamento Ramo Casalecchio in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-29T02:24:00Z",
-   "lat2": 44.5106595,
-   "lon2": 11.2761027,
-   "a": "Ramo Casalecchio",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "996fe384ed0f5a3d",
@@ -1125,6 +1039,47 @@
    "lon": 9.1491275,
    "da": "San Bartolomeo Val Cavargna",
    "indicativo": true
+  },
+  {
+   "id": "f5024a36b847efc4",
+   "strada": "LS/SP140 Sauders",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 25 alle 23:59 del 29 gennaio 2027 a Sauders",
+   "tipo": "lavori",
+   "quando": "2026-12-28T12:27:00Z"
+  },
+  {
+   "id": "b50a7cd33b407a34",
+   "strada": "SS16 Adriatica",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 7 gennaio 2027 alle 17:00 del 31 marzo 2027 tra Incrocio Ripalta - SP41bis e Incrocio Torre Mozza",
+   "tipo": "lavori",
+   "quando": "2026-12-28T11:44:00Z"
+  },
+  {
+   "id": "fd0bbd02c4230d68",
+   "strada": "SS89 Garganica",
+   "testo": "riduzione di carreggiata causa lavori dalle 06:00 del 16 luglio 2026 alle 19:00 del 31 gennaio 2027 tra Incrocio Manfredonia e Incrocio Masseria Pariti - SS159 Delle Saline",
+   "tipo": "lavori",
+   "quando": "2026-12-28T11:37:00Z",
+   "lat": 41.48876,
+   "lon": 15.57111,
+   "da": "Manfredonia"
+  },
+  {
+   "id": "c74bfe009c1639c9",
+   "strada": "SS89 Garganica",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 9 novembre 2026 alle 18:00 del 31 gennaio 2027 tra Incrocio Segheria Il Mandrione e Incrocio Valico Del Lupo",
+   "tipo": "lavori",
+   "quando": "2026-12-28T11:35:00Z"
+  },
+  {
+   "id": "6011f79040495257",
+   "strada": "SS106 Jonica",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 18:00 del 28 alle 08:00 del 29 dicembre 2026 a Incrocio Taranto",
+   "tipo": "lavori",
+   "quando": "2026-12-28T11:32:00Z",
+   "lat": 41.08916,
+   "lon": 16.88852,
+   "da": "Taranto"
   },
   {
    "id": "aspi557381",
@@ -5238,27 +5193,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi756222",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Grottaminarda - Lacedonia (dal km 104.0 al km 106.2) in direzione Canosa: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0602247059256,
-   "lon": 15.2881977753606,
-   "da": "Grottaminarda - Lacedonia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0636563524729,
-   "lon2": 15.3111779631226,
-   "km": 2.2,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "aspi1001166",
    "strada": "A10 Genova-Ventimiglia (Autostrade)",
    "testo": "cantiere tra Allac. A26 Ge Pra'-Gravellona T. in direzione Genova: corsia unica (barriera di sicurezza), limite 60 km/h · dal 20/10 22:00 al 31/03 06:00",
@@ -5547,27 +5481,6 @@
    "dir": "Canosa"
   },
   {
-   "id": "aspi497025",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Attigliano - Orvieto (dal km 458.1 al km 454.0) in direzione Milano: corsia unica (pavimentazione rappezzo), limite 60 km/h · dal 28/12 21:00 al 29/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T20:00+00:00",
-   "fine": "2026-12-29T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.6813784946047,
-   "lon": 12.2112465001694,
-   "da": "Attigliano - Orvieto",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.7005614466233,
-   "lon2": 12.1773497816064,
-   "km": 4.1,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi528659",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Loc.Aglio Km 255 - Roncobilaccio (dal km 245.8 al km 243.4) in direzione Milano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 10/01/2025 16:56 al 20/01 23:00",
@@ -5628,27 +5541,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi756218",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Grottaminarda - Lacedonia (dal km 104.0 al km 106.2) in direzione Canosa: deviazione a 1 corsia (viadotto o ponte giunti), limite 40 km/h · dal 28/12 20:00 al 29/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T19:00+00:00",
-   "fine": "2026-12-29T06:00+00:00",
-   "corsie": "deviazione a 1 corsia",
-   "lat": 41.0602247059256,
-   "lon": 15.2881977753606,
-   "da": "Grottaminarda - Lacedonia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0636563524729,
-   "lon2": 15.3111779631226,
-   "km": 2.2,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "aspi967928",
    "strada": "A8 Milano-Varese (Autostrade)",
    "testo": "cantiere tra Barriera Di Gallarate Nord - Allacciamento A8/A36 (dal km 31.0 al km 28.0) in direzione Milano: riduzione a 2 corsie (barriera antirumore), limite 90 km/h · dal 29/09 20:36 al 30/06/2027 23:59",
@@ -5707,6 +5599,27 @@
    "lat2": 40.937435362829,
    "lon2": 14.5463369299552,
    "km": 2.1,
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "aspi756291",
+   "strada": "A16 Napoli-Canosa (Autostrade)",
+   "testo": "cantiere tra Grottaminarda - Lacedonia (dal km 104.0 al km 106.2) in direzione Canosa: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 29/12 06:06 al 29/12 18:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-29T05:06+00:00",
+   "fine": "2026-12-29T17:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 41.0602247059256,
+   "lon": 15.2881977753606,
+   "da": "Grottaminarda - Lacedonia",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 41.0636563524729,
+   "lon2": 15.3111779631226,
+   "km": 2.2,
    "dirlat": 44.5535604,
    "dirlon": 10.4119138,
    "dir": "Canosa"
@@ -6010,27 +5923,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi75621800",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Lacedonia - Grottaminarda (dal km 106.15 al km 105.45) in direzione Napoli: corsia unica (viadotto o ponte giunti), limite 40 km/h · dal 28/12 20:00 al 29/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-28T19:00+00:00",
-   "fine": "2026-12-29T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0639907608565,
-   "lon": 15.3116393365051,
-   "da": "Lacedonia - Grottaminarda",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0619984679807,
-   "lon2": 15.3053659117434,
-   "km": 0.7,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi100527300",
