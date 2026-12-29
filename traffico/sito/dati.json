@@ -1,32 +1,370 @@
 {
- "aggiornato": "2026-12-29T15:44+00:00",
+ "aggiornato": "2026-12-29T15:59+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (225 cantieri)",
+  "Autostrade (cantieri)": "ok (224 cantieri)",
   "Francia": "ok (287 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "7ade1c08a0a133d4",
-   "strada": "SS19 Delle Calabrie",
-   "testo": "lavori di manutenzione tra 6,041 km prima di Incrocio Pratora e 1,213 km dopo Incrocio Tiriolo in direzione Incrocio Battipaglia - SS18 Tirrena Inferiore",
+   "id": "fdfd5782c9d22647",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 16:57 del 29 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:58:00Z",
+   "lat": 41.43389,
+   "lon": 13.89468,
+   "da": "San Vittore",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 26.0,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "aeb70b5e87ee883a",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "veicolo fermo o in avaria dalle 16:55 del 29 dicembre 2026 tra Svincolo Firenze Viadotto Indiano e Svincolo A1 Firenze Scandicci in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:57:00Z"
+  },
+  {
+   "id": "3798d6efc4b1f42f",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 16:55 del 29 dicembre 2026 tra Svincolo Grottammare e Svincolo Pedaso in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:57:00Z",
+   "lat": 42.9823,
+   "lon": 13.8621,
+   "da": "Grottammare",
+   "lat2": 43.0948,
+   "lon2": 13.83754,
+   "a": "Pedaso",
+   "km": 15.2,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "e8e0fd7ed46c68c1",
+   "strada": "A4 Milano-Brescia",
+   "testo": "code causa traffico intenso dalle 16:54 del 29 dicembre 2026 a Svincolo Bergamo in direzione da Milano",
+   "tipo": "code",
+   "quando": "2026-12-29T15:56:00Z",
+   "lat": 45.73836,
+   "lon": 9.75989,
+   "da": "Bergamo",
+   "dirlat": 45.4641669,
+   "dirlon": 9.1916121,
+   "dir": "da Milano"
+  },
+  {
+   "id": "a63b8af271e6f15a",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "tratto chiuso causa lavori dalle 22:00 del 13 alle 06:00 del 14 gennaio 2027 a Svincolo La Spezia Porto est -Via Valdilocchi-Interc.Lerici in direzione La Spezia",
+   "tipo": "chiusura",
+   "quando": "2026-12-29T15:56:00Z"
+  },
+  {
+   "id": "81d01d0addd62853",
+   "strada": "SP130(CN) SP3-Grinzane Cavour-Roddino",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 28 dicembre 2026 alle 18:00 del 30 gennaio 2027 tra Incrocio SP3-Grinzane Cavour e Incrocio Marengo",
    "tipo": "lavori",
-   "quando": "2026-12-29T15:43:00Z"
+   "quando": "2026-12-29T15:56:00Z",
+   "lat2": 44.80254,
+   "lon2": 8.753,
+   "a": "Marengo"
+  },
+  {
+   "id": "e977f86241a0bb89",
+   "strada": "SP58(CN) Cherasco-Novello",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 7 gennaio alle 23:59 del 12 marzo 2027 tra Incrocio Diramazione per Rivalta e Verduno e Incrocio Diramazione La Morra-Annunziata",
+   "tipo": "lavori",
+   "quando": "2026-12-29T15:55:00Z"
+  },
+  {
+   "id": "a569a6bfa16c5e59",
+   "strada": "SS196dir Diramazione Di Villacidro",
+   "testo": "traffico rallentato causa incidente a Incrocio Serramanna",
+   "tipo": "incidente",
+   "quando": "2026-12-29T15:55:00Z",
+   "lat": 39.44229,
+   "lon": 9.00741,
+   "da": "Serramanna"
+  },
+  {
+   "id": "0f7db12720f27dea",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 16:51 del 29 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:55:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro",
+   "lat2": 43.3197151,
+   "lon2": 13.1301735,
+   "a": "Castel S.Pietro",
+   "indicativo": true,
+   "km": 225.0,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "e2c9bef8c7e7e354",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "veicolo in panne tra Svincolo Sesto S.Giovanni (Diramazione Nord) e Svincolo Sesto S.Giovanni Sud: Cologno M. in direzione Allacciamento Tangenziale Est Di Milano",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:55:00Z"
+  },
+  {
+   "id": "b742ba53199d8ce1",
+   "strada": "Vicenza Viale Camisano",
+   "testo": "manifestazione a Via Aldo Moro",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:55:00Z"
+  },
+  {
+   "id": "56209fabef7e8373",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "perdita di carico causa perdita accidentale dalle 16:52 del 29 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:54:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro",
+   "lat2": 43.3197151,
+   "lon2": 13.1301735,
+   "a": "Castel S.Pietro",
+   "indicativo": true,
+   "km": 225.0,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "c9802e4a68b6185c",
+   "strada": "SR17BIS Strada Regionale 17 bis",
+   "testo": "tratto chiuso causa misure di sicurezza dalle 07:00 del 29 dicembre 2026 tra SP602 e Via I Maggio",
+   "tipo": "chiusura",
+   "quando": "2026-12-29T15:54:00Z",
+   "lat2": 43.0370901,
+   "lon2": 12.3971107,
+   "a": "Via I Maggio",
+   "indicativo": true
+  },
+  {
+   "id": "737ac2abb628b6f7",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia tra Svincolo Castel S.Giovanni e Allacciamento A1-A21 Brescia",
+   "tipo": "meteo",
+   "quando": "2026-12-29T15:53:00Z",
+   "lat": 45.0590671,
+   "lon": 9.4341783,
+   "da": "Castel S.Giovanni",
+   "indicativo": true
+  },
+  {
+   "id": "a6441f684c2a7b11",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "code a tratti causa traffico intenso tra Svincolo SS494 Vigevanese Nuova: Lorenteggio e Svincolo Settimo Milanese-SS11: S.Siro-Fiera in direzione Allacciamento A8 Milano-Varese",
+   "tipo": "code",
+   "quando": "2026-12-29T15:53:00Z"
+  },
+  {
+   "id": "ef524057d08cb47b",
+   "strada": "A1 Firenze-Roma",
+   "testo": "perdita di carico dalle 16:51 del 29 dicembre 2026 tra Svincolo Valdarno e Svincolo Incisa - Reggello in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:53:00Z",
+   "lat": 43.54707,
+   "lon": 11.55982,
+   "da": "Valdarno",
+   "lat2": 43.66408,
+   "lon2": 11.45984,
+   "a": "Incisa - Reggello",
+   "km": 18.4,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "8fd70263e76a56ca",
+   "strada": "Genova Via Antonio Gramsci",
+   "testo": "traffico rallentato a Ponte Raffaele Rubattino",
+   "tipo": "code",
+   "quando": "2026-12-29T15:53:00Z"
+  },
+  {
+   "id": "a48c2ec4e435ac91",
+   "strada": "Alba SP429",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 4 alle 18:00 del 8 gennaio 2027 tra SP429 e SP429",
+   "tipo": "lavori",
+   "quando": "2026-12-29T15:52:00Z"
+  },
+  {
+   "id": "953017104d1ddc5e",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 16:49 del 29 dicembre 2026 tra Allacciamento A24 Roma-Teramo e Allacciamento Diramazione Roma Sud in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:52:00Z",
+   "lat2": 41.80258,
+   "lon2": 12.82107,
+   "a": "Roma Sud",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "10f1b1fc7134c583",
+   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
+   "testo": "code dalle 17:44 del 29 dicembre 2026 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
+   "tipo": "code",
+   "quando": "2026-12-29T15:52:00Z"
+  },
+  {
+   "id": "cc97df8406c36f4f",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 16:49 del 29 dicembre 2026 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:51:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 42.01929,
+   "lon2": 12.9174,
+   "a": "Vicovaro-Mandela",
+   "km": 9.8,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "7529d7a3d84056ce",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "veicolo in panne tra Barriera Di Terrazzano e Svincolo SS33 Del Sempione: Rho-Pero in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:50:00Z",
+   "lat": 45.54099,
+   "lon": 9.05919,
+   "da": "Terrazzano",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "86be6aa2e3c67027",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "veicolo fermo o in avaria dalle 16:47 del 29 dicembre 2026 tra Svincolo Fiano Romano e Svincolo Castelnuovo di Porto in direzione G.r.a.",
+   "tipo": "altro",
+   "quando": "2026-12-29T15:50:00Z",
+   "lat": 42.13961,
+   "lon": 12.60514,
+   "da": "Fiano Romano",
+   "lat2": 42.0931,
+   "lon2": 12.5725,
+   "a": "Castelnuovo di Porto",
+   "km": 7.0,
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "5d4655fb28856464",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "code causa viabilità esterna non riceve dalle 16:46 del 29 dicembre 2026 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR in direzione Monte Bianco",
+   "tipo": "code",
+   "quando": "2026-12-29T15:50:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud",
+   "dirlat": 44.2472592,
+   "dirlon": 7.5206967,
+   "dir": "Monte Bianco"
+  },
+  {
+   "id": "6522c6056033d20a",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "nebbia tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
+   "tipo": "meteo",
+   "quando": "2026-12-29T15:49:00Z"
+  },
+  {
+   "id": "14cbc6eb5892f039",
+   "strada": "SP110(CN) Canale-Santo Stefano Roero - Virani",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 11 alle 18:00 del 15 gennaio 2027 tra Incrocio Brezzi e Incrocio Santo Stefano Roero",
+   "tipo": "lavori",
+   "quando": "2026-12-29T15:48:00Z",
+   "lat": 44.7833996,
+   "lon": 7.9520923,
+   "da": "Brezzi",
+   "lat2": 44.788443,
+   "lon2": 7.940933,
+   "a": "Santo Stefano Roero",
+   "indicativo": true,
+   "km": 1.3
+  },
+  {
+   "id": "3ab79fcccc8c5f9d",
+   "strada": "A7 Milano-Genova",
+   "testo": "nebbia tra Svincolo Milano e Allacciamento Diramazione Predosa-Bettole",
+   "tipo": "meteo",
+   "quando": "2026-12-29T15:48:00Z",
+   "lat": 44.51821,
+   "lon": 11.28293,
+   "da": "Milano",
+   "lat2": 44.7632379,
+   "lon2": 8.647828,
+   "a": "Predosa-Bettole",
+   "km": 252.3
+  },
+  {
+   "id": "f9aabcf2e7ab4f7e",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "code causa traffico intenso dalle 16:45 del 29 dicembre 2026 tra Barriera Di Firenze Ovest e Svincolo Prato Est in direzione Pisa",
+   "tipo": "code",
+   "quando": "2026-12-29T15:47:00Z",
+   "lat": 43.82612,
+   "lon": 11.16172,
+   "da": "Firenze Ovest",
+   "lat2": 43.85342,
+   "lon2": 11.11794,
+   "a": "Prato Est",
+   "km": 5.6,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
   },
   {
    "id": "141baac56f873fdb",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "incidente dalle 16:40 del 29 dicembre 2026 tra Svincolo Masone e Allacciamento A10 Genova-Ventimiglia in direzione Genova Voltri",
    "tipo": "incidente",
-   "quando": "2026-12-29T15:43:00Z",
+   "quando": "2026-12-29T15:47:00Z",
    "lat": 44.50584,
    "lon": 8.70467,
    "da": "Masone",
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "fcb2f4b0b90930e3",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia a banchi dalle 16:43 del 29 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Allacciamento Fiorenzuola",
+   "tipo": "meteo",
+   "quando": "2026-12-29T15:45:00Z",
+   "lat": 45.33764,
+   "lon": 9.33496,
+   "da": "Milano-Tangenziale Est",
+   "lat2": 44.95754,
+   "lon2": 9.91092,
+   "a": "Fiorenzuola",
+   "km": 74.2
   },
   {
    "id": "f4a902986daa6787",
@@ -77,24 +415,6 @@
    "quando": "2026-12-29T15:39:00Z"
   },
   {
-   "id": "f03115c2bf2b35b5",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "lavori di manutenzione tra 1,462 km dopo Svincolo Fossombrone Est e 891 m prima di Svincolo Calcinelli Di Saltara in direzione Svincolo SP92 - Fano",
-   "tipo": "lavori",
-   "quando": "2026-12-29T15:39:00Z",
-   "lat": 43.68781,
-   "lon": 12.83276,
-   "da": "Fossombrone Est",
-   "lat2": 43.7515517,
-   "lon2": 12.9196163,
-   "a": "Calcinelli Di Saltara",
-   "indicativo": true,
-   "km": 11.9,
-   "dirlat": 43.8424173,
-   "dirlon": 13.0146632,
-   "dir": "Fano"
-  },
-  {
    "id": "e9b4b0a4ada02db6",
    "strada": "A90-GRA Aurelia-Salaria",
    "testo": "entrata chiusa, uscita chiusa causa lavori di taglio erba dalle 22:00 del 31 dicembre 2026 alle 06:00 del 28 febbraio 2027 tra Svincolo 1: SS1 Via Aurelia e Svincolo 7: Castel Giubileo",
@@ -127,23 +447,6 @@
    "dirlat": 43.4714722,
    "dirlon": 10.6797912,
    "dir": "Pisa"
-  },
-  {
-   "id": "b340b5f120b859ed",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "personale su strada dalle 16:36 del 29 dicembre 2026 tra Svincolo Como Nord e Svincolo Como Centro in direzione Lainate",
-   "tipo": "altro",
-   "quando": "2026-12-29T15:38:00Z",
-   "lat": 45.8392202,
-   "lon": 9.0448807,
-   "da": "Como Nord",
-   "lat2": 45.7799,
-   "lon2": 9.05094,
-   "a": "Como Centro",
-   "km": 7.9,
-   "dirlat": 45.57093,
-   "dirlon": 9.0270637,
-   "dir": "Lainate"
   },
   {
    "id": "d2bd34ba183ff417",
@@ -179,20 +482,6 @@
    "a": "Santa Maria de Foras",
    "indicativo": true,
    "km": 588.7
-  },
-  {
-   "id": "097319992d322b75",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "fumo dalle 16:36 del 29 dicembre 2026 tra Svincolo Sarno e Svincolo Nocera Pagani",
-   "tipo": "altro",
-   "quando": "2026-12-29T15:37:00Z",
-   "lat": 40.80951,
-   "lon": 14.59563,
-   "da": "Sarno",
-   "lat2": 40.78479,
-   "lon2": 14.61874,
-   "a": "Nocera Pagani",
-   "km": 4.0
   },
   {
    "id": "7066cc407591471c",
@@ -237,23 +526,6 @@
    "dirlat": 45.4573421,
    "dirlon": 10.876587,
    "dir": "SS12"
-  },
-  {
-   "id": "e8856933a0305b4a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico rallentato causa traffico intenso dalle 16:18 del 29 dicembre 2026 tra Svincolo Arezzo e Svincolo Valdichiana in direzione Roma",
-   "tipo": "code",
-   "quando": "2026-12-29T15:35:00Z",
-   "lat": 43.42591,
-   "lon": 11.95163,
-   "da": "Arezzo",
-   "lat2": 43.21152,
-   "lon2": 11.8068,
-   "a": "Valdichiana",
-   "km": 31.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "f200980825611de2",
@@ -332,23 +604,6 @@
    "quando": "2026-12-29T15:30:00Z"
   },
   {
-   "id": "5b272626dcc0a312",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 16:29 del 29 dicembre 2026 tra Svincolo Ancona Sud e Svincolo Loreto-Porto Recanati in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-29T15:30:00Z",
-   "lat": 43.52657,
-   "lon": 13.51987,
-   "da": "Ancona Sud",
-   "lat2": 43.43227,
-   "lon2": 13.64533,
-   "a": "Loreto-Porto Recanati",
-   "km": 17.5,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "a18f8f902735e9d5",
    "strada": "A12 Genova-Rosignano",
    "testo": "code a tratti dalle 16:29 del 29 dicembre 2026 tra Svincolo Deiva Marina e Svincolo Chiavari in direzione Genova",
@@ -411,20 +666,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "2a0c4ff20f912700",
-   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
-   "testo": "code dalle 17:19 del 29 dicembre 2026 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
-   "tipo": "code",
-   "quando": "2026-12-29T15:26:00Z"
-  },
-  {
-   "id": "37aa9050507d1374",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "code a tratti causa traffico intenso tra Svincolo Baggio-Cusago: Via Zurigo-Zona Ind. e Svincolo Settimo Milanese-SS11: S.Siro-Fiera in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "code",
-   "quando": "2026-12-29T15:26:00Z"
-  },
-  {
    "id": "382a3abba441880c",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -454,26 +695,6 @@
    "testo": "impianto semaforico non funzionante correttamente dalle 17:00 del 31 dicembre 2026 alle 17:00 del 31 dicembre 2027 a Via Issiglio",
    "tipo": "altro",
    "quando": "2026-12-29T15:25:00Z"
-  },
-  {
-   "id": "47bd5568f0225b4c",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo in avaria a Svincolo Scarmagno in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-29T15:23:00Z",
-   "lat": 45.38675,
-   "lon": 7.847,
-   "da": "Scarmagno",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "b42462c2c8dc5cd3",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 16:15 del 29 dicembre 2026 tra Svincolo Livorno - Raccordo Per Livorno e Svincolo Collesalvetti/Sgc Fi-Pi-Li in direzione Rosignano",
-   "tipo": "altro",
-   "quando": "2026-12-29T15:22:00Z"
   },
   {
    "id": "afd659108da12ba2",
@@ -550,46 +771,6 @@
    "indicativo": true
   },
   {
-   "id": "e9deaf7d14081e36",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 16:09 del 29 dicembre 2026 tra Svincolo Andria-Barletta e Svincolo Canosa in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-29T15:10:00Z",
-   "lat": 41.25478,
-   "lon": 16.2882,
-   "da": "Andria-Barletta",
-   "lat2": 41.24041,
-   "lon2": 16.10341,
-   "a": "Canosa",
-   "km": 18.6,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "f6aea31ae0c0d401",
-   "strada": "SP130(CN) SP3-Grinzane Cavour-Roddino",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 28 dicembre 2026 alle 18:00 del 8 gennaio 2027 tra Incrocio SP3-Grinzane Cavour e Incrocio Marengo",
-   "tipo": "lavori",
-   "quando": "2026-12-29T15:06:00Z",
-   "lat2": 44.80254,
-   "lon2": 8.753,
-   "a": "Marengo"
-  },
-  {
-   "id": "3f0dcdaa37d5e0c0",
-   "strada": "A26 Diramazione Predosa-Bettole",
-   "testo": "veicolo fermo o in avaria dalle 16:01 del 29 dicembre 2026 tra Svincolo Novi Ligure e Allacciamento A7 Milano-Genova in direzione autostrada Milano-Genova",
-   "tipo": "altro",
-   "quando": "2026-12-29T15:05:00Z",
-   "lat": 44.79256,
-   "lon": 8.7352,
-   "da": "Novi Ligure",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "13fc5c36eeec8309",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "code dalle 17:00 del 29 dicembre 2026 a Svincolo Piazzale Lato Francese in direzione Courmayeur",
@@ -614,23 +795,6 @@
    "dir": "Genova"
   },
   {
-   "id": "cfe988cfde123b91",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "perdita di carico dalle 15:56 del 29 dicembre 2026 tra Svincolo Treviso Sud e Barriera Di Venezia in direzione Venezia",
-   "tipo": "altro",
-   "quando": "2026-12-29T15:00:00Z",
-   "lat": 45.64841,
-   "lon": 12.31645,
-   "da": "Treviso Sud",
-   "lat2": 45.45397,
-   "lon2": 12.0922,
-   "a": "Venezia",
-   "km": 33.3,
-   "dirlat": 45.4371908,
-   "dirlon": 12.3345898,
-   "dir": "Venezia"
-  },
-  {
    "id": "354a7cb4139769b8",
    "strada": "SS647 Fondo Valle Del Biferno",
    "testo": "non funzionante impianto di illuminazione tunnel a Incrocio Guardialfiera in direzione Incrocio Staz. Di Guglionesi - SS87 Sannitica",
@@ -651,39 +815,11 @@
    "quando": "2026-12-29T14:57:00Z"
   },
   {
-   "id": "7af7a8dcd1bbf32f",
-   "strada": "Genova Strada Aldo Moro",
-   "testo": "incidente traffico rallentato tra Strada Aldo Moro e Corso Guglielmo Marconi",
-   "tipo": "incidente",
-   "quando": "2026-12-29T14:53:00Z",
-   "lat": 44.4098491,
-   "lon": 8.9038755,
-   "da": "Strada Aldo Moro",
-   "lat2": 44.3961555,
-   "lon2": 8.9443656,
-   "a": "Corso Guglielmo Marconi",
-   "indicativo": true,
-   "km": 4.3
-  },
-  {
    "id": "03d5e240a9cea4c3",
    "strada": "A14 Diramazione Per Ravenna",
    "testo": "nebbia a banchi dalle 15:52 del 29 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
    "tipo": "meteo",
    "quando": "2026-12-29T14:53:00Z"
-  },
-  {
-   "id": "a21821fef0ae8632",
-   "strada": "R18 Raccordo Per Benevento",
-   "testo": "traffico rallentato causa fondo stradale dissestato a Svincolo S.Giorgio Del Sannio - SS7 Appia in direzione Svincolo Benevento-Stazione",
-   "tipo": "code",
-   "quando": "2026-12-29T14:51:00Z",
-   "lat": 41.0781651,
-   "lon": 14.8534747,
-   "da": "S.Giorgio Del Sannio - SS7 Appia",
-   "dirlat": 44.9621126,
-   "dirlon": 7.9491609,
-   "dir": "Stazione"
   },
   {
    "id": "1b8de40d2d2d3256",
@@ -739,24 +875,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "4ce251a19ab4121e",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 15:42 del 29 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Bologna San Lazzaro in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-29T14:44:00Z",
-   "lat": 43.3197151,
-   "lon": 13.1301735,
-   "da": "Castel S.Pietro",
-   "lat2": 44.48067,
-   "lon2": 11.43326,
-   "a": "Bologna San Lazzaro",
-   "indicativo": true,
-   "km": 225.0,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "1041635cd7311e0b",
@@ -953,13 +1071,6 @@
    "indicativo": true
   },
   {
-   "id": "97e5efad952bebeb",
-   "strada": "SS162 Della Valle Caudina",
-   "testo": "traffico rallentato a Incrocio Giugliano In Campania - SS265 Ponti D. Valle in direzione Incrocio Lago Di Patria - SS7 Quater Via Domiziana",
-   "tipo": "code",
-   "quando": "2026-12-29T14:11:00Z"
-  },
-  {
    "id": "c97d1938411aa278",
    "strada": "SP127(TN) SS240 - Tremalzo-Confine Regionale Localita  Tremalzo",
    "testo": "SP127(TN) SS240 - Tremalzo-Confine Regionale Localita Tremalzo senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio SS240-Lago d Ampola e Incrocio Confine Regionale Localita Tremalzo",
@@ -975,17 +1086,6 @@
    "lat2": 46.0252057,
    "lon2": 10.9772996,
    "a": "Via San Siro",
-   "indicativo": true
-  },
-  {
-   "id": "288fe3099c98cfab",
-   "strada": "SS470 Della Valle Brembana",
-   "testo": "veicolo in avaria a Incrocio S.Pellegrino Terme in direzione Incrocio Bergamo - SS42 E SS671 Della Val Seriana",
-   "tipo": "altro",
-   "quando": "2026-12-29T14:09:00Z",
-   "lat": 45.8386307,
-   "lon": 9.6647313,
-   "da": "S.Pellegrino Terme",
    "indicativo": true
   },
   {
@@ -1065,92 +1165,6 @@
    "testo": "code causa traffico intenso a Svincolo SP208 Carugate: Brugherio Nord in direzione Svincolo Lecco",
    "tipo": "code",
    "quando": "2026-12-29T14:01:00Z"
-  },
-  {
-   "id": "6cc8a453fb9c2270",
-   "strada": "SS249 Gardesana Orientale",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Navene e Incrocio Arco - SS45bis Gardesana Occidentale",
-   "tipo": "lavori",
-   "quando": "2026-12-29T14:00:00Z",
-   "lat": 45.7990626,
-   "lon": 10.8381657,
-   "da": "Navene",
-   "indicativo": true
-  },
-  {
-   "id": "b968c75bc7dd69ca",
-   "strada": "SP37 del Monte Tombio",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 a Tenno",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:59:00Z"
-  },
-  {
-   "id": "0c9360d3b3fd63f7",
-   "strada": "SP119 Via dei Concei",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 a Viale Pichea",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:59:00Z"
-  },
-  {
-   "id": "2b64b9a1469c0f44",
-   "strada": "SS240dir Diramazione Di Loppio E Di Val Di Ledro",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Nago - SS240 Di Loppio E Val Di Ledro e Incrocio SS45 Bis Gardesana Occidentale",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:58:00Z"
-  },
-  {
-   "id": "d40a5f9bce3a719f",
-   "strada": "Perugia Via Alessandro Manzoni",
-   "testo": "incidente a Via Alessandro Manzoni",
-   "tipo": "incidente",
-   "quando": "2026-12-29T13:57:00Z"
-  },
-  {
-   "id": "fa3057eff0261cb1",
-   "strada": "SP84 Strada Provinciale 84 di Cavedine",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 tra SP214 e SP85",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:55:00Z"
-  },
-  {
-   "id": "054b3d2108c5cc82",
-   "strada": "SS240 Di Loppio e Val Di Ledro",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Loppio - SP88 e Incrocio Storo - SP69",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:55:00Z",
-   "lat": 45.8567839,
-   "lon": 10.9313939,
-   "da": "Loppio - SP88",
-   "lat2": 45.8482498,
-   "lon2": 10.5790351,
-   "a": "Storo - SP69",
-   "indicativo": true,
-   "km": 32.8
-  },
-  {
-   "id": "deab7efe1a1f6ceb",
-   "strada": "SP118 Via San Giorgio",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Via Aldo Moro e Via Monte Brione",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:55:00Z",
-   "lat": 44.7079298,
-   "lon": 8.8868617,
-   "da": "Via Aldo Moro",
-   "indicativo": true
-  },
-  {
-   "id": "0895b41309b165ad",
-   "strada": "Roma Piazza San Pietro",
-   "testo": "cerimonia possibili rallentamenti dalle 00:00 alle 14:00 del 1 gennaio 2027 a Piazza San Pietro",
-   "tipo": "code",
-   "quando": "2026-12-29T13:53:00Z"
-  },
-  {
-   "id": "bb1236890ae5c9c9",
-   "strada": "SP88(TN) SS240-Loppio-SP20-Castellano",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio SS240-Loppio e Incrocio SP20-Lago di Cei",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:51:00Z"
   },
   {
    "id": "aspi557381",
@@ -5094,27 +5108,6 @@
    "lat2": 44.3694373187283,
    "lon2": 11.8445270864433,
    "km": 2.0
-  },
-  {
-   "id": "aspi237917",
-   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra C.C. A23 Tronco 9-Alto Adriatico - Gemona-Osoppo (dal km 24.9 al km 30.7) in direzione Confine Di Stato: corsia unica (barriera di sicurezza), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.1048917137482,
-   "lon": 13.2019289791685,
-   "da": "C.C. A23 Tronco 9-Alto Adriatico - Gemona-Osoppo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.1440885698825,
-   "lon2": 13.1735041792754,
-   "km": 5.8,
-   "dirlat": 45.9263785,
-   "dirlon": 9.0368772,
-   "dir": "Confine Di Stato"
   },
   {
    "id": "aspi756224",
