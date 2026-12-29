@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T23:39+00:00",
+ "aggiornato": "2026-12-29T23:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,95 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ed6987168cad69f9",
+   "strada": "A6 Torino-Savona",
+   "testo": "pioggia tra Svincolo Millesimo e Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia",
+   "tipo": "meteo",
+   "quando": "2026-12-29T23:53:00Z",
+   "lat": 44.3651,
+   "lon": 8.19741,
+   "da": "Millesimo"
+  },
+  {
+   "id": "56c5cf7ff7074717",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 00:50 del 30 dicembre 2026 tra Svincolo Caianello e Svincolo Capua in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-29T23:52:00Z",
+   "lat": 41.30548,
+   "lon": 14.08971,
+   "da": "Caianello",
+   "lat2": 41.16377,
+   "lon2": 14.17859,
+   "a": "Capua",
+   "km": 20.9,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "003cd3e183010dbe",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 00:51 alle 01:36 del 30 dicembre 2026 tra Svincolo Attigliano e Svincolo Magliano Sabina in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-29T23:52:00Z",
+   "lat": 42.50959,
+   "lon": 12.29278,
+   "da": "Attigliano",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 24.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "8e426f4d237e8c55",
+   "strada": "A4 Milano-Brescia",
+   "testo": "personale su strada causa lavori dalle 00:46 alle 01:31 del 30 dicembre 2026 tra Svincolo Grumello e Svincolo Seriate in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-29T23:48:00Z",
+   "lat": 45.63374,
+   "lon": 9.85177,
+   "da": "Grumello",
+   "lat2": 45.65439,
+   "lon2": 9.75478,
+   "a": "Seriate",
+   "km": 9.5,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "952ea3dea17391ea",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 00:42 del 30 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Valdichiana in direzione Firenze",
+   "tipo": "chiusura",
+   "quando": "2026-12-29T23:45:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 29.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "7e00b52e81622424",
+   "strada": "SS3 Via Flaminia",
+   "testo": "mezzi spargisale in azione tra Incrocio Via Cassia e 11,6 km prima di Incrocio Ponte Sanguinaro - SS3 Ter",
+   "tipo": "altro",
+   "quando": "2026-12-29T23:39:00Z",
+   "lat": 42.1408137,
+   "lon": 12.3515249,
+   "da": "Via Cassia",
+   "indicativo": true
+  },
   {
    "id": "ff48bdeb39f5e439",
    "strada": "SS685 NSA27 - Delle Tre Valli Umbre",
@@ -39,19 +128,6 @@
    "testo": "mezzi spargisale in azione tra 5,832 km dopo Incrocio Casello Valle Del Salto A24 Roma-Teramo e 170 m prima di Incrocio Cappelle - SS5 Tiburtina Valeria",
    "tipo": "altro",
    "quando": "2026-12-29T23:29:00Z"
-  },
-  {
-   "id": "010f24264ca03627",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 00:28 alle 01:13 del 30 dicembre 2026 tra Barriera Di Genova Ovest e Allacciamento A10 Genova-Ventimiglia in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-29T23:29:00Z",
-   "lat": 44.42195,
-   "lon": 8.89502,
-   "da": "Genova Ovest",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "9bd8526e04da71c3",
@@ -87,20 +163,6 @@
    "lon": 13.0299616,
    "da": "Arsoli",
    "indicativo": true
-  },
-  {
-   "id": "fc0c772a35be3fd5",
-   "strada": "A14 Pescara-Bari",
-   "testo": "mezzi spargisale in azione dalle 21:49 del 29 dicembre 2026 tra Svincolo Pescara Ovest-Chieti e Svincolo Val Di Sangro",
-   "tipo": "altro",
-   "quando": "2026-12-29T23:25:00Z",
-   "lat": 42.39754,
-   "lon": 14.16859,
-   "da": "Pescara Ovest-Chieti",
-   "lat2": 42.20968,
-   "lon2": 14.49438,
-   "a": "Val Di Sangro",
-   "km": 40.8
   },
   {
    "id": "1067549469d98d8d",
@@ -177,19 +239,6 @@
    "dir": "Livorno"
   },
   {
-   "id": "112306f7743f05c7",
-   "strada": "A14 Bari-Taranto",
-   "testo": "personale su strada causa lavori dalle 00:14 alle 00:59 del 30 dicembre 2026 tra Allacciamento Bari Nord - Raccordo Per La Tangenziale e Svincolo Bari Sud in direzione Taranto",
-   "tipo": "lavori",
-   "quando": "2026-12-29T23:16:00Z",
-   "lat2": 41.06264,
-   "lon2": 16.8331,
-   "a": "Bari Sud",
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "382a3abba441880c",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -199,23 +248,6 @@
    "lon2": 14.0671779,
    "a": "Roccaraso - SS84 Frentana",
    "indicativo": true
-  },
-  {
-   "id": "55571280c524c5e6",
-   "strada": "A4 Milano-Brescia",
-   "testo": "personale su strada causa lavori dalle 00:10 alle 00:55 del 30 dicembre 2026 tra Svincolo Ponte Oglio e Svincolo Seriate in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-29T23:12:00Z",
-   "lat": 45.62469,
-   "lon": 9.89266,
-   "da": "Ponte Oglio",
-   "lat2": 45.65439,
-   "lon2": 9.75478,
-   "a": "Seriate",
-   "km": 13.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "bc22c59883115190",
@@ -289,23 +321,6 @@
    "da": "Maratea"
   },
   {
-   "id": "eb44ab397a48026b",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicoli scortati per maltempo dalle 00:06 del 30 dicembre 2026 tra Svincolo Parma e Svincolo Reggio Emilia in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-29T23:07:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.72938,
-   "lon2": 10.62759,
-   "a": "Reggio Emilia",
-   "km": 31.7,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "250fa09b30cd6da1",
    "strada": "A6 Torino-Savona",
    "testo": "lavori tra 11,284 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 880 m dopo Svincolo Altare in direzione Torino",
@@ -332,23 +347,6 @@
    "a": "Reino - SS212 Della Val Fortore",
    "indicativo": true,
    "km": 17.1
-  },
-  {
-   "id": "221ab524a79e36fe",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 23:51 del 29 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-29T22:53:00Z",
-   "lat": 41.43389,
-   "lon": 13.89468,
-   "da": "San Vittore",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 26.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "f1b6fa4a6754ee18",
@@ -424,38 +422,6 @@
    "lon2": 13.79302,
    "a": "Cassino",
    "km": 52.2
-  },
-  {
-   "id": "f875189d38df4498",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "mezzi spargisale in azione dalle 22:02 del 29 dicembre 2026 tra Svincolo Baiano e Svincolo Candela",
-   "tipo": "altro",
-   "quando": "2026-12-29T22:20:00Z",
-   "lat": 40.94132,
-   "lon": 14.6156,
-   "da": "Baiano",
-   "lat2": 41.15044,
-   "lon2": 15.52224,
-   "a": "Candela",
-   "km": 95.4
-  },
-  {
-   "id": "06f01bed2c6a9b07",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo fermo o in avaria dalle 23:10 del 29 dicembre 2026 tra Svincolo Genova Voltri e Svincolo Genova Pegli in direzione Genova",
-   "tipo": "altro",
-   "quando": "2026-12-29T22:19:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "lat2": 44.42974,
-   "lon2": 8.8215,
-   "a": "Genova Pegli",
-   "indicativo": true,
-   "km": 11.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "453446b9c5280bdd",
@@ -619,16 +585,6 @@
    "a": "Savona"
   },
   {
-   "id": "f50eb0017b30f69c",
-   "strada": "SS3 Via Flaminia",
-   "testo": "mezzi spargisale in azione tra 19,152 km dopo Incrocio Narni e 1,337 km prima di Incrocio Foligno - SS77 Della Val Di Chienti",
-   "tipo": "altro",
-   "quando": "2026-12-29T21:31:00Z",
-   "lat": 42.48788,
-   "lon": 12.45824,
-   "da": "Narni"
-  },
-  {
    "id": "5de21cfc1bb0d0e3",
    "strada": "SS75 Centrale Umbra",
    "testo": "mezzi spargisale in azione tra Incrocio Collestrada - Sgc Orte-Ravenna e Incrocio S.Giovanni Profiamma - SS3 Flaminia",
@@ -781,19 +737,6 @@
    "testo": "carreggiata chiusa causa lavori tra 2,07 km prima di Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra e 1,533 km dopo Svincolo Perugia Staz.-San Faustino in direzione Raccordo Bettolle",
    "tipo": "chiusura",
    "quando": "2026-12-29T21:11:00Z"
-  },
-  {
-   "id": "1c87988250ecfb2e",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "incidente tra Svincolo SS33 Del Sempione: Rho-Pero e Barriera Di Terrazzano in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "incidente",
-   "quando": "2026-12-29T21:10:00Z",
-   "lat2": 45.54099,
-   "lon2": 9.05919,
-   "a": "Terrazzano",
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
   },
   {
    "id": "3f8ef321de54f54a",
@@ -1120,23 +1063,6 @@
    "a": "Terme Euganee"
   },
   {
-   "id": "42d04909fa805200",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada dalle 20:00 del 29 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T19:02:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "41c44d4dd2b9ca12",
    "strada": "SS125 Orientale Sarda",
    "testo": "senso unico alternato causa lavori dalle 00:01 del 11 gennaio alle 23:59 del 26 febbraio 2027 tra Incrocio Suaredda e Incrocio Monte Petrosu",
@@ -1202,6 +1128,21 @@
    "quando": "2026-12-29T17:59:00Z"
   },
   {
+   "id": "f608a13c40d56c0c",
+   "strada": "Roma Via Frascati",
+   "testo": "strada chiusa causa fondo stradale dissestato tra Via Patrica e Via Anzio",
+   "tipo": "chiusura",
+   "quando": "2026-12-29T17:55:00Z",
+   "lat": 41.8664383,
+   "lon": 12.5407181,
+   "da": "Via Patrica",
+   "lat2": 41.865171,
+   "lon2": 12.5404758,
+   "a": "Via Anzio",
+   "indicativo": true,
+   "km": 0.2
+  },
+  {
    "id": "443e86b5c7f031c0",
    "strada": "SS680-E78 SGC Grosseto-Fano",
    "testo": "riduzione di carreggiata causa lavori dalle 00:01 del 30 novembre 2026 alle 23:59 del 10 febbraio 2027 tra Svincolo Montagnano e Svincolo Alberoro in direzione Svincolo S.Zeno - SS73 Senese Aretina",
@@ -1217,6 +1158,56 @@
    "dirlat": 43.3411591,
    "dirlon": 11.5998182,
    "dir": "SS73 Senese Aretina"
+  },
+  {
+   "id": "d0b15f6a85fbbcee",
+   "strada": "A4 Torino-Milano",
+   "testo": "lavori tra 5,351 km dopo Svincolo Marcallo inizio Mesero e 6,459 km prima di Svincolo Rho in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-29T17:34:00Z",
+   "lat2": 45.50812,
+   "lon2": 9.02329,
+   "a": "Rho",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "3c5244838030830d",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 17:54 del 29 dicembre 2026 tra Svincolo Corso Malta e Svincolo Capodimonte in direzione Pozzuoli",
+   "tipo": "altro",
+   "quando": "2026-12-29T16:55:00Z",
+   "lat": 40.87229,
+   "lon": 14.28002,
+   "da": "Corso Malta",
+   "lat2": 40.86684,
+   "lon2": 14.24429,
+   "a": "Capodimonte",
+   "km": 3.7,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "b3f67d06e32b1a96",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "uscita chiusa causa lavori dalle 22:00 del 14 alle 06:00 del 15 gennaio 2027 a Svincolo Versilia in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-29T16:12:00Z",
+   "lat": 43.95547,
+   "lon": 10.2006,
+   "da": "Versilia",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "c6807893f289a711",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "entrata chiusa causa lavori dalle 21:00 del 13 alle 06:00 del 14 gennaio 2027 a Allacciamento A11 Firenze-Pisa Nord in direzione Genova",
+   "tipo": "chiusura",
+   "quando": "2026-12-29T16:12:00Z"
   },
   {
    "id": "aspi557381",
@@ -5546,6 +5537,27 @@
    "dir": "Genova Voltri"
   },
   {
+   "id": "aspi561554",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Barberino - Loc.Aglio Km 255 (dal km 260.9 al km 257.5) in direzione Milano: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 29/12 21:00 al 30/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-29T20:00+00:00",
+   "fine": "2026-12-30T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 43.9888410540556,
+   "lon": 11.2132482299805,
+   "da": "Barberino - Loc.Aglio Km 255",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.011440787041,
+   "lon2": 11.2203998657302,
+   "km": 3.4,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
    "id": "aspi1001171",
    "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
    "testo": "cantiere tra Allac. A10 Genova-Ventimiglia - Masone (dal km 1.0 al km 1.8) in direzione Gravellona Toce: riduzione a 2 corsie (barriera di sicurezza), limite 90 km/h · dal 20/10 22:00 al 31/03 06:00",
@@ -6122,6 +6134,27 @@
    "dir": "Entrambe"
   },
   {
+   "id": "aspi756301",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Caianello - Capua (dal km 712.8 al km 717.3) in direzione Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 29/12 20:00 al 30/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-29T19:00+00:00",
+   "fine": "2026-12-30T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 41.2064073007764,
+   "lon": 14.1229463815963,
+   "da": "Caianello - Capua",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 41.1842397086508,
+   "lon2": 14.1598158913358,
+   "km": 4.5,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
    "id": "aspi540262",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Rioveggio - Pian Del Voglio (dal km 225.0 al km 226.15) in direzione Napoli: corsia unica (consolidamento scarpata), limite 60 km/h · dal 06/02/2026 21:05 al 28/02 23:00",
@@ -6138,27 +6171,6 @@
    "lat2": 44.2492590832779,
    "lon2": 11.1953444726438,
    "km": 1.2,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "aspi756300",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra San Vittore - Caianello (dal km 683.0 al km 684.6) in direzione Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 29/12 20:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T19:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.4157816623639,
-   "lon": 13.9411708510418,
-   "da": "San Vittore - Caianello",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.4098723934344,
-   "lon2": 13.9563235025494,
-   "km": 1.6,
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
@@ -6185,27 +6197,6 @@
    "dir": "Tangenziale"
   },
   {
-   "id": "aspi1014426",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Barriera Di Genova Ovest - Allac. A10 Genova-Ventimiglia (dal km 132.6 al km 131.95) in direzione Milano: corsia unica (regolazione idraulica), limite 60 km/h · dal 29/12 23:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T22:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4188362004169,
-   "lon": 8.9017591904928,
-   "da": "Barriera Di Genova Ovest - Allac. A10 Genova-Ventimiglia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4219865270017,
-   "lon2": 8.89534399810453,
-   "km": 0.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi339029",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Allac. A16 Napoli-Canosa - Canosa (dal km 605.3 al km 606.6) in direzione Taranto: corsia unica (barriera di sicurezza), limite 60 km/h · dal 29/12 22:00 al 30/12 06:00",
@@ -6225,27 +6216,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi969513",
-   "strada": "A4 Torino-Trieste (Autostrade)",
-   "testo": "cantiere tra Ponte Oglio - Seriate (dal km 188.4 al km 186.7) in direzione Torino: corsia unica (cavalcavia), limite 60 km/h · dal 29/12 22:00 al 30/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T21:00+00:00",
-   "fine": "2026-12-30T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 45.632200662087,
-   "lon": 9.8596435963604,
-   "da": "Ponte Oglio - Seriate",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.6354733375882,
-   "lon2": 9.84455692296626,
-   "km": 1.7,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "aspi756385",
@@ -6588,6 +6558,27 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
+  },
+  {
+   "id": "aspi1014437",
+   "strada": "A7 Milano-Genova (Autostrade)",
+   "testo": "cantiere tra Barriera Di Genova Ovest - Allac. A10 Genova-Ventimiglia (dal km 132.6 al km 131.95) in direzione Milano: corsia unica (regolazione idraulica), limite 60 km/h · dal 29/12 23:00 al 30/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-29T22:00+00:00",
+   "fine": "2026-12-30T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.4188362004169,
+   "lon": 8.9017591904928,
+   "da": "Barriera Di Genova Ovest - Allac. A10 Genova-Ventimiglia",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.4219865270017,
+   "lon2": 8.89534399810453,
+   "km": 0.7,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi756391",
