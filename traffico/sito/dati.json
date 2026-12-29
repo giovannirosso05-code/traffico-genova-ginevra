@@ -1,19 +1,32 @@
 {
- "aggiornato": "2026-12-29T06:06+00:00",
+ "aggiornato": "2026-12-29T06:21+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (99 eventi)",
-  "Autostrade (cantieri)": "ok (249 cantieri)",
+  "Autostrade (cantieri)": "ok (233 cantieri)",
   "Francia": "ok (215 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
+   "id": "9d179d669eab649d",
+   "strada": "SS114 Orientale Sicula",
+   "testo": "traffico rallentato a Incrocio Melilli in direzione Incrocio Messina",
+   "tipo": "code",
+   "quando": "2026-12-29T06:21:00Z",
+   "lat": 37.19046,
+   "lon": 15.14955,
+   "da": "Melilli",
+   "dirlat": 38.1422059,
+   "dirlon": 14.9662517,
+   "dir": "Incrocio Messina"
+  },
+  {
    "id": "9d2c62487484c855",
    "strada": "A14 Bologna-Ancona",
    "testo": "veicolo fermo o in avaria dalle 07:04 del 29 dicembre 2026 tra Svincolo Ancona Sud e Svincolo Ancona Nord in direzione Bologna",
    "tipo": "altro",
-   "quando": "2026-12-29T06:06:00Z",
+   "quando": "2026-12-29T06:21:00Z",
    "lat": 43.52877,
    "lon": 13.50989,
    "da": "Ancona Sud",
@@ -24,6 +37,141 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
+  },
+  {
+   "id": "1b1754b91920591b",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 07:09 del 29 dicembre 2026 tra Svincolo Altedo e Svincolo Occhiobello",
+   "tipo": "meteo",
+   "quando": "2026-12-29T06:20:00Z",
+   "lat": 44.69033,
+   "lon": 11.48172,
+   "da": "Altedo",
+   "lat2": 44.92331,
+   "lon2": 11.59147,
+   "a": "Occhiobello",
+   "km": 32.8
+  },
+  {
+   "id": "d3d0264a50bca9d1",
+   "strada": "SS7 Via Appia",
+   "testo": "traffico rallentato causa incidente a Incrocio Taranto - SS106 Jonica - Raccordo Ta-Grottaglie in direzione Incrocio Brindisi - SS16 Adriatica",
+   "tipo": "incidente",
+   "quando": "2026-12-29T06:19:00Z"
+  },
+  {
+   "id": "a6cc150a5c5cb100",
+   "strada": "TG-CT Tangenziale Di Catania",
+   "testo": "lavori di manutenzione tra Svincolo Catania Centro-S.Gregorio-A18 Diramazione e Svincolo Simeto - SS114",
+   "tipo": "lavori",
+   "quando": "2026-12-29T06:19:00Z"
+  },
+  {
+   "id": "40e69e0ff1d9cd28",
+   "strada": "A14 Ramo Casalecchio",
+   "testo": "veicoli lenti dalle 07:15 del 29 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-29T06:16:00Z"
+  },
+  {
+   "id": "ad418961cd2af5df",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "traffico rallentato causa lavori di manutenzione tra 1,547 km dopo Incrocio Casello Mandela A24 Roma-Teramo e 7,576 km prima di Incrocio Arsoli - SS411 Sublacense in direzione Incrocio Pescara - SS16 Adriatica",
+   "tipo": "lavori",
+   "quando": "2026-12-29T06:15:00Z"
+  },
+  {
+   "id": "6180328025dbc05e",
+   "strada": "SS125 Orientale Sarda",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 4,155 km dopo Incrocio Lotzorai e 17,104 km prima di Incrocio Orosei - SS129 Trasversale Sarda",
+   "tipo": "code",
+   "quando": "2026-12-29T06:15:00Z",
+   "lat": 39.9691548,
+   "lon": 9.6637148,
+   "da": "Lotzorai",
+   "indicativo": true
+  },
+  {
+   "id": "b770f7bd182c136d",
+   "strada": "A1 Firenze-Roma",
+   "testo": "nebbia a banchi dalle 07:13 del 29 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Valdichiana",
+   "tipo": "meteo",
+   "quando": "2026-12-29T06:15:00Z",
+   "lat": 43.32558,
+   "lon": 11.76204,
+   "da": "Monte San Savino",
+   "lat2": 43.21152,
+   "lon2": 11.8068,
+   "a": "Valdichiana",
+   "km": 15.8
+  },
+  {
+   "id": "bf60e35b8245df20",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "perdita di carico causa perdita accidentale dalle 07:12 del 29 dicembre 2026 a Svincolo Monteporzio",
+   "tipo": "altro",
+   "quando": "2026-12-29T06:15:00Z",
+   "lat": 41.82751,
+   "lon": 12.70923,
+   "da": "Monteporzio"
+  },
+  {
+   "id": "208d9f9fbc9ba714",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 07:12 alle 07:57 del 29 dicembre 2026 tra Svincolo Senigallia e Allacciamento Fano - Raccordo Per Fossombrone in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-29T06:14:00Z",
+   "lat": 43.70285,
+   "lon": 13.21112,
+   "da": "Senigallia",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "09a5e5b6c1062bbc",
+   "strada": "SS336dir dell Aeroporto della Malpensa",
+   "testo": "corsia chiusa a Incrocio SS341 - Castano Primo in direzione Terminal 1 - Aeroporto Malpensa",
+   "tipo": "chiusura",
+   "quando": "2026-12-29T06:13:00Z"
+  },
+  {
+   "id": "4aad27f5194053a2",
+   "strada": "A24 Tratto Urbano",
+   "testo": "perdita di carico causa perdita accidentale dalle 07:08 del 29 dicembre 2026 tra Svincolo Tangenziale Est e Svincolo Via Fiorentini in direzione G.r.a.",
+   "tipo": "altro",
+   "quando": "2026-12-29T06:13:00Z",
+   "lat": 45.40951,
+   "lon": 11.08996,
+   "da": "Tangenziale Est",
+   "lat2": 41.90389,
+   "lon2": 12.56183,
+   "a": "Via Fiorentini",
+   "km": 488.8,
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "d1f68df765baa851",
+   "strada": "Tangenziale Est (RM)",
+   "testo": "traffico rallentato causa riduzione di carreggiata tra Incrocio Uscita Corso di Francia e Incrocio Galleria Giovanni XXIII in direzione Incrocio Galleria Giovanni XXIII",
+   "tipo": "code",
+   "quando": "2026-12-29T06:13:00Z",
+   "lat": 45.07154,
+   "lon": 7.54604,
+   "da": "Corso di Francia"
+  },
+  {
+   "id": "feb9ff6a5aef19ae",
+   "strada": "SS309 Romea",
+   "testo": "mezzi spargisale in azione tra Incrocio Ravenna - SS309Diramazione Romea e 4,396 km prima di Incrocio S.Giuseppe",
+   "tipo": "altro",
+   "quando": "2026-12-29T06:09:00Z",
+   "lat2": 44.7217829,
+   "lon2": 12.219426,
+   "a": "S.Giuseppe",
+   "indicativo": true
   },
   {
    "id": "1c8d853e92ceb474",
@@ -108,16 +256,6 @@
    "da": "Monselice"
   },
   {
-   "id": "e8d4c3f07e7da909",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "corsia chiusa causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T05:39:00Z",
-   "lat": 39.94201,
-   "lon": 15.76738,
-   "da": "Maratea"
-  },
-  {
    "id": "fc42436c64043281",
    "strada": "A1 Roma-Napoli",
    "testo": "personale su strada causa lavori dalle 06:34 del 29 dicembre 2026 tra Svincolo Santa Maria Capua Vetere e Svincolo Capua in direzione Roma",
@@ -135,31 +273,11 @@
    "dir": "Roma"
   },
   {
-   "id": "8809cf34fce5134f",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicoli lenti dalle 06:34 del 29 dicembre 2026 tra Allacciamento A13 Bologna-Padova e Svincolo Bologna Borgo Panigale in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-29T05:36:00Z",
-   "lat2": 44.52535,
-   "lon2": 11.24702,
-   "a": "Bologna Borgo Panigale",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "552cd551ccbb7adc",
    "strada": "SS340 Regina",
    "testo": "tratto chiuso causa caduta massi a Incrocio Moltrasio in direzione Incrocio Valsolda/Confine Con La Svizzera",
    "tipo": "chiusura",
    "quando": "2026-12-29T05:34:00Z"
-  },
-  {
-   "id": "e3c7fb2f80ef8884",
-   "strada": "SS26 Della Valle D aosta",
-   "testo": "perdita di liquido sull asfalto tra 703 m dopo Incrocio Variante Di Verres e 1,843 km prima di Incrocio Verres - Strada Reg. 45",
-   "tipo": "altro",
-   "quando": "2026-12-29T05:31:00Z"
   },
   {
    "id": "7d588dbf87b91e89",
@@ -216,23 +334,6 @@
    "lat2": 41.89515,
    "lon2": 12.22258,
    "a": "Maccarese-Fregene"
-  },
-  {
-   "id": "a05cbf6df7cdc6bc",
-   "strada": "A4 Brescia-Padova",
-   "testo": "incidente tra Svincolo Desenzano e Svincolo Brescia Est in direzione Brescia",
-   "tipo": "incidente",
-   "quando": "2026-12-29T05:21:00Z",
-   "lat": 45.44951,
-   "lon": 10.52225,
-   "da": "Desenzano",
-   "lat2": 45.48084,
-   "lon2": 10.329,
-   "a": "Brescia Est",
-   "km": 18.6,
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "f4b9ddf308eaaaad",
@@ -428,13 +529,6 @@
    "km": 18.8
   },
   {
-   "id": "b7a6a21abb868042",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 2,087 km dopo Incrocio Variante Di Termine Di Cadore e 330 m prima di Incrocio Tai Di Cadore",
-   "tipo": "altro",
-   "quando": "2026-12-29T04:01:00Z"
-  },
-  {
    "id": "dde7d880cd594118",
    "strada": "SS52 Carnica",
    "testo": "mezzi spargisale in azione tra Incrocio Passo Mauria e 250 m prima di Incrocio Lozzo Di Cadore - SS51 Bis Di Alemagna",
@@ -560,13 +654,6 @@
    "indicativo": true
   },
   {
-   "id": "0d00d10773377791",
-   "strada": "SS16 Adriatica",
-   "testo": "mezzi spargisale in azione tra 453 m dopo Incrocio SS16 Adriatica A14dir - SS309 Diramazione Romea e 4,993 km prima di Mirabilandia",
-   "tipo": "altro",
-   "quando": "2026-12-29T02:33:00Z"
-  },
-  {
    "id": "1f77db8b2ee413bd",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "ripristino incidente causa veicolo in fiamme dalle 23:23 del 27 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
@@ -592,19 +679,6 @@
    "dirlat": 45.4573421,
    "dirlon": 10.876587,
    "dir": "SS12"
-  },
-  {
-   "id": "c96cbf0357a60cca",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "problemi in area di servizio dalle 00:38 alle 06:00 del 29 dicembre 2026 a Area di servizio Astroni in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-12-28T23:39:00Z",
-   "lat": 40.83533,
-   "lon": 14.14305,
-   "da": "Astroni",
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "7ac7e0c33be623e1",
@@ -739,21 +813,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "8d5f2aaddab9d4e1",
-   "strada": "SS242 Di Val Gardena E Passo Sella",
-   "testo": "traffico intenso dalle 15:00 del 28 dicembre 2026 alle 19:00 del 6 gennaio 2027 tra Incrocio Selva Di Val Gardena e Incrocio Ortisei",
-   "tipo": "altro",
-   "quando": "2026-12-28T20:17:00Z",
-   "lat": 46.5551877,
-   "lon": 11.7600992,
-   "da": "Selva Di Val Gardena",
-   "lat2": 46.5752077,
-   "lon2": 11.6721382,
-   "a": "Ortisei",
-   "indicativo": true,
-   "km": 8.5
   },
   {
    "id": "63d46f01952dfd68",
@@ -1028,58 +1087,6 @@
    "a": "Via della Luna",
    "indicativo": true,
    "km": 0.1
-  },
-  {
-   "id": "37e9c11d73a3a1e4",
-   "strada": "SP10(CO) della Val Cavargna",
-   "testo": "tratto chiuso causa lavori dalle 08:00 del 4 alle 17:00 del 5 gennaio 2027 tra Incrocio San Bartolomeo Val Cavargna e Incrocio SP11-Cavargna",
-   "tipo": "chiusura",
-   "quando": "2026-12-28T12:34:00Z",
-   "lat": 46.0834861,
-   "lon": 9.1491275,
-   "da": "San Bartolomeo Val Cavargna",
-   "indicativo": true
-  },
-  {
-   "id": "f5024a36b847efc4",
-   "strada": "LS/SP140 Sauders",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 25 alle 23:59 del 29 gennaio 2027 a Sauders",
-   "tipo": "lavori",
-   "quando": "2026-12-28T12:27:00Z"
-  },
-  {
-   "id": "b50a7cd33b407a34",
-   "strada": "SS16 Adriatica",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 7 gennaio 2027 alle 17:00 del 31 marzo 2027 tra Incrocio Ripalta - SP41bis e Incrocio Torre Mozza",
-   "tipo": "lavori",
-   "quando": "2026-12-28T11:44:00Z"
-  },
-  {
-   "id": "fd0bbd02c4230d68",
-   "strada": "SS89 Garganica",
-   "testo": "riduzione di carreggiata causa lavori dalle 06:00 del 16 luglio 2026 alle 19:00 del 31 gennaio 2027 tra Incrocio Manfredonia e Incrocio Masseria Pariti - SS159 Delle Saline",
-   "tipo": "lavori",
-   "quando": "2026-12-28T11:37:00Z",
-   "lat": 41.48876,
-   "lon": 15.57111,
-   "da": "Manfredonia"
-  },
-  {
-   "id": "c74bfe009c1639c9",
-   "strada": "SS89 Garganica",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 9 novembre 2026 alle 18:00 del 31 gennaio 2027 tra Incrocio Segheria Il Mandrione e Incrocio Valico Del Lupo",
-   "tipo": "lavori",
-   "quando": "2026-12-28T11:35:00Z"
-  },
-  {
-   "id": "6011f79040495257",
-   "strada": "SS106 Jonica",
-   "testo": "senso unico alternato causa lavori di manutenzione dalle 18:00 del 28 alle 08:00 del 29 dicembre 2026 a Incrocio Taranto",
-   "tipo": "lavori",
-   "quando": "2026-12-28T11:32:00Z",
-   "lat": 41.08916,
-   "lon": 16.88852,
-   "da": "Taranto"
   },
   {
    "id": "aspi557381",
@@ -4875,48 +4882,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "aspi338997",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Cerignola Est - Allac. A16 Napoli-Canosa (dal km 593.4 al km 594.3) in direzione Taranto: corsia unica (barriera di sicurezza), limite 60 km/h · dal 29/12 06:00 al 29/12 16:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T15:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.2990970617555,
-   "lon": 15.9396841110705,
-   "da": "Cerignola Est - Allac. A16 Napoli-Canosa",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.2949776597761,
-   "lon2": 15.9449912625476,
-   "km": 0.9,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
-   "id": "aspi756247",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Palma Campania - Maddaloni (dal km 20.0 al km 18.0) in direzione Caserta: riduzione a 2 corsie (opere in verde), limite 90 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 40.9283608320757,
-   "lon": 14.4991018351615,
-   "da": "Palma Campania - Maddaloni",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.9435376339472,
-   "lon2": 14.4869015462425,
-   "km": 2.0,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "aspi954404",
    "strada": "A8 Milano-Varese (Autostrade)",
    "testo": "cantiere tra Besnate - Castelletto Ticino (dal km 11.5 al km 13.399) in direzione Autostrada Dei Trafori: riduzione a 2 corsie (viadotto o ponte impalcato), limite 90 km/h · dal 05/09 05:00 al 31/01 06:00",
@@ -4977,27 +4942,6 @@
    "dir": "Milano"
   },
   {
-   "id": "aspi561496",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Firenze Scandicci - Allac. A11 Firenze-Pisa Nord (dal km 285.6 al km 284.5) in direzione Milano: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 29/12 06:00 al 29/12 11:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T10:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 43.7905871478958,
-   "lon": 11.1578017070399,
-   "da": "Firenze Scandicci - Allac. A11 Firenze-Pisa Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.7953120194827,
-   "lon2": 11.1564800292371,
-   "km": 1.1,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi751628",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Allac. A1 Milano-Napoli - Allac. A14 Bologna-Taranto (dal km 0.255 al km 1.404) in direzione Autostrada Bologna-Taranto: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 09/08/2024 22:00 al 31/12/2027 22:00",
@@ -5032,27 +4976,6 @@
    "lat2": 41.2679320179491,
    "lon2": 14.091707971995,
    "km": 2.9,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "aspi756136",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Santa Maria Capua Vetere - Caserta Nord (dal km 730.0 al km 732.0) in direzione Napoli: riduzione a 2 corsie (opere in verde), limite 90 km/h · dal 29/12 06:00 al 29/12 14:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T13:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 41.0998527170334,
-   "lon": 14.2648600005629,
-   "da": "Santa Maria Capua Vetere - Caserta Nord",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0889597173163,
-   "lon2": 14.2839396804542,
-   "km": 2.0,
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
@@ -5151,27 +5074,6 @@
    "km": 2.0
   },
   {
-   "id": "aspi237917",
-   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra C.C. A23 Tronco 9-Alto Adriatico - Gemona-Osoppo (dal km 24.9 al km 30.7) in direzione Confine Di Stato: corsia unica (barriera di sicurezza), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.1048917137482,
-   "lon": 13.2019289791685,
-   "da": "C.C. A23 Tronco 9-Alto Adriatico - Gemona-Osoppo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.1440885698825,
-   "lon2": 13.1735041792754,
-   "km": 5.8,
-   "dirlat": 45.9263785,
-   "dirlon": 9.0368772,
-   "dir": "Confine Di Stato"
-  },
-  {
    "id": "aspi756224",
    "strada": "A16 Napoli-Canosa (Autostrade)",
    "testo": "cantiere tra Lacedonia - Vallata (dal km 107.0 al km 106.15) in direzione Napoli: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
@@ -5209,27 +5111,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aspi756062",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Baiano - Avellino Ovest (dal km 36.0 al km 39.5) in direzione Canosa: corsia unica (segnaletica orizzontale), limite 60 km/h · dal 29/12 06:00 al 29/12 15:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T14:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.9005391680415,
-   "lon": 14.7079197702271,
-   "da": "Baiano - Avellino Ovest",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.9045539944729,
-   "lon2": 14.7406638959325,
-   "km": 3.5,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "aspi756064",
@@ -5272,27 +5153,6 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
-  },
-  {
-   "id": "aspi237921",
-   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
-   "testo": "cantiere tra Gemona-Osoppo - Carnia (dal km 45.3 al km 48.8) in direzione Confine Di Stato: corsia unica (barriera di sicurezza), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 46.2539303852144,
-   "lon": 13.1016579217781,
-   "da": "Gemona-Osoppo - Carnia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 46.2716800802733,
-   "lon2": 13.0818288358358,
-   "km": 3.5,
-   "dirlat": 45.9263785,
-   "dirlon": 9.0368772,
-   "dir": "Confine Di Stato"
   },
   {
    "id": "aspi464691",
@@ -5355,27 +5215,6 @@
    "km": 2.1
   },
   {
-   "id": "aspi756162",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra San Vittore - Caianello (dal km 689.7 al km 693.7) in direzione Napoli: riduzione a 2 corsie (regolazione idraulica), limite 90 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 41.3797205391071,
-   "lon": 14.0052589577081,
-   "da": "San Vittore - Caianello",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.3584502008882,
-   "lon2": 14.0337657836681,
-   "km": 4.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "aspi82265",
    "strada": "A56 Tangenziale Di Napoli (Autostrade)",
    "testo": "cantiere tra Via Campana - Ingresso Arco Felice (dal km 2.45 al km 2.1) in direzione Pozzuoli: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 30/11 20:00 al 12/01 23:59",
@@ -5395,27 +5234,6 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
-  },
-  {
-   "id": "aspi756160",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra San Vittore - Caianello (dal km 685.6 al km 689.6) in direzione Napoli: riduzione a 2 corsie (regolazione idraulica), limite 90 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 41.4043180041694,
-   "lon": 13.9705482761153,
-   "da": "San Vittore - Caianello",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.3844004984067,
-   "lon2": 13.9989925838231,
-   "km": 4.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi1014022",
@@ -5460,27 +5278,6 @@
    "dir": "Monte Bianco"
   },
   {
-   "id": "aspi756180",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Baiano - Avellino Est (dal km 40.3 al km 42.0) in direzione Canosa: corsia unica (altre cause), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.911832714927,
-   "lon": 14.7432983945986,
-   "da": "Baiano - Avellino Est",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.9169135457885,
-   "lon2": 14.7606174838817,
-   "km": 1.7,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
    "id": "aspi528659",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra Loc.Aglio Km 255 - Roncobilaccio (dal km 245.8 al km 243.4) in direzione Milano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 10/01/2025 16:56 al 20/01 23:00",
@@ -5520,27 +5317,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi756178",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Avellino Ovest - Baiano (dal km 31.3 al km 29.5) in direzione Napoli: corsia unica (altre cause), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.9174000598109,
-   "lon": 14.6600052997962,
-   "da": "Avellino Ovest - Baiano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.9310152770777,
-   "lon2": 14.6510198899378,
-   "km": 1.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "aspi967928",
    "strada": "A8 Milano-Varese (Autostrade)",
    "testo": "cantiere tra Barriera Di Gallarate Nord - Allacciamento A8/A36 (dal km 31.0 al km 28.0) in direzione Milano: riduzione a 2 corsie (barriera antirumore), limite 90 km/h · dal 29/09 20:36 al 30/06/2027 23:59",
@@ -5560,48 +5336,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi756172",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Tufino - Baiano (dal km 25.0 al km 26.6) in direzione Canosa: corsia unica (segnaletica verticale), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.9438699847061,
-   "lon": 14.601123792584,
-   "da": "Tufino - Baiano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.9397778036015,
-   "lon2": 14.6187406001711,
-   "km": 1.6,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
-   "id": "aspi756171",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Allac. A30 Caserta-Salerno - Tufino (dal km 18.0 al km 20.1) in direzione Canosa: corsia unica (segnaletica verticale), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.9318639094377,
-   "lon": 14.5237263571609,
-   "da": "Allac. A30 Caserta-Salerno - Tufino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.937435362829,
-   "lon2": 14.5463369299552,
-   "km": 2.1,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "aspi756291",
@@ -5644,27 +5378,6 @@
    "dirlat": 40.5488156,
    "dirlon": 17.0805801,
    "dir": "Taranto"
-  },
-  {
-   "id": "aspi756174",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Avellino Est - Benevento - Racc. Di Benevento (dal km 64.8 al km 68.7) in direzione Canosa: corsia unica (altre cause), limite 60 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0450625351762,
-   "lon": 14.8918760527619,
-   "da": "Avellino Est - Benevento - Racc. Di Benevento",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0713383661143,
-   "lon2": 14.9201358599851,
-   "km": 3.9,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "aspi81512",
@@ -5844,27 +5557,6 @@
    "dir": "Genova Voltri"
   },
   {
-   "id": "aspi756159",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Ceprano - Pontecorvo (dal km 643.6 al km 644.7) in direzione Napoli: riduzione a 2 corsie (opere in verde), limite 90 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 41.5426874178844,
-   "lon": 13.5089137516147,
-   "da": "Ceprano - Pontecorvo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.5428697887991,
-   "lon2": 13.5152660843909,
-   "km": 1.1,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "aspi956339",
    "strada": "A1 Milano-Napoli (Autostrade)",
    "testo": "cantiere tra All. Tang. Est Mi-Racc. P.Le Corvetto - Allacc. A1 Milano-Napoli (dal km 1.7 al km 0.367) in direzione Autostrada Milano-Napoli: flesso a 3 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 29/09 05:00 al 15/02 05:00",
@@ -5881,27 +5573,6 @@
    "lat2": 45.4168298639666,
    "lon2": 9.24883923752382,
    "km": 1.3
-  },
-  {
-   "id": "aspi756157",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Capua - Caianello (dal km 709.8 al km 708.4) in direzione Milano: riduzione a 2 corsie (regolazione idraulica), limite 90 km/h · dal 29/12 06:00 al 29/12 18:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T05:00+00:00",
-   "fine": "2026-12-29T17:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 41.2262391446499,
-   "lon": 14.0959522983626,
-   "da": "Capua - Caianello",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.2370702577109,
-   "lon2": 14.0926108305087,
-   "km": 1.4,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi845542",
