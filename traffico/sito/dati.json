@@ -1,26 +1,58 @@
 {
- "aggiornato": "2026-12-30T00:24+00:00",
+ "aggiornato": "2026-12-30T00:39+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (275 cantieri)",
-  "Francia": "ok (220 eventi)",
+  "Autostrade (cantieri)": "ok (273 cantieri)",
+  "Francia": "ok (226 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "d30d52fc0ccad147",
-   "strada": "SS696 Del Parco Regionale Sirente - Velino",
-   "testo": "mezzi spargisale in azione tra Incrocio A24 - Tornimparte e Incrocio SS5 - A25 - Aielli -Celano",
+   "id": "541dd08642f9441d",
+   "strada": "A7 Raccordo Bereguardo-Pavia",
+   "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
+   "tipo": "meteo",
+   "quando": "2026-12-30T00:37:00Z",
+   "lat2": 45.1862964,
+   "lon2": 9.2083602,
+   "a": "Tangenziale Di Pavia",
+   "indicativo": true
+  },
+  {
+   "id": "c074bd67fabe21a2",
+   "strada": "SS16 Adriatica",
+   "testo": "mezzi spargisale in azione tra 453 m dopo Incrocio Termoli - SS87 Sannitica e 8,278 km prima di Incrocio Torre Di Ramitelli",
    "tipo": "altro",
-   "quando": "2026-12-30T00:23:00Z"
+   "quando": "2026-12-30T00:37:00Z"
+  },
+  {
+   "id": "504ed34f416a4775",
+   "strada": "TG-PV Tangenziale Di Pavia",
+   "testo": "nebbia tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
+   "tipo": "meteo",
+   "quando": "2026-12-30T00:37:00Z"
+  },
+  {
+   "id": "d50ef578c191d67e",
+   "strada": "A1 Firenze-Roma",
+   "testo": "nebbia a banchi dalle 01:32 del 30 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Valdarno",
+   "tipo": "meteo",
+   "quando": "2026-12-30T00:36:00Z",
+   "lat": 43.74045,
+   "lon": 11.28486,
+   "da": "Firenze Sud",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 37.0
   },
   {
    "id": "4e8e59e7878bf854",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "veicolo fermo o in avaria dalle 01:16 del 30 dicembre 2026 tra Svincolo Pontebba e Barriera Di Ugovizza-Tarvisio in direzione Tarvisio",
    "tipo": "altro",
-   "quando": "2026-12-30T00:23:00Z",
+   "quando": "2026-12-30T00:36:00Z",
    "lat": 46.50919,
    "lon": 13.32345,
    "da": "Pontebba",
@@ -34,18 +66,93 @@
    "dir": "Tarvisio"
   },
   {
-   "id": "8b29508b069f1160",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 01:18 del 30 dicembre 2026 tra Svincolo Fuorigrotta e Svincolo Vomero in direzione allacciamento diramazione Capodichino",
+   "id": "e1ae82a41df11955",
+   "strada": "A7 Milano-Genova",
+   "testo": "nebbia tra Svincolo Gropello Cairoli e Svincolo Binasco",
+   "tipo": "meteo",
+   "quando": "2026-12-30T00:35:00Z",
+   "lat": 45.173,
+   "lon": 9.00385,
+   "da": "Gropello Cairoli",
+   "lat2": 45.3386,
+   "lon2": 9.09763,
+   "a": "Binasco",
+   "km": 23.8
+  },
+  {
+   "id": "cd1b683587679509",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 01:30 alle 02:15 del 30 dicembre 2026 tra Svincolo Orte e Svincolo Magliano Sabina in direzione Roma",
+   "tipo": "lavori",
+   "quando": "2026-12-30T00:32:00Z",
+   "lat": 42.44882,
+   "lon": 12.34699,
+   "da": "Orte",
+   "lat2": 42.38209,
+   "lon2": 12.47111,
+   "a": "Magliano Sabina",
+   "km": 15.1,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "9898ce13f33ed912",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
    "tipo": "altro",
-   "quando": "2026-12-30T00:22:00Z",
-   "lat": 40.8367,
-   "lon": 14.19873,
-   "da": "Fuorigrotta",
-   "lat2": 40.84622,
-   "lon2": 14.21609,
-   "a": "Vomero",
-   "km": 2.2
+   "quando": "2026-12-30T00:31:00Z"
+  },
+  {
+   "id": "e50b5b2bb6a7cd94",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 01:26 alle 02:11 del 30 dicembre 2026 tra Svincolo Canosa e Allacciamento A16 Napoli-Canosa in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2026-12-30T00:31:00Z",
+   "lat": 41.24041,
+   "lon": 16.10341,
+   "da": "Canosa",
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "9b6fa910542f8971",
+   "strada": "SS212 Della Val Fortore",
+   "testo": "mezzi spargisale in azione tra 1,644 km dopo Incrocio Valico Sella Canala e Incrocio S.Elia A Pianisi",
+   "tipo": "altro",
+   "quando": "2026-12-30T00:29:00Z",
+   "lat2": 41.6696725,
+   "lon2": 14.8442845,
+   "a": "S.Elia A Pianisi",
+   "indicativo": true
+  },
+  {
+   "id": "ff1f968a11f0f822",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 01:25 alle 02:10 del 30 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Canosa in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-30T00:26:00Z",
+   "lat2": 41.24041,
+   "lon2": 16.10341,
+   "a": "Canosa",
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "9c35643dd67b89f3",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 13,503 km dopo Incrocio S.Vito - SS87 Var Ovest Di Campobasso e Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore",
+   "tipo": "altro",
+   "quando": "2026-12-30T00:25:00Z"
+  },
+  {
+   "id": "d30d52fc0ccad147",
+   "strada": "SS696 Del Parco Regionale Sirente - Velino",
+   "testo": "mezzi spargisale in azione tra Incrocio A24 - Tornimparte e Incrocio SS5 - A25 - Aielli -Celano",
+   "tipo": "altro",
+   "quando": "2026-12-30T00:23:00Z"
   },
   {
    "id": "c237721879f10ebd",
@@ -108,40 +215,6 @@
    "a": "Configno",
    "indicativo": true,
    "km": 28.7
-  },
-  {
-   "id": "f4578a1fd894c5d4",
-   "strada": "A14 Bari-Taranto",
-   "testo": "personale su strada causa lavori dalle 01:16 alle 02:01 del 30 dicembre 2026 tra Svincolo Acquaviva Delle Fonti e Svincolo Bari Sud in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-30T00:17:00Z",
-   "lat": 40.89296,
-   "lon": 16.87404,
-   "da": "Acquaviva Delle Fonti",
-   "lat2": 41.06264,
-   "lon2": 16.8331,
-   "a": "Bari Sud",
-   "km": 23.0,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "b6ea7df8c5759d89",
-   "strada": "A14 Bari-Taranto",
-   "testo": "personale su strada causa lavori dalle 01:14 alle 01:59 del 30 dicembre 2026 tra Svincolo Acquaviva Delle Fonti e Svincolo Bari Sud in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2026-12-30T00:16:00Z",
-   "lat": 40.89296,
-   "lon": 16.87404,
-   "da": "Acquaviva Delle Fonti",
-   "lat2": 41.06264,
-   "lon2": 16.8331,
-   "a": "Bari Sud",
-   "km": 23.0,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "9c6756d59ad45a04",
@@ -265,40 +338,6 @@
    "lat": 44.3651,
    "lon": 8.19741,
    "da": "Millesimo"
-  },
-  {
-   "id": "56c5cf7ff7074717",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 00:50 del 30 dicembre 2026 tra Svincolo Caianello e Svincolo Capua in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-29T23:52:00Z",
-   "lat": 41.30548,
-   "lon": 14.08971,
-   "da": "Caianello",
-   "lat2": 41.16377,
-   "lon2": 14.17859,
-   "a": "Capua",
-   "km": 20.9,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "003cd3e183010dbe",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 00:51 alle 01:36 del 30 dicembre 2026 tra Svincolo Attigliano e Svincolo Magliano Sabina in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-29T23:52:00Z",
-   "lat": 42.50959,
-   "lon": 12.29278,
-   "da": "Attigliano",
-   "lat2": 42.38209,
-   "lon2": 12.47111,
-   "a": "Magliano Sabina",
-   "km": 24.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "8e426f4d237e8c55",
@@ -506,21 +545,6 @@
    "dir": "Torino"
   },
   {
-   "id": "4a9d550118eeaaa5",
-   "strada": "SS369 Appula Fortorina",
-   "testo": "mezzi spargisale in azione tra 5,382 km dopo Incrocio Foiano Di Val Fortore e 1,085 km prima di Incrocio Reino - SS212 Della Val Fortore",
-   "tipo": "altro",
-   "quando": "2026-12-29T22:59:00Z",
-   "lat": 41.351825,
-   "lon": 14.97734,
-   "da": "Foiano Di Val Fortore",
-   "lat2": 41.2768774,
-   "lon2": 14.8395369,
-   "a": "Reino - SS212 Della Val Fortore",
-   "indicativo": true,
-   "km": 17.1
-  },
-  {
    "id": "f1b6fa4a6754ee18",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia a banchi tra Svincolo Cremona e Svincolo Manerbio",
@@ -624,21 +648,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "e2be5fa29fa9a794",
-   "strada": "SS361 Septempedana",
-   "testo": "mezzi spargisale in azione tra 3,677 km dopo Incrocio Montecassiano e 3,817 km prima di Incrocio Bagnara",
-   "tipo": "altro",
-   "quando": "2026-12-29T22:03:00Z",
-   "lat": 43.3638315,
-   "lon": 13.4357088,
-   "da": "Montecassiano",
-   "lat2": 38.31438,
-   "lon2": 15.84254,
-   "a": "Bagnara",
-   "indicativo": true,
-   "km": 716.1
   },
   {
    "id": "4548fac8a7d716e4",
@@ -976,16 +985,6 @@
    "quando": "2026-12-29T20:43:00Z"
   },
   {
-   "id": "91ebe14bee6d5268",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Parma Ovest",
-   "tipo": "meteo",
-   "quando": "2026-12-29T20:38:00Z",
-   "lat2": 44.82158,
-   "lon2": 10.20626,
-   "a": "Parma Ovest"
-  },
-  {
    "id": "fbae9f9d6e31e917",
    "strada": "SS10 Padana Inferiore",
    "testo": "mezzi spargisale in azione tra 4,67 km dopo Incrocio Alessandria e 4,843 km prima di Incrocio S.Giuliano",
@@ -1154,33 +1153,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "8272494ab3c04e14",
-   "strada": "SS131 Carlo Felice",
-   "testo": "riduzione di carreggiata causa lavori dalle 07:00 del 11 gennaio 2027 alle 19:00 del 11 febbraio 2027 tra Incrocio Sassari/Ippodromo e Incrocio Scala Di Giocca - SS127 Sett. Sarda in direzione Incrocio Cagliari",
-   "tipo": "lavori",
-   "quando": "2026-12-29T18:04:00Z"
-  },
-  {
-   "id": "63a2105679aca6c0",
-   "strada": "SS125 Orientale Sarda",
-   "testo": "senso unico alternato causa lavori dalle 08:00 del 18 gennaio 2027 alle 17:00 del 19 marzo 2027 tra Incrocio Posada - SS131 Dir/Centr. Nuorese e Incrocio Tanaunella",
-   "tipo": "lavori",
-   "quando": "2026-12-29T18:02:00Z"
-  },
-  {
-   "id": "12c26f19242f162a",
-   "strada": "SS131d-CN Dir/Centr. Nuorese",
-   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 07:00 del 7 alle 17:00 del 11 gennaio 2027 tra Incrocio Olzai E Sedilo e Incrocio Sedilo Nord in direzione Abbasanta",
-   "tipo": "lavori",
-   "quando": "2026-12-29T18:02:00Z",
-   "lat2": 40.18024,
-   "lon2": 8.9485,
-   "a": "Sedilo Nord",
-   "dirlat": 40.126752,
-   "dirlon": 8.818027,
-   "dir": "Abbasanta"
   },
   {
    "id": "aspi557381",
@@ -5234,24 +5206,6 @@
    "dir": "Canosa"
   },
   {
-   "id": "aspi339031",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Canosa - Allac. A16 Napoli-Canosa (dal km 606.7 al km 606.0) in direzione Autostrada Milano-Napoli: corsia unica (barriera di sicurezza), limite 60 km/h · dal 29/12 22:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T21:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.2423723244002,
-   "lon": 16.0587858667965,
-   "da": "Canosa - Allac. A16 Napoli-Canosa",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.241704029795,
-   "lon2": 16.05615910532,
-   "km": 0.7
-  },
-  {
    "id": "aspi234311",
    "strada": "A27 Venezia - Belluno (Autostrade)",
    "testo": "cantiere tra Entrata Vittorio Veneto Nord in direzione Entrambe: deviazione a 1 corsia (barriera di sicurezza) · dal 28/09 07:00 al 28/02 08:00",
@@ -6150,27 +6104,6 @@
    "dirlat": 45.58182,
    "dirlon": 11.5079375,
    "dir": "Tangenziale"
-  },
-  {
-   "id": "aspi339029",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Allac. A16 Napoli-Canosa - Canosa (dal km 605.3 al km 606.6) in direzione Taranto: corsia unica (barriera di sicurezza), limite 60 km/h · dal 29/12 22:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T21:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.2417792367942,
-   "lon": 16.0503260567193,
-   "da": "Allac. A16 Napoli-Canosa - Canosa",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.2423344691341,
-   "lon2": 16.059002571884,
-   "km": 1.3,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "aspi756385",
@@ -9703,32 +9636,6 @@
    "paese": "Francia"
   },
   {
-   "id": "fdc32330d87ef8b1",
-   "strada": "N88 (Francia)",
-   "testo": "incidente dalle 23:22 del 29 dicembre 2026 · 570 m a nord di Brives-Charensac ovest",
-   "tipo": "incidente",
-   "quando": "2026-12-29T23:22:25.070+01:00",
-   "corsie": "",
-   "inizio": "2026-12-29T23:22:21.224000+01:00",
-   "fine": "",
-   "lat": 45.05514,
-   "lon": 3.90915,
-   "paese": "Francia"
-  },
-  {
-   "id": "666b2cac99e3b04c",
-   "strada": "A75 (Francia)",
-   "testo": "incidente dalle 22:35 del 29 dicembre 2026 · 566 m a sud di Agde · Fuori dalle corsie di marcia · Direzione Clermont-Ferrand (da Béziers)",
-   "tipo": "incidente",
-   "quando": "2026-12-29T23:31:27.641+01:00",
-   "corsie": "",
-   "inizio": "2026-12-29T22:35:25.436000+01:00",
-   "fine": "",
-   "lat": 43.44564,
-   "lon": 3.40945,
-   "paese": "Francia"
-  },
-  {
    "id": "fb8c746df3ecee87",
    "strada": "A84 (Francia)",
    "testo": "incidente dalle 23:47 del 29 dicembre 2026 · 2922 m a sud di area di servizio di Gosné · Direzione Caen (da Rennes)",
@@ -9740,21 +9647,6 @@
    "lat": 48.23219,
    "lon": -1.48471,
    "paese": "Francia"
-  },
-  {
-   "id": "4dcefc3e825f8bd5",
-   "strada": "A660 (Francia)",
-   "testo": "lavori dalle 21:49 del 29 dicembre 2026 · Da 2895 m a ovest dell’Eyre fino a 478 m a est di Le Teich · Direzione Arcachon (da Bordeaux)",
-   "tipo": "lavori",
-   "quando": "2026-12-30T00:01:54.947+01:00",
-   "corsie": "",
-   "inizio": "2026-12-29T21:49:40.743000+01:00",
-   "fine": "",
-   "lat": 44.61171,
-   "lon": -1.01956,
-   "paese": "Francia",
-   "lat2": 44.61189,
-   "lon2": -1.01195
   },
   {
    "id": "24c1c1acdf3bd836",
@@ -9783,16 +9675,133 @@
    "paese": "Francia"
   },
   {
-   "id": "faf1b7508711570c",
-   "strada": "A47 (Francia)",
-   "testo": "incidente dalle 00:21 del 30 dicembre 2026 · 321 m a est di Trèves · Fuori dalle corsie di marcia · Direzione Saint-Étienne (da Lyon)",
+   "id": "9598a25121c9cbe6",
+   "strada": "Strada (Francia)",
+   "testo": "incidente dalle 00:50 del 30 dicembre 2026 · 1559 m a nord di Angoulême centro · Fuori dalle corsie di marcia · Su rampa di entrata · Direzione Bordeaux (da Paris)",
    "tipo": "incidente",
-   "quando": "2026-12-30T00:21:15.011+01:00",
+   "quando": "2026-12-30T00:50:24.677+01:00",
    "corsie": "",
-   "inizio": "2026-12-30T00:21:13.692000+01:00",
+   "inizio": "2026-12-30T00:50:23.535000+01:00",
    "fine": "",
-   "lat": 45.54368,
-   "lon": 4.66271,
+   "lat": 45.67447,
+   "lon": 0.14037,
+   "paese": "Francia"
+  },
+  {
+   "id": "462b3ed060984097",
+   "strada": "Strada (Francia)",
+   "testo": "incidente dalle 00:34 del 30 dicembre 2026 · 2033 m a ovest di Nantes Est · Su rampa di uscita · Direzione Poitiers (da Nantes)",
+   "tipo": "incidente",
+   "quando": "2026-12-30T00:52:03.105+01:00",
+   "corsie": "",
+   "inizio": "2026-12-30T00:34:34.804000+01:00",
+   "fine": "",
+   "lat": 47.21818,
+   "lon": -1.45454,
+   "paese": "Francia"
+  },
+  {
+   "id": "094b2788c2373045",
+   "strada": "N249 (Francia)",
+   "testo": "incidente dalle 00:34 del 30 dicembre 2026 · 2002 m a ovest di Nantes Est · Direzione Poitiers (da Nantes)",
+   "tipo": "incidente",
+   "quando": "2026-12-30T00:52:03.105+01:00",
+   "corsie": "",
+   "inizio": "2026-12-30T00:34:34.804000+01:00",
+   "fine": "",
+   "lat": 47.21793,
+   "lon": -1.45432,
+   "paese": "Francia"
+  },
+  {
+   "id": "dcf0f5535c07c958",
+   "strada": "N12 (Francia)",
+   "testo": "segnalazione dalle 00:56 del 30 dicembre 2026 · 104 m a est di Kergono · Direzione Brest (da Paris)",
+   "tipo": "altro",
+   "quando": "2026-12-30T00:56:38.788+01:00",
+   "corsie": "",
+   "inizio": "2026-12-30T00:56:36.596000+01:00",
+   "fine": "",
+   "lat": 48.27367,
+   "lon": -2.18062,
+   "paese": "Francia"
+  },
+  {
+   "id": "8e8a248f4896d452",
+   "strada": "A7 (Francia)",
+   "testo": "incidente dalle 00:59 del 30 dicembre 2026 · 2119 m a est di i Pennes-Mirabeau · Direzione Lyon (da Marseille)",
+   "tipo": "incidente",
+   "quando": "2026-12-30T01:00:09.562+01:00",
+   "corsie": "",
+   "inizio": "2026-12-30T00:59:46.126000+01:00",
+   "fine": "",
+   "lat": 43.39843,
+   "lon": 5.35013,
+   "paese": "Francia"
+  },
+  {
+   "id": "1203f62d00d084c8",
+   "strada": "A20 (Francia)",
+   "testo": "incidente dalle 01:00 del 30 dicembre 2026 · 5313 m a nord di Donzenac nord - Sadroc · Direzione Toulouse (da Paris)",
+   "tipo": "incidente",
+   "quando": "2026-12-30T01:00:50.012+01:00",
+   "corsie": "",
+   "inizio": "2026-12-30T01:00:47.503000+01:00",
+   "fine": "",
+   "lat": 45.29011,
+   "lon": 1.57311,
+   "paese": "Francia"
+  },
+  {
+   "id": "7dfb403a23b83dc3",
+   "strada": "A660 (Francia)",
+   "testo": "incidente dalle 01:02 del 30 dicembre 2026 · 32 m a est di Le Teich · Direzione Arcachon (da Bordeaux)",
+   "tipo": "incidente",
+   "quando": "2026-12-30T01:02:43.164+01:00",
+   "corsie": "",
+   "inizio": "2026-12-30T01:02:42.140000+01:00",
+   "fine": "",
+   "lat": 44.61184,
+   "lon": -1.02519,
+   "paese": "Francia"
+  },
+  {
+   "id": "b800828971fa9d11",
+   "strada": "A68 (Francia)",
+   "testo": "segnalazione dalle 01:09 del 30 dicembre 2026 · 4534 m a ovest di Saint-Sulpice · Direzione Albi (da Toulouse)",
+   "tipo": "altro",
+   "quando": "2026-12-30T01:09:59.463+01:00",
+   "corsie": "",
+   "inizio": "2026-12-30T01:09:56.483000+01:00",
+   "fine": "",
+   "lat": 43.75351,
+   "lon": 1.65622,
+   "paese": "Francia"
+  },
+  {
+   "id": "16447c0c48ac61d0",
+   "strada": "N118 (Francia)",
+   "testo": "incidente dalle 00:51 del 30 dicembre 2026 · Su 0 m · 25 m a nord di Z.A. Courtabœuf · Direzione i Ulis (A10) (da Sèvres (N10))",
+   "tipo": "incidente",
+   "quando": "2026-12-30T01:15:02.865+01:00",
+   "corsie": "",
+   "inizio": "2026-12-30T00:51:06+01:00",
+   "fine": "",
+   "lat": 48.68464,
+   "lon": 2.18944,
+   "paese": "Francia"
+  },
+  {
+   "id": "e96e28e6ddd5ebe0",
+   "strada": "N104 (Francia)",
+   "testo": "incidente dalle 00:24 del 30 dicembre 2026 · Su 0 m · 280 m a ovest di Sainte-Geneviève-des-Bois · Direzione Villiers-Adam (da i Ulis)",
+   "tipo": "incidente",
+   "quando": "2026-12-30T01:22:03.706+01:00",
+   "corsie": "",
+   "inizio": "2026-12-30T00:24:12+01:00",
+   "fine": "",
+   "lat": 48.62548,
+   "lon": 2.3369,
    "paese": "Francia"
   }
  ]
