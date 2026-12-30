@@ -1,13 +1,118 @@
 {
- "aggiornato": "2026-12-30T00:39+00:00",
+ "aggiornato": "2026-12-30T00:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (273 cantieri)",
+  "Autostrade (cantieri)": "ok (271 cantieri)",
   "Francia": "ok (226 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "5de3f362e40ef3c9",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 01:49 del 30 dicembre 2026 tra Svincolo Benevento - Raccordo Di Benevento e Svincolo Grottaminarda in direzione Canosa",
+   "tipo": "lavori",
+   "quando": "2026-12-30T00:50:00Z",
+   "lat2": 41.06379,
+   "lon2": 15.0608,
+   "a": "Grottaminarda",
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "87e67bdbc5580a21",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 01:49 del 30 dicembre 2026 tra Svincolo Grottaminarda e Svincolo Benevento - Raccordo Di Benevento in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-30T00:50:00Z",
+   "lat": 41.06379,
+   "lon": 15.0608,
+   "da": "Grottaminarda",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "4e8e59e7878bf854",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "veicolo fermo o in avaria dalle 01:16 del 30 dicembre 2026 tra Svincolo Pontebba e Barriera Di Ugovizza-Tarvisio in direzione Tarvisio",
+   "tipo": "altro",
+   "quando": "2026-12-30T00:47:00Z",
+   "lat": 46.50919,
+   "lon": 13.32345,
+   "da": "Pontebba",
+   "lat2": 46.502968,
+   "lon2": 13.4951477,
+   "a": "Ugovizza-Tarvisio",
+   "indicativo": true,
+   "km": 15.8,
+   "dirlat": 46.5052624,
+   "dirlon": 13.5783734,
+   "dir": "Tarvisio"
+  },
+  {
+   "id": "7eb47715f0f57f29",
+   "strada": "SS711 NSA277 Tangenziale Ovest di Campobasso",
+   "testo": "mezzi spargisale in azione tra Svincolo San Vito - SS87 e Svincolo Santa Maria de Foras",
+   "tipo": "altro",
+   "quando": "2026-12-30T00:45:00Z",
+   "lat": 39.443245,
+   "lon": 9.540751,
+   "da": "San Vito - SS87",
+   "lat2": 41.5638562,
+   "lon2": 14.6302137,
+   "a": "Santa Maria de Foras",
+   "indicativo": true,
+   "km": 588.7
+  },
+  {
+   "id": "c1eba822eb839eda",
+   "strada": "A14 Bari-Taranto",
+   "testo": "personale su strada causa lavori dalle 01:38 alle 02:23 del 30 dicembre 2026 tra Svincolo Acquaviva Delle Fonti e Svincolo Bari Sud in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2026-12-30T00:43:00Z",
+   "lat": 40.89296,
+   "lon": 16.87404,
+   "da": "Acquaviva Delle Fonti",
+   "lat2": 41.06264,
+   "lon2": 16.8331,
+   "a": "Bari Sud",
+   "km": 23.0,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "3c152a053f0507c0",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "mezzi spargisale in azione dalle 01:42 del 30 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2026-12-30T00:43:00Z"
+  },
+  {
+   "id": "dcc2ae0db981da89",
+   "strada": "SS647 Fondo Valle Del Biferno",
+   "testo": "mezzi spargisale in azione tra Incrocio Boiano - SS17 Dell app. Abruz. E Appulo Sann. e Incrocio Staz. Di Guglionesi - SS87 Sannitica",
+   "tipo": "altro",
+   "quando": "2026-12-30T00:41:00Z",
+   "lat2": 41.9320153,
+   "lon2": 14.9861424,
+   "a": "Staz. Di Guglionesi - SS87 Sannitica",
+   "indicativo": true
+  },
+  {
+   "id": "4dd0707b71cc0919",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
+   "tipo": "altro",
+   "quando": "2026-12-30T00:41:00Z",
+   "lat": 41.4139375,
+   "lon": 14.6572772,
+   "da": "Staz. Di Sepino",
+   "indicativo": true
+  },
   {
    "id": "541dd08642f9441d",
    "strada": "A7 Raccordo Bereguardo-Pavia",
@@ -46,24 +151,6 @@
    "lon2": 11.55982,
    "a": "Valdarno",
    "km": 37.0
-  },
-  {
-   "id": "4e8e59e7878bf854",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "veicolo fermo o in avaria dalle 01:16 del 30 dicembre 2026 tra Svincolo Pontebba e Barriera Di Ugovizza-Tarvisio in direzione Tarvisio",
-   "tipo": "altro",
-   "quando": "2026-12-30T00:36:00Z",
-   "lat": 46.50919,
-   "lon": 13.32345,
-   "da": "Pontebba",
-   "lat2": 46.502968,
-   "lon2": 13.4951477,
-   "a": "Ugovizza-Tarvisio",
-   "indicativo": true,
-   "km": 15.8,
-   "dirlat": 46.5052624,
-   "dirlon": 13.5783734,
-   "dir": "Tarvisio"
   },
   {
    "id": "e1ae82a41df11955",
@@ -340,23 +427,6 @@
    "da": "Millesimo"
   },
   {
-   "id": "8e426f4d237e8c55",
-   "strada": "A4 Milano-Brescia",
-   "testo": "personale su strada causa lavori dalle 00:46 alle 01:31 del 30 dicembre 2026 tra Svincolo Grumello e Svincolo Seriate in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-29T23:48:00Z",
-   "lat": 45.63374,
-   "lon": 9.85177,
-   "da": "Grumello",
-   "lat2": 45.65439,
-   "lon2": 9.75478,
-   "a": "Seriate",
-   "km": 9.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "7e00b52e81622424",
    "strada": "SS3 Via Flaminia",
    "testo": "mezzi spargisale in azione tra Incrocio Via Cassia e 11,6 km prima di Incrocio Ponte Sanguinaro - SS3 Ter",
@@ -589,20 +659,6 @@
    "dirlat": 41.2035193,
    "dirlon": 14.1168624,
    "dir": "Caserta"
-  },
-  {
-   "id": "4e15c33ad0a5878c",
-   "strada": "A1 Roma-Napoli",
-   "testo": "mezzi spargisale in azione dalle 22:03 del 29 dicembre 2026 tra Svincolo Frosinone e Svincolo Cassino",
-   "tipo": "altro",
-   "quando": "2026-12-29T22:21:00Z",
-   "lat": 41.6187,
-   "lon": 13.31508,
-   "da": "Frosinone",
-   "lat2": 41.45947,
-   "lon2": 13.79302,
-   "a": "Cassino",
-   "km": 52.2
   },
   {
    "id": "453446b9c5280bdd",
@@ -850,13 +906,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "82f97cf679364a62",
-   "strada": "R20 Raccordo Chieti-Pescara",
-   "testo": "trasporti eccezionali tra Svincolo Villareia - SS5 Tiburtina e Svincolo SS16 Adriatica in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-29T21:15:00Z"
-  },
-  {
    "id": "52afe01b0bfa9e07",
    "strada": "A14 Bologna-Ancona",
    "testo": "nebbia a banchi dalle 18:26 del 29 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Rimini Sud",
@@ -969,20 +1018,6 @@
    "lat": 43.5941,
    "lon": 13.35155,
    "da": "Aeroporto"
-  },
-  {
-   "id": "53f8f0f39aba7157",
-   "strada": "R20 Raccordo Chieti-Pescara",
-   "testo": "mezzi spargisale in azione tra Svincolo Villareia - SS5 Tiburtina e Svincolo SS16 Adriatica",
-   "tipo": "altro",
-   "quando": "2026-12-29T20:51:00Z"
-  },
-  {
-   "id": "3fdceeb0d3e5fdaf",
-   "strada": "SS714 NSA343-NSA297 Tangenziale di Pescara",
-   "testo": "mezzi spargisale in azione tra Incrocio Montesilvano - SP25B e Rotatoria SP214 ex SS263 di Val di Foro e Bocca di Valle",
-   "tipo": "altro",
-   "quando": "2026-12-29T20:43:00Z"
   },
   {
    "id": "fbae9f9d6e31e917",
@@ -1129,30 +1164,6 @@
    "testo": "senso unico alternato causa lavori dalle 00:01 del 11 gennaio alle 23:59 del 26 febbraio 2027 tra Incrocio Suaredda e Incrocio Monte Petrosu",
    "tipo": "lavori",
    "quando": "2026-12-29T18:13:00Z"
-  },
-  {
-   "id": "e5324fcb272707c9",
-   "strada": "SS131d-CN Dir/Centr. Nuorese",
-   "testo": "scambio di carreggiata causa lavori dalle 00:00 del 9 novembre 2026 alle 18:00 del 31 marzo 2027 a Incrocio Nuoro/Incrocio SS389 Del Correboi in direzione Olbia",
-   "tipo": "lavori",
-   "quando": "2026-12-29T18:09:00Z"
-  },
-  {
-   "id": "cc0c2c65042540f1",
-   "strada": "A24 Roma-Teramo",
-   "testo": "perdita di carico dalle 19:07 del 29 dicembre 2026 tra Svincolo Tagliacozzo e Svincolo Carsoli-Oricola in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-29T18:08:00Z",
-   "lat": 42.13652,
-   "lon": 13.14214,
-   "da": "Tagliacozzo",
-   "lat2": 42.08735,
-   "lon2": 13.05826,
-   "a": "Carsoli-Oricola",
-   "km": 10.6,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "aspi557381",
@@ -5107,45 +5118,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi970218",
-   "strada": "A9 Lainate-Como Chiasso (Autostrade)",
-   "testo": "cantiere tra Allacciamento A9/A36 - Svincolo Di Lomazzo (dal km 23.0 al km 25.3) in direzione Svizzera: riduzione a 2 corsie (ripristino a seguito incidente), limite 90 km/h · dal 29/12 21:00 al 30/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T20:00+00:00",
-   "fine": "2026-12-30T04:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 45.6885460598637,
-   "lon": 9.01699251808518,
-   "da": "Allacciamento A9/A36 - Svincolo Di Lomazzo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 45.7072989481025,
-   "lon2": 9.02222805991031,
-   "km": 2.3,
-   "dirlat": 44.1590056,
-   "dirlon": 11.075407,
-   "dir": "Svizzera"
-  },
-  {
-   "id": "aspi338985",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Acquaviva Delle Fonti - Bari Sud (dal km 690.6 al km 689.3) in direzione Autostrada Milano-Napoli: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 29/12 22:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T21:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.9593343112903,
-   "lon": 16.8335856919248,
-   "da": "Acquaviva Delle Fonti - Bari Sud",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.9649443882349,
-   "lon2": 16.8315951680873,
-   "km": 1.3
-  },
-  {
    "id": "aspi751628",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Allac. A1 Milano-Napoli - Allac. A14 Bologna-Taranto (dal km 0.255 al km 1.404) in direzione Autostrada Bologna-Taranto: flesso a 2 corsie (viadotto o ponte impalcato), limite 60 km/h · dal 09/08/2024 22:00 al 31/12/2027 22:00",
@@ -5548,27 +5520,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi1014411",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Allac. A12 Genova-Rosignano - Busalla (dal km 127.2 al km 125.0) in direzione Milano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 29/12 23:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T22:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4571825644852,
-   "lon": 8.90426370742879,
-   "da": "Allac. A12 Genova-Rosignano - Busalla",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4744253742353,
-   "lon2": 8.91064532483414,
-   "km": 2.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi82265",
    "strada": "A56 Tangenziale Di Napoli (Autostrade)",
    "testo": "cantiere tra Via Campana - Ingresso Arco Felice (dal km 2.45 al km 2.1) in direzione Pozzuoli: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 30/11 20:00 al 12/01 23:59",
@@ -5669,6 +5620,27 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "aspi1014413",
+   "strada": "A7 Milano-Genova (Autostrade)",
+   "testo": "cantiere tra Allac. A12 Genova-Rosignano - Busalla (dal km 127.2 al km 125.0) in direzione Milano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 29/12 23:00 al 30/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-29T22:00+00:00",
+   "fine": "2026-12-30T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.4571825644852,
+   "lon": 8.90426370742879,
+   "da": "Allac. A12 Genova-Rosignano - Busalla",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.4744253742353,
+   "lon2": 8.91064532483414,
+   "km": 2.2,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi967928",
