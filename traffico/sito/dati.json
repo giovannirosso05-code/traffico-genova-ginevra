@@ -1,19 +1,245 @@
 {
- "aggiornato": "2026-12-30T18:48+00:00",
+ "aggiornato": "2026-12-30T19:02+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (273 cantieri)",
+  "Autostrade (cantieri)": "ok (272 cantieri)",
   "Francia": "ok (263 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "5039ffb713274261",
-   "strada": "Genova Piazza Dinegro",
-   "testo": "incidente a Piazza Dinegro",
+   "id": "0b320864690efcb8",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "prevista neve tra Barriera Di Salbertrand e Svincolo Bardonecchia",
+   "tipo": "meteo",
+   "quando": "2026-12-30T18:59:00Z",
+   "lat": 45.05814,
+   "lon": 6.86636,
+   "da": "Salbertrand",
+   "lat2": 45.07792,
+   "lon2": 6.71314,
+   "a": "Bardonecchia",
+   "km": 14.7
+  },
+  {
+   "id": "ba2518453cc5bf0d",
+   "strada": "SS81 Piceno Aprutina",
+   "testo": "mezzi spargisale in azione tra 784 m dopo Incrocio Teramo - SS80 Del Gran Sasso D italia e 13,433 km prima di Incrocio Penne",
+   "tipo": "altro",
+   "quando": "2026-12-30T18:59:00Z",
+   "lat": 42.627754,
+   "lon": 13.6506485,
+   "da": "Teramo - SS80 Del Gran Sasso D italia",
+   "lat2": 42.9854982,
+   "lon2": 13.7985333,
+   "a": "Penne",
+   "indicativo": true,
+   "km": 49.9
+  },
+  {
+   "id": "f79ae9051db8b193",
+   "strada": "SS16 Adriatica",
+   "testo": "traffico rallentato causa incidente a Incrocio Ortona in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
    "tipo": "incidente",
-   "quando": "2026-12-30T18:47:00Z"
+   "quando": "2026-12-30T18:59:00Z",
+   "lat": 42.33094,
+   "lon": 14.37993,
+   "da": "Ortona"
+  },
+  {
+   "id": "3474c0f3db24152e",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "mezzi spargisale in azione dalle 19:58 del 30 dicembre 2026 tra Svincolo Libero Aosta Ovest e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2026-12-30T18:59:00Z"
+  },
+  {
+   "id": "f7fe501ca7e5fe64",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 19:47 del 30 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Ponzano Romano-Soratte in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-30T18:59:00Z",
+   "lat": 42.38209,
+   "lon": 12.47111,
+   "da": "Magliano Sabina",
+   "lat2": 42.27501,
+   "lon2": 12.54327,
+   "a": "Ponzano Romano-Soratte",
+   "km": 16.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "f1b7aad64413ac21",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 19:55 del 30 dicembre 2026 tra Svincolo Capannori e Svincolo Lucca in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-30T18:58:00Z",
+   "lat": 43.82223,
+   "lon": 10.60021,
+   "da": "Capannori",
+   "lat2": 43.8353,
+   "lon2": 10.47368,
+   "a": "Lucca",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "2833b264616da120",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 19:55 alle 20:40 del 30 dicembre 2026 tra Svincolo Faenza e Allacciamento Diramazione Per Ravenna in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-30T18:58:00Z",
+   "lat": 44.32394,
+   "lon": 11.90469,
+   "da": "Faenza",
+   "lat2": 44.4107202,
+   "lon2": 12.1078116,
+   "a": "Per Ravenna",
+   "indicativo": true,
+   "km": 22.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "7ec674fc035fecb3",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "materiali dispersi tra 4,334 km dopo Svincolo Pietra Ligure e 6,211 km prima di Svincolo Albenga in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-30T18:57:00Z",
+   "lat": 44.15273,
+   "lon": 8.26249,
+   "da": "Pietra Ligure",
+   "lat2": 44.06612,
+   "lon2": 8.17497,
+   "a": "Albenga",
+   "km": 14.3,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "792361370d969c02",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "malore dalle 19:55 del 30 dicembre 2026 tra Svincolo Casale Monferrato Sud e Allacciamento A21 Torino-Piacenza-Brescia in direzione Genova Voltri",
+   "tipo": "altro",
+   "quando": "2026-12-30T18:57:00Z",
+   "lat": 45.12879,
+   "lon": 8.48688,
+   "da": "Casale Monferrato Sud",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "34dab12fa6cc0e69",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 19:54 del 30 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Nola in direzione Salerno",
+   "tipo": "lavori",
+   "quando": "2026-12-30T18:56:00Z",
+   "lat2": 40.93571,
+   "lon2": 14.49396,
+   "a": "Nola",
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "a48073620a6c2f05",
+   "strada": "A7 Milano-Genova",
+   "testo": "pioggia tra Svincolo Milano e Allacciamento A21 Torino-Piacenza-Brescia",
+   "tipo": "meteo",
+   "quando": "2026-12-30T18:55:00Z",
+   "lat": 44.51821,
+   "lon": 11.28293,
+   "da": "Milano"
+  },
+  {
+   "id": "d780754a8bf4f373",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "pioggia tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
+   "tipo": "meteo",
+   "quando": "2026-12-30T18:55:00Z"
+  },
+  {
+   "id": "eedec8538d8b8543",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Lecco",
+   "tipo": "meteo",
+   "quando": "2026-12-30T18:54:00Z",
+   "lat2": 45.83906,
+   "lon2": 9.40158,
+   "a": "Lecco"
+  },
+  {
+   "id": "82257e4721ce8d71",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "pioggia tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "meteo",
+   "quando": "2026-12-30T18:54:00Z",
+   "lat": 45.34132,
+   "lon": 9.32065,
+   "da": "Tangenziale Est Di Milano"
+  },
+  {
+   "id": "712c2e95699611e0",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 19:49 del 30 dicembre 2026 tra Svincolo Altopascio e Svincolo Chiesina Uzzanese in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-30T18:50:00Z",
+   "lat": 43.82479,
+   "lon": 10.69117,
+   "da": "Altopascio",
+   "lat2": 43.84222,
+   "lon2": 10.71857,
+   "a": "Chiesina Uzzanese",
+   "km": 3.5,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "df0b34516b73c384",
+   "strada": "A1 Firenze-Roma",
+   "testo": "pioggia dalle 19:00 del 30 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Orte",
+   "tipo": "chiusura",
+   "quando": "2026-12-30T18:50:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 42.44882,
+   "lon2": 12.34699,
+   "a": "Orte",
+   "km": 85.7
+  },
+  {
+   "id": "24bcc43764f8c9b9",
+   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
+   "testo": "code dalle 20:46 del 30 dicembre 2026 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
+   "tipo": "code",
+   "quando": "2026-12-30T18:49:00Z"
+  },
+  {
+   "id": "587045d78e35d1b7",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 19:47 del 30 dicembre 2026 tra Svincolo Marotta-Mondolfo e Svincolo Senigallia in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2026-12-30T18:48:00Z",
+   "lat": 43.76419,
+   "lon": 13.1277,
+   "da": "Marotta-Mondolfo",
+   "lat2": 43.70285,
+   "lon2": 13.21112,
+   "a": "Senigallia",
+   "km": 11.5,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
   },
   {
    "id": "af6b6667aa003732",
@@ -59,13 +285,6 @@
    "dir": "Taranto"
   },
   {
-   "id": "fb45b7dbe66e5d1c",
-   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
-   "testo": "code dalle 20:26 del 30 dicembre 2026 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
-   "tipo": "code",
-   "quando": "2026-12-30T18:45:00Z"
-  },
-  {
    "id": "7b5e2fcabec7491b",
    "strada": "A55 Tangenziale Sud Di Torino",
    "testo": "incidente causa imprecisate a Svincolo Stupinigi in direzione Allacciamento Interconnessione Tangenziale Nord",
@@ -74,23 +293,6 @@
    "lat": 45.00782,
    "lon": 7.61927,
    "da": "Stupinigi"
-  },
-  {
-   "id": "d6bf490f2b28d2b0",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 19:33 del 30 dicembre 2026 tra Svincolo Ferentino e Svincolo Anagni - Fiuggi in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-30T18:44:00Z",
-   "lat": 41.64453,
-   "lon": 13.25583,
-   "da": "Ferentino",
-   "lat2": 41.72172,
-   "lon2": 13.11652,
-   "a": "Anagni - Fiuggi",
-   "km": 17.3,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "898ffd9c80e89b00",
@@ -102,21 +304,6 @@
    "lon": 7.685363,
    "da": "Torino - Corso Giulio Cesare",
    "indicativo": true
-  },
-  {
-   "id": "865c846106731788",
-   "strada": "Roma Via Federico Ozanam",
-   "testo": "incidente traffico rallentato tra Via Nadina Helbig e Via di Donna Olimpia",
-   "tipo": "incidente",
-   "quando": "2026-12-30T18:41:00Z",
-   "lat": 41.8775998,
-   "lon": 12.4494055,
-   "da": "Via Nadina Helbig",
-   "lat2": 41.8789781,
-   "lon2": 12.4513837,
-   "a": "Via di Donna Olimpia",
-   "indicativo": true,
-   "km": 0.3
   },
   {
    "id": "ce411e34258c818f",
@@ -167,19 +354,6 @@
    "dir": "Teramo"
   },
   {
-   "id": "097892f8c022f1ea",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 19:32 del 30 dicembre 2026 tra Svincolo Centro Direzionale e Allacciamento A1 Sud/Diramazione Capodichino in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-30T18:33:00Z",
-   "lat": 40.86983,
-   "lon": 14.32124,
-   "da": "Centro Direzionale",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "4eab65e9a346ca61",
    "strada": "A1 Diramazione Roma Sud",
    "testo": "veicolo fermo o in avaria dalle 19:23 del 30 dicembre 2026 tra Svincolo Monteporzio e Svincolo San Cesareo in direzione autostrada Milano-Napoli",
@@ -212,23 +386,6 @@
    "dirlat": 45.391408,
    "dirlon": 11.8058487,
    "dir": "Padova"
-  },
-  {
-   "id": "328d2248982b4fc6",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 19:16 del 30 dicembre 2026 tra Svincolo Valmontone e Allacciamento Diramazione Roma Sud in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-30T18:31:00Z",
-   "lat": 41.76583,
-   "lon": 12.92644,
-   "da": "Valmontone",
-   "lat2": 41.80258,
-   "lon2": 12.82107,
-   "a": "Roma Sud",
-   "km": 11.6,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "f57b36c1f25c7b3e",
@@ -283,13 +440,6 @@
    "strada": "SS51 Di Alemagna",
    "testo": "mezzi spargisale in azione tra 1,048 km dopo Incrocio Sella Fadaldo - SS422 Diramazione Alpago E Cansiglio e 113 m prima di Incrocio Ponte Nelle Alpi - SS50 Grappa E Passo Rolle",
    "tipo": "altro",
-   "quando": "2026-12-30T18:25:00Z"
-  },
-  {
-   "id": "5250dff29bcdb9ae",
-   "strada": "Genova Via Hermada",
-   "testo": "incidente a Via Hermada",
-   "tipo": "incidente",
    "quando": "2026-12-30T18:25:00Z"
   },
   {
@@ -353,45 +503,11 @@
    "dir": "Milano"
   },
   {
-   "id": "2136e508136f6dff",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria a Svincolo Aulla in direzione La Spezia",
-   "tipo": "altro",
-   "quando": "2026-12-30T18:08:00Z",
-   "lat": 44.2201,
-   "lon": 9.95831,
-   "da": "Aulla",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
-  },
-  {
    "id": "823a3a2176245b10",
    "strada": "A13 Bologna-Padova",
    "testo": "veicolo fermo o in avaria dalle 18:35 del 30 dicembre 2026 a Svincolo Rovigo Sud - Villa Marzana in direzione da Bologna",
    "tipo": "altro",
    "quando": "2026-12-30T18:06:00Z"
-  },
-  {
-   "id": "22083b6b64174ace",
-   "strada": "A1 Firenze-Roma",
-   "testo": "pioggia dalle 19:00 del 30 dicembre 2026 tra Svincolo Orvieto e Svincolo Orte",
-   "tipo": "meteo",
-   "quando": "2026-12-30T18:02:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 40.6
-  },
-  {
-   "id": "62550cd0c91ca030",
-   "strada": "Roma Viale del Sommergibile",
-   "testo": "incidente traffico rallentato a Via Domenico Baffigo",
-   "tipo": "incidente",
-   "quando": "2026-12-30T18:01:00Z"
   },
   {
    "id": "c9d94ac92ccbb94e",
@@ -529,23 +645,6 @@
    "a": "Varese"
   },
   {
-   "id": "9ae6469ac8839293",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 18:43 del 30 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-30T17:45:00Z",
-   "lat": 42.71551,
-   "lon": 12.14887,
-   "da": "Orvieto",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 30.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "1721ae58d467dd9b",
    "strada": "SS7 Bis Di Terra Di Lavoro",
    "testo": "fondo stradale dissestato a Incrocio Nola A30 Ce-Sa - Sgc Nola-Domitio in direzione Incrocio Pianodardine - SS7 Via Appia",
@@ -644,27 +743,6 @@
    "da": "Genova Bolzaneto"
   },
   {
-   "id": "d624834d29347963",
-   "strada": "Perugia Via Leonida Mastrodicasa",
-   "testo": "incidente a Via Leonida Mastrodicasa",
-   "tipo": "incidente",
-   "quando": "2026-12-30T17:31:00Z"
-  },
-  {
-   "id": "1148256219c47cff",
-   "strada": "A13 Bologna-Padova",
-   "testo": "pioggia dalle 18:29 del 30 dicembre 2026 tra Svincolo Occhiobello e Svincolo Boara",
-   "tipo": "meteo",
-   "quando": "2026-12-30T17:30:00Z",
-   "lat": 44.92331,
-   "lon": 11.59147,
-   "da": "Occhiobello",
-   "lat2": 45.11573,
-   "lon2": 11.76611,
-   "a": "Boara",
-   "km": 30.5
-  },
-  {
    "id": "00ef2bd3be9d614d",
    "strada": "A5 Torino-Courmayeur",
    "testo": "pioggia tra Svincolo Quincinetto e Svincolo Verres",
@@ -677,20 +755,6 @@
    "lon2": 7.68527,
    "a": "Verres",
    "km": 18.0
-  },
-  {
-   "id": "63624c349dde61c4",
-   "strada": "Roma Largo Damiano Chiesa",
-   "testo": "incidente traffico rallentato a Via Ugo De Carolis",
-   "tipo": "incidente",
-   "quando": "2026-12-30T17:28:00Z"
-  },
-  {
-   "id": "1ac85aa36e10aad7",
-   "strada": "Genova Via degli Artigiani",
-   "testo": "incidente a Via degli Artigiani",
-   "tipo": "incidente",
-   "quando": "2026-12-30T17:27:00Z"
   },
   {
    "id": "357c9d2bcbefc8e3",
@@ -732,13 +796,6 @@
    "dir": "Roma"
   },
   {
-   "id": "258d005bcaa2592f",
-   "strada": "Roma Via di Porta Maggiore",
-   "testo": "incidente traffico rallentato a Viale Manzoni",
-   "tipo": "incidente",
-   "quando": "2026-12-30T17:15:00Z"
-  },
-  {
    "id": "d0cd837217d27457",
    "strada": "SS614 Della Maielletta",
    "testo": "mezzi spargisale in azione tra Incrocio Pretoro - SS539 Di Manoppello e Incrocio Blokhaus",
@@ -757,28 +814,11 @@
    "quando": "2026-12-30T17:07:00Z"
   },
   {
-   "id": "e404653c15e442d6",
-   "strada": "SS6 Via Casilina",
-   "testo": "traffico rallentato causa incidente a Incrocio Madonna Della Neve - SS155 E SS156 in direzione Incrocio P.zza del Pigneto",
-   "tipo": "incidente",
-   "quando": "2026-12-30T17:05:00Z"
-  },
-  {
    "id": "cce9e987397f99d4",
    "strada": "SS336dir dell Aeroporto della Malpensa",
    "testo": "traffico rallentato causa incidente a Incrocio SS527 - Lonate Pozzolo in direzione Terminal 1 - Aeroporto Malpensa",
    "tipo": "incidente",
    "quando": "2026-12-30T17:03:00Z"
-  },
-  {
-   "id": "6c296d5fb01ec772",
-   "strada": "Tangenziale Est (RM)",
-   "testo": "traffico rallentato causa traffico intenso tra Incrocio Uscita Viale Tor di Quinto e Incrocio Galleria Giovanni XXIII in direzione Incrocio Galleria Giovanni XXIII",
-   "tipo": "code",
-   "quando": "2026-12-30T17:02:00Z",
-   "lat": 41.94025,
-   "lon": 12.48106,
-   "da": "Viale Tor di Quinto"
   },
   {
    "id": "f259b37be84f5123",
@@ -792,21 +832,6 @@
    "dirlat": 44.6952006,
    "dirlon": 10.0979869,
    "dir": "Parma"
-  },
-  {
-   "id": "b0bc7392acbcf501",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "mezzi spargisale in azione dalle 17:58 del 30 dicembre 2026 tra Svincolo Vittorio Veneto Nord e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
-   "tipo": "altro",
-   "quando": "2026-12-30T16:58:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord",
-   "lat2": 46.1987776,
-   "lon2": 12.2865915,
-   "a": "Pian Di Vedoia-SS51 Di Alemagna",
-   "indicativo": true,
-   "km": 24.3
   },
   {
    "id": "83dfeb4e072b2670",
@@ -839,28 +864,6 @@
    "dir": "Palermo"
   },
   {
-   "id": "72d8a3347d098ace",
-   "strada": "Roma Via dell Archeologia",
-   "testo": "incidente traffico rallentato a Via Pietro Anderloni",
-   "tipo": "incidente",
-   "quando": "2026-12-30T16:53:00Z"
-  },
-  {
-   "id": "8dceed7845d59d6c",
-   "strada": "Roma Via di Ponte Rotto",
-   "testo": "strada chiusa causa olio sull asfalto tra Lungotevere dei Pierleoni e Via Luigi Petroselli",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T16:52:00Z",
-   "lat": 41.8901183,
-   "lon": 12.4798518,
-   "da": "Lungotevere dei Pierleoni",
-   "lat2": 41.8894095,
-   "lon2": 12.4811801,
-   "a": "Via Luigi Petroselli",
-   "indicativo": true,
-   "km": 0.2
-  },
-  {
    "id": "61ea96fba51194df",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "pulizia del manto stradale tra 4,281 km dopo Area di servizio Campagna e 533 m prima di Allacciamento Sicignano-Potenza in direzione Svincolo A2 Raccordo di Reggio Calabria",
@@ -889,16 +892,6 @@
    "quando": "2026-12-30T16:19:00Z"
   },
   {
-   "id": "82257e4721ce8d71",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "pioggia tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "meteo",
-   "quando": "2026-12-30T16:14:00Z",
-   "lat": 45.34132,
-   "lon": 9.32065,
-   "da": "Tangenziale Est Di Milano"
-  },
-  {
    "id": "8226ee641acbe915",
    "strada": "A14 Pescara-Bari",
    "testo": "veicolo fermo o in avaria dalle 17:12 del 30 dicembre 2026 tra Svincolo Foggia e Svincolo San Severo in direzione Pescara",
@@ -914,33 +907,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "eedec8538d8b8543",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Lecco",
-   "tipo": "meteo",
-   "quando": "2026-12-30T16:13:00Z",
-   "lat2": 45.83906,
-   "lon2": 9.40158,
-   "a": "Lecco"
-  },
-  {
-   "id": "d780754a8bf4f373",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "pioggia tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
-   "tipo": "meteo",
-   "quando": "2026-12-30T16:13:00Z"
-  },
-  {
-   "id": "a48073620a6c2f05",
-   "strada": "A7 Milano-Genova",
-   "testo": "pioggia tra Svincolo Milano e Allacciamento A21 Torino-Piacenza-Brescia",
-   "tipo": "meteo",
-   "quando": "2026-12-30T16:13:00Z",
-   "lat": 44.51821,
-   "lon": 11.28293,
-   "da": "Milano"
   },
   {
    "id": "0ebc3a8afa00f7c3",
@@ -997,21 +963,6 @@
    "quando": "2026-12-30T15:39:00Z"
   },
   {
-   "id": "0df9038a9d2920b3",
-   "strada": "Roma Via Nomentana",
-   "testo": "incidente traffico rallentato tra Corso Trieste e Via Novara",
-   "tipo": "incidente",
-   "quando": "2026-12-30T15:38:00Z",
-   "lat": 41.9179312,
-   "lon": 12.5057681,
-   "da": "Corso Trieste",
-   "lat2": 41.9145807,
-   "lon2": 12.5065763,
-   "a": "Via Novara",
-   "indicativo": true,
-   "km": 0.5
-  },
-  {
    "id": "2d312ba3d916edfd",
    "strada": "A15 Parma-La Spezia",
    "testo": "pioggia tra Svincolo Fornovo e Svincolo Pontremoli",
@@ -1044,16 +995,6 @@
    "testo": "code causa incidente dalle 16:32 del 30 dicembre 2026 tra Svincolo Viale Monte Ceneri incrocio Viale Certosa e Svincolo Sesto San Giovanni-Viale Zara in direzione Brescia",
    "tipo": "incidente",
    "quando": "2026-12-30T15:35:00Z"
-  },
-  {
-   "id": "b89d60d08acda2ec",
-   "strada": "SS2 Via Cassia",
-   "testo": "traffico rallentato causa traffico intenso a Incrocio Via di Grottarossa",
-   "tipo": "code",
-   "quando": "2026-12-30T15:32:00Z",
-   "lat": 41.96658,
-   "lon": 12.49029,
-   "da": "Via di Grottarossa"
   },
   {
    "id": "ccbe1c9eeded76da",
@@ -1130,6 +1071,23 @@
    "km": 6.1
   },
   {
+   "id": "b551cf25c3ccdf6a",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "perdita di carico dalle 15:47 del 30 dicembre 2026 tra Svincolo Palma Campania e Svincolo Sarno in direzione Salerno",
+   "tipo": "altro",
+   "quando": "2026-12-30T15:02:00Z",
+   "lat": 40.8455,
+   "lon": 14.54639,
+   "da": "Palma Campania",
+   "lat2": 40.80951,
+   "lon2": 14.59563,
+   "a": "Sarno",
+   "km": 6.9,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
    "id": "f095d160c5353ebe",
    "strada": "SS45 Di Val Di Trebbia",
    "testo": "senso unico alternato causa lavori dalle 07:00 del 7 alle 18:00 del 31 gennaio 2027 tra Incrocio Montebruno e Incrocio Loco",
@@ -1139,6 +1097,93 @@
    "lon2": 10.3561294,
    "a": "Loco",
    "indicativo": true
+  },
+  {
+   "id": "34618c786f743f4b",
+   "strada": "SS1 Via Aurelia",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 11 gennaio alle 23:59 del 5 febbraio 2027 tra Incrocio Recco - SS333 Di Uscio e Incrocio Sori",
+   "tipo": "lavori",
+   "quando": "2026-12-30T14:57:00Z",
+   "lat2": 41.896956,
+   "lon2": 12.5131623,
+   "a": "Sori",
+   "indicativo": true
+  },
+  {
+   "id": "036f4475de255be0",
+   "strada": "A1 Roma-Napoli",
+   "testo": "problemi in area di servizio causa guasto impianto dalle 15:54 del 30 dicembre 2026 a Area di servizio Prenestina in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-30T14:55:00Z",
+   "lat": 41.89351,
+   "lon": 12.6154,
+   "da": "Prenestina",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "fe2c80d89fd7e3c4",
+   "strada": "SS1 Via Aurelia",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 11 gennaio 2027 alle 17:00 del 19 febbraio 2027 tra Incrocio Bracco - Sp35 Moneglia e Incrocio Inizio Abitato Sestri Levante",
+   "tipo": "lavori",
+   "quando": "2026-12-30T14:53:00Z"
+  },
+  {
+   "id": "9dabae0f2a8d2334",
+   "strada": "Roma Via Frascati",
+   "testo": "strada chiusa causa fondo stradale dissestato tra Via Patrica e Via Anzio in direzione Gra",
+   "tipo": "chiusura",
+   "quando": "2026-12-30T14:41:00Z",
+   "lat": 41.8664383,
+   "lon": 12.5407181,
+   "da": "Via Patrica",
+   "lat2": 41.865171,
+   "lon2": 12.5404758,
+   "a": "Via Anzio",
+   "indicativo": true,
+   "km": 0.2,
+   "dirlat": 41.9231952,
+   "dirlon": 12.6287829,
+   "dir": "Gra"
+  },
+  {
+   "id": "93479a9ad9bdb317",
+   "strada": "A21 Torino-Brescia",
+   "testo": "pioggia tra Svincolo Manerbio e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-30T14:28:00Z",
+   "lat": 45.36253,
+   "lon": 10.16828,
+   "da": "Manerbio"
+  },
+  {
+   "id": "4db2c6e07ea5f5ac",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pioggia dalle 15:14 del 30 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Ceprano",
+   "tipo": "meteo",
+   "quando": "2026-12-30T14:16:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "lat2": 41.54494,
+   "lon2": 13.48605,
+   "a": "Ceprano",
+   "km": 74.7
+  },
+  {
+   "id": "ba5463a789195884",
+   "strada": "Sondrio Corso Vittorio Veneto",
+   "testo": "strada chiusa causa manifestazione dalle 18:00 alle 18:30 del 31 dicembre 2026 tra Piazzale Giovanni Bertacchi e Via Cesura",
+   "tipo": "chiusura",
+   "quando": "2026-12-30T13:37:00Z"
+  },
+  {
+   "id": "2de7ddabaa7e25ae",
+   "strada": "SP31(PI) Cucigliana-Lorenzana",
+   "testo": "senso unico alternato causa lavori dalle 07:30 del 11 alle 18:00 del 15 gennaio 2027 tra Incrocio SP12-Migliano e Incrocio SP35-Botteghino",
+   "tipo": "lavori",
+   "quando": "2026-12-30T13:34:00Z"
   },
   {
    "id": "aspi557381",
@@ -5206,27 +5251,6 @@
    "dirlat": 45.3222859,
    "dirlon": 8.4063736,
    "dir": "Entrambe"
-  },
-  {
-   "id": "aspi497060",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Orvieto - Attigliano (dal km 453.7 al km 456.8) in direzione Napoli: corsia unica (pavimentazione altri lavori), limite 60 km/h · dal 30/12 22:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T21:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 42.7004775982166,
-   "lon": 12.1773072899459,
-   "da": "Orvieto - Attigliano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 42.6924628038969,
-   "lon2": 12.2076693979282,
-   "km": 3.1,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi970290",
