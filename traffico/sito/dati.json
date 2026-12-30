@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T03:40+00:00",
+ "aggiornato": "2026-12-30T03:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,105 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "14ceaf3087337e9b",
+   "strada": "SS16 Adriatica",
+   "testo": "mezzi spargisale in azione tra 1,952 km dopo Incrocio Casello Cattolica A14 Bologna-Taranto e 348 m prima di Incrocio Casello Ancona Nord A14 Bo-Ta",
+   "tipo": "altro",
+   "quando": "2026-12-30T03:53:00Z"
+  },
+  {
+   "id": "a99bbe2e774b7a06",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 1,755 km dopo Incrocio Canavaccio e Svincolo SP92 - Fano",
+   "tipo": "altro",
+   "quando": "2026-12-30T03:51:00Z",
+   "lat": 43.6954709,
+   "lon": 12.6992415,
+   "da": "Canavaccio",
+   "indicativo": true
+  },
+  {
+   "id": "a2d1debe54ebf7d0",
+   "strada": "SS73 Bis Di Bocca Trabaria",
+   "testo": "mezzi spargisale in azione tra 8,745 km dopo Incrocio S.Angelo In Vado e 4,569 km prima di Incrocio Calmazzo - SS3 E Raccordo Fano-Fossombrone",
+   "tipo": "altro",
+   "quando": "2026-12-30T03:51:00Z"
+  },
+  {
+   "id": "f2c3a81020b47d63",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 04:48 del 30 dicembre 2026 tra Svincolo Grottaminarda e Svincolo Lacedonia",
+   "tipo": "lavori",
+   "quando": "2026-12-30T03:50:00Z",
+   "lat": 41.06379,
+   "lon": 15.0608,
+   "da": "Grottaminarda",
+   "lat2": 41.08162,
+   "lon2": 15.3585,
+   "a": "Lacedonia",
+   "km": 30.0
+  },
+  {
+   "id": "3afabbe1c4bd249c",
+   "strada": "SS51bis Bis Di Alemagna",
+   "testo": "mezzi spargisale in azione tra Incrocio Tai Di Cadore - SS51 Di Alemagna e Incrocio Lozzo Di Cadore - SS52 Carnica",
+   "tipo": "altro",
+   "quando": "2026-12-30T03:47:00Z",
+   "lat": 46.4234797,
+   "lon": 12.3622246,
+   "da": "Tai Di Cadore - SS51 Di Alemagna",
+   "indicativo": true
+  },
+  {
+   "id": "67896fef22dabfc1",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 502 m dopo Incrocio Variante Di Longarone e 4,009 km prima di Incrocio Valle Di Cadore",
+   "tipo": "altro",
+   "quando": "2026-12-30T03:45:00Z"
+  },
+  {
+   "id": "eb36de9a28f863dc",
+   "strada": "SS52 Carnica",
+   "testo": "mezzi spargisale in azione tra Incrocio Passo Mauria e 1,097 km prima di Incrocio Tre Ponti - SS619 Di Vigo Di Cadore",
+   "tipo": "altro",
+   "quando": "2026-12-30T03:43:00Z"
+  },
+  {
+   "id": "c68328d3cfec1e2c",
+   "strada": "SS47 Della Valsugana",
+   "testo": "mezzi spargisale in azione tra Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
+   "tipo": "altro",
+   "quando": "2026-12-30T03:41:00Z",
+   "lat2": 45.98222,
+   "lon2": 11.67696,
+   "a": "Martincelli"
+  },
+  {
+   "id": "2c61b1c12c337c24",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 8,112 km dopo Incrocio S.Vito Di Cadore e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
+   "tipo": "altro",
+   "quando": "2026-12-30T03:41:00Z"
+  },
+  {
+   "id": "cfc24f1630baf538",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 04:39 del 30 dicembre 2026 tra Svincolo Nocera Pagani e Barriera Di Salerno M.S.Severino in direzione Salerno",
+   "tipo": "lavori",
+   "quando": "2026-12-30T03:41:00Z",
+   "lat": 40.78479,
+   "lon": 14.61874,
+   "da": "Nocera Pagani",
+   "lat2": 40.0890661,
+   "lon2": 15.3462762,
+   "a": "Salerno M.S.Severino",
+   "indicativo": true,
+   "km": 118.6,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
   {
    "id": "32f02247010fdeda",
    "strada": "A31 della Valdastico",
@@ -231,36 +330,6 @@
    "quando": "2026-12-30T03:13:00Z"
   },
   {
-   "id": "b76259e7d9df41b2",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 04:11 del 30 dicembre 2026 tra Svincolo Nola e Allacciamento A1 Milano-Napoli in direzione Caserta",
-   "tipo": "lavori",
-   "quando": "2026-12-30T03:12:00Z",
-   "lat": 40.93571,
-   "lon": 14.49396,
-   "da": "Nola",
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
-   "id": "2cccf44fcc5b204a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 04:09 del 30 dicembre 2026 tra Svincolo Firenze Impruneta e Svincolo Firenze Sud in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:10:00Z",
-   "lat": 43.72306,
-   "lon": 11.22488,
-   "da": "Firenze Impruneta",
-   "lat2": 43.74045,
-   "lon2": 11.28486,
-   "a": "Firenze Sud",
-   "km": 6.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "05fed79dfd7bbae3",
    "strada": "SS13 Pontebbana",
    "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
@@ -314,33 +383,6 @@
    "indicativo": true
   },
   {
-   "id": "a8a6d5778846d639",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:23 del 29 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Casale Monferrato Nord",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:00:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole",
-   "lat2": 45.16878,
-   "lon2": 8.49052,
-   "a": "Casale Monferrato Nord",
-   "km": 56.1
-  },
-  {
-   "id": "8680ee6742df62c4",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 03:33 del 30 dicembre 2026 tra Svincolo Canosa e Allacciamento A16 Napoli-Canosa in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-30T02:58:00Z",
-   "lat": 41.24041,
-   "lon": 16.10341,
-   "da": "Canosa",
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "b010e700525957ea",
    "strada": "A30 Caserta-Salerno",
    "testo": "personale su strada causa lavori dalle 03:55 del 30 dicembre 2026 tra Svincolo Sarno e Allacciamento A16 Napoli-Canosa in direzione Caserta",
@@ -367,20 +409,6 @@
    "a": "Posta - SS4 Via Salaria",
    "indicativo": true,
    "km": 21.8
-  },
-  {
-   "id": "a92f09c9a354c27a",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "personale su strada causa lavori dalle 03:47 alle 04:32 del 30 dicembre 2026 tra Svincolo Genova Voltri e Allacciamento A7 Milano-Genova in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-30T02:48:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "indicativo": true,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "4e292e7fcafe06db",
@@ -544,31 +572,6 @@
    "dir": "Tarvisio"
   },
   {
-   "id": "3c152a053f0507c0",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 01:42 del 30 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-30T00:43:00Z"
-  },
-  {
-   "id": "541dd08642f9441d",
-   "strada": "A7 Raccordo Bereguardo-Pavia",
-   "testo": "nebbia tra Allacciamento A7 Milano-Genova e Allacciamento Tangenziale Di Pavia",
-   "tipo": "meteo",
-   "quando": "2026-12-30T00:37:00Z",
-   "lat2": 45.1862964,
-   "lon2": 9.2083602,
-   "a": "Tangenziale Di Pavia",
-   "indicativo": true
-  },
-  {
-   "id": "504ed34f416a4775",
-   "strada": "TG-PV Tangenziale Di Pavia",
-   "testo": "nebbia tra Svincolo Pavia Sud - SS35 Dei Giovi (direzione Genova) e Svincolo SS35 Dei Giovi (direzione Milano)",
-   "tipo": "meteo",
-   "quando": "2026-12-30T00:37:00Z"
-  },
-  {
    "id": "d50ef578c191d67e",
    "strada": "A1 Firenze-Roma",
    "testo": "nebbia a banchi dalle 01:32 del 30 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Valdarno",
@@ -581,20 +584,6 @@
    "lon2": 11.55982,
    "a": "Valdarno",
    "km": 37.0
-  },
-  {
-   "id": "e1ae82a41df11955",
-   "strada": "A7 Milano-Genova",
-   "testo": "nebbia tra Svincolo Gropello Cairoli e Svincolo Binasco",
-   "tipo": "meteo",
-   "quando": "2026-12-30T00:35:00Z",
-   "lat": 45.173,
-   "lon": 9.00385,
-   "da": "Gropello Cairoli",
-   "lat2": 45.3386,
-   "lon2": 9.09763,
-   "a": "Binasco",
-   "km": 23.8
   },
   {
    "id": "739e2e1836b36117",
@@ -676,20 +665,6 @@
    "dirlat": 44.238366,
    "dirlon": 9.6912326,
    "dir": "La Spezia"
-  },
-  {
-   "id": "e306754e7bb44f6c",
-   "strada": "A4 Brescia-Padova",
-   "testo": "nebbia tra Svincolo Sommacampagna e Svincolo Montebello",
-   "tipo": "meteo",
-   "quando": "2026-12-29T22:03:00Z",
-   "lat": 45.41639,
-   "lon": 10.85235,
-   "da": "Sommacampagna",
-   "lat2": 45.43454,
-   "lon2": 11.35209,
-   "a": "Montebello",
-   "km": 46.9
   },
   {
    "id": "23127c1d837672c7",
