@@ -1,13 +1,119 @@
 {
- "aggiornato": "2026-12-30T02:24+00:00",
+ "aggiornato": "2026-12-30T02:39+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (282 cantieri)",
+  "Autostrade (cantieri)": "ok (281 cantieri)",
   "Francia": "ok (218 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "2c3415ea10c89fa7",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "mezzi spargisale in azione tra 3,057 km dopo Incrocio Casello Pontecagnano A3 Salerno-Reggio C. e 110,939 km prima di Incrocio Variante Di Capitello",
+   "tipo": "altro",
+   "quando": "2026-12-30T02:39:00Z"
+  },
+  {
+   "id": "89a38e3af7fd29e7",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra Incrocio Antrodoco - SS4 Salaria e 1,338 km prima di Incrocio Sella Di Corno",
+   "tipo": "altro",
+   "quando": "2026-12-30T02:39:00Z",
+   "lat2": 42.4670131,
+   "lon2": 14.1939456,
+   "a": "Sella Di Corno",
+   "indicativo": true
+  },
+  {
+   "id": "94bc9398c48ce9e4",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 03:36 del 30 dicembre 2026 tra Svincolo Cassino e Svincolo Pontecorvo in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-30T02:39:00Z",
+   "lat": 41.45947,
+   "lon": 13.79302,
+   "da": "Cassino",
+   "lat2": 41.5008,
+   "lon2": 13.67471,
+   "a": "Pontecorvo",
+   "km": 13.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "0229cf0770e2cea9",
+   "strada": "A7 Milano-Genova",
+   "testo": "personale su strada causa lavori dalle 03:37 alle 04:22 del 30 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Allacciamento A12 Genova-Rosignano in direzione Milano",
+   "tipo": "lavori",
+   "quando": "2026-12-30T02:38:00Z"
+  },
+  {
+   "id": "8680ee6742df62c4",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 03:33 del 30 dicembre 2026 tra Svincolo Canosa e Allacciamento A16 Napoli-Canosa in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-30T02:34:00Z",
+   "lat": 41.24041,
+   "lon": 16.10341,
+   "da": "Canosa",
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "9bbc1f9ffbfd7436",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 03:32 del 30 dicembre 2026 tra Svincolo Ferentino e Svincolo Frosinone in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-30T02:34:00Z",
+   "lat": 41.64453,
+   "lon": 13.25583,
+   "da": "Ferentino",
+   "lat2": 41.6187,
+   "lon2": 13.31508,
+   "a": "Frosinone",
+   "km": 6.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "5cd76d202aacec02",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 03:28 del 30 dicembre 2026 tra Svincolo Pedaso e Svincolo Grottammare in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-30T02:29:00Z",
+   "lat": 43.0948,
+   "lon": 13.83754,
+   "da": "Pedaso",
+   "lat2": 42.9823,
+   "lon2": 13.8621,
+   "a": "Grottammare",
+   "km": 15.2,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "4e2a8e01af859e05",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 03:28 del 30 dicembre 2026 tra Svincolo Colledara-San Gabriele e Svincolo Assergi in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-30T02:29:00Z",
+   "lat": 42.5303,
+   "lon": 13.65995,
+   "da": "Colledara-San Gabriele",
+   "lat2": 42.4195,
+   "lon2": 13.50895,
+   "a": "Assergi",
+   "km": 21.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
   {
    "id": "0ad880529216e8fc",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
@@ -280,23 +386,6 @@
    "indicativo": true
   },
   {
-   "id": "c621db39ce9609e8",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 02:40 del 30 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-30T01:42:00Z",
-   "lat": 41.43389,
-   "lon": 13.89468,
-   "da": "San Vittore",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 26.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "4deaece723775506",
    "strada": "SS94dir Diramazione Balvano - SS7",
    "testo": "mezzi spargisale in azione tra Incrocio SS94/Svincolo Balvano Del Raccordo Sicignano Potenza e Incrocio Ponte Di Bella - SS7 Appia",
@@ -306,23 +395,6 @@
    "lon2": 15.5265478,
    "a": "Ponte Di Bella - SS7 Appia",
    "indicativo": true
-  },
-  {
-   "id": "c49c2af19cbd7126",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 02:34 alle 03:19 del 30 dicembre 2026 tra Svincolo Busalla e Svincolo Genova Bolzaneto in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-30T01:36:00Z",
-   "lat": 44.5683,
-   "lon": 8.95061,
-   "da": "Busalla",
-   "lat2": 44.47016,
-   "lon2": 8.90954,
-   "a": "Genova Bolzaneto",
-   "km": 13.7,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "83540b2bdde29c8a",
@@ -976,13 +1048,6 @@
    "quando": "2026-12-29T21:45:00Z"
   },
   {
-   "id": "f663463661a4312b",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "traffico rallentato causa mezzi spargisale in azione tra 3,057 km dopo Incrocio Casello Pontecagnano A3 Salerno-Reggio C. e 110,939 km prima di Incrocio Variante Di Capitello",
-   "tipo": "code",
-   "quando": "2026-12-29T21:41:00Z"
-  },
-  {
    "id": "c81a89b25376a0b5",
    "strada": "SS2 Bis Via Cassia Veientana",
    "testo": "mezzi spargisale in azione tra Incrocio Grande Raccordo Anulare e Incrocio Le Rughe - SS2 Cassia",
@@ -1101,66 +1166,6 @@
    "lat2": 44.03793,
    "lon2": 12.5659,
    "a": "Rimini Sud"
-  },
-  {
-   "id": "39550579a1b50d0a",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "carreggiata chiusa causa lavori tra 2,07 km prima di Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra e 1,533 km dopo Svincolo Perugia Staz.-San Faustino in direzione Raccordo Bettolle",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T21:11:00Z"
-  },
-  {
-   "id": "3f8ef321de54f54a",
-   "strada": "A24 Roma-Teramo",
-   "testo": "misure di sicurezza causa norme di comportamento dentro e fuori della galleria del traforo del gran sasso: con uno sviluppo di oltre 10.000 metri è uno dei pochi trafori europei di tale lunghezza aventi due corsie per ogni senso di marcia tra Svincolo Colledara-San Gabriele e Svincolo Assergi",
-   "tipo": "altro",
-   "quando": "2026-12-29T21:10:00Z",
-   "lat": 42.5303,
-   "lon": 13.65995,
-   "da": "Colledara-San Gabriele",
-   "lat2": 42.4195,
-   "lon2": 13.50895,
-   "a": "Assergi",
-   "km": 21.0
-  },
-  {
-   "id": "61f3de3a81b37b15",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "area di servizio chiusa causa tratto chiuso dalle 22:02 del 29 alle 06:00 del 30 dicembre 2026 a Area di servizio Stura in direzione Gravellona Toce",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T21:04:00Z",
-   "lat": 44.5952,
-   "lon": 8.66693,
-   "da": "Stura",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
-   "id": "2acfc9a5e15037a0",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "area di servizio chiusa causa tratto chiuso dalle 22:01 del 29 alle 06:00 del 30 dicembre 2026 a Area di servizio Turchino in direzione Gravellona Toce",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T21:04:00Z",
-   "lat": 44.84873,
-   "lon": 8.19327,
-   "da": "Turchino",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
-   "id": "34e540ea57426602",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "tratto chiuso causa lavori dalle 22:01 del 29 alle 06:00 del 30 dicembre 2026 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Ovada in direzione Gravellona Toce",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T21:03:00Z",
-   "lat2": 44.63081,
-   "lon2": 8.66101,
-   "a": "Ovada",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "aspi557381",
@@ -5968,27 +5973,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi756295",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra San Vittore - Caianello (dal km 693.6 al km 695.2) in direzione Napoli: corsia unica (cavalcavia), limite 60 km/h · dal 29/12 20:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T19:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.3526220467929,
-   "lon": 14.0415350282437,
-   "da": "San Vittore - Caianello",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.3460894982476,
-   "lon2": 14.0503036274624,
-   "km": 1.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi1014393",
