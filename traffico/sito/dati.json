@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T05:39+00:00",
+ "aggiornato": "2026-12-30T05:55+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,28 +9,150 @@
  },
  "eventi": [
   {
-   "id": "78ae4ff6b657daa4",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia a banchi dalle 18:26 del 29 dicembre 2026 tra Svincolo Imola e Svincolo Rimini Sud",
+   "id": "eedec8538d8b8543",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Lecco",
    "tipo": "meteo",
-   "quando": "2026-12-30T05:39:00Z",
-   "lat": 44.37922,
-   "lon": 11.74643,
-   "da": "Imola",
+   "quando": "2026-12-30T05:54:00Z",
+   "lat2": 45.83906,
+   "lon2": 9.40158,
+   "a": "Lecco"
+  },
+  {
+   "id": "622a4c835bcae262",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Svincolo Berceto e Svincolo Pontremoli",
+   "tipo": "meteo",
+   "quando": "2026-12-30T05:53:00Z",
+   "lat": 44.50691,
+   "lon": 9.9492,
+   "da": "Berceto",
+   "lat2": 44.35359,
+   "lon2": 9.89669,
+   "a": "Pontremoli",
+   "km": 21.1
+  },
+  {
+   "id": "fd9f788e62d2d2ac",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 06:49 alle 07:34 del 30 dicembre 2026 tra Svincolo Cerignola e Svincolo Candela in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-30T05:50:00Z",
+   "lat": 41.27554,
+   "lon": 15.86966,
+   "da": "Cerignola",
+   "lat2": 41.15044,
+   "lon2": 15.52224,
+   "a": "Candela",
+   "km": 38.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "dc2a7bdc06bfb614",
+   "strada": "A14 Pescara-Bari",
+   "testo": "perdita di carico dalle 06:46 del 30 dicembre 2026 tra Svincolo Vasto Sud e Svincolo Vasto Nord-Casalbordino in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-30T05:49:00Z",
+   "lat": 42.05791,
+   "lon": 14.77133,
+   "da": "Vasto Sud",
+   "lat2": 42.15779,
+   "lon2": 14.64282,
+   "a": "Vasto Nord-Casalbordino",
+   "km": 18.4,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "5c4c4264217004c7",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 06:45 alle 07:30 del 30 dicembre 2026 tra Svincolo Candela e Svincolo Cerignola in direzione Canosa",
+   "tipo": "lavori",
+   "quando": "2026-12-30T05:46:00Z",
+   "lat": 41.15044,
+   "lon": 15.52224,
+   "da": "Candela",
+   "lat2": 41.27554,
+   "lon2": 15.86966,
+   "a": "Cerignola",
+   "km": 38.7,
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "e8d4c3f07e7da909",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "corsia chiusa causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "tipo": "chiusura",
+   "quando": "2026-12-30T05:43:00Z",
+   "lat": 39.94201,
+   "lon": 15.76738,
+   "da": "Maratea"
+  },
+  {
+   "id": "8f0c999a675d77df",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 06:41 alle 07:26 del 30 dicembre 2026 tra Svincolo Grottaminarda e Svincolo Lacedonia in direzione Canosa",
+   "tipo": "lavori",
+   "quando": "2026-12-30T05:42:00Z",
+   "lat": 41.06379,
+   "lon": 15.0608,
+   "da": "Grottaminarda",
+   "lat2": 41.08162,
+   "lon2": 15.3585,
+   "a": "Lacedonia",
+   "km": 30.0,
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "442a6af7e98eba05",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "personale su strada causa lavori dalle 06:41 alle 07:26 del 30 dicembre 2026 tra Svincolo Lacedonia e Svincolo Vallata in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-30T05:42:00Z",
+   "lat": 41.08162,
+   "lon": 15.3585,
+   "da": "Lacedonia",
+   "lat2": 41.06067,
+   "lon2": 15.28744,
+   "a": "Vallata",
+   "km": 7.7,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "add0eb6dfc74588e",
+   "strada": "A24 Tratto Urbano",
+   "testo": "code causa viabilità esterna non riceve dalle 06:40 del 30 dicembre 2026 tra Svincolo Portonaccio - Galla Placidia e Svincolo Tangenziale Est in direzione tangenziale Est",
+   "tipo": "code",
+   "quando": "2026-12-30T05:41:00Z",
+   "lat2": 45.40951,
+   "lon2": 11.08996,
+   "a": "Tangenziale Est",
+   "dirlat": 45.5801845,
+   "dirlon": 11.5096396,
+   "dir": "tangenziale"
+  },
+  {
+   "id": "21394b18917edda8",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "nebbia a banchi dalle 18:26 del 29 dicembre 2026 tra Svincolo Forli e Svincolo Rimini Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-30T05:41:00Z",
+   "lat": 44.2508,
+   "lon": 12.09554,
+   "da": "Forli",
    "lat2": 44.03793,
    "lon2": 12.5659,
    "a": "Rimini Sud",
-   "km": 90.6
-  },
-  {
-   "id": "a7bd8a39b4b1b77f",
-   "strada": "A24 Roma-Teramo",
-   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 06:30 del 30 dicembre 2026 a Svincolo Castel Madama",
-   "tipo": "altro",
-   "quando": "2026-12-30T05:31:00Z",
-   "lat": 41.95638,
-   "lon": 12.86561,
-   "da": "Castel Madama"
+   "km": 53.2
   },
   {
    "id": "ea8a83b888487189",
@@ -105,19 +227,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "7bd8d42c31dee4b1",
-   "strada": "A6 Torino-Savona",
-   "testo": "animali morti a Svincolo Ceva in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-30T05:22:00Z",
-   "lat": 44.37298,
-   "lon": 8.04001,
-   "da": "Ceva",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "cc38fb3f51e3af4f",
    "strada": "SS3 Via Flaminia",
    "testo": "corsia chiusa causa lavori tra 4,428 km dopo Incrocio Pontericcioli - SS452 Della Contessa e 4,564 km prima di Incrocio Cagli in direzione Incrocio Fano - SS16 Adriatica",
@@ -129,19 +238,6 @@
    "dirlat": 42.262098,
    "dirlon": 14.5002315,
    "dir": "SS16 Adriatica"
-  },
-  {
-   "id": "f23f38943aea585d",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "corsia chiusa causa veicolo in avaria a Incrocio Piona in direzione Incrocio Monza - SS527 Bustese",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T05:19:00Z",
-   "lat": 46.11754,
-   "lon": 9.3504,
-   "da": "Piona",
-   "dirlat": 45.602631,
-   "dirlon": 8.8117939,
-   "dir": "SS527 Bustese"
   },
   {
    "id": "fba1335a8d3a7fbf",
@@ -295,16 +391,6 @@
    "indicativo": true
   },
   {
-   "id": "920566bb6515d17f",
-   "strada": "R03 Raccordo Sicignano-Potenza",
-   "testo": "mezzi spargisale in azione tra Allacciamento Sicignano-A3 Sa-Rc e Svincolo Potenza Est",
-   "tipo": "altro",
-   "quando": "2026-12-30T04:53:00Z",
-   "lat2": 40.64355,
-   "lon2": 15.84032,
-   "a": "Potenza Est"
-  },
-  {
    "id": "672190e20f040512",
    "strada": "SS660 Di Acri",
    "testo": "mezzi spargisale in azione tra Incrocio Luzzi - SS559 Di Luzzi e 143 m prima di Incrocio Gallopane - SS177 Silana Di Rossano",
@@ -318,19 +404,6 @@
    "a": "Gallopane - SS177 Silana Di Rossano",
    "indicativo": true,
    "km": 25.0
-  },
-  {
-   "id": "1ff1feeb17f01d69",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo in avaria a Svincolo Andora in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-30T04:46:00Z",
-   "lat": 43.97532,
-   "lon": 8.14103,
-   "da": "Andora",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "5b0278f0c43d60ff",
@@ -347,32 +420,11 @@
    "quando": "2026-12-30T04:43:00Z"
   },
   {
-   "id": "d0c6ecad75560c8f",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 652 m dopo Incrocio Sella Fadaldo - SS422 Diramazione Alpago E Cansiglio e 113 m prima di Incrocio Ponte Nelle Alpi - SS50 Grappa E Passo Rolle",
-   "tipo": "altro",
-   "quando": "2026-12-30T04:41:00Z"
-  },
-  {
-   "id": "cdaa0106b687c0d2",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "mezzi spargisale in azione tra Incrocio S.Giustino Umbro - SS3 Bis Tiberina e 7,955 km prima di Incrocio Lamoli",
-   "tipo": "altro",
-   "quando": "2026-12-30T04:29:00Z"
-  },
-  {
    "id": "c513a92975917b2f",
    "strada": "SS156 Dei Monti Lepini",
    "testo": "tratto chiuso causa incidente a Incrocio Ceccano - SS156 Diramazione Dei Monti Lepini",
    "tipo": "chiusura",
    "quando": "2026-12-30T04:21:00Z"
-  },
-  {
-   "id": "d7b9267ac1382560",
-   "strada": "SS616 Di Pedivigliano",
-   "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS108 Bis Silana Di Cariati e Incrocio Altilia-Grimaldi A3 Sa-Rc",
-   "tipo": "altro",
-   "quando": "2026-12-30T04:17:00Z"
   },
   {
    "id": "4205a54abf16c91d",
@@ -396,63 +448,6 @@
    "a": "Terme Euganee"
   },
   {
-   "id": "14ceaf3087337e9b",
-   "strada": "SS16 Adriatica",
-   "testo": "mezzi spargisale in azione tra 1,952 km dopo Incrocio Casello Cattolica A14 Bologna-Taranto e 348 m prima di Incrocio Casello Ancona Nord A14 Bo-Ta",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:53:00Z"
-  },
-  {
-   "id": "a99bbe2e774b7a06",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "mezzi spargisale in azione tra 1,755 km dopo Incrocio Canavaccio e Svincolo SP92 - Fano",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:51:00Z",
-   "lat": 43.6954709,
-   "lon": 12.6992415,
-   "da": "Canavaccio",
-   "indicativo": true
-  },
-  {
-   "id": "a2d1debe54ebf7d0",
-   "strada": "SS73 Bis Di Bocca Trabaria",
-   "testo": "mezzi spargisale in azione tra 8,745 km dopo Incrocio S.Angelo In Vado e 4,569 km prima di Incrocio Calmazzo - SS3 E Raccordo Fano-Fossombrone",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:51:00Z"
-  },
-  {
-   "id": "3afabbe1c4bd249c",
-   "strada": "SS51bis Bis Di Alemagna",
-   "testo": "mezzi spargisale in azione tra Incrocio Tai Di Cadore - SS51 Di Alemagna e Incrocio Lozzo Di Cadore - SS52 Carnica",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:47:00Z",
-   "lat": 46.4234797,
-   "lon": 12.3622246,
-   "da": "Tai Di Cadore - SS51 Di Alemagna",
-   "indicativo": true
-  },
-  {
-   "id": "67896fef22dabfc1",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 502 m dopo Incrocio Variante Di Longarone e 4,009 km prima di Incrocio Valle Di Cadore",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:45:00Z"
-  },
-  {
-   "id": "eb36de9a28f863dc",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra Incrocio Passo Mauria e 1,097 km prima di Incrocio Tre Ponti - SS619 Di Vigo Di Cadore",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:43:00Z"
-  },
-  {
-   "id": "2c61b1c12c337c24",
-   "strada": "SS51 Di Alemagna",
-   "testo": "mezzi spargisale in azione tra 8,112 km dopo Incrocio S.Vito Di Cadore e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:41:00Z"
-  },
-  {
    "id": "32f02247010fdeda",
    "strada": "A31 della Valdastico",
    "testo": "nebbia tra Allacciamento Badia Polesine e Svincolo Piacenza d Adige",
@@ -474,50 +469,6 @@
    "quando": "2026-12-30T03:35:00Z"
   },
   {
-   "id": "76a5894cfbe4bad7",
-   "strada": "SS80 Del Gran Sasso D italia",
-   "testo": "mezzi spargisale in azione tra 121 m dopo Incrocio Cermone - SS80 Diramazione Gran Sasso D italia e 397 m prima di Incrocio Montorio Al Vomano",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:31:00Z",
-   "lat2": 42.5827062,
-   "lon2": 13.6325193,
-   "a": "Montorio Al Vomano",
-   "indicativo": true
-  },
-  {
-   "id": "588627ebccc1cc6c",
-   "strada": "SS83 Marsicana",
-   "testo": "mezzi spargisale in azione tra 839 m dopo Incrocio Gioia Dei Marsi e 220 m prima di Incrocio Alfedena",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:27:00Z",
-   "lat": 42.3550585,
-   "lon": 13.3901736,
-   "da": "Gioia Dei Marsi",
-   "indicativo": true
-  },
-  {
-   "id": "588627ebccc1cc6c",
-   "strada": "SS83 Marsicana",
-   "testo": "mezzi spargisale in azione tra 839 m dopo Incrocio Gioia Dei Marsi e 220 m prima di Incrocio Alfedena",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:27:00Z",
-   "lat": 42.3550585,
-   "lon": 13.3901736,
-   "da": "Gioia Dei Marsi",
-   "indicativo": true
-  },
-  {
-   "id": "12203e7a19ff5ec5",
-   "strada": "SS150 Della Valle Del Vomano",
-   "testo": "mezzi spargisale in azione tra 706 m dopo Incrocio Villa Vomano - SS81 Piceno Aprutina e Incrocio Montorio Al Vomano - SS80 Del G.Sasso D italia",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:27:00Z",
-   "lat": 42.6394859,
-   "lon": 13.7591922,
-   "da": "Villa Vomano - SS81 Piceno Aprutina",
-   "indicativo": true
-  },
-  {
    "id": "ca3b573ca51c223d",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "pioggia dalle 04:22 del 30 dicembre 2026 tra Allacciamento A7 Milano-Genova e Svincolo Varazze",
@@ -526,114 +477,6 @@
    "lat2": 44.36659,
    "lon2": 8.60075,
    "a": "Varazze"
-  },
-  {
-   "id": "4b37a154b526ef6b",
-   "strada": "SS107 Silana Crotonese",
-   "testo": "mezzi spargisale in azione tra 13 km dopo Incrocio Paola - SS18 Tirrena Inferiore e 14,992 km prima di Incrocio Garga - SS108 Bis Silana Di Cariati",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:21:00Z"
-  },
-  {
-   "id": "d374a5295d5d82c5",
-   "strada": "SS5 Via Tiburtina Valeria",
-   "testo": "mezzi spargisale in azione tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:15:00Z"
-  },
-  {
-   "id": "05fed79dfd7bbae3",
-   "strada": "SS13 Pontebbana",
-   "testo": "mezzi spargisale in azione tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:09:00Z"
-  },
-  {
-   "id": "dfba85353d973006",
-   "strada": "SS7 Via Appia",
-   "testo": "mezzi spargisale in azione tra 1,515 km dopo Incrocio Casello Avellino Est A16 Napoli-Canosa e 528 m prima di Incrocio Bagnoli Irpino",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:07:00Z"
-  },
-  {
-   "id": "4e507719a845de29",
-   "strada": "SS33 Del Sempione",
-   "testo": "mezzi spargisale in azione tra 1,004 km dopo Incrocio Feriolo - SS33 Racc Del Sempione e 503 m prima di Incrocio Masera - SS337 Della Val Vigezzo",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:01:00Z",
-   "lat2": 46.1292726,
-   "lon2": 8.3371575,
-   "a": "Masera - SS337 Della Val Vigezzo",
-   "indicativo": true
-  },
-  {
-   "id": "131640aabe0bdb0d",
-   "strada": "SS471 Di Leonessa",
-   "testo": "mezzi spargisale in azione tra 4,124 km dopo Incrocio Monteleone Di Spoleto e Incrocio Posta - SS4 Via Salaria",
-   "tipo": "altro",
-   "quando": "2026-12-30T02:49:00Z",
-   "lat": 42.6510059,
-   "lon": 12.9515599,
-   "da": "Monteleone Di Spoleto",
-   "lat2": 42.5307386,
-   "lon2": 13.1010521,
-   "a": "Posta - SS4 Via Salaria",
-   "indicativo": true,
-   "km": 21.8
-  },
-  {
-   "id": "4e292e7fcafe06db",
-   "strada": "SS4 Via Salaria",
-   "testo": "mezzi spargisale in azione tra 141 m dopo Incrocio Santa Rufina e 2,631 km prima di Incrocio Santa Croce",
-   "tipo": "altro",
-   "quando": "2026-12-30T02:47:00Z",
-   "lat": 42.39363,
-   "lon": 12.92305,
-   "da": "Santa Rufina",
-   "lat2": 41.38907,
-   "lon2": 14.72773,
-   "a": "Santa Croce",
-   "km": 223.8
-  },
-  {
-   "id": "89a38e3af7fd29e7",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra Incrocio Antrodoco - SS4 Salaria e 1,338 km prima di Incrocio Sella Di Corno",
-   "tipo": "altro",
-   "quando": "2026-12-30T02:39:00Z",
-   "lat2": 42.4670131,
-   "lon2": 14.1939456,
-   "a": "Sella Di Corno",
-   "indicativo": true
-  },
-  {
-   "id": "afd659108da12ba2",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,654 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
-   "tipo": "altro",
-   "quando": "2026-12-30T02:15:00Z",
-   "lat": 41.644911,
-   "lon": 14.2140588,
-   "da": "Valico Del Macerone",
-   "indicativo": true
-  },
-  {
-   "id": "feb9ff6a5aef19ae",
-   "strada": "SS309 Romea",
-   "testo": "mezzi spargisale in azione tra Incrocio Ravenna - SS309Diramazione Romea e 4,396 km prima di Incrocio S.Giuseppe",
-   "tipo": "altro",
-   "quando": "2026-12-30T02:13:00Z",
-   "lat2": 44.7217829,
-   "lon2": 12.219426,
-   "a": "S.Giuseppe",
-   "indicativo": true
-  },
-  {
-   "id": "5ce89e10a98ca090",
-   "strada": "SS16 Adriatica",
-   "testo": "mezzi spargisale in azione tra 11,417 km dopo Incrocio Voltana e 142 m prima di Incrocio Pineta Zadina",
-   "tipo": "altro",
-   "quando": "2026-12-30T02:11:00Z"
   },
   {
    "id": "4e8e59e7878bf854",
@@ -680,16 +523,6 @@
    "lon2": 13.25583,
    "a": "Ferentino",
    "km": 17.3
-  },
-  {
-   "id": "5e18f33b9988faf7",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T23:07:00Z",
-   "lat": 39.94201,
-   "lon": 15.76738,
-   "da": "Maratea"
   },
   {
    "id": "250fa09b30cd6da1",
@@ -764,17 +597,6 @@
    "lon2": 11.91386,
    "a": "Chiusi-Chianciano",
    "km": 29.2
-  },
-  {
-   "id": "ecb2dc1ba07bff16",
-   "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
-   "testo": "tratto chiuso tra 6,465 km dopo Incrocio Limone e 22,679 km prima di Incrocio Fanghetto/Confine Con La Francia",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T20:03:00Z",
-   "lat": 45.5745375,
-   "lon": 10.4550721,
-   "da": "Limone",
-   "indicativo": true
   },
   {
    "id": "68d8a64386fc3a30",
@@ -1069,6 +891,223 @@
    "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 a SS240",
    "tipo": "lavori",
    "quando": "2026-12-29T14:16:00Z"
+  },
+  {
+   "id": "942e4bb25c20d2ed",
+   "strada": "SP245 Via di Maiano",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra SP245 e Via di Maiano",
+   "tipo": "lavori",
+   "quando": "2026-12-29T14:13:00Z",
+   "lat2": 43.8509011,
+   "lon2": 11.1047947,
+   "a": "Via di Maiano",
+   "indicativo": true
+  },
+  {
+   "id": "c97d1938411aa278",
+   "strada": "SP127(TN) SS240 - Tremalzo-Confine Regionale Localita  Tremalzo",
+   "testo": "SP127(TN) SS240 - Tremalzo-Confine Regionale Localita Tremalzo senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio SS240-Lago d Ampola e Incrocio Confine Regionale Localita Tremalzo",
+   "tipo": "lavori",
+   "quando": "2026-12-29T14:10:00Z"
+  },
+  {
+   "id": "d8c6ab92adb06ec0",
+   "strada": "SP214 Piazza Don Vittorio Pisoni",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 tra SP214 e Via San Siro",
+   "tipo": "lavori",
+   "quando": "2026-12-29T14:09:00Z",
+   "lat2": 46.0252057,
+   "lon2": 10.9772996,
+   "a": "Via San Siro",
+   "indicativo": true
+  },
+  {
+   "id": "f483fcfe4fb14ce9",
+   "strada": "SP251(CN) Pontechianale-Colle dell Agnello-Confine di Stato",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio SP105-Castello e Incrocio Chianale",
+   "tipo": "lavori",
+   "quando": "2026-12-29T14:09:00Z",
+   "lat2": 44.6466527,
+   "lon2": 6.9986918,
+   "a": "Chianale",
+   "indicativo": true
+  },
+  {
+   "id": "fca0fd2dbcec117e",
+   "strada": "SP119 Via 3 Novembre",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 a SP119DIR",
+   "tipo": "lavori",
+   "quando": "2026-12-29T14:04:00Z"
+  },
+  {
+   "id": "670553c88a3ae0bb",
+   "strada": "SS241 Di Val D ega E Passo Di Costalunga",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Vigo Di Fassa e Incrocio S.Giovanni - SS48 Delle Dolomiti",
+   "tipo": "lavori",
+   "quando": "2026-12-29T14:02:00Z",
+   "lat": 46.4204045,
+   "lon": 11.6726135,
+   "da": "Vigo Di Fassa",
+   "indicativo": true
+  },
+  {
+   "id": "6cc8a453fb9c2270",
+   "strada": "SS249 Gardesana Orientale",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Navene e Incrocio Arco - SS45bis Gardesana Occidentale",
+   "tipo": "lavori",
+   "quando": "2026-12-29T14:00:00Z",
+   "lat": 45.7990626,
+   "lon": 10.8381657,
+   "da": "Navene",
+   "indicativo": true
+  },
+  {
+   "id": "b968c75bc7dd69ca",
+   "strada": "SP37 del Monte Tombio",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 a Tenno",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:59:00Z"
+  },
+  {
+   "id": "0c9360d3b3fd63f7",
+   "strada": "SP119 Via dei Concei",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 a Viale Pichea",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:59:00Z"
+  },
+  {
+   "id": "2b64b9a1469c0f44",
+   "strada": "SS240dir Diramazione Di Loppio E Di Val Di Ledro",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Nago - SS240 Di Loppio E Val Di Ledro e Incrocio SS45 Bis Gardesana Occidentale",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:58:00Z"
+  },
+  {
+   "id": "fa3057eff0261cb1",
+   "strada": "SP84 Strada Provinciale 84 di Cavedine",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 tra SP214 e SP85",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:55:00Z"
+  },
+  {
+   "id": "054b3d2108c5cc82",
+   "strada": "SS240 Di Loppio e Val Di Ledro",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Loppio - SP88 e Incrocio Storo - SP69",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:55:00Z",
+   "lat": 45.8567839,
+   "lon": 10.9313939,
+   "da": "Loppio - SP88",
+   "lat2": 45.8482498,
+   "lon2": 10.5790351,
+   "a": "Storo - SP69",
+   "indicativo": true,
+   "km": 32.8
+  },
+  {
+   "id": "deab7efe1a1f6ceb",
+   "strada": "SP118 Via San Giorgio",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Via Aldo Moro e Via Monte Brione",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:55:00Z",
+   "lat": 44.7079298,
+   "lon": 8.8868617,
+   "da": "Via Aldo Moro",
+   "indicativo": true
+  },
+  {
+   "id": "0895b41309b165ad",
+   "strada": "Roma Piazza San Pietro",
+   "testo": "cerimonia possibili rallentamenti dalle 00:00 alle 14:00 del 1 gennaio 2027 a Piazza San Pietro",
+   "tipo": "code",
+   "quando": "2026-12-29T13:53:00Z"
+  },
+  {
+   "id": "3d65144adf4f779c",
+   "strada": "SP84(TN) SS45bis-Vezzano-Dro",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 tra Incrocio SS45bis-Vezzano e Incrocio Dro",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:52:00Z",
+   "lat": 46.0781374,
+   "lon": 11.0073431,
+   "da": "SS45bis-Vezzano",
+   "lat2": 45.9864208,
+   "lon2": 10.9262986,
+   "a": "Dro",
+   "indicativo": true,
+   "km": 14.4
+  },
+  {
+   "id": "bb1236890ae5c9c9",
+   "strada": "SP88(TN) SS240-Loppio-SP20-Castellano",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio SS240-Loppio e Incrocio SP20-Lago di Cei",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:51:00Z"
+  },
+  {
+   "id": "55b75c482899fe8f",
+   "strada": "SP48(TN) SS240dir-Vignole-SP88-Varano",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 tra Incrocio SS240dir-Vignole e Incrocio SP88-Chienis",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:50:00Z",
+   "lat": 45.8974867,
+   "lon": 10.8968977,
+   "da": "SS240dir-Vignole",
+   "indicativo": true
+  },
+  {
+   "id": "c7e362e32de3ce04",
+   "strada": "SS45bis Bis Gardesana Occidentale",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Fornaci - SS45bis var e Incrocio Arco Nord",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:48:00Z",
+   "lat2": 45.2872647,
+   "lon2": 9.710496,
+   "a": "Arco Nord",
+   "indicativo": true
+  },
+  {
+   "id": "d0121a424723b697",
+   "strada": "SP45(TN) SP90-Cornale -SP88-Valle San Felice",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 tra Incrocio Lenzima e Incrocio SP88-Valle San Felice",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:47:00Z",
+   "lat": 45.8780476,
+   "lon": 10.991782,
+   "da": "Lenzima",
+   "indicativo": true
+  },
+  {
+   "id": "25a726d399bed1d9",
+   "strada": "SP85(TN) SS45bis-Vela-SP84-Berlonga",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Passo Monte Bondone e Incrocio SP84-Berlonga",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:47:00Z"
+  },
+  {
+   "id": "8ab762e76825cf6d",
+   "strada": "SS45bis Bis Gardesana Occidentale",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Riva del Garda Monte Oro - SS45bis var e Incrocio Fornaci - SS45bis var",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:45:00Z"
+  },
+  {
+   "id": "d473afe74790c96e",
+   "strada": "SP36 Strada Provinciale delle Grazie",
+   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 tra SP36 e SS45BIS",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:43:00Z",
+   "lat2": 46.074776,
+   "lon2": 11.102099,
+   "a": "SS45BIS",
+   "indicativo": true
+  },
+  {
+   "id": "40ca70b631484e88",
+   "strada": "SS45bis Bis Gardesana Occidentale",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Confine BS-TN e Incrocio Padergnone - SP84 dir",
+   "tipo": "lavori",
+   "quando": "2026-12-29T13:40:00Z"
   },
   {
    "id": "aspi557381",
