@@ -1,13 +1,58 @@
 {
- "aggiornato": "2026-12-30T03:54+00:00",
+ "aggiornato": "2026-12-30T04:09+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (261 cantieri)",
+  "Autostrade (cantieri)": "ok (258 cantieri)",
   "Francia": "ok (228 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "9b2acb27adfb7a58",
+   "strada": "SS156 Dei Monti Lepini",
+   "testo": "tratto chiuso causa incidente a Incrocio Ceccano - SS156 Diramazione Dei Monti Lepini in direzione Incrocio Madonna Della Neve - SS6 Casilina - SS214",
+   "tipo": "chiusura",
+   "quando": "2026-12-30T04:05:00Z"
+  },
+  {
+   "id": "905b19130db9eed1",
+   "strada": "A7 Milano-Genova",
+   "testo": "pioggia dalle 04:23 del 30 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Genova Bolzaneto",
+   "tipo": "meteo",
+   "quando": "2026-12-30T04:04:00Z",
+   "lat": 44.7255798,
+   "lon": 8.8547001,
+   "da": "Serravalle Scrivia",
+   "lat2": 44.47016,
+   "lon2": 8.90954,
+   "a": "Genova Bolzaneto",
+   "indicativo": true,
+   "km": 34.5
+  },
+  {
+   "id": "be53e95e0239019b",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "personale su strada causa lavori dalle 05:02 del 30 dicembre 2026 tra Svincolo Nola e Allacciamento A1 Milano-Napoli in direzione Caserta",
+   "tipo": "lavori",
+   "quando": "2026-12-30T04:04:00Z",
+   "lat": 40.93571,
+   "lon": 14.49396,
+   "da": "Nola",
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "5a58f9978ef09384",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 20:57 del 29 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Terme Euganee",
+   "tipo": "meteo",
+   "quando": "2026-12-30T04:01:00Z",
+   "lat2": 45.28979,
+   "lon2": 11.80101,
+   "a": "Terme Euganee"
+  },
   {
    "id": "14ceaf3087337e9b",
    "strada": "SS16 Adriatica",
@@ -159,23 +204,6 @@
    "quando": "2026-12-30T03:35:00Z"
   },
   {
-   "id": "f4e2a76fb413e61f",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "personale su strada causa lavori dalle 04:31 alle 05:15 del 30 dicembre 2026 tra Svincolo Lavagna e Svincolo Rapallo in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-30T03:32:00Z",
-   "lat": 44.31637,
-   "lon": 9.3529,
-   "da": "Lavagna",
-   "lat2": 44.35961,
-   "lon2": 9.20682,
-   "a": "Rapallo",
-   "km": 15.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "76a5894cfbe4bad7",
    "strada": "SS80 Del Gran Sasso D italia",
    "testo": "mezzi spargisale in azione tra 121 m dopo Incrocio Cermone - SS80 Diramazione Gran Sasso D italia e 397 m prima di Incrocio Montorio Al Vomano",
@@ -230,23 +258,6 @@
    "indicativo": true
   },
   {
-   "id": "9971195a58d0d7c8",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "perdita di carico dalle 04:22 del 30 dicembre 2026 tra Svincolo Pontebba e Svincolo Carnia in direzione autostrada Torino-Trieste",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:27:00Z",
-   "lat": 46.50919,
-   "lon": 13.32345,
-   "da": "Pontebba",
-   "lat2": 46.36698,
-   "lon2": 13.08116,
-   "a": "Carnia",
-   "km": 29.3,
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
    "id": "ae639615cf26e1e8",
    "strada": "SS52 Carnica",
    "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
@@ -269,21 +280,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "5f29a97e1c937436",
-   "strada": "A7 Milano-Genova",
-   "testo": "pioggia dalle 04:23 del 30 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Isola Del Cantone",
-   "tipo": "meteo",
-   "quando": "2026-12-30T03:23:00Z",
-   "lat": 44.7255798,
-   "lon": 8.8547001,
-   "da": "Serravalle Scrivia",
-   "lat2": 44.64092,
-   "lon2": 8.95535,
-   "a": "Isola Del Cantone",
-   "indicativo": true,
-   "km": 14.8
   },
   {
    "id": "ca3b573ca51c223d",
@@ -667,16 +663,6 @@
    "dir": "La Spezia"
   },
   {
-   "id": "23127c1d837672c7",
-   "strada": "A13 Bologna-Padova",
-   "testo": "nebbia a banchi dalle 20:57 del 29 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Ferrara Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-29T21:48:00Z",
-   "lat2": 44.86831,
-   "lon2": 11.56993,
-   "a": "Ferrara Nord"
-  },
-  {
    "id": "65ed7f360303eac3",
    "strada": "SS1 Via Aurelia",
    "testo": "senso unico alternato causa lavori dalle 07:30 del 14 gennaio 2027 alle 18:00 del 12 febbraio 2027 tra Incrocio Varazze - SS542 Di Pontinvrea e Incrocio Savona",
@@ -838,16 +824,6 @@
    "testo": "tratto chiuso causa lavori dalle 07:00 del 7 alle 18:00 del 15 gennaio 2027 tra il km 0+000 e il l km 6+400 in direzione bormio",
    "tipo": "chiusura",
    "quando": "2026-12-29T19:27:00Z"
-  },
-  {
-   "id": "8c9003336a92eb96",
-   "strada": "A13 Bologna-Padova",
-   "testo": "nebbia a banchi dalle 20:01 del 29 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Terme Euganee",
-   "tipo": "meteo",
-   "quando": "2026-12-29T19:06:00Z",
-   "lat2": 45.28979,
-   "lon2": 11.80101,
-   "a": "Terme Euganee"
   },
   {
    "id": "41c44d4dd2b9ca12",
@@ -1103,6 +1079,13 @@
    "testo": "nebbia a banchi dalle 15:52 del 29 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo SS 309 Diramazione Ravenna",
    "tipo": "meteo",
    "quando": "2026-12-29T14:53:00Z"
+  },
+  {
+   "id": "2fe2e268f632582c",
+   "strada": "SP294(CN) Riva di Bra-SP165 - La Reale",
+   "testo": "tratto chiuso causa lavori dalle 08:00 del 19 alle 17:00 del 20 gennaio 2027 tra Incrocio SP193-Tavelle e Incrocio SP165-Maniga",
+   "tipo": "chiusura",
+   "quando": "2026-12-29T14:46:00Z"
   },
   {
    "id": "aspi557381",
@@ -5180,24 +5163,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi558147",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Senigallia - Marotta-Mondolfo (dal km 192.8 al km 186.9) in direzione Autostrada Milano-Napoli: corsia unica (riqualifica spartitraffico), limite 60 km/h · dal 29/12 20:00 al 30/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T19:00+00:00",
-   "fine": "2026-12-30T04:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.7140244186251,
-   "lon": 13.2033433294218,
-   "da": "Senigallia - Marotta-Mondolfo",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.7517107983433,
-   "lon2": 13.1528614608833,
-   "km": 5.9
-  },
-  {
    "id": "aspi843799",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Ravenna - Allac. A14 Bologna-Taranto (dal km 4.291 al km 2.327) in direzione Autostrada Bologna-Taranto: deviazione a 1 corsia (viadotto o ponte impalcato), limite 40 km/h · dal 22/09 04:00 al 27/02 05:00",
@@ -5310,27 +5275,6 @@
    "lat2": 40.9045539944729,
    "lon2": 14.7406638959325,
    "km": 3.5,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
-  },
-  {
-   "id": "aspi756220",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Grottaminarda - Lacedonia (dal km 104.0 al km 106.2) in direzione Canosa: deviazione a 1 corsia (viadotto o ponte giunti), limite 40 km/h · dal 29/12 20:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T19:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "deviazione a 1 corsia",
-   "lat": 41.0602247059256,
-   "lon": 15.2881977753606,
-   "da": "Grottaminarda - Lacedonia",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0636563524729,
-   "lon2": 15.3111779631226,
-   "km": 2.2,
    "dirlat": 44.5535604,
    "dirlon": 10.4119138,
    "dir": "Canosa"
@@ -6171,27 +6115,6 @@
    "lat2": 41.0565019709287,
    "lon2": 14.9041147545408,
    "km": 2.0,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "aspi75622000",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Lacedonia - Grottaminarda (dal km 106.15 al km 105.45) in direzione Napoli: corsia unica (viadotto o ponte giunti), limite 40 km/h · dal 29/12 20:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T19:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0639907608565,
-   "lon": 15.3116393365051,
-   "da": "Lacedonia - Grottaminarda",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0619984679807,
-   "lon2": 15.3053659117434,
-   "km": 0.7,
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
