@@ -1,13 +1,126 @@
 {
- "aggiornato": "2026-12-30T22:48+00:00",
+ "aggiornato": "2026-12-30T22:59+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (256 cantieri)",
+  "Autostrade (cantieri)": "ok (257 cantieri)",
   "Francia": "ok (247 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a3d869402c2d5c09",
+   "strada": "A52 Tangenziale Nord Di Milano",
+   "testo": "lavori a Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
+   "tipo": "lavori",
+   "quando": "2026-12-30T22:56:00Z"
+  },
+  {
+   "id": "9bf1e2ecb4d11fa1",
+   "strada": "A1 Firenze-Roma",
+   "testo": "ripristino incidente causa incidente dalle 23:53 del 30 dicembre 2026 tra Svincolo Arezzo e Svincolo Monte San Savino in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-30T22:54:00Z",
+   "lat": 43.42591,
+   "lon": 11.95163,
+   "da": "Arezzo",
+   "lat2": 43.32558,
+   "lon2": 11.76204,
+   "a": "Monte San Savino",
+   "km": 22.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "e2497ca8ff3b2301",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 23:51 del 30 alle 00:35 del 31 dicembre 2026 a Svincolo Bologna Borgo Panigale in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-30T22:52:00Z",
+   "lat": 44.52535,
+   "lon": 11.24702,
+   "da": "Bologna Borgo Panigale",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "227cf3d4460830f8",
+   "strada": "A1 Firenze-Roma",
+   "testo": "ripristino incidente causa incidente dalle 23:51 del 30 dicembre 2026 tra Svincolo Monte San Savino e Svincolo Arezzo in direzione Firenze",
+   "tipo": "incidente",
+   "quando": "2026-12-30T22:52:00Z",
+   "lat": 43.32558,
+   "lon": 11.76204,
+   "da": "Monte San Savino",
+   "lat2": 43.42591,
+   "lon2": 11.95163,
+   "a": "Arezzo",
+   "km": 22.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "eebf868eaa1eb919",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "pioggia dalle 22:57 del 30 dicembre 2026 tra Svincolo Avellino Ovest e Svincolo Benevento - Raccordo Di Benevento",
+   "tipo": "meteo",
+   "quando": "2026-12-30T22:52:00Z",
+   "lat": 40.91423,
+   "lon": 14.74741,
+   "da": "Avellino Ovest"
+  },
+  {
+   "id": "a6f6bc7f471493af",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 23:50 del 30 dicembre 2026 tra Svincolo Sarno e Svincolo Palma Campania in direzione Caserta",
+   "tipo": "altro",
+   "quando": "2026-12-30T22:51:00Z",
+   "lat": 40.80951,
+   "lon": 14.59563,
+   "da": "Sarno",
+   "lat2": 40.8455,
+   "lon2": 14.54639,
+   "a": "Palma Campania",
+   "km": 6.9,
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
+  {
+   "id": "311405014f2eaaf2",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 23:50 del 30 alle 00:35 del 31 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento Ramo Casalecchio in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-30T22:51:00Z",
+   "lat2": 44.5106595,
+   "lon2": 11.2761027,
+   "a": "Ramo Casalecchio",
+   "indicativo": true,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "45b4d9594d8cefae",
+   "strada": "A1 Raccordo Sasso Marconi-SS64",
+   "testo": "tratto chiuso causa lavori dalle 23:48 del 30 alle 05:00 del 31 dicembre 2026 tra Svincolo Sasso Marconi - SS64 e Svincolo Sasso Marconi - SS325 in direzione Sasso Marconi",
+   "tipo": "chiusura",
+   "quando": "2026-12-30T22:49:00Z",
+   "lat": 44.4488095,
+   "lon": 11.2722551,
+   "da": "Sasso Marconi - SS64",
+   "lat2": 44.3508128,
+   "lon2": 11.2674111,
+   "a": "Sasso Marconi - SS325",
+   "indicativo": true,
+   "km": 13.1,
+   "dirlat": 44.3996319,
+   "dirlon": 11.247554,
+   "dir": "Sasso Marconi"
+  },
   {
    "id": "3d23192b29bea88e",
    "strada": "SS571 Helvia Recina",
@@ -100,23 +213,6 @@
    "dir": "Salerno"
   },
   {
-   "id": "f4d7f1c1b92b80e2",
-   "strada": "A4 Milano-Brescia",
-   "testo": "perdita di carico causa perdita accidentale dalle 23:40 del 30 dicembre 2026 tra Svincolo Capriate e Svincolo Trezzo in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-30T22:42:00Z",
-   "lat": 45.61165,
-   "lon": 9.54821,
-   "da": "Capriate",
-   "lat2": 45.59785,
-   "lon2": 9.50707,
-   "a": "Trezzo",
-   "km": 4.3,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "deb26945e2e645d5",
    "strada": "A1 Milano-Bologna",
    "testo": "veicolo fermo o in avaria dalle 23:40 del 30 dicembre 2026 tra Svincolo Reggio Emilia e Allacciamento A22 Modena-Brennero in direzione Bologna",
@@ -139,20 +235,6 @@
    "lon": 15.0438827,
    "da": "Catania - Via V.Giuffrida",
    "indicativo": true
-  },
-  {
-   "id": "ec8e9f96031c855e",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo in avaria a Svincolo S. Giorgio Canavese in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-30T22:40:00Z",
-   "lat": 45.334155,
-   "lon": 7.796819,
-   "da": "S. Giorgio Canavese",
-   "indicativo": true,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "77ed1af2a6d15aa2",
@@ -218,23 +300,6 @@
    "da": "Bergamo"
   },
   {
-   "id": "d63566689c3f2574",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 23:03 del 30 dicembre 2026 tra Svincolo Ortona e Svincolo Pescara Sud-Francavilla in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2026-12-30T22:32:00Z",
-   "lat": 42.32894,
-   "lon": 14.38399,
-   "da": "Ortona",
-   "lat2": 42.39452,
-   "lon2": 14.28882,
-   "a": "Pescara Sud-Francavilla",
-   "km": 12.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "bfbc6561e476acd4",
    "strada": "SS18 Tirrena Inferiore",
    "testo": "non funzionante impianto di illuminazione tunnel tra 10,07 km dopo Incrocio Variante Di Vallo Della Lucania e 23,098 km prima di Incrocio Policastro Bussentino - SS562",
@@ -247,23 +312,6 @@
    "testo": "non funzionante impianto di illuminazione tunnel a Incrocio Celico",
    "tipo": "altro",
    "quando": "2026-12-30T22:27:00Z"
-  },
-  {
-   "id": "8f48170f48c918bc",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 23:12 del 30 dicembre 2026 tra Svincolo Zona Ospedaliera e Svincolo Camaldoli in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-12-30T22:24:00Z",
-   "lat": 40.86186,
-   "lon": 14.23335,
-   "da": "Zona Ospedaliera",
-   "lat2": 40.8562,
-   "lon2": 14.22056,
-   "a": "Camaldoli",
-   "km": 1.5,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "c8cdbfb8ad685f2d",
@@ -299,23 +347,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "d895468bad29d91e",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 23:21 del 30 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo Lastra A Signa in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-30T22:22:00Z",
-   "lat": 43.77747,
-   "lon": 11.16126,
-   "da": "Firenze Scandicci",
-   "lat2": 43.7694,
-   "lon2": 11.1266,
-   "a": "Lastra A Signa",
-   "km": 3.5,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "06711503162f5269",
@@ -358,23 +389,6 @@
    "lat": 44.50691,
    "lon": 9.9492,
    "da": "Berceto"
-  },
-  {
-   "id": "7ae1da4705d5d081",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicolo fermo o in avaria dalle 23:16 del 30 dicembre 2026 tra Svincolo Firenze Scandicci e Svincolo Lastra A Signa in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-30T22:18:00Z",
-   "lat": 43.77747,
-   "lon": 11.16126,
-   "da": "Firenze Scandicci",
-   "lat2": 43.7694,
-   "lon2": 11.1266,
-   "a": "Lastra A Signa",
-   "km": 3.5,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
   },
   {
    "id": "bf9ec41d05006a01",
@@ -502,16 +516,6 @@
    "dirlat": 45.6496485,
    "dirlon": 13.7772781,
    "dir": "Trieste"
-  },
-  {
-   "id": "e658016ae2d31637",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "pioggia dalle 22:57 del 30 dicembre 2026 tra Svincolo Baiano e Svincolo Benevento - Raccordo Di Benevento",
-   "tipo": "meteo",
-   "quando": "2026-12-30T21:59:00Z",
-   "lat": 40.94132,
-   "lon": 14.6156,
-   "da": "Baiano"
   },
   {
    "id": "0975bfd37e9ad5f8",
@@ -646,32 +650,6 @@
    "km": 481.9
   },
   {
-   "id": "591a3e7f9aeb6ead",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "uscita chiusa causa lavori dalle 22:13 del 30 alle 01:00 del 31 dicembre 2026 a Svincolo Capannori in direzione da Pisa",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T21:15:00Z",
-   "lat": 43.82223,
-   "lon": 10.60021,
-   "da": "Capannori",
-   "dirlat": 41.8774661,
-   "dirlon": 12.537525,
-   "dir": "da Pisa"
-  },
-  {
-   "id": "de94812b6aefa7bd",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "rampa di accesso chiusa causa lavori dalle 22:12 del 30 alle 01:00 del 31 dicembre 2026 a Svincolo Capannori in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T21:14:00Z",
-   "lat": 43.82223,
-   "lon": 10.60021,
-   "da": "Capannori",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "0af31e0a2e0d0f9a",
    "strada": "A1 Firenze-Roma",
    "testo": "incidente dalle 21:31 del 30 dicembre 2026 tra Svincolo Arezzo e Svincolo Monte San Savino",
@@ -751,13 +729,6 @@
    "dir": "Roma"
   },
   {
-   "id": "0390acbb37a4fd13",
-   "strada": "SS42 Del Tonale E Della Mendola",
-   "testo": "mezzi spargisale in azione tra 950 m dopo Incrocio Sonico e 46 m prima di Incrocio Passo Del Tonale",
-   "tipo": "altro",
-   "quando": "2026-12-30T20:41:00Z"
-  },
-  {
    "id": "5ca4925f9bc118d0",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "neve dalle 22:34 del 30 dicembre 2026 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
@@ -782,20 +753,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "80f62d98b753b087",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "lavori tra Svincolo Sesto S.Giovanni Sud: Cologno M. e Svincolo Monza-S.Alessandro in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "lavori",
-   "quando": "2026-12-30T20:37:00Z",
-   "lat2": 45.5895331,
-   "lon2": 9.268338,
-   "a": "Monza-S.Alessandro",
-   "indicativo": true,
-   "dirlat": 45.5286902,
-   "dirlon": 9.1735008,
-   "dir": "Bruzzano"
-  },
-  {
    "id": "2d0804a30067c526",
    "strada": "A27 Mestre-Belluno",
    "testo": "veicolo fermo o in avaria dalle 21:34 del 30 dicembre 2026 tra Svincolo Vittorio Veneto Sud e Allacciamento A28 Venezia-Belluno in direzione Venezia",
@@ -817,19 +774,6 @@
    "lat": 38.13967,
    "lon": 15.51863,
    "da": "Messina Sud Tremestieri"
-  },
-  {
-   "id": "524905b0fd4b1a5b",
-   "strada": "A35 BreBeMi",
-   "testo": "lavori a Svincolo Caravaggio in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-30T20:28:00Z",
-   "lat": 45.50957,
-   "lon": 9.62693,
-   "da": "Caravaggio",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "e31ce22837608d08",
@@ -1194,6 +1138,47 @@
    "lat2": 45.70075,
    "lon2": 8.60839,
    "a": "Castelletto Ticino"
+  },
+  {
+   "id": "4383ab85cd5abeb0",
+   "strada": "A8 Milano-Varese",
+   "testo": "pioggia dalle 18:47 del 30 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
+   "tipo": "meteo",
+   "quando": "2026-12-30T17:48:00Z",
+   "lat2": 45.64977,
+   "lon2": 8.84437,
+   "a": "Varese"
+  },
+  {
+   "id": "c0173ea984cd33c7",
+   "strada": "SS494 Vigevanese",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 11 alle 18:00 del 30 gennaio 2027 a Incrocio Alessandria - SS10 Padana Inferiore",
+   "tipo": "lavori",
+   "quando": "2026-12-30T17:39:00Z"
+  },
+  {
+   "id": "f259b37be84f5123",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "mancanza di carburante a Area di servizio San Benedetto in direzione Parma",
+   "tipo": "altro",
+   "quando": "2026-12-30T17:01:00Z",
+   "lat": 39.23353,
+   "lon": 9.13168,
+   "da": "San Benedetto",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "a55e8b3bc793785c",
+   "strada": "SS629 Del Lago Di Monate",
+   "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 4 alle 18:00 del 31 gennaio 2027 a Incrocio Malgesso in direzione Incrocio Gemonio",
+   "tipo": "lavori",
+   "quando": "2026-12-30T16:23:00Z",
+   "lat": 45.828215,
+   "lon": 8.6794636,
+   "da": "Malgesso",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
@@ -5722,6 +5707,27 @@
    "dir": "Milano"
   },
   {
+   "id": "aspi561574",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Monte San Savino - Arezzo (dal km 368.7 al km 367.2) in direzione Milano: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 30/12 23:00 al 31/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-30T22:00+00:00",
+   "fine": "2026-12-31T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 43.3539347215133,
+   "lon": 11.7646201151967,
+   "da": "Monte San Savino - Arezzo",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 43.3635153826886,
+   "lon2": 11.7614062777326,
+   "km": 1.5,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
    "id": "aspi1004216",
    "strada": "A10 Genova-Ventimiglia (Autostrade)",
    "testo": "cantiere tra Allac. A26 Ge Pra'-Gravellona T. in direzione Genova: corsia unica (barriera di sicurezza), limite 60 km/h · dal 27/10 22:00 al 31/03 06:00",
@@ -5761,27 +5767,6 @@
    "dir": "Napoli"
   },
   {
-   "id": "aspi756456",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Barriera Di Salerno M.S.Severino - Salerno - Raccordo Salerno-Avellino (dal km 50.0 al km 55.0) in direzione Salerno: corsia unica (altre cause), limite 60 km/h · dal 30/12 20:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T19:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 40.7725263324995,
-   "lon": 14.7303717378222,
-   "da": "Barriera Di Salerno M.S.Severino - Salerno - Raccordo Salerno-Avellino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7694358249118,
-   "lon2": 14.7870577732598,
-   "km": 5.0,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
    "id": "aspi756453",
    "strada": "A30 Caserta-Salerno (Autostrade)",
    "testo": "cantiere tra Salerno - Raccordo Salerno-Avellino - Barriera Di Salerno M.S.Severino (dal km 55.0 al km 50.0) in direzione Caserta: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 30/12 20:00 al 31/12 06:00",
@@ -5801,6 +5786,27 @@
    "dirlat": 41.2035193,
    "dirlon": 14.1168624,
    "dir": "Caserta"
+  },
+  {
+   "id": "aspi756458",
+   "strada": "A30 Caserta-Salerno (Autostrade)",
+   "testo": "cantiere tra Barriera Di Salerno M.S.Severino - Salerno - Raccordo Salerno-Avellino (dal km 50.0 al km 55.0) in direzione Salerno: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 30/12 20:00 al 31/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-30T19:00+00:00",
+   "fine": "2026-12-31T05:00+00:00",
+   "corsie": "riduzione a 2 corsie",
+   "lat": 40.7725263324995,
+   "lon": 14.7303717378222,
+   "da": "Barriera Di Salerno M.S.Severino - Salerno - Raccordo Salerno-Avellino",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 40.7694358249118,
+   "lon2": 14.7870577732598,
+   "km": 5.0,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
   },
   {
    "id": "aspi967928",
