@@ -1,13 +1,220 @@
 {
- "aggiornato": "2026-12-30T06:37+00:00",
+ "aggiornato": "2026-12-30T06:52+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (229 cantieri)",
+  "Autostrade (cantieri)": "ok (230 cantieri)",
   "Francia": "ok (238 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "2ac69e01a39c87cf",
+   "strada": "SS16 Adriatica",
+   "testo": "incidente a Incrocio Mungivacca/Svincolo SS100 Di Gioia Del Colle in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
+   "tipo": "incidente",
+   "quando": "2026-12-30T06:51:00Z"
+  },
+  {
+   "id": "d00ceff3f5fdf56b",
+   "strada": "SS653 Della Valle Del Sinni",
+   "testo": "traffico rallentato causa lavori di manutenzione tra 2,832 km dopo Incrocio Case Sant antuono e 924 m prima di Incrocio Olaca",
+   "tipo": "lavori",
+   "quando": "2026-12-30T06:51:00Z"
+  },
+  {
+   "id": "b96305e52da8b2db",
+   "strada": "SS156 Dei Monti Lepini",
+   "testo": "incidente a Incrocio Ceccano - SS156 Diramazione Dei Monti Lepini",
+   "tipo": "incidente",
+   "quando": "2026-12-30T06:51:00Z"
+  },
+  {
+   "id": "4206da4a06ac18a1",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 07:50 del 30 dicembre 2026 tra Svincolo Mogliano Veneto e Barriera Di Venezia in direzione Belluno",
+   "tipo": "altro",
+   "quando": "2026-12-30T06:51:00Z",
+   "lat": 45.56943,
+   "lon": 12.27503,
+   "da": "Mogliano Veneto",
+   "lat2": 45.45397,
+   "lon2": 12.0922,
+   "a": "Venezia",
+   "km": 23.0,
+   "dirlat": 46.2805407,
+   "dirlon": 12.0789137,
+   "dir": "Belluno"
+  },
+  {
+   "id": "1dd763f77f63bbf5",
+   "strada": "A8 Milano-Varese",
+   "testo": "incidente dalle 07:46 del 30 dicembre 2026 a Svincolo Gallarate in direzione da Varese",
+   "tipo": "incidente",
+   "quando": "2026-12-30T06:50:00Z",
+   "lat": 45.66427,
+   "lon": 8.80065,
+   "da": "Gallarate",
+   "dirlat": 45.6332771,
+   "dirlon": 8.7217679,
+   "dir": "da Varese"
+  },
+  {
+   "id": "921f9160a93adbb9",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo fermo o in avaria dalle 07:48 del 30 dicembre 2026 tra Svincolo Albisola e Svincolo Celle Ligure in direzione Genova",
+   "tipo": "altro",
+   "quando": "2026-12-30T06:49:00Z",
+   "lat": 44.33489,
+   "lon": 8.50747,
+   "da": "Albisola",
+   "lat2": 44.34923,
+   "lon2": 8.55365,
+   "a": "Celle Ligure",
+   "km": 4.8,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "6af670c5c98e3126",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "pedoni dalle 07:46 del 30 dicembre 2026 tra Svincolo San Miniato Basso e Svincolo Santa Croce Sull arno in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-30T06:48:00Z",
+   "lat": 43.6928368,
+   "lon": 10.8430038,
+   "da": "San Miniato Basso",
+   "lat2": 43.69245,
+   "lon2": 10.78633,
+   "a": "Santa Croce Sull arno",
+   "indicativo": true,
+   "km": 5.5,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "da54d71079685e73",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 07:47 del 30 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Allacciamento A24 Roma-Teramo in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-30T06:48:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "366bbf239e003053",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "nebbia a banchi dalle 22:13 del 29 dicembre 2026 tra Allacciamento Fano - Raccordo Per Fossombrone e Svincolo Loreto-Porto Recanati",
+   "tipo": "meteo",
+   "quando": "2026-12-30T06:48:00Z",
+   "lat2": 43.43227,
+   "lon2": 13.64533,
+   "a": "Loreto-Porto Recanati"
+  },
+  {
+   "id": "5b865a1756480d6d",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "veicoli scortati per maltempo dalle 07:19 del 30 dicembre 2026 tra Svincolo Pontebba e Svincolo Carnia in direzione autostrada Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2026-12-30T06:47:00Z",
+   "lat": 46.50919,
+   "lon": 13.32345,
+   "da": "Pontebba",
+   "lat2": 46.36698,
+   "lon2": 13.08116,
+   "a": "Carnia",
+   "km": 29.3,
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "dc7b7e741d2975f4",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "code causa incidente dalle 07:41 del 30 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Recco in direzione Livorno",
+   "tipo": "incidente",
+   "quando": "2026-12-30T06:43:00Z",
+   "lat": 44.39564,
+   "lon": 9.01026,
+   "da": "Genova Nervi",
+   "lat2": 44.37668,
+   "lon2": 9.14547,
+   "a": "Recco",
+   "km": 13.1,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "738733fd2784f5e9",
+   "strada": "Roma Via Appia Nuova",
+   "testo": "traffico rallentato causa veicolo in fiamme a Via Allumiere",
+   "tipo": "code",
+   "quando": "2026-12-30T06:42:00Z"
+  },
+  {
+   "id": "0af7e11fc2ea5a06",
+   "strada": "A1 Roma-Napoli",
+   "testo": "perdita di carico causa perdita accidentale dalle 07:39 del 30 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Allacciamento A24 Roma-Teramo in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-30T06:41:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "cebd24c6070feae6",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "incidente dalle 07:39 del 30 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Recco in direzione Livorno",
+   "tipo": "incidente",
+   "quando": "2026-12-30T06:41:00Z",
+   "lat": 44.39564,
+   "lon": 9.01026,
+   "da": "Genova Nervi",
+   "lat2": 44.37668,
+   "lon2": 9.14547,
+   "a": "Recco",
+   "km": 13.1,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "675840cf29bc3eb2",
+   "strada": "A1 Roma-Napoli",
+   "testo": "perdita di carico causa perdita accidentale dalle 07:38 del 30 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Asse Mediano in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-30T06:39:00Z",
+   "lat2": 40.93162,
+   "lon2": 14.05343,
+   "a": "Asse Mediano",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "13339f626cfec660",
+   "strada": "SP108",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 9 dicembre 2026 alle 23:59 del 31 gennaio 2027 a San Sebastiano da Po",
+   "tipo": "lavori",
+   "quando": "2026-12-30T06:39:00Z"
+  },
+  {
+   "id": "944c2474ec3abe1e",
+   "strada": "SS590 Della Valle Cerrina",
+   "testo": "senso unico alternato causa lavori dalle 00:01 del 1 alle 23:59 del 31 gennaio 2027 tra Incrocio Colombaro - SS458 Di Casalborgone e Incrocio Chivasso - SS458 Di Casalborgone",
+   "tipo": "lavori",
+   "quando": "2026-12-30T06:37:00Z"
+  },
   {
    "id": "7ef3409de22eb7fb",
    "strada": "A1 Bologna-Firenze",
@@ -34,19 +241,6 @@
    "lat": 45.98602,
    "lon": 8.39025,
    "da": "Premosello Chiovenda"
-  },
-  {
-   "id": "57bd365b5f9ea422",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "veicolo fermo o in avaria dalle 07:33 del 30 dicembre 2026 tra Incrocio Cavalcavia Don Lorenzo Milani e Barriera Di Venezia in direzione Belluno",
-   "tipo": "altro",
-   "quando": "2026-12-30T06:34:00Z",
-   "lat2": 45.45397,
-   "lon2": 12.0922,
-   "a": "Venezia",
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
   },
   {
    "id": "6181a1adeb84ea90",
@@ -186,19 +380,6 @@
    "indicativo": true
   },
   {
-   "id": "c33b1a1424314497",
-   "strada": "A7 Milano-Genova",
-   "testo": "perdita di carico dalle 07:17 del 30 dicembre 2026 tra Barriera Di Genova Ovest e Allacciamento A10 Genova-Ventimiglia in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-30T06:20:00Z",
-   "lat": 44.42195,
-   "lon": 8.89502,
-   "da": "Genova Ovest",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "632af02eff971dd1",
    "strada": "Tangenziale Est (RM)",
    "testo": "traffico rallentato causa riduzione di carreggiata tra Incrocio Uscita Viale Tor di Quinto e Incrocio Galleria Giovanni XXIII in direzione Incrocio Galleria Giovanni XXIII",
@@ -241,13 +422,6 @@
    "testo": "traffico rallentato causa lavori di manutenzione tra 1,677 km dopo Incrocio Casello Mandela A24 Roma-Teramo e 7,406 km prima di Incrocio Arsoli - SS411 Sublacense in direzione Incrocio Pescara - SS16 Adriatica",
    "tipo": "lavori",
    "quando": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "8706f5baed5dfba5",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "personale su strada dalle 06:56 del 30 dicembre 2026 tra Svincolo Aosta Ovest-Aymavilles e Svincolo Morgex (entrata Direzione Sud) in direzione Monte Bianco",
-   "tipo": "altro",
-   "quando": "2026-12-30T05:57:00Z"
   },
   {
    "id": "eedec8538d8b8543",
@@ -395,23 +569,6 @@
    "dir": "SS16 Adriatica"
   },
   {
-   "id": "6a8f8219da042a40",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 06:13 alle 06:58 del 30 dicembre 2026 tra Svincolo Capua e Svincolo Caianello in direzione Roma",
-   "tipo": "lavori",
-   "quando": "2026-12-30T05:15:00Z",
-   "lat": 41.16377,
-   "lon": 14.17859,
-   "da": "Capua",
-   "lat2": 41.30548,
-   "lon2": 14.08971,
-   "a": "Caianello",
-   "km": 20.9,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "c7e7ee4134f3ab27",
    "strada": "SS108 Bis Silana Di Cariati",
    "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e 50 m prima di Incrocio Garga - SS107 Silana Crotonese",
@@ -421,20 +578,6 @@
    "lon2": 16.6415301,
    "a": "Garga - SS107 Silana Crotonese",
    "indicativo": true
-  },
-  {
-   "id": "689740217ef25b23",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "nebbia a banchi dalle 22:13 del 29 dicembre 2026 tra Svincolo Cattolica e Svincolo Loreto-Porto Recanati",
-   "tipo": "meteo",
-   "quando": "2026-12-30T05:10:00Z",
-   "lat": 43.95146,
-   "lon": 12.73038,
-   "da": "Cattolica",
-   "lat2": 43.43227,
-   "lon2": 13.64533,
-   "a": "Loreto-Porto Recanati",
-   "km": 112.2
   },
   {
    "id": "c326e9d6a60239de",
@@ -551,13 +694,6 @@
    "testo": "mezzi spargisale in azione tra 2,573 km dopo Incrocio Valico Dell abetone e 25,036 km prima di Incrocio Lama Mocogno",
    "tipo": "altro",
    "quando": "2026-12-30T04:45:00Z"
-  },
-  {
-   "id": "c513a92975917b2f",
-   "strada": "SS156 Dei Monti Lepini",
-   "testo": "tratto chiuso causa incidente a Incrocio Ceccano - SS156 Diramazione Dei Monti Lepini",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T04:21:00Z"
   },
   {
    "id": "4205a54abf16c91d",
@@ -992,17 +1128,6 @@
    "quando": "2026-12-29T14:10:00Z"
   },
   {
-   "id": "d8c6ab92adb06ec0",
-   "strada": "SP214 Piazza Don Vittorio Pisoni",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 tra SP214 e Via San Siro",
-   "tipo": "lavori",
-   "quando": "2026-12-29T14:09:00Z",
-   "lat2": 46.0252057,
-   "lon2": 10.9772996,
-   "a": "Via San Siro",
-   "indicativo": true
-  },
-  {
    "id": "f483fcfe4fb14ce9",
    "strada": "SP251(CN) Pontechianale-Colle dell Agnello-Confine di Stato",
    "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio SP105-Castello e Incrocio Chianale",
@@ -1012,96 +1137,6 @@
    "lon2": 6.9986918,
    "a": "Chianale",
    "indicativo": true
-  },
-  {
-   "id": "fca0fd2dbcec117e",
-   "strada": "SP119 Via 3 Novembre",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 a SP119DIR",
-   "tipo": "lavori",
-   "quando": "2026-12-29T14:04:00Z"
-  },
-  {
-   "id": "670553c88a3ae0bb",
-   "strada": "SS241 Di Val D ega E Passo Di Costalunga",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Vigo Di Fassa e Incrocio S.Giovanni - SS48 Delle Dolomiti",
-   "tipo": "lavori",
-   "quando": "2026-12-29T14:02:00Z",
-   "lat": 46.4204045,
-   "lon": 11.6726135,
-   "da": "Vigo Di Fassa",
-   "indicativo": true
-  },
-  {
-   "id": "6cc8a453fb9c2270",
-   "strada": "SS249 Gardesana Orientale",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Navene e Incrocio Arco - SS45bis Gardesana Occidentale",
-   "tipo": "lavori",
-   "quando": "2026-12-29T14:00:00Z",
-   "lat": 45.7990626,
-   "lon": 10.8381657,
-   "da": "Navene",
-   "indicativo": true
-  },
-  {
-   "id": "b968c75bc7dd69ca",
-   "strada": "SP37 del Monte Tombio",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 a Tenno",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:59:00Z"
-  },
-  {
-   "id": "0c9360d3b3fd63f7",
-   "strada": "SP119 Via dei Concei",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 a Viale Pichea",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:59:00Z"
-  },
-  {
-   "id": "2b64b9a1469c0f44",
-   "strada": "SS240dir Diramazione Di Loppio E Di Val Di Ledro",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Nago - SS240 Di Loppio E Val Di Ledro e Incrocio SS45 Bis Gardesana Occidentale",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:58:00Z"
-  },
-  {
-   "id": "fa3057eff0261cb1",
-   "strada": "SP84 Strada Provinciale 84 di Cavedine",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 tra SP214 e SP85",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:55:00Z"
-  },
-  {
-   "id": "054b3d2108c5cc82",
-   "strada": "SS240 Di Loppio e Val Di Ledro",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Loppio - SP88 e Incrocio Storo - SP69",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:55:00Z",
-   "lat": 45.8567839,
-   "lon": 10.9313939,
-   "da": "Loppio - SP88",
-   "lat2": 45.8482498,
-   "lon2": 10.5790351,
-   "a": "Storo - SP69",
-   "indicativo": true,
-   "km": 32.8
-  },
-  {
-   "id": "deab7efe1a1f6ceb",
-   "strada": "SP118 Via San Giorgio",
-   "testo": "senso unico alternato causa lavori dalle 00:01 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Via Aldo Moro e Via Monte Brione",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:55:00Z",
-   "lat": 44.7079298,
-   "lon": 8.8868617,
-   "da": "Via Aldo Moro",
-   "indicativo": true
-  },
-  {
-   "id": "0895b41309b165ad",
-   "strada": "Roma Piazza San Pietro",
-   "testo": "cerimonia possibili rallentamenti dalle 00:00 alle 14:00 del 1 gennaio 2027 a Piazza San Pietro",
-   "tipo": "code",
-   "quando": "2026-12-29T13:53:00Z"
   },
   {
    "id": "aspi557381",
@@ -5129,6 +5164,24 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
+  },
+  {
+   "id": "aspi238043",
+   "strada": "A23 Palmanova-Tarvisio (Autostrade)",
+   "testo": "cantiere tra Gemona-Osoppo - Udine Nord (dal km 28.7 al km 26.2) in direzione Autostrada Torino-Trieste: corsia unica (barriera di sicurezza), limite 60 km/h · dal 30/12 06:00 al 30/12 18:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-30T05:00+00:00",
+   "fine": "2026-12-30T17:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 46.1294757836011,
+   "lon": 13.1965848027286,
+   "da": "Gemona-Osoppo - Udine Nord",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 46.116110890188,
+   "lon2": 13.2052940246545,
+   "km": 2.5
   },
   {
    "id": "aspi15130",
