@@ -1,13 +1,100 @@
 {
- "aggiornato": "2026-12-30T05:55+00:00",
+ "aggiornato": "2026-12-30T06:07+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (243 cantieri)",
+  "Autostrade (cantieri)": "ok (242 cantieri)",
   "Francia": "ok (228 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ee67585c5021dae0",
+   "strada": "A1 Firenze-Roma",
+   "testo": "nebbia a banchi dalle 01:32 del 30 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Incisa - Reggello",
+   "tipo": "meteo",
+   "quando": "2026-12-30T06:06:00Z",
+   "lat": 43.74045,
+   "lon": 11.28486,
+   "da": "Firenze Sud",
+   "lat2": 43.66408,
+   "lon2": 11.45984,
+   "a": "Incisa - Reggello",
+   "km": 19.7
+  },
+  {
+   "id": "252d99491cda6426",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "traffico rallentato causa lavori di manutenzione tra 1,677 km dopo Incrocio Casello Mandela A24 Roma-Teramo e 7,406 km prima di Incrocio Arsoli - SS411 Sublacense in direzione Incrocio Pescara - SS16 Adriatica",
+   "tipo": "lavori",
+   "quando": "2026-12-30T06:05:00Z"
+  },
+  {
+   "id": "6cd39836e3e93771",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "personale su strada dalle 07:04 del 30 dicembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Udine Nord in direzione autostrada Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2026-12-30T06:05:00Z",
+   "lat": 46.25239,
+   "lon": 13.10112,
+   "da": "Gemona-Osoppo",
+   "lat2": 46.11451,
+   "lon2": 13.20508,
+   "a": "Udine Nord",
+   "km": 20.8,
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "8fd5085a3238da48",
+   "strada": "Cerchia Esterna(MI)",
+   "testo": "veicolo fermo o in avaria dalle 07:02 del 30 dicembre 2026 tra Barriera Di Venezia e Incrocio Cavalcavia Don Lorenzo Milani in direzione Venezia",
+   "tipo": "altro",
+   "quando": "2026-12-30T06:04:00Z",
+   "lat": 45.56925,
+   "lon": 9.38717,
+   "da": "Venezia",
+   "lat2": 45.4475921,
+   "lon2": 9.1449313,
+   "a": "Cavalcavia Don Lorenzo Milani",
+   "indicativo": true,
+   "km": 27.9,
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "934b5788eef51482",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 20:57 del 29 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Boara",
+   "tipo": "meteo",
+   "quando": "2026-12-30T06:02:00Z",
+   "lat2": 45.11573,
+   "lon2": 11.76611,
+   "a": "Boara"
+  },
+  {
+   "id": "6796bd487d222776",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "nebbia a banchi dalle 18:26 del 29 dicembre 2026 tra Svincolo Cesena e Svincolo Rimini Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-30T06:02:00Z",
+   "lat": 44.16788,
+   "lon": 12.2888,
+   "da": "Cesena",
+   "lat2": 44.03793,
+   "lon2": 12.5659,
+   "a": "Rimini Sud",
+   "km": 31.7
+  },
+  {
+   "id": "8706f5baed5dfba5",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "personale su strada dalle 06:56 del 30 dicembre 2026 tra Svincolo Aosta Ovest-Aymavilles e Svincolo Morgex (entrata Direzione Sud) in direzione Monte Bianco",
+   "tipo": "altro",
+   "quando": "2026-12-30T05:57:00Z"
+  },
   {
    "id": "eedec8538d8b8543",
    "strada": "A51 Tangenziale Est Di Milano",
@@ -139,20 +226,6 @@
    "dirlat": 45.5801845,
    "dirlon": 11.5096396,
    "dir": "tangenziale"
-  },
-  {
-   "id": "21394b18917edda8",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia a banchi dalle 18:26 del 29 dicembre 2026 tra Svincolo Forli e Svincolo Rimini Sud",
-   "tipo": "meteo",
-   "quando": "2026-12-30T05:41:00Z",
-   "lat": 44.2508,
-   "lon": 12.09554,
-   "da": "Forli",
-   "lat2": 44.03793,
-   "lon2": 12.5659,
-   "a": "Rimini Sud",
-   "km": 53.2
   },
   {
    "id": "ea8a83b888487189",
@@ -438,16 +511,6 @@
    "indicativo": true
   },
   {
-   "id": "5a58f9978ef09384",
-   "strada": "A13 Bologna-Padova",
-   "testo": "nebbia a banchi dalle 20:57 del 29 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Svincolo Terme Euganee",
-   "tipo": "meteo",
-   "quando": "2026-12-30T04:01:00Z",
-   "lat2": 45.28979,
-   "lon2": 11.80101,
-   "a": "Terme Euganee"
-  },
-  {
    "id": "32f02247010fdeda",
    "strada": "A31 della Valdastico",
    "testo": "nebbia tra Allacciamento Badia Polesine e Svincolo Piacenza d Adige",
@@ -460,13 +523,6 @@
    "lon2": 11.53051,
    "a": "Piacenza d Adige",
    "km": 9.0
-  },
-  {
-   "id": "1d14ae70472af66a",
-   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
-   "testo": "pioggia dalle 04:33 del 30 dicembre 2026 tra Svincolo Gello - Allacciamento Fi-Pi-Li per Livorno e Svincolo Pisa Centro - A12 Genova-Rosignano",
-   "tipo": "meteo",
-   "quando": "2026-12-30T03:35:00Z"
   },
   {
    "id": "ca3b573ca51c223d",
@@ -495,20 +551,6 @@
    "dirlat": 46.5052624,
    "dirlon": 13.5783734,
    "dir": "Tarvisio"
-  },
-  {
-   "id": "d50ef578c191d67e",
-   "strada": "A1 Firenze-Roma",
-   "testo": "nebbia a banchi dalle 01:32 del 30 dicembre 2026 tra Svincolo Firenze Sud e Svincolo Valdarno",
-   "tipo": "meteo",
-   "quando": "2026-12-30T00:36:00Z",
-   "lat": 43.74045,
-   "lon": 11.28486,
-   "da": "Firenze Sud",
-   "lat2": 43.54707,
-   "lon2": 11.55982,
-   "a": "Valdarno",
-   "km": 37.0
   },
   {
    "id": "e59330fe5ca83622",
@@ -583,20 +625,6 @@
    "lat": 43.5941,
    "lon": 13.35155,
    "da": "Aeroporto"
-  },
-  {
-   "id": "b17814e31bd7a60a",
-   "strada": "A1 Firenze-Roma",
-   "testo": "nebbia a banchi dalle 21:25 del 29 dicembre 2026 tra Svincolo Valdichiana e Svincolo Chiusi-Chianciano",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T20:26:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.00708,
-   "lon2": 11.91386,
-   "a": "Chiusi-Chianciano",
-   "km": 29.2
   },
   {
    "id": "68d8a64386fc3a30",
@@ -1090,24 +1118,6 @@
    "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Riva del Garda Monte Oro - SS45bis var e Incrocio Fornaci - SS45bis var",
    "tipo": "lavori",
    "quando": "2026-12-29T13:45:00Z"
-  },
-  {
-   "id": "d473afe74790c96e",
-   "strada": "SP36 Strada Provinciale delle Grazie",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 4 gennaio 2027 alle 23:59 del 4 febbraio 2027 tra SP36 e SS45BIS",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:43:00Z",
-   "lat2": 46.074776,
-   "lon2": 11.102099,
-   "a": "SS45BIS",
-   "indicativo": true
-  },
-  {
-   "id": "40ca70b631484e88",
-   "strada": "SS45bis Bis Gardesana Occidentale",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 4 gennaio alle 23:59 del 31 dicembre 2027 tra Incrocio Confine BS-TN e Incrocio Padergnone - SP84 dir",
-   "tipo": "lavori",
-   "quando": "2026-12-29T13:40:00Z"
   },
   {
    "id": "aspi557381",
@@ -5135,27 +5145,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aspi756228",
-   "strada": "A16 Napoli-Canosa (Autostrade)",
-   "testo": "cantiere tra Lacedonia - Vallata (dal km 107.0 al km 106.15) in direzione Napoli: corsia unica (viadotto o ponte giunti), limite 60 km/h · dal 29/12 20:00 al 30/12 07:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T19:00+00:00",
-   "fine": "2026-12-30T06:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 41.0680066906428,
-   "lon": 15.3208746257853,
-   "da": "Lacedonia - Vallata",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 41.0648729120292,
-   "lon2": 15.3133322098613,
-   "km": 0.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi238043",
