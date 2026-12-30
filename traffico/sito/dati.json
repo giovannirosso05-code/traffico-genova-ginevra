@@ -1,13 +1,110 @@
 {
- "aggiornato": "2026-12-30T04:39+00:00",
+ "aggiornato": "2026-12-30T04:54+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (251 cantieri)",
+  "Autostrade (cantieri)": "ok (249 cantieri)",
   "Francia": "ok (228 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "cad530a39f6c46be",
+   "strada": "SS177 Silana Di Rossano",
+   "testo": "mezzi spargisale in azione tra Incrocio Camigliatello Silano - SS107 Silana Crotonese e 10,687 km prima di Incrocio Puntadura",
+   "tipo": "altro",
+   "quando": "2026-12-30T04:53:00Z",
+   "lat": 39.3386375,
+   "lon": 16.455775,
+   "da": "Camigliatello Silano - SS107 Silana Crotonese"
+  },
+  {
+   "id": "c1015bd0d6b161f7",
+   "strada": "SS453 Della Valle Arroscia",
+   "testo": "mezzi spargisale in azione tra Incrocio Pieve Di Teco - SS28 Del Colle Di Nava e Incrocio Casello Albenga A10 Genova-Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-30T04:53:00Z",
+   "lat": 44.0556722,
+   "lon": 7.9048768,
+   "da": "Pieve Di Teco - SS28 Del Colle Di Nava",
+   "indicativo": true
+  },
+  {
+   "id": "920566bb6515d17f",
+   "strada": "R03 Raccordo Sicignano-Potenza",
+   "testo": "mezzi spargisale in azione tra Allacciamento Sicignano-A3 Sa-Rc e Svincolo Potenza Est",
+   "tipo": "altro",
+   "quando": "2026-12-30T04:53:00Z",
+   "lat2": 40.64355,
+   "lon2": 15.84032,
+   "a": "Potenza Est"
+  },
+  {
+   "id": "672190e20f040512",
+   "strada": "SS660 Di Acri",
+   "testo": "mezzi spargisale in azione tra Incrocio Luzzi - SS559 Di Luzzi e 143 m prima di Incrocio Gallopane - SS177 Silana Di Rossano",
+   "tipo": "altro",
+   "quando": "2026-12-30T04:49:00Z",
+   "lat": 39.4423088,
+   "lon": 16.3406314,
+   "da": "Luzzi - SS559 Di Luzzi",
+   "lat2": 39.4112113,
+   "lon2": 16.5796354,
+   "a": "Gallopane - SS177 Silana Di Rossano",
+   "indicativo": true,
+   "km": 25.0
+  },
+  {
+   "id": "a351f76d52bdf9b3",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 05:29 del 30 dicembre 2026 tra Barriera Napoli Ovest e Svincolo Pozzuoli-Via Campana in direzione Pozzuoli",
+   "tipo": "altro",
+   "quando": "2026-12-30T04:49:00Z",
+   "lat": 40.8721065,
+   "lon": 14.2810645,
+   "da": "Napoli Ovest",
+   "lat2": 40.83934,
+   "lon2": 14.11447,
+   "a": "Pozzuoli-Via Campana",
+   "km": 17.4,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "1ff1feeb17f01d69",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo in avaria a Svincolo Andora in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-30T04:46:00Z",
+   "lat": 43.97532,
+   "lon": 8.14103,
+   "da": "Andora",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "5b0278f0c43d60ff",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "mezzi spargisale in azione tra 2,573 km dopo Incrocio Valico Dell abetone e 25,036 km prima di Incrocio Lama Mocogno",
+   "tipo": "altro",
+   "quando": "2026-12-30T04:45:00Z"
+  },
+  {
+   "id": "ddaf659bf5a5ea28",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 950 m dopo Incrocio Sonico e 46 m prima di Incrocio Passo Del Tonale",
+   "tipo": "code",
+   "quando": "2026-12-30T04:43:00Z"
+  },
+  {
+   "id": "d0c6ecad75560c8f",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 652 m dopo Incrocio Sella Fadaldo - SS422 Diramazione Alpago E Cansiglio e 113 m prima di Incrocio Ponte Nelle Alpi - SS50 Grappa E Passo Rolle",
+   "tipo": "altro",
+   "quando": "2026-12-30T04:41:00Z"
+  },
   {
    "id": "b9e8b5d256f6ab29",
    "strada": "A56 Tangenziale Di Napoli",
@@ -28,23 +125,6 @@
    "lon": 8.8547001,
    "da": "Serravalle Scrivia",
    "indicativo": true
-  },
-  {
-   "id": "a351f76d52bdf9b3",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 05:29 del 30 dicembre 2026 tra Barriera Napoli Ovest e Svincolo Pozzuoli-Via Campana in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-12-30T04:31:00Z",
-   "lat": 40.8721065,
-   "lon": 14.2810645,
-   "da": "Napoli Ovest",
-   "lat2": 40.83934,
-   "lon2": 14.11447,
-   "a": "Pozzuoli-Via Campana",
-   "km": 17.4,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "572bb67a661f6477",
@@ -157,19 +237,6 @@
    "lon2": 8.443617,
    "a": "Stroppiana-Santhia",
    "indicativo": true
-  },
-  {
-   "id": "1ff1feeb17f01d69",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo in avaria a Svincolo Andora in direzione Ventimiglia",
-   "tipo": "altro",
-   "quando": "2026-12-30T04:12:00Z",
-   "lat": 43.97532,
-   "lon": 8.14103,
-   "da": "Andora",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "5a58f9978ef09384",
@@ -338,13 +405,6 @@
    "indicativo": true
   },
   {
-   "id": "ae639615cf26e1e8",
-   "strada": "SS52 Carnica",
-   "testo": "mezzi spargisale in azione tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
-   "tipo": "altro",
-   "quando": "2026-12-30T03:25:00Z"
-  },
-  {
    "id": "a4a68e21996ec8e3",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 04:23 del 30 dicembre 2026 tra Svincolo Orvieto e Svincolo Attigliano in direzione Roma",
@@ -407,20 +467,6 @@
    "quando": "2026-12-30T03:07:00Z"
   },
   {
-   "id": "622a4c835bcae262",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "pioggia tra Svincolo Berceto e Svincolo Pontremoli",
-   "tipo": "meteo",
-   "quando": "2026-12-30T03:05:00Z",
-   "lat": 44.50691,
-   "lon": 9.9492,
-   "da": "Berceto",
-   "lat2": 44.35359,
-   "lon2": 9.89669,
-   "a": "Pontremoli",
-   "km": 21.1
-  },
-  {
    "id": "ea24ad3c338693c8",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "personale su strada causa lavori dalle 04:01 alle 04:46 del 30 dicembre 2026 tra Svincolo Masone e Svincolo Ovada",
@@ -473,28 +519,6 @@
    "lon2": 14.72773,
    "a": "Santa Croce",
    "km": 223.8
-  },
-  {
-   "id": "5a82478cc2718d9b",
-   "strada": "SS650 Di Fondo Valle Trigno",
-   "testo": "materiali dispersi a Incrocio Bagnoli Del Trigno Ovest",
-   "tipo": "altro",
-   "quando": "2026-12-30T02:41:00Z",
-   "lat": 41.703029,
-   "lon": 14.456523,
-   "da": "Bagnoli Del Trigno Ovest",
-   "indicativo": true
-  },
-  {
-   "id": "05eb00676be8af13",
-   "strada": "SS24 Del Monginevro",
-   "testo": "mezzi spargisale in azione tra 405 m dopo Incrocio Ponte Ventoso - SS335 Diramazione Di Bardonecchia e 1,02 km prima di Incrocio Claviere",
-   "tipo": "meteo",
-   "quando": "2026-12-30T02:41:00Z",
-   "lat2": 44.9387991,
-   "lon2": 6.7502942,
-   "a": "Claviere",
-   "indicativo": true
   },
   {
    "id": "89a38e3af7fd29e7",
@@ -640,20 +664,6 @@
    "km": 17.3
   },
   {
-   "id": "1067549469d98d8d",
-   "strada": "A1 Firenze-Roma",
-   "testo": "nebbia a banchi dalle 23:58 del 29 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Attigliano",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T23:24:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 76.1
-  },
-  {
    "id": "5e18f33b9988faf7",
    "strada": "SS18 Tirrena Inferiore",
    "testo": "tratto chiuso causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
@@ -735,13 +745,6 @@
    "lat2": 44.03793,
    "lon2": 12.5659,
    "a": "Rimini Sud"
-  },
-  {
-   "id": "39550579a1b50d0a",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "carreggiata chiusa causa lavori tra 2,07 km prima di Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra e 1,533 km dopo Svincolo Perugia Staz.-San Faustino in direzione Raccordo Bettolle",
-   "tipo": "chiusura",
-   "quando": "2026-12-29T21:11:00Z"
   },
   {
    "id": "3f8ef321de54f54a",
@@ -1074,13 +1077,6 @@
    "testo": "tratto chiuso causa lavori dalle 08:00 del 19 alle 17:00 del 20 gennaio 2027 tra Incrocio SP193-Tavelle e Incrocio SP165-Maniga",
    "tipo": "chiusura",
    "quando": "2026-12-29T14:46:00Z"
-  },
-  {
-   "id": "35529dd880a77004",
-   "strada": "Lagnasco SP137",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 11 alle 18:00 del 23 gennaio 2027 tra SP137 e SP137",
-   "tipo": "lavori",
-   "quando": "2026-12-29T14:41:00Z"
   },
   {
    "id": "aspi557381",
@@ -5560,27 +5556,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi1014413",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Allac. A12 Genova-Rosignano - Busalla (dal km 127.2 al km 125.0) in direzione Milano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 29/12 23:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T22:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4571825644852,
-   "lon": 8.90426370742879,
-   "da": "Allac. A12 Genova-Rosignano - Busalla",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4744253742353,
-   "lon2": 8.91064532483414,
-   "km": 2.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "aspi967928",
    "strada": "A8 Milano-Varese (Autostrade)",
    "testo": "cantiere tra Barriera Di Gallarate Nord - Allacciamento A8/A36 (dal km 31.0 al km 28.0) in direzione Milano: riduzione a 2 corsie (barriera antirumore), limite 90 km/h · dal 29/09 20:36 al 30/06/2027 23:59",
@@ -5621,27 +5596,6 @@
    "dirlat": 44.5535604,
    "dirlon": 10.4119138,
    "dir": "Canosa"
-  },
-  {
-   "id": "aspi1014416",
-   "strada": "A7 Milano-Genova (Autostrade)",
-   "testo": "cantiere tra Allac. A10 Genova-Ventimiglia - Allac. A12 Genova-Rosignano (dal km 129.5 al km 128.8) in direzione Milano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 29/12 23:00 al 30/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-29T22:00+00:00",
-   "fine": "2026-12-30T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4398298590387,
-   "lon": 8.90287233473298,
-   "da": "Allac. A10 Genova-Ventimiglia - Allac. A12 Genova-Rosignano",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4451967718765,
-   "lon2": 8.90388740450375,
-   "km": 0.7,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "aspi1014393",
