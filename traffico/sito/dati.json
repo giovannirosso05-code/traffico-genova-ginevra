@@ -1,13 +1,138 @@
 {
- "aggiornato": "2026-12-31T08:51+00:00",
+ "aggiornato": "2026-12-31T09:06+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (220 cantieri)",
-  "Francia": "ok (268 eventi)",
+  "Francia": "ok (267 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "995f53ab231e5c8b",
+   "strada": "SS2 Via Cassia",
+   "testo": "corsia chiusa causa lavori di manutenzione a Incrocio S.Quirico D orcia - SS146 Di Chianciano in direzione Incrocio Firenze - SS67 Tosco Romagnola",
+   "tipo": "chiusura",
+   "quando": "2026-12-31T09:05:00Z"
+  },
+  {
+   "id": "1134c96148f96c23",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa ripristino incidente dalle 10:03 del 31 dicembre 2026 tra Svincolo Pesaro-Urbino e Allacciamento Fano - Raccordo Per Fossombrone in direzione Ancona",
+   "tipo": "incidente",
+   "quando": "2026-12-31T09:05:00Z",
+   "lat": 43.89912,
+   "lon": 12.84169,
+   "da": "Pesaro-Urbino",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "1c874e0529ac77f1",
+   "strada": "A13 Bologna-Padova",
+   "testo": "personale su strada dalle 09:59 del 31 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Ferrara Sud in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-31T09:01:00Z",
+   "lat2": 44.79482,
+   "lon2": 11.55278,
+   "a": "Ferrara Sud",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "1d6663ed5ff2e9fc",
+   "strada": "SS146 Di Chianciano",
+   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio S.Albino in direzione Incrocio Staz. Chiusi - SS71 Umbro Casen. Rom.",
+   "tipo": "chiusura",
+   "quando": "2026-12-31T08:59:00Z",
+   "lat": 43.0673041,
+   "lon": 11.8093027,
+   "da": "S.Albino",
+   "indicativo": true
+  },
+  {
+   "id": "ab801751a7d97309",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "corsia chiusa causa incidente a Incrocio Desio in direzione Incrocio Passo Dello Spluga/Confine Con La Svizzera",
+   "tipo": "chiusura",
+   "quando": "2026-12-31T08:59:00Z",
+   "lat": 45.61647,
+   "lon": 9.16505,
+   "da": "Desio"
+  },
+  {
+   "id": "d559c2d6a0d29614",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "pioggia dalle 09:56 del 31 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo Entrata Courmayeur Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-31T08:58:00Z",
+   "lat2": 45.77933,
+   "lon2": 6.97314,
+   "a": "Courmayeur Sud"
+  },
+  {
+   "id": "53ac41e7360c483f",
+   "strada": "SS11Dir Raccordo Falchera-SS11(diram. Per Mi)",
+   "testo": "veicolo in avaria a Barriera Di Falchera in direzione SS11(diram. Per Mi)",
+   "tipo": "altro",
+   "quando": "2026-12-31T08:57:00Z",
+   "lat": 45.13325,
+   "lon": 7.70833,
+   "da": "Falchera"
+  },
+  {
+   "id": "3ad81622a3b557f2",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "incidente dalle 09:51 del 31 dicembre 2026 a Barriera Di Salerno M.S.Severino in direzione Salerno",
+   "tipo": "incidente",
+   "quando": "2026-12-31T08:57:00Z",
+   "lat": 40.0890661,
+   "lon": 15.3462762,
+   "da": "Salerno M.S.Severino",
+   "indicativo": true,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "b718038d14101f88",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "code dalle 09:54 del 31 dicembre 2026 tra Svincolo Pontechiasso e Svincolo Lago di Como in direzione Svizzera",
+   "tipo": "code",
+   "quando": "2026-12-31T08:56:00Z",
+   "lat2": 45.83922,
+   "lon2": 9.04488,
+   "a": "Lago di Como",
+   "dirlat": 44.1590056,
+   "dirlon": 11.075407,
+   "dir": "Svizzera"
+  },
+  {
+   "id": "8fc1500b654420e2",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "personale su strada causa lavori dalle 09:52 alle 10:37 del 31 dicembre 2026 tra Svincolo Aosta Ovest-Aymavilles e Svincolo Morgex (entrata Direzione Sud) in direzione Monte Bianco",
+   "tipo": "lavori",
+   "quando": "2026-12-31T08:55:00Z"
+  },
+  {
+   "id": "c403f4cc18bb7231",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "neve tra 4,52 km dopo Incrocio Aosta e 9,846 km prima di Incrocio Piccolo S.Bernardo/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2026-12-31T08:53:00Z",
+   "lat": 45.73952,
+   "lon": 7.38881,
+   "da": "Aosta"
+  },
+  {
+   "id": "deaaba9d533f9044",
+   "strada": "SS596dir Diramazione Dei Cairoli",
+   "testo": "traffico rallentato causa incidente a Incrocio Cozzo",
+   "tipo": "incidente",
+   "quando": "2026-12-31T08:53:00Z"
+  },
   {
    "id": "1d641d8f4d0c1fdc",
    "strada": "SS494 Vigevanese",
@@ -33,28 +158,11 @@
    "dir": "G.r.a"
   },
   {
-   "id": "9c3a8b870a21f377",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Chifenti in direzione Incrocio Passo Del Brennero/Confine Con L austria",
-   "tipo": "code",
-   "quando": "2026-12-31T08:47:00Z"
-  },
-  {
    "id": "6e63ff3a880993c3",
    "strada": "SS309 Romea",
    "testo": "lavori di manutenzione a Incrocio Conche in direzione Incrocio Ravenna - SS309Diramazione Romea",
    "tipo": "lavori",
    "quando": "2026-12-31T08:45:00Z"
-  },
-  {
-   "id": "2bac754775fcd3c9",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "vento forte dalle 07:05 del 31 dicembre 2026 tra Svincolo Forli e Incrocio Viale Papiniano incrocio ZTL Via Tullio Servio",
-   "tipo": "meteo",
-   "quando": "2026-12-31T08:45:00Z",
-   "lat": 44.25246,
-   "lon": 12.08992,
-   "da": "Forli"
   },
   {
    "id": "e90d091e3a64c356",
@@ -66,23 +174,6 @@
    "lon": 9.2355333,
    "da": "Cicagna",
    "indicativo": true
-  },
-  {
-   "id": "ab801751a7d97309",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "corsia chiusa causa incidente a Incrocio Desio in direzione Incrocio Passo Dello Spluga/Confine Con La Svizzera",
-   "tipo": "chiusura",
-   "quando": "2026-12-31T08:43:00Z",
-   "lat": 45.61647,
-   "lon": 9.16505,
-   "da": "Desio"
-  },
-  {
-   "id": "0107694084168824",
-   "strada": "SS156 Dei Monti Lepini",
-   "testo": "traffico rallentato causa incidente a Incrocio Palombara - SS637 Diramazione Di Frosinone E Gaeta",
-   "tipo": "incidente",
-   "quando": "2026-12-31T08:43:00Z"
   },
   {
    "id": "e0f3dd4a8013b6e9",
@@ -112,17 +203,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "e336c126229a9c74",
-   "strada": "SS39 Del Passo Di Aprica",
-   "testo": "presenza di alberi sulla carreggiata a Incrocio Passo Dell aprica",
-   "tipo": "altro",
-   "quando": "2026-12-31T08:41:00Z",
-   "lat": 46.1543295,
-   "lon": 10.1541791,
-   "da": "Passo Dell aprica",
-   "indicativo": true
-  },
-  {
    "id": "407ed5cc9220ab3c",
    "strada": "A13 Bologna-Padova",
    "testo": "personale su strada causa ripristino incidente dalle 09:40 del 31 dicembre 2026 tra Svincolo Monselice e Svincolo Terme Euganee in direzione Padova",
@@ -145,16 +225,6 @@
    "testo": "incidente a Via Lipari",
    "tipo": "incidente",
    "quando": "2026-12-31T08:41:00Z"
-  },
-  {
-   "id": "b5aafa02efd1c51e",
-   "strada": "SS434 Transpolesana",
-   "testo": "veicolo in avaria a Incrocio Vallese in direzione Incrocio Tangenziale Sud di Verona - A4",
-   "tipo": "altro",
-   "quando": "2026-12-31T08:37:00Z",
-   "lat": 45.33682,
-   "lon": 11.0742,
-   "da": "Vallese"
   },
   {
    "id": "f03ec979379129b0",
@@ -370,13 +440,6 @@
    "a": "Trofarello",
    "indicativo": true,
    "km": 4.4
-  },
-  {
-   "id": "89c07625ffd5bffc",
-   "strada": "SS194 Ragusana",
-   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Confine Province Di Siracusa E Catania in direzione Incrocio Pozzallo - Sp66",
-   "tipo": "code",
-   "quando": "2026-12-31T08:07:00Z"
   },
   {
    "id": "28a051306be0cbd5",
@@ -1045,13 +1108,6 @@
    "da": "Masera - SS33 Del Sempione"
   },
   {
-   "id": "edfc9d1c3dbffc3e",
-   "strada": "TG-CT Tangenziale Di Catania",
-   "testo": "materiali dispersi tra Svincolo Catania Centro-S.Gregorio-A18 Diramazione e Svincolo Simeto - SS114",
-   "tipo": "altro",
-   "quando": "2026-12-31T06:37:00Z"
-  },
-  {
    "id": "dca4c29e8994a0aa",
    "strada": "A14 Bologna-Ancona",
    "testo": "nebbia dalle 07:35 del 31 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Bologna San Lazzaro",
@@ -1060,42 +1116,6 @@
    "lat2": 44.48067,
    "lon2": 11.43326,
    "a": "Bologna San Lazzaro"
-  },
-  {
-   "id": "f5cb46918e413625",
-   "strada": "Roma Via del Circo Massimo",
-   "testo": "manifestazione dalle 18:00 del 31 dicembre 2026 alle 04:00 del 1 gennaio 2027 a Via del Circo Massimo",
-   "tipo": "altro",
-   "quando": "2026-12-31T06:26:00Z"
-  },
-  {
-   "id": "844d85f44934ab35",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "pioggia tra Svincolo Sestri Levante e 564 m prima di Svincolo Diramazione Lucca-Viareggio",
-   "tipo": "meteo",
-   "quando": "2026-12-31T06:24:00Z",
-   "lat": 44.27368,
-   "lon": 9.42238,
-   "da": "Sestri Levante",
-   "lat2": 43.8672392,
-   "lon2": 10.2506055,
-   "a": "Lucca-Viareggio",
-   "indicativo": true,
-   "km": 96.2
-  },
-  {
-   "id": "f18bc4a9ab23bc0d",
-   "strada": "Roma Viale delle Terme di Caracalla",
-   "testo": "corsa podistica, chiusura al traffico dalle 08:00 alle 18:00 del 31 dicembre 2026 a Viale delle Terme di Caracalla in direzione seguendo il percorso segnalato",
-   "tipo": "chiusura",
-   "quando": "2026-12-31T06:23:00Z"
-  },
-  {
-   "id": "b276aeecc0d646e5",
-   "strada": "Roma Piazza San Pietro",
-   "testo": "cerimonia pubblica dalle 00:01 del 29 alle 23:00 del 31 dicembre 2026 a Piazza San Pietro",
-   "tipo": "altro",
-   "quando": "2026-12-31T06:21:00Z"
   },
   {
    "id": "aspi557381",
@@ -8866,19 +8886,6 @@
    "fine": "",
    "lat": 48.28602,
    "lon": -4.15217,
-   "paese": "Francia"
-  },
-  {
-   "id": "ed7a95c5bad6f53b",
-   "strada": "N83 (Francia)",
-   "testo": "condizioni meteo dalle 08:56 del 31 dicembre 2026 alle 10:00 del 31 dicembre 2026 · Le patrouilleur DIR Est se rend su place. Prudence · 4378 m a sud di Beure",
-   "tipo": "meteo",
-   "quando": "2026-12-31T08:58:35.253+01:00",
-   "corsie": "",
-   "inizio": "2026-12-31T08:56:00+01:00",
-   "fine": "2026-12-31T10:00:00+01:00",
-   "lat": 47.18773,
-   "lon": 5.96597,
    "paese": "Francia"
   },
   {
