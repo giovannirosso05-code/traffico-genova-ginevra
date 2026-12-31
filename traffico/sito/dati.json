@@ -1,13 +1,86 @@
 {
- "aggiornato": "2026-12-31T02:47+00:00",
+ "aggiornato": "2026-12-31T03:02+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (235 cantieri)",
+  "Autostrade (cantieri)": "ok (231 cantieri)",
   "Francia": "ok (241 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "42d6af0b2f3835c2",
+   "strada": "SS9 Via Emilia",
+   "testo": "incidente a Incrocio Modena - SS12 Dell abetone E Del Brennero in direzione Incrocio Rimini - SS16 Adriatica",
+   "tipo": "incidente",
+   "quando": "2026-12-31T03:01:00Z"
+  },
+  {
+   "id": "05b28ec45747e609",
+   "strada": "SS289 Di Cesaro",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 5,666 km dopo Incrocio Grotta Di S.Teodoro e Incrocio Cesaro - SS120",
+   "tipo": "code",
+   "quando": "2026-12-31T03:01:00Z",
+   "lat": 38.0499769,
+   "lon": 14.5917335,
+   "da": "Grotta Di S.Teodoro",
+   "lat2": 37.8072009,
+   "lon2": 14.6384124,
+   "a": "Cesaro - SS120",
+   "indicativo": true,
+   "km": 32.8
+  },
+  {
+   "id": "4adf3817a012c727",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "mezzi spargisale in azione tra 1,139 km dopo Incrocio S.Giacomo Filippo e 220 m prima di Incrocio Pianazzo - SS36 Diramazione Per Madesimo",
+   "tipo": "altro",
+   "quando": "2026-12-31T02:57:00Z",
+   "lat": 46.3491328,
+   "lon": 9.3457013,
+   "da": "S.Giacomo Filippo",
+   "indicativo": true
+  },
+  {
+   "id": "6f315538f8a52335",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 03:55 alle 04:39 del 31 dicembre 2026 a Svincolo Bologna Borgo Panigale",
+   "tipo": "lavori",
+   "quando": "2026-12-31T02:56:00Z",
+   "lat": 44.52535,
+   "lon": 11.24702,
+   "da": "Bologna Borgo Panigale"
+  },
+  {
+   "id": "9ce08cb81ee5fb00",
+   "strada": "SS223 Di Paganico",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 00:00 del 29 dicembre 2026 alle 23:59 del 7 gennaio 2027 tra Incrocio Siena - SS2/SS73/Tangenziale Siena e Incrocio S.Salvatore A Pilli in direzione Rotatoria Grosseto",
+   "tipo": "lavori",
+   "quando": "2026-12-31T02:56:00Z"
+  },
+  {
+   "id": "ab5a206779987d92",
+   "strada": "A6 Torino-Savona",
+   "testo": "nebbia tra Allacciamento Tangenziale Sud Di Torino - DirMoncalieri e Svincolo Fossano",
+   "tipo": "meteo",
+   "quando": "2026-12-31T02:50:00Z",
+   "lat2": 44.53687,
+   "lon2": 7.78883,
+   "a": "Fossano"
+  },
+  {
+   "id": "1fd535998dc36b40",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "animali morti a Svincolo Arma Di Taggia in direzione Ventimiglia",
+   "tipo": "altro",
+   "quando": "2026-12-31T02:50:00Z",
+   "lat": 43.85035,
+   "lon": 7.83905,
+   "da": "Arma Di Taggia",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
   {
    "id": "7fe1c13c0063fccd",
    "strada": "SS26dir Diramazione Della Valle D aosta",
@@ -63,19 +136,6 @@
    "lat2": 44.57894,
    "lon2": 10.98035,
    "a": "Modena Sud"
-  },
-  {
-   "id": "c51573f8eff00af5",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 03:25 del 31 dicembre 2026 a Svincolo Faenza in direzione da Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-31T02:27:00Z",
-   "lat": 44.32394,
-   "lon": 11.90469,
-   "da": "Faenza",
-   "dirlat": 41.913637,
-   "dirlon": 12.5208131,
-   "dir": "da Bologna"
   },
   {
    "id": "d29e14314c4db050",
@@ -158,20 +218,6 @@
    "km": 11.4
   },
   {
-   "id": "c755975583b11a36",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "personale su strada causa lavori dalle 02:56 alle 03:41 del 31 dicembre 2026 a Incrocio Viale Papiniano incrocio ZTL Piazza Sant Agostino",
-   "tipo": "lavori",
-   "quando": "2026-12-31T01:58:00Z"
-  },
-  {
-   "id": "c755975583b11a36",
-   "strada": "Cerchia Dei Bastioni(MI)",
-   "testo": "personale su strada causa lavori dalle 02:56 alle 03:41 del 31 dicembre 2026 a Incrocio Viale Papiniano incrocio ZTL Piazza Sant Agostino",
-   "tipo": "lavori",
-   "quando": "2026-12-31T01:58:00Z"
-  },
-  {
    "id": "da40f6eef655ca8f",
    "strada": "A1 Roma-Napoli",
    "testo": "personale su strada causa lavori dalle 02:55 del 31 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Allacciamento A1 Sud/Diramazione Capodichino in direzione Napoli",
@@ -184,19 +230,6 @@
    "testo": "neve tra 7,112 km dopo Incrocio S.Vito Di Cadore e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
    "tipo": "meteo",
    "quando": "2026-12-31T01:55:00Z"
-  },
-  {
-   "id": "5fd2c155ad0fff80",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 02:47 del 31 dicembre 2026 tra Svincolo Palma Campania e Allacciamento A16 Napoli-Canosa in direzione Caserta",
-   "tipo": "altro",
-   "quando": "2026-12-31T01:50:00Z",
-   "lat": 40.8455,
-   "lon": 14.54639,
-   "da": "Palma Campania",
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
   },
   {
    "id": "2ff7059c8f3849ea",
@@ -330,24 +363,6 @@
    "lon2": 14.5617344,
    "a": "S.Giovanni Lipioni",
    "indicativo": true
-  },
-  {
-   "id": "e739c8852d71f409",
-   "strada": "A7 Milano-Genova",
-   "testo": "personale su strada causa lavori dalle 01:57 alle 02:42 del 31 dicembre 2026 tra Svincolo Isola Del Cantone e Svincolo Vignole Borbera in direzione Milano",
-   "tipo": "lavori",
-   "quando": "2026-12-31T00:59:00Z",
-   "lat": 44.64092,
-   "lon": 8.95535,
-   "da": "Isola Del Cantone",
-   "lat2": 44.7099475,
-   "lon2": 8.8912621,
-   "a": "Vignole Borbera",
-   "indicativo": true,
-   "km": 11.0,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "c14baa5a1c086c71",
@@ -859,56 +874,11 @@
    "km": 28.3
   },
   {
-   "id": "b5a23294d6ffe2bc",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 00:06 del 31 dicembre 2026 tra Allacciamento Salerno - Raccordo Salerno-Avellino e Barriera Di Salerno M.S.Severino in direzione Caserta",
-   "tipo": "lavori",
-   "quando": "2026-12-30T23:08:00Z",
-   "lat": 40.7810263,
-   "lon": 14.7818498,
-   "da": "Salerno - Raccordo Salerno-Avellino",
-   "lat2": 40.0890661,
-   "lon2": 15.3462762,
-   "a": "Salerno M.S.Severino",
-   "indicativo": true,
-   "km": 108.7,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "67590563b98ab4dd",
    "strada": "A5 Torino-Courmayeur",
    "testo": "pioggia dalle 00:04 del 31 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo Morgex (entrata Direzione Sud)",
    "tipo": "meteo",
    "quando": "2026-12-30T23:04:00Z"
-  },
-  {
-   "id": "2c28813732b2a704",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "rampa di accesso chiusa causa lavori dalle 00:01 alle 05:00 del 31 dicembre 2026 a Svincolo Bologna Borgo Panigale in direzione Bologna",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T23:03:00Z",
-   "lat": 44.52535,
-   "lon": 11.24702,
-   "da": "Bologna Borgo Panigale",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "fb002a071b66916f",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "tratto chiuso causa lavori dalle 00:00 alle 05:00 del 31 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento Ramo Casalecchio in direzione Ancona",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T23:02:00Z",
-   "lat2": 44.5106595,
-   "lon2": 11.2761027,
-   "a": "Ramo Casalecchio",
-   "indicativo": true,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "a3d869402c2d5c09",
@@ -1082,6 +1052,23 @@
    "a": "Salerno M.S.Severino",
    "indicativo": true,
    "km": 129.5
+  },
+  {
+   "id": "514392ec48557ebe",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "perdita di carico dalle 23:00 del 30 dicembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Udine Nord in direzione autostrada Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2026-12-30T22:02:00Z",
+   "lat": 46.25239,
+   "lon": 13.10112,
+   "da": "Gemona-Osoppo",
+   "lat2": 46.11451,
+   "lon2": 13.20508,
+   "a": "Udine Nord",
+   "km": 20.8,
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
   },
   {
    "id": "aspi557381",
@@ -5316,27 +5303,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi561576",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Arezzo - Monte San Savino (dal km 366.9 al km 367.7) in direzione Napoli: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 30/12 23:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T22:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.367244668819,
-   "lon": 11.7593350631738,
-   "da": "Arezzo - Monte San Savino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.3614721954096,
-   "lon2": 11.762340078267,
-   "km": 0.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "aspi756455",
    "strada": "A30 Caserta-Salerno (Autostrade)",
    "testo": "cantiere tra Salerno - Raccordo Salerno-Avellino - Barriera Di Salerno M.S.Severino (dal km 55.0 al km 50.0) in direzione Caserta: corsia unica (altre cause), limite 60 km/h · dal 30/12 20:00 al 31/12 06:00",
@@ -5377,48 +5343,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi1014535",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Recco - Chiavari (dal km 26.9 al km 28.6) in direzione Rosignano: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 30/12 22:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T21:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3617147204398,
-   "lon": 9.19183807263542,
-   "da": "Recco - Chiavari",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3584001130245,
-   "lon2": 9.21059563687795,
-   "km": 1.7,
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
-  },
-  {
-   "id": "aspi1014537",
-   "strada": "A12 Genova-Roma (Autostrade)",
-   "testo": "cantiere tra Chiavari - Recco (dal km 29.5 al km 28.2) in direzione Genova: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 30/12 22:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T21:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3578167718176,
-   "lon": 9.22160654513188,
-   "da": "Chiavari - Recco",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3594532687873,
-   "lon2": 9.20736401142371,
-   "km": 1.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi81512",
@@ -5533,27 +5457,6 @@
    "paese": "Italia",
    "fonte": "Autostrade per l'Italia",
    "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti"
-  },
-  {
-   "id": "aspi1014166",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Varazze - Allacciamento Raccordo A6-Savona Km 44 (dal km 31.7 al km 36.6) in direzione Ventimiglia: corsia unica (regolazione idraulica), limite 60 km/h · dal 30/12 23:59 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T22:59+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3521497490571,
-   "lon": 8.55911103087414,
-   "da": "Varazze - Allacciamento Raccordo A6-Savona Km 44",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3349571574926,
-   "lon2": 8.50779227924053,
-   "km": 4.9,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "aspi961581",
