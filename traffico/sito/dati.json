@@ -1,13 +1,110 @@
 {
- "aggiornato": "2026-12-31T03:47+00:00",
+ "aggiornato": "2026-12-31T04:03+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (224 cantieri)",
+  "Autostrade (cantieri)": "ok (225 cantieri)",
   "Francia": "ok (245 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "1a1aa47d41cf0412",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "pioggia dalle 05:01 del 31 dicembre 2026 tra Allacciamento A7 Milano-Genova e Allacciamento A10 - A06 al Km 45",
+   "tipo": "meteo",
+   "quando": "2026-12-31T04:02:00Z"
+  },
+  {
+   "id": "1b8b4eda81b31d0a",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "incidente dalle 04:53 del 31 dicembre 2026 tra Svincolo Gravellona Toce-SS34 Lago Maggiore e Svincolo Baveno in direzione Genova Voltri",
+   "tipo": "incidente",
+   "quando": "2026-12-31T04:01:00Z",
+   "lat": 45.9340701,
+   "lon": 8.4404364,
+   "da": "Gravellona Toce-SS34 Lago Maggiore",
+   "lat2": 45.91456,
+   "lon2": 8.48516,
+   "a": "Baveno",
+   "indicativo": true,
+   "km": 4.9,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "36969c513afc18af",
+   "strada": "SS33 Del Sempione",
+   "testo": "divieto di circolazione dei mezzi pesanti causa neve dalle 04:52 del 31 dicembre 2026 alle 23:59 del 28 febbraio 2027 a Incrocio Sempione/Svizzera in direzione Incrocio Sempione/Svizzera",
+   "tipo": "meteo",
+   "quando": "2026-12-31T03:58:00Z"
+  },
+  {
+   "id": "7dcc8a1c7a7659ea",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 04:53 del 31 dicembre 2026 a Svincolo Bologna San Lazzaro in direzione da autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-31T03:55:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "2ea9f7a7fa55a10b",
+   "strada": "A13 Bologna-Padova",
+   "testo": "pioggia dalle 03:37 del 31 dicembre 2026 tra Svincolo Monselice e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-31T03:53:00Z",
+   "lat": 45.23592,
+   "lon": 11.77464,
+   "da": "Monselice"
+  },
+  {
+   "id": "f7eb4682050637c9",
+   "strada": "SS598 Di Fondo Valle D agri",
+   "testo": "mezzi spargisale in azione tra 6,7 km dopo Incrocio Atena Lucana A3 Sa-Rc - SS95 Di Brienza e 5,569 km prima di Incrocio Madonna Grumentina - SS103 Di Val D agri",
+   "tipo": "altro",
+   "quando": "2026-12-31T03:49:00Z"
+  },
+  {
+   "id": "418007847016a984",
+   "strada": "SS231 Di S.Vittoria",
+   "testo": "mezzi spargisale in azione tra 2,11 km dopo Incrocio Bra - SS661 Delle Langhe e Incrocio Madonna Dell olmo - SS20 Del Col Di Tenda",
+   "tipo": "altro",
+   "quando": "2026-12-31T03:49:00Z"
+  },
+  {
+   "id": "89f9c3ac60bd4c17",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia a banchi dalle 02:11 del 31 dicembre 2026 tra Svincolo Parma e Allacciamento A22 Modena-Brennero",
+   "tipo": "meteo",
+   "quando": "2026-12-31T03:49:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma"
+  },
+  {
+   "id": "a902f055d5e6f494",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 04:46 alle 05:30 del 31 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-31T03:48:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro",
+   "lat2": 43.3197151,
+   "lon2": 13.1301735,
+   "a": "Castel S.Pietro",
+   "indicativo": true,
+   "km": 225.0,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
   {
    "id": "a566a424392610a0",
    "strada": "A56 Tangenziale Di Napoli",
@@ -78,20 +175,6 @@
    "quando": "2026-12-31T03:37:00Z"
   },
   {
-   "id": "8615370cc5f0c9c7",
-   "strada": "A1 Raccordo Sasso Marconi-SS64",
-   "testo": "personale su strada causa lavori dalle 04:33 del 31 dicembre 2026 a Svincolo Sasso Marconi - SS64 in direzione Sasso Marconi",
-   "tipo": "lavori",
-   "quando": "2026-12-31T03:34:00Z",
-   "lat": 44.4488095,
-   "lon": 11.2722551,
-   "da": "Sasso Marconi - SS64",
-   "indicativo": true,
-   "dirlat": 44.3996319,
-   "dirlon": 11.247554,
-   "dir": "Sasso Marconi"
-  },
-  {
    "id": "17169e2e721859f2",
    "strada": "SS33 Del Sempione",
    "testo": "neve a Incrocio Sempione/Svizzera in direzione Incrocio Sempione/Svizzera",
@@ -134,30 +217,6 @@
    "km": 52.0
   },
   {
-   "id": "35d39aa831346547",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "personale su strada causa lavori dalle 04:27 alle 05:12 del 31 dicembre 2026 tra Allacciamento Diram. Predosa-Bettole e Svincolo Ovada in direzione Genova Voltri",
-   "tipo": "lavori",
-   "quando": "2026-12-31T03:28:00Z",
-   "lat": 44.7632379,
-   "lon": 8.647828,
-   "da": "Predosa-Bettole",
-   "lat2": 44.63081,
-   "lon2": 8.66101,
-   "a": "Ovada",
-   "km": 17.7,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "4245a1f8a4b50acd",
-   "strada": "A13 Bologna-Padova",
-   "testo": "pioggia dalle 03:37 del 31 dicembre 2026 tra Svincolo Rovigo Sud - Villa Marzana e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-31T03:27:00Z"
-  },
-  {
    "id": "1e6e2cef45289c15",
    "strada": "A11 Diramazione Lucca-Viareggio",
    "testo": "nebbia a banchi tra Svincolo A11 Firenze-Pisa Nord e Svincolo Massarosa",
@@ -166,20 +225,6 @@
    "lat2": 43.88004,
    "lon2": 10.33705,
    "a": "Massarosa"
-  },
-  {
-   "id": "7137f0da767a23d7",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 02:11 del 31 dicembre 2026 tra Svincolo Parma e Svincolo Reggio Emilia",
-   "tipo": "meteo",
-   "quando": "2026-12-31T03:19:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.72938,
-   "lon2": 10.62759,
-   "a": "Reggio Emilia",
-   "km": 31.7
   },
   {
    "id": "6063729d47f1ec56",
@@ -359,23 +404,6 @@
    "km": 27.2
   },
   {
-   "id": "432020d99eddb7ff",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "incidente dalle 03:12 del 31 dicembre 2026 tra Svincolo Fadalto-Lago Di S.Croce e Barriera Di Belluno in direzione Belluno",
-   "tipo": "incidente",
-   "quando": "2026-12-31T02:23:00Z",
-   "lat": 46.0740572,
-   "lon": 12.3397433,
-   "da": "Fadalto-Lago Di S.Croce",
-   "lat2": 46.16437,
-   "lon2": 12.31264,
-   "a": "Belluno",
-   "km": 12.3,
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
-  },
-  {
    "id": "a24bf54604cfe8b1",
    "strada": "A1 Roma-Napoli",
    "testo": "perdita di carico dalle 03:12 del 31 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Valmontone in direzione Napoli",
@@ -391,13 +419,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "da40f6eef655ca8f",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa lavori dalle 02:55 del 31 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Allacciamento A1 Sud/Diramazione Capodichino in direzione Napoli",
-   "tipo": "lavori",
-   "quando": "2026-12-31T01:57:00Z"
   },
   {
    "id": "3d1003cb6126788e",
@@ -598,24 +619,6 @@
    "lat": 40.91423,
    "lon": 14.74741,
    "da": "Avellino Ovest"
-  },
-  {
-   "id": "45b4d9594d8cefae",
-   "strada": "A1 Raccordo Sasso Marconi-SS64",
-   "testo": "tratto chiuso causa lavori dalle 23:48 del 30 alle 05:00 del 31 dicembre 2026 tra Svincolo Sasso Marconi - SS64 e Svincolo Sasso Marconi - SS325 in direzione Sasso Marconi",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T22:49:00Z",
-   "lat": 44.4488095,
-   "lon": 11.2722551,
-   "da": "Sasso Marconi - SS64",
-   "lat2": 44.3508128,
-   "lon2": 11.2674111,
-   "a": "Sasso Marconi - SS325",
-   "indicativo": true,
-   "km": 13.1,
-   "dirlat": 44.3996319,
-   "dirlon": 11.247554,
-   "dir": "Sasso Marconi"
   },
   {
    "id": "3d23192b29bea88e",
@@ -1064,23 +1067,6 @@
    "lat2": 45.70075,
    "lon2": 8.60839,
    "a": "Castelletto Ticino"
-  },
-  {
-   "id": "4383ab85cd5abeb0",
-   "strada": "A8 Milano-Varese",
-   "testo": "pioggia dalle 18:47 del 30 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
-   "tipo": "meteo",
-   "quando": "2026-12-30T17:48:00Z",
-   "lat2": 45.64977,
-   "lon2": 8.84437,
-   "a": "Varese"
-  },
-  {
-   "id": "c0173ea984cd33c7",
-   "strada": "SS494 Vigevanese",
-   "testo": "senso unico alternato causa lavori dalle 08:00 del 11 alle 18:00 del 30 gennaio 2027 a Incrocio Alessandria - SS10 Padana Inferiore",
-   "tipo": "lavori",
-   "quando": "2026-12-30T17:39:00Z"
   },
   {
    "id": "aspi557381",
@@ -5152,10 +5138,10 @@
   {
    "id": "aspi855921",
    "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Sasso Marconi - Sasso Marconi (dal km 210.1 al km 209.8) in direzione Milano: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 30/12 21:00 al 31/12 05:00",
+   "testo": "cantiere tra Sasso Marconi - Sasso Marconi (dal km 210.1 al km 209.8) in direzione Milano: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 30/12 21:00 al 31/12 06:00",
    "tipo": "lavori",
    "inizio": "2026-12-30T20:00+00:00",
-   "fine": "2026-12-31T04:00+00:00",
+   "fine": "2026-12-31T05:00+00:00",
    "corsie": "corsia unica",
    "lat": 44.3606571134077,
    "lon": 11.2610415109422,
@@ -5364,6 +5350,27 @@
    "dirlat": 44.428369,
    "dirlon": 8.7586939,
    "dir": "Genova Voltri"
+  },
+  {
+   "id": "aspi561478",
+   "strada": "A1 Milano-Napoli (Autostrade)",
+   "testo": "cantiere tra Bivio A1/Variante Di Valico - Sasso Marconi (dal km 212.3 al km 210.1) in direzione Milano: corsia unica (ispezione opera d'arte), limite 60 km/h · dal 30/12 21:00 al 31/12 06:00",
+   "tipo": "lavori",
+   "inizio": "2026-12-30T20:00+00:00",
+   "fine": "2026-12-31T05:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 44.3415564295605,
+   "lon": 11.2683485390664,
+   "da": "Bivio A1/Variante Di Valico - Sasso Marconi",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 44.3592268774887,
+   "lon2": 11.2616859807425,
+   "km": 2.2,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
   },
   {
    "id": "aspi956339",
