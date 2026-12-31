@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T19:42+00:00",
+ "aggiornato": "2026-12-31T19:57+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,87 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "7a1cdb22ff9db3f4",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 20:54 del 31 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2026-12-31T19:56:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "454c999a686bd13a",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 20:27 del 31 dicembre 2026 tra Svincolo Bitonto e Allacciamento Bari Nord - Raccordo Per La Tangenziale in direzione Taranto",
+   "tipo": "altro",
+   "quando": "2026-12-31T19:56:00Z",
+   "lat": 41.14145,
+   "lon": 16.68787,
+   "da": "Bitonto",
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
+  },
+  {
+   "id": "b03f6e10bc4d2f9a",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "incidente dalle 18:32 del 31 dicembre 2026 a Svincolo 5 Bologna Quartiere Lame in direzione da autostrada Milano-Napoli",
+   "tipo": "incidente",
+   "quando": "2026-12-31T19:55:00Z",
+   "lat": 44.5204686,
+   "lon": 11.3228727,
+   "da": "5 Bologna Quartiere Lame",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "76fcda9df73658f7",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "veicolo in avaria a Area di servizio Salerno in direzione Svincolo A2 Raccordo di Reggio Calabria",
+   "tipo": "altro",
+   "quando": "2026-12-31T19:51:00Z",
+   "lat": 40.68532,
+   "lon": 14.76141,
+   "da": "Salerno"
+  },
+  {
+   "id": "f58cbceaac05d1a8",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "mezzi spargisale in azione dalle 20:48 del 31 dicembre 2026 tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato",
+   "tipo": "altro",
+   "quando": "2026-12-31T19:49:00Z",
+   "lat": 46.50919,
+   "lon": 13.32345,
+   "da": "Pontebba"
+  },
+  {
+   "id": "10b2599c3f821252",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicolo fermo o in avaria dalle 20:35 del 31 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Recco in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-31T19:44:00Z",
+   "lat": 44.39564,
+   "lon": 9.01026,
+   "da": "Genova Nervi",
+   "lat2": 44.37668,
+   "lon2": 9.14547,
+   "a": "Recco",
+   "km": 13.1,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
   {
    "id": "e00266cf786ded76",
    "strada": "A35 BreBeMi",
@@ -22,15 +103,17 @@
    "dir": "Allacciamento A58"
   },
   {
-   "id": "9de4b4cc4cef43e4",
-   "strada": "SS67 Tosco Romagnola",
-   "testo": "fondo stradale dissestato tra 1,169 km dopo Incrocio Castel Del Bosco e 38 m prima di Incrocio Ponte A Egola - S.G.C. Fi-Pi-Li in direzione Incrocio Marina Di Ravenna",
+   "id": "e621cc7c92a71663",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 20:41 del 31 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Svincolo Canosa in direzione Bari",
    "tipo": "altro",
-   "quando": "2026-12-31T19:41:00Z",
-   "lat": 43.6671591,
-   "lon": 10.7049977,
-   "da": "Castel Del Bosco",
-   "indicativo": true
+   "quando": "2026-12-31T19:42:00Z",
+   "lat2": 41.24041,
+   "lon2": 16.10341,
+   "a": "Canosa",
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
   },
   {
    "id": "ee38bf653c227e24",
@@ -67,98 +150,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "c96a3ca2025893bc",
-   "strada": "A8 Milano-Varese",
-   "testo": "pedoni dalle 20:39 del 31 dicembre 2026 tra Svincolo Busto Arsizio e Svincolo Gallarate in direzione Varese",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:40:00Z",
-   "lat": 45.63928,
-   "lon": 8.85913,
-   "da": "Busto Arsizio",
-   "lat2": 45.66427,
-   "lon2": 8.80065,
-   "a": "Gallarate",
-   "km": 6.4,
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
-  },
-  {
-   "id": "b53395c543bc74b0",
-   "strada": "A4 Raccordo Sistiana-Trieste",
-   "testo": "nebbia tra 2,799 km dopo Svincolo Prosecco e 821 m prima di Svincolo Padriciano - SS202",
-   "tipo": "meteo",
-   "quando": "2026-12-31T19:39:00Z",
-   "lat": 45.70628,
-   "lon": 13.7465,
-   "da": "Prosecco",
-   "lat2": 45.6595854,
-   "lon2": 13.8320809,
-   "a": "Padriciano - SS202",
-   "km": 10.1
-  },
-  {
-   "id": "1637be586892a3ce",
-   "strada": "A8 Milano-Varese",
-   "testo": "pedoni dalle 20:37 del 31 dicembre 2026 a Svincolo Busto Arsizio",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:39:00Z",
-   "lat": 45.63928,
-   "lon": 8.85913,
-   "da": "Busto Arsizio"
-  },
-  {
-   "id": "10b2599c3f821252",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 20:35 del 31 dicembre 2026 tra Svincolo Genova Nervi e Svincolo Recco in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:37:00Z",
-   "lat": 44.39564,
-   "lon": 9.01026,
-   "da": "Genova Nervi",
-   "lat2": 44.37668,
-   "lon2": 9.14547,
-   "a": "Recco",
-   "km": 13.1,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
-   "id": "6b6b04c5c8a5d9ec",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 20:24 del 31 dicembre 2026 tra Svincolo Seriate e Svincolo Bergamo in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:37:00Z",
-   "lat": 45.65439,
-   "lon": 9.75478,
-   "da": "Seriate",
-   "lat2": 45.73836,
-   "lon2": 9.75989,
-   "a": "Bergamo",
-   "km": 11.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
-   "id": "acf442d1ea1b4a34",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 20:31 del 31 dicembre 2026 tra Svincolo Seriate e Svincolo Bergamo in direzione Milano",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:32:00Z",
-   "lat": 45.65439,
-   "lon": 9.75478,
-   "da": "Seriate",
-   "lat2": 45.73836,
-   "lon2": 9.75989,
-   "a": "Bergamo",
-   "km": 11.2,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "9e2eae035f7bd933",
    "strada": "A4 Torino-Milano",
    "testo": "nebbia tra Svincolo Biandrate Vicolungo e Svincolo Novara Est",
@@ -171,19 +162,6 @@
    "lon2": 8.67307,
    "a": "Novara Est",
    "km": 19.2
-  },
-  {
-   "id": "454c999a686bd13a",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 20:27 del 31 dicembre 2026 tra Svincolo Bitonto e Allacciamento Bari Nord - Raccordo Per La Tangenziale in direzione Taranto",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:28:00Z",
-   "lat": 41.14145,
-   "lon": 16.68787,
-   "da": "Bitonto",
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
   },
   {
    "id": "0a0a5b73f2bfa47e",
@@ -208,23 +186,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "fd7c6ee6b749c3e0",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "perdita di carico dalle 19:42 del 31 dicembre 2026 tra Svincolo Palma Campania e Svincolo Sarno in direzione Salerno",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:23:00Z",
-   "lat": 40.8455,
-   "lon": 14.54639,
-   "da": "Palma Campania",
-   "lat2": 40.80951,
-   "lon2": 14.59563,
-   "a": "Sarno",
-   "km": 6.9,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "d5f42e3266d5306c",
@@ -253,23 +214,6 @@
    "dir": "Savona"
   },
   {
-   "id": "ae435083d9bd9df1",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicolo fermo o in avaria dalle 20:09 del 31 dicembre 2026 tra Svincolo Lastra A Signa e Svincolo Ginestra Fiorentina in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:10:00Z",
-   "lat": 43.7694,
-   "lon": 11.1266,
-   "da": "Lastra A Signa",
-   "lat2": 43.71198,
-   "lon2": 11.05685,
-   "a": "Ginestra Fiorentina",
-   "km": 10.2,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
    "id": "c68328d3cfec1e2c",
    "strada": "SS47 Della Valsugana",
    "testo": "mezzi spargisale in azione tra Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
@@ -278,13 +222,6 @@
    "lat2": 45.98222,
    "lon2": 11.67696,
    "a": "Martincelli"
-  },
-  {
-   "id": "2ac61ea5dc1198f9",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "corsia chiusa causa veicolo in avaria a Incrocio Sp Per Collazzone in direzione Incrocio Ravenna",
-   "tipo": "chiusura",
-   "quando": "2026-12-31T19:07:00Z"
   },
   {
    "id": "7029fbade42e2ea9",
@@ -333,20 +270,6 @@
    "da": "Arona"
   },
   {
-   "id": "ed862ed90c4456f0",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 20:00 del 31 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:02:00Z",
-   "lat": 42.5237485,
-   "lon": 14.1328701,
-   "da": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
    "id": "70d487820ec370bd",
    "strada": "SS37 Del Maloja",
    "testo": "mezzi spargisale in azione tra Incrocio Chiavenna - SS36 Lago Di Como E Dello Spluga e 12 m prima di Incrocio Castasegna/Confine Con La Svizzera",
@@ -367,23 +290,6 @@
    "a": "S.Gaudenzio",
    "indicativo": true,
    "km": 34.1
-  },
-  {
-   "id": "9af3075e484f7da3",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "veicolo fermo o in avaria dalle 19:56 del 31 dicembre 2026 tra Svincolo Cerveteri-Ladispoli e Svincolo S.Severa-S.Marinella in direzione S.s. 1 Aurelia",
-   "tipo": "altro",
-   "quando": "2026-12-31T18:59:00Z",
-   "lat": 41.98084,
-   "lon": 12.08261,
-   "da": "Cerveteri-Ladispoli",
-   "lat2": 42.03539,
-   "lon2": 11.94533,
-   "a": "S.Severa-S.Marinella",
-   "km": 15.4,
-   "dirlat": 44.1125891,
-   "dirlon": 8.244297,
-   "dir": "S.s. 1 Aurelia"
   },
   {
    "id": "cbc4fe31df941095",
@@ -544,19 +450,6 @@
    "indicativo": true
   },
   {
-   "id": "b18459345548cabe",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "veicolo fermo o in avaria dalle 19:36 del 31 dicembre 2026 tra Allacciamento A28 Venezia-Belluno e Svincolo Vittorio Veneto Sud in direzione Belluno",
-   "tipo": "altro",
-   "quando": "2026-12-31T18:39:00Z",
-   "lat2": 45.96263,
-   "lon2": 12.28657,
-   "a": "Vittorio Veneto Sud",
-   "dirlat": 46.2805407,
-   "dirlon": 12.0789137,
-   "dir": "Belluno"
-  },
-  {
    "id": "fcc7ca6e5ce74cbb",
    "strada": "A4 Milano-Brescia",
    "testo": "malore dalle 19:36 del 31 dicembre 2026 a Area di servizio Lambro in direzione Brescia",
@@ -696,13 +589,6 @@
    "quando": "2026-12-31T18:06:00Z"
   },
   {
-   "id": "bbe3ebd33360db40",
-   "strada": "SS96 Barese",
-   "testo": "incidente a Incrocio Altamura - SS171 Di Santeramo in direzione Incrocio Bari",
-   "tipo": "incidente",
-   "quando": "2026-12-31T17:55:00Z"
-  },
-  {
    "id": "0c868ea38e045ebb",
    "strada": "SS25 Del Moncenisio",
    "testo": "corsia chiusa causa allagamento tra 7,221 km dopo Incrocio Casello Venaus A32 Torino-Bardonecchia e 1,532 km prima di Incrocio Molaretto",
@@ -712,20 +598,6 @@
    "lon2": 7.0028146,
    "a": "Molaretto",
    "indicativo": true
-  },
-  {
-   "id": "b03f6e10bc4d2f9a",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "incidente dalle 18:32 del 31 dicembre 2026 a Svincolo 5 Bologna Quartiere Lame in direzione da autostrada Milano-Napoli",
-   "tipo": "incidente",
-   "quando": "2026-12-31T17:45:00Z",
-   "lat": 44.5204686,
-   "lon": 11.3228727,
-   "da": "5 Bologna Quartiere Lame",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "cd7b1cdd7cb53f6f",
@@ -787,17 +659,6 @@
    "lat2": 42.0737949,
    "lon2": 14.0303716,
    "a": "Passo S.Leonardo",
-   "indicativo": true
-  },
-  {
-   "id": "4e507719a845de29",
-   "strada": "SS33 Del Sempione",
-   "testo": "mezzi spargisale in azione tra 1,004 km dopo Incrocio Feriolo - SS33 Racc Del Sempione e 503 m prima di Incrocio Masera - SS337 Della Val Vigezzo",
-   "tipo": "altro",
-   "quando": "2026-12-31T17:25:00Z",
-   "lat2": 46.1292726,
-   "lon2": 8.3371575,
-   "a": "Masera - SS337 Della Val Vigezzo",
    "indicativo": true
   },
   {
@@ -864,16 +725,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 131.5
-  },
-  {
-   "id": "b1114e10a9a5f8ed",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "mezzi spargisale in azione dalle 17:59 del 31 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Lago di Como",
-   "tipo": "altro",
-   "quando": "2026-12-31T17:04:00Z",
-   "lat2": 45.83922,
-   "lon2": 9.04488,
-   "a": "Lago di Como"
   },
   {
    "id": "5ebc5410a92e2591",
@@ -1169,6 +1020,134 @@
    "a": "Strada Provinciale 71 Fersina - Avisio",
    "indicativo": true,
    "km": 11.3
+  },
+  {
+   "id": "1693da03099c1def",
+   "strada": "A14 Bari-Taranto",
+   "testo": "vento forte dalle 15:21 del 31 dicembre 2026 tra Svincolo Bari Sud e Svincolo Mottola-Castellaneta",
+   "tipo": "meteo",
+   "quando": "2026-12-31T14:23:00Z",
+   "lat": 41.06264,
+   "lon": 16.8331,
+   "da": "Bari Sud",
+   "lat2": 40.68281,
+   "lon2": 16.95251,
+   "a": "Mottola-Castellaneta",
+   "km": 52.1
+  },
+  {
+   "id": "fdfc6cbfa84fadaa",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "vento forte dalle 15:21 del 31 dicembre 2026 tra Svincolo Lacedonia e Allacciamento A14 Bologna-Taranto",
+   "tipo": "meteo",
+   "quando": "2026-12-31T14:23:00Z",
+   "lat": 41.08162,
+   "lon": 15.3585,
+   "da": "Lacedonia"
+  },
+  {
+   "id": "a5f8a3e49ccf345d",
+   "strada": "A21 Torino-Brescia",
+   "testo": "lavori tra 6,742 km prima di Svincolo Casteggio e 6,57 km dopo Svincolo Voghera in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-31T14:14:00Z",
+   "lat": 45.03879,
+   "lon": 9.13709,
+   "da": "Casteggio",
+   "lat2": 45.00098,
+   "lon2": 8.97321,
+   "a": "Voghera",
+   "km": 16.3,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "70f15c9ed6f36069",
+   "strada": "A21 Torino-Brescia",
+   "testo": "lavori tra 2,97 km dopo Svincolo Voghera e 10,192 km prima di Svincolo Casteggio in direzione Brescia",
+   "tipo": "lavori",
+   "quando": "2026-12-31T14:14:00Z",
+   "lat": 45.00098,
+   "lon": 8.97321,
+   "da": "Voghera",
+   "lat2": 45.03879,
+   "lon2": 9.13709,
+   "a": "Casteggio",
+   "km": 16.3,
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "485f76c00804604d",
+   "strada": "A21 Torino-Brescia",
+   "testo": "lavori tra 780 m prima di Svincolo Voghera e 12,55 km dopo Allacciamento A7 Milano-Genova in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-31T14:14:00Z",
+   "lat": 45.00098,
+   "lon": 8.97321,
+   "da": "Voghera",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "b525739c3d4e0e98",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "pioggia dalle 14:55 del 31 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
+   "tipo": "meteo",
+   "quando": "2026-12-31T13:56:00Z"
+  },
+  {
+   "id": "dabf2fea9f961244",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "prevista neve dalle 14:45 del 31 dicembre 2026 tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato",
+   "tipo": "meteo",
+   "quando": "2026-12-31T13:46:00Z",
+   "lat": 46.50919,
+   "lon": 13.32345,
+   "da": "Pontebba"
+  },
+  {
+   "id": "bf7d292cb73100c2",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 10,7 km dopo Svincolo Altare e 1,944 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-31T13:37:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "0957bb3db1b090a4",
+   "strada": "SP2(PV)",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 8 alle 23:59 del 23 gennaio 2027 a Via delle Rondini",
+   "tipo": "lavori",
+   "quando": "2026-12-31T13:25:00Z"
+  },
+  {
+   "id": "2d19494ffbfaf7b2",
+   "strada": "Sant Alessio con Vialone SP132",
+   "testo": "senso unico alternato causa lavori dalle 00:00 del 8 alle 23:59 del 23 gennaio 2027 a Via Cadorna",
+   "tipo": "lavori",
+   "quando": "2026-12-31T13:15:00Z"
+  },
+  {
+   "id": "f202e5375af9eda9",
+   "strada": "A1 Roma-Napoli",
+   "testo": "problemi in area di servizio causa guasto impianto dalle 14:07 del 31 dicembre 2026 a Area di servizio Prenestina in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-31T13:08:00Z",
+   "lat": 41.89351,
+   "lon": 12.6154,
+   "da": "Prenestina",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
   },
   {
    "id": "aspi557381",
