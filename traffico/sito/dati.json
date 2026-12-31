@@ -1,13 +1,77 @@
 {
- "aggiornato": "2026-12-31T01:32+00:00",
+ "aggiornato": "2026-12-31T01:47+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (239 cantieri)",
+  "Autostrade (cantieri)": "ok (237 cantieri)",
   "Francia": "ok (233 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "2ff7059c8f3849ea",
+   "strada": "A13 Bologna-Padova",
+   "testo": "nebbia a banchi dalle 00:06 del 31 dicembre 2026 tra Svincolo Bologna Interporto e Svincolo Ferrara Sud",
+   "tipo": "meteo",
+   "quando": "2026-12-31T01:44:00Z",
+   "lat": 44.58848,
+   "lon": 11.40217,
+   "da": "Bologna Interporto",
+   "lat2": 44.79482,
+   "lon2": 11.55278,
+   "a": "Ferrara Sud",
+   "km": 31.0
+  },
+  {
+   "id": "626f15f5f33a0835",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "pioggia tra Svincolo Sestri Levante e Svincolo Versilia",
+   "tipo": "meteo",
+   "quando": "2026-12-31T01:44:00Z",
+   "lat": 44.27368,
+   "lon": 9.42238,
+   "da": "Sestri Levante",
+   "lat2": 43.95547,
+   "lon2": 10.2006,
+   "a": "Versilia",
+   "km": 85.8
+  },
+  {
+   "id": "9948e040f8ba57cc",
+   "strada": "A14 Diramazione Per Ravenna",
+   "testo": "nebbia a banchi dalle 02:40 del 31 dicembre 2026 tra Svincolo Ravenna e Svincolo SS 309 Diramazione Ravenna",
+   "tipo": "meteo",
+   "quando": "2026-12-31T01:41:00Z",
+   "lat": 44.35218,
+   "lon": 11.82146,
+   "da": "Ravenna"
+  },
+  {
+   "id": "f865bbd45ac5800d",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 02:38 alle 03:22 del 31 dicembre 2026 tra Svincolo Arenzano e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-31T01:39:00Z",
+   "lat": 44.40006,
+   "lon": 8.66522,
+   "da": "Arenzano",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "a84c881b899e0611",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 02:30 alle 03:15 del 31 dicembre 2026 tra Svincolo Varazze e Svincolo A10 - A06 al Km 44 in direzione Ventimiglia",
+   "tipo": "lavori",
+   "quando": "2026-12-31T01:32:00Z",
+   "lat": 44.36659,
+   "lon": 8.60075,
+   "da": "Varazze",
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
   {
    "id": "ee15a2878d22b20d",
    "strada": "A10 Genova-Ventimiglia",
@@ -361,20 +425,6 @@
    "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
    "tipo": "altro",
    "quando": "2026-12-31T00:27:00Z"
-  },
-  {
-   "id": "68b17a53a9bfd6d8",
-   "strada": "R01 Ramo Verde Tangenziale Di Bologna",
-   "testo": "mezzi spargisale in azione dalle 01:22 del 31 dicembre 2026 tra Svincolo Bologna Borgo Panigale e Allacciamento Tangenziale Di Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-31T00:24:00Z",
-   "lat": 44.52535,
-   "lon": 11.24702,
-   "da": "Bologna Borgo Panigale",
-   "lat2": 44.48599,
-   "lon2": 11.26376,
-   "a": "Tangenziale Di Bologna",
-   "km": 5.5
   },
   {
    "id": "e446fcdcc3bca67b",
@@ -762,20 +812,6 @@
    "dir": "Caserta"
   },
   {
-   "id": "2ff7059c8f3849ea",
-   "strada": "A13 Bologna-Padova",
-   "testo": "nebbia a banchi dalle 00:06 del 31 dicembre 2026 tra Svincolo Bologna Interporto e Svincolo Ferrara Sud",
-   "tipo": "meteo",
-   "quando": "2026-12-30T23:08:00Z",
-   "lat": 44.58848,
-   "lon": 11.40217,
-   "da": "Bologna Interporto",
-   "lat2": 44.79482,
-   "lon2": 11.55278,
-   "a": "Ferrara Sud",
-   "km": 31.0
-  },
-  {
    "id": "67590563b98ab4dd",
    "strada": "A5 Torino-Courmayeur",
    "testo": "pioggia dalle 00:04 del 31 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo Morgex (entrata Direzione Sud)",
@@ -1062,42 +1098,6 @@
    "testo": "mezzi spargisale in azione dalle 22:33 del 30 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
    "tipo": "altro",
    "quando": "2026-12-30T21:34:00Z"
-  },
-  {
-   "id": "e8f1e16455311c05",
-   "strada": "SS24 Del Monginevro",
-   "testo": "divieto di circolazione dei mezzi con peso superiore a 26 tonnellate causa condizioni meteo avverse tra Incrocio Cesana Torinese e Incrocio Colle Di Monginevro/Confine Con La Francia",
-   "tipo": "altro",
-   "quando": "2026-12-30T21:32:00Z",
-   "lat": 44.9524431,
-   "lon": 6.7906727,
-   "da": "Cesana Torinese",
-   "indicativo": true
-  },
-  {
-   "id": "807f4aac75685821",
-   "strada": "A24 Tratto Urbano",
-   "testo": "pioggia dalle 22:24 del 30 dicembre 2026 tra Allacciamento G.R.A. e Svincolo Tangenziale Est",
-   "tipo": "meteo",
-   "quando": "2026-12-30T21:26:00Z",
-   "lat": 42.0860732,
-   "lon": 13.0489388,
-   "da": "G.R.A",
-   "lat2": 45.40951,
-   "lon2": 11.08996,
-   "a": "Tangenziale Est",
-   "indicativo": true,
-   "km": 481.9
-  },
-  {
-   "id": "189502751d45a03d",
-   "strada": "A20 Messina-Palermo",
-   "testo": "svincolo chiuso causa perdita di carico da parte di un veicolo dalle 21:11 del 30 dicembre 2026 a Svincolo Messina Sud Tremestieri",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T20:28:00Z",
-   "lat": 38.13967,
-   "lon": 15.51863,
-   "da": "Messina Sud Tremestieri"
   },
   {
    "id": "aspi557381",
@@ -5104,27 +5104,6 @@
    "dir": "Genova Voltri"
   },
   {
-   "id": "aspi1013538",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Allac. A26 Ge Pra'-Gravellona T. - Genova Pegli (dal km 10.75 al km 10.2) in direzione Genova: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 30/12 22:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T21:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.4298663026507,
-   "lon": 8.76605074633491,
-   "da": "Allac. A26 Ge Pra'-Gravellona T. - Genova Pegli",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4302476388076,
-   "lon2": 8.77228435012754,
-   "km": 0.6,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "aspi558242",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Grottammare - Pedaso (dal km 301.1 al km 298.0) in direzione Autostrada Milano-Napoli: corsia unica (galleria altri interventi), limite 60 km/h · dal 30/12 22:00 al 31/12 05:00",
@@ -5432,27 +5411,6 @@
    "dirlat": 41.2035193,
    "dirlon": 14.1168624,
    "dir": "Caserta"
-  },
-  {
-   "id": "aspi756458",
-   "strada": "A30 Caserta-Salerno (Autostrade)",
-   "testo": "cantiere tra Barriera Di Salerno M.S.Severino - Salerno - Raccordo Salerno-Avellino (dal km 50.0 al km 55.0) in direzione Salerno: riduzione a 2 corsie (altre cause), limite 90 km/h · dal 30/12 20:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T19:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 40.7725263324995,
-   "lon": 14.7303717378222,
-   "da": "Barriera Di Salerno M.S.Severino - Salerno - Raccordo Salerno-Avellino",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.7694358249118,
-   "lon2": 14.7870577732598,
-   "km": 5.0,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
   },
   {
    "id": "aspi967928",
