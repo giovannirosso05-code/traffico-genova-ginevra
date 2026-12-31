@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T21:28+00:00",
+ "aggiornato": "2026-12-31T21:43+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,116 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "719996a6ddaabce4",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "veicolo fermo o in avaria dalle 22:39 del 31 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Uboldo in direzione Como",
+   "tipo": "altro",
+   "quando": "2026-12-31T21:42:00Z",
+   "lat2": 45.6069,
+   "lon2": 9.01261,
+   "a": "Uboldo",
+   "dirlat": 45.9395857,
+   "dirlon": 9.1493609,
+   "dir": "Como"
+  },
+  {
+   "id": "59db616f145e49e1",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 22:38 del 31 dicembre 2026 tra Svincolo Palma Campania e Svincolo Sarno in direzione Salerno",
+   "tipo": "altro",
+   "quando": "2026-12-31T21:42:00Z",
+   "lat": 40.8455,
+   "lon": 14.54639,
+   "da": "Palma Campania",
+   "lat2": 40.80951,
+   "lon2": 14.59563,
+   "a": "Sarno",
+   "km": 6.9,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
+  {
+   "id": "d243134ced9e58b9",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "mezzi spargisale in azione tra 2,875 km dopo Incrocio Endine Gaiano e 63 m prima di Incrocio Boario Terme - SS294 Val Di Sclave",
+   "tipo": "altro",
+   "quando": "2026-12-31T21:41:00Z"
+  },
+  {
+   "id": "ba1a6605bc5183a3",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "incidente dalle 22:36 del 31 dicembre 2026 tra Svincolo Civitavecchia Sud e Svincolo S.Severa-S.Marinella in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-31T21:38:00Z",
+   "lat": 42.05639,
+   "lon": 11.82524,
+   "da": "Civitavecchia Sud",
+   "lat2": 42.03539,
+   "lon2": 11.94533,
+   "a": "S.Severa-S.Marinella",
+   "km": 12.2,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "642f05bbfcf35502",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 22:19 del 31 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo Tornimparte in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2026-12-31T21:37:00Z",
+   "lat": 42.17292,
+   "lon": 13.28013,
+   "da": "Valle Del Salto",
+   "lat2": 42.25046,
+   "lon2": 13.32116,
+   "a": "Tornimparte",
+   "km": 11.1,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "b072e74b06e50de3",
+   "strada": "A1 Milano-Bologna",
+   "testo": "code causa incidente dalle 21:59 del 31 dicembre 2026 tra Allacciamento Ramo Casalecchio e Allacciamento A14 Bologna Borgo Panigale in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-31T21:35:00Z",
+   "lat": 44.5106595,
+   "lon": 11.2761027,
+   "da": "Ramo Casalecchio",
+   "indicativo": true,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "24a4c93681f352ea",
+   "strada": "Cerchia Esterna(MI)",
+   "testo": "veicolo fermo o in avaria dalle 22:28 del 31 dicembre 2026 tra Svincolo Mogliano Veneto e Incrocio Cavalcavia Don Lorenzo Milani in direzione Venezia",
+   "tipo": "altro",
+   "quando": "2026-12-31T21:30:00Z",
+   "lat": 45.56551,
+   "lon": 12.27459,
+   "da": "Mogliano Veneto",
+   "lat2": 45.4475921,
+   "lon2": 9.1449313,
+   "a": "Cavalcavia Don Lorenzo Milani",
+   "indicativo": true,
+   "km": 293.1,
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "29c9409ca703db25",
+   "strada": "A13 Raccordo Tangenziale Di Bologna",
+   "testo": "mezzi spargisale in azione dalle 22:28 del 31 dicembre 2026 tra Svincolo TNG Di Bologna e Svincolo Bologna Arcoveggio-A13 Bo-Pd",
+   "tipo": "altro",
+   "quando": "2026-12-31T21:29:00Z"
+  },
   {
    "id": "bbdbb36f5ff5e9fc",
    "strada": "SS107 Silana Crotonese",
@@ -83,23 +193,6 @@
    "dir": "Milano"
   },
   {
-   "id": "642f05bbfcf35502",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 22:19 del 31 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo Tornimparte in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2026-12-31T21:20:00Z",
-   "lat": 42.17292,
-   "lon": 13.28013,
-   "da": "Valle Del Salto",
-   "lat2": 42.25046,
-   "lon2": 13.32116,
-   "a": "Tornimparte",
-   "km": 11.1,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
    "id": "90e5536df3636771",
    "strada": "SS106 Jonica",
    "testo": "incidente a Incrocio Crotone - SS106 Raccordo Jonica",
@@ -126,20 +219,6 @@
    "testo": "mezzi spargisale in azione tra 502 m dopo Incrocio Variante Di Longarone e 2,33 km prima di Incrocio Tai Di Cadore",
    "tipo": "altro",
    "quando": "2026-12-31T21:13:00Z"
-  },
-  {
-   "id": "b072e74b06e50de3",
-   "strada": "A1 Milano-Bologna",
-   "testo": "code causa incidente dalle 21:59 del 31 dicembre 2026 tra Allacciamento Ramo Casalecchio e Allacciamento A14 Bologna Borgo Panigale in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-31T21:13:00Z",
-   "lat": 44.5106595,
-   "lon": 11.2761027,
-   "da": "Ramo Casalecchio",
-   "indicativo": true,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "1078bb53409a9cb8",
@@ -185,24 +264,6 @@
    "lon2": 13.10112,
    "a": "Gemona-Osoppo",
    "km": 33.9
-  },
-  {
-   "id": "3cfad4b99cbb494f",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 21:53 del 31 dicembre 2026 tra Svincolo Gravellona Toce-SS34 Lago Maggiore e Svincolo Baveno in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-31T20:56:00Z",
-   "lat": 45.9340701,
-   "lon": 8.4404364,
-   "da": "Gravellona Toce-SS34 Lago Maggiore",
-   "lat2": 45.91456,
-   "lon2": 8.48516,
-   "a": "Baveno",
-   "indicativo": true,
-   "km": 4.9,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "8d891d1e5cb98ffd",
@@ -302,16 +363,6 @@
    "lon": 6.985306,
    "da": "Chiomonte",
    "indicativo": true
-  },
-  {
-   "id": "c33b007b746f455f",
-   "strada": "SS33 Del Sempione",
-   "testo": "incidente a Incrocio Villadossola in direzione Incrocio Sempione/Svizzera",
-   "tipo": "incidente",
-   "quando": "2026-12-31T20:31:00Z",
-   "lat": 46.06969,
-   "lon": 8.27778,
-   "da": "Villadossola"
   },
   {
    "id": "ff3219a9b07dfac6",
@@ -943,16 +994,6 @@
    "quando": "2026-12-31T15:43:00Z"
   },
   {
-   "id": "73c2694bce8a8060",
-   "strada": "A1 Milano-Bologna",
-   "testo": "mezzi spargisale in azione dalle 16:06 del 31 dicembre 2026 tra Svincolo Parma e Allacciamento A14 Bologna Borgo Panigale",
-   "tipo": "altro",
-   "quando": "2026-12-31T15:08:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma"
-  },
-  {
    "id": "fcea47a9e755b20a",
    "strada": "R39 Raccordo Per Il Gran San Bernardo",
    "testo": "neve tra Svincolo Aosta Est A5 - SS26 e Svincolo Variney - SS27",
@@ -1130,43 +1171,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "2ea25b19ffb56b79",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "problemi in area di servizio causa lavori dalle 20:09 del 19 febbraio 2025 alle 09:00 del 11 gennaio 2027 a Area di servizio Ledra in direzione autostrada Torino-Trieste",
-   "tipo": "lavori",
-   "quando": "2026-12-31T13:04:00Z",
-   "lat": 46.18797,
-   "lon": 13.11651,
-   "da": "Ledra",
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
-   "id": "e9bb3f826665a21c",
-   "strada": "SP207 Strada Provinciale 207",
-   "testo": "senso unico alternato causa lavori dalle 08:30 del 11 alle 18:30 del 29 gennaio 2027 tra SP207 e Via Combe",
-   "tipo": "lavori",
-   "quando": "2026-12-31T12:51:00Z"
-  },
-  {
-   "id": "e41fb71285c534e2",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 4,6 km dopo Svincolo Ceva e 9,956 km prima di Svincolo Millesimo in direzione Savona",
-   "tipo": "lavori",
-   "quando": "2026-12-31T12:37:00Z",
-   "lat": 44.37298,
-   "lon": 8.04001,
-   "da": "Ceva",
-   "lat2": 44.3651,
-   "lon2": 8.19741,
-   "a": "Millesimo",
-   "km": 15.1,
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
   },
   {
    "id": "aspi557381",
