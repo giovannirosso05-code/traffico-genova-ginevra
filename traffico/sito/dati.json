@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T11:36+00:00",
+ "aggiornato": "2026-12-31T11:40+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,40 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e41fb71285c534e2",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 4,6 km dopo Svincolo Ceva e 9,956 km prima di Svincolo Millesimo in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2026-12-31T11:39:00Z",
+   "lat": 44.37298,
+   "lon": 8.04001,
+   "da": "Ceva",
+   "lat2": 44.3651,
+   "lon2": 8.19741,
+   "a": "Millesimo",
+   "km": 15.1,
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "af2a1365f15a17b4",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "incidente dalle 12:35 del 31 dicembre 2026 tra Svincolo Pistoia e Svincolo Prato Ovest in direzione Firenze",
+   "tipo": "incidente",
+   "quando": "2026-12-31T11:38:00Z",
+   "lat": 43.91443,
+   "lon": 10.91479,
+   "da": "Pistoia",
+   "lat2": 43.87863,
+   "lon2": 11.03288,
+   "a": "Prato Ovest",
+   "km": 12.3,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "a36d3a88bb7f66d6",
    "strada": "Roma Viale delle Terme di Caracalla",
@@ -71,40 +105,6 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
-  },
-  {
-   "id": "82f567ca18891cb1",
-   "strada": "A6 Torino-Savona",
-   "testo": "traffico rallentato con code a tratti tra 3,6 km dopo Svincolo Ceva e 11,5 km prima di Svincolo Millesimo in direzione Savona",
-   "tipo": "code",
-   "quando": "2026-12-31T11:31:00Z",
-   "lat": 44.37298,
-   "lon": 8.04001,
-   "da": "Ceva",
-   "lat2": 44.3651,
-   "lon2": 8.19741,
-   "a": "Millesimo",
-   "km": 15.1,
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
-   "id": "e41fb71285c534e2",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 4,6 km dopo Svincolo Ceva e 9,956 km prima di Svincolo Millesimo in direzione Savona",
-   "tipo": "lavori",
-   "quando": "2026-12-31T11:31:00Z",
-   "lat": 44.37298,
-   "lon": 8.04001,
-   "da": "Ceva",
-   "lat2": 44.3651,
-   "lon2": 8.19741,
-   "a": "Millesimo",
-   "km": 15.1,
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
   },
   {
    "id": "c9ed6112aeaae168",
@@ -527,20 +527,6 @@
    "testo": "neve dalle 12:48 del 31 dicembre 2026 tra Svincolo Piazzale Lato Francese e Svincolo RN205 / Tunnel M.Bianco",
    "tipo": "meteo",
    "quando": "2026-12-31T10:54:00Z"
-  },
-  {
-   "id": "4528c0adb17733dd",
-   "strada": "SS148 Pontina",
-   "testo": "traffico rallentato causa incidente a Incrocio Castel Romano/Trigoria in direzione Incrocio Via Cristoforo Colombo",
-   "tipo": "incidente",
-   "quando": "2026-12-31T10:53:00Z",
-   "lat": 41.7661565,
-   "lon": 12.481221,
-   "da": "Castel Romano/Trigoria",
-   "indicativo": true,
-   "dirlat": 44.7675606,
-   "dirlon": 10.6028876,
-   "dir": "Incrocio Via Cristoforo Colombo"
   },
   {
    "id": "965f678dcdaf993c",
@@ -1208,6 +1194,17 @@
    "testo": "divieto di circolazione dei mezzi pesanti causa lavori dalle 00:01 del 31 dicembre 2025 alle 23:59 del 26 febbraio 2027 a Incrocio Variante Di Pagliaga E Portegrandi",
    "tipo": "lavori",
    "quando": "2026-12-31T07:20:00Z"
+  },
+  {
+   "id": "448386d5aeff109a",
+   "strada": "A19 Palermo-Catania",
+   "testo": "riduzione di carreggiata causa lavori di manutenzione dalle 07:00 del 17 ottobre 2025 alle 23:59 del 26 febbraio 2027 tra Svincolo SP138 e Svincolo Tre Monzelli",
+   "tipo": "lavori",
+   "quando": "2026-12-31T07:19:00Z",
+   "lat2": 37.7492163,
+   "lon2": 13.9671957,
+   "a": "Tre Monzelli",
+   "indicativo": true
   },
   {
    "id": "aspi557381",
