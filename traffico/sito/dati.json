@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T06:35+00:00",
+ "aggiornato": "2026-12-31T06:50+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,35 +9,48 @@
  },
  "eventi": [
   {
-   "id": "5e2c3343357ec89f",
+   "id": "a79fddb3bce48b16",
    "strada": "A5 Torino-Courmayeur",
-   "testo": "neve tra Svincolo Nus e Svincolo Aosta Est-Autoporto",
+   "testo": "neve tra Svincolo Chatillon-Saint Vincent e Svincolo Aosta Est-Autoporto",
    "tipo": "meteo",
-   "quando": "2026-12-31T06:33:00Z",
-   "lat": 45.74156,
-   "lon": 7.47786,
-   "da": "Nus"
+   "quando": "2026-12-31T06:50:00Z",
+   "lat": 45.74757,
+   "lon": 7.62028,
+   "da": "Chatillon-Saint Vincent"
   },
   {
-   "id": "aaf86ed96fcf1c16",
+   "id": "f51fa288fa1f1c99",
    "strada": "A5 Torino-Courmayeur",
-   "testo": "pioggia tra Svincolo Quincinetto e Svincolo Nus",
+   "testo": "pioggia tra Svincolo Quincinetto e Svincolo Chatillon-Saint Vincent",
    "tipo": "meteo",
-   "quando": "2026-12-31T06:33:00Z",
+   "quando": "2026-12-31T06:50:00Z",
    "lat": 45.56332,
    "lon": 7.81027,
    "da": "Quincinetto",
-   "lat2": 45.74156,
-   "lon2": 7.47786,
-   "a": "Nus",
-   "km": 39.1
+   "lat2": 45.74757,
+   "lon2": 7.62028,
+   "a": "Chatillon-Saint Vincent",
+   "km": 30.3
+  },
+  {
+   "id": "6aa4b6eaa773526a",
+   "strada": "A1 Roma-Napoli",
+   "testo": "incidente dalle 07:45 del 31 dicembre 2026 tra Allacciamento A3 Napoli-Salerno e Svincolo Centro Direzionale in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-31T06:47:00Z",
+   "lat2": 40.86983,
+   "lon2": 14.32124,
+   "a": "Centro Direzionale",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
   },
   {
    "id": "ffe7c6bb23347fdd",
    "strada": "A12 Genova-Rosignano",
    "testo": "veicolo fermo o in avaria dalle 07:22 del 31 dicembre 2026 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
    "tipo": "altro",
-   "quando": "2026-12-31T06:30:00Z",
+   "quando": "2026-12-31T06:47:00Z",
    "lat": 44.37668,
    "lon": 9.14547,
    "da": "Recco",
@@ -48,6 +61,67 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "5e599792f56dff91",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 07:43 del 31 dicembre 2026 tra Svincolo Anagni - Fiuggi e Svincolo Ferentino in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-31T06:45:00Z",
+   "lat": 41.72172,
+   "lon": 13.11652,
+   "da": "Anagni - Fiuggi",
+   "lat2": 41.64453,
+   "lon2": 13.25583,
+   "a": "Ferentino",
+   "km": 17.3,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "771f0dd7f04e579b",
+   "strada": "SS337 Della Val Vigezzo",
+   "testo": "mezzi spargisale in azione tra Incrocio Masera - SS33 Del Sempione e Incrocio Ponte Ribellasca/Confine Con La Svizzera",
+   "tipo": "altro",
+   "quando": "2026-12-31T06:41:00Z",
+   "lat": 46.1276504,
+   "lon": 8.3089655,
+   "da": "Masera - SS33 Del Sempione"
+  },
+  {
+   "id": "e2b7c5b1e9c40994",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 07:37 del 31 dicembre 2026 tra Svincolo Monselice e Svincolo Terme Euganee in direzione Padova",
+   "tipo": "altro",
+   "quando": "2026-12-31T06:38:00Z",
+   "lat": 45.23592,
+   "lon": 11.77464,
+   "da": "Monselice",
+   "lat2": 45.28979,
+   "lon2": 11.80101,
+   "a": "Terme Euganee",
+   "km": 7.6,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "edfc9d1c3dbffc3e",
+   "strada": "TG-CT Tangenziale Di Catania",
+   "testo": "materiali dispersi tra Svincolo Catania Centro-S.Gregorio-A18 Diramazione e Svincolo Simeto - SS114",
+   "tipo": "altro",
+   "quando": "2026-12-31T06:37:00Z"
+  },
+  {
+   "id": "dca4c29e8994a0aa",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "nebbia dalle 07:35 del 31 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Bologna San Lazzaro",
+   "tipo": "meteo",
+   "quando": "2026-12-31T06:37:00Z",
+   "lat2": 44.48067,
+   "lon2": 11.43326,
+   "a": "Bologna San Lazzaro"
   },
   {
    "id": "222cd875d0312df4",
@@ -101,19 +175,6 @@
    "testo": "corsa podistica, chiusura al traffico dalle 08:00 alle 18:00 del 31 dicembre 2026 a Viale delle Terme di Caracalla in direzione seguendo il percorso segnalato",
    "tipo": "chiusura",
    "quando": "2026-12-31T06:23:00Z"
-  },
-  {
-   "id": "6503d091d73aa53a",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "malore dalle 07:19 del 31 dicembre 2026 a Area di servizio Montefeltro in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-31T06:21:00Z",
-   "lat": 43.99625,
-   "lon": 12.61573,
-   "da": "Montefeltro",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "b276aeecc0d646e5",
@@ -275,23 +336,6 @@
    "dir": "Gravellona Toce"
   },
   {
-   "id": "5970d7fefb096c49",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 07:03 alle 07:47 del 31 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-31T06:04:00Z",
-   "lat": 42.38209,
-   "lon": 12.47111,
-   "da": "Magliano Sabina",
-   "lat2": 42.44882,
-   "lon2": 12.34699,
-   "a": "Orte",
-   "km": 15.1,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "41c00c9bfc34bc77",
    "strada": "A1 Milano-Bologna",
    "testo": "pioggia dalle 07:03 del 31 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine",
@@ -304,23 +348,6 @@
    "lon2": 10.48831,
    "a": "Terre di Canossa - Campegine",
    "km": 16.7
-  },
-  {
-   "id": "fda5b1278771a476",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada causa lavori dalle 07:02 alle 07:47 del 31 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Attigliano in direzione Firenze",
-   "tipo": "lavori",
-   "quando": "2026-12-31T06:03:00Z",
-   "lat": 42.38209,
-   "lon": 12.47111,
-   "da": "Magliano Sabina",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 24.4,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "2b5233da9b140eed",
@@ -1044,13 +1071,6 @@
    "indicativo": true
   },
   {
-   "id": "b1f61ed9079a5c8b",
-   "strada": "A26 Diramazione Predosa-Bettole",
-   "testo": "pioggia dalle 20:12 del 30 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
-   "tipo": "meteo",
-   "quando": "2026-12-30T19:13:00Z"
-  },
-  {
    "id": "0481174f563c5bca",
    "strada": "SS7 Bis Di Terra Di Lavoro",
    "testo": "senso unico alternato, riduzione di carreggiata causa lavori dalle 07:00 del 24 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio Nola - SS367 Nolana Sarnese e Incrocio Pianodardine - SS7 Via Appia",
@@ -1060,23 +1080,6 @@
    "lon": 14.5443484,
    "da": "Nola - SS367 Nolana Sarnese",
    "indicativo": true
-  },
-  {
-   "id": "44c2852efbb27169",
-   "strada": "SS7 Via Appia",
-   "testo": "senso unico alternato, riduzione di carreggiata causa lavori dalle 07:00 del 24 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio A16 E Per Raccordo Di Benevento e Incrocio Atripalda",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:09:00Z",
-   "lat2": 40.92662,
-   "lon2": 14.82913,
-   "a": "Atripalda"
-  },
-  {
-   "id": "8e2de6be90e6365d",
-   "strada": "SS7 Via Appia",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 24 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio Manocalzati - SS Ofantina-SS7 Bis Di Terra Di Lavoro e Incrocio Sella Di Conza - SS91 Della Valle Del Sele",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:08:00Z"
   },
   {
    "id": "aspi557381",
