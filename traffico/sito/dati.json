@@ -1,13 +1,111 @@
 {
- "aggiornato": "2026-12-31T00:17+00:00",
+ "aggiornato": "2026-12-31T00:32+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (244 cantieri)",
-  "Francia": "ok (241 eventi)",
+  "Francia": "ok (233 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8aed530cfd3840f3",
+   "strada": "SS27 Del Gran San Bernardo",
+   "testo": "neve tra 1,89 km dopo Incrocio Variney - Raccordo G.S. Bernardo e 10,11 km prima di Incrocio Gran S.Bernardo/Confine Con La Svizzera",
+   "tipo": "meteo",
+   "quando": "2026-12-31T00:31:00Z"
+  },
+  {
+   "id": "deb451ea8c2b5ef4",
+   "strada": "SS153 Della Valle Del Tirino",
+   "testo": "mezzi spargisale in azione tra Incrocio Staz. Bussi Sul Tirino - SS5 Tiburtina Val. e 158 m prima di Incrocio Navelli - SS17 Dell appen. Abruzzese",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:29:00Z"
+  },
+  {
+   "id": "5ce66f71b752b9b9",
+   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
+   "testo": "mezzi spargisale in azione tra 19,695 km dopo Incrocio Navelli - SS153 Della Valle Del Tirino e 58 m prima di Incrocio Sulmona/Incrocio SS487 Di Caramanico Terme",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:27:00Z",
+   "lat": 42.2422111,
+   "lon": 13.7370477,
+   "da": "Navelli - SS153 Della Valle Del Tirino"
+  },
+  {
+   "id": "9898ce13f33ed912",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:27:00Z"
+  },
+  {
+   "id": "68b17a53a9bfd6d8",
+   "strada": "R01 Ramo Verde Tangenziale Di Bologna",
+   "testo": "mezzi spargisale in azione dalle 01:22 del 31 dicembre 2026 tra Svincolo Bologna Borgo Panigale e Allacciamento Tangenziale Di Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:24:00Z",
+   "lat": 44.52535,
+   "lon": 11.24702,
+   "da": "Bologna Borgo Panigale",
+   "lat2": 44.48599,
+   "lon2": 11.26376,
+   "a": "Tangenziale Di Bologna",
+   "km": 5.5
+  },
+  {
+   "id": "e446fcdcc3bca67b",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 8,845 km dopo Incrocio Molina Aterno - SS261 Subequana e 1,306 km prima di Incrocio Casello Bussi A25 Torano-Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:23:00Z"
+  },
+  {
+   "id": "471abb31d039cfe8",
+   "strada": "SS696 Del Parco Regionale Sirente - Velino",
+   "testo": "mezzi spargisale in azione tra Incrocio A24 - Tornimparte e 141 m prima di Incrocio SR584",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:23:00Z"
+  },
+  {
+   "id": "e74b972249f070ba",
+   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
+   "testo": "neve dalle 02:18 del 31 dicembre 2026 tra Svincolo Piazzale Lato Francese e Svincolo RN205 / Tunnel M.Bianco",
+   "tipo": "meteo",
+   "quando": "2026-12-31T00:21:00Z"
+  },
+  {
+   "id": "53ac41e7360c483f",
+   "strada": "SS11Dir Raccordo Falchera-SS11(diram. Per Mi)",
+   "testo": "veicolo in avaria a Barriera Di Falchera in direzione SS11(diram. Per Mi)",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:20:00Z",
+   "lat": 45.13325,
+   "lon": 7.70833,
+   "da": "Falchera"
+  },
+  {
+   "id": "560a42674c469d50",
+   "strada": "SS652 Di Fondo Valle Sangro",
+   "testo": "mezzi spargisale in azione tra 211 m dopo Incrocio Rionero Sannitico - SS17 e 2,357 km prima di Incrocio Quadri",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:19:00Z",
+   "lat": 41.717726,
+   "lon": 14.1243377,
+   "da": "Rionero Sannitico - SS17",
+   "lat2": 41.91699,
+   "lon2": 14.2906,
+   "a": "Quadri",
+   "indicativo": true,
+   "km": 31.3
+  },
+  {
+   "id": "09f2845640ae2ea9",
+   "strada": "SS84 Frentana",
+   "testo": "mezzi spargisale in azione tra Incrocio Roccaraso - SS17 Dell app. Abr. E App. Sann. e 10,384 km prima di Incrocio Palena",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:17:00Z"
+  },
   {
    "id": "966aaff0597686d2",
    "strada": "A1 Roma-Napoli",
@@ -142,19 +240,6 @@
    "dir": "Genova"
   },
   {
-   "id": "5acb465f748c4259",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 01:02 del 31 dicembre 2026 a Svincolo Firenze Scandicci in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-31T00:03:00Z",
-   "lat": 43.77666,
-   "lon": 11.1617,
-   "da": "Firenze Scandicci",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "b07ea8761f77177c",
    "strada": "A1 Roma-Napoli",
    "testo": "veicolo fermo o in avaria dalle 00:59 del 31 dicembre 2026 tra Svincolo San Vittore e Svincolo Caianello in direzione Napoli",
@@ -201,24 +286,6 @@
    "testo": "senso unico alternato causa lavori dalle 00:01 del 3 luglio 2026 alle 23:59 del 3 marzo 2027 tra Incrocio Casello Magliano Sabina A1 Milano-Napoli e Incrocio Ponte Sanguinaro - SS3 Ter",
    "tipo": "lavori",
    "quando": "2026-12-30T23:57:00Z"
-  },
-  {
-   "id": "064f1c71481c373f",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 00:53 alle 01:38 del 31 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-30T23:55:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 43.3197151,
-   "lon2": 13.1301735,
-   "a": "Castel S.Pietro",
-   "indicativo": true,
-   "km": 225.0,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "db4b01c893014df9",
@@ -955,13 +1022,6 @@
    "km": 481.9
   },
   {
-   "id": "371201f4c1212b4e",
-   "strada": "SS27 Del Gran San Bernardo",
-   "testo": "neve tra 1,829 km dopo Incrocio Gignod e 10,91 km prima di Incrocio Gran S.Bernardo/Confine Con La Svizzera",
-   "tipo": "meteo",
-   "quando": "2026-12-30T21:09:00Z"
-  },
-  {
    "id": "189502751d45a03d",
    "strada": "A20 Messina-Palermo",
    "testo": "svincolo chiuso causa perdita di carico da parte di un veicolo dalle 21:11 del 30 dicembre 2026 a Svincolo Messina Sud Tremestieri",
@@ -1064,79 +1124,6 @@
    "lon2": 15.0369578,
    "a": "Eboli - SS19 Delle Calabrie",
    "indicativo": true
-  },
-  {
-   "id": "b1f61ed9079a5c8b",
-   "strada": "A26 Diramazione Predosa-Bettole",
-   "testo": "pioggia dalle 20:12 del 30 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
-   "tipo": "meteo",
-   "quando": "2026-12-30T19:13:00Z"
-  },
-  {
-   "id": "0481174f563c5bca",
-   "strada": "SS7 Bis Di Terra Di Lavoro",
-   "testo": "senso unico alternato, riduzione di carreggiata causa lavori dalle 07:00 del 24 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio Nola - SS367 Nolana Sarnese e Incrocio Pianodardine - SS7 Via Appia",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:10:00Z",
-   "lat": 40.9001296,
-   "lon": 14.5443484,
-   "da": "Nola - SS367 Nolana Sarnese",
-   "indicativo": true
-  },
-  {
-   "id": "44c2852efbb27169",
-   "strada": "SS7 Via Appia",
-   "testo": "senso unico alternato, riduzione di carreggiata causa lavori dalle 07:00 del 24 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio A16 E Per Raccordo Di Benevento e Incrocio Atripalda",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:09:00Z",
-   "lat2": 40.92662,
-   "lon2": 14.82913,
-   "a": "Atripalda"
-  },
-  {
-   "id": "8e2de6be90e6365d",
-   "strada": "SS7 Via Appia",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 24 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio Manocalzati - SS Ofantina-SS7 Bis Di Terra Di Lavoro e Incrocio Sella Di Conza - SS91 Della Valle Del Sele",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:08:00Z"
-  },
-  {
-   "id": "e898112c6de76438",
-   "strada": "SS7 Via Appia",
-   "testo": "senso unico alternato causa lavori dalle 07:30 del 27 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio SP165-Teora e Incrocio Pescopagano",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:07:00Z",
-   "lat2": 40.84434,
-   "lon2": 15.43151,
-   "a": "Pescopagano"
-  },
-  {
-   "id": "ff09046f80e94f4d",
-   "strada": "SS400 Di Castelvetere",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 24 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio Fontana Retitto - SS425 S.Angelo Dei Lombardi e Incrocio Lioni - SS7 Appia",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:05:00Z"
-  },
-  {
-   "id": "45619b2d0f2f2d55",
-   "strada": "SS303 Del Formicoso",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 24 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio Passo Mirabella - SS90 Delle Puglie e Incrocio Borgo L.Taverne - SS425 Di S. A. Dei Lombardi",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:00:00Z"
-  },
-  {
-   "id": "0b320864690efcb8",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "prevista neve tra Barriera Di Salbertrand e Svincolo Bardonecchia",
-   "tipo": "meteo",
-   "quando": "2026-12-30T18:59:00Z",
-   "lat": 45.05814,
-   "lon": 6.86636,
-   "da": "Salbertrand",
-   "lat2": 45.07792,
-   "lon2": 6.71314,
-   "a": "Bardonecchia",
-   "km": 14.7
   },
   {
    "id": "aspi557381",
@@ -9096,64 +9083,6 @@
    "lon2": 3.90024
   },
   {
-   "id": "886ba6d44360ea08",
-   "strada": "A33 (Francia)",
-   "testo": "lavori dalle 19:56 del 30 dicembre 2026 · Neutralisation per évacuation PL accidenté (incident del 30/12/2026) · Da 0 m a est di Nancy Laxou fino a 2368 m a ovest di area di servizio di Villers · Fuori dalle corsie di marcia · GE_DIRE/Service regionale di gestione Grand Est (SREX)/",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:56:34.361+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T19:56:31.938000+01:00",
-   "fine": "",
-   "lat": 48.68513,
-   "lon": 6.11769,
-   "paese": "Francia",
-   "lat2": 48.6985,
-   "lon2": 6.12032
-  },
-  {
-   "id": "571b8e7bbb2906ea",
-   "strada": "Strada (Francia)",
-   "testo": "segnalazione dalle 19:56 del 30 dicembre 2026 · A seguito di corsia chiusa a destra su A33 del PR 0+000 a 1+300 per évacuation di un PL accidenté · 802 m a ovest di Nancy Laxou · GE_DIRE/Service regionale di gestione Grand Est (SREX)/District Metz/CEI Champigneulles · Su rampa di uscita ",
-   "tipo": "altro",
-   "quando": "2026-12-30T19:56:34.361+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T19:56:31.830000+01:00",
-   "fine": "",
-   "lat": 48.69442,
-   "lon": 6.11176,
-   "paese": "Francia"
-  },
-  {
-   "id": "4da994c2d2cf51f8",
-   "strada": "A55 (Francia)",
-   "testo": "lavori dalle 20:55 del 30 dicembre 2026 alle 06:00 del 31 dicembre 2026 · Da 507 m a est di Martigues nord fino a 3168 m a ovest di Martigues centro · Direzione Marseille (da Martigues)",
-   "tipo": "lavori",
-   "quando": "2026-12-30T21:00:05.371+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T20:55:53.231000+01:00",
-   "fine": "2026-12-31T06:00:00+01:00",
-   "lat": 43.39708,
-   "lon": 5.04713,
-   "paese": "Francia",
-   "lat2": 43.40468,
-   "lon2": 5.04036
-  },
-  {
-   "id": "dcc8956033dfc6f6",
-   "strada": "A55 (Francia)",
-   "testo": "lavori dalle 20:56 del 30 dicembre 2026 alle 06:00 del 31 dicembre 2026 · Da 507 m a est di Martigues nord fino a 3168 m a ovest di Martigues centro · Direzione Marseille (da Martigues)",
-   "tipo": "lavori",
-   "quando": "2026-12-30T21:00:05.371+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2026-12-30T20:56:52.613000+01:00",
-   "fine": "2026-12-31T06:00:00+01:00",
-   "lat": 43.39708,
-   "lon": 5.04713,
-   "paese": "Francia",
-   "lat2": 43.40468,
-   "lon2": 5.04036
-  },
-  {
    "id": "eda15ec39d1d6301",
    "strada": "N568 (Francia)",
    "testo": "lavori dalle 21:00 del 30 dicembre 2026 alle 06:00 del 31 dicembre 2026 · Da 3177 m a sud di La Fossette fino a 2872 m a nord di Saint-Gervais",
@@ -9229,136 +9158,6 @@
    "lon2": 6.67193
   },
   {
-   "id": "61c59f68adc570d6",
-   "strada": "N569 (Francia)",
-   "testo": "incidente dalle 23:22 del 30 dicembre 2026 · 7225 m a nord di 50193 · Direzione Fos-sur-Mer (N568) (da Salon-de-Provence (N113))",
-   "tipo": "incidente",
-   "quando": "2026-12-30T23:24:10.192+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T23:22:32.340000+01:00",
-   "fine": "",
-   "lat": 43.60415,
-   "lon": 5.00532,
-   "paese": "Francia"
-  },
-  {
-   "id": "e379ac2ef4b4b25b",
-   "strada": "A3 (Francia)",
-   "testo": "incidente dalle 23:33 del 30 dicembre 2026 · Su 0 m · 1067 m a nord di Bondy · Fuori dalle corsie di marcia · Direzione Paris - Porte di Bagnolet (da Roissy (A1))",
-   "tipo": "incidente",
-   "quando": "2026-12-30T23:35:03.190+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T23:33:37+01:00",
-   "fine": "",
-   "lat": 48.91176,
-   "lon": 2.47592,
-   "paese": "Francia"
-  },
-  {
-   "id": "91e86aa296d19ca6",
-   "strada": "N118 (Francia)",
-   "testo": "incidente dalle 23:35 del 30 dicembre 2026 · Su 0 m · 2865 m a sud di Meudon centro · Fuori dalle corsie di marcia · Direzione Sèvres (N10) (da i Ulis (A10))",
-   "tipo": "incidente",
-   "quando": "2026-12-30T23:36:06.921+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T23:35:18+01:00",
-   "fine": "",
-   "lat": 48.7873,
-   "lon": 2.2224,
-   "paese": "Francia"
-  },
-  {
-   "id": "66f098d27cf0d659",
-   "strada": "N330 (Francia)",
-   "testo": "incidente dalle 23:43 del 30 dicembre 2026 · Su 0 m · 2 m a nord di Chauconin-Neufmontiers · Fuori dalle corsie di marcia · Direzione Senlis (A1) (da Meaux (77))",
-   "tipo": "incidente",
-   "quando": "2026-12-30T23:44:03.452+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T23:43:25+01:00",
-   "fine": "",
-   "lat": 48.95943,
-   "lon": 2.85849,
-   "paese": "Francia"
-  },
-  {
-   "id": "839a20a9c6e3435f",
-   "strada": "N109 (Francia)",
-   "testo": "incidente dalle 23:45 del 30 dicembre 2026 · 0 m a ovest di Gignac · Fuori dalle corsie di marcia · Direzione Montpellier (N113) (da Lodève sud (N9))",
-   "tipo": "incidente",
-   "quando": "2026-12-30T23:45:34.605+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T23:45:31.828000+01:00",
-   "fine": "",
-   "lat": 43.62777,
-   "lon": 3.78249,
-   "paese": "Francia"
-  },
-  {
-   "id": "d40ebfe2ab585796",
-   "strada": "A6A (Francia)",
-   "testo": "incidente dalle 23:45 del 30 dicembre 2026 · Su 0 m · Fuori dalle corsie di marcia · Direzione Wissous (A6) (da Paris - Porte di Orléans)",
-   "tipo": "incidente",
-   "quando": "2026-12-30T23:46:03.952+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T23:45:16+01:00",
-   "fine": "",
-   "lat": 48.79451,
-   "lon": 2.34487,
-   "paese": "Francia"
-  },
-  {
-   "id": "6455996091193541",
-   "strada": "A10 (Francia)",
-   "testo": "incidente dalle 23:55 del 30 dicembre 2026 · Su 0 m · 2192 m a nord di 22024 · Direzione Bordeaux (da Paris)",
-   "tipo": "incidente",
-   "quando": "2026-12-30T23:56:03.352+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T23:55:11+01:00",
-   "fine": "",
-   "lat": 48.68487,
-   "lon": 2.213,
-   "paese": "Francia"
-  },
-  {
-   "id": "0c6dc5729e2eecc1",
-   "strada": "N141 (Francia)",
-   "testo": "segnalazione dalle 23:57 del 30 dicembre 2026 · 18475 m a ovest di Le Breuil · Direzione Limoges (da Angoulême)",
-   "tipo": "altro",
-   "quando": "2026-12-30T23:57:55.896+01:00",
-   "corsie": "",
-   "inizio": "2026-12-30T23:57:54.200000+01:00",
-   "fine": "",
-   "lat": 45.90452,
-   "lon": 0.9399,
-   "paese": "Francia"
-  },
-  {
-   "id": "27f361a2f81aa1f5",
-   "strada": "N118 (Francia)",
-   "testo": "incidente dalle 00:00 del 31 dicembre 2026 · Su 500 m · 494 m a sud di Pont-de-Sèvres · Direzione Sèvres (N10) (da i Ulis (A10))",
-   "tipo": "incidente",
-   "quando": "2026-12-31T00:02:03.724+01:00",
-   "corsie": "",
-   "inizio": "2026-12-31T00:00:47+01:00",
-   "fine": "",
-   "lat": 48.82433,
-   "lon": 2.22139,
-   "paese": "Francia"
-  },
-  {
-   "id": "79d5dbb92b1043a0",
-   "strada": "Strada (Francia)",
-   "testo": "incidente dalle 00:01 del 31 dicembre 2026 · 1243 m a ovest di Colombes · Fuori dalle corsie di marcia · Su rampa di uscita · Direzione Versailles (da Rueil-Malmaison)",
-   "tipo": "incidente",
-   "quando": "2026-12-31T00:02:04.721+01:00",
-   "corsie": "",
-   "inizio": "2026-12-31T00:01:41+01:00",
-   "fine": "",
-   "lat": 48.92936,
-   "lon": 2.24108,
-   "paese": "Francia"
-  },
-  {
    "id": "3af458d5044ebc40",
    "strada": "A6 (Francia)",
    "testo": "incidente dalle 00:04 del 31 dicembre 2026 · Su 0 m · 1572 m a nord di Savigny-sur-Orge · Fuori dalle corsie di marcia · Direzione Lyon (da Paris)",
@@ -9398,16 +9197,94 @@
    "paese": "Francia"
   },
   {
-   "id": "1e225bd2f759ddc0",
-   "strada": "A20 (Francia)",
-   "testo": "incidente dalle 00:15 del 31 dicembre 2026 · 643 m a nord di Boisseuil · Direzione Toulouse (da Paris)",
+   "id": "77e8d1806efac4da",
+   "strada": "N136 (Francia)",
+   "testo": "incidente dalle 00:58 del 31 dicembre 2026 · 2089 m a est di Rennes Porte di Beauregard · Fuori dalle corsie di marcia",
    "tipo": "incidente",
-   "quando": "2026-12-31T00:15:15.459+01:00",
+   "quando": "2026-12-31T00:58:16.264+01:00",
    "corsie": "",
-   "inizio": "2026-12-31T00:15:12.763000+01:00",
+   "inizio": "2026-12-31T00:58:14.240000+01:00",
    "fine": "",
-   "lat": 45.78716,
-   "lon": 1.30308,
+   "lat": 48.14002,
+   "lon": -1.69597,
+   "paese": "Francia"
+  },
+  {
+   "id": "0c68e622a88e343a",
+   "strada": "N184 (Francia)",
+   "testo": "incidente dalle 01:01 del 31 dicembre 2026 · Su 0 m · 217 m a est di Villiers-Adam · Fuori dalle corsie di marcia · Direzione Saint-Germain-en-Laye (N13) (da L'Isle-Adam)",
+   "tipo": "incidente",
+   "quando": "2026-12-31T01:02:02.974+01:00",
+   "corsie": "",
+   "inizio": "2026-12-31T01:01:42+01:00",
+   "fine": "",
+   "lat": 49.0732,
+   "lon": 2.23572,
+   "paese": "Francia"
+  },
+  {
+   "id": "949601e531d05a20",
+   "strada": "N13 (Francia)",
+   "testo": "segnalazione dalle 01:10 del 31 dicembre 2026 · 96 m a est di Valognes nord · Direzione Cherbourg (da Paris)",
+   "tipo": "altro",
+   "quando": "2026-12-31T01:10:34.539+01:00",
+   "corsie": "",
+   "inizio": "2026-12-31T01:10:32.024000+01:00",
+   "fine": "",
+   "lat": 49.51823,
+   "lon": -1.49718,
+   "paese": "Francia"
+  },
+  {
+   "id": "e2acaba84f53a468",
+   "strada": "A6B (Francia)",
+   "testo": "incidente dalle 01:13 del 31 dicembre 2026 · Su 200 m · Direzione Wissous (A10) (da Paris - Porte di Italie)",
+   "tipo": "incidente",
+   "quando": "2026-12-31T01:14:02.927+01:00",
+   "corsie": "",
+   "inizio": "2026-12-31T01:13:17+01:00",
+   "fine": "",
+   "lat": 48.81549,
+   "lon": 2.35621,
+   "paese": "Francia"
+  },
+  {
+   "id": "a1e8417a88e55608",
+   "strada": "N165 (Francia)",
+   "testo": "incidente dalle 01:14 del 31 dicembre 2026 · 1985 m a ovest di Tournebride · Direzione Nantes (da Brest)",
+   "tipo": "incidente",
+   "quando": "2026-12-31T01:14:33.222+01:00",
+   "corsie": "",
+   "inizio": "2026-12-31T01:14:30.580000+01:00",
+   "fine": "",
+   "lat": 47.29298,
+   "lon": -1.74446,
+   "paese": "Francia"
+  },
+  {
+   "id": "af4b7bd2f45e2ff7",
+   "strada": "N24 (Francia)",
+   "testo": "incidente dalle 01:17 del 31 dicembre 2026 · 229 m a est di Maigris · Direzione Lorient (da Rennes)",
+   "tipo": "incidente",
+   "quando": "2026-12-31T01:17:16.223+01:00",
+   "corsie": "",
+   "inizio": "2026-12-31T01:17:14.586000+01:00",
+   "fine": "",
+   "lat": 47.92296,
+   "lon": -2.67638,
+   "paese": "Francia"
+  },
+  {
+   "id": "e27acd51add9a479",
+   "strada": "A86 (Francia)",
+   "testo": "incidente dalle 01:19 del 31 dicembre 2026 · Su 0 m · 1693 m a sud di Fontenay centro - Le Perreux · Direzione Rueil-Malmaison (da Versailles)",
+   "tipo": "incidente",
+   "quando": "2026-12-31T01:20:03.173+01:00",
+   "corsie": "",
+   "inizio": "2026-12-31T01:19:15+01:00",
+   "fine": "",
+   "lat": 48.83669,
+   "lon": 2.49425,
    "paese": "Francia"
   }
  ]
