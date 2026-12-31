@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T19:05+00:00",
+ "aggiornato": "2026-12-31T19:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,84 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "bd2995c9144fe9dd",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 20:10 del 31 dicembre 2026 tra Svincolo Arezzo e Svincolo Monte San Savino in direzione Roma",
+   "tipo": "altro",
+   "quando": "2026-12-31T19:12:00Z",
+   "lat": 43.42591,
+   "lon": 11.95163,
+   "da": "Arezzo",
+   "lat2": 43.32558,
+   "lon2": 11.76204,
+   "a": "Monte San Savino",
+   "km": 22.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "ae435083d9bd9df1",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "veicolo fermo o in avaria dalle 20:09 del 31 dicembre 2026 tra Svincolo Lastra A Signa e Svincolo Ginestra Fiorentina in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2026-12-31T19:10:00Z",
+   "lat": 43.7694,
+   "lon": 11.1266,
+   "da": "Lastra A Signa",
+   "lat2": 43.71198,
+   "lon2": 11.05685,
+   "a": "Ginestra Fiorentina",
+   "km": 10.2,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "c68328d3cfec1e2c",
+   "strada": "SS47 Della Valsugana",
+   "testo": "mezzi spargisale in azione tra Incrocio Cittadella - SS53 Postumia e Incrocio Martincelli",
+   "tipo": "altro",
+   "quando": "2026-12-31T19:09:00Z",
+   "lat2": 45.98222,
+   "lon2": 11.67696,
+   "a": "Martincelli"
+  },
+  {
+   "id": "2ac61ea5dc1198f9",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "corsia chiusa causa veicolo in avaria a Incrocio Sp Per Collazzone in direzione Incrocio Ravenna",
+   "tipo": "chiusura",
+   "quando": "2026-12-31T19:07:00Z"
+  },
+  {
+   "id": "7029fbade42e2ea9",
+   "strada": "SS33 Del Sempione",
+   "testo": "traffico rallentato causa incidente a Incrocio Villadossola in direzione Incrocio Sempione/Svizzera",
+   "tipo": "incidente",
+   "quando": "2026-12-31T19:07:00Z",
+   "lat": 46.06969,
+   "lon": 8.27778,
+   "da": "Villadossola"
+  },
+  {
+   "id": "1fb367a04a7223b8",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "perdita di carico dalle 20:04 del 31 dicembre 2026 tra Svincolo Porto Sant Elpidio e Svincolo Fermo-Porto S.Giorgio in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2026-12-31T19:06:00Z",
+   "lat": 43.23204,
+   "lon": 13.76063,
+   "da": "Porto Sant Elpidio",
+   "lat2": 43.1576009,
+   "lon2": 13.8014971,
+   "a": "Fermo-Porto S.Giorgio",
+   "km": 10.7,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
   {
    "id": "bf70f240e7928fcf",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
@@ -164,33 +242,6 @@
    "testo": "mezzi spargisale in azione dalle 18:40 del 31 dicembre 2026 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
    "tipo": "altro",
    "quando": "2026-12-31T18:55:00Z"
-  },
-  {
-   "id": "a0331c0ae300f23a",
-   "strada": "A35 BreBeMi",
-   "testo": "ostacolo sulla strada tra Svincolo Travagliato Ovest e Svincolo Rovato in direzione Allacciamento A58",
-   "tipo": "altro",
-   "quando": "2026-12-31T18:55:00Z",
-   "lat": 45.53614,
-   "lon": 10.06751,
-   "da": "Travagliato Ovest",
-   "lat2": 45.57748,
-   "lon2": 10.00474,
-   "a": "Rovato",
-   "km": 8.1,
-   "dirlat": 42.8530813,
-   "dirlon": 13.7242378,
-   "dir": "Allacciamento A58"
-  },
-  {
-   "id": "7029fbade42e2ea9",
-   "strada": "SS33 Del Sempione",
-   "testo": "traffico rallentato causa incidente a Incrocio Villadossola in direzione Incrocio Sempione/Svizzera",
-   "tipo": "incidente",
-   "quando": "2026-12-31T18:51:00Z",
-   "lat": 46.06969,
-   "lon": 8.27778,
-   "da": "Villadossola"
   },
   {
    "id": "6c2abb5accbea727",
@@ -1088,55 +1139,6 @@
    "lon2": 7.3120816,
    "a": "Variney - SS27",
    "indicativo": true
-  },
-  {
-   "id": "94d725b0fda3b769",
-   "strada": "A24 Roma-Teramo",
-   "testo": "vento forte dalle 08:31 del 31 dicembre 2026 tra Svincolo Vicovaro-Mandela e Svincolo S.G.C. per Giulianova",
-   "tipo": "meteo",
-   "quando": "2026-12-31T14:48:00Z",
-   "lat": 42.01929,
-   "lon": 12.9174,
-   "da": "Vicovaro-Mandela"
-  },
-  {
-   "id": "3a4f53d0a2659127",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "perdita di carico dalle 15:32 del 31 dicembre 2026 tra Svincolo Pozzuoli-Via Campana e Svincolo Pozzuoli-Via Campana in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-12-31T14:46:00Z",
-   "lat": 40.83934,
-   "lon": 14.11447,
-   "da": "Pozzuoli-Via Campana",
-   "lat2": 40.83934,
-   "lon2": 14.11447,
-   "a": "Pozzuoli-Via Campana",
-   "km": 0.0,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
-  },
-  {
-   "id": "cde5dce28ada8b2f",
-   "strada": "SS1 Via Aurelia",
-   "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 7 alle 18:00 del 15 gennaio 2027 tra Incrocio Grosseto - SS223 Di Paganico e Incrocio Grosseto Est/Incrocio SS322 Delle Collacchie in direzione Incrocio Grosseto Est/Incrocio SS322 Delle Collacchie",
-   "tipo": "lavori",
-   "quando": "2026-12-31T14:43:00Z"
-  },
-  {
-   "id": "ce2d720243592c8a",
-   "strada": "SP101 Traversa Valle di Cembra",
-   "testo": "senso unico alternato causa lavori dalle 00:00 del 13 ottobre 2026 alle 23:59 del 30 aprile 2027 tra Ponte dell Amicizia e Strada Provinciale 71 Fersina - Avisio",
-   "tipo": "lavori",
-   "quando": "2026-12-31T14:33:00Z",
-   "lat": 46.1827696,
-   "lon": 11.2467152,
-   "da": "Ponte dell Amicizia",
-   "lat2": 46.1030559,
-   "lon2": 11.2070696,
-   "a": "Strada Provinciale 71 Fersina - Avisio",
-   "indicativo": true,
-   "km": 11.3
   },
   {
    "id": "aspi557381",
