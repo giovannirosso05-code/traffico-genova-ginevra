@@ -1,35 +1,151 @@
 {
- "aggiornato": "2026-12-31T06:05+00:00",
+ "aggiornato": "2026-12-31T06:20+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (221 cantieri)",
+  "Autostrade (cantieri)": "ok (220 cantieri)",
   "Francia": "ok (238 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "cc38fb3f51e3af4f",
-   "strada": "SS3 Via Flaminia",
-   "testo": "corsia chiusa causa lavori tra 4,428 km dopo Incrocio Pontericcioli - SS452 Della Contessa e 4,564 km prima di Incrocio Cagli in direzione Incrocio Fano - SS16 Adriatica",
-   "tipo": "chiusura",
-   "quando": "2026-12-31T06:05:00Z",
-   "lat2": 43.55242,
-   "lon2": 12.64354,
-   "a": "Cagli",
-   "dirlat": 42.262098,
-   "dirlon": 14.5002315,
-   "dir": "SS16 Adriatica"
+   "id": "57560240bdc364ed",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "lavori di manutenzione tra 27,439 km dopo Incrocio Fiumefreddo Bruzio e 544 m prima di Incrocio Cartolano P. - SS18 Racc",
+   "tipo": "lavori",
+   "quando": "2026-12-31T06:19:00Z"
   },
   {
-   "id": "e8d4c3f07e7da909",
-   "strada": "SS18 Tirrena Inferiore",
-   "testo": "corsia chiusa causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "id": "3f226886d04fef8e",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "incidente a Svincolo Cosenza Nord in direzione Svincolo A2 Raccordo di Reggio Calabria",
+   "tipo": "incidente",
+   "quando": "2026-12-31T06:19:00Z",
+   "lat": 39.35503,
+   "lon": 16.23353,
+   "da": "Cosenza Nord"
+  },
+  {
+   "id": "be71d0390411265d",
+   "strada": "Roma Via Collatina",
+   "testo": "incidente traffico rallentato a Via di Tor Sapienza",
+   "tipo": "incidente",
+   "quando": "2026-12-31T06:18:00Z"
+  },
+  {
+   "id": "a739f98e6adde02f",
+   "strada": "A1 Milano-Bologna",
+   "testo": "personale su strada causa lavori dalle 07:15 alle 08:00 del 31 dicembre 2026 tra Svincolo Modena Nord e Svincolo Modena Sud in direzione Bologna",
+   "tipo": "lavori",
+   "quando": "2026-12-31T06:17:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "lat2": 44.57894,
+   "lon2": 10.98035,
+   "a": "Modena Sud",
+   "km": 15.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "284e7736d33f2376",
+   "strada": "Tangenziale Est (RM)",
+   "testo": "incidente, strada chiusa, galleria chiusa a Incrocio Uscita A24 in direzione Incrocio Piazzale degli Eroi",
    "tipo": "chiusura",
-   "quando": "2026-12-31T06:05:00Z",
-   "lat": 39.94201,
-   "lon": 15.76738,
-   "da": "Maratea"
+   "quando": "2026-12-31T06:16:00Z"
+  },
+  {
+   "id": "e558f8ce4f4d46ad",
+   "strada": "A13 Bologna-Padova",
+   "testo": "incidente dalle 06:12 del 31 dicembre 2026 tra Svincolo Monselice e Svincolo Terme Euganee in direzione Padova",
+   "tipo": "incidente",
+   "quando": "2026-12-31T06:15:00Z",
+   "lat": 45.23592,
+   "lon": 11.77464,
+   "da": "Monselice",
+   "lat2": 45.28979,
+   "lon2": 11.80101,
+   "a": "Terme Euganee",
+   "km": 7.6,
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "667e58a3ed126f54",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "pioggia dalle 23:06 del 30 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento Salerno - Raccordo Salerno-Avellino",
+   "tipo": "meteo",
+   "quando": "2026-12-31T06:14:00Z",
+   "lat2": 40.7810263,
+   "lon2": 14.7818498,
+   "a": "Salerno - Raccordo Salerno-Avellino",
+   "indicativo": true
+  },
+  {
+   "id": "b1082cdafae916f5",
+   "strada": "SS25 Del Moncenisio",
+   "testo": "neve tra 1,933 km dopo Incrocio Susa e Incrocio Colle Di Moncenisio/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2026-12-31T06:07:00Z",
+   "lat": 45.13601,
+   "lon": 7.09242,
+   "da": "Susa"
+  },
+  {
+   "id": "8328e1facdc3c7a7",
+   "strada": "SS38 Dello Stelvio",
+   "testo": "neve tra 2,668 km dopo Incrocio Sondalo e 306 m prima di Incrocio Passo Dello Stelvio",
+   "tipo": "meteo",
+   "quando": "2026-12-31T06:07:00Z",
+   "lat": 46.32786,
+   "lon": 10.34107,
+   "da": "Sondalo",
+   "lat2": 46.5286176,
+   "lon2": 10.4532056,
+   "a": "Passo Dello Stelvio",
+   "indicativo": true,
+   "km": 28.7
+  },
+  {
+   "id": "fd3da9f41134579d",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 1,048 km dopo Incrocio Sella Fadaldo - SS422 Diramazione Alpago E Cansiglio e 113 m prima di Incrocio Ponte Nelle Alpi - SS50 Grappa E Passo Rolle",
+   "tipo": "altro",
+   "quando": "2026-12-31T06:07:00Z"
+  },
+  {
+   "id": "bc66a947e2b6363e",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "mezzi spargisale in azione tra 950 m dopo Incrocio Sonico e Incrocio Passo Del Tonale",
+   "tipo": "altro",
+   "quando": "2026-12-31T06:07:00Z"
+  },
+  {
+   "id": "adc218498eaecce1",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "vento forte dalle 07:05 del 31 dicembre 2026 tra Svincolo Forli e Svincolo Cattolica",
+   "tipo": "meteo",
+   "quando": "2026-12-31T06:06:00Z",
+   "lat": 44.2508,
+   "lon": 12.09554,
+   "da": "Forli",
+   "lat2": 43.95238,
+   "lon2": 12.72535,
+   "a": "Cattolica",
+   "km": 72.3
+  },
+  {
+   "id": "0da7e3bf6e809264",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "pedoni dalle 07:06 del 31 dicembre 2026 a Svincolo Sesto Calende-Vergiate",
+   "tipo": "altro",
+   "quando": "2026-12-31T06:06:00Z",
+   "lat": 45.71817,
+   "lon": 8.66785,
+   "da": "Sesto Calende-Vergiate"
   },
   {
    "id": "91dc162a4b1fbf54",
@@ -107,37 +223,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "460c2d3ccac48ea9",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "pedoni dalle 06:57 del 31 dicembre 2026 tra Svincolo 2 Bologna Centro-Bo Borgo Panigale e Svincolo 1 Bologna Casalecchio in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-31T05:58:00Z",
-   "lat2": 44.4883922,
-   "lon2": 11.2946119,
-   "a": "1 Bologna Casalecchio",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "dcd277a283d19a69",
-   "strada": "A1 Roma-Napoli",
-   "testo": "personale su strada causa rimozione ostacolo dalle 06:52 del 31 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Valmontone in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-31T05:52:00Z",
-   "lat": 41.80258,
-   "lon": 12.82107,
-   "da": "Roma Sud",
-   "lat2": 41.76583,
-   "lon2": 12.92644,
-   "a": "Valmontone",
-   "km": 11.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "2b5233da9b140eed",
    "strada": "A14 Pescara-Bari",
    "testo": "vento forte dalle 06:50 del 31 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Svincolo Ortona",
@@ -151,19 +236,6 @@
    "a": "Ortona",
    "indicativo": true,
    "km": 35.9
-  },
-  {
-   "id": "9f22c4280aae7b59",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "veicolo fermo o in avaria dalle 06:49 del 31 dicembre 2026 a Svincolo Empoli Ovest in direzione da Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-31T05:50:00Z",
-   "lat": 43.70695,
-   "lon": 10.89284,
-   "da": "Empoli Ovest",
-   "dirlat": 41.9271375,
-   "dirlon": 12.7340204,
-   "dir": "da Firenze"
   },
   {
    "id": "8e2eb1b7e7e53ac0",
@@ -214,23 +286,6 @@
    "indicativo": true
   },
   {
-   "id": "e558f8ce4f4d46ad",
-   "strada": "A13 Bologna-Padova",
-   "testo": "incidente dalle 06:12 del 31 dicembre 2026 tra Svincolo Monselice e Svincolo Terme Euganee in direzione Padova",
-   "tipo": "incidente",
-   "quando": "2026-12-31T05:30:00Z",
-   "lat": 45.23592,
-   "lon": 11.77464,
-   "da": "Monselice",
-   "lat2": 45.28979,
-   "lon2": 11.80101,
-   "a": "Terme Euganee",
-   "km": 7.6,
-   "dirlat": 45.391408,
-   "dirlon": 11.8058487,
-   "dir": "Padova"
-  },
-  {
    "id": "fbdd002d1bf4e9b5",
    "strada": "A24 Tratto Urbano",
    "testo": "code causa viabilità esterna non riceve dalle 06:28 del 31 dicembre 2026 tra Svincolo Portonaccio - Galla Placidia e Svincolo Tangenziale Est in direzione tangenziale Est",
@@ -259,23 +314,6 @@
    "dirlat": 43.4714722,
    "dirlon": 10.6797912,
    "dir": "Pisa"
-  },
-  {
-   "id": "e86347c24e96d83c",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "veicolo fermo o in avaria dalle 06:22 del 31 dicembre 2026 tra Svincolo Udine Nord e Svincolo Gemona-Osoppo in direzione Tarvisio",
-   "tipo": "altro",
-   "quando": "2026-12-31T05:23:00Z",
-   "lat": 46.11451,
-   "lon": 13.20508,
-   "da": "Udine Nord",
-   "lat2": 46.25239,
-   "lon2": 13.10112,
-   "a": "Gemona-Osoppo",
-   "km": 20.8,
-   "dirlat": 46.5052624,
-   "dirlon": 13.5783734,
-   "dir": "Tarvisio"
   },
   {
    "id": "a42bcf8709c294d1",
@@ -351,16 +389,6 @@
    "lon": 9.331658,
    "da": "Civate",
    "indicativo": true
-  },
-  {
-   "id": "77e76082e06b22ff",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "incidente dalle 05:35 del 31 dicembre 2026 a Barriera Napoli Est",
-   "tipo": "incidente",
-   "quando": "2026-12-31T05:01:00Z",
-   "lat": 40.91634,
-   "lon": 14.47086,
-   "da": "Napoli Est"
   },
   {
    "id": "c17e7bb471f6fa9c",
@@ -489,17 +517,6 @@
    "km": 43.8
   },
   {
-   "id": "44d3699411e80815",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "pioggia dalle 23:06 del 30 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Barriera Di Salerno M.S.Severino",
-   "tipo": "meteo",
-   "quando": "2026-12-31T04:30:00Z",
-   "lat2": 40.0890661,
-   "lon2": 15.3462762,
-   "a": "Salerno M.S.Severino",
-   "indicativo": true
-  },
-  {
    "id": "a5f4ecc2c4f2bdb2",
    "strada": "SS42 Del Tonale E Della Mendola",
    "testo": "mezzi spargisale in azione tra 2,208 km dopo Incrocio Vezza D oglio e 846 m prima di Incrocio Passo Del Tonale",
@@ -560,13 +577,6 @@
    "testo": "divieto di circolazione dei mezzi pesanti causa neve dalle 04:52 del 31 dicembre 2026 alle 23:59 del 28 febbraio 2027 a Incrocio Sempione/Svizzera in direzione Incrocio Sempione/Svizzera",
    "tipo": "meteo",
    "quando": "2026-12-31T03:58:00Z"
-  },
-  {
-   "id": "f7eb4682050637c9",
-   "strada": "SS598 Di Fondo Valle D agri",
-   "testo": "mezzi spargisale in azione tra 6,7 km dopo Incrocio Atena Lucana A3 Sa-Rc - SS95 Di Brienza e 5,569 km prima di Incrocio Madonna Grumentina - SS103 Di Val D agri",
-   "tipo": "altro",
-   "quando": "2026-12-31T03:49:00Z"
   },
   {
    "id": "418007847016a984",
@@ -892,23 +902,6 @@
    "a": "Deiva Marina"
   },
   {
-   "id": "06711503162f5269",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 23:21 del 30 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Ponzano Romano-Soratte in direzione Roma",
-   "tipo": "altro",
-   "quando": "2026-12-30T22:22:00Z",
-   "lat": 42.38209,
-   "lon": 12.47111,
-   "da": "Magliano Sabina",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 16.0,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "d671e6d7faa4f18f",
    "strada": "A7 Milano-Genova",
    "testo": "pioggia dalle 04:23 del 30 dicembre 2026 tra Svincolo Serravalle Scrivia e Svincolo Genova",
@@ -1085,30 +1078,6 @@
    "testo": "senso unico alternato causa lavori dalle 07:00 del 24 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio Passo Mirabella - SS90 Delle Puglie e Incrocio Borgo L.Taverne - SS425 Di S. A. Dei Lombardi",
    "tipo": "lavori",
    "quando": "2026-12-30T19:00:00Z"
-  },
-  {
-   "id": "0b320864690efcb8",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "prevista neve tra Barriera Di Salbertrand e Svincolo Bardonecchia",
-   "tipo": "meteo",
-   "quando": "2026-12-30T18:59:00Z",
-   "lat": 45.05814,
-   "lon": 6.86636,
-   "da": "Salbertrand",
-   "lat2": 45.07792,
-   "lon2": 6.71314,
-   "a": "Bardonecchia",
-   "km": 14.7
-  },
-  {
-   "id": "82257e4721ce8d71",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "pioggia tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "meteo",
-   "quando": "2026-12-30T18:54:00Z",
-   "lat": 45.34132,
-   "lon": 9.32065,
-   "da": "Tangenziale Est Di Milano"
   },
   {
    "id": "aspi557381",
@@ -5011,27 +4980,6 @@
    "lat2": 44.3694373187283,
    "lon2": 11.8445270864433,
    "km": 2.0
-  },
-  {
-   "id": "aspi561566",
-   "strada": "A11 Firenze-Pisa Nord (Autostrade)",
-   "testo": "cantiere tra Allac. A12 Genova-Rosignano - Allacciamento A11 A12 (dal km 77.9 al km 76.8) in direzione Firenze: corsia unica (ripristino a seguito incidente), limite 60 km/h · dal 31/12 06:00 al 31/12 15:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-31T05:00+00:00",
-   "fine": "2026-12-31T14:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 43.8025925561475,
-   "lon": 10.3675564222913,
-   "da": "Allac. A12 Genova-Rosignano - Allacciamento A11 A12",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 43.8069635911571,
-   "lon2": 10.3744949004005,
-   "km": 1.1,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "aspi1001166",
