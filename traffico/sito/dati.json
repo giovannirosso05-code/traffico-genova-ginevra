@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T05:33+00:00",
+ "aggiornato": "2026-12-31T05:48+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,68 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "8e2eb1b7e7e53ac0",
+   "strada": "A6 Torino-Savona",
+   "testo": "nebbia tra Svincolo Ceva e Svincolo Millesimo",
+   "tipo": "meteo",
+   "quando": "2026-12-31T05:46:00Z",
+   "lat": 44.37298,
+   "lon": 8.04001,
+   "da": "Ceva",
+   "lat2": 44.3651,
+   "lon2": 8.19741,
+   "a": "Millesimo",
+   "km": 15.1
+  },
+  {
+   "id": "83cf714d83438bcd",
+   "strada": "A25 Torano-Pescara",
+   "testo": "vento forte dalle 06:37 del 31 dicembre 2026 tra Svincolo Sulmona-Pratola Peligna e Allacciamento A14 Bologna-Taranto",
+   "tipo": "meteo",
+   "quando": "2026-12-31T05:38:00Z",
+   "lat": 42.10791,
+   "lon": 13.86504,
+   "da": "Sulmona-Pratola Peligna"
+  },
+  {
+   "id": "f0d45dead611ede1",
+   "strada": "A5 Raccordo A4",
+   "testo": "incidente causa imprecisate a Svincolo Albiano in direzione Allacciamento A5 Torino-Courmayeur",
+   "tipo": "incidente",
+   "quando": "2026-12-31T05:36:00Z",
+   "lat": 45.42316,
+   "lon": 7.94813,
+   "da": "Albiano",
+   "dirlat": 45.8316548,
+   "dirlon": 6.9461565,
+   "dir": "Courmayeur"
+  },
+  {
+   "id": "fcea47a9e755b20a",
+   "strada": "R39 Raccordo Per Il Gran San Bernardo",
+   "testo": "neve tra Svincolo Aosta Est A5 - SS26 e Svincolo Variney - SS27",
+   "tipo": "meteo",
+   "quando": "2026-12-31T05:35:00Z",
+   "lat2": 45.7645991,
+   "lon2": 7.3120816,
+   "a": "Variney - SS27",
+   "indicativo": true
+  },
+  {
+   "id": "2f0916bb1d7cdc5a",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "pedoni dalle 06:32 del 31 dicembre 2026 tra Svincolo 8 Fiera-Via Michelino e Svincolo 7 Bis Per Ferrara in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-31T05:33:00Z",
+   "lat2": 44.794613,
+   "lon2": 11.560734,
+   "a": "7 Bis Per Ferrara",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "e558f8ce4f4d46ad",
    "strada": "A13 Bologna-Padova",
@@ -103,16 +165,6 @@
    "a": "Trana",
    "indicativo": true,
    "km": 7.4
-  },
-  {
-   "id": "52b4a9ab4c936f16",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "pedoni dalle 06:14 del 31 dicembre 2026 a Svincolo Sesto Calende-Vergiate",
-   "tipo": "altro",
-   "quando": "2026-12-31T05:15:00Z",
-   "lat": 45.71817,
-   "lon": 8.66785,
-   "da": "Sesto Calende-Vergiate"
   },
   {
    "id": "5dbac15dacf5529e",
@@ -337,24 +389,6 @@
    "lat2": 40.94849,
    "lon2": 14.83345,
    "a": "Avellino Est"
-  },
-  {
-   "id": "1b8b4eda81b31d0a",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "incidente dalle 04:53 del 31 dicembre 2026 tra Svincolo Gravellona Toce-SS34 Lago Maggiore e Svincolo Baveno in direzione Genova Voltri",
-   "tipo": "incidente",
-   "quando": "2026-12-31T04:26:00Z",
-   "lat": 45.9340701,
-   "lon": 8.4404364,
-   "da": "Gravellona Toce-SS34 Lago Maggiore",
-   "lat2": 45.91456,
-   "lon2": 8.48516,
-   "a": "Baveno",
-   "indicativo": true,
-   "km": 4.9,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "2dd35868d07b6576",
@@ -1046,37 +1080,6 @@
    "testo": "senso unico alternato causa lavori dalle 08:00 del 11 alle 18:00 del 30 gennaio 2027 a Incrocio Alessandria - SS10 Padana Inferiore",
    "tipo": "lavori",
    "quando": "2026-12-30T17:39:00Z"
-  },
-  {
-   "id": "f259b37be84f5123",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "mancanza di carburante a Area di servizio San Benedetto in direzione Parma",
-   "tipo": "altro",
-   "quando": "2026-12-30T17:01:00Z",
-   "lat": 39.23353,
-   "lon": 9.13168,
-   "da": "San Benedetto",
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
-  },
-  {
-   "id": "a55e8b3bc793785c",
-   "strada": "SS629 Del Lago Di Monate",
-   "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 4 alle 18:00 del 31 gennaio 2027 a Incrocio Malgesso in direzione Incrocio Gemonio",
-   "tipo": "lavori",
-   "quando": "2026-12-30T16:23:00Z",
-   "lat": 45.828215,
-   "lon": 8.6794636,
-   "da": "Malgesso",
-   "indicativo": true
-  },
-  {
-   "id": "c7f6635355334f10",
-   "strada": "Roma Viale Goethe",
-   "testo": "corsa podistica dalle 09:30 alle 12:00 del 9 gennaio 2027 a Viale Goethe",
-   "tipo": "altro",
-   "quando": "2026-12-30T16:19:00Z"
   },
   {
    "id": "aspi557381",
