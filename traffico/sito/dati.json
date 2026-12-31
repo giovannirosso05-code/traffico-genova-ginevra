@@ -1,13 +1,179 @@
 {
- "aggiornato": "2026-12-31T00:32+00:00",
+ "aggiornato": "2026-12-31T00:47+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (244 cantieri)",
+  "Autostrade (cantieri)": "ok (242 cantieri)",
   "Francia": "ok (233 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "2dde0034bd637b10",
+   "strada": "A6 Torino-Savona",
+   "testo": "pioggia tra Svincolo Altare e Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia",
+   "tipo": "meteo",
+   "quando": "2026-12-31T00:44:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare"
+  },
+  {
+   "id": "30fa4ae925ee60aa",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "lavori tra 5,3 km prima di Barriera Di Aosta Monte Bianco e 1,1 km dopo Svincolo Nus in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-31T00:43:00Z",
+   "lat": 45.73938,
+   "lon": 7.38877,
+   "da": "Aosta Monte Bianco",
+   "lat2": 45.74156,
+   "lon2": 7.47786,
+   "a": "Nus",
+   "km": 8.3,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "4dcb9fe1af783e57",
+   "strada": "SS212 Della Val Fortore",
+   "testo": "mezzi spargisale in azione tra Incrocio Jelsi - SS645 e Incrocio S.Elia A Pianisi",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:43:00Z",
+   "lat2": 41.6696725,
+   "lon2": 14.8442845,
+   "a": "S.Elia A Pianisi",
+   "indicativo": true
+  },
+  {
+   "id": "de4a40daa0104e9e",
+   "strada": "SS212 Della Val Fortore",
+   "testo": "mezzi spargisale in azione tra 1,644 km dopo Incrocio Valico Sella Canala e Incrocio SS645 Fondo Valle Tappino",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:43:00Z"
+  },
+  {
+   "id": "2743c47d64fd60bc",
+   "strada": "A13 Bologna-Padova",
+   "testo": "pioggia dalle 01:42 del 31 dicembre 2026 tra Svincolo Ferrara Nord e Svincolo Occhiobello",
+   "tipo": "meteo",
+   "quando": "2026-12-31T00:42:00Z",
+   "lat": 44.86831,
+   "lon": 11.56993,
+   "da": "Ferrara Nord",
+   "lat2": 44.92331,
+   "lon2": 11.59147,
+   "a": "Occhiobello",
+   "km": 7.6
+  },
+  {
+   "id": "8d42f6c766b552bb",
+   "strada": "A1 Milano-Bologna",
+   "testo": "pioggia dalle 00:58 del 31 dicembre 2026 tra Svincolo Parma e Allacciamento A22 Modena-Brennero",
+   "tipo": "meteo",
+   "quando": "2026-12-31T00:42:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma"
+  },
+  {
+   "id": "5b4058cf6c8e9920",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "perdita di carico causa perdita accidentale dalle 01:41 del 31 dicembre 2026 tra Svincolo Montecatini e Svincolo Pistoia in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:42:00Z",
+   "lat": 43.87653,
+   "lon": 10.79764,
+   "da": "Montecatini",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 12.3,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "5f630833f8fe2a04",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 01:41 del 31 dicembre 2026 tra Svincolo Chiesina Uzzanese e Svincolo Pistoia in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:42:00Z",
+   "lat": 43.84222,
+   "lon": 10.71857,
+   "da": "Chiesina Uzzanese",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 21.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "0de17bfe9b3332a7",
+   "strada": "SS260 Picente",
+   "testo": "mezzi spargisale in azione tra Incrocio Cermone - SS80 Del Gran Sasso D italia e 5,307 km prima di Incrocio Configno",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:35:00Z",
+   "lat": 42.4050829,
+   "lon": 13.3104252,
+   "da": "Cermone - SS80 Del Gran Sasso D italia",
+   "lat2": 42.6168934,
+   "lon2": 13.2579607,
+   "a": "Configno",
+   "indicativo": true,
+   "km": 28.7
+  },
+  {
+   "id": "9c35643dd67b89f3",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 13,503 km dopo Incrocio S.Vito - SS87 Var Ovest Di Campobasso e Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:35:00Z"
+  },
+  {
+   "id": "dbca10c17b2c54d0",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 01:34 del 31 dicembre 2026 tra Svincolo Scafati e Svincolo Castellammare Di Stabia in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:35:00Z",
+   "lat": 40.74947,
+   "lon": 14.55344,
+   "da": "Scafati",
+   "lat2": 40.74111,
+   "lon2": 14.48306,
+   "a": "Castellammare Di Stabia",
+   "km": 7.2,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "165e52de59f74b87",
+   "strada": "SS16 Adriatica",
+   "testo": "mezzi spargisale in azione tra 453 m dopo Incrocio Termoli - SS87 Sannitica e 1,537 km prima di Incrocio Campomarino - SS16 Ter Adriatica",
+   "tipo": "altro",
+   "quando": "2026-12-31T00:33:00Z"
+  },
+  {
+   "id": "8b7abffbcf9ffead",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "personale su strada causa lavori dalle 01:31 alle 02:15 del 31 dicembre 2026 tra Svincolo Celle Ligure e Svincolo Varazze in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2026-12-31T00:32:00Z",
+   "lat": 44.34923,
+   "lon": 8.55365,
+   "da": "Celle Ligure",
+   "lat2": 44.36659,
+   "lon2": 8.60075,
+   "a": "Varazze",
+   "km": 5.1,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
   {
    "id": "8aed530cfd3840f3",
    "strada": "SS27 Del Gran San Bernardo",
@@ -189,23 +355,6 @@
    "quando": "2026-12-31T00:09:00Z"
   },
   {
-   "id": "c2d828af0cae7a04",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicoli scortati per maltempo causa veicolo fermo o in avaria dalle 01:06 del 31 dicembre 2026 tra Svincolo Arezzo e Svincolo Valdarno in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-31T00:07:00Z",
-   "lat": 43.42591,
-   "lon": 11.95163,
-   "da": "Arezzo",
-   "lat2": 43.54707,
-   "lon2": 11.55982,
-   "a": "Valdarno",
-   "km": 41.2,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "c07236144f7f206d",
    "strada": "SS17ter Ter Dell appennino Abruzzese",
    "testo": "mezzi spargisale in azione tra Incrocio Bazzano - SS17 Dell appennino Abruzzese e Incrocio S.Veronica - SS17 Bis",
@@ -265,20 +414,6 @@
    "lat2": 42.2422111,
    "lon2": 13.7370477,
    "a": "Navelli - SS153 Della Valle Del Tirino"
-  },
-  {
-   "id": "77eda3b02f017ac0",
-   "strada": "A1 Milano-Bologna",
-   "testo": "pioggia dalle 00:58 del 31 dicembre 2026 tra Svincolo Terre di Canossa - Campegine e Svincolo Reggio Emilia",
-   "tipo": "meteo",
-   "quando": "2026-12-30T23:59:00Z",
-   "lat": 44.78276,
-   "lon": 10.48831,
-   "da": "Terre di Canossa - Campegine",
-   "lat2": 44.72938,
-   "lon2": 10.62759,
-   "a": "Reggio Emilia",
-   "km": 15.0
   },
   {
    "id": "3daff5e494e1d4bf",
@@ -391,24 +526,6 @@
    "quando": "2026-12-30T23:43:00Z"
   },
   {
-   "id": "0fb3c4f8df72fdbf",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa lavori dalle 00:40 del 31 dicembre 2026 tra Barriera Di Salerno M.S.Severino e Svincolo Castel S. Giorgio in direzione Caserta",
-   "tipo": "lavori",
-   "quando": "2026-12-30T23:42:00Z",
-   "lat": 40.0890661,
-   "lon": 15.3462762,
-   "da": "Salerno M.S.Severino",
-   "lat2": 40.7844003,
-   "lon2": 14.6993869,
-   "a": "Castel S. Giorgio",
-   "indicativo": true,
-   "km": 113.7,
-   "dirlat": 41.2035193,
-   "dirlon": 14.1168624,
-   "dir": "Caserta"
-  },
-  {
    "id": "74b7161cbe17398b",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "neve dalle 01:37 del 31 dicembre 2026 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
@@ -462,23 +579,6 @@
    "lat": 45.56332,
    "lon": 7.81027,
    "da": "Quincinetto"
-  },
-  {
-   "id": "30fa4ae925ee60aa",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "lavori tra 5,3 km prima di Barriera Di Aosta Monte Bianco e 1,1 km dopo Svincolo Nus in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2026-12-30T23:36:00Z",
-   "lat": 45.73938,
-   "lon": 7.38877,
-   "da": "Aosta Monte Bianco",
-   "lat2": 45.74156,
-   "lon2": 7.47786,
-   "a": "Nus",
-   "km": 8.3,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "78709a6482835567",
@@ -806,19 +906,6 @@
    "km": 15.3
   },
   {
-   "id": "1a5f9912bd421d7b",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo in avaria a Svincolo Nus in direzione Torino",
-   "tipo": "altro",
-   "quando": "2026-12-30T22:46:00Z",
-   "lat": 45.74156,
-   "lon": 7.47786,
-   "da": "Nus",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "e17bb5e869e5e462",
    "strada": "SS78 Picena",
    "testo": "senso unico alternato causa lavori dalle 00:01 del 26 gennaio alle 23:59 del 31 dicembre 2026 tra Incrocio Sforzacosta - SS77 Della Val Di Chienti e Incrocio Valico Di Rustici",
@@ -1055,75 +1142,6 @@
    "lat2": 46.0740572,
    "lon2": 12.3397433,
    "a": "Fadalto-Lago Di S.Croce"
-  },
-  {
-   "id": "32eb9b63bed71491",
-   "strada": "A33 Asti - Cuneo",
-   "testo": "lavori a Svincolo Cherasco",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:45:00Z",
-   "lat": 44.66324,
-   "lon": 7.87805,
-   "da": "Cherasco"
-  },
-  {
-   "id": "af0623379260af96",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "pedoni dalle 20:39 del 30 dicembre 2026 a Barriera Di Napoli Est in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-30T19:40:00Z",
-   "lat": 40.91634,
-   "lon": 14.47086,
-   "da": "Napoli Est",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "ab6a880b915cc28d",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "chiusura nodo causa ripristino della sede stradale a Allacciamento A21 Torino-Piacenza-Brescia in direzione Brescia",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T19:26:00Z"
-  },
-  {
-   "id": "f6ec4c3771df00c7",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "chiusura nodo, ripristino della sede stradale a Allacciamento A21 Torino-Piacenza-Brescia in direzione Brescia",
-   "tipo": "chiusura",
-   "quando": "2026-12-30T19:25:00Z"
-  },
-  {
-   "id": "66f4f3bbad9ff634",
-   "strada": "SS425 Di S.Angelo Dei Lombardi",
-   "testo": "senso unico alternato causa lavori dalle 07:00 del 24 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio Fontana Retitto - SS400 Di Castelvetere e Incrocio B.Go Le Taverne - SS303 Del Formicoso",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:18:00Z"
-  },
-  {
-   "id": "d0f44d6fc2931948",
-   "strada": "SS401 Dell alto Ofanto E Del Vulture",
-   "testo": "senso unico alternato causa lavori dalle 07:30 del 27 aprile 2026 alle 17:30 del 30 giugno 2027 a Incrocio S.Andrea Di Conza - SS7 Appia",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:18:00Z"
-  },
-  {
-   "id": "05769c3ba12aa7b2",
-   "strada": "SS691 Fondo Valle Sele",
-   "testo": "senso unico alternato causa lavori dalle 07:30 del 27 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio A3 - Contursi Terme e Allacciamento SS7 - Lioni",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:16:00Z"
-  },
-  {
-   "id": "fab04f376280f55a",
-   "strada": "SS91 Della Valle Del Sele",
-   "testo": "senso unico alternato causa lavori dalle 07:30 del 27 aprile 2026 alle 17:30 del 30 giugno 2027 tra Incrocio SP10-Contursi e Incrocio Eboli - SS19 Delle Calabrie",
-   "tipo": "lavori",
-   "quando": "2026-12-30T19:15:00Z",
-   "lat2": 40.6046738,
-   "lon2": 15.0369578,
-   "a": "Eboli - SS19 Delle Calabrie",
-   "indicativo": true
   },
   {
    "id": "aspi557381",
@@ -5151,27 +5169,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi856063",
-   "strada": "A14 Bologna-Taranto (Autostrade)",
-   "testo": "cantiere tra Bologna San Lazzaro - Castel S.Pietro (dal km 30.9 al km 33.9) in direzione Taranto: riduzione a 2 corsie (ripristino a seguito incidente), limite 90 km/h · dal 30/12 21:00 al 31/12 05:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T20:00+00:00",
-   "fine": "2026-12-31T04:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.4551353989946,
-   "lon": 11.5283837192826,
-   "da": "Bologna San Lazzaro - Castel S.Pietro",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4430472640424,
-   "lon2": 11.5575414456328,
-   "km": 3.0,
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
-  {
    "id": "aspi558242",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Grottammare - Pedaso (dal km 301.1 al km 298.0) in direzione Autostrada Milano-Napoli: corsia unica (galleria altri interventi), limite 60 km/h · dal 30/12 22:00 al 31/12 05:00",
@@ -5314,27 +5311,6 @@
    "dirlat": 45.58182,
    "dirlon": 11.5079375,
    "dir": "Tangenziale"
-  },
-  {
-   "id": "aspi1014369",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Celle Ligure - Varazze (dal km 27.9 al km 27.5) in direzione Genova: riduzione a 2 corsie (galleria altri interventi), limite 90 km/h · dal 30/12 22:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T21:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.365763830394,
-   "lon": 8.59846540151294,
-   "da": "Celle Ligure - Varazze",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.3663693797045,
-   "lon2": 8.59996948852238,
-   "km": 0.4,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi82265",
