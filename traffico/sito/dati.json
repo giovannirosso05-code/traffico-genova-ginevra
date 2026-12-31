@@ -1,13 +1,54 @@
 {
- "aggiornato": "2026-12-31T01:47+00:00",
+ "aggiornato": "2026-12-31T02:02+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (237 cantieri)",
+  "Autostrade (cantieri)": "ok (236 cantieri)",
   "Francia": "ok (233 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "c755975583b11a36",
+   "strada": "Cerchia Dei Bastioni(MI)",
+   "testo": "personale su strada causa lavori dalle 02:56 alle 03:41 del 31 dicembre 2026 a Incrocio Viale Papiniano incrocio ZTL Piazza Sant Agostino",
+   "tipo": "lavori",
+   "quando": "2026-12-31T01:58:00Z"
+  },
+  {
+   "id": "c755975583b11a36",
+   "strada": "Cerchia Dei Bastioni(MI)",
+   "testo": "personale su strada causa lavori dalle 02:56 alle 03:41 del 31 dicembre 2026 a Incrocio Viale Papiniano incrocio ZTL Piazza Sant Agostino",
+   "tipo": "lavori",
+   "quando": "2026-12-31T01:58:00Z"
+  },
+  {
+   "id": "da40f6eef655ca8f",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa lavori dalle 02:55 del 31 dicembre 2026 tra Allacciamento A16 Napoli-Canosa e Allacciamento A1 Sud/Diramazione Capodichino in direzione Napoli",
+   "tipo": "lavori",
+   "quando": "2026-12-31T01:57:00Z"
+  },
+  {
+   "id": "3d1003cb6126788e",
+   "strada": "SS51 Di Alemagna",
+   "testo": "neve tra 7,112 km dopo Incrocio S.Vito Di Cadore e 150 m prima di Incrocio Carbonin - SS48 Bis Delle Dolomiti",
+   "tipo": "meteo",
+   "quando": "2026-12-31T01:55:00Z"
+  },
+  {
+   "id": "5fd2c155ad0fff80",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 02:47 del 31 dicembre 2026 tra Svincolo Palma Campania e Allacciamento A16 Napoli-Canosa in direzione Caserta",
+   "tipo": "altro",
+   "quando": "2026-12-31T01:50:00Z",
+   "lat": 40.8455,
+   "lon": 14.54639,
+   "da": "Palma Campania",
+   "dirlat": 41.2035193,
+   "dirlon": 14.1168624,
+   "dir": "Caserta"
+  },
   {
    "id": "2ff7059c8f3849ea",
    "strada": "A13 Bologna-Padova",
@@ -71,19 +112,6 @@
    "dirlat": 43.7917623,
    "dirlon": 7.6033131,
    "dir": "Ventimiglia"
-  },
-  {
-   "id": "ee15a2878d22b20d",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "personale su strada causa lavori dalle 02:29 alle 03:14 del 31 dicembre 2026 tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Genova Pegli in direzione Genova",
-   "tipo": "lavori",
-   "quando": "2026-12-31T01:31:00Z",
-   "lat2": 44.42974,
-   "lon2": 8.8215,
-   "a": "Genova Pegli",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "ad6ad7382bcc44c9",
@@ -602,13 +630,6 @@
    "da": "Santena"
   },
   {
-   "id": "9404f8396e9e66af",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "veicolo in avaria in uscita a Allacciamento Interscambio Diramazione per Moncalieri in direzione Svincolo Santena - A21 Torino-Brescia",
-   "tipo": "altro",
-   "quando": "2026-12-30T23:47:00Z"
-  },
-  {
    "id": "f3eaa0e84bf219d8",
    "strada": "A55 Tangenziale Nord Di Torino",
    "testo": "pioggia tra Allacciamento Interconnessione Tangenziale Sud e Svincolo Settimo",
@@ -1064,40 +1085,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "514392ec48557ebe",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "perdita di carico dalle 23:00 del 30 dicembre 2026 tra Svincolo Gemona-Osoppo e Svincolo Udine Nord in direzione autostrada Torino-Trieste",
-   "tipo": "altro",
-   "quando": "2026-12-30T22:02:00Z",
-   "lat": 46.25239,
-   "lon": 13.10112,
-   "da": "Gemona-Osoppo",
-   "lat2": 46.11451,
-   "lon2": 13.20508,
-   "a": "Udine Nord",
-   "km": 20.8,
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
-   "id": "28ea4caaaec32d8b",
-   "strada": "SS26 Della Valle D aosta",
-   "testo": "neve tra 4,52 km dopo Incrocio Aosta e Incrocio Piccolo S.Bernardo/Confine Con La Francia",
-   "tipo": "meteo",
-   "quando": "2026-12-30T21:35:00Z",
-   "lat": 45.73952,
-   "lon": 7.38881,
-   "da": "Aosta"
-  },
-  {
-   "id": "14941143f08d872b",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "mezzi spargisale in azione dalle 22:33 del 30 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-30T21:34:00Z"
   },
   {
    "id": "aspi557381",
@@ -5204,27 +5191,6 @@
    "dirlat": 45.4641943,
    "dirlon": 9.1896346,
    "dir": "Milano"
-  },
-  {
-   "id": "aspi1014370",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Arenzano - Allac. A26 Ge Pra'-Gravellona T. (dal km 16.7 al km 15.5) in direzione Genova: riduzione a 2 corsie (galleria altri interventi), limite 90 km/h · dal 30/12 22:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T21:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.4162870428415,
-   "lon": 8.70694969266393,
-   "da": "Arenzano - Allac. A26 Ge Pra'-Gravellona T.",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.4182080777086,
-   "lon2": 8.71727995641025,
-   "km": 1.2,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "aspi756442",
