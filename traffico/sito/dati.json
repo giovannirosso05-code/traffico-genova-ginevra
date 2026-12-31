@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T20:58+00:00",
+ "aggiornato": "2026-12-31T21:13+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,93 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "ded39ab069adb782",
+   "strada": "A1 Milano-Bologna",
+   "testo": "traffico bloccato causa incidente dalle 22:10 del 31 dicembre 2026 tra Allacciamento Ramo Casalecchio e Allacciamento A14 Bologna Borgo Panigale in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-31T21:12:00Z",
+   "lat": 44.5106595,
+   "lon": 11.2761027,
+   "da": "Ramo Casalecchio",
+   "indicativo": true,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "1078bb53409a9cb8",
+   "strada": "A1 Milano-Bologna",
+   "testo": "perdita di carico causa incidente dalle 22:08 del 31 dicembre 2026 tra Allacciamento Ramo Casalecchio e Allacciamento A14 Bologna Borgo Panigale in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-31T21:10:00Z",
+   "lat": 44.5106595,
+   "lon": 11.2761027,
+   "da": "Ramo Casalecchio",
+   "indicativo": true,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "7ab2cc46a395fc2e",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "incidente a Incrocio SS75 Centrale Umbra in direzione Incrocio Ravenna",
+   "tipo": "incidente",
+   "quando": "2026-12-31T21:07:00Z"
+  },
+  {
+   "id": "a383dc8c1c614e76",
+   "strada": "A1 Milano-Bologna",
+   "testo": "incidente dalle 21:40 del 31 dicembre 2026 tra Allacciamento Ramo Casalecchio e Allacciamento A14 Bologna Borgo Panigale in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-31T21:06:00Z",
+   "lat": 44.5106595,
+   "lon": 11.2761027,
+   "da": "Ramo Casalecchio",
+   "indicativo": true,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "c74893e5923dcd9d",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "pioggia dalle 19:04 del 31 dicembre 2026 tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato",
+   "tipo": "meteo",
+   "quando": "2026-12-31T21:04:00Z",
+   "lat": 46.50919,
+   "lon": 13.32345,
+   "da": "Pontebba"
+  },
+  {
+   "id": "7b336c9b1563df79",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "nebbia dalle 22:00 del 31 dicembre 2026 tra Svincolo Udine Sud-Tangenziale e Svincolo Gemona-Osoppo",
+   "tipo": "meteo",
+   "quando": "2026-12-31T21:01:00Z",
+   "lat": 46.01351,
+   "lon": 13.22637,
+   "da": "Udine Sud-Tangenziale",
+   "lat2": 46.25239,
+   "lon2": 13.10112,
+   "a": "Gemona-Osoppo",
+   "km": 33.9
+  },
+  {
+   "id": "b072e74b06e50de3",
+   "strada": "A1 Milano-Bologna",
+   "testo": "code causa incidente dalle 21:59 del 31 dicembre 2026 tra Allacciamento Ramo Casalecchio e Allacciamento A14 Bologna Borgo Panigale in direzione Milano",
+   "tipo": "incidente",
+   "quando": "2026-12-31T21:00:00Z",
+   "lat": 44.5106595,
+   "lon": 11.2761027,
+   "da": "Ramo Casalecchio",
+   "indicativo": true,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
   {
    "id": "3cfad4b99cbb494f",
    "strada": "A26 Genova-Gravellona Toce",
@@ -25,20 +112,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "a383dc8c1c614e76",
-   "strada": "A1 Milano-Bologna",
-   "testo": "incidente dalle 21:40 del 31 dicembre 2026 tra Allacciamento Ramo Casalecchio e Allacciamento A14 Bologna Borgo Panigale in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-31T20:56:00Z",
-   "lat": 44.5106595,
-   "lon": 11.2761027,
-   "da": "Ramo Casalecchio",
-   "indicativo": true,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "8d891d1e5cb98ffd",
@@ -148,13 +221,6 @@
    "lat": 46.06969,
    "lon": 8.27778,
    "da": "Villadossola"
-  },
-  {
-   "id": "387a8f34d46da987",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "corsia chiusa causa incidente a Incrocio SS75 Centrale Umbra in direzione Incrocio Ravenna",
-   "tipo": "chiusura",
-   "quando": "2026-12-31T20:31:00Z"
   },
   {
    "id": "e3999df3c60d244a",
@@ -367,17 +433,6 @@
    "a": "Martincelli"
   },
   {
-   "id": "bf70f240e7928fcf",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "mezzi spargisale in azione tra 1,627 km dopo Incrocio Chiavenna - SS37 Del Maloja e 2,641 km prima di Incrocio Cimaganda",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:03:00Z",
-   "lat2": 46.371186,
-   "lon2": 9.3589541,
-   "a": "Cimaganda",
-   "indicativo": true
-  },
-  {
    "id": "0189771e9432900c",
    "strada": "SS523 Del Colle Di Cento Croci",
    "testo": "mezzi spargisale in azione tra 10,346 km dopo Incrocio Roccaprebalza e 13,881 km prima di Incrocio Passo Di Cento Croci",
@@ -401,13 +456,6 @@
    "lat": 45.72778,
    "lon": 8.51624,
    "da": "Arona"
-  },
-  {
-   "id": "70d487820ec370bd",
-   "strada": "SS37 Del Maloja",
-   "testo": "mezzi spargisale in azione tra Incrocio Chiavenna - SS36 Lago Di Como E Dello Spluga e 12 m prima di Incrocio Castasegna/Confine Con La Svizzera",
-   "tipo": "altro",
-   "quando": "2026-12-31T19:01:00Z"
   },
   {
    "id": "44d448e9a0534513",
@@ -1119,41 +1167,6 @@
    "lon": 6.7906727,
    "da": "Cesana Torinese",
    "indicativo": true
-  },
-  {
-   "id": "80fc398c7a4f5d36",
-   "strada": "T2-TRF SB. Traforo Del Gran S.Bernardo",
-   "testo": "neve tra Svincolo Cerisey - SS27 e Svincolo Inizio Traforo",
-   "tipo": "meteo",
-   "quando": "2026-12-31T12:21:00Z",
-   "lat": 45.818024,
-   "lon": 7.2342717,
-   "da": "Cerisey - SS27",
-   "indicativo": true
-  },
-  {
-   "id": "c5f8a8a90266ee7b",
-   "strada": "SS51 Di Alemagna",
-   "testo": "uscita chiusa causa lavori dalle 07:00 del 11 alle 17:00 del 15 gennaio 2027 a Incrocio Valle Di Cadore in direzione Incrocio Dobbiaco - SS49 Della Pusteria",
-   "tipo": "chiusura",
-   "quando": "2026-12-31T12:19:00Z"
-  },
-  {
-   "id": "e1dea4e57c5beb1a",
-   "strada": "A29 Palermo-Mazara Del Vallo",
-   "testo": "riduzione di carreggiata causa lavori dalle 18:00 del 31 dicembre 2026 alle 08:00 del 28 gennaio 2027 tra Svincolo Mazara Del Vallo e Svincolo Campobello Di Mazara in direzione Palermo",
-   "tipo": "lavori",
-   "quando": "2026-12-31T12:06:00Z",
-   "lat": 37.96383,
-   "lon": 12.91804,
-   "da": "Mazara Del Vallo",
-   "lat2": 37.65414,
-   "lon2": 12.7721,
-   "a": "Campobello Di Mazara",
-   "km": 44.1,
-   "dirlat": 38.1112268,
-   "dirlon": 13.3524434,
-   "dir": "Palermo"
   },
   {
    "id": "aspi557381",
