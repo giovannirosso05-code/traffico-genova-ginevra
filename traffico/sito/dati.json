@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T05:48+00:00",
+ "aggiornato": "2026-12-31T06:03+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,78 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "460c2d3ccac48ea9",
+   "strada": "TG-BO Tangenziale Di Bologna",
+   "testo": "pedoni dalle 06:57 del 31 dicembre 2026 tra Svincolo 2 Bologna Centro-Bo Borgo Panigale e Svincolo 1 Bologna Casalecchio in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-31T05:58:00Z",
+   "lat2": 44.4883922,
+   "lon2": 11.2946119,
+   "a": "1 Bologna Casalecchio",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "bfc200642d0c1c3d",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 06:56 del 31 dicembre 2026 a Svincolo San Vittore in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-31T05:57:00Z",
+   "lat": 41.43389,
+   "lon": 13.89468,
+   "da": "San Vittore",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "dcd277a283d19a69",
+   "strada": "A1 Roma-Napoli",
+   "testo": "personale su strada causa rimozione ostacolo dalle 06:52 del 31 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Valmontone in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2026-12-31T05:52:00Z",
+   "lat": 41.80258,
+   "lon": 12.82107,
+   "da": "Roma Sud",
+   "lat2": 41.76583,
+   "lon2": 12.92644,
+   "a": "Valmontone",
+   "km": 11.6,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "2b5233da9b140eed",
+   "strada": "A14 Pescara-Bari",
+   "testo": "vento forte dalle 06:50 del 31 dicembre 2026 tra Svincolo Pescara N. Citta S.Angelo e Svincolo Ortona",
+   "tipo": "meteo",
+   "quando": "2026-12-31T05:51:00Z",
+   "lat": 42.5237485,
+   "lon": 14.1328701,
+   "da": "Pescara N. Citta S.Angelo",
+   "lat2": 42.32894,
+   "lon2": 14.38399,
+   "a": "Ortona",
+   "indicativo": true,
+   "km": 35.9
+  },
+  {
+   "id": "9f22c4280aae7b59",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "veicolo fermo o in avaria dalle 06:49 del 31 dicembre 2026 a Svincolo Empoli Ovest in direzione da Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-31T05:50:00Z",
+   "lat": 43.70695,
+   "lon": 10.89284,
+   "da": "Empoli Ovest",
+   "dirlat": 41.9271375,
+   "dirlon": 12.7340204,
+   "dir": "da Firenze"
+  },
   {
    "id": "8e2eb1b7e7e53ac0",
    "strada": "A6 Torino-Savona",
@@ -57,20 +129,6 @@
    "indicativo": true
   },
   {
-   "id": "2f0916bb1d7cdc5a",
-   "strada": "TG-BO Tangenziale Di Bologna",
-   "testo": "pedoni dalle 06:32 del 31 dicembre 2026 tra Svincolo 8 Fiera-Via Michelino e Svincolo 7 Bis Per Ferrara in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-31T05:33:00Z",
-   "lat2": 44.794613,
-   "lon2": 11.560734,
-   "a": "7 Bis Per Ferrara",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "e558f8ce4f4d46ad",
    "strada": "A13 Bologna-Padova",
    "testo": "incidente dalle 06:12 del 31 dicembre 2026 tra Svincolo Monselice e Svincolo Terme Euganee in direzione Padova",
@@ -99,23 +157,6 @@
    "dirlat": 45.5801845,
    "dirlon": 11.5096396,
    "dir": "tangenziale"
-  },
-  {
-   "id": "6619d1e2f61ec4df",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "pedoni dalle 06:26 del 31 dicembre 2026 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2026-12-31T05:27:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
   },
   {
    "id": "6bc475a6b469a868",
@@ -1045,16 +1086,6 @@
    "km": 93.7
   },
   {
-   "id": "822d3908dd38fcf6",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "pioggia dalle 18:47 del 30 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Lago di Como",
-   "tipo": "meteo",
-   "quando": "2026-12-30T17:49:00Z",
-   "lat2": 45.83922,
-   "lon2": 9.04488,
-   "a": "Lago di Como"
-  },
-  {
    "id": "d45ee96938ad77d1",
    "strada": "A8 Diramazione Per Gallarate-Gattico",
    "testo": "pioggia dalle 18:47 del 30 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
@@ -1063,23 +1094,6 @@
    "lat2": 45.70075,
    "lon2": 8.60839,
    "a": "Castelletto Ticino"
-  },
-  {
-   "id": "4383ab85cd5abeb0",
-   "strada": "A8 Milano-Varese",
-   "testo": "pioggia dalle 18:47 del 30 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
-   "tipo": "meteo",
-   "quando": "2026-12-30T17:48:00Z",
-   "lat2": 45.64977,
-   "lon2": 8.84437,
-   "a": "Varese"
-  },
-  {
-   "id": "c0173ea984cd33c7",
-   "strada": "SS494 Vigevanese",
-   "testo": "senso unico alternato causa lavori dalle 08:00 del 11 alle 18:00 del 30 gennaio 2027 a Incrocio Alessandria - SS10 Padana Inferiore",
-   "tipo": "lavori",
-   "quando": "2026-12-30T17:39:00Z"
   },
   {
    "id": "aspi557381",
