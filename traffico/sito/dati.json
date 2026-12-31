@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T04:33+00:00",
+ "aggiornato": "2026-12-31T04:47+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,69 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d374a5295d5d82c5",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
+   "tipo": "altro",
+   "quando": "2026-12-31T04:45:00Z"
+  },
+  {
+   "id": "450688f608dbafe6",
+   "strada": "SS52 Carnica",
+   "testo": "neve tra 864 m dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e 200 m prima di Incrocio Passo Di Monte Croce Comelico",
+   "tipo": "meteo",
+   "quando": "2026-12-31T04:41:00Z"
+  },
+  {
+   "id": "c821bf279937cbc5",
+   "strada": "SS83 Marsicana",
+   "testo": "mezzi spargisale in azione tra 1,139 km dopo Incrocio Gioia Dei Marsi e 5,185 km prima di Incrocio Ponte Zittola - SS17 Dell app. Abruzzese",
+   "tipo": "altro",
+   "quando": "2026-12-31T04:39:00Z",
+   "lat": 42.3550585,
+   "lon": 13.3901736,
+   "da": "Gioia Dei Marsi",
+   "indicativo": true
+  },
+  {
+   "id": "77e76082e06b22ff",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "incidente dalle 05:35 del 31 dicembre 2026 a Barriera Napoli Est",
+   "tipo": "incidente",
+   "quando": "2026-12-31T04:37:00Z",
+   "lat": 40.91634,
+   "lon": 14.47086,
+   "da": "Napoli Est"
+  },
+  {
+   "id": "079375098647f15b",
+   "strada": "A1 Roma-Napoli",
+   "testo": "nebbia a banchi dalle 05:33 del 31 dicembre 2026 tra Svincolo Frosinone e Svincolo San Vittore",
+   "tipo": "meteo",
+   "quando": "2026-12-31T04:34:00Z",
+   "lat": 41.6187,
+   "lon": 13.31508,
+   "da": "Frosinone",
+   "lat2": 41.43389,
+   "lon2": 13.89468,
+   "a": "San Vittore",
+   "km": 62.9
+  },
+  {
+   "id": "2715d788a761a93b",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pioggia dalle 21:08 del 30 dicembre 2026 tra Svincolo Caianello e Barriera Di Napoli Nord",
+   "tipo": "meteo",
+   "quando": "2026-12-31T04:34:00Z",
+   "lat": 41.30548,
+   "lon": 14.08971,
+   "da": "Caianello",
+   "lat2": 41.02763,
+   "lon2": 14.32127,
+   "a": "Napoli Nord",
+   "km": 43.8
+  },
   {
    "id": "44d3699411e80815",
    "strada": "A30 Caserta-Salerno",
@@ -107,28 +170,6 @@
    "a": "Fornovo"
   },
   {
-   "id": "b531b83baf025a9b",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "nebbia a banchi tra Svincolo None e Svincolo Riva",
-   "tipo": "meteo",
-   "quando": "2026-12-31T04:22:00Z",
-   "lat": 44.94153,
-   "lon": 7.50469,
-   "da": "None",
-   "lat2": 44.8929848,
-   "lon2": 7.3833725,
-   "a": "Riva",
-   "indicativo": true,
-   "km": 13.2
-  },
-  {
-   "id": "04d3eb9e49257179",
-   "strada": "A5 Raccordo A4",
-   "testo": "pioggia tra Allacciamento A5 Torino-Courmayeur e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-31T04:22:00Z"
-  },
-  {
    "id": "715d431004a34c1f",
    "strada": "SS108 Bis Silana Di Cariati",
    "testo": "mezzi spargisale in azione tra Incrocio Coraci - SS19 E SS616 Di Pedivigliano e 650 m prima di Incrocio Garga - SS107 Silana Crotonese",
@@ -152,19 +193,6 @@
    "testo": "divieto di circolazione dei mezzi pesanti causa neve dalle 04:52 del 31 dicembre 2026 alle 23:59 del 28 febbraio 2027 a Incrocio Sempione/Svizzera in direzione Incrocio Sempione/Svizzera",
    "tipo": "meteo",
    "quando": "2026-12-31T03:58:00Z"
-  },
-  {
-   "id": "7dcc8a1c7a7659ea",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 04:53 del 31 dicembre 2026 a Svincolo Bologna San Lazzaro in direzione da autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-31T03:55:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "2ea9f7a7fa55a10b",
@@ -379,21 +407,6 @@
    "quando": "2026-12-31T02:37:00Z"
   },
   {
-   "id": "23fb5c748da484e6",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "nebbia a banchi dalle 03:29 del 31 dicembre 2026 tra Svincolo Bologna San Lazzaro e Allacciamento Diramazione Per Ravenna",
-   "tipo": "meteo",
-   "quando": "2026-12-31T02:33:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 44.4107202,
-   "lon2": 12.1078116,
-   "a": "Per Ravenna",
-   "indicativo": true,
-   "km": 64.9
-  },
-  {
    "id": "d29e14314c4db050",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "pioggia dalle 00:18 del 31 dicembre 2026 tra Svincolo Masone e Svincolo SS33 Del Sempione",
@@ -515,35 +528,11 @@
    "quando": "2026-12-30T23:57:00Z"
   },
   {
-   "id": "f1bc9eec9cb9e8f6",
-   "strada": "A55 Tangenziale Sud Di Torino",
-   "testo": "nebbia a banchi tra Svincolo Santena e Svincolo La Loggia-SS20 Del Colle Di Tenda",
-   "tipo": "meteo",
-   "quando": "2026-12-30T23:47:00Z",
-   "lat": 44.9595,
-   "lon": 7.77723,
-   "da": "Santena"
-  },
-  {
    "id": "74b7161cbe17398b",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "neve dalle 01:37 del 31 dicembre 2026 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
    "tipo": "meteo",
    "quando": "2026-12-30T23:42:00Z"
-  },
-  {
-   "id": "ac7ac5c2b4f37987",
-   "strada": "A14 Bari-Taranto",
-   "testo": "nebbia dalle 00:37 del 31 dicembre 2026 tra Svincolo Gioia Del Colle e Svincolo Mottola-Castellaneta",
-   "tipo": "meteo",
-   "quando": "2026-12-30T23:38:00Z",
-   "lat": 40.80151,
-   "lon": 16.94111,
-   "da": "Gioia Del Colle",
-   "lat2": 40.68281,
-   "lon2": 16.95251,
-   "a": "Mottola-Castellaneta",
-   "km": 15.9
   },
   {
    "id": "7f34ec7b9d8b46e6",
@@ -554,20 +543,6 @@
    "lat": 41.02763,
    "lon": 14.32127,
    "da": "Napoli Nord"
-  },
-  {
-   "id": "d227abe78c8fcacf",
-   "strada": "A1 Roma-Napoli",
-   "testo": "pioggia dalle 21:08 del 30 dicembre 2026 tra Svincolo Frosinone e Barriera Di Napoli Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-30T23:15:00Z",
-   "lat": 41.6187,
-   "lon": 13.31508,
-   "da": "Frosinone",
-   "lat2": 41.02763,
-   "lon2": 14.32127,
-   "a": "Napoli Nord",
-   "km": 128.0
   },
   {
    "id": "4f7ebb0e6740179c",
@@ -757,21 +732,6 @@
    "lon": 6.7906727,
    "da": "Cesana Torinese",
    "indicativo": true
-  },
-  {
-   "id": "807f4aac75685821",
-   "strada": "A24 Tratto Urbano",
-   "testo": "pioggia dalle 22:24 del 30 dicembre 2026 tra Allacciamento G.R.A. e Svincolo Tangenziale Est",
-   "tipo": "meteo",
-   "quando": "2026-12-30T21:26:00Z",
-   "lat": 42.0860732,
-   "lon": 13.0489388,
-   "da": "G.R.A",
-   "lat2": 45.40951,
-   "lon2": 11.08996,
-   "a": "Tangenziale Est",
-   "indicativo": true,
-   "km": 481.9
   },
   {
    "id": "189502751d45a03d",
@@ -1052,6 +1012,24 @@
    "dirlat": 44.6952006,
    "dirlon": 10.0979869,
    "dir": "Parma"
+  },
+  {
+   "id": "a55e8b3bc793785c",
+   "strada": "SS629 Del Lago Di Monate",
+   "testo": "riduzione di carreggiata causa lavori dalle 08:00 del 4 alle 18:00 del 31 gennaio 2027 a Incrocio Malgesso in direzione Incrocio Gemonio",
+   "tipo": "lavori",
+   "quando": "2026-12-30T16:23:00Z",
+   "lat": 45.828215,
+   "lon": 8.6794636,
+   "da": "Malgesso",
+   "indicativo": true
+  },
+  {
+   "id": "c7f6635355334f10",
+   "strada": "Roma Viale Goethe",
+   "testo": "corsa podistica dalle 09:30 alle 12:00 del 9 gennaio 2027 a Viale Goethe",
+   "tipo": "altro",
+   "quando": "2026-12-30T16:19:00Z"
   },
   {
    "id": "aspi557381",
