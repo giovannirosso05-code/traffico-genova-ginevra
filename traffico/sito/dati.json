@@ -1,13 +1,82 @@
 {
- "aggiornato": "2026-12-31T03:36+00:00",
+ "aggiornato": "2026-12-31T03:47+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (227 cantieri)",
+  "Autostrade (cantieri)": "ok (224 cantieri)",
   "Francia": "ok (245 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "a566a424392610a0",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "incidente dalle 04:36 del 31 dicembre 2026 tra Svincolo Corso Malta e Svincolo Capodimonte in direzione Pozzuoli",
+   "tipo": "incidente",
+   "quando": "2026-12-31T03:41:00Z",
+   "lat": 40.87229,
+   "lon": 14.28002,
+   "da": "Corso Malta",
+   "lat2": 40.86684,
+   "lon2": 14.24429,
+   "a": "Capodimonte",
+   "km": 3.7,
+   "dirlat": 40.822643,
+   "dirlon": 14.1219109,
+   "dir": "Pozzuoli"
+  },
+  {
+   "id": "c17e7bb471f6fa9c",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "neve dalle 00:23 del 31 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
+   "tipo": "meteo",
+   "quando": "2026-12-31T03:40:00Z"
+  },
+  {
+   "id": "abace30a69feef07",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "pioggia tra Barriera Di Torino Nord e Svincolo Quincinetto",
+   "tipo": "meteo",
+   "quando": "2026-12-31T03:38:00Z",
+   "lat": 45.14531,
+   "lon": 7.7345,
+   "da": "Torino Nord",
+   "lat2": 45.56332,
+   "lon2": 7.81027,
+   "a": "Quincinetto",
+   "km": 56.2
+  },
+  {
+   "id": "2965d549f53534e3",
+   "strada": "A55Dir Diramazione Per Moncalieri",
+   "testo": "pioggia tra Svincolo Torino-C.So Unita D italia-A6 To Sv e Allacciamento A6 Torino-Savona",
+   "tipo": "meteo",
+   "quando": "2026-12-31T03:38:00Z"
+  },
+  {
+   "id": "04d3eb9e49257179",
+   "strada": "A5 Raccordo A4",
+   "testo": "pioggia tra Allacciamento A5 Torino-Courmayeur e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2026-12-31T03:38:00Z"
+  },
+  {
+   "id": "3adbff316f1e75fd",
+   "strada": "A4 Torino-Milano",
+   "testo": "pioggia tra Svincolo Greggio e Svincolo Pero - Diramazione Molino Dorino",
+   "tipo": "meteo",
+   "quando": "2026-12-31T03:38:00Z",
+   "lat": 45.46191,
+   "lon": 8.38756,
+   "da": "Greggio"
+  },
+  {
+   "id": "64009c695da59bd8",
+   "strada": "SS107 Silana Crotonese",
+   "testo": "mezzi spargisale in azione tra 26 m dopo Incrocio Celico e 18,492 km prima di Incrocio Garga - SS108 Bis Silana Di Cariati",
+   "tipo": "altro",
+   "quando": "2026-12-31T03:37:00Z"
+  },
   {
    "id": "8615370cc5f0c9c7",
    "strada": "A1 Raccordo Sasso Marconi-SS64",
@@ -27,23 +96,6 @@
    "strada": "SS33 Del Sempione",
    "testo": "neve a Incrocio Sempione/Svizzera in direzione Incrocio Sempione/Svizzera",
    "tipo": "meteo",
-   "quando": "2026-12-31T03:33:00Z"
-  },
-  {
-   "id": "d4903c6e0a25d860",
-   "strada": "A1 Bologna-Firenze",
-   "testo": "personale su strada causa lavori dalle 04:32 alle 05:17 del 31 dicembre 2026 a Svincolo Sasso Marconi",
-   "tipo": "lavori",
-   "quando": "2026-12-31T03:33:00Z",
-   "lat": 44.35801,
-   "lon": 11.26224,
-   "da": "Sasso Marconi"
-  },
-  {
-   "id": "f548b53ee4bb51f5",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 04:32 del 31 dicembre 2026 tra Svincolo Aosta Ovest-Aymavilles e Svincolo Morgex (entrata Direzione Sud) in direzione Monte Bianco",
-   "tipo": "altro",
    "quando": "2026-12-31T03:33:00Z"
   },
   {
@@ -106,41 +158,6 @@
    "quando": "2026-12-31T03:27:00Z"
   },
   {
-   "id": "d0cb657779387bae",
-   "strada": "SS11Dir Raccordo Falchera-SS11(diram. Per Mi)",
-   "testo": "pioggia tra Svincolo Interconnessione Tangenziale Nord e Svincolo Interconnessione SS11 Padana Superiore",
-   "tipo": "meteo",
-   "quando": "2026-12-31T03:22:00Z"
-  },
-  {
-   "id": "abace30a69feef07",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "pioggia tra Barriera Di Torino Nord e Svincolo Quincinetto",
-   "tipo": "meteo",
-   "quando": "2026-12-31T03:22:00Z",
-   "lat": 45.14531,
-   "lon": 7.7345,
-   "da": "Torino Nord",
-   "lat2": 45.56332,
-   "lon2": 7.81027,
-   "a": "Quincinetto",
-   "km": 56.2
-  },
-  {
-   "id": "2965d549f53534e3",
-   "strada": "A55Dir Diramazione Per Moncalieri",
-   "testo": "pioggia tra Svincolo Torino-C.So Unita D italia-A6 To Sv e Allacciamento A6 Torino-Savona",
-   "tipo": "meteo",
-   "quando": "2026-12-31T03:22:00Z"
-  },
-  {
-   "id": "04d3eb9e49257179",
-   "strada": "A5 Raccordo A4",
-   "testo": "pioggia tra Allacciamento A5 Torino-Courmayeur e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2026-12-31T03:22:00Z"
-  },
-  {
    "id": "1e6e2cef45289c15",
    "strada": "A11 Diramazione Lucca-Viareggio",
    "testo": "nebbia a banchi tra Svincolo A11 Firenze-Pisa Nord e Svincolo Massarosa",
@@ -180,23 +197,6 @@
    "testo": "SS389 Di Budduso E Del Correboi traffico rallentato causa mezzi spargisale in azione tra 74,928 km dopo Incrocio Prato Sardo - SS131Diramazione Centrale e Incrocio Carmine - SS198 Di Seui E Lanusei",
    "tipo": "code",
    "quando": "2026-12-31T03:17:00Z"
-  },
-  {
-   "id": "bea033d7729a8cc2",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 04:15 del 31 dicembre 2026 tra Svincolo Corso Malta e Svincolo Capodimonte in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2026-12-31T03:17:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta",
-   "lat2": 40.86684,
-   "lon2": 14.24429,
-   "a": "Capodimonte",
-   "km": 3.7,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "793dd433fe0006e0",
@@ -431,27 +431,6 @@
    "da": "Ravenna"
   },
   {
-   "id": "ad6ad7382bcc44c9",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Voghera e Svincolo Casteggio",
-   "tipo": "meteo",
-   "quando": "2026-12-31T01:21:00Z",
-   "lat": 45.00098,
-   "lon": 8.97321,
-   "da": "Voghera",
-   "lat2": 45.03879,
-   "lon2": 9.13709,
-   "a": "Casteggio",
-   "km": 16.3
-  },
-  {
-   "id": "31b6727fd06f2bea",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "nevischio dalle 02:18 del 31 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo Morgex (entrata Direzione Sud)",
-   "tipo": "altro",
-   "quando": "2026-12-31T01:19:00Z"
-  },
-  {
    "id": "bf019ca31267dd5d",
    "strada": "A24 Roma-Teramo",
    "testo": "pioggia dalle 01:52 del 31 dicembre 2026 tra Svincolo Castel Madama e Svincolo Carsoli-Oricola",
@@ -464,26 +443,6 @@
    "lon2": 13.05826,
    "a": "Carsoli-Oricola",
    "km": 25.9
-  },
-  {
-   "id": "b6776a3a8c4a1d83",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Asti Ovest e Svincolo Asti Est - E74 - A33 Cuneo",
-   "tipo": "meteo",
-   "quando": "2026-12-31T00:48:00Z",
-   "lat": 44.90985,
-   "lon": 8.17856,
-   "da": "Asti Ovest"
-  },
-  {
-   "id": "2dde0034bd637b10",
-   "strada": "A6 Torino-Savona",
-   "testo": "pioggia tra Svincolo Altare e Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia",
-   "tipo": "meteo",
-   "quando": "2026-12-31T00:44:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare"
   },
   {
    "id": "dbca10c17b2c54d0",
@@ -562,13 +521,6 @@
    "km": 15.9
   },
   {
-   "id": "9ade6aa0147c0d84",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "neve dalle 00:23 del 31 dicembre 2026 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo A05-SS26DIR",
-   "tipo": "meteo",
-   "quando": "2026-12-30T23:37:00Z"
-  },
-  {
    "id": "7f34ec7b9d8b46e6",
    "strada": "A1 Roma-Napoli",
    "testo": "pioggia dalle 00:14 del 31 dicembre 2026 tra Barriera Di Napoli Nord e Allacciamento A3 Napoli-Salerno",
@@ -629,13 +581,6 @@
    "lon2": 9.9492,
    "a": "Berceto",
    "km": 28.3
-  },
-  {
-   "id": "67590563b98ab4dd",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "pioggia dalle 00:04 del 31 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo Morgex (entrata Direzione Sud)",
-   "tipo": "meteo",
-   "quando": "2026-12-30T23:04:00Z"
   },
   {
    "id": "a3d869402c2d5c09",
@@ -1070,6 +1015,72 @@
    "lat": 45.34132,
    "lon": 9.32065,
    "da": "Tangenziale Est Di Milano"
+  },
+  {
+   "id": "af6b6667aa003732",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "pioggia dalle 18:39 del 30 dicembre 2026 tra Svincolo Udine Sud-Tangenziale e Barriera Di Ugovizza-Tarvisio",
+   "tipo": "meteo",
+   "quando": "2026-12-30T18:46:00Z",
+   "lat": 46.01351,
+   "lon": 13.22637,
+   "da": "Udine Sud-Tangenziale",
+   "lat2": 46.502968,
+   "lon2": 13.4951477,
+   "a": "Ugovizza-Tarvisio",
+   "indicativo": true,
+   "km": 69.9
+  },
+  {
+   "id": "fd9b002076a27cb0",
+   "strada": "A1 Milano-Bologna",
+   "testo": "pioggia dalle 18:49 del 30 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Fidenza",
+   "tipo": "meteo",
+   "quando": "2026-12-30T17:50:00Z",
+   "lat": 45.33764,
+   "lon": 9.33496,
+   "da": "Milano-Tangenziale Est",
+   "lat2": 44.88795,
+   "lon2": 10.09872,
+   "a": "Fidenza",
+   "km": 93.7
+  },
+  {
+   "id": "822d3908dd38fcf6",
+   "strada": "A9 Lainate-Chiasso",
+   "testo": "pioggia dalle 18:47 del 30 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Lago di Como",
+   "tipo": "meteo",
+   "quando": "2026-12-30T17:49:00Z",
+   "lat2": 45.83922,
+   "lon2": 9.04488,
+   "a": "Lago di Como"
+  },
+  {
+   "id": "d45ee96938ad77d1",
+   "strada": "A8 Diramazione Per Gallarate-Gattico",
+   "testo": "pioggia dalle 18:47 del 30 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
+   "tipo": "meteo",
+   "quando": "2026-12-30T17:49:00Z",
+   "lat2": 45.70075,
+   "lon2": 8.60839,
+   "a": "Castelletto Ticino"
+  },
+  {
+   "id": "4383ab85cd5abeb0",
+   "strada": "A8 Milano-Varese",
+   "testo": "pioggia dalle 18:47 del 30 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
+   "tipo": "meteo",
+   "quando": "2026-12-30T17:48:00Z",
+   "lat2": 45.64977,
+   "lon2": 8.84437,
+   "a": "Varese"
+  },
+  {
+   "id": "c0173ea984cd33c7",
+   "strada": "SS494 Vigevanese",
+   "testo": "senso unico alternato causa lavori dalle 08:00 del 11 alle 18:00 del 30 gennaio 2027 a Incrocio Alessandria - SS10 Padana Inferiore",
+   "tipo": "lavori",
+   "quando": "2026-12-30T17:39:00Z"
   },
   {
    "id": "aspi557381",
@@ -5013,27 +5024,6 @@
    "dir": "Genova"
   },
   {
-   "id": "aspi1014106",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Allac. Diram. Predosa-Bettole - Ovada (dal km 33.8 al km 30.2) in direzione Genova Voltri: riduzione a 2 corsie (pavimentazione rappezzo), limite 90 km/h · dal 30/12 21:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T20:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 44.6627316827677,
-   "lon": 8.65892945818472,
-   "da": "Allac. Diram. Predosa-Bettole - Ovada",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.6315341693337,
-   "lon2": 8.6616976935387,
-   "km": 3.6,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
-  },
-  {
    "id": "aspi15133",
    "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
    "testo": "cantiere tra Courmayeur Sud - All. A05-Ss26Dir (dal km 138.5 al km 143.05) in direzione Monte Bianco: corsia unica (regolazione traffico), limite 60 km/h · dal 30/12 20:00 al 01/01 20:00",
@@ -5053,27 +5043,6 @@
    "dirlat": 44.2472592,
    "dirlon": 7.5206967,
    "dir": "Monte Bianco"
-  },
-  {
-   "id": "aspi1014108",
-   "strada": "A26 Ge-Voltri-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Allac. Diram. Predosa-Bettole - Ovada (dal km 33.3 al km 30.2) in direzione Genova Voltri: corsia unica (pavimentazione rappezzo), limite 60 km/h · dal 30/12 22:00 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T21:00+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.6566287613895,
-   "lon": 8.65928481015157,
-   "da": "Allac. Diram. Predosa-Bettole - Ovada",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.6315341693337,
-   "lon2": 8.6616976935387,
-   "km": 3.1,
-   "dirlat": 44.428369,
-   "dirlon": 8.7586939,
-   "dir": "Genova Voltri"
   },
   {
    "id": "aspi1001171",
@@ -5395,27 +5364,6 @@
    "dirlat": 44.428369,
    "dirlon": 8.7586939,
    "dir": "Genova Voltri"
-  },
-  {
-   "id": "aspi1014161",
-   "strada": "A10 Genova-Ventimiglia (Autostrade)",
-   "testo": "cantiere tra Albisola - Allacciamento Raccordo A6-Savona Km 44 (dal km 42.5 al km 43.1) in direzione Ventimiglia: corsia unica (viadotto o ponte impalcato), limite 60 km/h · dal 30/12 23:59 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T22:59+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "corsia unica",
-   "lat": 44.3041488525643,
-   "lon": 8.45307311904141,
-   "da": "Albisola - Allacciamento Raccordo A6-Savona Km 44",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 44.301729787446,
-   "lon2": 8.44768204156052,
-   "km": 0.6,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "aspi956339",
