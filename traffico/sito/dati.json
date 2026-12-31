@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T07:51+00:00",
+ "aggiornato": "2026-12-31T08:06+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,120 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d2776ef5642926b2",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "perdita di carico dalle 08:59 del 31 dicembre 2026 tra Svincolo Castel S.Pietro e Svincolo Bologna San Lazzaro in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2026-12-31T08:00:00Z",
+   "lat": 43.3197151,
+   "lon": 13.1301735,
+   "da": "Castel S.Pietro",
+   "lat2": 44.48067,
+   "lon2": 11.43326,
+   "a": "Bologna San Lazzaro",
+   "indicativo": true,
+   "km": 225.0,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "fad2ba79f5208650",
+   "strada": "A1 Roma-Napoli",
+   "testo": "incidente dalle 08:59 del 31 dicembre 2026 tra Svincolo Centro Direzionale e Allacciamento A1 Sud/Diramazione Capodichino in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2026-12-31T08:00:00Z",
+   "lat": 40.86983,
+   "lon": 14.32124,
+   "da": "Centro Direzionale",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "28a051306be0cbd5",
+   "strada": "A6 Torino-Savona",
+   "testo": "nebbia tra Svincolo Carmagnola e Svincolo Millesimo",
+   "tipo": "meteo",
+   "quando": "2026-12-31T08:00:00Z",
+   "lat": 44.84998,
+   "lon": 7.74906,
+   "da": "Carmagnola",
+   "lat2": 44.3651,
+   "lon2": 8.19741,
+   "a": "Millesimo",
+   "km": 77.5
+  },
+  {
+   "id": "4607bbe751014a8f",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "traffico rallentato causa incidente a Svincolo Campotenese in direzione Allacciamento Fisciano - A30-RA02",
+   "tipo": "incidente",
+   "quando": "2026-12-31T07:59:00Z",
+   "lat": 39.86919,
+   "lon": 16.07791,
+   "da": "Campotenese"
+  },
+  {
+   "id": "cd3ecd0a203566d6",
+   "strada": "SS76 Della Val D esino",
+   "testo": "lavori di manutenzione tra 1,451 km dopo Incrocio Apiro/Mergo e 3,015 km prima di Incrocio Zipa",
+   "tipo": "lavori",
+   "quando": "2026-12-31T07:57:00Z",
+   "lat": 43.46518,
+   "lon": 13.06556,
+   "da": "Apiro/Mergo",
+   "lat2": 43.61136,
+   "lon2": 13.50052,
+   "a": "Zipa",
+   "km": 46.4
+  },
+  {
+   "id": "3bc2899b03f67c28",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code causa incidente dalle 08:02 del 31 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2026-12-31T07:56:00Z",
+   "lat": 43.00708,
+   "lon": 11.91386,
+   "da": "Chiusi-Chianciano",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 19.8,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "7cc09259cc3862a2",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 08:39 del 31 dicembre 2026 tra Svincolo Vomero e Svincolo Camaldoli in direzione allacciamento diramazione Capodichino",
+   "tipo": "altro",
+   "quando": "2026-12-31T07:53:00Z",
+   "lat": 40.84622,
+   "lon": 14.21609,
+   "da": "Vomero",
+   "lat2": 40.8562,
+   "lon2": 14.22056,
+   "a": "Camaldoli",
+   "km": 1.4
+  },
+  {
+   "id": "021dcb264aa856aa",
+   "strada": "A6 Torino-Savona",
+   "testo": "veicolo in avaria a Svincolo Marene - Interconnessione A33 in direzione Savona",
+   "tipo": "altro",
+   "quando": "2026-12-31T07:52:00Z"
+  },
+  {
+   "id": "e1f041890f6a17d4",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "perdita di carico causa perdita accidentale dalle 08:50 del 31 dicembre 2026 tra Allacciamento A12 - Pisa e Allacciamento A12 - Lucca in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2026-12-31T07:51:00Z"
+  },
   {
    "id": "fa6fc147ef27d0c8",
    "strada": "A14 Pescara-Bari",
@@ -31,17 +145,6 @@
    "lat": 44.69476,
    "lon": 10.08696,
    "da": "Fornovo"
-  },
-  {
-   "id": "311b65a9ad396318",
-   "strada": "SS45 Di Val Di Trebbia",
-   "testo": "presenza di alberi sulla carreggiata tra 4,762 km dopo Incrocio Torriglia e 5,555 km prima di Incrocio Loco",
-   "tipo": "altro",
-   "quando": "2026-12-31T07:49:00Z",
-   "lat2": 46.4277267,
-   "lon2": 10.3561294,
-   "a": "Loco",
-   "indicativo": true
   },
   {
    "id": "f6117337cef6116d",
@@ -84,23 +187,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "350e91136c77e5ee",
-   "strada": "A1 Firenze-Roma",
-   "testo": "personale su strada dalle 08:43 del 31 dicembre 2026 tra Svincolo Arezzo e Svincolo Valdarno in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2026-12-31T07:44:00Z",
-   "lat": 43.42591,
-   "lon": 11.95163,
-   "da": "Arezzo",
-   "lat2": 43.54707,
-   "lon2": 11.55982,
-   "a": "Valdarno",
-   "km": 41.2,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "98e1e5ed67b33f87",
@@ -182,30 +268,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "7cc09259cc3862a2",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 08:39 del 31 dicembre 2026 tra Svincolo Vomero e Svincolo Camaldoli in direzione allacciamento diramazione Capodichino",
-   "tipo": "altro",
-   "quando": "2026-12-31T07:40:00Z",
-   "lat": 40.84622,
-   "lon": 14.21609,
-   "da": "Vomero",
-   "lat2": 40.8562,
-   "lon2": 14.22056,
-   "a": "Camaldoli",
-   "km": 1.4
-  },
-  {
-   "id": "7e589ca798ad3af8",
-   "strada": "A6 Torino-Savona",
-   "testo": "nebbia tra Allacciamento Tangenziale Sud Di Torino - DirMoncalieri e Svincolo Millesimo",
-   "tipo": "meteo",
-   "quando": "2026-12-31T07:35:00Z",
-   "lat2": 44.3651,
-   "lon2": 8.19741,
-   "a": "Millesimo"
-  },
-  {
    "id": "5719075be84cc962",
    "strada": "SS434 Transpolesana",
    "testo": "traffico rallentato causa incidente a Incrocio Ca Di Ferro E Ca Degli Oppi in direzione Incrocio Tangenziale Sud di Verona - A4",
@@ -221,23 +283,6 @@
    "lat": 42.4195,
    "lon": 13.50895,
    "da": "Assergi"
-  },
-  {
-   "id": "3bc2899b03f67c28",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa incidente dalle 08:02 del 31 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2026-12-31T07:33:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "5ff978c424435065",
@@ -491,53 +536,6 @@
    "indicativo": true
   },
   {
-   "id": "c5b6bcb33845c67c",
-   "strada": "R06 Raccordo Bettolle-Perugia",
-   "testo": "corsia chiusa causa veicolo in avaria a Incrocio Olmo in direzione Perugia",
-   "tipo": "chiusura",
-   "quando": "2026-12-31T07:17:00Z",
-   "lat": 43.10533,
-   "lon": 12.32636,
-   "da": "Olmo",
-   "dirlat": 43.1070321,
-   "dirlon": 12.4029962,
-   "dir": "Perugia"
-  },
-  {
-   "id": "7ef3d7fb4332375d",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico bloccato causa incidente dalle 08:15 del 31 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2026-12-31T07:17:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "f3259a095f277425",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 08:00 del 31 dicembre 2026 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2026-12-31T07:17:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "af436e5fa36da562",
    "strada": "SS586 Della Valle Dell aveto",
    "testo": "divieto di circolazione dei mezzi pesanti causa lavori dalle 08:00 del 5 ottobre 2026 alle 08:00 del 26 febbraio 2027 tra Incrocio Passo Della Forcella e Incrocio Bertigaro",
@@ -736,19 +734,6 @@
    "dirlat": 41.9231952,
    "dirlon": 12.6287829,
    "dir": "Gra"
-  },
-  {
-   "id": "97d0e636bf840c76",
-   "strada": "A1 Milano-Bologna",
-   "testo": "personale su strada dalle 08:09 del 31 dicembre 2026 tra Svincolo Reggio Emilia e Allacciamento A22 Modena-Brennero in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2026-12-31T07:10:00Z",
-   "lat": 44.72938,
-   "lon": 10.62759,
-   "da": "Reggio Emilia",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "d7de5f59c21546de",
