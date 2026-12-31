@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T06:03+00:00",
+ "aggiornato": "2026-12-31T06:05+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,104 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "cc38fb3f51e3af4f",
+   "strada": "SS3 Via Flaminia",
+   "testo": "corsia chiusa causa lavori tra 4,428 km dopo Incrocio Pontericcioli - SS452 Della Contessa e 4,564 km prima di Incrocio Cagli in direzione Incrocio Fano - SS16 Adriatica",
+   "tipo": "chiusura",
+   "quando": "2026-12-31T06:05:00Z",
+   "lat2": 43.55242,
+   "lon2": 12.64354,
+   "a": "Cagli",
+   "dirlat": 42.262098,
+   "dirlon": 14.5002315,
+   "dir": "SS16 Adriatica"
+  },
+  {
+   "id": "e8d4c3f07e7da909",
+   "strada": "SS18 Tirrena Inferiore",
+   "testo": "corsia chiusa causa frana tra 7,942 km dopo Incrocio Maratea e 1,646 km prima di Incrocio Ponte Sul Castrocucco - SS585",
+   "tipo": "chiusura",
+   "quando": "2026-12-31T06:05:00Z",
+   "lat": 39.94201,
+   "lon": 15.76738,
+   "da": "Maratea"
+  },
+  {
+   "id": "91dc162a4b1fbf54",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "animali sulla strada dalle 07:03 del 31 dicembre 2026 tra Allacciamento A21 Torino-Piacenza-Brescia e Svincolo Casale Monferrato Sud in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2026-12-31T06:04:00Z",
+   "lat2": 45.12879,
+   "lon2": 8.48688,
+   "a": "Casale Monferrato Sud",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "39426bdbbb669f66",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia a banchi dalle 02:11 del 31 dicembre 2026 tra Svincolo Reggio Emilia e Svincolo Modena Nord",
+   "tipo": "meteo",
+   "quando": "2026-12-31T06:04:00Z",
+   "lat": 44.72938,
+   "lon": 10.62759,
+   "da": "Reggio Emilia",
+   "lat2": 44.65823,
+   "lon2": 10.86015,
+   "a": "Modena Nord",
+   "km": 24.0
+  },
+  {
+   "id": "5970d7fefb096c49",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 07:03 alle 07:47 del 31 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Orte in direzione Firenze",
+   "tipo": "lavori",
+   "quando": "2026-12-31T06:04:00Z",
+   "lat": 42.38209,
+   "lon": 12.47111,
+   "da": "Magliano Sabina",
+   "lat2": 42.44882,
+   "lon2": 12.34699,
+   "a": "Orte",
+   "km": 15.1,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "41c00c9bfc34bc77",
+   "strada": "A1 Milano-Bologna",
+   "testo": "pioggia dalle 07:03 del 31 dicembre 2026 tra Svincolo Parma e Svincolo Terre di Canossa - Campegine",
+   "tipo": "meteo",
+   "quando": "2026-12-31T06:04:00Z",
+   "lat": 44.84133,
+   "lon": 10.33258,
+   "da": "Parma",
+   "lat2": 44.78276,
+   "lon2": 10.48831,
+   "a": "Terre di Canossa - Campegine",
+   "km": 16.7
+  },
+  {
+   "id": "fda5b1278771a476",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada causa lavori dalle 07:02 alle 07:47 del 31 dicembre 2026 tra Svincolo Magliano Sabina e Svincolo Attigliano in direzione Firenze",
+   "tipo": "lavori",
+   "quando": "2026-12-31T06:03:00Z",
+   "lat": 42.38209,
+   "lon": 12.47111,
+   "da": "Magliano Sabina",
+   "lat2": 42.50959,
+   "lon2": 12.29278,
+   "a": "Attigliano",
+   "km": 24.4,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "460c2d3ccac48ea9",
    "strada": "TG-BO Tangenziale Di Bologna",
@@ -18,19 +116,6 @@
    "lon2": 11.2946119,
    "a": "1 Bologna Casalecchio",
    "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
-   "id": "bfc200642d0c1c3d",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 06:56 del 31 dicembre 2026 a Svincolo San Vittore in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-31T05:57:00Z",
-   "lat": 41.43389,
-   "lon": 13.89468,
-   "da": "San Vittore",
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
@@ -430,20 +515,6 @@
    "lat2": 40.94849,
    "lon2": 14.83345,
    "a": "Avellino Est"
-  },
-  {
-   "id": "2dd35868d07b6576",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 02:11 del 31 dicembre 2026 tra Svincolo Parma e Svincolo Modena Nord",
-   "tipo": "meteo",
-   "quando": "2026-12-31T04:23:00Z",
-   "lat": 44.84133,
-   "lon": 10.33258,
-   "da": "Parma",
-   "lat2": 44.65823,
-   "lon2": 10.86015,
-   "a": "Modena Nord",
-   "km": 55.6
   },
   {
    "id": "5ee350dd4598113b",
@@ -1030,23 +1101,6 @@
    "km": 14.7
   },
   {
-   "id": "d780754a8bf4f373",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "pioggia tra Allacciamento A8 Milano-Varese e Allacciamento A1 Milano-Napoli",
-   "tipo": "meteo",
-   "quando": "2026-12-30T18:55:00Z"
-  },
-  {
-   "id": "eedec8538d8b8543",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "pioggia tra Allacciamento A1 Milano-Napoli e Svincolo Lecco",
-   "tipo": "meteo",
-   "quando": "2026-12-30T18:54:00Z",
-   "lat2": 45.83906,
-   "lon2": 9.40158,
-   "a": "Lecco"
-  },
-  {
    "id": "82257e4721ce8d71",
    "strada": "A52 Tangenziale Nord Di Milano",
    "testo": "pioggia tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
@@ -1055,45 +1109,6 @@
    "lat": 45.34132,
    "lon": 9.32065,
    "da": "Tangenziale Est Di Milano"
-  },
-  {
-   "id": "af6b6667aa003732",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "pioggia dalle 18:39 del 30 dicembre 2026 tra Svincolo Udine Sud-Tangenziale e Barriera Di Ugovizza-Tarvisio",
-   "tipo": "meteo",
-   "quando": "2026-12-30T18:46:00Z",
-   "lat": 46.01351,
-   "lon": 13.22637,
-   "da": "Udine Sud-Tangenziale",
-   "lat2": 46.502968,
-   "lon2": 13.4951477,
-   "a": "Ugovizza-Tarvisio",
-   "indicativo": true,
-   "km": 69.9
-  },
-  {
-   "id": "fd9b002076a27cb0",
-   "strada": "A1 Milano-Bologna",
-   "testo": "pioggia dalle 18:49 del 30 dicembre 2026 tra Allacciamento Milano-Tangenziale Est e Svincolo Fidenza",
-   "tipo": "meteo",
-   "quando": "2026-12-30T17:50:00Z",
-   "lat": 45.33764,
-   "lon": 9.33496,
-   "da": "Milano-Tangenziale Est",
-   "lat2": 44.88795,
-   "lon2": 10.09872,
-   "a": "Fidenza",
-   "km": 93.7
-  },
-  {
-   "id": "d45ee96938ad77d1",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "pioggia dalle 18:47 del 30 dicembre 2026 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
-   "tipo": "meteo",
-   "quando": "2026-12-30T17:49:00Z",
-   "lat2": 45.70075,
-   "lon2": 8.60839,
-   "a": "Castelletto Ticino"
   },
   {
    "id": "aspi557381",
