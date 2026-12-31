@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T22:28+00:00",
+ "aggiornato": "2026-12-31T22:43+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,18 +9,83 @@
  },
  "eventi": [
   {
-   "id": "3e0ed64582a10a95",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 23:03 del 31 dicembre 2026 tra Allacciamento Ramo Casalecchio e Allacciamento A14 Bologna Borgo Panigale in direzione Milano",
+   "id": "f0d45dead611ede1",
+   "strada": "A5 Raccordo A4",
+   "testo": "incidente causa imprecisate a Svincolo Albiano in direzione Allacciamento A5 Torino-Courmayeur",
+   "tipo": "incidente",
+   "quando": "2026-12-31T22:39:00Z",
+   "lat": 45.42316,
+   "lon": 7.94813,
+   "da": "Albiano",
+   "dirlat": 45.8316548,
+   "dirlon": 6.9461565,
+   "dir": "Courmayeur"
+  },
+  {
+   "id": "1c71dbec5dc56e30",
+   "strada": "TG-CT Tangenziale Di Catania",
+   "testo": "veicolo in avaria a Svincolo Misterbianco - SS121 Catanese in direzione Svincolo Catania Centro-S.Gregorio-A18 Diramazione",
    "tipo": "altro",
-   "quando": "2026-12-31T22:27:00Z",
-   "lat": 44.5106595,
-   "lon": 11.2761027,
-   "da": "Ramo Casalecchio",
+   "quando": "2026-12-31T22:39:00Z",
+   "lat": 37.5200365,
+   "lon": 14.9981533,
+   "da": "Misterbianco - SS121 Catanese",
+   "dirlat": 41.1641518,
+   "dirlon": 15.296459,
+   "dir": "A18 Diramazione"
+  },
+  {
+   "id": "651d457cfad7bd37",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "vento forte dalle 23:36 del 31 dicembre 2026 tra Svincolo Forli e Svincolo Cesena Nord",
+   "tipo": "meteo",
+   "quando": "2026-12-31T22:38:00Z",
+   "lat": 44.2508,
+   "lon": 12.09554,
+   "da": "Forli",
+   "lat2": 44.188,
+   "lon2": 12.22421,
+   "a": "Cesena Nord",
+   "km": 14.9
+  },
+  {
+   "id": "be8e74fc67f2f580",
+   "strada": "SS523 Del Colle Di Cento Croci",
+   "testo": "mezzi spargisale in azione tra 3,558 km dopo Incrocio Borgo Val Di Taro e 3,881 km prima di Incrocio Passo Di Cento Croci",
+   "tipo": "altro",
+   "quando": "2026-12-31T22:37:00Z",
+   "lat": 44.56778,
+   "lon": 9.95092,
+   "da": "Borgo Val Di Taro",
+   "lat2": 44.4216232,
+   "lon2": 9.6233346,
+   "a": "Passo Di Cento Croci",
    "indicativo": true,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
+   "km": 36.8
+  },
+  {
+   "id": "6fd7ffbe355f30df",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "nevischio dalle 19:39 del 31 dicembre 2026 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2026-12-31T22:34:00Z"
+  },
+  {
+   "id": "6ccf9f18a8eca5e4",
+   "strada": "A4 Torino-Milano",
+   "testo": "nebbia tra Svincolo Greggio e Svincolo Pero - Diramazione Molino Dorino",
+   "tipo": "meteo",
+   "quando": "2026-12-31T22:32:00Z",
+   "lat": 45.46191,
+   "lon": 8.38756,
+   "da": "Greggio"
+  },
+  {
+   "id": "e2c0fcfe793d4ea8",
+   "strada": "SS665 Massese",
+   "testo": "mezzi spargisale in azione tra 10,729 km dopo Incrocio Monchio Delle Corti e 11,972 km prima di Incrocio Il Pontino - SS665Diramazione Massese",
+   "tipo": "altro",
+   "quando": "2026-12-31T22:31:00Z"
   },
   {
    "id": "1153a2b2b081aea2",
@@ -124,20 +189,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "2b99117715cda7a6",
-   "strada": "A4 Torino-Milano",
-   "testo": "nebbia tra Svincolo Greggio e Svincolo Novara Est",
-   "tipo": "meteo",
-   "quando": "2026-12-31T22:15:00Z",
-   "lat": 45.46191,
-   "lon": 8.38756,
-   "da": "Greggio",
-   "lat2": 45.46843,
-   "lon2": 8.67307,
-   "a": "Novara Est",
-   "km": 26.7
-  },
-  {
    "id": "1153a2b2b081aea2",
    "strada": "SS16 Adriatica",
    "testo": "traffico rallentato a Incrocio Barletta in direzione Incrocio Padova",
@@ -225,23 +276,6 @@
    "km": 128.0
   },
   {
-   "id": "a34dc9036b420de2",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicoli scortati per maltempo causa incidente dalle 23:05 del 31 dicembre 2026 tra Svincolo Capriate e Svincolo Cavenago in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2026-12-31T22:06:00Z",
-   "lat": 45.61165,
-   "lon": 9.54821,
-   "da": "Capriate",
-   "lat2": 45.58016,
-   "lon2": 9.42132,
-   "a": "Cavenago",
-   "km": 12.6,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "10eab48b2a375a93",
    "strada": "A16 Napoli-Canosa",
    "testo": "pioggia dalle 22:54 del 31 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Svincolo Candela",
@@ -283,23 +317,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "10f44c6b2d9b79e5",
-   "strada": "A1 Roma-Napoli",
-   "testo": "animali sulla strada dalle 22:57 del 31 dicembre 2026 tra Allacciamento Diramazione Roma Sud e Svincolo Valmontone in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2026-12-31T21:59:00Z",
-   "lat": 41.80258,
-   "lon": 12.82107,
-   "da": "Roma Sud",
-   "lat2": 41.76583,
-   "lon2": 12.92644,
-   "a": "Valmontone",
-   "km": 11.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "1804add9a1165b1b",
    "strada": "A14 Pescara-Bari",
    "testo": "problemi in area di servizio causa guasto impianto dalle 22:58 del 31 dicembre 2026 a Area di servizio Sangro in direzione Pescara",
@@ -311,23 +328,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "dd3c132afd3d2f1f",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 22:55 del 31 dicembre 2026 tra Svincolo Baveno e Svincolo Carpugnino in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2026-12-31T21:57:00Z",
-   "lat": 45.91456,
-   "lon": 8.48516,
-   "da": "Baveno",
-   "lat2": 45.85493,
-   "lon2": 8.53647,
-   "a": "Carpugnino",
-   "km": 9.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "72741c4f1bbaf031",
@@ -783,16 +783,6 @@
    "km": 5.5
   },
   {
-   "id": "82863a63d4ab4589",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "nevischio dalle 19:39 del 31 dicembre 2026 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2026-12-31T18:43:00Z",
-   "lat": 45.77933,
-   "lon": 6.97314,
-   "da": "Courmayeur Sud"
-  },
-  {
    "id": "4e7d05d7d2ea2299",
    "strada": "A1 Raccordo Sasso Marconi-SS64",
    "testo": "mezzi spargisale in azione dalle 18:41 del 31 dicembre 2026 tra Svincolo Sasso Marconi - SS325 e Svincolo Sasso Marconi - SS64",
@@ -1200,17 +1190,6 @@
    "dirlat": 45.7795805,
    "dirlon": 10.425873,
    "dir": "Brescia"
-  },
-  {
-   "id": "e8f1e16455311c05",
-   "strada": "SS24 Del Monginevro",
-   "testo": "divieto di circolazione dei mezzi con peso superiore a 26 tonnellate causa condizioni meteo avverse tra Incrocio Cesana Torinese e Incrocio Colle Di Monginevro/Confine Con La Francia",
-   "tipo": "altro",
-   "quando": "2026-12-31T12:28:00Z",
-   "lat": 44.9524431,
-   "lon": 6.7906727,
-   "da": "Cesana Torinese",
-   "indicativo": true
   },
   {
    "id": "aspi557381",
