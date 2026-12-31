@@ -1,26 +1,54 @@
 {
- "aggiornato": "2026-12-31T04:03+00:00",
+ "aggiornato": "2026-12-31T04:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (225 cantieri)",
+  "Autostrade (cantieri)": "ok (224 cantieri)",
   "Francia": "ok (245 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "1a1aa47d41cf0412",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "pioggia dalle 05:01 del 31 dicembre 2026 tra Allacciamento A7 Milano-Genova e Allacciamento A10 - A06 al Km 45",
-   "tipo": "meteo",
-   "quando": "2026-12-31T04:02:00Z"
+   "id": "90c57ca7f64d24a7",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicolo fermo o in avaria dalle 05:07 del 31 dicembre 2026 tra Svincolo Bergamo e Svincolo Dalmine in direzione Milano",
+   "tipo": "altro",
+   "quando": "2026-12-31T04:09:00Z",
+   "lat": 45.73836,
+   "lon": 9.75989,
+   "da": "Bergamo",
+   "lat2": 45.6476,
+   "lon2": 9.62611,
+   "a": "Dalmine",
+   "km": 17.4,
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "ad14440580f8501c",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "personale su strada causa lavori dalle 05:04 alle 05:49 del 31 dicembre 2026 tra Svincolo Castel S.Pietro e Allacciamento Diramazione Per Ravenna in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2026-12-31T04:05:00Z",
+   "lat": 43.3197151,
+   "lon": 13.1301735,
+   "da": "Castel S.Pietro",
+   "lat2": 44.4107202,
+   "lon2": 12.1078116,
+   "a": "Per Ravenna",
+   "indicativo": true,
+   "km": 175.7,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
   },
   {
    "id": "1b8b4eda81b31d0a",
    "strada": "A26 Genova-Gravellona Toce",
    "testo": "incidente dalle 04:53 del 31 dicembre 2026 tra Svincolo Gravellona Toce-SS34 Lago Maggiore e Svincolo Baveno in direzione Genova Voltri",
    "tipo": "incidente",
-   "quando": "2026-12-31T04:01:00Z",
+   "quando": "2026-12-31T04:04:00Z",
    "lat": 45.9340701,
    "lon": 8.4404364,
    "da": "Gravellona Toce-SS34 Lago Maggiore",
@@ -32,6 +60,13 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "1a1aa47d41cf0412",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "pioggia dalle 05:01 del 31 dicembre 2026 tra Allacciamento A7 Milano-Genova e Allacciamento A10 - A06 al Km 45",
+   "tipo": "meteo",
+   "quando": "2026-12-31T04:02:00Z"
   },
   {
    "id": "36969c513afc18af",
@@ -86,41 +121,6 @@
    "lat": 44.84133,
    "lon": 10.33258,
    "da": "Parma"
-  },
-  {
-   "id": "a902f055d5e6f494",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada causa lavori dalle 04:46 alle 05:30 del 31 dicembre 2026 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
-   "tipo": "lavori",
-   "quando": "2026-12-31T03:48:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 43.3197151,
-   "lon2": 13.1301735,
-   "a": "Castel S.Pietro",
-   "indicativo": true,
-   "km": 225.0,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "a566a424392610a0",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "incidente dalle 04:36 del 31 dicembre 2026 tra Svincolo Corso Malta e Svincolo Capodimonte in direzione Pozzuoli",
-   "tipo": "incidente",
-   "quando": "2026-12-31T03:41:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta",
-   "lat2": 40.86684,
-   "lon2": 14.24429,
-   "a": "Capodimonte",
-   "km": 3.7,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "c17e7bb471f6fa9c",
@@ -180,19 +180,6 @@
    "testo": "neve a Incrocio Sempione/Svizzera in direzione Incrocio Sempione/Svizzera",
    "tipo": "meteo",
    "quando": "2026-12-31T03:33:00Z"
-  },
-  {
-   "id": "82f35ba6a3bb38d4",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "personale su strada causa lavori dalle 04:31 alle 05:16 del 31 dicembre 2026 tra Svincolo Albisola e Svincolo A10 - A06 al Km 44 in direzione Ventimiglia",
-   "tipo": "lavori",
-   "quando": "2026-12-31T03:32:00Z",
-   "lat": 44.33489,
-   "lon": 8.50747,
-   "da": "Albisola",
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "0a6cba22eaef8314",
@@ -1067,6 +1054,16 @@
    "lat2": 45.70075,
    "lon2": 8.60839,
    "a": "Castelletto Ticino"
+  },
+  {
+   "id": "4383ab85cd5abeb0",
+   "strada": "A8 Milano-Varese",
+   "testo": "pioggia dalle 18:47 del 30 dicembre 2026 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
+   "tipo": "meteo",
+   "quando": "2026-12-30T17:48:00Z",
+   "lat2": 45.64977,
+   "lon2": 8.84437,
+   "a": "Varese"
   },
   {
    "id": "aspi557381",
@@ -5113,27 +5110,6 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
-  },
-  {
-   "id": "aspi756441",
-   "strada": "A1 Milano-Napoli (Autostrade)",
-   "testo": "cantiere tra Allac. A16 Napoli-Canosa - All. A01 / Ramo C (dal km 753.8 al km 755.0) in direzione Napoli: riduzione a 2 corsie (opere in verde), limite 90 km/h · dal 30/12 20:12 al 31/12 06:00",
-   "tipo": "lavori",
-   "inizio": "2026-12-30T19:12+00:00",
-   "fine": "2026-12-31T05:00+00:00",
-   "corsie": "riduzione a 2 corsie",
-   "lat": 40.9020491137849,
-   "lon": 14.3193405340866,
-   "da": "Allac. A16 Napoli-Canosa - All. A01 / Ramo C",
-   "paese": "Italia",
-   "fonte": "Autostrade per l'Italia",
-   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
-   "lat2": 40.8918816193882,
-   "lon2": 14.3177748756492,
-   "km": 1.2,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "aspi855921",
