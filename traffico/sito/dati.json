@@ -1,10 +1,10 @@
 {
- "aggiornato": "2027-01-01T13:27+00:00",
+ "aggiornato": "2027-01-01T13:41+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (225 cantieri)",
-  "Francia": "ok (398 eventi)",
+  "Francia": "ok (396 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
@@ -296,47 +296,69 @@
    "km": 3.2
   },
   {
-   "id": "54b8e54c2a434a6d",
-   "strada": "SS184 Delle Gambarie",
-   "testo": "senso unico alternato causa lavori dalle 06:30 del 14 ottobre 2026 alle 17:30 del 17 aprile 2027 tra Incrocio Gallico - SS18 Tirrena Inferiore e Incrocio Gambarie - SS183 Aspromonte Jonio",
-   "tipo": "lavori",
-   "quando": "2026-12-31T10:40:00Z",
-   "lat": 38.171619,
-   "lon": 15.651032,
-   "da": "Gallico - SS18 Tirrena Inferiore",
-   "lat2": 38.167441,
-   "lon2": 15.836312,
-   "a": "Gambarie - SS183 Aspromonte Jonio",
-   "indicativo": true,
-   "km": 19.4
+   "id": "92e25e81f70c66d2",
+   "strada": "A4 Milano-Brescia",
+   "testo": "pedoni dalle 14:38 del 1 gennaio 2027 a Svincolo Bergamo",
+   "tipo": "altro",
+   "quando": "2027-01-01T13:40:00Z",
+   "lat": 45.73836,
+   "lon": 9.75989,
+   "da": "Bergamo"
   },
   {
-   "id": "303f6662c8975c42",
-   "strada": "SS219 Di Gubbio E Piandassino",
-   "testo": "senso unico alternato causa lavori dalle 06:00 del 7 alle 18:00 del 8 gennaio 2027 tra Incrocio Madonna D.Ponte - SS452 Della Contessa e Incrocio Raggio",
-   "tipo": "lavori",
-   "quando": "2026-12-31T10:38:00Z",
-   "lat2": 44.8383888,
-   "lon2": 7.2259647,
-   "a": "Raggio",
-   "indicativo": true
+   "id": "608d5d928f1d7034",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 14:28 del 1 gennaio 2027 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2027-01-01T13:40:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 42.01929,
+   "lon2": 12.9174,
+   "a": "Vicovaro-Mandela",
+   "km": 9.8,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
   },
   {
-   "id": "5792768189ebae7e",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "pioggia tra Svincolo Nus e Svincolo Aosta Est-Autoporto",
-   "tipo": "meteo",
-   "quando": "2027-01-01T13:26:00Z",
-   "lat": 45.74156,
-   "lon": 7.47786,
-   "da": "Nus"
+   "id": "79330ab262992d6e",
+   "strada": "R00 Raccordo Siena-Firenze",
+   "testo": "traffico rallentato causa veicolo in avaria a Svincolo Tavarnelle (Direzione Firenze) in direzione Raccordo Siena",
+   "tipo": "code",
+   "quando": "2027-01-01T13:39:00Z"
+  },
+  {
+   "id": "c8a5a87ccc1246eb",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 14:32 del 1 gennaio 2027 tra Svincolo Carpugnino e Svincolo Baveno in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2027-01-01T13:39:00Z",
+   "lat": 45.85493,
+   "lon": 8.53647,
+   "da": "Carpugnino",
+   "lat2": 45.91456,
+   "lon2": 8.48516,
+   "a": "Baveno",
+   "km": 9.3,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
+  },
+  {
+   "id": "c1d70323e9d44056",
+   "strada": "SS268 Del Vesuvio",
+   "testo": "materiali dispersi a Incrocio A30 - Caserta Salerno in direzione Incrocio Scafati",
+   "tipo": "altro",
+   "quando": "2027-01-01T13:37:00Z"
   },
   {
    "id": "a9a3b324d5410993",
    "strada": "A30 Caserta-Salerno",
    "testo": "veicolo fermo o in avaria dalle 14:24 del 1 gennaio 2027 tra Svincolo Palma Campania e Svincolo Sarno in direzione Salerno",
    "tipo": "altro",
-   "quando": "2027-01-01T13:26:00Z",
+   "quando": "2027-01-01T13:34:00Z",
    "lat": 40.8455,
    "lon": 14.54639,
    "da": "Palma Campania",
@@ -349,18 +371,89 @@
    "dir": "Salerno"
   },
   {
-   "id": "1b933a3150b9446e",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 13:44 del 1 gennaio 2027 tra Svincolo Aosta Ovest-Aymavilles e Svincolo Morgex (entrata Direzione Sud) in direzione Monte Bianco",
+   "id": "af625b163a040edd",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 14:30 del 1 gennaio 2027 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela in direzione Teramo",
    "tipo": "altro",
-   "quando": "2027-01-01T13:26:00Z"
+   "quando": "2027-01-01T13:32:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 42.01929,
+   "lon2": 12.9174,
+   "a": "Vicovaro-Mandela",
+   "km": 9.8,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "827d8ef98dc15899",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicoli scortati per maltempo causa perdita di carico dalle 14:30 del 1 gennaio 2027 tra Svincolo Cavenago e Svincolo Capriate in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2027-01-01T13:31:00Z",
+   "lat": 45.58016,
+   "lon": 9.42132,
+   "da": "Cavenago",
+   "lat2": 45.61165,
+   "lon2": 9.54821,
+   "a": "Capriate",
+   "km": 12.6,
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "2ce939ca30450c9c",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicolo fermo o in avaria dalle 14:28 del 1 gennaio 2027 tra Svincolo Grumello e Svincolo Ponte Oglio in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2027-01-01T13:30:00Z",
+   "lat": 45.63374,
+   "lon": 9.85177,
+   "da": "Grumello",
+   "lat2": 45.62469,
+   "lon2": 9.89266,
+   "a": "Ponte Oglio",
+   "km": 4.0,
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "95464dbb99d7281c",
+   "strada": "SS78 Picena",
+   "testo": "traffico rallentato causa perdita di liquido sull asfalto a Incrocio Abbadia Di Fiastra in direzione Incrocio Sforzacosta - SS77 Della Val Di Chienti",
+   "tipo": "code",
+   "quando": "2027-01-01T13:29:00Z",
+   "lat": 43.2211303,
+   "lon": 13.4043918,
+   "da": "Abbadia Di Fiastra",
+   "indicativo": true,
+   "dirlat": 43.2792282,
+   "dirlon": 13.6657751,
+   "dir": "SS77 Della Val Di Chienti"
+  },
+  {
+   "id": "a4f663dd44090f88",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 14:07 del 1 gennaio 2027 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
+   "tipo": "altro",
+   "quando": "2027-01-01T13:28:00Z",
+   "lat2": 44.50584,
+   "lon2": 8.70467,
+   "a": "Masone",
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
   },
   {
    "id": "8f2dcadec7f76b7d",
    "strada": "A56 Tangenziale Di Napoli",
    "testo": "incidente dalle 13:57 del 1 gennaio 2027 tra Svincolo Viale Maddalena e Svincolo Corso Malta in direzione Pozzuoli",
    "tipo": "incidente",
-   "quando": "2027-01-01T13:25:00Z",
+   "quando": "2027-01-01T13:28:00Z",
    "lat": 40.9460592,
    "lon": 14.2542587,
    "da": "Viale Maddalena",
@@ -372,6 +465,23 @@
    "dirlat": 40.822643,
    "dirlon": 14.1219109,
    "dir": "Pozzuoli"
+  },
+  {
+   "id": "5792768189ebae7e",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "pioggia tra Svincolo Nus e Svincolo Aosta Est-Autoporto",
+   "tipo": "meteo",
+   "quando": "2027-01-01T13:26:00Z",
+   "lat": 45.74156,
+   "lon": 7.47786,
+   "da": "Nus"
+  },
+  {
+   "id": "1b933a3150b9446e",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 13:44 del 1 gennaio 2027 tra Svincolo Aosta Ovest-Aymavilles e Svincolo Morgex (entrata Direzione Sud) in direzione Monte Bianco",
+   "tipo": "altro",
+   "quando": "2027-01-01T13:26:00Z"
   },
   {
    "id": "4c67d2852efe227a",
@@ -456,35 +566,11 @@
    "dir": "Ancona"
   },
   {
-   "id": "808eb22277aaf6aa",
-   "strada": "A50 Tangenziale Ovest Di Milano",
-   "testo": "code per 1 km causa incidente precedente tra Svincolo SS.35 Dei Giovi: Pavia-Rozzano-Assago e Svincolo SP59 Vigevanese Vecchia: Trezzano in direzione Allacciamento A8 Milano-Varese",
-   "tipo": "incidente",
-   "quando": "2027-01-01T13:20:00Z"
-  },
-  {
    "id": "778e79787aeb286c",
    "strada": "A5 Torino-Courmayeur",
    "testo": "neve dalle 13:26 del 1 gennaio 2027 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo A05-SS26DIR",
    "tipo": "meteo",
    "quando": "2027-01-01T13:20:00Z"
-  },
-  {
-   "id": "b1605f52e1e3a9a4",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 13:57 del 1 gennaio 2027 tra Svincolo Tivoli e Svincolo Castel Madama in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2027-01-01T13:19:00Z",
-   "lat": 41.92609,
-   "lon": 12.76793,
-   "da": "Tivoli",
-   "lat2": 41.95638,
-   "lon2": 12.86561,
-   "a": "Castel Madama",
-   "km": 10.5,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "6bff2406d09a03e0",
@@ -515,19 +601,6 @@
    "dir": "Milano"
   },
   {
-   "id": "24080b8f41b072bf",
-   "strada": "A13 Bologna-Padova",
-   "testo": "veicolo fermo o in avaria dalle 14:13 del 1 gennaio 2027 tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Occhiobello in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2027-01-01T13:16:00Z",
-   "lat2": 44.92331,
-   "lon2": 11.59147,
-   "a": "Occhiobello",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "7f6fb1003c88703b",
    "strada": "SS146 Di Chianciano",
    "testo": "traffico rallentato causa incidente tra 4,248 km dopo Incrocio Pienza e 5,497 km prima di Incrocio S.Quirico D orcia - SS2 Cassia",
@@ -541,16 +614,6 @@
    "a": "S.Quirico D orcia - SS2 Cassia",
    "indicativo": true,
    "km": 7.7
-  },
-  {
-   "id": "fa2a8f12012e4f7b",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "incidente tra 4,773 km dopo Svincolo Monte Corvino - Pontecagnano Sud e 261 m prima di Svincolo Battipaglia",
-   "tipo": "incidente",
-   "quando": "2027-01-01T13:15:00Z",
-   "lat2": 40.62008,
-   "lon2": 14.9756,
-   "a": "Battipaglia"
   },
   {
    "id": "a3342dae2df334ce",
@@ -585,19 +648,6 @@
    "dirlat": 46.5052624,
    "dirlon": 13.5783734,
    "dir": "Tarvisio"
-  },
-  {
-   "id": "a4f663dd44090f88",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 14:07 del 1 gennaio 2027 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2027-01-01T13:09:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "e3772d2833d94c31",
@@ -658,24 +708,6 @@
    "lat": 45.73952,
    "lon": 7.38881,
    "da": "Aosta"
-  },
-  {
-   "id": "d4841b84e1475685",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "perdita di carico dalle 14:01 del 1 gennaio 2027 tra Svincolo Montopoli In Val D arno e Svincolo Santa Croce Sull arno in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2027-01-01T13:02:00Z",
-   "lat": 43.6702986,
-   "lon": 10.7608316,
-   "da": "Montopoli In Val D arno",
-   "lat2": 43.69245,
-   "lon2": 10.78633,
-   "a": "Santa Croce Sull arno",
-   "indicativo": true,
-   "km": 3.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "15dd0548e89790e2",
@@ -932,13 +964,6 @@
    "quando": "2027-01-01T11:51:00Z"
   },
   {
-   "id": "44bf35cc807d436e",
-   "strada": "SS10 Padana Inferiore",
-   "testo": "pulizia del manto stradale a Incrocio Castello Annone",
-   "tipo": "altro",
-   "quando": "2027-01-01T11:49:00Z"
-  },
-  {
    "id": "0e16aa687d8a6fb9",
    "strada": "A4 Padova-Venezia",
    "testo": "chiusura nodo causa lavori dalle 01:00 del 30 dicembre 2026 alle 05:30 del 18 gennaio 2027 a Allacciamento A13 Bologna-Padova in direzione Bologna provenendo da Venezia",
@@ -1007,19 +1032,6 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
-  },
-  {
-   "id": "7ac805d8eb53d1f0",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 11:15 del 1 gennaio 2027 a Barriera Di Teramo in direzione Roma",
-   "tipo": "altro",
-   "quando": "2027-01-01T10:16:00Z",
-   "lat": 42.5966,
-   "lon": 13.71652,
-   "da": "Teramo",
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "e7a60b9b8d714069",
@@ -10247,19 +10259,6 @@
    "paese": "Francia"
   },
   {
-   "id": "121afcf9210089bf",
-   "strada": "N83 (Francia)",
-   "testo": "segnalazione dalle 13:23 del 1 gennaio 2027 alle 14:30 del 1 gennaio 2027 · Branches su la carreggiata. Le patrouilleur DIR Est se rend su place. Prudence · 3674 m a sud di 42760",
-   "tipo": "altro",
-   "quando": "2027-01-01T13:24:16.943+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T13:23:00+01:00",
-   "fine": "2027-01-01T14:30:00+01:00",
-   "lat": 46.88433,
-   "lon": 5.72544,
-   "paese": "Francia"
-  },
-  {
    "id": "ce1dd60e2cab650f",
    "strada": "Strada (Francia)",
    "testo": "segnalazione dalle 13:25 del 1 gennaio 2027 · Arbre su carreggiata",
@@ -10429,19 +10428,6 @@
    "paese": "Francia",
    "lat2": 47.80953,
    "lon2": 5.54275
-  },
-  {
-   "id": "9827a373f7b99367",
-   "strada": "N19 (Francia)",
-   "testo": "condizioni meteo dalle 12:22 del 1 gennaio 2027 alle 14:30 del 1 gennaio 2027 · 4290 m a est di Fayl-Billot · Direzione Paris (da Delle - Suisse)",
-   "tipo": "meteo",
-   "quando": "2027-01-01T13:40:39.142+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T12:22:00+01:00",
-   "fine": "2027-01-01T14:30:00+01:00",
-   "lat": 47.76784,
-   "lon": 5.70736,
-   "paese": "Francia"
   },
   {
    "id": "345ca61a5cb48946",
