@@ -1,10 +1,10 @@
 {
- "aggiornato": "2027-01-01T11:56+00:00",
+ "aggiornato": "2027-01-01T12:11+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (225 cantieri)",
-  "Francia": "ok (353 eventi)",
+  "Francia": "ok (349 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
@@ -303,6 +303,17 @@
    "km": 3.2
   },
   {
+   "id": "7719fc7d4fc789af",
+   "strada": "SS183 Aspromonte Jonio",
+   "testo": "senso unico alternato causa lavori dalle 06:30 del 7 settembre 2026 alle 17:30 del 17 aprile 2027 tra Incrocio Brandano - SS112 D aspromonte e Incrocio Gambarie",
+   "tipo": "lavori",
+   "quando": "2026-12-31T10:41:00Z",
+   "lat2": 38.1670595,
+   "lon2": 15.8365628,
+   "a": "Gambarie",
+   "indicativo": true
+  },
+  {
    "id": "54b8e54c2a434a6d",
    "strada": "SS184 Delle Gambarie",
    "testo": "senso unico alternato causa lavori dalle 06:30 del 14 ottobre 2026 alle 17:30 del 17 aprile 2027 tra Incrocio Gallico - SS18 Tirrena Inferiore e Incrocio Gambarie - SS183 Aspromonte Jonio",
@@ -318,6 +329,13 @@
    "km": 19.4
   },
   {
+   "id": "02efbb6d843e91c4",
+   "strada": "SP51(VI) Vicere",
+   "testo": "senso unico alternato causa lavori dalle 08:30 del 7 alle 16:30 del 30 gennaio 2027 tra Incrocio Camatte e Incrocio SP77-Poianella",
+   "tipo": "lavori",
+   "quando": "2026-12-31T10:38:00Z"
+  },
+  {
    "id": "303f6662c8975c42",
    "strada": "SS219 Di Gubbio E Piandassino",
    "testo": "senso unico alternato causa lavori dalle 06:00 del 7 alle 18:00 del 8 gennaio 2027 tra Incrocio Madonna D.Ponte - SS452 Della Contessa e Incrocio Raggio",
@@ -327,6 +345,121 @@
    "lon2": 7.2259647,
    "a": "Raggio",
    "indicativo": true
+  },
+  {
+   "id": "d17c80657162d891",
+   "strada": "R06 Raccordo Bettolle-Perugia",
+   "testo": "riduzione di carreggiata causa lavori dalle 06:00 del 28 maggio 2026 alle 18:00 del 3 gennaio 2028 tra Svincolo Pietraia e Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra in direzione Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra",
+   "tipo": "lavori",
+   "quando": "2026-12-31T10:35:00Z",
+   "lat": 43.197,
+   "lon": 11.98416,
+   "da": "Pietraia"
+  },
+  {
+   "id": "8701d0b5b8dee223",
+   "strada": "R06 Raccordo Bettolle-Perugia",
+   "testo": "chiusura notturna, tratto chiuso causa lavori dalle 21:00 del 7 alle 06:00 del 9 gennaio 2027 tra Svincolo Perugia Stadio-Madonna Alta e Svincolo Perugia Centro-Prepo in direzione Svincolo Ponte S.Giovanni-SS3 Bis-Raccordo Orte-Ra",
+   "tipo": "chiusura",
+   "quando": "2026-12-31T10:33:00Z"
+  },
+  {
+   "id": "1ff4b375b2f4af0d",
+   "strada": "Bologna Via Serena",
+   "testo": "fondo stradale dissestato a Via Serena",
+   "tipo": "altro",
+   "quando": "2027-01-01T12:10:00Z"
+  },
+  {
+   "id": "5c72ad60ec2f979b",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "nevischio dalle 12:04 del 1 gennaio 2027 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2027-01-01T12:09:00Z"
+  },
+  {
+   "id": "faabc3afc3449eca",
+   "strada": "A1 Milano-Bologna",
+   "testo": "nebbia a banchi dalle 01:25 del 1 gennaio 2027 tra Allacciamento Piacenza sud e Allacciamento Fiorenzuola",
+   "tipo": "meteo",
+   "quando": "2027-01-01T12:09:00Z",
+   "lat": 45.04483,
+   "lon": 9.7504,
+   "da": "Piacenza sud",
+   "lat2": 44.95754,
+   "lon2": 9.91092,
+   "a": "Fiorenzuola",
+   "km": 19.1
+  },
+  {
+   "id": "6d86290519b438b2",
+   "strada": "Bologna Via di San Luca",
+   "testo": "traffico congestionato a Via di San Luca",
+   "tipo": "altro",
+   "quando": "2027-01-01T12:08:00Z"
+  },
+  {
+   "id": "382b4fbeedb09d2b",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 13:00 del 1 gennaio 2027 tra Allacciamento A28 Venezia-Belluno e Svincolo Treviso Nord in direzione Venezia",
+   "tipo": "altro",
+   "quando": "2027-01-01T12:05:00Z",
+   "lat2": 45.72494,
+   "lon2": 12.28581,
+   "a": "Treviso Nord",
+   "dirlat": 45.4371908,
+   "dirlon": 12.3345898,
+   "dir": "Venezia"
+  },
+  {
+   "id": "96db628b860605b1",
+   "strada": "A12 Roma-Civitavecchia",
+   "testo": "veicolo fermo o in avaria dalle 12:57 del 1 gennaio 2027 tra Barriera Di Roma Ovest e Svincolo Torrimpietra in direzione S.s. 1 Aurelia",
+   "tipo": "altro",
+   "quando": "2027-01-01T12:01:00Z",
+   "lat": 41.89123,
+   "lon": 12.2267,
+   "da": "Roma Ovest",
+   "lat2": 41.92074,
+   "lon2": 12.20253,
+   "a": "Torrimpietra",
+   "km": 4.6,
+   "dirlat": 44.1125891,
+   "dirlon": 8.244297,
+   "dir": "S.s. 1 Aurelia"
+  },
+  {
+   "id": "16967a62d3c5a762",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 12:58 del 1 gennaio 2027 tra Allacciamento A4 Padova - Venezia e Svincolo Treviso Sud in direzione Belluno",
+   "tipo": "altro",
+   "quando": "2027-01-01T12:01:00Z",
+   "lat2": 45.64841,
+   "lon2": 12.31645,
+   "a": "Treviso Sud",
+   "dirlat": 46.2805407,
+   "dirlon": 12.0789137,
+   "dir": "Belluno"
+  },
+  {
+   "id": "82ced620857182d7",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "traffico rallentato causa materiali dispersi a Incrocio Abbadia Lariana in direzione Incrocio Monza - SS527 Bustese",
+   "tipo": "code",
+   "quando": "2027-01-01T11:57:00Z",
+   "lat": 45.89414,
+   "lon": 9.35024,
+   "da": "Abbadia Lariana",
+   "dirlat": 45.602631,
+   "dirlon": 8.8117939,
+   "dir": "SS527 Bustese"
+  },
+  {
+   "id": "d7f30c16e8474137",
+   "strada": "A51 Tangenziale Est Di Milano",
+   "testo": "segnalazione ostacolo a Svincolo Agrate B.: Sp13 Melzo-Monza-Dogana in direzione Allacciamento A1 Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2027-01-01T11:57:00Z"
   },
   {
    "id": "d923bb3cad949de1",
@@ -423,13 +556,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "1b4faf9eade59df5",
-   "strada": "Roma Via Amico Aspertini",
-   "testo": "incidente traffico rallentato a Via Anton Domenico Gabbiani",
-   "tipo": "incidente",
-   "quando": "2027-01-01T11:50:00Z"
-  },
-  {
    "id": "44bf35cc807d436e",
    "strada": "SS10 Padana Inferiore",
    "testo": "pulizia del manto stradale a Incrocio Castello Annone",
@@ -462,33 +588,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "8d18ac033359c507",
-   "strada": "A35Var BreBeMi",
-   "testo": "nebbia tra Barriera A35 - Liscate e Svincolo Vignate - Liscate",
-   "tipo": "meteo",
-   "quando": "2027-01-01T11:45:00Z",
-   "lat2": 45.47858,
-   "lon2": 9.38634,
-   "a": "Vignate - Liscate"
-  },
-  {
-   "id": "219c829ece4c97ce",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 12:43 del 1 gennaio 2027 tra Svincolo Baiano e Svincolo Avellino Ovest in direzione Canosa",
-   "tipo": "altro",
-   "quando": "2027-01-01T11:45:00Z",
-   "lat": 40.94132,
-   "lon": 14.6156,
-   "da": "Baiano",
-   "lat2": 40.91423,
-   "lon2": 14.74741,
-   "a": "Avellino Ovest",
-   "km": 13.8,
-   "dirlat": 44.5535604,
-   "dirlon": 10.4119138,
-   "dir": "Canosa"
   },
   {
    "id": "51fc84b6b5e3d686",
@@ -545,13 +644,6 @@
    "dir": "Genova"
   },
   {
-   "id": "454ee19a0834379c",
-   "strada": "Bologna Via Paolo Nanni Costa",
-   "testo": "fondo stradale dissestato a Via Paolo Nanni Costa",
-   "tipo": "altro",
-   "quando": "2027-01-01T11:35:00Z"
-  },
-  {
    "id": "77d5588714de7dc0",
    "strada": "A6 Torino-Savona",
    "testo": "traffico rallentato con code a tratti tra 5,9 km dopo Svincolo Altare e 7,684 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
@@ -565,13 +657,6 @@
    "dir": "Savona"
   },
   {
-   "id": "50246edf1f34f95c",
-   "strada": "A6 Torino-Savona",
-   "testo": "veicolo in avaria a Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
-   "tipo": "altro",
-   "quando": "2027-01-01T11:35:00Z"
-  },
-  {
    "id": "c9e47cca5a20a62a",
    "strada": "A1 Diramazione Roma Nord",
    "testo": "veicolo fermo o in avaria dalle 12:31 del 1 gennaio 2027 tra Allacciamento A90-GRA e Svincolo Settebagni in direzione autostrada Milano-Napoli",
@@ -583,23 +668,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "a0b595aead6c26f5",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "perdita di carico dalle 12:29 del 1 gennaio 2027 tra Svincolo Loreto-Porto Recanati e Svincolo Macerata in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2027-01-01T11:32:00Z",
-   "lat": 43.43227,
-   "lon": 13.64533,
-   "da": "Loreto-Porto Recanati",
-   "lat2": 43.26612,
-   "lon2": 13.48932,
-   "a": "Macerata",
-   "km": 26.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "0e16aa687d8a6fb9",
@@ -672,13 +740,6 @@
    "indicativo": true
   },
   {
-   "id": "b4a8b2ca6073ad4a",
-   "strada": "SS239 Di Campiglio",
-   "testo": "traffico rallentato causa traffico intenso a Incrocio Madonna Di Campiglio Nord",
-   "tipo": "code",
-   "quando": "2027-01-01T11:11:00Z"
-  },
-  {
    "id": "083b15c47a78bb02",
    "strada": "A24 Roma-Teramo",
    "testo": "animali sulla strada dalle 11:23 del 1 gennaio 2027 tra Svincolo Tornimparte e Svincolo L aquila Ovest",
@@ -693,42 +754,11 @@
    "km": 15.1
   },
   {
-   "id": "762341883a38a120",
-   "strada": "A1 Milano-Bologna",
-   "testo": "nebbia a banchi dalle 01:25 del 1 gennaio 2027 tra Svincolo Lodi e Allacciamento Fiorenzuola",
-   "tipo": "meteo",
-   "quando": "2027-01-01T11:08:00Z",
-   "lat": 45.2753,
-   "lon": 9.44963,
-   "da": "Lodi",
-   "lat2": 44.95754,
-   "lon2": 9.91092,
-   "a": "Fiorenzuola",
-   "km": 60.7
-  },
-  {
-   "id": "0929341f851bd371",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "nevischio dalle 12:04 del 1 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2027-01-01T11:05:00Z",
-   "lat": 45.77933,
-   "lon": 6.97314,
-   "da": "Courmayeur Sud"
-  },
-  {
    "id": "0c9b817c1fdb05f8",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "neve dalle 12:58 del 1 gennaio 2027 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
    "tipo": "meteo",
    "quando": "2027-01-01T11:02:00Z"
-  },
-  {
-   "id": "c1199d534cfccb82",
-   "strada": "Roma Via del Trullo",
-   "testo": "incidente traffico rallentato a Via di Vigna Consorti",
-   "tipo": "incidente",
-   "quando": "2027-01-01T11:00:00Z"
   },
   {
    "id": "bf7d292cb73100c2",
@@ -762,23 +792,6 @@
    "testo": "veicolo in avaria a Incrocio Foggia - SS16 Adriatica in direzione Sannitico",
    "tipo": "altro",
    "quando": "2027-01-01T10:41:00Z"
-  },
-  {
-   "id": "3eae1c198b638e83",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "veicolo fermo o in avaria dalle 11:31 del 1 gennaio 2027 tra Svincolo Torrimpietra e Svincolo Cerveteri-Ladispoli in direzione S.s. 1 Aurelia",
-   "tipo": "altro",
-   "quando": "2027-01-01T10:36:00Z",
-   "lat": 41.92074,
-   "lon": 12.20253,
-   "da": "Torrimpietra",
-   "lat2": 41.98084,
-   "lon2": 12.08261,
-   "a": "Cerveteri-Ladispoli",
-   "km": 14.4,
-   "dirlat": 44.1125891,
-   "dirlon": 8.244297,
-   "dir": "S.s. 1 Aurelia"
   },
   {
    "id": "2d7963720af2a711",
@@ -1054,20 +1067,6 @@
    "testo": "corsia chiusa tra 5,533 km prima di Incrocio Siena - SS2/SS73/Tangenziale Siena e 352 m dopo Incrocio S.Salvatore A Pilli in direzione Rotatoria Grosseto",
    "tipo": "chiusura",
    "quando": "2027-01-01T07:27:00Z"
-  },
-  {
-   "id": "fdfd40ccdc688be0",
-   "strada": "Genova Via Alessandro Rimassa",
-   "testo": "incidente a Via Alessandro Rimassa",
-   "tipo": "incidente",
-   "quando": "2027-01-01T07:15:00Z"
-  },
-  {
-   "id": "213f2283321d532d",
-   "strada": "Vicenza Viale Sant Agostino",
-   "testo": "incidente a Viale Sant Agostino",
-   "tipo": "incidente",
-   "quando": "2027-01-01T07:05:00Z"
   },
   {
    "id": "90be94e7004e3a98",
@@ -9727,45 +9726,6 @@
    "lon2": 6.58139
   },
   {
-   "id": "bf6ccddc0aac48c0",
-   "strada": "N844 (Francia)",
-   "testo": "condizioni meteo dalle 09:00 del 1 gennaio 2027 alle 13:00 del 1 gennaio 2027 · 620 m a nord di Nantes ponte di Cheviré",
-   "tipo": "meteo",
-   "quando": "2027-01-01T09:09:16.882+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T09:00:00+01:00",
-   "fine": "2027-01-01T13:00:00+01:00",
-   "lat": 47.18535,
-   "lon": -1.61359,
-   "paese": "Francia"
-  },
-  {
-   "id": "f88adad1809111a1",
-   "strada": "N844 (Francia)",
-   "testo": "strada chiusa dalle 09:00 del 1 gennaio 2027 alle 13:00 del 1 gennaio 2027 · 620 m a nord di Nantes ponte di Cheviré",
-   "tipo": "chiusura",
-   "quando": "2027-01-01T09:09:16.882+01:00",
-   "corsie": "carreggiata chiusa",
-   "inizio": "2027-01-01T09:00:00+01:00",
-   "fine": "2027-01-01T13:00:00+01:00",
-   "lat": 47.18535,
-   "lon": -1.61359,
-   "paese": "Francia"
-  },
-  {
-   "id": "a7fc63659b74739d",
-   "strada": "N844 (Francia)",
-   "testo": "segnalazione dalle 09:00 del 1 gennaio 2027 alle 13:00 del 1 gennaio 2027 · 620 m a nord di Nantes ponte di Cheviré",
-   "tipo": "altro",
-   "quando": "2027-01-01T09:09:16.882+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T09:00:00+01:00",
-   "fine": "2027-01-01T13:00:00+01:00",
-   "lat": 47.18535,
-   "lon": -1.61359,
-   "paese": "Francia"
-  },
-  {
    "id": "db6f400f9cfb0c25",
    "strada": "N94 (Francia)",
    "testo": "incidente dalle 10:01 del 1 gennaio 2027 · 6522 m a ovest di Briançon centro · Direzione Montgenèvre (da Gap)",
@@ -10549,19 +10509,6 @@
    "fine": "",
    "lat": 48.52428,
    "lon": -2.88844,
-   "paese": "Francia"
-  },
-  {
-   "id": "a50f85d43848690c",
-   "strada": "N83 (Francia)",
-   "testo": "condizioni meteo dalle 11:59 del 1 gennaio 2027 alle 13:00 del 1 gennaio 2027 · 6189 m a nord di Quingey · Direzione Sud (da nord)",
-   "tipo": "meteo",
-   "quando": "2027-01-01T12:15:27.483+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T11:59:00+01:00",
-   "fine": "2027-01-01T13:00:00+01:00",
-   "lat": 47.13007,
-   "lon": 5.91939,
    "paese": "Francia"
   },
   {
