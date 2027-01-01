@@ -1,26 +1,13 @@
 {
- "aggiornato": "2027-01-01T02:44+00:00",
+ "aggiornato": "2027-01-01T02:58+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (225 cantieri)",
+  "Autostrade (cantieri)": "ok (226 cantieri)",
   "Francia": "ok (294 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
-  {
-   "id": "c534eb2ff6cf4b94",
-   "strada": "A14 Pescara-Bari",
-   "testo": "ripristino incidente causa veicolo in fiamme dalle 17:51 del 31 dicembre 2026 tra Svincolo Bitonto e Allacciamento Bari Nord - Raccordo Per La Tangenziale in direzione Taranto",
-   "tipo": "incidente",
-   "quando": "2026-12-31T22:43:00Z",
-   "lat": 41.14145,
-   "lon": 16.68787,
-   "da": "Bitonto",
-   "dirlat": 40.5488156,
-   "dirlon": 17.0805801,
-   "dir": "Taranto"
-  },
   {
    "id": "5d630188405b1d1a",
    "strada": "A23 Palmanova-Tarvisio",
@@ -491,6 +478,40 @@
    "km": 11.3
   },
   {
+   "id": "a5f8a3e49ccf345d",
+   "strada": "A21 Torino-Brescia",
+   "testo": "lavori tra 6,742 km prima di Svincolo Casteggio e 6,57 km dopo Svincolo Voghera in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2026-12-31T14:14:00Z",
+   "lat": 45.03879,
+   "lon": 9.13709,
+   "da": "Casteggio",
+   "lat2": 45.00098,
+   "lon2": 8.97321,
+   "a": "Voghera",
+   "km": 16.3,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "70f15c9ed6f36069",
+   "strada": "A21 Torino-Brescia",
+   "testo": "lavori tra 2,97 km dopo Svincolo Voghera e 10,192 km prima di Svincolo Casteggio in direzione Brescia",
+   "tipo": "lavori",
+   "quando": "2026-12-31T14:14:00Z",
+   "lat": 45.00098,
+   "lon": 8.97321,
+   "da": "Voghera",
+   "lat2": 45.03879,
+   "lon2": 9.13709,
+   "a": "Casteggio",
+   "km": 16.3,
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
    "id": "485f76c00804604d",
    "strada": "A21 Torino-Brescia",
    "testo": "lavori tra 780 m prima di Svincolo Voghera e 12,55 km dopo Allacciamento A7 Milano-Genova in direzione Torino",
@@ -504,39 +525,18 @@
    "dir": "Torino"
   },
   {
-   "id": "8a4c1db06f743c53",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 22:23 del 31 dicembre 2026 tra Svincolo Alessandria Sud e Svincolo Arona",
-   "tipo": "altro",
-   "quando": "2027-01-01T02:40:00Z",
-   "lat": 44.87699,
-   "lon": 8.57041,
-   "da": "Alessandria Sud",
-   "lat2": 45.72778,
-   "lon2": 8.51624,
-   "a": "Arona",
-   "km": 113.6
-  },
-  {
-   "id": "6272bee0db932d85",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "incidente dalle 03:24 del 1 gennaio 2027 tra Svincolo Fuorigrotta e Svincolo Vomero in direzione allacciamento diramazione Capodichino",
-   "tipo": "incidente",
-   "quando": "2027-01-01T02:40:00Z",
-   "lat": 40.8367,
-   "lon": 14.19873,
-   "da": "Fuorigrotta",
-   "lat2": 40.84622,
-   "lon2": 14.21609,
-   "a": "Vomero",
-   "km": 2.2
+   "id": "b525739c3d4e0e98",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "pioggia dalle 14:55 del 31 dicembre 2026 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
+   "tipo": "meteo",
+   "quando": "2026-12-31T13:56:00Z"
   },
   {
    "id": "73b6c79797f82b6a",
    "strada": "A1 Roma-Napoli",
    "testo": "veicolo fermo o in avaria dalle 03:35 del 1 gennaio 2027 tra Svincolo Cassino e Svincolo Pontecorvo in direzione Roma",
    "tipo": "altro",
-   "quando": "2027-01-01T02:36:00Z",
+   "quando": "2027-01-01T02:58:00Z",
    "lat": 41.45947,
    "lon": 13.79302,
    "da": "Cassino",
@@ -547,6 +547,53 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
+  },
+  {
+   "id": "05285ecb0bec274a",
+   "strada": "SS35 Dei Giovi",
+   "testo": "mezzi spargisale in azione tra 388 m dopo Incrocio Pietrabissarra e 176 m prima di Incrocio Serravalle - SS35 Bis Dei Giovi",
+   "tipo": "altro",
+   "quando": "2027-01-01T02:51:00Z"
+  },
+  {
+   "id": "c534eb2ff6cf4b94",
+   "strada": "A14 Pescara-Bari",
+   "testo": "ripristino incidente causa veicolo in fiamme dalle 17:51 del 31 dicembre 2026 tra Svincolo Bitonto e Allacciamento Bari Nord - Raccordo Per La Tangenziale in direzione Taranto",
+   "tipo": "incidente",
+   "quando": "2027-01-01T02:49:00Z",
+   "lat": 41.14145,
+   "lon": 16.68787,
+   "da": "Bitonto",
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
+  },
+  {
+   "id": "a0d57bf98cdfac39",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 03:46 del 1 gennaio 2027 tra Svincolo Reggio Emilia e Allacciamento A22 Modena-Brennero in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2027-01-01T02:47:00Z",
+   "lat": 44.72938,
+   "lon": 10.62759,
+   "da": "Reggio Emilia",
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "9f2ccecda77fef27",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 22:23 del 31 dicembre 2026 tra Svincolo Casale Monferrato Nord e Svincolo Arona",
+   "tipo": "altro",
+   "quando": "2027-01-01T02:45:00Z",
+   "lat": 45.16878,
+   "lon": 8.49052,
+   "da": "Casale Monferrato Nord",
+   "lat2": 45.72778,
+   "lon2": 8.51624,
+   "a": "Arona",
+   "km": 74.6
   },
   {
    "id": "c68328d3cfec1e2c",
@@ -597,20 +644,6 @@
    "lat": 45.43945,
    "lon": 8.24006,
    "da": "Carisio"
-  },
-  {
-   "id": "d2b862278074054e",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "pioggia dalle 03:18 del 1 gennaio 2027 tra Svincolo Val Vibrata e Svincolo Atri-Pineto",
-   "tipo": "meteo",
-   "quando": "2027-01-01T02:30:00Z",
-   "lat": 42.84195,
-   "lon": 13.90283,
-   "da": "Val Vibrata",
-   "lat2": 42.60722,
-   "lon2": 14.04496,
-   "a": "Atri-Pineto",
-   "km": 34.3
   },
   {
    "id": "831808a712495300",
@@ -664,23 +697,6 @@
    "km": 31.7
   },
   {
-   "id": "bd4474109d0fac4b",
-   "strada": "A7 Milano-Genova",
-   "testo": "veicolo fermo o in avaria dalle 03:06 del 1 gennaio 2027 tra Svincolo Busalla e Svincolo Ronco Scrivia in direzione Milano",
-   "tipo": "altro",
-   "quando": "2027-01-01T02:15:00Z",
-   "lat": 44.5683,
-   "lon": 8.95061,
-   "da": "Busalla",
-   "lat2": 44.60227,
-   "lon2": 8.95115,
-   "a": "Ronco Scrivia",
-   "km": 4.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "3efc0c16a2ef24a2",
    "strada": "SS64 Porrettana",
    "testo": "mezzi spargisale in azione tra 893 m dopo Incrocio Pavana Pistoiese e 6,575 km prima di Incrocio Borgonovo Di Pontecchio Marconi",
@@ -707,37 +723,11 @@
    "km": 28.7
   },
   {
-   "id": "22e7993bec8c9ccf",
-   "strada": "A4 Torino-Milano",
-   "testo": "incidente in uscita causa imprecisate a Svincolo Novara Est in direzione Torino",
-   "tipo": "incidente",
-   "quando": "2027-01-01T01:54:00Z",
-   "lat": 45.46843,
-   "lon": 8.67307,
-   "da": "Novara Est",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "2ded6dc452545508",
    "strada": "A21 Torino-Brescia",
    "testo": "nebbia tra Svincolo Asti Est - E74 - A33 Cuneo e Allacciamento A7 Milano-Genova",
    "tipo": "meteo",
    "quando": "2027-01-01T01:54:00Z"
-  },
-  {
-   "id": "1a4c26ee07eee1b7",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "veicolo in avaria a Svincolo Orbassano in direzione Svincolo Torino - Corso Orbassano",
-   "tipo": "altro",
-   "quando": "2027-01-01T01:54:00Z",
-   "lat": 45.00531,
-   "lon": 7.56608,
-   "da": "Orbassano",
-   "dirlat": 45.037596,
-   "dirlon": 7.6290789,
-   "dir": "Corso Orbassano"
   },
   {
    "id": "8d18ac033359c507",
@@ -5250,6 +5240,27 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "aspi339078",
+   "strada": "A14 Bologna-Taranto (Autostrade)",
+   "testo": "cantiere tra Bitonto - Bari Nord (dal km 664.5 al km 665.2) in direzione Taranto: corsia unica (ripristino urgente x incidente), limite 60 km/h · dal 31/12 17:50 al 01/01 08:50",
+   "tipo": "lavori",
+   "inizio": "2026-12-31T16:50+00:00",
+   "fine": "2027-01-01T07:50+00:00",
+   "corsie": "corsia unica",
+   "lat": 41.1349483752567,
+   "lon": 16.7069601499864,
+   "da": "Bitonto - Bari Nord",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 41.1316334401522,
+   "lon2": 16.7135056573797,
+   "km": 0.7,
+   "dirlat": 40.5488156,
+   "dirlon": 17.0805801,
+   "dir": "Taranto"
   },
   {
    "id": "aspi967928",
