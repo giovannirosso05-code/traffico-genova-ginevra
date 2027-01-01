@@ -1,10 +1,10 @@
 {
- "aggiornato": "2027-01-01T14:26+00:00",
+ "aggiornato": "2027-01-01T14:41+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (234 cantieri)",
-  "Francia": "ok (399 eventi)",
+  "Francia": "ok (397 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
@@ -377,58 +377,185 @@
    "da": "Pantalla"
   },
   {
-   "id": "d83ed66ebd20fa45",
-   "strada": "SS3bis Bis tiberina (e45)",
-   "testo": "scambio di carreggiata causa lavori dalle 14:00 del 31 dicembre 2026 alle 21:00 del 18 luglio 2027 tra Incrocio Massa Martana e Incrocio S.Damiano in direzione Incrocio Ravenna",
+   "id": "eab4d07e983a5f4a",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "code causa lavori dalle 15:37 del 1 gennaio 2027 tra Svincolo Sestri Levante e Svincolo Lavagna in direzione Genova",
    "tipo": "lavori",
-   "quando": "2026-12-31T10:20:00Z",
-   "lat": 42.72621,
-   "lon": 12.53656,
-   "da": "Massa Martana",
-   "lat2": 43.9643838,
-   "lon2": 12.1936507,
-   "a": "S.Damiano",
-   "indicativo": true,
-   "km": 168.5
+   "quando": "2027-01-01T14:41:00Z",
+   "lat": 44.27368,
+   "lon": 9.42238,
+   "da": "Sestri Levante",
+   "lat2": 44.31637,
+   "lon2": 9.3529,
+   "a": "Lavagna",
+   "km": 8.7,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
   },
   {
-   "id": "922a48d0087c3790",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 15:25 del 1 gennaio 2027 tra Svincolo Mercato S.Severino e Allacciamento Salerno - Raccordo Salerno-Avellino in direzione Salerno",
+   "id": "a9e0029f11be6fae",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 15:35 del 1 gennaio 2027 tra Svincolo Casale Monferrato Nord e Allacciamento Diramazione Stroppiana-Santhia in direzione Gravellona Toce",
    "tipo": "altro",
-   "quando": "2027-01-01T14:26:00Z",
-   "lat": 40.7831498,
-   "lon": 14.7557301,
-   "da": "Mercato S.Severino",
-   "lat2": 40.7810263,
-   "lon2": 14.7818498,
-   "a": "Salerno - Raccordo Salerno-Avellino",
+   "quando": "2027-01-01T14:41:00Z",
+   "lat": 45.16878,
+   "lon": 8.49052,
+   "da": "Casale Monferrato Nord",
+   "lat2": 45.2544918,
+   "lon2": 8.443617,
+   "a": "Stroppiana-Santhia",
    "indicativo": true,
-   "km": 2.7,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
+   "km": 12.3,
+   "dirlat": 45.930175,
+   "dirlon": 8.431222,
+   "dir": "Gravellona Toce"
   },
   {
-   "id": "a9aa8388adb267a2",
-   "strada": "SS78 Picena",
-   "testo": "perdita di liquido sull asfalto a Incrocio Abbadia Di Fiastra in direzione Incrocio Sforzacosta - SS77 Della Val Di Chienti",
-   "tipo": "altro",
-   "quando": "2027-01-01T14:25:00Z",
-   "lat": 43.2211303,
-   "lon": 13.4043918,
-   "da": "Abbadia Di Fiastra",
-   "indicativo": true,
-   "dirlat": 43.2792282,
-   "dirlon": 13.6657751,
-   "dir": "SS77 Della Val Di Chienti"
-  },
-  {
-   "id": "7f7b4a875f37f45d",
+   "id": "0cfab73467529616",
    "strada": "SS4 Via Salaria",
-   "testo": "traffico rallentato causa fondo stradale dissestato a Incrocio Taverna Piccinini - SS78 Picena in direzione Incrocio Piazza Fiume",
+   "testo": "fondo stradale dissestato a Incrocio Santa Maria in direzione Incrocio Piazza Fiume",
+   "tipo": "altro",
+   "quando": "2027-01-01T14:39:00Z",
+   "lat": 42.77247,
+   "lon": 13.41125,
+   "da": "Santa Maria"
+  },
+  {
+   "id": "99b7a30af52939f8",
+   "strada": "A14 Bari-Taranto",
+   "testo": "veicolo fermo o in avaria dalle 15:38 del 1 gennaio 2027 a Svincolo Gioia Del Colle in direzione da Bari",
+   "tipo": "altro",
+   "quando": "2027-01-01T14:39:00Z",
+   "lat": 40.80151,
+   "lon": 16.94111,
+   "da": "Gioia Del Colle",
+   "dirlat": 42.4185593,
+   "dirlon": 12.2340471,
+   "dir": "da Bari"
+  },
+  {
+   "id": "8d947644ea95471f",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "veicolo fermo o in avaria dalle 15:35 del 1 gennaio 2027 tra Allacciamento A4 Padova - Venezia e Svincolo Treviso Sud in direzione Belluno",
+   "tipo": "altro",
+   "quando": "2027-01-01T14:36:00Z",
+   "lat2": 45.64841,
+   "lon2": 12.31645,
+   "a": "Treviso Sud",
+   "dirlat": 46.2805407,
+   "dirlon": 12.0789137,
+   "dir": "Belluno"
+  },
+  {
+   "id": "f06d8c83f82bc179",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "prevista neve dalle 15:33 del 1 gennaio 2027 tra Svincolo Vittorio Veneto Nord e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
+   "tipo": "meteo",
+   "quando": "2027-01-01T14:35:00Z",
+   "lat": 46.01662,
+   "lon": 12.28511,
+   "da": "Vittorio Veneto Nord",
+   "lat2": 46.1987776,
+   "lon2": 12.2865915,
+   "a": "Pian Di Vedoia-SS51 Di Alemagna",
+   "indicativo": true,
+   "km": 24.3
+  },
+  {
+   "id": "778e79787aeb286c",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "neve dalle 13:26 del 1 gennaio 2027 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo A05-SS26DIR",
+   "tipo": "meteo",
+   "quando": "2027-01-01T14:34:00Z"
+  },
+  {
+   "id": "690bcad7b66870ca",
+   "strada": "SS346 Del Passo Di S. Pellegrino",
+   "testo": "possibili rallentamenti causa traffico intenso a Incrocio S.Pellegrino",
    "tipo": "code",
-   "quando": "2027-01-01T14:25:00Z"
+   "quando": "2027-01-01T14:32:00Z",
+   "lat": 44.3262965,
+   "lon": 10.8369076,
+   "da": "S.Pellegrino",
+   "indicativo": true
+  },
+  {
+   "id": "1e72eb06d8126adf",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo in avaria a Svincolo Chatillon-Saint Vincent in direzione Courmayeur",
+   "tipo": "altro",
+   "quando": "2027-01-01T14:32:00Z",
+   "lat": 45.74757,
+   "lon": 7.62028,
+   "da": "Chatillon-Saint Vincent",
+   "dirlat": 45.8316548,
+   "dirlon": 6.9461565,
+   "dir": "Courmayeur"
+  },
+  {
+   "id": "84d1e1aca5b8ca87",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "veicolo in avaria a Svincolo Albenga in direzione Genova",
+   "tipo": "altro",
+   "quando": "2027-01-01T14:31:00Z",
+   "lat": 44.06612,
+   "lon": 8.17497,
+   "da": "Albenga",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "f617ae50ad3146dc",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "veicolo fermo o in avaria dalle 15:29 del 1 gennaio 2027 tra Allacciamento A90-GRA e Svincolo Torrenova in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2027-01-01T14:31:00Z",
+   "lat2": 41.83646,
+   "lon2": 12.64376,
+   "a": "Torrenova",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "d576dc4128dbfacf",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 15:30 del 1 gennaio 2027 tra Svincolo Aosta Ovest-Aymavilles e Svincolo Morgex (entrata Direzione Sud) in direzione Monte Bianco",
+   "tipo": "altro",
+   "quando": "2027-01-01T14:31:00Z"
+  },
+  {
+   "id": "4fab26262234f3d7",
+   "strada": "Genova Via Vesuvio",
+   "testo": "incidente a Via Parco del Peralto",
+   "tipo": "incidente",
+   "quando": "2027-01-01T14:31:00Z"
+  },
+  {
+   "id": "bd359c700d4f7e21",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 14:55 del 1 gennaio 2027 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
+   "tipo": "altro",
+   "quando": "2027-01-01T14:30:00Z"
+  },
+  {
+   "id": "3712500012d6b1ad",
+   "strada": "A24 Roma-Teramo",
+   "testo": "personale su strada causa ripristino urgente fondo stradale dalle 15:28 del 1 gennaio 2027 tra Svincolo Carsoli-Oricola e Svincolo Vicovaro-Mandela in direzione Roma",
+   "tipo": "altro",
+   "quando": "2027-01-01T14:29:00Z",
+   "lat": 42.08735,
+   "lon": 13.05826,
+   "da": "Carsoli-Oricola",
+   "lat2": 42.01929,
+   "lon2": 12.9174,
+   "a": "Vicovaro-Mandela",
+   "km": 16.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
   },
   {
    "id": "57de364d158f99b5",
@@ -524,20 +651,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "324574ba2511a202",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "materiali dispersi a Svincolo Diramazione Lucca-Viareggio in direzione Rosignano",
-   "tipo": "altro",
-   "quando": "2027-01-01T14:16:00Z",
-   "lat": 43.8672392,
-   "lon": 10.2506055,
-   "da": "Lucca-Viareggio",
-   "indicativo": true,
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
-  },
-  {
    "id": "81afc57fc39c701f",
    "strada": "A5 Torino-Courmayeur",
    "testo": "veicolo in avaria a Svincolo Chatillon-Saint Vincent in direzione Torino",
@@ -549,13 +662,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "bd359c700d4f7e21",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 14:55 del 1 gennaio 2027 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
-   "tipo": "altro",
-   "quando": "2027-01-01T14:15:00Z"
   },
   {
    "id": "fb76940260bf37d5",
@@ -585,19 +691,6 @@
    "lon2": 9.20682,
    "a": "Rapallo",
    "km": 27.1
-  },
-  {
-   "id": "c33512de1d61b0b4",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 15:11 del 1 gennaio 2027 tra Svincolo Livorno Centro e Svincolo A12 Genova Rosignano in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2027-01-01T14:12:00Z",
-   "lat": 43.56273,
-   "lon": 10.346,
-   "da": "Livorno Centro",
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "2d7963720af2a711",
@@ -704,58 +797,11 @@
    "indicativo": true
   },
   {
-   "id": "c8a5a87ccc1246eb",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 14:32 del 1 gennaio 2027 tra Svincolo Carpugnino e Svincolo Baveno in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2027-01-01T13:49:00Z",
-   "lat": 45.85493,
-   "lon": 8.53647,
-   "da": "Carpugnino",
-   "lat2": 45.91456,
-   "lon2": 8.48516,
-   "a": "Baveno",
-   "km": 9.3,
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
    "id": "c1d70323e9d44056",
    "strada": "SS268 Del Vesuvio",
    "testo": "materiali dispersi a Incrocio A30 - Caserta Salerno in direzione Incrocio Scafati",
    "tipo": "altro",
    "quando": "2027-01-01T13:37:00Z"
-  },
-  {
-   "id": "af625b163a040edd",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 14:30 del 1 gennaio 2027 tra Svincolo Castel Madama e Svincolo Vicovaro-Mandela in direzione Teramo",
-   "tipo": "altro",
-   "quando": "2027-01-01T13:32:00Z",
-   "lat": 41.95638,
-   "lon": 12.86561,
-   "da": "Castel Madama",
-   "lat2": 42.01929,
-   "lon2": 12.9174,
-   "a": "Vicovaro-Mandela",
-   "km": 9.8,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
-  },
-  {
-   "id": "a4f663dd44090f88",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 14:07 del 1 gennaio 2027 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2027-01-01T13:28:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
   },
   {
    "id": "5792768189ebae7e",
@@ -787,13 +833,6 @@
    "testo": "nevischio dalle 14:18 del 1 gennaio 2027 tra Incrocio Controllo Merci AO / A5 e Svincolo Morgex (entrata Direzione Sud)",
    "tipo": "altro",
    "quando": "2027-01-01T13:21:00Z"
-  },
-  {
-   "id": "778e79787aeb286c",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "neve dalle 13:26 del 1 gennaio 2027 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo A05-SS26DIR",
-   "tipo": "meteo",
-   "quando": "2027-01-01T13:20:00Z"
   },
   {
    "id": "7f6fb1003c88703b",
@@ -1018,20 +1057,6 @@
    "km": 29.6
   },
   {
-   "id": "1ff4b375b2f4af0d",
-   "strada": "Bologna Via Serena",
-   "testo": "fondo stradale dissestato a Via Serena",
-   "tipo": "altro",
-   "quando": "2027-01-01T12:10:00Z"
-  },
-  {
-   "id": "6d86290519b438b2",
-   "strada": "Bologna Via di San Luca",
-   "testo": "traffico congestionato a Via di San Luca",
-   "tipo": "altro",
-   "quando": "2027-01-01T12:08:00Z"
-  },
-  {
    "id": "7fe1c13c0063fccd",
    "strada": "SS26dir Diramazione Della Valle D aosta",
    "testo": "neve tra Incrocio Pre St Didier - SS26 Della Valle D aosta e 894 m prima di Incrocio La Strada Del Traforo Del Monte Bianco",
@@ -1100,17 +1125,6 @@
    "indicativo": true
   },
   {
-   "id": "1fb973148844a4d7",
-   "strada": "SS346 Del Passo Di S. Pellegrino",
-   "testo": "traffico rallentato causa traffico intenso a Incrocio S.Pellegrino",
-   "tipo": "code",
-   "quando": "2027-01-01T09:13:00Z",
-   "lat": 44.3262965,
-   "lon": 10.8369076,
-   "da": "S.Pellegrino",
-   "indicativo": true
-  },
-  {
    "id": "46422f5c397a73b1",
    "strada": "A24 Tratto Urbano",
    "testo": "chiusure corsie dalle 09:04 del 1 gennaio 2027 tra Svincolo Tangenziale Est e Svincolo Via Fiorentini in direzione G.r.a.",
@@ -1172,16 +1186,6 @@
    "lon2": 9.50707,
    "a": "Trezzo",
    "km": 23.0
-  },
-  {
-   "id": "a60880a584d6ec47",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia tra Svincolo Caorso e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2027-01-01T05:35:00Z",
-   "lat": 45.05654,
-   "lon": 9.88843,
-   "da": "Caorso"
   },
   {
    "id": "712fb5ebfc6894c2",
@@ -10931,32 +10935,6 @@
    "fine": "",
    "lat": 47.35833,
    "lon": -2.04684,
-   "paese": "Francia"
-  },
-  {
-   "id": "c41af7e3e59aa83b",
-   "strada": "N5 (Francia)",
-   "testo": "incidente dalle 14:20 del 1 gennaio 2027 alle 15:30 del 1 gennaio 2027 · Patrouilleur DIR Est su place en protection · 14918 m a nord di i Rousses · Direzione Suisse - Nyon (da Poligny)",
-   "tipo": "incidente",
-   "quando": "2027-01-01T14:56:35.438+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T14:20:00+01:00",
-   "fine": "2027-01-01T15:30:00+01:00",
-   "lat": 46.56397,
-   "lon": 6.00344,
-   "paese": "Francia"
-  },
-  {
-   "id": "2a0445c3c9357ecc",
-   "strada": "N5 (Francia)",
-   "testo": "segnalazione dalle 14:55 del 1 gennaio 2027 alle 15:30 del 1 gennaio 2027 · 14918 m a nord di i Rousses",
-   "tipo": "altro",
-   "quando": "2027-01-01T14:56:35.438+01:00",
-   "corsie": "corsie ridotte",
-   "inizio": "2027-01-01T14:55:00+01:00",
-   "fine": "2027-01-01T15:30:00+01:00",
-   "lat": 46.56397,
-   "lon": 6.00344,
    "paese": "Francia"
   },
   {
