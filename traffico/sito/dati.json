@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T21:01+00:00",
+ "aggiornato": "2027-01-01T21:16+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,104 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "03bada26ef56bb13",
+   "strada": "A21 Torino-Brescia",
+   "testo": "animali morti a Svincolo Casteggio in direzione Torino",
+   "tipo": "altro",
+   "quando": "2027-01-01T21:13:00Z",
+   "lat": 45.03879,
+   "lon": 9.13709,
+   "da": "Casteggio",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "b232852a96ea0c4c",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 22:11 del 1 gennaio 2027 tra Svincolo Caianello e Svincolo San Vittore in direzione Roma",
+   "tipo": "altro",
+   "quando": "2027-01-01T21:13:00Z",
+   "lat": 41.30548,
+   "lon": 14.08971,
+   "da": "Caianello",
+   "lat2": 41.43389,
+   "lon2": 13.89468,
+   "a": "San Vittore",
+   "km": 26.0,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "2b1ce8146b970027",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "presenza di alberi sulla carreggiata a Incrocio Loco",
+   "tipo": "altro",
+   "quando": "2027-01-01T21:11:00Z",
+   "lat": 46.4277267,
+   "lon": 10.3561294,
+   "da": "Loco",
+   "indicativo": true
+  },
+  {
+   "id": "f6854e3a20f450ee",
+   "strada": "SS586 Della Valle Dell aveto",
+   "testo": "frana a Incrocio Prati Di Mezzanego",
+   "tipo": "altro",
+   "quando": "2027-01-01T21:07:00Z",
+   "lat": 44.3824724,
+   "lon": 9.3756036,
+   "da": "Prati Di Mezzanego",
+   "indicativo": true
+  },
+  {
+   "id": "813435f0c0d3c21f",
+   "strada": "SS653 Della Valle Del Sinni",
+   "testo": "animali morti a Incrocio Noepoli - SS92 Dell app. Meridionale in direzione Incrocio Guardamarina - SS106 Jonica",
+   "tipo": "altro",
+   "quando": "2027-01-01T21:07:00Z"
+  },
+  {
+   "id": "03ba21b953303b37",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "nevischio dalle 13:26 del 1 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2027-01-01T21:06:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud"
+  },
+  {
+   "id": "2f27c1cb2f28865d",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "pioggia dalle 22:05 del 1 gennaio 2027 tra Svincolo Avellino Ovest e Svincolo Avellino Est",
+   "tipo": "meteo",
+   "quando": "2027-01-01T21:06:00Z",
+   "lat": 40.91423,
+   "lon": 14.74741,
+   "da": "Avellino Ovest",
+   "lat2": 40.94849,
+   "lon2": 14.83345,
+   "a": "Avellino Est",
+   "km": 9.8
+  },
+  {
+   "id": "edcde9971eda011f",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "pioggia dalle 22:04 del 1 gennaio 2027 tra Svincolo Castel S. Giorgio e Barriera Di Salerno M.S.Severino",
+   "tipo": "meteo",
+   "quando": "2027-01-01T21:05:00Z",
+   "lat": 40.7844003,
+   "lon": 14.6993869,
+   "da": "Castel S. Giorgio",
+   "lat2": 40.0890661,
+   "lon2": 15.3462762,
+   "a": "Salerno M.S.Severino",
+   "indicativo": true,
+   "km": 113.7
+  },
   {
    "id": "7cf7e98b6485cdef",
    "strada": "A23 Palmanova-Tarvisio",
@@ -45,23 +143,6 @@
    "lat": 45.72778,
    "lon": 8.51624,
    "da": "Arona"
-  },
-  {
-   "id": "0d9bc3653d5af7ec",
-   "strada": "A12 Roma-Civitavecchia",
-   "testo": "veicoli lenti dalle 21:53 del 1 gennaio 2027 tra Svincolo Civitavecchia Sud e Svincolo Cerveteri-Ladispoli in direzione Roma",
-   "tipo": "altro",
-   "quando": "2027-01-01T20:54:00Z",
-   "lat": 42.05639,
-   "lon": 11.82524,
-   "da": "Civitavecchia Sud",
-   "lat2": 41.98084,
-   "lon2": 12.08261,
-   "a": "Cerveteri-Ladispoli",
-   "km": 27.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "0c0fe9ca1de2a83d",
@@ -143,13 +224,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "b825971c0c015215",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "nevischio dalle 13:26 del 1 gennaio 2027 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2027-01-01T20:50:00Z"
   },
   {
    "id": "46799735f89effeb",
@@ -1024,79 +1098,6 @@
    "dirlat": 44.238366,
    "dirlon": 9.6912326,
    "dir": "La Spezia"
-  },
-  {
-   "id": "c403f4cc18bb7231",
-   "strada": "SS26 Della Valle D aosta",
-   "testo": "neve tra 4,52 km dopo Incrocio Aosta e 9,846 km prima di Incrocio Piccolo S.Bernardo/Confine Con La Francia",
-   "tipo": "meteo",
-   "quando": "2027-01-01T13:07:00Z",
-   "lat": 45.73952,
-   "lon": 7.38881,
-   "da": "Aosta"
-  },
-  {
-   "id": "d970eab40e922cbb",
-   "strada": "SS24 Del Monginevro",
-   "testo": "neve tra 2,882 km dopo Incrocio Chiomonte e Incrocio Colle Di Monginevro/Confine Con La Francia",
-   "tipo": "meteo",
-   "quando": "2027-01-01T12:57:00Z",
-   "lat": 45.119542,
-   "lon": 6.985306,
-   "da": "Chiomonte",
-   "indicativo": true
-  },
-  {
-   "id": "43161c3507bfc470",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 8,25 km prima di Svincolo Millesimo e 7,6 km dopo Svincolo Ceva in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2027-01-01T12:49:00Z",
-   "lat": 44.3651,
-   "lon": 8.19741,
-   "da": "Millesimo",
-   "lat2": 44.37298,
-   "lon2": 8.04001,
-   "a": "Ceva",
-   "km": 15.1,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "bf7d292cb73100c2",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 10,7 km dopo Svincolo Altare e 1,944 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
-   "tipo": "lavori",
-   "quando": "2027-01-01T12:32:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
-   "id": "7fe1c13c0063fccd",
-   "strada": "SS26dir Diramazione Della Valle D aosta",
-   "testo": "neve tra Incrocio Pre St Didier - SS26 Della Valle D aosta e 894 m prima di Incrocio La Strada Del Traforo Del Monte Bianco",
-   "tipo": "meteo",
-   "quando": "2027-01-01T11:53:00Z"
-  },
-  {
-   "id": "01fd5145ca72c1ba",
-   "strada": "Roma Via di Torrevecchia",
-   "testo": "riduzione di carreggiata causa lavori dalle 09:00 del 4 alle 16:00 del 18 gennaio 2027 tra Via Campomorone e Via Villanova",
-   "tipo": "lavori",
-   "quando": "2027-01-01T11:52:00Z",
-   "lat": 41.911562,
-   "lon": 12.4035604,
-   "da": "Via Campomorone",
-   "lat2": 41.9123364,
-   "lon2": 12.4043568,
-   "a": "Via Villanova",
-   "indicativo": true,
-   "km": 0.1
   },
   {
    "id": "aspi557381",
