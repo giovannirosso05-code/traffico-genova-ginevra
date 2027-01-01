@@ -1,13 +1,90 @@
 {
- "aggiornato": "2027-01-01T22:19+00:00",
+ "aggiornato": "2027-01-01T22:31+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (237 cantieri)",
-  "Francia": "ok (385 eventi)",
+  "Francia": "ok (384 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "6ce2f32360f129aa",
+   "strada": "T4-TRF Fre Traforo Del Frejus",
+   "testo": "chiusura al traffico causa veicolo in panne tra Galleria Inzio Traforo - versante Italiano e Galleria Inzio Traforo - versante Francese",
+   "tipo": "chiusura",
+   "quando": "2027-01-01T22:27:00Z"
+  },
+  {
+   "id": "c5e9fa69dc851432",
+   "strada": "A50 Tangenziale Ovest Di Milano",
+   "testo": "veicolo in panne tra Svincolo SS494 Vigevanese Nuova: Lorenteggio e Svincolo Baggio-Cusago: Via Zurigo-Zona Ind. in direzione Allacciamento A8 Milano-Varese",
+   "tipo": "altro",
+   "quando": "2027-01-01T22:26:00Z"
+  },
+  {
+   "id": "e62a2c831675c06a",
+   "strada": "SS35 Dei Giovi",
+   "testo": "materiali dispersi a Incrocio Casello Ronco Scrivia A7 Milano-Genova",
+   "tipo": "altro",
+   "quando": "2027-01-01T22:23:00Z"
+  },
+  {
+   "id": "1e1ac956be57ad6b",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "neve tra Svincolo Oulx Ovest e Svincolo Bardonecchia",
+   "tipo": "meteo",
+   "quando": "2027-01-01T22:22:00Z",
+   "lat": 45.04128,
+   "lon": 6.82935,
+   "da": "Oulx Ovest",
+   "lat2": 45.07792,
+   "lon2": 6.71314,
+   "a": "Bardonecchia",
+   "km": 12.0
+  },
+  {
+   "id": "fae691b3d1af4f7e",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "neve tra Barriera Di Salbertrand e Svincolo Borgone",
+   "tipo": "meteo",
+   "quando": "2027-01-01T22:22:00Z",
+   "lat": 45.05814,
+   "lon": 6.86636,
+   "da": "Salbertrand",
+   "lat2": 45.12336,
+   "lon2": 7.22339,
+   "a": "Borgone",
+   "km": 34.7
+  },
+  {
+   "id": "34fc7b03777dfa9c",
+   "strada": "SS523 Del Colle Di Cento Croci",
+   "testo": "presenza di alberi sulla carreggiata a Incrocio Varese Ligure",
+   "tipo": "altro",
+   "quando": "2027-01-01T22:21:00Z",
+   "lat": 44.3760527,
+   "lon": 9.5926994,
+   "da": "Varese Ligure",
+   "indicativo": true
+  },
+  {
+   "id": "0703c33ff619f360",
+   "strada": "A3 Napoli-Salerno",
+   "testo": "veicolo fermo o in avaria dalle 23:19 del 1 gennaio 2027 tra Svincolo Nocera e Svincolo Cava De Tirreni in direzione Salerno",
+   "tipo": "altro",
+   "quando": "2027-01-01T22:21:00Z",
+   "lat": 40.73674,
+   "lon": 14.64147,
+   "da": "Nocera",
+   "lat2": 40.71496,
+   "lon2": 14.7025,
+   "a": "Cava De Tirreni",
+   "km": 6.8,
+   "dirlat": 40.4194416,
+   "dirlon": 15.3106085,
+   "dir": "Salerno"
+  },
   {
    "id": "2f35538dc69204c4",
    "strada": "A4 Diramazione Opicina-Fernetti",
@@ -119,34 +196,6 @@
    "dir": "Milano"
   },
   {
-   "id": "1d0a9f90dc0a843f",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "neve tra Barriera Di Salbertrand e Svincolo Bardonecchia",
-   "tipo": "meteo",
-   "quando": "2027-01-01T22:06:00Z",
-   "lat": 45.05814,
-   "lon": 6.86636,
-   "da": "Salbertrand",
-   "lat2": 45.07792,
-   "lon2": 6.71314,
-   "a": "Bardonecchia",
-   "km": 14.7
-  },
-  {
-   "id": "538329797a2bbf3c",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "neve tra Svincolo Borgone e Barriera Di Salbertrand",
-   "tipo": "meteo",
-   "quando": "2027-01-01T22:06:00Z",
-   "lat": 45.12336,
-   "lon": 7.22339,
-   "da": "Borgone",
-   "lat2": 45.05814,
-   "lon2": 6.86636,
-   "a": "Salbertrand",
-   "km": 34.7
-  },
-  {
    "id": "c714d1886c25b95e",
    "strada": "A5 Torino-Courmayeur",
    "testo": "veicolo fermo o in avaria dalle 23:01 del 1 gennaio 2027 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo Aosta Ovest-Aymavilles in direzione Torino",
@@ -165,30 +214,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "1f14498896cb6da0",
-   "strada": "A21 Torino-Brescia",
-   "testo": "animali morti a Svincolo Voghera in direzione Torino",
-   "tipo": "altro",
-   "quando": "2027-01-01T22:03:00Z",
-   "lat": 45.00098,
-   "lon": 8.97321,
-   "da": "Voghera",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "34fc7b03777dfa9c",
-   "strada": "SS523 Del Colle Di Cento Croci",
-   "testo": "presenza di alberi sulla carreggiata a Incrocio Varese Ligure",
-   "tipo": "altro",
-   "quando": "2027-01-01T22:01:00Z",
-   "lat": 44.3760527,
-   "lon": 9.5926994,
-   "da": "Varese Ligure",
-   "indicativo": true
   },
   {
    "id": "f0879f5bcce514ee",
@@ -1076,36 +1101,6 @@
    "testo": "traffico rallentato causa fondo stradale dissestato a Incrocio Cesano Di Senigallia in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
    "tipo": "code",
    "quando": "2027-01-01T15:59:00Z"
-  },
-  {
-   "id": "eb203db5d5a9d17c",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "vento forte tra Svincolo Deiva Marina e Svincolo Livorno - Raccordo Per Livorno",
-   "tipo": "meteo",
-   "quando": "2027-01-01T15:57:00Z",
-   "lat": 44.2435,
-   "lon": 9.54622,
-   "da": "Deiva Marina"
-  },
-  {
-   "id": "24f09f7a9f00cd82",
-   "strada": "SS1 Via Aurelia",
-   "testo": "vento forte tra Incrocio Termine Abitato Di Sestri Levante e Incrocio Lavagna",
-   "tipo": "meteo",
-   "quando": "2027-01-01T15:50:00Z",
-   "lat2": 44.31637,
-   "lon2": 9.3529,
-   "a": "Lavagna"
-  },
-  {
-   "id": "345b257d6bdac7f1",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "corsia chiusa causa fondo stradale dissestato tra Svincolo Bagnara Calabra e Svincolo Scilla in direzione Svincolo A2 Raccordo di Reggio Calabria",
-   "tipo": "chiusura",
-   "quando": "2027-01-01T15:11:00Z",
-   "lat2": 38.24858,
-   "lon2": 15.7214,
-   "a": "Scilla"
   },
   {
    "id": "aspi557381",
@@ -10790,19 +10785,6 @@
    "fine": "",
    "lat": 45.73788,
    "lon": 5.9706,
-   "paese": "Francia"
-  },
-  {
-   "id": "05247c98cf40d7bf",
-   "strada": "N65 (Francia)",
-   "testo": "condizioni meteo dalle 21:24 del 1 gennaio 2027 alle 23:29 del 1 gennaio 2027 · 859 m a est di Auxerre",
-   "tipo": "meteo",
-   "quando": "2027-01-01T21:24:58.090+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T21:24:01.168000+01:00",
-   "fine": "2027-01-01T23:29:00+01:00",
-   "lat": 47.79137,
-   "lon": 3.60726,
    "paese": "Francia"
   },
   {
