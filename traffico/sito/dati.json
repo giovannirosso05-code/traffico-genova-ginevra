@@ -1,13 +1,277 @@
 {
- "aggiornato": "2027-01-01T18:27+00:00",
+ "aggiornato": "2027-01-01T18:42+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (236 cantieri)",
-  "Francia": "ok (412 eventi)",
+  "Francia": "ok (411 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "31a8a7e7b9c78de8",
+   "strada": "SS1 Via Aurelia",
+   "testo": "materiali dispersi tra 940 m dopo Livorno Zona Industriale e 571 m prima di Incrocio S.G.C. Firenze-Pisa-Livorno in direzione Incrocio Ponte S.Luigi/Allacciamento A10 Genova-Ventimiglia",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:41:00Z"
+  },
+  {
+   "id": "b0a3d3ad7e884a2a",
+   "strada": "SS33 Del Sempione",
+   "testo": "mezzi spargisale in azione tra 642 m dopo Incrocio Domodossola e Incrocio Sempione/Svizzera",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:41:00Z",
+   "lat": 46.08863,
+   "lon": 8.28758,
+   "da": "Domodossola"
+  },
+  {
+   "id": "8baff0ae17561e3a",
+   "strada": "SS639 Dei Laghi Di Pusiano E Di Garlate",
+   "testo": "incidente a Incrocio Cisano Bergamasco - SS342 Briantea",
+   "tipo": "incidente",
+   "quando": "2027-01-01T18:41:00Z"
+  },
+  {
+   "id": "771f0dd7f04e579b",
+   "strada": "SS337 Della Val Vigezzo",
+   "testo": "mezzi spargisale in azione tra Incrocio Masera - SS33 Del Sempione e Incrocio Ponte Ribellasca/Confine Con La Svizzera",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:41:00Z",
+   "lat": 46.1276504,
+   "lon": 8.3089655,
+   "da": "Masera - SS33 Del Sempione"
+  },
+  {
+   "id": "ceb42b1ac759b679",
+   "strada": "A24 Roma-Teramo",
+   "testo": "traffico bloccato causa veicolo fermo o in avaria dalle 19:40 del 1 gennaio 2027 tra Svincolo Tivoli e Svincolo Castel Madama in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:41:00Z",
+   "lat": 41.92609,
+   "lon": 12.76793,
+   "da": "Tivoli",
+   "lat2": 41.95638,
+   "lon2": 12.86561,
+   "a": "Castel Madama",
+   "km": 10.5,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "67f7c70b4476a3d7",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "tratto chiuso causa vento forte dalle 16:46 del 1 gennaio 2027 tra Svincolo Genova Voltri e Svincolo Varazze",
+   "tipo": "chiusura",
+   "quando": "2027-01-01T18:41:00Z",
+   "lat": 44.40726,
+   "lon": 8.9338624,
+   "da": "Genova Voltri",
+   "lat2": 44.36659,
+   "lon2": 8.60075,
+   "a": "Varazze",
+   "indicativo": true,
+   "km": 32.2
+  },
+  {
+   "id": "f212311697932bbf",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 19:38 alle 20:23 del 1 gennaio 2027 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara N. Citta S.Angelo in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2027-01-01T18:40:00Z",
+   "lat2": 42.5237485,
+   "lon2": 14.1328701,
+   "a": "Pescara N. Citta S.Angelo",
+   "indicativo": true,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "bbfa1334ae02db22",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "perdita di carico dalle 19:37 del 1 gennaio 2027 tra Svincolo Genova Nervi e Svincolo Genova Est in direzione Genova",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:40:00Z",
+   "lat": 44.39564,
+   "lon": 9.01026,
+   "da": "Genova Nervi",
+   "lat2": 44.43707,
+   "lon2": 8.94385,
+   "a": "Genova Est",
+   "km": 8.4,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "cd73605df964192c",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 19:38 del 1 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo Morgex (entrata Direzione Sud) in direzione Torino",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:39:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "ac94e32aa21cce13",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 19:38 alle 20:22 del 1 gennaio 2027 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara N. Citta S.Angelo in direzione Ancona",
+   "tipo": "lavori",
+   "quando": "2027-01-01T18:39:00Z",
+   "lat2": 42.5237485,
+   "lon2": 14.1328701,
+   "a": "Pescara N. Citta S.Angelo",
+   "indicativo": true,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "0ea8fdfa6166771f",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicolo fermo o in avaria dalle 19:36 del 1 gennaio 2027 tra Svincolo Chiavari e Svincolo Rapallo in direzione Genova",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:38:00Z",
+   "lat": 44.32817,
+   "lon": 9.31866,
+   "da": "Chiavari",
+   "lat2": 44.35961,
+   "lon2": 9.20682,
+   "a": "Rapallo",
+   "km": 11.5,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "bc0169117bd226f0",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 19:37 del 1 gennaio 2027 tra Svincolo Baiano e Svincolo Avellino Ovest in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:38:00Z",
+   "lat": 40.94132,
+   "lon": 14.6156,
+   "da": "Baiano",
+   "lat2": 40.91423,
+   "lon2": 14.74741,
+   "a": "Avellino Ovest",
+   "km": 13.8,
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "bfc5a4e7628b331a",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 19:35 del 1 gennaio 2027 tra Allacciamento A1 Nord/Diramazione Capodichino e Svincolo Centro Direzionale in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:38:00Z",
+   "lat2": 40.86983,
+   "lon2": 14.32124,
+   "a": "Centro Direzionale",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "4f777b6d8a2cbba2",
+   "strada": "SS341 Gallaratese",
+   "testo": "mezzi spargisale in azione tra 11,007 km dopo Incrocio SS527 Bustese/Busto Arsizio/Lonate e 9,291 km prima di Incrocio Solbiate Arno",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:37:00Z",
+   "lat2": 45.71596,
+   "lon2": 8.8089,
+   "a": "Solbiate Arno"
+  },
+  {
+   "id": "614f8d34102350d5",
+   "strada": "SS33 Del Sempione",
+   "testo": "mezzi spargisale in azione tra 259 m dopo Incrocio Variante Di Rho e 3,546 km prima di Incrocio Vergiate - SS394 Verbano Orientale",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:37:00Z"
+  },
+  {
+   "id": "3c7e9ac78556c7db",
+   "strada": "SS26dir Diramazione Della Valle D aosta",
+   "testo": "veicolo in avaria a Incrocio Courmayeur/Svincolo Courmayeur A5 in direzione Incrocio La Strada Del Traforo Del Monte Bianco",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:35:00Z"
+  },
+  {
+   "id": "cd7b1cdd7cb53f6f",
+   "strada": "SS494 Vigevanese",
+   "testo": "mezzi spargisale in azione tra Incrocio Corsico e 263 m prima di Incrocio SP114-SS526-Abbiategrasso",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:35:00Z",
+   "lat": 45.41848,
+   "lon": 9.08357,
+   "da": "Corsico"
+  },
+  {
+   "id": "020aaa0efe9b8f18",
+   "strada": "A24 Roma-Teramo",
+   "testo": "veicolo fermo o in avaria dalle 19:33 del 1 gennaio 2027 tra Svincolo Tivoli e Svincolo Castel Madama in direzione Teramo",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:34:00Z",
+   "lat": 41.92609,
+   "lon": 12.76793,
+   "da": "Tivoli",
+   "lat2": 41.95638,
+   "lon2": 12.86561,
+   "a": "Castel Madama",
+   "km": 10.5,
+   "dirlat": 42.6581008,
+   "dirlon": 13.6980117,
+   "dir": "Teramo"
+  },
+  {
+   "id": "16b0d91257f01245",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "presenza di alberi sulla carreggiata tra 12,875 km dopo Incrocio Ottone e 68 m prima di Incrocio Perino Di Coli",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:33:00Z"
+  },
+  {
+   "id": "1a55d517c23bf5ca",
+   "strada": "A14 Pescara-Bari",
+   "testo": "personale su strada causa lavori dalle 19:32 alle 20:17 del 1 gennaio 2027 tra Svincolo Vasto Nord-Casalbordino e Svincolo Vasto Sud in direzione Bari",
+   "tipo": "lavori",
+   "quando": "2027-01-01T18:33:00Z",
+   "lat": 42.15779,
+   "lon": 14.64282,
+   "da": "Vasto Nord-Casalbordino",
+   "lat2": 42.05791,
+   "lon2": 14.77133,
+   "a": "Vasto Sud",
+   "km": 18.4,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "c60e167174349a9d",
+   "strada": "SS665 Massese",
+   "testo": "presenza di alberi sulla carreggiata a Incrocio Antognola",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:31:00Z"
+  },
+  {
+   "id": "267c56b7954be64e",
+   "strada": "SS4 Via Salaria",
+   "testo": "ghiaccio tra 2,043 km dopo Incrocio Picciame Di Posta e 4,633 km prima di Incrocio Arquata Del Tronto",
+   "tipo": "altro",
+   "quando": "2027-01-01T18:27:00Z",
+   "lat2": 41.9404555,
+   "lon2": 12.585901,
+   "a": "Arquata Del Tronto",
+   "indicativo": true
+  },
   {
    "id": "c021b99d63770e71",
    "strada": "A14 Bologna-Ancona",
@@ -40,6 +304,24 @@
    "dir": "Aosta"
   },
   {
+   "id": "967bd2e35e619757",
+   "strada": "Roma Via Tuscolana",
+   "testo": "possibili rallentamenti causa lavori tra Via dei Lentuli e Via del Mandrione in direzione Roma Centro",
+   "tipo": "lavori",
+   "quando": "2027-01-01T18:26:00Z",
+   "lat": 41.8651854,
+   "lon": 12.5444601,
+   "da": "Via dei Lentuli",
+   "lat2": 41.8802321,
+   "lon2": 12.5331651,
+   "a": "Via del Mandrione",
+   "indicativo": true,
+   "km": 2.3,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
    "id": "9e4e081385affc3b",
    "strada": "SS47 Della Valsugana",
    "testo": "mezzi spargisale in azione tra 76 m dopo Incrocio Rosa - Raccordo Bassano-Thiene e Incrocio Martincelli",
@@ -57,49 +339,11 @@
    "quando": "2027-01-01T18:23:00Z"
   },
   {
-   "id": "2ff68e3031104226",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "personale su strada dalle 19:21 del 1 gennaio 2027 tra Svincolo Pontedera Est e Svincolo Pontedera Ovest-Ponsacco in direzione Livorno",
-   "tipo": "altro",
-   "quando": "2027-01-01T18:23:00Z",
-   "lat": 43.6634536,
-   "lon": 10.6354851,
-   "da": "Pontedera Est",
-   "indicativo": true,
-   "dirlat": 42.7902379,
-   "dirlon": 10.3402239,
-   "dir": "Livorno"
-  },
-  {
    "id": "1c94d5fa8ef1a43b",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "neve dalle 20:20 del 1 gennaio 2027 tra Svincolo Piazzale Lato Francese e Svincolo RN205 / Tunnel M.Bianco",
    "tipo": "meteo",
    "quando": "2027-01-01T18:22:00Z"
-  },
-  {
-   "id": "8b8d52055d325d25",
-   "strada": "SS26dir Diramazione Della Valle D aosta",
-   "testo": "traffico rallentato causa veicolo in avaria a Incrocio Courmayeur/Svincolo Courmayeur A5 in direzione Incrocio La Strada Del Traforo Del Monte Bianco",
-   "tipo": "code",
-   "quando": "2027-01-01T18:21:00Z"
-  },
-  {
-   "id": "80ccdb2abd83923a",
-   "strada": "A4 Milano-Brescia",
-   "testo": "incidente dalle 17:57 del 1 gennaio 2027 tra Svincolo Grumello e Svincolo Seriate in direzione Milano",
-   "tipo": "incidente",
-   "quando": "2027-01-01T18:21:00Z",
-   "lat": 45.63374,
-   "lon": 9.85177,
-   "da": "Grumello",
-   "lat2": 45.65439,
-   "lon2": 9.75478,
-   "a": "Seriate",
-   "km": 9.5,
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
   },
   {
    "id": "6b8aff7f70a07b89",
@@ -138,13 +382,6 @@
    "quando": "2027-01-01T18:18:00Z"
   },
   {
-   "id": "5631607ebf2c3053",
-   "strada": "SS16 Adriatica",
-   "testo": "pulizia del manto stradale a Incrocio Variante Di Rimini",
-   "tipo": "altro",
-   "quando": "2027-01-01T18:17:00Z"
-  },
-  {
    "id": "2f4c883bb7769322",
    "strada": "A1 Roma-Napoli",
    "testo": "veicolo fermo o in avaria dalle 19:14 del 1 gennaio 2027 tra Allacciamento A16 Napoli-Canosa e Svincolo Asse Mediano in direzione Roma",
@@ -156,13 +393,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "f6a5db5e7ce88982",
-   "strada": "SS16 Adriatica",
-   "testo": "traffico rallentato causa incidente a Incrocio Variante Di Rimini",
-   "tipo": "incidente",
-   "quando": "2027-01-01T18:13:00Z"
   },
   {
    "id": "39747ff4952574d8",
@@ -365,47 +595,6 @@
    "km": 24.6
   },
   {
-   "id": "4265640ce47b609b",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 18:58 alle 19:43 del 1 gennaio 2027 tra Svincolo Val Di Sangro e Svincolo Vasto Nord-Casalbordino in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2027-01-01T17:59:00Z",
-   "lat": 42.20968,
-   "lon": 14.49438,
-   "da": "Val Di Sangro",
-   "lat2": 42.15779,
-   "lon2": 14.64282,
-   "a": "Vasto Nord-Casalbordino",
-   "km": 16.2,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "65d7bb40cf2a3a6a",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 18:57 alle 19:42 del 1 gennaio 2027 tra Svincolo Val Di Sangro e Svincolo Vasto Nord-Casalbordino in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2027-01-01T17:59:00Z",
-   "lat": 42.20968,
-   "lon": 14.49438,
-   "da": "Val Di Sangro",
-   "lat2": 42.15779,
-   "lon2": 14.64282,
-   "a": "Vasto Nord-Casalbordino",
-   "km": 16.2,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "b2b941cabee1ee4b",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "traffico bloccato causa incidente a Incrocio Trento centro SS45bis - Uscita 6 Tang. di TN in direzione Incrocio Passo Del Brennero/Confine Con L austria",
-   "tipo": "incidente",
-   "quando": "2027-01-01T17:58:00Z"
-  },
-  {
    "id": "c50bd932d39b8ddd",
    "strada": "A25 Torano-Pescara",
    "testo": "vento forte dalle 18:53 del 1 gennaio 2027 tra Svincolo Chieti-Pescara-Raccordo Ch-Pe e Svincolo Pescara-Villanova",
@@ -421,26 +610,6 @@
    "km": 4.6
   },
   {
-   "id": "2cc608081fe635dc",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 18:51 del 1 gennaio 2027 tra Allacciamento A10 Genova-Ventimiglia e Svincolo Masone in direzione Gravellona Toce",
-   "tipo": "altro",
-   "quando": "2027-01-01T17:54:00Z",
-   "lat2": 44.50584,
-   "lon2": 8.70467,
-   "a": "Masone",
-   "dirlat": 45.930175,
-   "dirlon": 8.431222,
-   "dir": "Gravellona Toce"
-  },
-  {
-   "id": "15d7cb1b3e0c5931",
-   "strada": "SS45 Di Val Di Trebbia",
-   "testo": "presenza di alberi sulla carreggiata tra 17,875 km dopo Incrocio Ottone e 68 m prima di Incrocio Perino Di Coli",
-   "tipo": "altro",
-   "quando": "2027-01-01T17:53:00Z"
-  },
-  {
    "id": "fa4aa099fd773652",
    "strada": "SS64 Porrettana",
    "testo": "corsia chiusa causa incidente a Incrocio Montalbano in direzione Incrocio Pistoia",
@@ -453,78 +622,6 @@
    "dirlat": 44.0207344,
    "dirlon": 10.926412,
    "dir": "Incrocio Pistoia"
-  },
-  {
-   "id": "3af51c4099464074",
-   "strada": "SS107 Silana Crotonese",
-   "testo": "mezzi spargisale in azione tra 12,103 km dopo Incrocio Cosenza e 17,992 km prima di Incrocio Garga - SS108 Bis Silana Di Cariati",
-   "tipo": "altro",
-   "quando": "2027-01-01T17:51:00Z",
-   "lat": 39.2979,
-   "lon": 16.23686,
-   "da": "Cosenza"
-  },
-  {
-   "id": "4fe75a7bc12b9cdf",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo fermo o in avaria dalle 18:43 del 1 gennaio 2027 tra Svincolo Recco e Svincolo Genova Nervi in direzione Genova",
-   "tipo": "altro",
-   "quando": "2027-01-01T17:47:00Z",
-   "lat": 44.37668,
-   "lon": 9.14547,
-   "da": "Recco",
-   "lat2": 44.39564,
-   "lon2": 9.01026,
-   "a": "Genova Nervi",
-   "km": 13.1,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "5af3024abacc2148",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 18:42 alle 19:27 del 1 gennaio 2027 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2027-01-01T17:44:00Z",
-   "lat": 42.5237485,
-   "lon": 14.1328701,
-   "da": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
-  },
-  {
-   "id": "cfbdc5485ad86809",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "perdita di carico causa perdita accidentale dalle 18:43 del 1 gennaio 2027 tra Svincolo Faenza e Svincolo Forli in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2027-01-01T17:44:00Z",
-   "lat": 44.32394,
-   "lon": 11.90469,
-   "da": "Faenza",
-   "lat2": 44.2508,
-   "lon2": 12.09554,
-   "a": "Forli",
-   "km": 20.7,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
-  },
-  {
-   "id": "601c700348be7dba",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 18:41 alle 19:26 del 1 gennaio 2027 tra Svincolo Pescara N. Citta S.Angelo e Allacciamento A25 Torano-Pescara in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2027-01-01T17:43:00Z",
-   "lat": 42.5237485,
-   "lon": 14.1328701,
-   "da": "Pescara N. Citta S.Angelo",
-   "indicativo": true,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "7575b482f1d92f90",
@@ -550,17 +647,6 @@
    "testo": "mezzi spargisale in azione tra 84 m dopo Incrocio Venas Di Cadore - SS347 P. Cereda E P. Duran e Incrocio Carbonin - SS48 Bis Delle Dolomiti",
    "tipo": "altro",
    "quando": "2027-01-01T17:37:00Z"
-  },
-  {
-   "id": "2483485f222e0d38",
-   "strada": "SS639 Dei Laghi Di Pusiano E Di Garlate",
-   "testo": "senso unico alternato causa incidente tra Incrocio Calolziocorte e Incrocio Cisano Bergamasco - SS342 Briantea",
-   "tipo": "incidente",
-   "quando": "2027-01-01T17:35:00Z",
-   "lat": 45.8014719,
-   "lon": 9.4329787,
-   "da": "Calolziocorte",
-   "indicativo": true
   },
   {
    "id": "f9fc4c1659d81cf4",
@@ -936,21 +1022,6 @@
    "km": 20.9
   },
   {
-   "id": "e142d5cd98add6ae",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "tratto chiuso causa vento forte dalle 16:46 del 1 gennaio 2027 tra Svincolo Genova Voltri e Svincolo Celle Ligure",
-   "tipo": "chiusura",
-   "quando": "2027-01-01T15:55:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "lat2": 44.34923,
-   "lon2": 8.55365,
-   "a": "Celle Ligure",
-   "indicativo": true,
-   "km": 37.1
-  },
-  {
    "id": "450c8d0c239c4dbd",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "code dalle 17:45 del 1 gennaio 2027 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
@@ -966,23 +1037,6 @@
    "lat2": 44.31637,
    "lon2": 9.3529,
    "a": "Lavagna"
-  },
-  {
-   "id": "e152470713aa2b9d",
-   "strada": "A8 Milano-Varese",
-   "testo": "veicolo fermo o in avaria dalle 16:45 del 1 gennaio 2027 tra Svincolo Solbiate Arno e Svincolo Castronno in direzione Varese",
-   "tipo": "altro",
-   "quando": "2027-01-01T15:47:00Z",
-   "lat": 45.71596,
-   "lon": 8.8089,
-   "da": "Solbiate Arno",
-   "lat2": 45.75644,
-   "lon2": 8.80875,
-   "a": "Castronno",
-   "km": 5.4,
-   "dirlat": 45.8399103,
-   "dirlon": 8.754179,
-   "dir": "Varese"
   },
   {
    "id": "763f78d3974d0d7a",
@@ -1017,59 +1071,6 @@
    "lat2": 38.24858,
    "lon2": 15.7214,
    "a": "Scilla"
-  },
-  {
-   "id": "4dd0707b71cc0919",
-   "strada": "SS87 Sannitica",
-   "testo": "mezzi spargisale in azione tra 1 m dopo Incrocio Staz. Di Sepino e 13,982 km prima di Incrocio Ripalimosani - SS647dir/B",
-   "tipo": "altro",
-   "quando": "2027-01-01T15:09:00Z",
-   "lat": 41.4139375,
-   "lon": 14.6572772,
-   "da": "Staz. Di Sepino",
-   "indicativo": true
-  },
-  {
-   "id": "afd659108da12ba2",
-   "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
-   "testo": "mezzi spargisale in azione tra 11,042 km dopo Incrocio Valico Del Macerone e 58,654 km prima di Incrocio Ponte 13 Archi - SS645 Fondo Valle Del Tappino",
-   "tipo": "altro",
-   "quando": "2027-01-01T15:05:00Z",
-   "lat": 41.644911,
-   "lon": 14.2140588,
-   "da": "Valico Del Macerone",
-   "indicativo": true
-  },
-  {
-   "id": "77cd01672e6b02c5",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "vento forte tra Allacciamento A10 - A06 al Km 45 e Svincolo Confine Di Stato",
-   "tipo": "meteo",
-   "quando": "2027-01-01T15:04:00Z",
-   "lat2": 43.79997,
-   "lon2": 7.59369,
-   "a": "Confine Di Stato"
-  },
-  {
-   "id": "22809ea84b6c242d",
-   "strada": "SS3 Via Flaminia",
-   "testo": "presenza di alberi sulla carreggiata a Incrocio Variante Di Spoleto in direzione Incrocio Fano - SS16 Adriatica",
-   "tipo": "altro",
-   "quando": "2027-01-01T14:59:00Z"
-  },
-  {
-   "id": "bf72910fdfb1eab6",
-   "strada": "A24 Roma-Teramo",
-   "testo": "vento forte dalle 15:52 del 1 gennaio 2027 tra Svincolo Tornimparte e Svincolo Assergi",
-   "tipo": "meteo",
-   "quando": "2027-01-01T14:53:00Z",
-   "lat": 42.25046,
-   "lon": 13.32116,
-   "da": "Tornimparte",
-   "lat2": 42.4195,
-   "lon2": 13.50895,
-   "a": "Assergi",
-   "km": 29.2
   },
   {
    "id": "aspi557381",
@@ -10838,19 +10839,6 @@
    "fine": "",
    "lat": 47.0974,
    "lon": 1.86418,
-   "paese": "Francia"
-  },
-  {
-   "id": "1b0c141d70fdf235",
-   "strada": "N19 (Francia)",
-   "testo": "segnalazione dalle 18:27 del 1 gennaio 2027 alle 19:30 del 1 gennaio 2027 · Panneau di signalisation su la carreggiata. Le patrouilleur DIR Est se rend su place. Prudence · 967 m a ovest di Banvillars · Direzione Delle - Suisse (da Paris)",
-   "tipo": "altro",
-   "quando": "2027-01-01T18:28:57.723+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T18:27:00+01:00",
-   "fine": "2027-01-01T19:30:00+01:00",
-   "lat": 47.59085,
-   "lon": 6.78519,
    "paese": "Francia"
   },
   {
