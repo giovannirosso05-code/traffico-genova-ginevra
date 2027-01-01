@@ -1,19 +1,124 @@
 {
- "aggiornato": "2027-01-01T16:42+00:00",
+ "aggiornato": "2027-01-01T16:56+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (235 cantieri)",
-  "Francia": "ok (423 eventi)",
+  "Francia": "ok (420 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "254f17d6f0290e6b",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 17:54 del 1 gennaio 2027 a Svincolo Rovigo",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:55:00Z",
+   "lat": 45.08004,
+   "lon": 11.74027,
+   "da": "Rovigo"
+  },
+  {
+   "id": "59502f857adc512c",
+   "strada": "A13 Bologna-Padova",
+   "testo": "pedoni dalle 17:54 del 1 gennaio 2027 a Svincolo Rovigo",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:55:00Z",
+   "lat": 45.08004,
+   "lon": 11.74027,
+   "da": "Rovigo"
+  },
+  {
+   "id": "3f106e406d3f95fe",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "perdita di carico dalle 17:55 del 1 gennaio 2027 tra Svincolo Chiavari e Svincolo Lavagna in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:55:00Z",
+   "lat": 44.32817,
+   "lon": 9.31866,
+   "da": "Chiavari",
+   "lat2": 44.31637,
+   "lon2": 9.3529,
+   "a": "Lavagna",
+   "km": 3.6,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "8311ecbd990b40c4",
+   "strada": "Genova Via dei Mille",
+   "testo": "incidente a Via dei Mille",
+   "tipo": "incidente",
+   "quando": "2027-01-01T16:54:00Z"
+  },
+  {
+   "id": "8eb630b7da5bc649",
+   "strada": "SS45 Di Val Di Trebbia",
+   "testo": "corsia chiusa causa presenza di alberi sulla carreggiata a Incrocio Montebruno",
+   "tipo": "chiusura",
+   "quando": "2027-01-01T16:53:00Z"
+  },
+  {
+   "id": "bc2a1ecff658f764",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "veicolo fermo o in avaria dalle 17:51 del 1 gennaio 2027 a Svincolo Pontebba in direzione da autostrada Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:53:00Z",
+   "lat": 46.50919,
+   "lon": 13.32345,
+   "da": "Pontebba",
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "7998e59c64b10746",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicoli scortati per maltempo causa fondo stradale dissestato dalle 17:52 del 1 gennaio 2027 tra Svincolo Orvieto e Svincolo Fabro in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:53:00Z",
+   "lat": 42.71551,
+   "lon": 12.14887,
+   "da": "Orvieto",
+   "lat2": 42.87944,
+   "lon2": 12.01636,
+   "a": "Fabro",
+   "km": 25.4,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "6789300ede7d3533",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "incidente dalle 17:09 del 1 gennaio 2027 tra Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani e Allacciamento A30 Caserta-Salerno in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2027-01-01T16:53:00Z"
+  },
+  {
+   "id": "114e07d570310c13",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 17:51 del 1 gennaio 2027 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:52:00Z",
+   "lat": 42.16898,
+   "lon": 12.61242,
+   "da": "Roma Nord",
+   "lat2": 42.27501,
+   "lon2": 12.54327,
+   "a": "Ponzano Romano-Soratte",
+   "km": 15.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
   {
    "id": "ae95750f64edf974",
    "strada": "A25 Torano-Pescara",
    "testo": "incidente dalle 17:40 del 1 gennaio 2027 tra Svincolo Avezzano e Svincolo Magliano De Marsi in direzione autostrada Roma-Teramo",
    "tipo": "incidente",
-   "quando": "2027-01-01T16:41:00Z",
+   "quando": "2027-01-01T16:51:00Z",
    "lat": 42.05786,
    "lon": 13.41163,
    "da": "Avezzano",
@@ -24,6 +129,133 @@
    "dirlat": 42.6581008,
    "dirlon": 13.6980117,
    "dir": "Teramo"
+  },
+  {
+   "id": "dbc36fcc4ace5188",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 17:14 del 1 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo Morgex (entrata Direzione Sud) in direzione Torino",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:51:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "2acaa72cc45d2b31",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "veicolo fermo o in avaria dalle 17:46 del 1 gennaio 2027 tra Svincolo Baiano e Svincolo Avellino Ovest in direzione Canosa",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:50:00Z",
+   "lat": 40.94132,
+   "lon": 14.6156,
+   "da": "Baiano",
+   "lat2": 40.91423,
+   "lon2": 14.74741,
+   "a": "Avellino Ovest",
+   "km": 13.8,
+   "dirlat": 44.5535604,
+   "dirlon": 10.4119138,
+   "dir": "Canosa"
+  },
+  {
+   "id": "00a1636fa981d2c0",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 17:48 del 1 gennaio 2027 tra Svincolo Pontecorvo e Svincolo Ceprano in direzione Roma",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:49:00Z",
+   "lat": 41.5008,
+   "lon": 13.67471,
+   "da": "Pontecorvo",
+   "lat2": 41.54494,
+   "lon2": 13.48605,
+   "a": "Ceprano",
+   "km": 19.7,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "d0a24cae65913f1f",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "traffico rallentato causa incidente dalle 17:45 del 1 gennaio 2027 tra Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani e Allacciamento A30 Caserta-Salerno in direzione Napoli",
+   "tipo": "incidente",
+   "quando": "2027-01-01T16:47:00Z"
+  },
+  {
+   "id": "6818fd4e022af835",
+   "strada": "A1 Firenze-Roma",
+   "testo": "personale su strada dalle 17:45 del 1 gennaio 2027 tra Svincolo Valdichiana e Svincolo Chiusi-Chianciano in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2027-01-01T16:46:00Z",
+   "lat": 43.21152,
+   "lon": 11.8068,
+   "da": "Valdichiana",
+   "lat2": 43.00708,
+   "lon2": 11.91386,
+   "a": "Chiusi-Chianciano",
+   "km": 29.2,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "661d30f49aa86cd3",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo fermo o in avaria dalle 17:45 del 1 gennaio 2027 a Svincolo Entrata Courmayeur Sud in direzione da Torino",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:46:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud",
+   "dirlat": 40.7321072,
+   "dirlon": 17.5757144,
+   "dir": "da Torino"
+  },
+  {
+   "id": "905ee3b8b29ca0b9",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "neve tra Svincolo Verres e Svincolo Aosta Est-Autoporto",
+   "tipo": "meteo",
+   "quando": "2027-01-01T16:46:00Z",
+   "lat": 45.66566,
+   "lon": 7.68527,
+   "da": "Verres"
+  },
+  {
+   "id": "aeb3894939f0c82e",
+   "strada": "A6 Torino-Savona",
+   "testo": "veicolo in avaria a Svincolo Altare in direzione Torino",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:44:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "f00cddf13b0d63ff",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "veicolo fermo o in avaria dalle 17:41 del 1 gennaio 2027 tra Svincolo Collesalvetti/Sgc Fi-Pi-Li e Svincolo Livorno - Raccordo Per Livorno in direzione Livorno",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:43:00Z"
+  },
+  {
+   "id": "ab35e5959c9c8753",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "veicolo fermo o in avaria dalle 17:24 del 1 gennaio 2027 a Svincolo Ancona Sud in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2027-01-01T16:43:00Z",
+   "lat": 43.52657,
+   "lon": 13.51987,
+   "da": "Ancona Sud",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
   },
   {
    "id": "457210abddd4526a",
@@ -85,30 +317,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "2f37f0a886f6007b",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "pedoni dalle 17:34 del 1 gennaio 2027 tra Svincolo Teramo-Giulianova-Mosciano e Svincolo Roseto Degli Abruzzi in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2027-01-01T16:35:00Z",
-   "lat": 42.71665,
-   "lon": 13.91362,
-   "da": "Teramo-Giulianova-Mosciano",
-   "lat2": 42.64946,
-   "lon2": 13.97101,
-   "a": "Roseto Degli Abruzzi",
-   "km": 10.6,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "6789300ede7d3533",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "incidente dalle 17:09 del 1 gennaio 2027 tra Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani e Allacciamento A30 Caserta-Salerno in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2027-01-01T16:33:00Z"
-  },
-  {
    "id": "a6450882055e23a1",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "neve dalle 18:20 del 1 gennaio 2027 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
@@ -126,19 +334,6 @@
    "a": "Aosta"
   },
   {
-   "id": "5935be980e2dc79b",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo in avaria a Svincolo Pont Saint Martin in direzione Torino",
-   "tipo": "altro",
-   "quando": "2027-01-01T16:29:00Z",
-   "lat": 45.59538,
-   "lon": 7.78505,
-   "da": "Pont Saint Martin",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "1df85c2493910b25",
    "strada": "A10 Genova-Ventimiglia",
    "testo": "code causa traffico intenso dalle 15:55 del 1 gennaio 2027 tra Svincolo Arenzano e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Genova",
@@ -150,19 +345,6 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
-  },
-  {
-   "id": "aeb3894939f0c82e",
-   "strada": "A6 Torino-Savona",
-   "testo": "veicolo in avaria a Svincolo Altare in direzione Torino",
-   "tipo": "altro",
-   "quando": "2027-01-01T16:27:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "d41aa14fcbc58056",
@@ -177,19 +359,6 @@
    "lon2": 10.346,
    "a": "Livorno Centro",
    "km": 28.8
-  },
-  {
-   "id": "ab35e5959c9c8753",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 17:24 del 1 gennaio 2027 a Svincolo Ancona Sud in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2027-01-01T16:25:00Z",
-   "lat": 43.52657,
-   "lon": 13.51987,
-   "da": "Ancona Sud",
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "cbfded42a41ea8ae",
@@ -250,36 +419,6 @@
    "dir": "Torino"
   },
   {
-   "id": "dbc36fcc4ace5188",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 17:14 del 1 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo Morgex (entrata Direzione Sud) in direzione Torino",
-   "tipo": "altro",
-   "quando": "2027-01-01T16:15:00Z",
-   "lat": 45.77933,
-   "lon": 6.97314,
-   "da": "Courmayeur Sud",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "03680eda094449ef",
-   "strada": "A25 Torano-Pescara",
-   "testo": "pedoni dalle 17:13 del 1 gennaio 2027 tra Svincolo Celano e Svincolo Pescina in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2027-01-01T16:14:00Z",
-   "lat": 42.06133,
-   "lon": 13.55816,
-   "da": "Celano",
-   "lat2": 42.04025,
-   "lon2": 13.6581,
-   "a": "Pescina",
-   "km": 10.3,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
    "id": "401c4afd4d35a5b9",
    "strada": "Voghera SS10",
    "testo": "incidente a SS10",
@@ -295,36 +434,6 @@
    "lat": 44.57116,
    "lon": 9.95151,
    "da": "Borgotaro"
-  },
-  {
-   "id": "5201d7fdd6d6a355",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "veicolo in avaria a Svincolo Berceto in direzione La Spezia",
-   "tipo": "altro",
-   "quando": "2027-01-01T16:12:00Z",
-   "lat": 44.50691,
-   "lon": 9.9492,
-   "da": "Berceto",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
-  },
-  {
-   "id": "767e856a67e5fa9f",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "code a tratti per 1 km tra 12,7 km prima di Svincolo Pontremoli e 9,7 km dopo Svincolo Berceto in direzione Parma",
-   "tipo": "code",
-   "quando": "2027-01-01T16:12:00Z",
-   "lat": 44.35359,
-   "lon": 9.89669,
-   "da": "Pontremoli",
-   "lat2": 44.50691,
-   "lon2": 9.9492,
-   "a": "Berceto",
-   "km": 21.1,
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
   },
   {
    "id": "6390d98506d198af",
@@ -385,13 +494,6 @@
    "strada": "SS48 Delle Dolomiti",
    "testo": "traffico rallentato causa traffico intenso tra Incrocio Pozza Di Fassa e Incrocio Canazei - SS48 Var Canazei",
    "tipo": "code",
-   "quando": "2027-01-01T16:07:00Z"
-  },
-  {
-   "id": "1b40f7a4efe06086",
-   "strada": "Lodovico Il Moro(MI)",
-   "testo": "pedoni dalle 17:06 del 1 gennaio 2027 a Incrocio Via Ludovico il Moro corrispondenza Cavalcavia Don Lorenzo Milani in direzione Napoli",
-   "tipo": "altro",
    "quando": "2027-01-01T16:07:00Z"
   },
   {
@@ -489,19 +591,6 @@
    "km": 22.8
   },
   {
-   "id": "457894f89fb6feac",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo fermo o in avaria dalle 16:24 del 1 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo Morgex (entrata Direzione Sud) in direzione Torino",
-   "tipo": "altro",
-   "quando": "2027-01-01T15:58:00Z",
-   "lat": 45.77933,
-   "lon": 6.97314,
-   "da": "Courmayeur Sud",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "eb203db5d5a9d17c",
    "strada": "A12 Genova-Rosignano",
    "testo": "vento forte tra Svincolo Deiva Marina e Svincolo Livorno - Raccordo Per Livorno",
@@ -524,23 +613,6 @@
    "lon2": 9.95151,
    "a": "Borgotaro",
    "km": 20.9
-  },
-  {
-   "id": "0fde1a221bbc1453",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 16:52 del 1 gennaio 2027 tra Svincolo Santa Maria Capua Vetere e Svincolo Caserta Nord in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2027-01-01T15:56:00Z",
-   "lat": 41.1059,
-   "lon": 14.25332,
-   "da": "Santa Maria Capua Vetere",
-   "lat2": 41.07892,
-   "lon2": 14.29545,
-   "a": "Caserta Nord",
-   "km": 5.6,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "e142d5cd98add6ae",
@@ -679,26 +751,6 @@
    "dir": "Milano"
   },
   {
-   "id": "bb8492f3305daef0",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "incidente dalle 16:28 del 1 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo Morgex (entrata Direzione Sud) in direzione Torino",
-   "tipo": "incidente",
-   "quando": "2027-01-01T15:31:00Z",
-   "lat": 45.77933,
-   "lon": 6.97314,
-   "da": "Courmayeur Sud",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "28e2a7980743d60b",
-   "strada": "Genova Via Sparta",
-   "testo": "incidente a Via Sparta",
-   "tipo": "incidente",
-   "quando": "2027-01-01T15:29:00Z"
-  },
-  {
    "id": "4c84645215811c7a",
    "strada": "SS242 Di Val Gardena E Passo Sella",
    "testo": "code a tratti causa traffico intenso tra Incrocio S.Cristina Valgardena e Incrocio Ortisei in direzione Incrocio Ponte Gardena - SS12",
@@ -749,16 +801,6 @@
    "lon": 14.6572772,
    "da": "Staz. Di Sepino",
    "indicativo": true
-  },
-  {
-   "id": "a79fddb3bce48b16",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "neve tra Svincolo Chatillon-Saint Vincent e Svincolo Aosta Est-Autoporto",
-   "tipo": "meteo",
-   "quando": "2027-01-01T15:06:00Z",
-   "lat": 45.74757,
-   "lon": 7.62028,
-   "da": "Chatillon-Saint Vincent"
   },
   {
    "id": "afd659108da12ba2",
@@ -859,21 +901,6 @@
    "lon2": 6.71314,
    "a": "Bardonecchia",
    "km": 14.7
-  },
-  {
-   "id": "7f6fb1003c88703b",
-   "strada": "SS146 Di Chianciano",
-   "testo": "traffico rallentato causa incidente tra 4,248 km dopo Incrocio Pienza e 5,497 km prima di Incrocio S.Quirico D orcia - SS2 Cassia",
-   "tipo": "incidente",
-   "quando": "2027-01-01T13:15:00Z",
-   "lat": 43.0765485,
-   "lon": 11.6789076,
-   "da": "Pienza",
-   "lat2": 43.0614154,
-   "lon2": 11.6021541,
-   "a": "S.Quirico D orcia - SS2 Cassia",
-   "indicativo": true,
-   "km": 7.7
   },
   {
    "id": "f969e77a8fed7012",
@@ -1115,37 +1142,6 @@
    "dirlat": 40.4194416,
    "dirlon": 15.3106085,
    "dir": "Salerno"
-  },
-  {
-   "id": "0c0c3b5c715d7667",
-   "strada": "A4 Milano-Brescia",
-   "testo": "nebbia a banchi dalle 07:12 del 1 gennaio 2027 tra Barriera Di Milano Est e Svincolo Trezzo",
-   "tipo": "meteo",
-   "quando": "2027-01-01T06:13:00Z",
-   "lat": 45.55581,
-   "lon": 9.26861,
-   "da": "Milano Est",
-   "lat2": 45.59785,
-   "lon2": 9.50707,
-   "a": "Trezzo",
-   "km": 23.0
-  },
-  {
-   "id": "712fb5ebfc6894c2",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "corsia chiusa causa lavori di manutenzione a Svincolo Altilia-Grimaldi in direzione Svincolo A2 Raccordo di Reggio Calabria",
-   "tipo": "chiusura",
-   "quando": "2027-01-01T05:29:00Z"
-  },
-  {
-   "id": "dabf2fea9f961244",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "prevista neve dalle 14:45 del 31 dicembre 2026 tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato",
-   "tipo": "meteo",
-   "quando": "2027-01-01T03:54:00Z",
-   "lat": 46.50919,
-   "lon": 13.32345,
-   "da": "Pontebba"
   },
   {
    "id": "aspi557381",
@@ -10887,19 +10883,6 @@
    "paese": "Francia"
   },
   {
-   "id": "de2eccee0f47ba08",
-   "strada": "N57 (Francia)",
-   "testo": "segnalazione dalle 16:34 del 1 gennaio 2027 alle 17:45 del 1 gennaio 2027 · Branches su la carreggiata. Le patrouilleur DIR Est se rend su place. Prudence · 2860 m a nord di Saint-Gorgon-Main",
-   "tipo": "altro",
-   "quando": "2027-01-01T16:36:03.681+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T16:34:00+01:00",
-   "fine": "2027-01-01T17:45:00+01:00",
-   "lat": 47.07124,
-   "lon": 6.34942,
-   "paese": "Francia"
-  },
-  {
    "id": "66384ccadac766bd",
    "strada": "N157 (Francia)",
    "testo": "segnalazione dalle 16:36 del 1 gennaio 2027 · 5760 m a ovest di Montigné · Fuori dalle corsie di marcia · Direzione Le Mans (da Rennes)",
@@ -11133,32 +11116,6 @@
    "paese": "Francia",
    "lat2": 44.59082,
    "lon2": 3.25244
-  },
-  {
-   "id": "0a56d88b5bad0e4f",
-   "strada": "N57 (Francia)",
-   "testo": "condizioni meteo dalle 15:43 del 1 gennaio 2027 alle 17:45 del 1 gennaio 2027 · Arbre su la carreggiata. Le patrouilleur DIR Est se rend su place. Prudence · 1696 m a sud di [D6] · Direzione Metz (da Suisse - Lausanne)",
-   "tipo": "meteo",
-   "quando": "2027-01-01T16:51:55.556+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T15:43:00+01:00",
-   "fine": "2027-01-01T17:45:00+01:00",
-   "lat": 47.81886,
-   "lon": 6.39415,
-   "paese": "Francia"
-  },
-  {
-   "id": "a04be438cb41652d",
-   "strada": "N57 (Francia)",
-   "testo": "condizioni meteo dalle 15:45 del 1 gennaio 2027 alle 17:45 del 1 gennaio 2027 · Arbre su la carreggiata. Le patrouilleur DIR Est se rend su place. Prudence · 15080 m a nord di Rioz · Direzione Suisse - Lausanne (da Metz)",
-   "tipo": "meteo",
-   "quando": "2027-01-01T16:51:57.135+01:00",
-   "corsie": "",
-   "inizio": "2027-01-01T15:45:00+01:00",
-   "fine": "2027-01-01T17:45:00+01:00",
-   "lat": 47.55402,
-   "lon": 6.13194,
-   "paese": "Francia"
   },
   {
    "id": "1313f8afaf04efd1",
