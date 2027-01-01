@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T22:16+00:00",
+ "aggiornato": "2027-01-01T22:19+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,67 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "2f35538dc69204c4",
+   "strada": "A4 Diramazione Opicina-Fernetti",
+   "testo": "veicolo in avaria a Svincolo Fernetti-Confine Con La Slovenia in direzione Diramazione Opicina",
+   "tipo": "altro",
+   "quando": "2027-01-01T22:19:00Z"
+  },
+  {
+   "id": "1dabbde488aedfee",
+   "strada": "A25 Torano-Pescara",
+   "testo": "pioggia dalle 23:18 del 1 gennaio 2027 tra Allacciamento A24 Roma-Teramo e Svincolo Avezzano",
+   "tipo": "meteo",
+   "quando": "2027-01-01T22:19:00Z",
+   "lat2": 42.05786,
+   "lon2": 13.41163,
+   "a": "Avezzano"
+  },
+  {
+   "id": "aef53425ba16bb3d",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "vento forte tra Svincolo Andora e Svincolo Confine Di Stato",
+   "tipo": "meteo",
+   "quando": "2027-01-01T22:19:00Z",
+   "lat": 43.97532,
+   "lon": 8.14103,
+   "da": "Andora",
+   "lat2": 43.79997,
+   "lon2": 7.59369,
+   "a": "Confine Di Stato",
+   "km": 57.6
+  },
+  {
+   "id": "4791520748cf6e42",
+   "strada": "A24 Roma-Teramo",
+   "testo": "incidente dalle 23:17 del 1 gennaio 2027 a Svincolo Castel Madama",
+   "tipo": "incidente",
+   "quando": "2027-01-01T22:18:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama"
+  },
+  {
+   "id": "49ecca0a077c6a56",
+   "strada": "A25 Torano-Pescara",
+   "testo": "vento forte dalle 23:17 del 1 gennaio 2027 tra Allacciamento A24 Roma-Teramo e Svincolo Avezzano",
+   "tipo": "meteo",
+   "quando": "2027-01-01T22:18:00Z",
+   "lat2": 42.05786,
+   "lon2": 13.41163,
+   "a": "Avezzano"
+  },
+  {
+   "id": "681234bd421eb496",
+   "strada": "A24 Roma-Teramo",
+   "testo": "vento forte dalle 15:52 del 1 gennaio 2027 tra Allacciamento A25 Torano-Pescara e Svincolo Assergi",
+   "tipo": "meteo",
+   "quando": "2027-01-01T22:17:00Z",
+   "lat2": 42.4195,
+   "lon2": 13.50895,
+   "a": "Assergi"
+  },
   {
    "id": "85d2cf31fb26521f",
    "strada": "SS25 Del Moncenisio",
@@ -196,23 +257,6 @@
    "dir": "Ancona"
   },
   {
-   "id": "48833aa972fd1768",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "veicolo fermo o in avaria dalle 22:30 del 1 gennaio 2027 tra Svincolo Montecatini e Svincolo Pistoia in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2027-01-01T21:45:00Z",
-   "lat": 43.87653,
-   "lon": 10.79764,
-   "da": "Montecatini",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "ac9916d18d5d10dd",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 22:30 del 1 gennaio 2027 tra Svincolo Orvieto e Svincolo Fabro in direzione Firenze",
@@ -269,17 +313,6 @@
    "lat": 45.0540202,
    "lon": 6.7416544,
    "da": "Oulx - SS335 Di Bardonecchia",
-   "indicativo": true
-  },
-  {
-   "id": "17db79012a8cc795",
-   "strada": "SS338 Di Mongrando",
-   "testo": "mezzi spargisale in azione tra 3,239 km dopo Incrocio Broglina e Incrocio Bollengo - SS228 Del Lago Di Viverone",
-   "tipo": "altro",
-   "quando": "2027-01-01T21:29:00Z",
-   "lat": 45.475476,
-   "lon": 7.9686752,
-   "da": "Broglina",
    "indicativo": true
   },
   {
@@ -664,13 +697,6 @@
    "km": 66.7
   },
   {
-   "id": "ca1fee25b111f7bb",
-   "strada": "SS37 Del Maloja",
-   "testo": "neve tra Incrocio Chiavenna - SS36 Lago Di Como E Dello Spluga e Incrocio Castasegna/Confine Con La Svizzera",
-   "tipo": "meteo",
-   "quando": "2027-01-01T19:33:00Z"
-  },
-  {
    "id": "6537c1a30eb7ba3c",
    "strada": "SS51 Di Alemagna",
    "testo": "mezzi spargisale in azione tra 6,161 km dopo Incrocio Pian Di Vedoia/A27 Portogruaro-Pordenone e 4,009 km prima di Incrocio Valle Di Cadore",
@@ -738,13 +764,6 @@
    "lat": 45.28979,
    "lon": 11.80101,
    "da": "Terme Euganee"
-  },
-  {
-   "id": "f4891c39c3bd2b26",
-   "strada": "SS10 Padana Inferiore",
-   "testo": "mezzi spargisale in azione tra 4,949 km dopo Incrocio Villanova D asti - SS29 Racc Del C. Di Cadibona e 647 m prima di Incrocio Alessandria - SS31 Del Monferrato",
-   "tipo": "altro",
-   "quando": "2027-01-01T19:13:00Z"
   },
   {
    "id": "700671c487cd4700",
@@ -1087,30 +1106,6 @@
    "lat2": 38.24858,
    "lon2": 15.7214,
    "a": "Scilla"
-  },
-  {
-   "id": "77cd01672e6b02c5",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "vento forte tra Allacciamento A10 - A06 al Km 45 e Svincolo Confine Di Stato",
-   "tipo": "meteo",
-   "quando": "2027-01-01T15:04:00Z",
-   "lat2": 43.79997,
-   "lon2": 7.59369,
-   "a": "Confine Di Stato"
-  },
-  {
-   "id": "bf72910fdfb1eab6",
-   "strada": "A24 Roma-Teramo",
-   "testo": "vento forte dalle 15:52 del 1 gennaio 2027 tra Svincolo Tornimparte e Svincolo Assergi",
-   "tipo": "meteo",
-   "quando": "2027-01-01T14:53:00Z",
-   "lat": 42.25046,
-   "lon": 13.32116,
-   "da": "Tornimparte",
-   "lat2": 42.4195,
-   "lon2": 13.50895,
-   "a": "Assergi",
-   "km": 29.2
   },
   {
    "id": "aspi557381",
