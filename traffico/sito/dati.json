@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T09:56+00:00",
+ "aggiornato": "2027-01-01T10:11+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -14,21 +14,6 @@
    "testo": "mezzi spargisale in azione dalle 22:43 del 31 dicembre 2026 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
    "tipo": "altro",
    "quando": "2026-12-31T21:44:00Z"
-  },
-  {
-   "id": "768fd7eefbd29ca0",
-   "strada": "A24 Roma-Teramo",
-   "testo": "pioggia dalle 19:18 del 31 dicembre 2026 tra Allacciamento G.R.A. e Svincolo L aquila Est",
-   "tipo": "meteo",
-   "quando": "2026-12-31T20:15:00Z",
-   "lat": 41.8577092,
-   "lon": 12.3767694,
-   "da": "G.R.A",
-   "lat2": 42.35222,
-   "lon2": 13.42862,
-   "a": "L aquila Est",
-   "indicativo": true,
-   "km": 123.3
   },
   {
    "id": "28dadddf2b5d8eb9",
@@ -541,25 +526,118 @@
    "a": "Ripabianca"
   },
   {
+   "id": "3a27275c51861923",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "riduzione di carreggiata causa lavori dalle 06:00 del 7 alle 19:00 del 23 gennaio 2027 tra Incrocio Pantalla e Incrocio Sp Per Collazzone in direzione Incrocio Ravenna",
+   "tipo": "lavori",
+   "quando": "2026-12-31T10:25:00Z",
+   "lat": 42.87119,
+   "lon": 12.3971,
+   "da": "Pantalla"
+  },
+  {
+   "id": "d83ed66ebd20fa45",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "scambio di carreggiata causa lavori dalle 14:00 del 31 dicembre 2026 alle 21:00 del 18 luglio 2027 tra Incrocio Massa Martana e Incrocio S.Damiano in direzione Incrocio Ravenna",
+   "tipo": "lavori",
+   "quando": "2026-12-31T10:20:00Z",
+   "lat": 42.72621,
+   "lon": 12.53656,
+   "da": "Massa Martana",
+   "lat2": 43.9643838,
+   "lon2": 12.1936507,
+   "a": "S.Damiano",
+   "indicativo": true,
+   "km": 168.5
+  },
+  {
+   "id": "33eeb56d282d946d",
+   "strada": "A24 Roma-Teramo",
+   "testo": "personale su strada causa rimozione ostacolo dalle 11:08 del 1 gennaio 2027 tra Allacciamento A25 Torano-Pescara e Svincolo Tagliacozzo in direzione Roma",
+   "tipo": "altro",
+   "quando": "2027-01-01T10:10:00Z",
+   "lat2": 42.13652,
+   "lon2": 13.14214,
+   "a": "Tagliacozzo",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "6d74023ceed510a3",
+   "strada": "A24 Roma-Teramo",
+   "testo": "perdita di carico dalle 11:06 del 1 gennaio 2027 tra Allacciamento A25 Torano-Pescara e Svincolo Tagliacozzo in direzione Roma",
+   "tipo": "altro",
+   "quando": "2027-01-01T10:08:00Z",
+   "lat2": 42.13652,
+   "lon2": 13.14214,
+   "a": "Tagliacozzo",
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "0c189cff452459f0",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicolo fermo o in avaria dalle 11:00 del 1 gennaio 2027 tra Svincolo Ponte Oglio e Svincolo Palazzolo in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2027-01-01T10:08:00Z",
+   "lat": 45.62469,
+   "lon": 9.89266,
+   "da": "Ponte Oglio",
+   "lat2": 45.61921,
+   "lon2": 9.91786,
+   "a": "Palazzolo",
+   "km": 2.5,
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "6132a25a6e813cea",
+   "strada": "A24 Roma-Teramo",
+   "testo": "pioggia dalle 19:18 del 31 dicembre 2026 tra Svincolo Valle Del Salto e Svincolo Assergi",
+   "tipo": "meteo",
+   "quando": "2027-01-01T10:06:00Z",
+   "lat": 42.17292,
+   "lon": 13.28013,
+   "da": "Valle Del Salto",
+   "lat2": 42.4195,
+   "lon2": 13.50895,
+   "a": "Assergi",
+   "km": 39.9
+  },
+  {
+   "id": "848c2b06b0fde311",
+   "strada": "Bergamo Via Monte Bastia",
+   "testo": "incidente a Via Monte Bastia",
+   "tipo": "incidente",
+   "quando": "2027-01-01T10:03:00Z"
+  },
+  {
+   "id": "e0bec9298cd137c1",
+   "strada": "SS148 Pontina",
+   "testo": "incidente tra 992 m dopo Incrocio Ardeatina e 47 m prima di Incrocio Apriliana in direzione Incrocio Terracina - SS7 Appia",
+   "tipo": "incidente",
+   "quando": "2027-01-01T09:57:00Z",
+   "lat": 41.79665,
+   "lon": 12.53242,
+   "da": "Ardeatina",
+   "lat2": 41.6271467,
+   "lon2": 12.6200901,
+   "a": "Apriliana",
+   "indicativo": true,
+   "km": 24.2,
+   "dirlat": 41.2904769,
+   "dirlon": 13.5323082,
+   "dir": "SS7 Appia"
+  },
+  {
    "id": "95d8efab5b128cea",
    "strada": "SS100 Di Gioia Del Colle",
    "testo": "traffico rallentato causa incidente a Incrocio Casamassima - SS172 Dei Trulli in direzione Incrocio Mungivacca - SS16 Adriatica",
    "tipo": "incidente",
    "quando": "2027-01-01T09:54:00Z"
-  },
-  {
-   "id": "1080e69569f40090",
-   "strada": "SS148 Pontina",
-   "testo": "code causa incidente a Incrocio Apriliana in direzione Incrocio Terracina - SS7 Appia",
-   "tipo": "incidente",
-   "quando": "2027-01-01T09:51:00Z",
-   "lat": 41.6271467,
-   "lon": 12.6200901,
-   "da": "Apriliana",
-   "indicativo": true,
-   "dirlat": 41.2904769,
-   "dirlon": 13.5323082,
-   "dir": "SS7 Appia"
   },
   {
    "id": "6f2e611a16918f64",
@@ -597,20 +675,6 @@
    "quando": "2027-01-01T09:40:00Z"
   },
   {
-   "id": "1508c6c053889d11",
-   "strada": "A55 Diramazione Per Pinerolo",
-   "testo": "incidente causa imprecisate a Svincolo Riva in direzione Svincolo S.R. 23",
-   "tipo": "incidente",
-   "quando": "2027-01-01T09:30:00Z",
-   "lat": 44.8929848,
-   "lon": 7.3833725,
-   "da": "Riva",
-   "indicativo": true,
-   "dirlat": 43.0609009,
-   "dirlon": 11.6022184,
-   "dir": "Svincolo S.R. 23"
-  },
-  {
    "id": "517a7e7906f81f44",
    "strada": "SS3bis Bis tiberina (e45)",
    "testo": "veicolo in avaria a Incrocio Cervia-Rimini-Mirabilandia in direzione Incrocio Viterbo-Terni",
@@ -637,16 +701,6 @@
    "testo": "incidente a Via Milano",
    "tipo": "incidente",
    "quando": "2027-01-01T09:26:00Z"
-  },
-  {
-   "id": "04675d104a25b739",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 09:58 del 1 gennaio 2027 a Svincolo Zona Ospedaliera",
-   "tipo": "altro",
-   "quando": "2027-01-01T09:25:00Z",
-   "lat": 40.86186,
-   "lon": 14.23335,
-   "da": "Zona Ospedaliera"
   },
   {
    "id": "e93c5eeafc54870e",
@@ -689,13 +743,6 @@
    "lon": 10.8369076,
    "da": "S.Pellegrino",
    "indicativo": true
-  },
-  {
-   "id": "446f7bb25f91155f",
-   "strada": "Triuggio Via Don Davide Colli",
-   "testo": "incidente a Via Don Davide Colli",
-   "tipo": "incidente",
-   "quando": "2027-01-01T09:10:00Z"
   },
   {
    "id": "d9664fbd92354d22",
@@ -915,13 +962,6 @@
    "testo": "incidente a Via Alessandro Rimassa",
    "tipo": "incidente",
    "quando": "2027-01-01T07:15:00Z"
-  },
-  {
-   "id": "e1f8fd5d7db45c27",
-   "strada": "SS16 Adriatica",
-   "testo": "traffico rallentato a Incrocio S.Vito Marina",
-   "tipo": "code",
-   "quando": "2027-01-01T07:09:00Z"
   },
   {
    "id": "213f2283321d532d",
@@ -1156,26 +1196,6 @@
    "lat2": 45.47858,
    "lon2": 9.38634,
    "a": "Vignate - Liscate"
-  },
-  {
-   "id": "c06017ac8412031a",
-   "strada": "A52 Tangenziale Nord Di Milano",
-   "testo": "nebbia a banchi tra Allacciamento Tangenziale Est Di Milano e Svincolo SP44 Milano-Meda: Lentate-Bruzzano",
-   "tipo": "meteo",
-   "quando": "2027-01-01T00:24:00Z",
-   "lat": 45.34132,
-   "lon": 9.32065,
-   "da": "Tangenziale Est Di Milano"
-  },
-  {
-   "id": "784643b1b6fdaab7",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "nebbia a banchi tra Allacciamento A1 Milano-Napoli e Svincolo Lecco",
-   "tipo": "meteo",
-   "quando": "2027-01-01T00:21:00Z",
-   "lat2": 45.83906,
-   "lon2": 9.40158,
-   "a": "Lecco"
   },
   {
    "id": "aspi557381",
