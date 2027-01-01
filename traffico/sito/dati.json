@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T21:46+00:00",
+ "aggiornato": "2027-01-01T22:01+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,57 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "621f94a946e56102",
+   "strada": "A1 Diramazione Roma Sud",
+   "testo": "veicolo fermo o in avaria dalle 22:54 del 1 gennaio 2027 tra Svincolo Monteporzio e Barriera Di Roma Sud in direzione G.r.a.",
+   "tipo": "altro",
+   "quando": "2027-01-01T21:56:00Z",
+   "lat": 41.82751,
+   "lon": 12.70923,
+   "da": "Monteporzio",
+   "lat2": 41.80258,
+   "lon2": 12.82107,
+   "a": "Roma Sud",
+   "km": 11.6,
+   "dirlat": 41.8577092,
+   "dirlon": 12.3767694,
+   "dir": "G.r.a"
+  },
+  {
+   "id": "30c28c16368f79e6",
+   "strada": "A1 Diramazione Roma Nord",
+   "testo": "pioggia dalle 22:53 del 1 gennaio 2027 tra Allacciamento A1 Milano-Napoli e Allacciamento A90-GRA",
+   "tipo": "meteo",
+   "quando": "2027-01-01T21:54:00Z"
+  },
+  {
+   "id": "8e94dc45a96e5d61",
+   "strada": "A1 Firenze-Roma",
+   "testo": "pioggia dalle 21:46 del 1 gennaio 2027 tra Svincolo Fabro e Svincolo Guidonia - Montecelio",
+   "tipo": "meteo",
+   "quando": "2027-01-01T21:54:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 41.97093,
+   "lon2": 12.69643,
+   "a": "Guidonia - Montecelio",
+   "km": 138.5
+  },
+  {
+   "id": "b0804e76012228e7",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "problemi in area di servizio causa guasto impianto dalle 22:47 del 1 gennaio 2027 a Area di servizio Piceno in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2027-01-01T21:49:00Z",
+   "lat": 42.84855,
+   "lon": 13.58072,
+   "da": "Piceno",
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
   {
    "id": "48833aa972fd1768",
    "strada": "A11 Firenze-Pisa",
@@ -138,19 +189,6 @@
    "indicativo": true
   },
   {
-   "id": "03bada26ef56bb13",
-   "strada": "A21 Torino-Brescia",
-   "testo": "animali morti a Svincolo Casteggio in direzione Torino",
-   "tipo": "altro",
-   "quando": "2027-01-01T21:13:00Z",
-   "lat": 45.03879,
-   "lon": 9.13709,
-   "da": "Casteggio",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "2b1ce8146b970027",
    "strada": "SS45 Di Val Di Trebbia",
    "testo": "presenza di alberi sulla carreggiata a Incrocio Loco",
@@ -276,20 +314,6 @@
    "km": 210.3
   },
   {
-   "id": "46799735f89effeb",
-   "strada": "A1 Firenze-Roma",
-   "testo": "pioggia dalle 21:46 del 1 gennaio 2027 tra Svincolo Chiusi-Chianciano e Svincolo Attigliano",
-   "tipo": "chiusura",
-   "quando": "2027-01-01T20:47:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.50959,
-   "lon2": 12.29278,
-   "a": "Attigliano",
-   "km": 76.1
-  },
-  {
    "id": "bd47f04359442057",
    "strada": "SS26 Della Valle D aosta",
    "testo": "mezzi spargisale in azione tra Incrocio Casello Chivasso A4 Torino-Trieste e 246 m prima di Incrocio Strambino",
@@ -322,19 +346,6 @@
    "da": "Fornovo"
   },
   {
-   "id": "81afc57fc39c701f",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "veicolo in avaria a Svincolo Chatillon-Saint Vincent in direzione Torino",
-   "tipo": "altro",
-   "quando": "2027-01-01T20:40:00Z",
-   "lat": 45.74757,
-   "lon": 7.62028,
-   "da": "Chatillon-Saint Vincent",
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "6da4e2400f158a1b",
    "strada": "SS286 Di Castelbuono",
    "testo": "mezzi spargisale in azione tra Incrocio Geraci - SS120 Dell etna E Delle Madonie e 8,485 km dopo Incrocio Castelbuono in direzione Incrocio Staz. Di Castelbuono - SS113 Sett. Sicula",
@@ -365,13 +376,6 @@
    "da": "Pontebba"
   },
   {
-   "id": "343532be729c5349",
-   "strada": "SS42 Del Tonale E Della Mendola",
-   "testo": "traffico rallentato causa incidente a Incrocio Vezza D oglio",
-   "tipo": "incidente",
-   "quando": "2027-01-01T20:31:00Z"
-  },
-  {
    "id": "4c4f338294e29f1f",
    "strada": "SS289 Di Cesaro",
    "testo": "mezzi spargisale in azione tra 5,53 km dopo Incrocio S.Agata Di Militello - SS113 Sett. Sicula e 6,648 km prima di Incrocio Passo Dei Tre",
@@ -398,17 +402,6 @@
    "lat2": 46.1543295,
    "lon2": 10.1541791,
    "a": "Passo Dell aprica",
-   "indicativo": true
-  },
-  {
-   "id": "89af17e7dcbb5eb9",
-   "strada": "SS63 Del Valico Del Cerreto",
-   "testo": "presenza di alberi sulla carreggiata a Incrocio Vezzano Sul Crostolo",
-   "tipo": "altro",
-   "quando": "2027-01-01T20:11:00Z",
-   "lat": 44.6025837,
-   "lon": 10.5468531,
-   "da": "Vezzano Sul Crostolo",
    "indicativo": true
   },
   {
@@ -582,23 +575,6 @@
    "lon2": 6.82121,
    "a": "Circonvallazione Oulx",
    "km": 4.9
-  },
-  {
-   "id": "d3f047e76744b189",
-   "strada": "A25 Torano-Pescara",
-   "testo": "veicolo fermo o in avaria dalle 20:36 del 1 gennaio 2027 tra Svincolo Celano e Svincolo Avezzano in direzione autostrada Roma-Teramo",
-   "tipo": "altro",
-   "quando": "2027-01-01T19:38:00Z",
-   "lat": 42.06133,
-   "lon": 13.55816,
-   "da": "Celano",
-   "lat2": 42.05786,
-   "lon2": 13.41163,
-   "a": "Avezzano",
-   "km": 14.5,
-   "dirlat": 42.6581008,
-   "dirlon": 13.6980117,
-   "dir": "Teramo"
   },
   {
    "id": "ca1fee25b111f7bb",
@@ -1113,6 +1089,34 @@
    "da": "Aosta"
   },
   {
+   "id": "d970eab40e922cbb",
+   "strada": "SS24 Del Monginevro",
+   "testo": "neve tra 2,882 km dopo Incrocio Chiomonte e Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2027-01-01T12:57:00Z",
+   "lat": 45.119542,
+   "lon": 6.985306,
+   "da": "Chiomonte",
+   "indicativo": true
+  },
+  {
+   "id": "43161c3507bfc470",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 8,25 km prima di Svincolo Millesimo e 7,6 km dopo Svincolo Ceva in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2027-01-01T12:49:00Z",
+   "lat": 44.3651,
+   "lon": 8.19741,
+   "da": "Millesimo",
+   "lat2": 44.37298,
+   "lon2": 8.04001,
+   "a": "Ceva",
+   "km": 15.1,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
    "id": "aspi557381",
    "strada": "A14 Bologna-Taranto (Autostrade)",
    "testo": "cantiere tra Vasto Nord - Vasto Sud (dal km 448.5 al km 443.3) in direzione Autostrada Milano-Napoli: deviazione a 1 corsia · dal 01/02 05:00 al 22/03 06:00",
@@ -1516,7 +1520,7 @@
   {
    "id": "aspi1013616",
    "strada": "A26 Ge Pra' -Ss 33 Semp.-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Sv. Carpugnino - Sv. Di Baveno (dal km 189.39 al km 193.89) in direzione Gravellona Toce: corsia unica · dal 19/03 00:00 al 01/06/2027 00:00",
+   "testo": "cantiere tra Sv. Carpugnino - Sv. Di Baveno (dal km 189.39 al km 193.89) in direzione Gravellona Toce: corsia unica · dal 19/03 00:00 al 01/06 00:00",
    "tipo": "lavori",
    "inizio": "2027-03-18T23:00+00:00",
    "fine": "2027-05-31T22:00+00:00",
@@ -4002,7 +4006,7 @@
   {
    "id": "aspi1013613",
    "strada": "A26 Ge Pra' -Ss 33 Semp.-Gravell.Toce (Autostrade)",
-   "testo": "cantiere tra Sv. Di Baveno - Allac. S.S. 34 (dal km 193.89 al km 189.39) in direzione Genova Voltri: corsia unica · dal 19/03 00:00 al 01/06/2027 00:00",
+   "testo": "cantiere tra Sv. Di Baveno - Allac. S.S. 34 (dal km 193.89 al km 189.39) in direzione Genova Voltri: corsia unica · dal 19/03 00:00 al 01/06 00:00",
    "tipo": "lavori",
    "inizio": "2027-03-18T23:00+00:00",
    "fine": "2027-05-31T22:00+00:00",
