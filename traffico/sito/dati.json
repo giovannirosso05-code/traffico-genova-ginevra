@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T20:31+00:00",
+ "aggiornato": "2027-01-01T20:46+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,11 +9,46 @@
  },
  "eventi": [
   {
+   "id": "bd47f04359442057",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "mezzi spargisale in azione tra Incrocio Casello Chivasso A4 Torino-Trieste e 246 m prima di Incrocio Strambino",
+   "tipo": "altro",
+   "quando": "2027-01-01T20:43:00Z"
+  },
+  {
+   "id": "62763bed09a18000",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pedoni dalle 21:41 del 1 gennaio 2027 tra Allacciamento A1 Sud/Diramazione Capodichino e Svincolo Centro Direzionale in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2027-01-01T20:42:00Z",
+   "lat2": 40.86983,
+   "lon2": 14.32124,
+   "a": "Centro Direzionale",
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "93453a8edbb5ba67",
+   "strada": "R24 Raccordo Torino-Aeroporto Caselle",
+   "testo": "mezzi spargisale in azione tra Svincolo Torino - Corso Grosseto e Svincolo Caselle Torinese",
+   "tipo": "altro",
+   "quando": "2027-01-01T20:41:00Z",
+   "lat": 45.1054904,
+   "lon": 7.6574318,
+   "da": "Torino - Corso Grosseto",
+   "lat2": 45.1774901,
+   "lon2": 7.6463671,
+   "a": "Caselle Torinese",
+   "indicativo": true,
+   "km": 9.7
+  },
+  {
    "id": "7749779af5a26341",
    "strada": "A24 Roma-Teramo",
    "testo": "veicolo fermo o in avaria dalle 21:29 del 1 gennaio 2027 a Barriera Di Roma Est in direzione Teramo",
    "tipo": "altro",
-   "quando": "2027-01-01T20:30:00Z",
+   "quando": "2027-01-01T20:41:00Z",
    "lat": 41.92567,
    "lon": 12.70465,
    "da": "Roma Est",
@@ -22,35 +57,82 @@
    "dir": "Teramo"
   },
   {
+   "id": "54e1afd817007e7e",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Svincolo Fornovo e Allacciamento A12 Genova-Rosignano",
+   "tipo": "meteo",
+   "quando": "2027-01-01T20:40:00Z",
+   "lat": 44.69476,
+   "lon": 10.08696,
+   "da": "Fornovo"
+  },
+  {
+   "id": "81afc57fc39c701f",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "veicolo in avaria a Svincolo Chatillon-Saint Vincent in direzione Torino",
+   "tipo": "altro",
+   "quando": "2027-01-01T20:40:00Z",
+   "lat": 45.74757,
+   "lon": 7.62028,
+   "da": "Chatillon-Saint Vincent",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "6da4e2400f158a1b",
+   "strada": "SS286 Di Castelbuono",
+   "testo": "mezzi spargisale in azione tra Incrocio Geraci - SS120 Dell etna E Delle Madonie e 8,485 km dopo Incrocio Castelbuono in direzione Incrocio Staz. Di Castelbuono - SS113 Sett. Sicula",
+   "tipo": "altro",
+   "quando": "2027-01-01T20:35:00Z",
+   "lat2": 38.01077,
+   "lon2": 14.10991,
+   "a": "Castelbuono",
+   "dirlat": 38.243761,
+   "dirlon": 15.4484135,
+   "dir": "SS113 Sett. Sicula"
+  },
+  {
+   "id": "fd3da9f41134579d",
+   "strada": "SS51 Di Alemagna",
+   "testo": "mezzi spargisale in azione tra 1,048 km dopo Incrocio Sella Fadaldo - SS422 Diramazione Alpago E Cansiglio e 113 m prima di Incrocio Ponte Nelle Alpi - SS50 Grappa E Passo Rolle",
+   "tipo": "altro",
+   "quando": "2027-01-01T20:33:00Z"
+  },
+  {
+   "id": "317e295dde889a98",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "neve dalle 21:31 del 1 gennaio 2027 tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato",
+   "tipo": "meteo",
+   "quando": "2027-01-01T20:33:00Z",
+   "lat": 46.50919,
+   "lon": 13.32345,
+   "da": "Pontebba"
+  },
+  {
+   "id": "343532be729c5349",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "traffico rallentato causa incidente a Incrocio Vezza D oglio",
+   "tipo": "incidente",
+   "quando": "2027-01-01T20:31:00Z"
+  },
+  {
+   "id": "4c4f338294e29f1f",
+   "strada": "SS289 Di Cesaro",
+   "testo": "mezzi spargisale in azione tra 5,53 km dopo Incrocio S.Agata Di Militello - SS113 Sett. Sicula e 6,648 km prima di Incrocio Passo Dei Tre",
+   "tipo": "altro",
+   "quando": "2027-01-01T20:31:00Z",
+   "lat2": 37.9848171,
+   "lon2": 14.6108698,
+   "a": "Passo Dei Tre",
+   "indicativo": true
+  },
+  {
    "id": "fdc5525a3bc8a1a5",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "code dalle 22:25 del 1 gennaio 2027 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
    "tipo": "code",
    "quando": "2027-01-01T20:30:00Z"
-  },
-  {
-   "id": "c60e167174349a9d",
-   "strada": "SS665 Massese",
-   "testo": "presenza di alberi sulla carreggiata a Incrocio Antognola",
-   "tipo": "altro",
-   "quando": "2027-01-01T20:29:00Z"
-  },
-  {
-   "id": "34d00d6c4d1117c9",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "pedoni dalle 21:16 del 1 gennaio 2027 tra Svincolo Doganella e Svincolo Corso Malta in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2027-01-01T20:29:00Z",
-   "lat": 40.87205,
-   "lon": 14.28139,
-   "da": "Doganella",
-   "lat2": 40.87229,
-   "lon2": 14.28002,
-   "a": "Corso Malta",
-   "km": 0.1,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "c625a92dd92d121d",
@@ -68,20 +150,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "30cb1282373ed441",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "personale su strada dalle 21:27 del 1 gennaio 2027 tra Svincolo Rimini Sud e Svincolo Riccione",
-   "tipo": "altro",
-   "quando": "2027-01-01T20:28:00Z",
-   "lat": 44.03793,
-   "lon": 12.5659,
-   "da": "Rimini Sud",
-   "lat2": 43.98734,
-   "lon2": 12.6355,
-   "a": "Riccione",
-   "km": 9.5
   },
   {
    "id": "419719f226c77782",
@@ -197,19 +265,6 @@
    "quando": "2027-01-01T20:01:00Z"
   },
   {
-   "id": "23fc9f24ae8f9783",
-   "strada": "A4 Raccordo Sistiana-Trieste",
-   "testo": "veicolo in avaria a Svincolo Diramazione Opicina-Fernetti in direzione Raccordo Sistiana",
-   "tipo": "altro",
-   "quando": "2027-01-01T20:01:00Z",
-   "lat": 45.6967587,
-   "lon": 13.8055652,
-   "da": "Opicina-Fernetti",
-   "dirlat": 45.7595746,
-   "dirlon": 13.6701924,
-   "dir": "Raccordo Sistiana"
-  },
-  {
    "id": "d29510c1871edec1",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "neve dalle 21:50 del 1 gennaio 2027 tra Svincolo Piazzale Lato Francese e Svincolo RN205 / Tunnel M.Bianco",
@@ -298,16 +353,6 @@
    "testo": "neve dalle 13:26 del 1 gennaio 2027 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
    "tipo": "meteo",
    "quando": "2027-01-01T19:47:00Z"
-  },
-  {
-   "id": "7c468c006c1ca3f8",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "nevischio dalle 20:40 del 1 gennaio 2027 tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato",
-   "tipo": "altro",
-   "quando": "2027-01-01T19:41:00Z",
-   "lat": 46.50919,
-   "lon": 13.32345,
-   "da": "Pontebba"
   },
   {
    "id": "3087717d3638527c",
@@ -577,21 +622,6 @@
    "lat": 46.1276504,
    "lon": 8.3089655,
    "da": "Masera - SS33 Del Sempione"
-  },
-  {
-   "id": "67f7c70b4476a3d7",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "tratto chiuso causa vento forte dalle 16:46 del 1 gennaio 2027 tra Svincolo Genova Voltri e Svincolo Varazze",
-   "tipo": "chiusura",
-   "quando": "2027-01-01T18:41:00Z",
-   "lat": 44.40726,
-   "lon": 8.9338624,
-   "da": "Genova Voltri",
-   "lat2": 44.36659,
-   "lon2": 8.60075,
-   "a": "Varazze",
-   "indicativo": true,
-   "km": 32.2
   },
   {
    "id": "4f777b6d8a2cbba2",
@@ -908,16 +938,6 @@
    "quando": "2027-01-01T16:21:00Z"
   },
   {
-   "id": "562b70ba81fb7020",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "pioggia tra Svincolo Borgotaro e Allacciamento A12 Genova-Rosignano",
-   "tipo": "meteo",
-   "quando": "2027-01-01T16:12:00Z",
-   "lat": 44.57116,
-   "lon": 9.95151,
-   "da": "Borgotaro"
-  },
-  {
    "id": "61cee8aa0181e2c2",
    "strada": "SS21 Della Maddalena",
    "testo": "neve tra 6,403 km dopo Incrocio Pietraporzio e Incrocio Valico Colle Maddalena/Confine Con La Francia",
@@ -1049,40 +1069,6 @@
    "lat2": 45.7645991,
    "lon2": 7.3120816,
    "a": "Variney - SS27",
-   "indicativo": true
-  },
-  {
-   "id": "453446b9c5280bdd",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
-   "tipo": "lavori",
-   "quando": "2027-01-01T13:08:00Z",
-   "lat2": 44.82158,
-   "lon2": 10.20626,
-   "a": "Parma Ovest",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
-  },
-  {
-   "id": "c403f4cc18bb7231",
-   "strada": "SS26 Della Valle D aosta",
-   "testo": "neve tra 4,52 km dopo Incrocio Aosta e 9,846 km prima di Incrocio Piccolo S.Bernardo/Confine Con La Francia",
-   "tipo": "meteo",
-   "quando": "2027-01-01T13:07:00Z",
-   "lat": 45.73952,
-   "lon": 7.38881,
-   "da": "Aosta"
-  },
-  {
-   "id": "d970eab40e922cbb",
-   "strada": "SS24 Del Monginevro",
-   "testo": "neve tra 2,882 km dopo Incrocio Chiomonte e Incrocio Colle Di Monginevro/Confine Con La Francia",
-   "tipo": "meteo",
-   "quando": "2027-01-01T12:57:00Z",
-   "lat": 45.119542,
-   "lon": 6.985306,
-   "da": "Chiomonte",
    "indicativo": true
   },
   {
