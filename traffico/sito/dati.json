@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T01:16+00:00",
+ "aggiornato": "2027-01-02T01:31+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,34 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "bd945c3a8413a5ab",
+   "strada": "SS7QuaDir Lago Patria - SS7 Quater Via Domiziana-Ischitella Lido",
+   "testo": "traffico rallentato causa incidente a Incrocio SS7Quater - Domitiana in direzione Lago Patria",
+   "tipo": "incidente",
+   "quando": "2027-01-02T01:27:00Z",
+   "lat": 40.8769629,
+   "lon": 14.0918666,
+   "da": "SS7Quater - Domitiana",
+   "indicativo": true,
+   "dirlat": 40.9259155,
+   "dirlon": 14.037214,
+   "dir": "Lago Patria"
+  },
+  {
+   "id": "fba5787404af3927",
+   "strada": "A21 Torino-Brescia",
+   "testo": "nebbia a banchi tra Svincolo Caorso e Svincolo Pontevico Robecco",
+   "tipo": "meteo",
+   "quando": "2027-01-02T01:18:00Z",
+   "lat": 45.05654,
+   "lon": 9.88843,
+   "da": "Caorso",
+   "lat2": 45.26936,
+   "lon2": 10.12846,
+   "a": "Pontevico Robecco",
+   "km": 36.3
+  },
   {
    "id": "a3dc5be84e498aa4",
    "strada": "SS656 Val Pescara-Chieti",
@@ -18,19 +46,6 @@
    "lon": 13.8186034,
    "da": "Troiano",
    "indicativo": true
-  },
-  {
-   "id": "cf206703d882decd",
-   "strada": "A4 Milano-Brescia",
-   "testo": "veicolo fermo o in avaria dalle 02:12 del 2 gennaio 2027 tra Svincolo Cormano e Svincolo Sesto San Giovanni-Viale Zara in direzione Brescia",
-   "tipo": "altro",
-   "quando": "2027-01-02T01:13:00Z",
-   "lat": 45.5381,
-   "lon": 9.16661,
-   "da": "Cormano",
-   "dirlat": 45.7795805,
-   "dirlon": 10.425873,
-   "dir": "Brescia"
   },
   {
    "id": "1a570a46c2f78515",
@@ -67,20 +82,6 @@
    "lon2": 14.17859,
    "a": "Capua",
    "km": 20.9
-  },
-  {
-   "id": "d914e8635b1e8a3f",
-   "strada": "A51 Tangenziale Est Di Milano",
-   "testo": "veicolo in panne tra Svincolo Paullo: SS415 Paullese-SS10 Padana Inferiore e Svincolo Via Rogoredo in direzione Allacciamento A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2027-01-02T00:55:00Z",
-   "lat2": 45.4288373,
-   "lon2": 9.2479741,
-   "a": "Via Rogoredo",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "1aad69104440026c",
@@ -423,17 +424,6 @@
    "km": 64.0
   },
   {
-   "id": "09054887b9c2ee1c",
-   "strada": "A14 Pescara-Bari",
-   "testo": "malore dalle 23:43 del 1 gennaio 2027 a Svincolo Termoli-Molise",
-   "tipo": "altro",
-   "quando": "2027-01-01T22:44:00Z",
-   "lat": 41.9983273,
-   "lon": 14.9939366,
-   "da": "Termoli-Molise",
-   "indicativo": true
-  },
-  {
    "id": "643412acfda3c6a8",
    "strada": "SS27 Del Gran San Bernardo",
    "testo": "neve tra 394 m dopo Incrocio Etroubles e 10,86 km prima di Incrocio Gran S.Bernardo/Confine Con La Svizzera",
@@ -578,20 +568,6 @@
    "testo": "animali morti a Incrocio Noepoli - SS92 Dell app. Meridionale in direzione Incrocio Guardamarina - SS106 Jonica",
    "tipo": "altro",
    "quando": "2027-01-01T21:07:00Z"
-  },
-  {
-   "id": "7cf7e98b6485cdef",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "mezzi spargisale in azione dalle 21:59 del 1 gennaio 2027 tra Svincolo Carnia e Svincolo Pontebba",
-   "tipo": "altro",
-   "quando": "2027-01-01T21:00:00Z",
-   "lat": 46.36698,
-   "lon": 13.08116,
-   "da": "Carnia",
-   "lat2": 46.50919,
-   "lon2": 13.32345,
-   "a": "Pontebba",
-   "km": 29.3
   },
   {
    "id": "0c0fe9ca1de2a83d",
@@ -1094,6 +1070,26 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
+  },
+  {
+   "id": "bf7d292cb73100c2",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 10,7 km dopo Svincolo Altare e 1,944 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
+   "tipo": "lavori",
+   "quando": "2027-01-01T12:32:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "7fe1c13c0063fccd",
+   "strada": "SS26dir Diramazione Della Valle D aosta",
+   "testo": "neve tra Incrocio Pre St Didier - SS26 Della Valle D aosta e 894 m prima di Incrocio La Strada Del Traforo Del Monte Bianco",
+   "tipo": "meteo",
+   "quando": "2027-01-01T11:53:00Z"
   },
   {
    "id": "aspi557381",
