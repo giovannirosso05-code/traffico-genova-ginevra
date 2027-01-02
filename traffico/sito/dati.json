@@ -1,33 +1,94 @@
 {
- "aggiornato": "2027-01-01T23:48+00:00",
+ "aggiornato": "2027-01-02T00:01+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
-  "Italia": "errore: URLError, mostro i dati precedenti",
+  "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (237 cantieri)",
   "Francia": "ok (384 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "c4ed301224111016",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 00:29 del 2 gennaio 2027 tra Allacciamento Ramo Casalecchio e Allacciamento A13 Bologna-Padova in direzione Ancona",
+   "id": "e5c53eb996e7e75a",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "neve tra Barriera Di Salbertrand e Svincolo Circonvallazione Oulx",
+   "tipo": "meteo",
+   "quando": "2027-01-02T00:00:00Z",
+   "lat": 45.05814,
+   "lon": 6.86636,
+   "da": "Salbertrand",
+   "lat2": 45.04006,
+   "lon2": 6.82121,
+   "a": "Circonvallazione Oulx",
+   "km": 4.9
+  },
+  {
+   "id": "ca0d79f3c464ea02",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 00:51 alle 01:35 del 2 gennaio 2027 tra Svincolo Porto Sant Elpidio e Svincolo Fermo-Porto S.Giorgio in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2027-01-01T23:52:00Z",
+   "lat": 43.23204,
+   "lon": 13.76063,
+   "da": "Porto Sant Elpidio",
+   "lat2": 43.1576009,
+   "lon2": 13.8014971,
+   "a": "Fermo-Porto S.Giorgio",
+   "km": 10.7,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "0a2a177ff2a58bbe",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "veicolo fermo o in avaria dalle 23:45 del 1 gennaio 2027 tra Svincolo Baveno e Svincolo Carpugnino in direzione Genova Voltri",
    "tipo": "altro",
-   "quando": "2027-01-01T23:30:00Z",
-   "lat": 44.5106595,
-   "lon": 11.2761027,
-   "da": "Ramo Casalecchio",
-   "indicativo": true,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
+   "quando": "2027-01-01T23:49:00Z",
+   "lat": 45.91456,
+   "lon": 8.48516,
+   "da": "Baveno",
+   "lat2": 45.85493,
+   "lon2": 8.53647,
+   "a": "Carpugnino",
+   "km": 9.3,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "34659c05533ecf9a",
+   "strada": "A24 Roma-Teramo",
+   "testo": "vento forte dalle 15:52 del 1 gennaio 2027 tra Svincolo Castel Madama e Barriera Di Teramo",
+   "tipo": "meteo",
+   "quando": "2027-01-01T23:47:00Z",
+   "lat": 41.95638,
+   "lon": 12.86561,
+   "da": "Castel Madama",
+   "lat2": 42.5966,
+   "lon2": 13.71652,
+   "a": "Teramo",
+   "km": 119.8
+  },
+  {
+   "id": "081700528016ee99",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicolo fermo o in avaria dalle 00:45 del 2 gennaio 2027 tra Svincolo Cormano e Svincolo Sesto San Giovanni-Viale Zara in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2027-01-01T23:46:00Z",
+   "lat": 45.5381,
+   "lon": 9.16661,
+   "da": "Cormano",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
   },
   {
    "id": "904b699270f8deb8",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 00:25 del 2 gennaio 2027 tra Svincolo Arezzo e Svincolo Valdarno in direzione Firenze",
    "tipo": "altro",
-   "quando": "2027-01-01T23:27:00Z",
+   "quando": "2027-01-01T23:45:00Z",
    "lat": 43.42591,
    "lon": 11.95163,
    "da": "Arezzo",
@@ -38,6 +99,85 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
+  },
+  {
+   "id": "8b229d29c06082ca",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "veicolo fermo o in avaria dalle 00:32 del 2 gennaio 2027 tra Svincolo Prato Ovest e Svincolo Prato Est in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2027-01-01T23:44:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest",
+   "lat2": 43.85342,
+   "lon2": 11.11794,
+   "a": "Prato Est",
+   "km": 8.8,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "0645770c4b5c8822",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicolo fermo o in avaria dalle 00:36 del 2 gennaio 2027 tra Svincolo Cavenago e Svincolo Trezzo in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2027-01-01T23:43:00Z",
+   "lat": 45.58016,
+   "lon": 9.42132,
+   "da": "Cavenago",
+   "lat2": 45.59785,
+   "lon2": 9.50707,
+   "a": "Trezzo",
+   "km": 8.3,
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "8b583484bd3b730b",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 00:31 del 2 gennaio 2027 tra Svincolo Ferentino e Svincolo Anagni - Fiuggi in direzione Roma",
+   "tipo": "altro",
+   "quando": "2027-01-01T23:42:00Z",
+   "lat": 41.64453,
+   "lon": 13.25583,
+   "da": "Ferentino",
+   "lat2": 41.72172,
+   "lon2": 13.11652,
+   "a": "Anagni - Fiuggi",
+   "km": 17.3,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "abedc2e7df7f3dc9",
+   "strada": "A25 Torano-Pescara",
+   "testo": "vento forte dalle 18:53 del 1 gennaio 2027 tra Allacciamento A24 Roma-Teramo e Allacciamento A14 Bologna-Taranto",
+   "tipo": "meteo",
+   "quando": "2027-01-01T23:37:00Z"
+  },
+  {
+   "id": "2b7fc352829b853a",
+   "strada": "SS53 Postumia",
+   "testo": "mezzi spargisale in azione tra Incrocio Ospidaletto e Incrocio Cittadella/Incrocio SS47 Della Valsugana",
+   "tipo": "altro",
+   "quando": "2027-01-01T23:35:00Z"
+  },
+  {
+   "id": "c4ed301224111016",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 00:29 del 2 gennaio 2027 tra Allacciamento Ramo Casalecchio e Allacciamento A13 Bologna-Padova in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2027-01-01T23:31:00Z",
+   "lat": 44.5106595,
+   "lon": 11.2761027,
+   "da": "Ramo Casalecchio",
+   "indicativo": true,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
   },
   {
    "id": "44e2c23512e6a126",
@@ -144,40 +284,6 @@
    "dir": "Bardonecchia"
   },
   {
-   "id": "7159c11c550affe4",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 23:45 del 1 gennaio 2027 tra Svincolo Terre di Canossa - Campegine e Svincolo Reggio Emilia in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2027-01-01T23:09:00Z",
-   "lat": 44.78276,
-   "lon": 10.48831,
-   "da": "Terre di Canossa - Campegine",
-   "lat2": 44.72938,
-   "lon2": 10.62759,
-   "a": "Reggio Emilia",
-   "km": 15.0,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
-   "id": "b2dda4973eecb5cb",
-   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
-   "testo": "perdita di carico dalle 00:06 del 2 gennaio 2027 tra Svincolo Ginestra Fiorentina e Svincolo Lastra A Signa in direzione Firenze",
-   "tipo": "altro",
-   "quando": "2027-01-01T23:07:00Z",
-   "lat": 43.71198,
-   "lon": 11.05685,
-   "da": "Ginestra Fiorentina",
-   "lat2": 43.7694,
-   "lon2": 11.1266,
-   "a": "Lastra A Signa",
-   "km": 10.2,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
    "id": "ecb2dc1ba07bff16",
    "strada": "SS20 Del Colle Di Tenda E Di Valle Roja",
    "testo": "tratto chiuso tra 6,465 km dopo Incrocio Limone e 22,679 km prima di Incrocio Fanghetto/Confine Con La Francia",
@@ -203,20 +309,6 @@
    "km": 39.9
   },
   {
-   "id": "d37c3f04f83e7f76",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "neve tra Barriera Di Salbertrand e Svincolo Susa-Autoporto",
-   "tipo": "meteo",
-   "quando": "2027-01-01T22:55:00Z",
-   "lat": 45.05814,
-   "lon": 6.86636,
-   "da": "Salbertrand",
-   "lat2": 45.1357918,
-   "lon2": 7.0820728,
-   "a": "Susa-Autoporto",
-   "km": 22.8
-  },
-  {
    "id": "a79fddb3bce48b16",
    "strada": "A5 Torino-Courmayeur",
    "testo": "neve tra Svincolo Chatillon-Saint Vincent e Svincolo Aosta Est-Autoporto",
@@ -239,23 +331,6 @@
    "lon2": 12.84169,
    "a": "Pesaro-Urbino",
    "km": 64.0
-  },
-  {
-   "id": "0a2a177ff2a58bbe",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "veicolo fermo o in avaria dalle 23:45 del 1 gennaio 2027 tra Svincolo Baveno e Svincolo Carpugnino in direzione Genova Voltri",
-   "tipo": "altro",
-   "quando": "2027-01-01T22:48:00Z",
-   "lat": 45.91456,
-   "lon": 8.48516,
-   "da": "Baveno",
-   "lat2": 45.85493,
-   "lon2": 8.53647,
-   "a": "Carpugnino",
-   "km": 9.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "09054887b9c2ee1c",
@@ -288,13 +363,6 @@
    "testo": "nevischio dalle 13:26 del 1 gennaio 2027 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo A05-SS26DIR",
    "tipo": "altro",
    "quando": "2027-01-01T22:38:00Z"
-  },
-  {
-   "id": "e62a2c831675c06a",
-   "strada": "SS35 Dei Giovi",
-   "testo": "materiali dispersi a Incrocio Casello Ronco Scrivia A7 Milano-Genova",
-   "tipo": "altro",
-   "quando": "2027-01-01T22:23:00Z"
   },
   {
    "id": "1e1ac956be57ad6b",
@@ -344,26 +412,6 @@
    "lon2": 7.59369,
    "a": "Confine Di Stato",
    "km": 57.6
-  },
-  {
-   "id": "49ecca0a077c6a56",
-   "strada": "A25 Torano-Pescara",
-   "testo": "vento forte dalle 23:17 del 1 gennaio 2027 tra Allacciamento A24 Roma-Teramo e Svincolo Avezzano",
-   "tipo": "meteo",
-   "quando": "2027-01-01T22:18:00Z",
-   "lat2": 42.05786,
-   "lon2": 13.41163,
-   "a": "Avezzano"
-  },
-  {
-   "id": "681234bd421eb496",
-   "strada": "A24 Roma-Teramo",
-   "testo": "vento forte dalle 15:52 del 1 gennaio 2027 tra Allacciamento A25 Torano-Pescara e Svincolo Assergi",
-   "tipo": "meteo",
-   "quando": "2027-01-01T22:17:00Z",
-   "lat2": 42.4195,
-   "lon2": 13.50895,
-   "a": "Assergi"
   },
   {
    "id": "85d2cf31fb26521f",
@@ -457,13 +505,6 @@
    "da": "S.Croce"
   },
   {
-   "id": "9668a18db1d920ec",
-   "strada": "SS45 Di Val Di Trebbia",
-   "testo": "presenza di alberi sulla carreggiata a Incrocio Isola Di Rovegno",
-   "tipo": "altro",
-   "quando": "2027-01-01T21:33:00Z"
-  },
-  {
    "id": "ed01f3b3b0c6dbe7",
    "strada": "SS24 Del Monginevro",
    "testo": "neve tra 8,485 km dopo Incrocio Oulx - SS335 Di Bardonecchia e 80 m prima di Incrocio Colle Di Monginevro/Confine Con La Francia",
@@ -475,48 +516,11 @@
    "indicativo": true
   },
   {
-   "id": "a8b701705be551a6",
-   "strada": "SS654 Di Val Nure",
-   "testo": "neve tra 3,879 km dopo Incrocio Ferriere e 39 m prima di Incrocio Passo Tomarlo",
-   "tipo": "meteo",
-   "quando": "2027-01-01T21:19:00Z",
-   "lat": 44.7118642,
-   "lon": 9.3845907,
-   "da": "Ferriere",
-   "indicativo": true
-  },
-  {
-   "id": "2b1ce8146b970027",
-   "strada": "SS45 Di Val Di Trebbia",
-   "testo": "presenza di alberi sulla carreggiata a Incrocio Loco",
-   "tipo": "altro",
-   "quando": "2027-01-01T21:11:00Z",
-   "lat": 46.4277267,
-   "lon": 10.3561294,
-   "da": "Loco",
-   "indicativo": true
-  },
-  {
    "id": "813435f0c0d3c21f",
    "strada": "SS653 Della Valle Del Sinni",
    "testo": "animali morti a Incrocio Noepoli - SS92 Dell app. Meridionale in direzione Incrocio Guardamarina - SS106 Jonica",
    "tipo": "altro",
    "quando": "2027-01-01T21:07:00Z"
-  },
-  {
-   "id": "edcde9971eda011f",
-   "strada": "A30 Caserta-Salerno",
-   "testo": "pioggia dalle 22:04 del 1 gennaio 2027 tra Svincolo Castel S. Giorgio e Barriera Di Salerno M.S.Severino",
-   "tipo": "meteo",
-   "quando": "2027-01-01T21:05:00Z",
-   "lat": 40.7844003,
-   "lon": 14.6993869,
-   "da": "Castel S. Giorgio",
-   "lat2": 40.0890661,
-   "lon2": 15.3462762,
-   "a": "Salerno M.S.Severino",
-   "indicativo": true,
-   "km": 113.7
   },
   {
    "id": "7cf7e98b6485cdef",
@@ -531,13 +535,6 @@
    "lon2": 13.32345,
    "a": "Pontebba",
    "km": 29.3
-  },
-  {
-   "id": "bbfad24b1f81d128",
-   "strada": "SS665 Massese",
-   "testo": "presenza di alberi sulla carreggiata a Incrocio Passo Di Lagastrello - SS665Diramazione Massese",
-   "tipo": "altro",
-   "quando": "2027-01-01T20:59:00Z"
   },
   {
    "id": "0c0fe9ca1de2a83d",
@@ -588,19 +585,6 @@
    "lat": 44.69476,
    "lon": 10.08696,
    "da": "Fornovo"
-  },
-  {
-   "id": "6da4e2400f158a1b",
-   "strada": "SS286 Di Castelbuono",
-   "testo": "mezzi spargisale in azione tra Incrocio Geraci - SS120 Dell etna E Delle Madonie e 8,485 km dopo Incrocio Castelbuono in direzione Incrocio Staz. Di Castelbuono - SS113 Sett. Sicula",
-   "tipo": "altro",
-   "quando": "2027-01-01T20:35:00Z",
-   "lat2": 38.01077,
-   "lon2": 14.10991,
-   "a": "Castelbuono",
-   "dirlat": 38.243761,
-   "dirlon": 15.4484135,
-   "dir": "SS113 Sett. Sicula"
   },
   {
    "id": "419719f226c77782",
@@ -845,36 +829,6 @@
    "km": 131.5
   },
   {
-   "id": "eaba9cd9b9d0859f",
-   "strada": "A8 Diramazione Per Gallarate-Gattico",
-   "testo": "mezzi spargisale in azione dalle 19:12 del 1 gennaio 2027 tra Allacciamento A8 Milano-Varese e Svincolo Castelletto Ticino",
-   "tipo": "altro",
-   "quando": "2027-01-01T18:48:00Z",
-   "lat2": 45.70075,
-   "lon2": 8.60839,
-   "a": "Castelletto Ticino"
-  },
-  {
-   "id": "2159c85eda339324",
-   "strada": "A8 Milano-Varese",
-   "testo": "mezzi spargisale in azione dalle 19:12 del 1 gennaio 2027 tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Varese",
-   "tipo": "altro",
-   "quando": "2027-01-01T18:47:00Z",
-   "lat2": 45.64977,
-   "lon2": 8.84437,
-   "a": "Varese"
-  },
-  {
-   "id": "94549367b4196f9b",
-   "strada": "A9 Lainate-Chiasso",
-   "testo": "mezzi spargisale in azione dalle 19:13 del 1 gennaio 2027 tra Allacciamento A8 Milano-Varese e Svincolo Lago di Como",
-   "tipo": "altro",
-   "quando": "2027-01-01T18:47:00Z",
-   "lat2": 45.83922,
-   "lon2": 9.04488,
-   "a": "Lago di Como"
-  },
-  {
    "id": "b0a3d3ad7e884a2a",
    "strada": "SS33 Del Sempione",
    "testo": "mezzi spargisale in azione tra 642 m dopo Incrocio Domodossola e Incrocio Sempione/Svizzera",
@@ -937,13 +891,6 @@
    "quando": "2027-01-01T18:10:00Z"
   },
   {
-   "id": "0daa83a9cdeaf339",
-   "strada": "SS665 Massese",
-   "testo": "neve tra 1,328 km dopo Incrocio Monchio Delle Corti e 2,018 km prima di Incrocio Passo Di Lagastrello - SS665Diramazione Massese",
-   "tipo": "meteo",
-   "quando": "2027-01-01T18:09:00Z"
-  },
-  {
    "id": "dfae6e0f92fce1c0",
    "strada": "SS38 Dello Stelvio",
    "testo": "neve tra 916 m dopo Incrocio Tiolo e 3,108 km prima di Incrocio Bagni Di Bormio",
@@ -957,35 +904,6 @@
    "a": "Bagni Di Bormio",
    "indicativo": true,
    "km": 24.6
-  },
-  {
-   "id": "c50bd932d39b8ddd",
-   "strada": "A25 Torano-Pescara",
-   "testo": "vento forte dalle 18:53 del 1 gennaio 2027 tra Svincolo Chieti-Pescara-Raccordo Ch-Pe e Svincolo Pescara-Villanova",
-   "tipo": "meteo",
-   "quando": "2027-01-01T17:55:00Z",
-   "lat": 42.4280234,
-   "lon": 14.1766397,
-   "da": "Chieti-Pescara-Raccordo Ch-Pe",
-   "lat2": 42.4055626,
-   "lon2": 14.1405521,
-   "a": "Pescara-Villanova",
-   "indicativo": true,
-   "km": 4.6
-  },
-  {
-   "id": "213e8c190a08994a",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "pioggia dalle 18:33 del 1 gennaio 2027 tra Svincolo Rapallo e Svincolo Sestri Levante",
-   "tipo": "meteo",
-   "quando": "2027-01-01T17:34:00Z",
-   "lat": 44.35961,
-   "lon": 9.20682,
-   "da": "Rapallo",
-   "lat2": 44.27368,
-   "lon2": 9.42238,
-   "a": "Sestri Levante",
-   "km": 23.6
   },
   {
    "id": "5162e70bd6b5af06",
@@ -1095,6 +1013,113 @@
    "testo": "traffico rallentato causa fondo stradale dissestato a Incrocio Cesano Di Senigallia in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
    "tipo": "code",
    "quando": "2027-01-01T15:59:00Z"
+  },
+  {
+   "id": "eb203db5d5a9d17c",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "vento forte tra Svincolo Deiva Marina e Svincolo Livorno - Raccordo Per Livorno",
+   "tipo": "meteo",
+   "quando": "2027-01-01T15:57:00Z",
+   "lat": 44.2435,
+   "lon": 9.54622,
+   "da": "Deiva Marina"
+  },
+  {
+   "id": "24f09f7a9f00cd82",
+   "strada": "SS1 Via Aurelia",
+   "testo": "vento forte tra Incrocio Termine Abitato Di Sestri Levante e Incrocio Lavagna",
+   "tipo": "meteo",
+   "quando": "2027-01-01T15:50:00Z",
+   "lat2": 44.31637,
+   "lon2": 9.3529,
+   "a": "Lavagna"
+  },
+  {
+   "id": "345b257d6bdac7f1",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "corsia chiusa causa fondo stradale dissestato tra Svincolo Bagnara Calabra e Svincolo Scilla in direzione Svincolo A2 Raccordo di Reggio Calabria",
+   "tipo": "chiusura",
+   "quando": "2027-01-01T15:11:00Z",
+   "lat2": 38.24858,
+   "lon2": 15.7214,
+   "a": "Scilla"
+  },
+  {
+   "id": "f06d8c83f82bc179",
+   "strada": "A27 Mestre-Belluno",
+   "testo": "prevista neve dalle 15:33 del 1 gennaio 2027 tra Svincolo Vittorio Veneto Nord e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
+   "tipo": "meteo",
+   "quando": "2027-01-01T14:35:00Z",
+   "lat": 46.01662,
+   "lon": 12.28511,
+   "da": "Vittorio Veneto Nord",
+   "lat2": 46.1987776,
+   "lon2": 12.2865915,
+   "a": "Pian Di Vedoia-SS51 Di Alemagna",
+   "indicativo": true,
+   "km": 24.3
+  },
+  {
+   "id": "9cb85a1db96a3af1",
+   "strada": "R39 Raccordo Per Il Gran San Bernardo",
+   "testo": "catene montate o pneumatici da neve causa neve su strada tra Svincolo Aosta Est A5 - SS26 e Svincolo Variney - SS27",
+   "tipo": "meteo",
+   "quando": "2027-01-01T13:51:00Z",
+   "lat2": 45.7645991,
+   "lon2": 7.3120816,
+   "a": "Variney - SS27",
+   "indicativo": true
+  },
+  {
+   "id": "453446b9c5280bdd",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
+   "tipo": "lavori",
+   "quando": "2027-01-01T13:08:00Z",
+   "lat2": 44.82158,
+   "lon2": 10.20626,
+   "a": "Parma Ovest",
+   "dirlat": 44.238366,
+   "dirlon": 9.6912326,
+   "dir": "La Spezia"
+  },
+  {
+   "id": "c403f4cc18bb7231",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "neve tra 4,52 km dopo Incrocio Aosta e 9,846 km prima di Incrocio Piccolo S.Bernardo/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2027-01-01T13:07:00Z",
+   "lat": 45.73952,
+   "lon": 7.38881,
+   "da": "Aosta"
+  },
+  {
+   "id": "d970eab40e922cbb",
+   "strada": "SS24 Del Monginevro",
+   "testo": "neve tra 2,882 km dopo Incrocio Chiomonte e Incrocio Colle Di Monginevro/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2027-01-01T12:57:00Z",
+   "lat": 45.119542,
+   "lon": 6.985306,
+   "da": "Chiomonte",
+   "indicativo": true
+  },
+  {
+   "id": "43161c3507bfc470",
+   "strada": "A6 Torino-Savona",
+   "testo": "lavori tra 8,25 km prima di Svincolo Millesimo e 7,6 km dopo Svincolo Ceva in direzione Torino",
+   "tipo": "lavori",
+   "quando": "2027-01-01T12:49:00Z",
+   "lat": 44.3651,
+   "lon": 8.19741,
+   "da": "Millesimo",
+   "lat2": 44.37298,
+   "lon2": 8.04001,
+   "a": "Ceva",
+   "km": 15.1,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
   },
   {
    "id": "aspi557381",
