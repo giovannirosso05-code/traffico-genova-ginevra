@@ -1,29 +1,228 @@
 {
- "aggiornato": "2027-01-02T18:02+00:00",
+ "aggiornato": "2027-01-02T18:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (235 cantieri)",
-  "Francia": "ok (337 eventi)",
+  "Francia": "ok (336 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "e6a5aadf83ef326b",
-   "strada": "A2 Autostrada del Mediterraneo",
-   "testo": "traffico rallentato causa incidente a Svincolo Rosarno in direzione Allacciamento Fisciano - A30-RA02",
+   "id": "adc2c6a37fc6d73f",
+   "strada": "A12 Genova-Rosignano",
+   "testo": "code a tratti per 1 km tra 6,17 km prima di Svincolo Deiva Marina e 4,469 km dopo Svincolo Sestri Levante in direzione Genova",
+   "tipo": "code",
+   "quando": "2027-01-02T18:12:00Z",
+   "lat": 44.2435,
+   "lon": 9.54622,
+   "da": "Deiva Marina",
+   "lat2": 44.27368,
+   "lon2": 9.42238,
+   "a": "Sestri Levante",
+   "km": 12.5,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "057779b600adc14c",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "code causa traffico intenso dalle 14:00 del 2 gennaio 2027 tra Svincolo Varazze e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Genova",
+   "tipo": "code",
+   "quando": "2027-01-02T18:12:00Z",
+   "lat": 44.36659,
+   "lon": 8.60075,
+   "da": "Varazze",
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "2339e65368c340bf",
+   "strada": "A13 Bologna-Padova",
+   "testo": "veicolo fermo o in avaria dalle 19:08 del 2 gennaio 2027 tra Svincolo Bologna Arcoveggio-Raccordo Per La Tangenziale e Svincolo Bologna Interporto in direzione Padova",
+   "tipo": "altro",
+   "quando": "2027-01-02T18:10:00Z",
+   "lat2": 44.58848,
+   "lon2": 11.40217,
+   "a": "Bologna Interporto",
+   "dirlat": 45.391408,
+   "dirlon": 11.8058487,
+   "dir": "Padova"
+  },
+  {
+   "id": "ae68548d970e8254",
+   "strada": "SS63 Del Valico Del Cerreto",
+   "testo": "corsia chiusa causa fondo stradale dissestato tra 2,211 km dopo Incrocio Fivizzano e 15,876 km prima di Incrocio Valico Del Cerreto",
+   "tipo": "chiusura",
+   "quando": "2027-01-02T18:09:00Z",
+   "lat": 44.23835,
+   "lon": 10.12599,
+   "da": "Fivizzano",
+   "lat2": 44.3074062,
+   "lon2": 10.2247601,
+   "a": "Valico Del Cerreto",
+   "indicativo": true,
+   "km": 13.2
+  },
+  {
+   "id": "20a2061ce28386ac",
+   "strada": "SS212 Della Val Fortore",
+   "testo": "corsia chiusa causa presenza di alberi sulla carreggiata a Incrocio Jelsi - SS17 Del app. Appulo Sannitico",
+   "tipo": "chiusura",
+   "quando": "2027-01-02T18:09:00Z"
+  },
+  {
+   "id": "16d87db43397c7b1",
+   "strada": "A5 Raccordo A4",
+   "testo": "lavori tra 4,83 km dopo Svincolo Albiano e 7,125 km prima di Allacciamento A4 Torino-Trieste in direzione Allacciamento A4 Torino-Trieste",
+   "tipo": "lavori",
+   "quando": "2027-01-02T18:09:00Z",
+   "lat": 45.42316,
+   "lon": 7.94813,
+   "da": "Albiano",
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "0e6abf1bdba222a5",
+   "strada": "A13 Bologna-Padova",
+   "testo": "pioggia dalle 11:30 del 2 gennaio 2027 tra Allacciamento A14 Bologna-Taranto e Allacciamento A4 Torino-Trieste",
+   "tipo": "meteo",
+   "quando": "2027-01-02T18:08:00Z"
+  },
+  {
+   "id": "f6c8f1128dc7e0e4",
+   "strada": "SS360 Arceviese",
+   "testo": "fondo stradale dissestato tra 2,4 km dopo Incrocio Filipponi e 1,921 km prima di Incrocio Sassoferrato in direzione Incrocio Scheggia - SS3 Flaminia",
+   "tipo": "altro",
+   "quando": "2027-01-02T18:07:00Z",
+   "lat": 43.3010315,
+   "lon": 13.4482559,
+   "da": "Filipponi",
+   "lat2": 43.30386,
+   "lon2": 12.8262,
+   "a": "Sassoferrato",
+   "indicativo": true,
+   "km": 60.4,
+   "dirlat": 42.5303871,
+   "dirlon": 12.5471995,
+   "dir": "SS3 Flaminia"
+  },
+  {
+   "id": "02292f7898efc749",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 19:05 del 2 gennaio 2027 tra Svincolo Guidonia - Montecelio e Allacciamento Diramazione Roma Nord in direzione Firenze",
+   "tipo": "altro",
+   "quando": "2027-01-02T18:07:00Z",
+   "lat": 41.97093,
+   "lon": 12.69643,
+   "da": "Guidonia - Montecelio",
+   "lat2": 42.16898,
+   "lon2": 12.61242,
+   "a": "Roma Nord",
+   "km": 27.7,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "996817b786b8452f",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "code a tratti per 1 km causa traffico intenso tra 4,703 km dopo Area di servizio Bordighera e 349 m prima di Svincolo Ventimiglia in direzione Ventimiglia",
+   "tipo": "code",
+   "quando": "2027-01-02T18:06:00Z",
+   "lat": 43.79937,
+   "lon": 7.66929,
+   "da": "Bordighera",
+   "lat2": 43.80098,
+   "lon2": 7.59639,
+   "a": "Ventimiglia",
+   "km": 7.0,
+   "dirlat": 43.7917623,
+   "dirlon": 7.6033131,
+   "dir": "Ventimiglia"
+  },
+  {
+   "id": "0e16aa687d8a6fb9",
+   "strada": "A4 Padova-Venezia",
+   "testo": "chiusura nodo causa lavori dalle 01:00 del 30 dicembre 2026 alle 05:30 del 18 gennaio 2027 a Allacciamento A13 Bologna-Padova in direzione Bologna provenendo da Venezia",
+   "tipo": "chiusura",
+   "quando": "2027-01-02T18:05:00Z"
+  },
+  {
+   "id": "c9fc207ac6ced9a0",
+   "strada": "SS76 Della Val D esino",
+   "testo": "incidente a Incrocio Zipa in direzione Incrocio Ponte S. Giovanni - SS3 Flaminia",
    "tipo": "incidente",
-   "quando": "2027-01-02T18:01:00Z",
-   "lat": 38.48349,
-   "lon": 16.00224,
-   "da": "Rosarno"
+   "quando": "2027-01-02T18:05:00Z",
+   "lat": 43.61136,
+   "lon": 13.50052,
+   "da": "Zipa",
+   "dirlat": 42.5303871,
+   "dirlon": 12.5471995,
+   "dir": "SS3 Flaminia"
+  },
+  {
+   "id": "75fc4d451b3435c9",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "traffico rallentato causa mezzi spargisale in azione tra 3,139 km dopo Incrocio S.Giacomo Filippo e 7,415 km prima di Incrocio Montespluga",
+   "tipo": "code",
+   "quando": "2027-01-02T18:05:00Z",
+   "lat": 46.3491328,
+   "lon": 9.3457013,
+   "da": "S.Giacomo Filippo",
+   "lat2": 46.4892372,
+   "lon2": 9.3365387,
+   "a": "Montespluga",
+   "indicativo": true,
+   "km": 18.7
+  },
+  {
+   "id": "66b45b51d870f0fb",
+   "strada": "A4 Raccordo Sistiana-Trieste",
+   "testo": "incidente a Svincolo Sgonico in direzione Raccordo Sistiana",
+   "tipo": "incidente",
+   "quando": "2027-01-02T18:05:00Z",
+   "lat": 45.71751,
+   "lon": 13.73086,
+   "da": "Sgonico",
+   "dirlat": 45.7595746,
+   "dirlon": 13.6701924,
+   "dir": "Raccordo Sistiana"
+  },
+  {
+   "id": "62d97522ec865963",
+   "strada": "Italia",
+   "testo": "maltempo causa precipitazioni con forte vento e mareggiate dalle 00:01 alle 23:59 del 3 gennaio 2027 a regioni interessate dal maltempo",
+   "tipo": "meteo",
+   "quando": "2027-01-02T18:04:00Z"
+  },
+  {
+   "id": "66056bafcfa58b59",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "veicolo fermo o in avaria dalle 18:56 del 2 gennaio 2027 tra Svincolo Tarvisio Nord e Svincolo Tarvisio Sud in direzione autostrada Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2027-01-02T18:03:00Z",
+   "lat": 46.5056987,
+   "lon": 13.6000521,
+   "da": "Tarvisio Nord",
+   "lat2": 46.5049131,
+   "lon2": 13.512443,
+   "a": "Tarvisio Sud",
+   "km": 8.0,
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
   },
   {
    "id": "28845d9e2c355afc",
    "strada": "A1 Roma-Napoli",
    "testo": "code a tratti causa traffico intenso dalle 12:03 del 2 gennaio 2027 tra Svincolo Frosinone e Allacciamento Diramazione Roma Sud in direzione Firenze",
    "tipo": "code",
-   "quando": "2027-01-02T18:01:00Z",
+   "quando": "2027-01-02T18:02:00Z",
    "lat": 41.6187,
    "lon": 13.31508,
    "da": "Frosinone",
@@ -34,6 +233,16 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
+  },
+  {
+   "id": "e6a5aadf83ef326b",
+   "strada": "A2 Autostrada del Mediterraneo",
+   "testo": "traffico rallentato causa incidente a Svincolo Rosarno in direzione Allacciamento Fisciano - A30-RA02",
+   "tipo": "incidente",
+   "quando": "2027-01-02T18:01:00Z",
+   "lat": 38.48349,
+   "lon": 16.00224,
+   "da": "Rosarno"
   },
   {
    "id": "59350a48b9fc78d0",
@@ -66,23 +275,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "66056bafcfa58b59",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "veicolo fermo o in avaria dalle 18:56 del 2 gennaio 2027 tra Svincolo Tarvisio Nord e Svincolo Tarvisio Sud in direzione autostrada Torino-Trieste",
-   "tipo": "altro",
-   "quando": "2027-01-02T17:58:00Z",
-   "lat": 46.5056987,
-   "lon": 13.6000521,
-   "da": "Tarvisio Nord",
-   "lat2": 46.5049131,
-   "lon2": 13.512443,
-   "a": "Tarvisio Sud",
-   "km": 8.0,
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
    "id": "68c32d98d9974b6f",
    "strada": "SS107 Silana Crotonese",
    "testo": "mezzi spargisale in azione tra 4,388 km dopo Incrocio Spezzano Della Sila - SS648 e 4,454 km prima di Incrocio Cerenzia",
@@ -92,19 +284,6 @@
    "lon2": 16.7883328,
    "a": "Cerenzia",
    "indicativo": true
-  },
-  {
-   "id": "40140cd95d3bc6ac",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "veicolo in avaria a Svincolo Sarzana in direzione Rosignano",
-   "tipo": "altro",
-   "quando": "2027-01-02T17:56:00Z",
-   "lat": 44.10169,
-   "lon": 9.9513,
-   "da": "Sarzana",
-   "dirlat": 43.3879184,
-   "dirlon": 10.4381133,
-   "dir": "Rosignano"
   },
   {
    "id": "0b320864690efcb8",
@@ -156,19 +335,6 @@
    "testo": "incidente causa imprecisate a Allacciamento Interconnessione Tangenziale Sud in direzione Allacciamento A32 Torino-Bardonecchia",
    "tipo": "incidente",
    "quando": "2027-01-02T17:53:00Z"
-  },
-  {
-   "id": "973f2f0718709e04",
-   "strada": "A4 Raccordo Sistiana-Trieste",
-   "testo": "veicolo in avaria a Svincolo Sgonico in direzione Raccordo Sistiana",
-   "tipo": "altro",
-   "quando": "2027-01-02T17:53:00Z",
-   "lat": 45.71751,
-   "lon": 13.73086,
-   "da": "Sgonico",
-   "dirlat": 45.7595746,
-   "dirlon": 13.6701924,
-   "dir": "Raccordo Sistiana"
   },
   {
    "id": "3d089940554ac365",
@@ -237,19 +403,6 @@
    "quando": "2027-01-02T17:49:00Z"
   },
   {
-   "id": "7cc9c71f57ae98c4",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 18:45 del 2 gennaio 2027 tra Allacciamento A22 Modena-Brennero e Svincolo Modena Nord in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2027-01-02T17:47:00Z",
-   "lat2": 44.65823,
-   "lon2": 10.86015,
-   "a": "Modena Nord",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "7167199dc1891577",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 18:38 del 2 gennaio 2027 tra Svincolo Ponzano Romano-Soratte e Allacciamento Diramazione Roma Nord in direzione Roma",
@@ -265,32 +418,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "46fa124501113945",
-   "strada": "SS76 Della Val D esino",
-   "testo": "corsia chiusa causa incidente a Incrocio Zipa in direzione Incrocio Ponte S. Giovanni - SS3 Flaminia",
-   "tipo": "chiusura",
-   "quando": "2027-01-02T17:45:00Z",
-   "lat": 43.61136,
-   "lon": 13.50052,
-   "da": "Zipa",
-   "dirlat": 42.5303871,
-   "dirlon": 12.5471995,
-   "dir": "SS3 Flaminia"
-  },
-  {
-   "id": "057779b600adc14c",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code causa traffico intenso dalle 14:00 del 2 gennaio 2027 tra Svincolo Varazze e Allacciamento A26 Ge Voltri-Gravellona T. in direzione Genova",
-   "tipo": "code",
-   "quando": "2027-01-02T17:45:00Z",
-   "lat": 44.36659,
-   "lon": 8.60075,
-   "da": "Varazze",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "e9c5ded89ca91a3c",
@@ -324,13 +451,6 @@
    "km": 9.7
   },
   {
-   "id": "fc63b9b84d435a0f",
-   "strada": "Roma Via di Torrevecchia",
-   "testo": "incidente con code a tratti a Via Clodomiro Bonfigli",
-   "tipo": "incidente",
-   "quando": "2027-01-02T17:43:00Z"
-  },
-  {
    "id": "674c4b00fc38b83f",
    "strada": "A2 Autostrada del Mediterraneo",
    "testo": "neve tra 5,638 km dopo Svincolo Atena Lucana e 8,117 km prima di Svincolo S.Mango D aquino",
@@ -350,49 +470,6 @@
    "lon": 6.7416544,
    "da": "Oulx - SS335 Di Bardonecchia",
    "indicativo": true
-  },
-  {
-   "id": "f2ac68b16806df6a",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code a tratti per 2 km causa traffico intenso tra 3,703 km dopo Area di servizio Bordighera e 349 m prima di Svincolo Ventimiglia in direzione Ventimiglia",
-   "tipo": "code",
-   "quando": "2027-01-02T17:39:00Z",
-   "lat": 43.79937,
-   "lon": 7.66929,
-   "da": "Bordighera",
-   "lat2": 43.80098,
-   "lon2": 7.59639,
-   "a": "Ventimiglia",
-   "km": 7.0,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
-  },
-  {
-   "id": "b95e29814b1569d8",
-   "strada": "A5 Raccordo A4",
-   "testo": "code a tratti per 2 km tra 4,03 km dopo Svincolo Albiano e 9,325 km prima di Allacciamento A4 Torino-Trieste in direzione Allacciamento A4 Torino-Trieste",
-   "tipo": "code",
-   "quando": "2027-01-02T17:39:00Z",
-   "lat": 45.42316,
-   "lon": 7.94813,
-   "da": "Albiano",
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
-  },
-  {
-   "id": "16d87db43397c7b1",
-   "strada": "A5 Raccordo A4",
-   "testo": "lavori tra 4,83 km dopo Svincolo Albiano e 7,125 km prima di Allacciamento A4 Torino-Trieste in direzione Allacciamento A4 Torino-Trieste",
-   "tipo": "lavori",
-   "quando": "2027-01-02T17:39:00Z",
-   "lat": 45.42316,
-   "lon": 7.94813,
-   "da": "Albiano",
-   "dirlat": 45.6496485,
-   "dirlon": 13.7772781,
-   "dir": "Trieste"
   },
   {
    "id": "42807e310cc4ff03",
@@ -513,23 +590,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "c9f42ea1176b2d5d",
-   "strada": "A16 Napoli-Canosa",
-   "testo": "incidente dalle 18:08 del 2 gennaio 2027 tra Svincolo Avellino Ovest e Svincolo Baiano in direzione Napoli",
-   "tipo": "incidente",
-   "quando": "2027-01-02T17:30:00Z",
-   "lat": 40.91423,
-   "lon": 14.74741,
-   "da": "Avellino Ovest",
-   "lat2": 40.94132,
-   "lon2": 14.6156,
-   "a": "Baiano",
-   "km": 13.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "8cf4a239ce4f1d75",
    "strada": "Cerchia Esterna(MI)",
    "testo": "veicolo fermo o in avaria dalle 18:28 del 2 gennaio 2027 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Incrocio Cavalcavia Don Lorenzo Milani in direzione Belluno",
@@ -564,13 +624,6 @@
    "dir": "Catania"
   },
   {
-   "id": "35b775708830f65f",
-   "strada": "A90-GRA Aurelia-Salaria",
-   "testo": "traffico rallentato causa veicolo in avaria a Svincolo 7: Castel Giubileo in direzione Aurelia",
-   "tipo": "code",
-   "quando": "2027-01-02T17:27:00Z"
-  },
-  {
    "id": "fab3d13d26886f81",
    "strada": "A1 Bologna-Firenze",
    "testo": "nebbia a banchi dalle 18:26 del 2 gennaio 2027 tra Svincolo Rioveggio e Svincolo Pian Del Voglio",
@@ -583,23 +636,6 @@
    "lon2": 11.20593,
    "a": "Pian Del Voglio",
    "km": 16.2
-  },
-  {
-   "id": "6113b78eda9dc757",
-   "strada": "A24 Roma-Teramo",
-   "testo": "veicolo fermo o in avaria dalle 18:26 del 2 gennaio 2027 tra Svincolo Carsoli-Oricola e Svincolo Vicovaro-Mandela in direzione Roma",
-   "tipo": "altro",
-   "quando": "2027-01-02T17:27:00Z",
-   "lat": 42.08735,
-   "lon": 13.05826,
-   "da": "Carsoli-Oricola",
-   "lat2": 42.01929,
-   "lon2": 12.9174,
-   "a": "Vicovaro-Mandela",
-   "km": 16.7,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "4f2777161ca849be",
@@ -615,19 +651,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "0a85c5942d975ecf",
-   "strada": "A1 Milano-Bologna",
-   "testo": "veicolo fermo o in avaria dalle 18:25 del 2 gennaio 2027 tra Svincolo Fidenza e Allacciamento A15 Parma-La Spezia in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2027-01-02T17:26:00Z",
-   "lat": 44.88795,
-   "lon": 10.09872,
-   "da": "Fidenza",
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
-  },
-  {
    "id": "5621ad175dbfeae0",
    "strada": "A14 Pescara-Bari",
    "testo": "pioggia dalle 18:24 del 2 gennaio 2027 tra Svincolo Termoli-Molise e Svincolo Poggio Imperiale",
@@ -641,48 +664,6 @@
    "a": "Poggio Imperiale",
    "indicativo": true,
    "km": 41.2
-  },
-  {
-   "id": "48dc341262c08f17",
-   "strada": "A14 Pescara-Bari",
-   "testo": "veicolo fermo o in avaria dalle 18:18 del 2 gennaio 2027 tra Svincolo Val Di Sangro e Svincolo Lanciano in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2027-01-02T17:23:00Z",
-   "lat": 42.20968,
-   "lon": 14.49438,
-   "da": "Val Di Sangro",
-   "lat2": 42.2668,
-   "lon2": 14.43697,
-   "a": "Lanciano",
-   "km": 9.5,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
-  },
-  {
-   "id": "d49474b3afa98b6c",
-   "strada": "Genova Via Fiorenzo Semini",
-   "testo": "incidente a Via Fiorenzo Semini",
-   "tipo": "incidente",
-   "quando": "2027-01-02T17:22:00Z"
-  },
-  {
-   "id": "f6c8f1128dc7e0e4",
-   "strada": "SS360 Arceviese",
-   "testo": "fondo stradale dissestato tra 2,4 km dopo Incrocio Filipponi e 1,921 km prima di Incrocio Sassoferrato in direzione Incrocio Scheggia - SS3 Flaminia",
-   "tipo": "altro",
-   "quando": "2027-01-02T17:21:00Z",
-   "lat": 43.3010315,
-   "lon": 13.4482559,
-   "da": "Filipponi",
-   "lat2": 43.30386,
-   "lon2": 12.8262,
-   "a": "Sassoferrato",
-   "indicativo": true,
-   "km": 60.4,
-   "dirlat": 42.5303871,
-   "dirlon": 12.5471995,
-   "dir": "SS3 Flaminia"
   },
   {
    "id": "05e6f753664775a3",
@@ -708,13 +689,6 @@
    "a": "Colledara-San Gabriele",
    "indicativo": true,
    "km": 155.4
-  },
-  {
-   "id": "420b24f7bd2cc5b6",
-   "strada": "Roma Via di Grotta Perfetta",
-   "testo": "incidente traffico rallentato a Via Vincenzo Ciaffi",
-   "tipo": "incidente",
-   "quando": "2027-01-02T17:20:00Z"
   },
   {
    "id": "05ffdd0be580b780",
@@ -807,23 +781,6 @@
    "testo": "neve tra 11,733 km dopo Incrocio Pietraporzio e Incrocio Valico Colle Maddalena/Confine Con La Francia",
    "tipo": "meteo",
    "quando": "2027-01-02T17:05:00Z"
-  },
-  {
-   "id": "58a16375ca0dfa48",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 17:58 del 2 gennaio 2027 tra Svincolo Ancona Sud e Svincolo Ancona Nord in direzione Bologna",
-   "tipo": "altro",
-   "quando": "2027-01-02T16:59:00Z",
-   "lat": 43.52877,
-   "lon": 13.50989,
-   "da": "Ancona Sud",
-   "lat2": 43.5952,
-   "lon2": 13.45418,
-   "a": "Ancona Nord",
-   "km": 10.4,
-   "dirlat": 44.4938203,
-   "dirlon": 11.3426327,
-   "dir": "Bologna"
   },
   {
    "id": "9fadef8cc3ca51b2",
@@ -1071,13 +1028,6 @@
    "dir": "Bardonecchia"
   },
   {
-   "id": "70e1e88c5c4d35ba",
-   "strada": "Roma Via Portuense",
-   "testo": "incidente possibili rallentamenti a Via della Fanella",
-   "tipo": "incidente",
-   "quando": "2027-01-02T16:29:00Z"
-  },
-  {
    "id": "7a7b3a113708a00d",
    "strada": "A1 Diramazione Roma Sud",
    "testo": "code causa viabilità esterna non riceve dalle 17:23 del 2 gennaio 2027 tra Svincolo Torrenova e Allacciamento A90-GRA in direzione G.r.a.",
@@ -1119,16 +1069,6 @@
    "dirlat": 46.2805407,
    "dirlon": 12.0789137,
    "dir": "Belluno"
-  },
-  {
-   "id": "768649022cdd414f",
-   "strada": "A13 Bologna-Padova",
-   "testo": "pioggia dalle 11:30 del 2 gennaio 2027 tra Svincolo Altedo e Allacciamento A4 Torino-Trieste",
-   "tipo": "meteo",
-   "quando": "2027-01-02T16:19:00Z",
-   "lat": 44.69033,
-   "lon": 11.48172,
-   "da": "Altedo"
   },
   {
    "id": "07ddca7a50fe7681",
@@ -1202,15 +1142,14 @@
    "quando": "2027-01-02T16:07:00Z"
   },
   {
-   "id": "84dc017041342ece",
-   "strada": "SS4 Via Salaria",
-   "testo": "incidente traffico rallentato tra Incrocio Monterotondo Scalo e Incrocio Settebagni Diramazione Roma Nord A1 Mi-Na",
-   "tipo": "incidente",
-   "quando": "2027-01-02T15:58:00Z",
-   "lat": 42.0651661,
-   "lon": 12.593504,
-   "da": "Monterotondo Scalo",
-   "indicativo": true
+   "id": "3dc87336815dd7a8",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "nevischio dalle 16:55 del 2 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2027-01-02T15:57:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud"
   },
   {
    "id": "a70e9b4f6aa76afb",
@@ -1225,6 +1164,61 @@
    "lon2": 13.08116,
    "a": "Carnia",
    "km": 35.6
+  },
+  {
+   "id": "2bd87ffb0a5e1f70",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "neve tra 69 m dopo Incrocio Strada Regionale Per Grande Charriere e 9,846 km prima di Incrocio Piccolo S.Bernardo/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2027-01-02T15:55:00Z"
+  },
+  {
+   "id": "773124d8432b13e0",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "lavori tra 349 m prima di Svincolo Ventimiglia e 3,603 km dopo Area di servizio Bordighera in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2027-01-02T15:52:00Z",
+   "lat": 43.80098,
+   "lon": 7.59639,
+   "da": "Ventimiglia",
+   "lat2": 43.79937,
+   "lon2": 7.66929,
+   "a": "Bordighera",
+   "km": 7.0,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "b872c81dd2139d39",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "code a tratti per 1 km causa lavori tra 349 m prima di Svincolo Ventimiglia e 4,703 km dopo Area di servizio Bordighera in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2027-01-02T15:52:00Z",
+   "lat": 43.80098,
+   "lon": 7.59639,
+   "da": "Ventimiglia",
+   "lat2": 43.79937,
+   "lon2": 7.66929,
+   "a": "Bordighera",
+   "km": 7.0,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "2fc7f90b28248f3d",
+   "strada": "SS6dir Diramazione Via Casilina",
+   "testo": "mezzi spargisale in azione tra Incrocio S.Pietro - SS6 Casilina e Incrocio Venafro - SS85 Venafrana",
+   "tipo": "altro",
+   "quando": "2027-01-02T15:51:00Z"
+  },
+  {
+   "id": "68fbc31ebab745ab",
+   "strada": "SS145 Sorrentina",
+   "testo": "materiali dispersi a Incrocio Colli Di Fontanelle - SS163 Amalfitana",
+   "tipo": "altro",
+   "quando": "2027-01-02T15:49:00Z"
   },
   {
    "id": "aspi557381",
@@ -9519,19 +9513,6 @@
    "paese": "Francia",
    "lat2": 44.49657,
    "lon2": 3.26368
-  },
-  {
-   "id": "746b2caa93513bf7",
-   "strada": "Strada (Francia)",
-   "testo": "segnalazione dalle 17:05 del 2 gennaio 2027 alle 19:04 del 2 gennaio 2027 · Arbre su carreggiata",
-   "tipo": "altro",
-   "quando": "2027-01-02T17:05:09.763+01:00",
-   "corsie": "",
-   "inizio": "2027-01-02T17:05:06.670000+01:00",
-   "fine": "2027-01-02T19:04:08.662000+01:00",
-   "lat": 45.80616,
-   "lon": 6.50138,
-   "paese": "Francia"
   },
   {
    "id": "0d157cde6e105a62",
