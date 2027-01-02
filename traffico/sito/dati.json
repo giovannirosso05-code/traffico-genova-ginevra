@@ -1,29 +1,321 @@
 {
- "aggiornato": "2027-01-02T10:27+00:00",
+ "aggiornato": "2027-01-02T10:42+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
   "Autostrade (cantieri)": "ok (236 cantieri)",
-  "Francia": "ok (324 eventi)",
+  "Francia": "ok (322 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
   {
-   "id": "12481ff2b0f234a7",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "nevischio dalle 07:38 del 2 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
+   "id": "681d1e18897eea4d",
+   "strada": "SS343 Asolana",
+   "testo": "lavori di manutenzione a Incrocio Piadena - SS10 Padana Inferiore",
+   "tipo": "lavori",
+   "quando": "2027-01-02T10:41:00Z",
+   "lat": 45.1362526,
+   "lon": 10.3678078,
+   "da": "Piadena - SS10 Padana Inferiore",
+   "indicativo": true
+  },
+  {
+   "id": "5d7222442466c570",
+   "strada": "A1 Firenze-Roma",
+   "testo": "code a tratti causa traffico intenso dalle 11:40 del 2 gennaio 2027 tra Svincolo Ponzano Romano-Soratte e Svincolo Orte in direzione Firenze",
+   "tipo": "code",
+   "quando": "2027-01-02T10:41:00Z",
+   "lat": 42.27501,
+   "lon": 12.54327,
+   "da": "Ponzano Romano-Soratte",
+   "lat2": 42.44882,
+   "lon2": 12.34699,
+   "a": "Orte",
+   "km": 30.2,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "937921bfa67e1e34",
+   "strada": "A24 Roma-Teramo",
+   "testo": "pioggia dalle 00:02 del 2 gennaio 2027 tra Allacciamento G.R.A. e Svincolo Colledara-San Gabriele",
+   "tipo": "meteo",
+   "quando": "2027-01-02T10:40:00Z",
+   "lat": 41.8577092,
+   "lon": 12.3767694,
+   "da": "G.R.A",
+   "lat2": 42.5303,
+   "lon2": 13.65995,
+   "a": "Colledara-San Gabriele",
+   "indicativo": true,
+   "km": 155.4
+  },
+  {
+   "id": "61a2a6e459527b61",
+   "strada": "S01 Strada Grande Comunicazione Fi-Pi-Li (per Livorno)",
+   "testo": "code dalle 11:37 del 2 gennaio 2027 a Svincolo Lastra A Signa in direzione da Firenze",
+   "tipo": "code",
+   "quando": "2027-01-02T10:39:00Z",
+   "lat": 43.7694,
+   "lon": 11.1266,
+   "da": "Lastra A Signa",
+   "dirlat": 41.9271375,
+   "dirlon": 12.7340204,
+   "dir": "da Firenze"
+  },
+  {
+   "id": "6afe271ab779a7b6",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "prevista neve dalle 11:37 del 2 gennaio 2027 tra Svincolo Carnia e Svincolo Pontebba",
+   "tipo": "meteo",
+   "quando": "2027-01-02T10:39:00Z",
+   "lat": 46.36698,
+   "lon": 13.08116,
+   "da": "Carnia",
+   "lat2": 46.50919,
+   "lon2": 13.32345,
+   "a": "Pontebba",
+   "km": 29.3
+  },
+  {
+   "id": "3dbed134a584036c",
+   "strada": "Genova Via 20 Settembre",
+   "testo": "semaforo non funzionante correttamente a Via Sofia Lomellini",
    "tipo": "altro",
-   "quando": "2027-01-02T10:26:00Z",
-   "lat": 45.77933,
-   "lon": 6.97314,
-   "da": "Courmayeur Sud"
+   "quando": "2027-01-02T10:39:00Z"
+  },
+  {
+   "id": "1259fd051c050f22",
+   "strada": "A32 Torino-Bardonecchia",
+   "testo": "code per 1 km causa traffico intenso a Barriera Avigliana in direzione Bardonecchia",
+   "tipo": "code",
+   "quando": "2027-01-02T10:37:00Z",
+   "lat": 45.09442,
+   "lon": 7.39391,
+   "da": "Avigliana",
+   "dirlat": 45.078339,
+   "dirlon": 6.703205,
+   "dir": "Bardonecchia"
+  },
+  {
+   "id": "b2be0e9bbdeda97b",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "nevischio dalle 11:35 del 2 gennaio 2027 tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:37:00Z",
+   "lat": 46.50919,
+   "lon": 13.32345,
+   "da": "Pontebba"
+  },
+  {
+   "id": "444f15e9c0d4e67a",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 11:36 del 2 gennaio 2027 tra Svincolo Lanciano e Svincolo Val Di Sangro in direzione Bari",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:37:00Z",
+   "lat": 42.2668,
+   "lon": 14.43697,
+   "da": "Lanciano",
+   "lat2": 42.20968,
+   "lon2": 14.49438,
+   "a": "Val Di Sangro",
+   "km": 9.5,
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "cb16a7918a0c2157",
+   "strada": "A1 Milano-Bologna",
+   "testo": "veicolo fermo o in avaria dalle 11:34 del 2 gennaio 2027 tra Svincolo Modena Nord e Allacciamento A22 Modena-Brennero in direzione Milano",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:36:00Z",
+   "lat": 44.65823,
+   "lon": 10.86015,
+   "da": "Modena Nord",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "26b292167a7b7b49",
+   "strada": "A5 Raccordo A4",
+   "testo": "veicolo in avaria a Allacciamento A5 Torino-Courmayeur in direzione Allacciamento A5 Torino-Courmayeur",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:36:00Z"
+  },
+  {
+   "id": "e9208a748bb0a01e",
+   "strada": "SS3bis Bis tiberina (e45)",
+   "testo": "lavori di manutenzione tra 4,619 km dopo Incrocio Valsavignone e 3,84 km prima di Incrocio Borello (per Ranchio)",
+   "tipo": "lavori",
+   "quando": "2027-01-02T10:35:00Z"
+  },
+  {
+   "id": "0bf555bafb593481",
+   "strada": "SS1 Via Aurelia",
+   "testo": "presenza di alberi sulla carreggiata a Incrocio Sestri Levante- SS370",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:35:00Z"
+  },
+  {
+   "id": "35076c1e725a0223",
+   "strada": "A56 Tangenziale Di Napoli",
+   "testo": "veicolo fermo o in avaria dalle 11:34 del 2 gennaio 2027 a Svincolo Corso Malta",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:35:00Z",
+   "lat": 40.87229,
+   "lon": 14.28002,
+   "da": "Corso Malta"
+  },
+  {
+   "id": "d0727f63d6d03513",
+   "strada": "A1 Roma-Napoli",
+   "testo": "code causa traffico congestionato dalle 10:38 del 2 gennaio 2027 tra Svincolo Asse Supporto e Barriera Di Napoli Nord in direzione Roma",
+   "tipo": "code",
+   "quando": "2027-01-02T10:35:00Z",
+   "lat": 40.953738,
+   "lon": 14.4888929,
+   "da": "Asse Supporto",
+   "lat2": 41.02763,
+   "lon2": 14.32127,
+   "a": "Napoli Nord",
+   "indicativo": true,
+   "km": 19.6,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "7e950eebc46da7d1",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "code a tratti causa traffico intenso dalle 10:37 del 2 gennaio 2027 tra Svincolo Forli e Svincolo Bologna San Lazzaro in direzione Bologna",
+   "tipo": "code",
+   "quando": "2027-01-02T10:35:00Z",
+   "lat": 44.2508,
+   "lon": 12.09554,
+   "da": "Forli",
+   "lat2": 44.48067,
+   "lon2": 11.43326,
+   "a": "Bologna San Lazzaro",
+   "km": 70.2,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "4f8b889f6d8db0cf",
+   "strada": "A14 Pescara-Bari",
+   "testo": "perdita di carico dalle 11:30 del 2 gennaio 2027 tra Allacciamento A25 Torano-Pescara e Svincolo Pescara Ovest-Chieti in direzione Bari",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:35:00Z",
+   "lat2": 42.39754,
+   "lon2": 14.16859,
+   "a": "Pescara Ovest-Chieti",
+   "dirlat": 41.1257843,
+   "dirlon": 16.8620293,
+   "dir": "Bari"
+  },
+  {
+   "id": "85cdee749e70c695",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "code a tratti causa traffico intenso tra Svincolo Borghetto Santo Spirito e Svincolo Spotorno in direzione Genova",
+   "tipo": "code",
+   "quando": "2027-01-02T10:34:00Z",
+   "lat": 44.12159,
+   "lon": 8.22506,
+   "da": "Borghetto Santo Spirito",
+   "lat2": 44.22812,
+   "lon2": 8.39258,
+   "a": "Spotorno",
+   "km": 21.4,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "b0cefc7b3bf27da4",
+   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
+   "testo": "veicolo fermo o in avaria dalle 11:33 del 2 gennaio 2027 tra Svincolo Navacchio-Visignano e Svincolo Cascina in direzione Sgc Firenze-Livorno",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:34:00Z",
+   "lat": 43.67251,
+   "lon": 10.47095,
+   "da": "Navacchio-Visignano",
+   "lat2": 43.66684,
+   "lon2": 10.52943,
+   "a": "Cascina",
+   "km": 5.7,
+   "dirlat": 42.7902379,
+   "dirlon": 10.3402239,
+   "dir": "Livorno"
+  },
+  {
+   "id": "fe93b8c85f24c35a",
+   "strada": "A1 Firenze-Roma",
+   "testo": "traffico rallentato causa traffico intenso dalle 11:15 del 2 gennaio 2027 tra Svincolo Monte San Savino e Svincolo Valdarno in direzione Firenze",
+   "tipo": "code",
+   "quando": "2027-01-02T10:34:00Z",
+   "lat": 43.32558,
+   "lon": 11.76204,
+   "da": "Monte San Savino",
+   "lat2": 43.54707,
+   "lon2": 11.55982,
+   "a": "Valdarno",
+   "km": 35.5,
+   "dirlat": 43.7697955,
+   "dirlon": 11.2556404,
+   "dir": "Firenze"
+  },
+  {
+   "id": "4cd56de640940ac8",
+   "strada": "SS1 Via Aurelia",
+   "testo": "presenza di alberi sulla carreggiata a Incrocio Mattarana",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:33:00Z"
+  },
+  {
+   "id": "aac973733872f0d1",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "code a tratti per 2 km tra 5,1 km prima di Allacciamento A12 Genova-Rosignano e 2,1 km dopo Svincolo Aulla in direzione Parma",
+   "tipo": "code",
+   "quando": "2027-01-02T10:33:00Z",
+   "lat2": 44.2201,
+   "lon2": 9.95831,
+   "a": "Aulla",
+   "dirlat": 44.6952006,
+   "dirlon": 10.0979869,
+   "dir": "Parma"
+  },
+  {
+   "id": "6f7b737758fba187",
+   "strada": "A13 Bologna-Padova",
+   "testo": "pioggia dalle 11:30 del 2 gennaio 2027 tra Svincolo Monselice e Svincolo Padova Zona Industriale-Interporto",
+   "tipo": "meteo",
+   "quando": "2027-01-02T10:31:00Z",
+   "lat": 45.23592,
+   "lon": 11.77464,
+   "da": "Monselice",
+   "lat2": 45.3848726,
+   "lon2": 11.9305881,
+   "a": "Padova Zona Industriale-Interporto",
+   "indicativo": true,
+   "km": 24.7
+  },
+  {
+   "id": "74fe924629c798c1",
+   "strada": "SS360 Arceviese",
+   "testo": "traffico rallentato causa materiali dispersi a Incrocio Perticano",
+   "tipo": "code",
+   "quando": "2027-01-02T10:29:00Z"
   },
   {
    "id": "90e33a805522949b",
    "strada": "A11 Firenze-Pisa",
    "testo": "veicolo fermo o in avaria dalle 11:24 del 2 gennaio 2027 tra Svincolo Prato Est e Allacciamento A1 Milano-Napoli in direzione Firenze",
    "tipo": "altro",
-   "quando": "2027-01-02T10:26:00Z",
+   "quando": "2027-01-02T10:27:00Z",
    "lat": 43.85342,
    "lon": 11.11794,
    "da": "Prato Est",
@@ -36,18 +328,17 @@
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "code dalle 12:22 del 2 gennaio 2027 a Svincolo Piazzale Lato Francese in direzione Courmayeur",
    "tipo": "code",
-   "quando": "2027-01-02T10:26:00Z"
+   "quando": "2027-01-02T10:27:00Z"
   },
   {
-   "id": "255fd67c7f7dce36",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "lavori di manutenzione a Incrocio Nibionno - SS342 Briantea in direzione Incrocio Passo Dello Spluga/Confine Con La Svizzera",
-   "tipo": "lavori",
-   "quando": "2027-01-02T10:25:00Z",
-   "lat": 45.7485492,
-   "lon": 9.2622934,
-   "da": "Nibionno - SS342 Briantea",
-   "indicativo": true
+   "id": "12481ff2b0f234a7",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "nevischio dalle 07:38 del 2 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:26:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud"
   },
   {
    "id": "0587bb6ea51abc7e",
@@ -71,23 +362,6 @@
    "lat": 43.5101034,
    "lon": 13.2659207,
    "da": "Jesi - SS76 Della Val D esino"
-  },
-  {
-   "id": "eb49386da3c01056",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 11:19 del 2 gennaio 2027 tra Allacciamento Diramazione Roma Nord e Svincolo Ponzano Romano-Soratte in direzione Firenze",
-   "tipo": "incidente",
-   "quando": "2027-01-02T10:23:00Z",
-   "lat": 42.16898,
-   "lon": 12.61242,
-   "da": "Roma Nord",
-   "lat2": 42.27501,
-   "lon2": 12.54327,
-   "a": "Ponzano Romano-Soratte",
-   "km": 15.7,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "baae2226abe6cdb4",
@@ -244,24 +518,6 @@
    "dir": "Roma"
   },
   {
-   "id": "aacc10754ae772ee",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "code a tratti causa traffico intenso dalle 10:37 del 2 gennaio 2027 tra Svincolo Forli e Allacciamento Ramo Casalecchio in direzione autostrada Milano-Napoli",
-   "tipo": "code",
-   "quando": "2027-01-02T10:20:00Z",
-   "lat": 44.2508,
-   "lon": 12.09554,
-   "da": "Forli",
-   "lat2": 44.5106595,
-   "lon2": 11.2761027,
-   "a": "Ramo Casalecchio",
-   "indicativo": true,
-   "km": 85.5,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "4cf0735081fd30ea",
    "strada": "A55 Tangenziale Nord Di Torino",
    "testo": "veicolo in avaria a Svincolo Settimo in direzione Torino Nord - A5 To-Aosta",
@@ -295,19 +551,6 @@
    "dir": "Ventimiglia"
   },
   {
-   "id": "0ac83a04668a335f",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "code a tratti per 1 km tra 6,1 km prima di Allacciamento A12 Genova-Rosignano e 2,1 km dopo Svincolo Aulla in direzione Parma",
-   "tipo": "code",
-   "quando": "2027-01-02T10:17:00Z",
-   "lat2": 44.2201,
-   "lon2": 9.95831,
-   "a": "Aulla",
-   "dirlat": 44.6952006,
-   "dirlon": 10.0979869,
-   "dir": "Parma"
-  },
-  {
    "id": "d0ecac89703ba4f8",
    "strada": "SS12 Dell abetone E Del Brennero",
    "testo": "code a tratti causa traffico intenso tra Incrocio Vipiteno e Incrocio Passo Del Brennero/Confine Con L austria in direzione Incrocio Passo Del Brennero/Confine Con L austria",
@@ -336,41 +579,6 @@
    "testo": "semaforo non funzionante correttamente a Piazzale Bligny",
    "tipo": "altro",
    "quando": "2027-01-02T10:16:00Z"
-  },
-  {
-   "id": "8b9e845106abe02f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico rallentato causa traffico intenso dalle 11:15 del 2 gennaio 2027 tra Svincolo Valdichiana e Svincolo Valdarno in direzione Firenze",
-   "tipo": "code",
-   "quando": "2027-01-02T10:16:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.54707,
-   "lon2": 11.55982,
-   "a": "Valdarno",
-   "km": 50.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
-  },
-  {
-   "id": "d0727f63d6d03513",
-   "strada": "A1 Roma-Napoli",
-   "testo": "code causa traffico congestionato dalle 10:38 del 2 gennaio 2027 tra Svincolo Asse Supporto e Barriera Di Napoli Nord in direzione Roma",
-   "tipo": "code",
-   "quando": "2027-01-02T10:16:00Z",
-   "lat": 40.953738,
-   "lon": 14.4888929,
-   "da": "Asse Supporto",
-   "lat2": 41.02763,
-   "lon2": 14.32127,
-   "a": "Napoli Nord",
-   "indicativo": true,
-   "km": 19.6,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "ced206843e717793",
@@ -486,16 +694,6 @@
    "dir": "SS5 Tiburtina Valeria"
   },
   {
-   "id": "abc2428fa6393992",
-   "strada": "A90-GRA Salaria-Casilina",
-   "testo": "incidente a Area di servizio Settebagni",
-   "tipo": "incidente",
-   "quando": "2027-01-02T10:07:00Z",
-   "lat": 42.01824,
-   "lon": 12.52988,
-   "da": "Settebagni"
-  },
-  {
    "id": "e16c1ba5ab3bbd6c",
    "strada": "SS163 Amalfitana",
    "testo": "senso unico alternato causa lavori di manutenzione dalle 08:30 del 4 alle 17:00 del 22 gennaio 2027 tra Incrocio Colli Di Fontanelle - SS145 Sorrentina e Incrocio Positano",
@@ -551,24 +749,6 @@
    "dir": "Savona"
   },
   {
-   "id": "e7abbde12c98d632",
-   "strada": "A3 Napoli-Salerno",
-   "testo": "veicolo fermo o in avaria dalle 11:02 del 2 gennaio 2027 tra Svincolo Portici-Bellavista e Svincolo Ercolano-Portici in direzione Salerno",
-   "tipo": "altro",
-   "quando": "2027-01-02T10:04:00Z",
-   "lat": 40.822014,
-   "lon": 14.3434406,
-   "da": "Portici-Bellavista",
-   "lat2": 40.81375,
-   "lon2": 14.3578,
-   "a": "Ercolano-Portici",
-   "indicativo": true,
-   "km": 1.8,
-   "dirlat": 40.4194416,
-   "dirlon": 15.3106085,
-   "dir": "Salerno"
-  },
-  {
    "id": "4fd9697fcef0b4e6",
    "strada": "A5 Raccordo A4",
    "testo": "traffico rallentato con code a tratti tra 5,225 km prima di Allacciamento A4 Torino-Trieste e 9,93 km dopo Svincolo Albiano in direzione Allacciamento A5 Torino-Courmayeur",
@@ -612,24 +792,6 @@
    "dir": "Firenze"
   },
   {
-   "id": "aa2bcd461550fab1",
-   "strada": "A21 Torino-Brescia",
-   "testo": "materiali dispersi tra Svincolo Castel S.Giovanni e 3,105 km dopo Svincolo Broni-Stradella in direzione Torino",
-   "tipo": "altro",
-   "quando": "2027-01-02T10:01:00Z",
-   "lat": 45.0590671,
-   "lon": 9.4341783,
-   "da": "Castel S.Giovanni",
-   "lat2": 45.07928,
-   "lon2": 9.27481,
-   "a": "Broni-Stradella",
-   "indicativo": true,
-   "km": 15.3,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
    "id": "772b550b4f7ab37b",
    "strada": "A12 Genova-Rosignano",
    "testo": "code causa lavori dalle 10:59 del 2 gennaio 2027 tra Svincolo Deiva Marina e Svincolo Sestri Levante in direzione Genova",
@@ -664,23 +826,6 @@
    "dir": "Parma"
   },
   {
-   "id": "cbdd35f695024dc6",
-   "strada": "A24 Roma-Teramo",
-   "testo": "personale su strada causa rimozione ostacolo dalle 10:59 del 2 gennaio 2027 tra Svincolo Colledara-San Gabriele e Svincolo Assergi in direzione Roma",
-   "tipo": "altro",
-   "quando": "2027-01-02T10:00:00Z",
-   "lat": 42.5303,
-   "lon": 13.65995,
-   "da": "Colledara-San Gabriele",
-   "lat2": 42.4195,
-   "lon2": 13.50895,
-   "a": "Assergi",
-   "km": 21.0,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "1bad343e25b622c4",
    "strada": "A4 Milano-Brescia",
    "testo": "code causa traffico congestionato dalle 10:43 del 2 gennaio 2027 tra Allacciamento Tangenziale Est Di Milano e Barriera Di Milano Est in direzione Milano",
@@ -713,40 +858,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "f7a4f616433d6f3f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 10:40 del 2 gennaio 2027 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2027-01-02T10:00:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "a41f9e77dc2d23ec",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "traffico rallentato con code a tratti causa traffico intenso tra Svincolo Finale Ligure e 104 m dopo Svincolo Orco Feglino in direzione Genova",
-   "tipo": "code",
-   "quando": "2027-01-02T10:00:00Z",
-   "lat": 44.18492,
-   "lon": 8.3035,
-   "da": "Finale Ligure",
-   "lat2": 44.21392,
-   "lon2": 8.32199,
-   "a": "Orco Feglino",
-   "km": 4.3,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
   },
   {
    "id": "c27b6ff28c179c3a",
@@ -902,19 +1013,6 @@
    "km": 161.2
   },
   {
-   "id": "c09b694395e015b1",
-   "strada": "R18 Raccordo Per Benevento",
-   "testo": "traffico rallentato causa fondo stradale dissestato tra 6,114 km dopo Svincolo S.Giorgio Del Sannio - SS7 Appia e 45 m prima di Svincolo Benevento Sud - SS7 Appia in direzione Svincolo Benevento-Stazione",
-   "tipo": "code",
-   "quando": "2027-01-02T09:45:00Z",
-   "lat": 41.0781651,
-   "lon": 14.8534747,
-   "da": "S.Giorgio Del Sannio - SS7 Appia",
-   "dirlat": 44.9621126,
-   "dirlon": 7.9491609,
-   "dir": "Stazione"
-  },
-  {
    "id": "fe8d9a9d5586d80c",
    "strada": "A4 Milano-Brescia",
    "testo": "code causa traffico intenso dalle 10:19 del 2 gennaio 2027 a Barriera Di Milano Est in direzione Milano",
@@ -928,34 +1026,6 @@
    "dir": "Milano"
   },
   {
-   "id": "7e1745e0e4778ebd",
-   "strada": "A1 Firenze-Roma",
-   "testo": "code causa incidente dalle 10:40 del 2 gennaio 2027 tra Svincolo Chiusi-Chianciano e Svincolo Fabro in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2027-01-02T09:43:00Z",
-   "lat": 43.00708,
-   "lon": 11.91386,
-   "da": "Chiusi-Chianciano",
-   "lat2": 42.87944,
-   "lon2": 12.01636,
-   "a": "Fabro",
-   "km": 19.8,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
-   "id": "681d1e18897eea4d",
-   "strada": "SS343 Asolana",
-   "testo": "lavori di manutenzione a Incrocio Piadena - SS10 Padana Inferiore",
-   "tipo": "lavori",
-   "quando": "2027-01-02T09:41:00Z",
-   "lat": 45.1362526,
-   "lon": 10.3678078,
-   "da": "Piadena - SS10 Padana Inferiore",
-   "indicativo": true
-  },
-  {
    "id": "d8c3fdbf71fffd68",
    "strada": "A1 Roma-Napoli",
    "testo": "code causa traffico intenso dalle 10:37 del 2 gennaio 2027 a Barriera Di Napoli Nord in direzione Roma",
@@ -967,23 +1037,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "7e7dbc735d33489f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 10:34 del 2 gennaio 2027 tra Svincolo Fabro e Svincolo Chiusi-Chianciano in direzione Firenze",
-   "tipo": "chiusura",
-   "quando": "2027-01-02T09:38:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 43.00708,
-   "lon2": 11.91386,
-   "a": "Chiusi-Chianciano",
-   "km": 19.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "eb698c3645675428",
@@ -1030,23 +1083,6 @@
    "testo": "code dalle 11:29 del 2 gennaio 2027 a Svincolo Piazzale Lato Italiano in direzione Chamonix",
    "tipo": "code",
    "quando": "2027-01-02T09:34:00Z"
-  },
-  {
-   "id": "cde44053efbca14f",
-   "strada": "A24 Roma-Teramo",
-   "testo": "perdita di carico dalle 10:32 del 2 gennaio 2027 tra Svincolo Colledara-San Gabriele e Svincolo Assergi in direzione Roma",
-   "tipo": "altro",
-   "quando": "2027-01-02T09:33:00Z",
-   "lat": 42.5303,
-   "lon": 13.65995,
-   "da": "Colledara-San Gabriele",
-   "lat2": 42.4195,
-   "lon2": 13.50895,
-   "a": "Assergi",
-   "km": 21.0,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "da296abd1a668ba9",
@@ -1139,19 +1175,6 @@
    "testo": "incidente a Incrocio Pescara Ovest - Aeroporto - SS5 Tiburtina Valeria in direzione NSA343",
    "tipo": "incidente",
    "quando": "2027-01-02T09:15:00Z"
-  },
-  {
-   "id": "058e25e2d3f5bd4e",
-   "strada": "A4 Milano-Brescia",
-   "testo": "code causa traffico intenso dalle 10:13 del 2 gennaio 2027 a Svincolo Bergamo in direzione da Milano",
-   "tipo": "code",
-   "quando": "2027-01-02T09:14:00Z",
-   "lat": 45.73836,
-   "lon": 9.75989,
-   "da": "Bergamo",
-   "dirlat": 45.4641669,
-   "dirlon": 9.1916121,
-   "dir": "da Milano"
   },
   {
    "id": "45ec80b84b368486",
@@ -1275,13 +1298,6 @@
    "km": 52.1
   },
   {
-   "id": "cd74fec9a8337aec",
-   "strada": "SS360 Arceviese",
-   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Perticano in direzione Incrocio Scheggia - SS3 Flaminia",
-   "tipo": "code",
-   "quando": "2027-01-02T08:39:00Z"
-  },
-  {
    "id": "e04f23dc176a1b06",
    "strada": "A7 Milano-Genova",
    "testo": "pioggia dalle 09:38 del 2 gennaio 2027 tra Svincolo Serravalle Scrivia e Svincolo Genova",
@@ -1295,47 +1311,6 @@
    "a": "Genova",
    "indicativo": true,
    "km": 189.7
-  },
-  {
-   "id": "fca941686ab68448",
-   "strada": "TG-NO Tangenziale Di Novara",
-   "testo": "lavori di manutenzione tra 2,093 km dopo Svincolo SP2 Novara-Cameri e 755 m prima di Svincolo SS341-Pernate-Galliate-Novara",
-   "tipo": "lavori",
-   "quando": "2027-01-02T08:37:00Z"
-  },
-  {
-   "id": "1ccf3dbad5227853",
-   "strada": "SS623 Del Passo Brasa",
-   "testo": "fondo stradale dissestato a Incrocio Casello Modena Sud A1 Milano-Napoli in direzione Incrocio Modena - SS9 Via Emilia",
-   "tipo": "altro",
-   "quando": "2027-01-02T08:35:00Z"
-  },
-  {
-   "id": "2018d5255e06d076",
-   "strada": "SS131d-CN Dir/Centr. Nuorese",
-   "testo": "traffico rallentato a Incrocio Nuoro/Incrocio SS389 Del Correboi in direzione Incrocio Olbia - SS597",
-   "tipo": "code",
-   "quando": "2027-01-02T08:35:00Z"
-  },
-  {
-   "id": "9115fc9b4a71d28d",
-   "strada": "SS12 Dell abetone E Del Brennero",
-   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata tra 600 m dopo Incrocio Piaggione e 2,448 km prima di Incrocio Cutigliano B.",
-   "tipo": "code",
-   "quando": "2027-01-02T08:31:00Z"
-  },
-  {
-   "id": "8123b26b38bdff57",
-   "strada": "SS11 Padana Superiore",
-   "testo": "incidente a Incrocio Brandizzo in direzione Incrocio Torino - Corso Vercelli",
-   "tipo": "incidente",
-   "quando": "2027-01-02T08:23:00Z",
-   "lat": 45.18365,
-   "lon": 7.83247,
-   "da": "Brandizzo",
-   "dirlat": 45.4667042,
-   "dirlon": 9.1582828,
-   "dir": "Corso Vercelli"
   },
   {
    "id": "aspi557381",
@@ -9724,21 +9699,6 @@
    "lon2": 6.37466
   },
   {
-   "id": "07b0813c7a95ffd3",
-   "strada": "N57 (Francia)",
-   "testo": "lavori dalle 06:17 del 2 gennaio 2027 alle 11:30 del 2 gennaio 2027 · Cantiere di enlèvement di plusieurs arbres en bord di carreggiata del PR24 a PR34 direzione Besançon => Pontarlier. carreggiata ristretta. Adaptez vostro velocità · Da 278 m a sud di 43278 fino a 2975 m a nord di Étalans · Direzione Suisse ",
-   "tipo": "lavori",
-   "quando": "2027-01-02T09:31:00.912+01:00",
-   "corsie": "",
-   "inizio": "2027-01-02T06:17:00+01:00",
-   "fine": "2027-01-02T11:30:00+01:00",
-   "lat": 47.17392,
-   "lon": 6.22023,
-   "paese": "Francia",
-   "lat2": 47.20615,
-   "lon2": 6.10811
-  },
-  {
    "id": "e48cdf0f72748a52",
    "strada": "A86 (Francia)",
    "testo": "incidente dalle 09:31 del 2 gennaio 2027 · Su 0 m · 1072 m a est di Argenteuil · Fuori dalle corsie di marcia · Direzione Rueil-Malmaison (da Versailles)",
@@ -10010,19 +9970,6 @@
    "fine": "",
    "lat": 45.25235,
    "lon": -0.26193,
-   "paese": "Francia"
-  },
-  {
-   "id": "d49a6148442a7647",
-   "strada": "Strada (Francia)",
-   "testo": "segnalazione dalle 10:30 del 2 gennaio 2027 alle 11:29 del 2 gennaio 2027 · Arbre a la uscita di Villard su Doron e i Saisies",
-   "tipo": "altro",
-   "quando": "2027-01-02T10:39:44.117+01:00",
-   "corsie": "",
-   "inizio": "2027-01-02T10:30:44.564000+01:00",
-   "fine": "2027-01-02T11:29:52.002000+01:00",
-   "lat": 45.72986,
-   "lon": 6.53414,
    "paese": "Francia"
   },
   {
