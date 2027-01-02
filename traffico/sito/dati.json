@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T01:46+00:00",
+ "aggiornato": "2027-01-02T02:02+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,58 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "f43faa32f63af07e",
+   "strada": "SS361 Septempedana",
+   "testo": "presenza di alberi sulla carreggiata a Incrocio Passo Di Treia",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:01:00Z",
+   "lat": 43.2839545,
+   "lon": 13.3287709,
+   "da": "Passo Di Treia",
+   "indicativo": true
+  },
+  {
+   "id": "1170bdc4d46f3dfd",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "perdita di carico dalle 02:55 del 2 gennaio 2027 tra Svincolo Ancona Sud e Svincolo Loreto-Porto Recanati in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2027-01-02T01:56:00Z",
+   "lat": 43.52657,
+   "lon": 13.51987,
+   "da": "Ancona Sud",
+   "lat2": 43.43227,
+   "lon2": 13.64533,
+   "a": "Loreto-Porto Recanati",
+   "km": 17.5,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "b63d306da83964c7",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "nevischio dalle 13:26 del 1 gennaio 2027 tra Svincolo Aosta Ovest-Aymavilles e Svincolo A05-SS26DIR",
+   "tipo": "altro",
+   "quando": "2027-01-02T01:55:00Z"
+  },
+  {
+   "id": "309bd6dbb793dd3f",
+   "strada": "A1 Roma-Napoli",
+   "testo": "veicolo fermo o in avaria dalle 02:47 del 2 gennaio 2027 tra Svincolo Capua e Svincolo Santa Maria Capua Vetere in direzione Napoli",
+   "tipo": "altro",
+   "quando": "2027-01-02T01:52:00Z",
+   "lat": 41.16377,
+   "lon": 14.17859,
+   "da": "Capua",
+   "lat2": 41.1059,
+   "lon2": 14.25332,
+   "a": "Santa Maria Capua Vetere",
+   "km": 10.8,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
   {
    "id": "27454fed986d1a2c",
    "strada": "A12 Roma-Civitavecchia",
@@ -66,17 +118,6 @@
    "lon2": 10.12846,
    "a": "Pontevico Robecco",
    "km": 36.3
-  },
-  {
-   "id": "1a570a46c2f78515",
-   "strada": "SS361 Septempedana",
-   "testo": "tratto chiuso causa presenza di alberi sulla carreggiata a Incrocio Passo Di Treia",
-   "tipo": "chiusura",
-   "quando": "2027-01-02T01:09:00Z",
-   "lat": 43.2839545,
-   "lon": 13.3287709,
-   "da": "Passo Di Treia",
-   "indicativo": true
   },
   {
    "id": "334729ea05cea347",
@@ -145,24 +186,6 @@
    "lon": 14.6572772,
    "da": "Staz. Di Sepino",
    "indicativo": true
-  },
-  {
-   "id": "75f635a6dba8ca0b",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 01:30 del 2 gennaio 2027 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
-   "tipo": "altro",
-   "quando": "2027-01-02T00:45:00Z",
-   "lat": 44.48067,
-   "lon": 11.43326,
-   "da": "Bologna San Lazzaro",
-   "lat2": 43.3197151,
-   "lon2": 13.1301735,
-   "a": "Castel S.Pietro",
-   "indicativo": true,
-   "km": 225.0,
-   "dirlat": 43.4801189,
-   "dirlon": 13.2187279,
-   "dir": "Ancona"
   },
   {
    "id": "afd659108da12ba2",
@@ -451,13 +474,6 @@
    "quando": "2027-01-01T22:43:00Z"
   },
   {
-   "id": "6c9a1b2c8f379945",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "nevischio dalle 13:26 del 1 gennaio 2027 tra Svincolo Morgex (entrata Direzione Sud) e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2027-01-01T22:38:00Z"
-  },
-  {
    "id": "1e1ac956be57ad6b",
    "strada": "A32 Torino-Bardonecchia",
    "testo": "neve tra Svincolo Oulx Ovest e Svincolo Bardonecchia",
@@ -733,13 +749,6 @@
    "testo": "neve tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria",
    "tipo": "meteo",
    "quando": "2027-01-01T20:01:00Z"
-  },
-  {
-   "id": "0b1899c818ddd3c5",
-   "strada": "SS52 Carnica",
-   "testo": "neve tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
-   "tipo": "meteo",
-   "quando": "2027-01-01T19:55:00Z"
   },
   {
    "id": "871ec078c4a6547c",
