@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T02:02+00:00",
+ "aggiornato": "2027-01-02T02:16+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,99 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "0b1899c818ddd3c5",
+   "strada": "SS52 Carnica",
+   "testo": "neve tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
+   "tipo": "meteo",
+   "quando": "2027-01-02T02:15:00Z"
+  },
+  {
+   "id": "562b70ba81fb7020",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Svincolo Borgotaro e Allacciamento A12 Genova-Rosignano",
+   "tipo": "meteo",
+   "quando": "2027-01-02T02:13:00Z",
+   "lat": 44.57116,
+   "lon": 9.95151,
+   "da": "Borgotaro"
+  },
+  {
+   "id": "0c5ea5c224b99eef",
+   "strada": "SS36 Del Lago Di Como E Dello Spluga",
+   "testo": "mezzi spargisale in azione tra 1,301 km dopo Incrocio Prata Camportaccio e 2,69 km prima di Incrocio Campodolcino",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:13:00Z",
+   "lat": 46.2867018,
+   "lon": 9.4263366,
+   "da": "Prata Camportaccio",
+   "lat2": 46.4043271,
+   "lon2": 9.3497395,
+   "a": "Campodolcino",
+   "indicativo": true,
+   "km": 17.2
+  },
+  {
+   "id": "70d487820ec370bd",
+   "strada": "SS37 Del Maloja",
+   "testo": "mezzi spargisale in azione tra Incrocio Chiavenna - SS36 Lago Di Como E Dello Spluga e 12 m prima di Incrocio Castasegna/Confine Con La Svizzera",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:11:00Z"
+  },
+  {
+   "id": "429a257beefb3190",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pioggia dalle 02:02 del 2 gennaio 2027 tra Svincolo Pontecorvo e Svincolo Caianello",
+   "tipo": "meteo",
+   "quando": "2027-01-02T02:11:00Z",
+   "lat": 41.5008,
+   "lon": 13.67471,
+   "da": "Pontecorvo",
+   "lat2": 41.30548,
+   "lon2": 14.08971,
+   "a": "Caianello",
+   "km": 49.0
+  },
+  {
+   "id": "8536278b079c4e60",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "nevischio dalle 13:26 del 1 gennaio 2027 tra Svincolo Aosta Ovest-Aymavilles e Svincolo Entrata Courmayeur Sud",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:09:00Z",
+   "lat2": 45.77933,
+   "lon2": 6.97314,
+   "a": "Courmayeur Sud"
+  },
+  {
+   "id": "8d557b3bd2ccc564",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "neve dalle 03:07 del 2 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
+   "tipo": "meteo",
+   "quando": "2027-01-02T02:09:00Z",
+   "lat": 45.77933,
+   "lon": 6.97314,
+   "da": "Courmayeur Sud"
+  },
+  {
+   "id": "2ea89cfd1a784eeb",
+   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
+   "testo": "animali sulla strada dalle 03:07 del 2 gennaio 2027 tra Svincolo Gello - Allacciamento Fi-Pi-Li per Livorno e Svincolo Cascina in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:08:00Z",
+   "lat2": 43.66684,
+   "lon2": 10.52943,
+   "a": "Cascina",
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
+   "id": "e21c644dae093020",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "traffico rallentato causa perdita di liquido sull asfalto a Incrocio Borgo Terzo",
+   "tipo": "code",
+   "quando": "2027-01-02T02:03:00Z"
+  },
   {
    "id": "f43faa32f63af07e",
    "strada": "SS361 Septempedana",
@@ -35,13 +128,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "b63d306da83964c7",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "nevischio dalle 13:26 del 1 gennaio 2027 tra Svincolo Aosta Ovest-Aymavilles e Svincolo A05-SS26DIR",
-   "tipo": "altro",
-   "quando": "2027-01-02T01:55:00Z"
   },
   {
    "id": "309bd6dbb793dd3f",
@@ -106,20 +192,6 @@
    "dir": "Lago Patria"
   },
   {
-   "id": "fba5787404af3927",
-   "strada": "A21 Torino-Brescia",
-   "testo": "nebbia a banchi tra Svincolo Caorso e Svincolo Pontevico Robecco",
-   "tipo": "meteo",
-   "quando": "2027-01-02T01:18:00Z",
-   "lat": 45.05654,
-   "lon": 9.88843,
-   "da": "Caorso",
-   "lat2": 45.26936,
-   "lon2": 10.12846,
-   "a": "Pontevico Robecco",
-   "km": 36.3
-  },
-  {
    "id": "334729ea05cea347",
    "strada": "SS523 Del Colle Di Cento Croci",
    "testo": "presenza di alberi sulla carreggiata a Incrocio Castiglione Chiavarese",
@@ -129,20 +201,6 @@
    "lon": 9.5146752,
    "da": "Castiglione Chiavarese",
    "indicativo": true
-  },
-  {
-   "id": "0a429fa0189647be",
-   "strada": "A1 Roma-Napoli",
-   "testo": "pioggia dalle 02:02 del 2 gennaio 2027 tra Svincolo Caianello e Svincolo Capua",
-   "tipo": "meteo",
-   "quando": "2027-01-02T01:03:00Z",
-   "lat": 41.30548,
-   "lon": 14.08971,
-   "da": "Caianello",
-   "lat2": 41.16377,
-   "lon2": 14.17859,
-   "a": "Capua",
-   "km": 20.9
   },
   {
    "id": "1aad69104440026c",
@@ -318,23 +376,6 @@
    "lon2": 13.71652,
    "a": "Teramo",
    "km": 119.8
-  },
-  {
-   "id": "8b583484bd3b730b",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 00:31 del 2 gennaio 2027 tra Svincolo Ferentino e Svincolo Anagni - Fiuggi in direzione Roma",
-   "tipo": "altro",
-   "quando": "2027-01-01T23:42:00Z",
-   "lat": 41.64453,
-   "lon": 13.25583,
-   "da": "Ferentino",
-   "lat2": 41.72172,
-   "lon2": 13.11652,
-   "a": "Anagni - Fiuggi",
-   "km": 17.3,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "abedc2e7df7f3dc9",
@@ -644,16 +685,6 @@
    "lon2": 12.01636,
    "a": "Fabro",
    "km": 210.3
-  },
-  {
-   "id": "54e1afd817007e7e",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "pioggia tra Svincolo Fornovo e Allacciamento A12 Genova-Rosignano",
-   "tipo": "meteo",
-   "quando": "2027-01-01T20:40:00Z",
-   "lat": 44.69476,
-   "lon": 10.08696,
-   "da": "Fornovo"
   },
   {
    "id": "419719f226c77782",
@@ -1048,57 +1079,6 @@
    "lon2": 7.3120816,
    "a": "Variney - SS27",
    "indicativo": true
-  },
-  {
-   "id": "453446b9c5280bdd",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
-   "tipo": "lavori",
-   "quando": "2027-01-01T13:08:00Z",
-   "lat2": 44.82158,
-   "lon2": 10.20626,
-   "a": "Parma Ovest",
-   "dirlat": 44.238366,
-   "dirlon": 9.6912326,
-   "dir": "La Spezia"
-  },
-  {
-   "id": "c403f4cc18bb7231",
-   "strada": "SS26 Della Valle D aosta",
-   "testo": "neve tra 4,52 km dopo Incrocio Aosta e 9,846 km prima di Incrocio Piccolo S.Bernardo/Confine Con La Francia",
-   "tipo": "meteo",
-   "quando": "2027-01-01T13:07:00Z",
-   "lat": 45.73952,
-   "lon": 7.38881,
-   "da": "Aosta"
-  },
-  {
-   "id": "d970eab40e922cbb",
-   "strada": "SS24 Del Monginevro",
-   "testo": "neve tra 2,882 km dopo Incrocio Chiomonte e Incrocio Colle Di Monginevro/Confine Con La Francia",
-   "tipo": "meteo",
-   "quando": "2027-01-01T12:57:00Z",
-   "lat": 45.119542,
-   "lon": 6.985306,
-   "da": "Chiomonte",
-   "indicativo": true
-  },
-  {
-   "id": "43161c3507bfc470",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 8,25 km prima di Svincolo Millesimo e 7,6 km dopo Svincolo Ceva in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2027-01-01T12:49:00Z",
-   "lat": 44.3651,
-   "lon": 8.19741,
-   "da": "Millesimo",
-   "lat2": 44.37298,
-   "lon2": 8.04001,
-   "a": "Ceva",
-   "km": 15.1,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "aspi557381",
