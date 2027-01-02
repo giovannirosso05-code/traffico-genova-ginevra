@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T00:16+00:00",
+ "aggiornato": "2027-01-02T00:31+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,99 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "0a7a4a5e0dc2afe7",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicoli lenti dalle 01:26 del 2 gennaio 2027 tra Svincolo Bologna San Lazzaro e Svincolo Castel S.Pietro in direzione Ancona",
+   "tipo": "altro",
+   "quando": "2027-01-02T00:30:00Z",
+   "lat": 44.48067,
+   "lon": 11.43326,
+   "da": "Bologna San Lazzaro",
+   "lat2": 43.3197151,
+   "lon2": 13.1301735,
+   "a": "Castel S.Pietro",
+   "indicativo": true,
+   "km": 225.0,
+   "dirlat": 43.4801189,
+   "dirlon": 13.2187279,
+   "dir": "Ancona"
+  },
+  {
+   "id": "1e66a078e6b5a941",
+   "strada": "A24 Roma-Teramo",
+   "testo": "pioggia dalle 01:24 del 2 gennaio 2027 tra Allacciamento G.R.A. e Barriera Di Roma Est",
+   "tipo": "meteo",
+   "quando": "2027-01-02T00:26:00Z",
+   "lat": 41.8577092,
+   "lon": 12.3767694,
+   "da": "G.R.A",
+   "lat2": 41.92567,
+   "lon2": 12.70465,
+   "a": "Roma Est",
+   "indicativo": true,
+   "km": 33.8
+  },
+  {
+   "id": "9898ce13f33ed912",
+   "strada": "SS87 Sannitica",
+   "testo": "mezzi spargisale in azione tra 9,2 km dopo Incrocio Staz. Di Ripabottoni - SS212 Della V.Fortore e Incrocio Termoli - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2027-01-02T00:25:00Z"
+  },
+  {
+   "id": "b377b5cb193442d9",
+   "strada": "SS81 Piceno Aprutina",
+   "testo": "lavori di manutenzione a Incrocio Casoli - SS84 Frentana",
+   "tipo": "lavori",
+   "quando": "2027-01-02T00:23:00Z"
+  },
+  {
+   "id": "b3d5c881339e5bc1",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "veicolo fermo o in avaria dalle 01:13 del 2 gennaio 2027 tra Allacciamento A13 Bologna-Padova e Allacciamento Ramo Casalecchio in direzione autostrada Milano-Napoli",
+   "tipo": "altro",
+   "quando": "2027-01-02T00:20:00Z",
+   "lat2": 44.5106595,
+   "lon2": 11.2761027,
+   "a": "Ramo Casalecchio",
+   "indicativo": true,
+   "dirlat": 40.8358846,
+   "dirlon": 14.2487679,
+   "dir": "Napoli"
+  },
+  {
+   "id": "5eba9ea4e2776ca8",
+   "strada": "A14 Pescara-Bari",
+   "testo": "vento forte dalle 01:17 del 2 gennaio 2027 tra Svincolo Termoli-Molise e Svincolo Foggia",
+   "tipo": "meteo",
+   "quando": "2027-01-02T00:19:00Z",
+   "lat": 41.9983273,
+   "lon": 14.9939366,
+   "da": "Termoli-Molise",
+   "lat2": 41.5033,
+   "lon2": 15.56694,
+   "a": "Foggia",
+   "indicativo": true,
+   "km": 87.3
+  },
+  {
+   "id": "6d887e60fdcd18c4",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa lavori dalle 01:15 alle 02:00 del 2 gennaio 2027 tra Svincolo Fermo-Porto S.Giorgio e Svincolo Pedaso in direzione Pescara",
+   "tipo": "lavori",
+   "quando": "2027-01-02T00:17:00Z",
+   "lat": 43.1576009,
+   "lon": 13.8014971,
+   "da": "Fermo-Porto S.Giorgio",
+   "lat2": 43.0948,
+   "lon2": 13.83754,
+   "a": "Pedaso",
+   "km": 9.1,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
   {
    "id": "c237721879f10ebd",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
@@ -18,20 +111,6 @@
    "lon2": 14.1253519,
    "a": "Rionero Sannitico - SS652",
    "indicativo": true
-  },
-  {
-   "id": "b3d5c881339e5bc1",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "veicolo fermo o in avaria dalle 01:13 del 2 gennaio 2027 tra Allacciamento A13 Bologna-Padova e Allacciamento Ramo Casalecchio in direzione autostrada Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2027-01-02T00:15:00Z",
-   "lat2": 44.5106595,
-   "lon2": 11.2761027,
-   "a": "Ramo Casalecchio",
-   "indicativo": true,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "51382e2b0e6994e2",
@@ -111,23 +190,6 @@
    "lon2": 6.82121,
    "a": "Circonvallazione Oulx",
    "km": 4.9
-  },
-  {
-   "id": "ca0d79f3c464ea02",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "personale su strada causa lavori dalle 00:51 alle 01:35 del 2 gennaio 2027 tra Svincolo Porto Sant Elpidio e Svincolo Fermo-Porto S.Giorgio in direzione Pescara",
-   "tipo": "lavori",
-   "quando": "2027-01-01T23:52:00Z",
-   "lat": 43.23204,
-   "lon": 13.76063,
-   "da": "Porto Sant Elpidio",
-   "lat2": 43.1576009,
-   "lon2": 13.8014971,
-   "a": "Fermo-Porto S.Giorgio",
-   "km": 10.7,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "0a2a177ff2a58bbe",
@@ -452,21 +514,6 @@
    "lon": 11.0007563,
    "da": "Pavana Pistoiese",
    "indicativo": true
-  },
-  {
-   "id": "f0879f5bcce514ee",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "mezzi spargisale in azione dalle 23:00 del 1 gennaio 2027 tra Svincolo Vittorio Veneto Nord e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
-   "tipo": "altro",
-   "quando": "2027-01-01T22:01:00Z",
-   "lat": 46.01662,
-   "lon": 12.28511,
-   "da": "Vittorio Veneto Nord",
-   "lat2": 46.1987776,
-   "lon2": 12.2865915,
-   "a": "Pian Di Vedoia-SS51 Di Alemagna",
-   "indicativo": true,
-   "km": 24.3
   },
   {
    "id": "30c28c16368f79e6",
@@ -1063,54 +1110,6 @@
    "lat": 45.73952,
    "lon": 7.38881,
    "da": "Aosta"
-  },
-  {
-   "id": "d970eab40e922cbb",
-   "strada": "SS24 Del Monginevro",
-   "testo": "neve tra 2,882 km dopo Incrocio Chiomonte e Incrocio Colle Di Monginevro/Confine Con La Francia",
-   "tipo": "meteo",
-   "quando": "2027-01-01T12:57:00Z",
-   "lat": 45.119542,
-   "lon": 6.985306,
-   "da": "Chiomonte",
-   "indicativo": true
-  },
-  {
-   "id": "43161c3507bfc470",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 8,25 km prima di Svincolo Millesimo e 7,6 km dopo Svincolo Ceva in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2027-01-01T12:49:00Z",
-   "lat": 44.3651,
-   "lon": 8.19741,
-   "da": "Millesimo",
-   "lat2": 44.37298,
-   "lon2": 8.04001,
-   "a": "Ceva",
-   "km": 15.1,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
-  },
-  {
-   "id": "bf7d292cb73100c2",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 10,7 km dopo Svincolo Altare e 1,944 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
-   "tipo": "lavori",
-   "quando": "2027-01-01T12:32:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
-   "id": "7fe1c13c0063fccd",
-   "strada": "SS26dir Diramazione Della Valle D aosta",
-   "testo": "neve tra Incrocio Pre St Didier - SS26 Della Valle D aosta e 894 m prima di Incrocio La Strada Del Traforo Del Monte Bianco",
-   "tipo": "meteo",
-   "quando": "2027-01-01T11:53:00Z"
   },
   {
    "id": "aspi557381",
