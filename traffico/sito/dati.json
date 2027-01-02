@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T03:17+00:00",
+ "aggiornato": "2027-01-02T03:32+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,88 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "26661088ac184387",
+   "strada": "A14 Bologna-Ancona",
+   "testo": "incidente dalle 04:30 del 2 gennaio 2027 tra Svincolo Cattolica e Svincolo Riccione in direzione Bologna",
+   "tipo": "incidente",
+   "quando": "2027-01-02T03:31:00Z",
+   "lat": 43.95238,
+   "lon": 12.72535,
+   "da": "Cattolica",
+   "lat2": 43.98734,
+   "lon2": 12.6355,
+   "a": "Riccione",
+   "km": 9.8,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
+  {
+   "id": "62c2690d403e278f",
+   "strada": "A1 Firenze-Roma",
+   "testo": "incidente dalle 04:30 del 2 gennaio 2027 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
+   "tipo": "incidente",
+   "quando": "2027-01-02T03:31:00Z",
+   "lat": 42.87944,
+   "lon": 12.01636,
+   "da": "Fabro",
+   "lat2": 42.71551,
+   "lon2": 12.14887,
+   "a": "Orvieto",
+   "km": 25.4,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "6e0193e254ca0c5c",
+   "strada": "A26 Genova-Gravellona Toce",
+   "testo": "mezzi spargisale in azione dalle 00:22 del 2 gennaio 2027 tra Allacciamento Diram. Predosa-Bettole e Svincolo SS33 Del Sempione",
+   "tipo": "altro",
+   "quando": "2027-01-02T03:26:00Z",
+   "lat": 44.7632379,
+   "lon": 8.647828,
+   "da": "Predosa-Bettole"
+  },
+  {
+   "id": "14b5587a3b54c002",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "pioggia tra Svincolo Verres e Svincolo Chatillon-Saint Vincent",
+   "tipo": "meteo",
+   "quando": "2027-01-02T03:22:00Z",
+   "lat": 45.66566,
+   "lon": 7.68527,
+   "da": "Verres",
+   "lat2": 45.74757,
+   "lon2": 7.62028,
+   "a": "Chatillon-Saint Vincent",
+   "km": 12.5
+  },
+  {
+   "id": "a79fddb3bce48b16",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "neve tra Svincolo Chatillon-Saint Vincent e Svincolo Aosta Est-Autoporto",
+   "tipo": "meteo",
+   "quando": "2027-01-02T03:22:00Z",
+   "lat": 45.74757,
+   "lon": 7.62028,
+   "da": "Chatillon-Saint Vincent"
+  },
+  {
+   "id": "3b7b38734dbcbdda",
+   "strada": "SS7QuaDir Lago Patria - SS7 Quater Via Domiziana-Ischitella Lido",
+   "testo": "incidente a Incrocio SS7Quater - Domitiana in direzione Lago Patria",
+   "tipo": "incidente",
+   "quando": "2027-01-02T03:19:00Z",
+   "lat": 40.8769629,
+   "lon": 14.0918666,
+   "da": "SS7Quater - Domitiana",
+   "indicativo": true,
+   "dirlat": 40.9259155,
+   "dirlon": 14.037214,
+   "dir": "Lago Patria"
+  },
   {
    "id": "2fab2bf83fca440a",
    "strada": "SS36 Del Lago Di Como E Dello Spluga",
@@ -56,16 +138,6 @@
    "dirlat": 43.4714722,
    "dirlon": 10.6797912,
    "dir": "Pisa"
-  },
-  {
-   "id": "dc0588236f20609e",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "nevischio tra Svincolo Chatillon-Saint Vincent e Svincolo Aosta Est-Autoporto",
-   "tipo": "altro",
-   "quando": "2027-01-02T02:47:00Z",
-   "lat": 45.74757,
-   "lon": 7.62028,
-   "da": "Chatillon-Saint Vincent"
   },
   {
    "id": "a38f5d714a960b74",
@@ -155,13 +227,6 @@
    "da": "Courmayeur Sud"
   },
   {
-   "id": "e21c644dae093020",
-   "strada": "SS42 Del Tonale E Della Mendola",
-   "testo": "traffico rallentato causa perdita di liquido sull asfalto a Incrocio Borgo Terzo",
-   "tipo": "code",
-   "quando": "2027-01-02T02:03:00Z"
-  },
-  {
    "id": "9e6cc1ece547abf9",
    "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
    "testo": "neve dalle 03:32 del 2 gennaio 2027 tra Svincolo Piazzale Lato Francese e Svincolo RN205 / Tunnel M.Bianco",
@@ -174,20 +239,6 @@
    "testo": "neve dalle 03:32 del 2 gennaio 2027 tra Svincolo Piazzale Lato Italiano e Svincolo La Palud - SS26 Diramazione Della V. D aosta",
    "tipo": "meteo",
    "quando": "2027-01-02T01:36:00Z"
-  },
-  {
-   "id": "bd945c3a8413a5ab",
-   "strada": "SS7QuaDir Lago Patria - SS7 Quater Via Domiziana-Ischitella Lido",
-   "testo": "traffico rallentato causa incidente a Incrocio SS7Quater - Domitiana in direzione Lago Patria",
-   "tipo": "incidente",
-   "quando": "2027-01-02T01:27:00Z",
-   "lat": 40.8769629,
-   "lon": 14.0918666,
-   "da": "SS7Quater - Domitiana",
-   "indicativo": true,
-   "dirlat": 40.9259155,
-   "dirlon": 14.037214,
-   "dir": "Lago Patria"
   },
   {
    "id": "334729ea05cea347",
@@ -397,13 +448,6 @@
    "quando": "2027-01-01T23:25:00Z"
   },
   {
-   "id": "f9a58791d7fd21e3",
-   "strada": "A26 Diramazione Predosa-Bettole",
-   "testo": "mezzi spargisale in azione dalle 00:23 del 2 gennaio 2027 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
-   "tipo": "altro",
-   "quando": "2027-01-01T23:24:00Z"
-  },
-  {
    "id": "874a031043825451",
    "strada": "A8 Diramazione Per Gallarate-Gattico",
    "testo": "mezzi spargisale in azione dalle 00:23 del 2 gennaio 2027 tra Svincolo Sesto Calende-Vergiate e Allacciamento A26 Ge Voltri-Gravellona T.",
@@ -414,9 +458,9 @@
    "da": "Sesto Calende-Vergiate"
   },
   {
-   "id": "e5a452167d02b49d",
-   "strada": "A26 Genova-Gravellona Toce",
-   "testo": "mezzi spargisale in azione dalle 00:22 del 2 gennaio 2027 tra Allacciamento A10 Genova-Ventimiglia e Svincolo SS33 Del Sempione",
+   "id": "f9a58791d7fd21e3",
+   "strada": "A26 Diramazione Predosa-Bettole",
+   "testo": "mezzi spargisale in azione dalle 00:23 del 2 gennaio 2027 tra Allacciamento A26 Ge Voltri-Gravellona T. e Allacciamento A7 Milano-Genova",
    "tipo": "altro",
    "quando": "2027-01-01T23:24:00Z"
   },
@@ -1068,26 +1112,6 @@
    "dirlat": 45.0677551,
    "dirlon": 7.6824892,
    "dir": "Torino"
-  },
-  {
-   "id": "bf7d292cb73100c2",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 10,7 km dopo Svincolo Altare e 1,944 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia in direzione Savona",
-   "tipo": "lavori",
-   "quando": "2027-01-01T12:32:00Z",
-   "lat": 44.34516,
-   "lon": 8.32298,
-   "da": "Altare",
-   "dirlat": 44.2334238,
-   "dirlon": 8.2525727,
-   "dir": "Savona"
-  },
-  {
-   "id": "7fe1c13c0063fccd",
-   "strada": "SS26dir Diramazione Della Valle D aosta",
-   "testo": "neve tra Incrocio Pre St Didier - SS26 Della Valle D aosta e 894 m prima di Incrocio La Strada Del Traforo Del Monte Bianco",
-   "tipo": "meteo",
-   "quando": "2027-01-01T11:53:00Z"
   },
   {
    "id": "aspi557381",
