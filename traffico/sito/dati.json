@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T02:31+00:00",
+ "aggiornato": "2027-01-02T02:46+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,6 +9,70 @@
  },
  "eventi": [
   {
+   "id": "1f10a2edbfeb751d",
+   "strada": "A4 Milano-Brescia",
+   "testo": "veicolo fermo o in avaria dalle 03:38 del 2 gennaio 2027 a Svincolo Cormano in direzione da Torino",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:42:00Z",
+   "lat": 45.5381,
+   "lon": 9.16661,
+   "da": "Cormano",
+   "dirlat": 40.7321072,
+   "dirlon": 17.5757144,
+   "dir": "da Torino"
+  },
+  {
+   "id": "3a1dc5907aa1135e",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "perdita di carico dalle 03:30 del 2 gennaio 2027 tra Svincolo Teramo-Giulianova-Mosciano e Svincolo Roseto Degli Abruzzi in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:41:00Z",
+   "lat": 42.71665,
+   "lon": 13.91362,
+   "da": "Teramo-Giulianova-Mosciano",
+   "lat2": 42.64946,
+   "lon2": 13.97101,
+   "a": "Roseto Degli Abruzzi",
+   "km": 10.6,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "84cfd895b254d281",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "personale su strada causa rimozione ostacolo dalle 03:39 del 2 gennaio 2027 tra Svincolo Ancona Sud e Svincolo Loreto-Porto Recanati in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:41:00Z",
+   "lat": 43.52657,
+   "lon": 13.51987,
+   "da": "Ancona Sud",
+   "lat2": 43.43227,
+   "lon2": 13.64533,
+   "a": "Loreto-Porto Recanati",
+   "km": 17.5,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "ddfa3227de221470",
+   "strada": "A11 Firenze-Pisa",
+   "testo": "perdita di carico dalle 03:37 del 2 gennaio 2027 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:40:00Z",
+   "lat": 43.87863,
+   "lon": 11.03288,
+   "da": "Prato Ovest",
+   "lat2": 43.91443,
+   "lon2": 10.91479,
+   "a": "Pistoia",
+   "km": 12.3,
+   "dirlat": 43.4714722,
+   "dirlon": 10.6797912,
+   "dir": "Pisa"
+  },
+  {
    "id": "2e6a950579c36adb",
    "strada": "A5 Torino-Courmayeur",
    "testo": "nevischio tra Svincolo Nus e Svincolo Aosta Est-Autoporto",
@@ -17,23 +81,6 @@
    "lat": 45.74156,
    "lon": 7.47786,
    "da": "Nus"
-  },
-  {
-   "id": "3d9a840e53c4fdf9",
-   "strada": "A14 Ancona-Pescara",
-   "testo": "perdita di carico dalle 03:30 del 2 gennaio 2027 tra Svincolo Val Vibrata e Svincolo Teramo-Giulianova-Mosciano in direzione Pescara",
-   "tipo": "altro",
-   "quando": "2027-01-02T02:30:00Z",
-   "lat": 42.84195,
-   "lon": 13.90283,
-   "da": "Val Vibrata",
-   "lat2": 42.71665,
-   "lon2": 13.91362,
-   "a": "Teramo-Giulianova-Mosciano",
-   "km": 16.8,
-   "dirlat": 42.3097631,
-   "dirlon": 13.9579989,
-   "dir": "Pescara"
   },
   {
    "id": "a38f5d714a960b74",
@@ -145,23 +192,6 @@
    "dirlat": 42.3097631,
    "dirlon": 13.9579989,
    "dir": "Pescara"
-  },
-  {
-   "id": "309bd6dbb793dd3f",
-   "strada": "A1 Roma-Napoli",
-   "testo": "veicolo fermo o in avaria dalle 02:47 del 2 gennaio 2027 tra Svincolo Capua e Svincolo Santa Maria Capua Vetere in direzione Napoli",
-   "tipo": "altro",
-   "quando": "2027-01-02T01:52:00Z",
-   "lat": 41.16377,
-   "lon": 14.17859,
-   "da": "Capua",
-   "lat2": 41.1059,
-   "lon2": 14.25332,
-   "a": "Santa Maria Capua Vetere",
-   "km": 10.8,
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
   },
   {
    "id": "27454fed986d1a2c",
@@ -788,17 +818,6 @@
    "quando": "2027-01-01T19:50:00Z"
   },
   {
-   "id": "926655f56845b10f",
-   "strada": "A27 Mestre-Belluno",
-   "testo": "pioggia dalle 20:38 del 1 gennaio 2027 tra Allacciamento A57 Torino-Trieste/Raccordo Per Tessera e Svincolo Pian Di Vedoia-SS51 Di Alemagna",
-   "tipo": "meteo",
-   "quando": "2027-01-01T19:39:00Z",
-   "lat2": 46.1987776,
-   "lon2": 12.2865915,
-   "a": "Pian Di Vedoia-SS51 Di Alemagna",
-   "indicativo": true
-  },
-  {
    "id": "e671266c30e081c8",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "pioggia dalle 20:37 del 1 gennaio 2027 tra Svincolo Udine Sud-Tangenziale e Svincolo Pontebba",
@@ -871,16 +890,6 @@
    "lon": 7.2342717,
    "da": "Cerisey - SS27",
    "indicativo": true
-  },
-  {
-   "id": "b0a3d3ad7e884a2a",
-   "strada": "SS33 Del Sempione",
-   "testo": "mezzi spargisale in azione tra 642 m dopo Incrocio Domodossola e Incrocio Sempione/Svizzera",
-   "tipo": "altro",
-   "quando": "2027-01-01T18:41:00Z",
-   "lat": 46.08863,
-   "lon": 8.28758,
-   "da": "Domodossola"
   },
   {
    "id": "771f0dd7f04e579b",
