@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T03:32+00:00",
+ "aggiornato": "2027-01-02T03:46+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -9,11 +9,43 @@
  },
  "eventi": [
   {
+   "id": "66a09ef924395737",
+   "strada": "A30 Caserta-Salerno",
+   "testo": "pioggia dalle 04:39 del 2 gennaio 2027 tra Svincolo Castel S. Giorgio e Allacciamento Salerno - Raccordo Salerno-Avellino",
+   "tipo": "meteo",
+   "quando": "2027-01-02T03:44:00Z",
+   "lat": 40.7844003,
+   "lon": 14.6993869,
+   "da": "Castel S. Giorgio",
+   "lat2": 40.7810263,
+   "lon2": 14.7818498,
+   "a": "Salerno - Raccordo Salerno-Avellino",
+   "indicativo": true,
+   "km": 8.3
+  },
+  {
+   "id": "99c03b1c04ed0fda",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "neve dalle 03:07 del 2 gennaio 2027 tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR",
+   "tipo": "meteo",
+   "quando": "2027-01-02T03:44:00Z"
+  },
+  {
+   "id": "6e91f572c597c4e4",
+   "strada": "A16 Napoli-Canosa",
+   "testo": "pioggia dalle 04:39 del 2 gennaio 2027 tra Svincolo Baiano e Svincolo Benevento - Raccordo Di Benevento",
+   "tipo": "meteo",
+   "quando": "2027-01-02T03:40:00Z",
+   "lat": 40.94132,
+   "lon": 14.6156,
+   "da": "Baiano"
+  },
+  {
    "id": "26661088ac184387",
    "strada": "A14 Bologna-Ancona",
    "testo": "incidente dalle 04:30 del 2 gennaio 2027 tra Svincolo Cattolica e Svincolo Riccione in direzione Bologna",
    "tipo": "incidente",
-   "quando": "2027-01-02T03:31:00Z",
+   "quando": "2027-01-02T03:39:00Z",
    "lat": 43.95238,
    "lon": 12.72535,
    "da": "Cattolica",
@@ -24,6 +56,26 @@
    "dirlat": 44.4938203,
    "dirlon": 11.3426327,
    "dir": "Bologna"
+  },
+  {
+   "id": "af77ce1011817de2",
+   "strada": "A21 Torino-Brescia",
+   "testo": "pedoni a Svincolo Voghera in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2027-01-02T03:36:00Z",
+   "lat": 45.00098,
+   "lon": 8.97321,
+   "da": "Voghera",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "b64d59ae471210a6",
+   "strada": "SS27 Del Gran San Bernardo",
+   "testo": "neve a Incrocio Cerisey - Traforo Gran S.Bernardo",
+   "tipo": "meteo",
+   "quando": "2027-01-02T03:35:00Z"
   },
   {
    "id": "62c2690d403e278f",
@@ -205,26 +257,6 @@
    "lon2": 14.08971,
    "a": "Caianello",
    "km": 49.0
-  },
-  {
-   "id": "8536278b079c4e60",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "nevischio dalle 13:26 del 1 gennaio 2027 tra Svincolo Aosta Ovest-Aymavilles e Svincolo Entrata Courmayeur Sud",
-   "tipo": "altro",
-   "quando": "2027-01-02T02:09:00Z",
-   "lat2": 45.77933,
-   "lon2": 6.97314,
-   "a": "Courmayeur Sud"
-  },
-  {
-   "id": "8d557b3bd2ccc564",
-   "strada": "A5 Torino-Courmayeur",
-   "testo": "neve dalle 03:07 del 2 gennaio 2027 tra Svincolo Entrata Courmayeur Sud e Svincolo A05-SS26DIR",
-   "tipo": "meteo",
-   "quando": "2027-01-02T02:09:00Z",
-   "lat": 45.77933,
-   "lon": 6.97314,
-   "da": "Courmayeur Sud"
   },
   {
    "id": "9e6cc1ece547abf9",
@@ -465,21 +497,6 @@
    "quando": "2027-01-01T23:24:00Z"
   },
   {
-   "id": "1d89d54ab1242110",
-   "strada": "A7 Milano-Genova",
-   "testo": "mezzi spargisale in azione dalle 00:22 del 2 gennaio 2027 tra Svincolo Serravalle Scrivia e Svincolo Ronco Scrivia",
-   "tipo": "altro",
-   "quando": "2027-01-01T23:23:00Z",
-   "lat": 44.7255798,
-   "lon": 8.8547001,
-   "da": "Serravalle Scrivia",
-   "lat2": 44.60227,
-   "lon2": 8.95115,
-   "a": "Ronco Scrivia",
-   "indicativo": true,
-   "km": 18.8
-  },
-  {
    "id": "382a3abba441880c",
    "strada": "SS17 Dell appennino Abruzzese E Appulo-Sannitico",
    "testo": "mezzi spargisale in azione tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana",
@@ -520,20 +537,6 @@
    "lon": 10.4550721,
    "da": "Limone",
    "indicativo": true
-  },
-  {
-   "id": "3433daf451bb8384",
-   "strada": "A14 Bologna-Ancona",
-   "testo": "vento forte dalle 20:49 del 1 gennaio 2027 tra Svincolo Cesena e Svincolo Pesaro-Urbino",
-   "tipo": "meteo",
-   "quando": "2027-01-01T22:53:00Z",
-   "lat": 44.16788,
-   "lon": 12.2888,
-   "da": "Cesena",
-   "lat2": 43.89912,
-   "lon2": 12.84169,
-   "a": "Pesaro-Urbino",
-   "km": 64.0
   },
   {
    "id": "643412acfda3c6a8",
@@ -1095,23 +1098,6 @@
    "lon": 6.985306,
    "da": "Chiomonte",
    "indicativo": true
-  },
-  {
-   "id": "43161c3507bfc470",
-   "strada": "A6 Torino-Savona",
-   "testo": "lavori tra 8,25 km prima di Svincolo Millesimo e 7,6 km dopo Svincolo Ceva in direzione Torino",
-   "tipo": "lavori",
-   "quando": "2027-01-01T12:49:00Z",
-   "lat": 44.3651,
-   "lon": 8.19741,
-   "da": "Millesimo",
-   "lat2": 44.37298,
-   "lon2": 8.04001,
-   "a": "Ceva",
-   "km": 15.1,
-   "dirlat": 45.0677551,
-   "dirlon": 7.6824892,
-   "dir": "Torino"
   },
   {
    "id": "aspi557381",
