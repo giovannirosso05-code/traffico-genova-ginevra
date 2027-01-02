@@ -1,13 +1,173 @@
 {
- "aggiornato": "2027-01-02T19:02+00:00",
+ "aggiornato": "2027-01-02T19:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (235 cantieri)",
+  "Autostrade (cantieri)": "ok (236 cantieri)",
   "Francia": "ok (325 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "e182f31b21972432",
+   "strada": "A55 Tangenziale Nord Di Torino",
+   "testo": "incidente causa imprecisate a Allacciamento Interconnessione Tangenziale Sud in direzione Allacciamento A32 Torino-Bardonecchia",
+   "tipo": "incidente",
+   "quando": "2027-01-02T19:17:00Z"
+  },
+  {
+   "id": "a138cf92a341515e",
+   "strada": "A4 Torino-Milano",
+   "testo": "materiali dispersi a Svincolo Marcallo inizio Mesero in direzione Milano",
+   "tipo": "altro",
+   "quando": "2027-01-02T19:13:00Z"
+  },
+  {
+   "id": "a6e1d90471239434",
+   "strada": "SS42 Del Tonale E Della Mendola",
+   "testo": "traffico rallentato causa incidente a Incrocio Endine Gaiano",
+   "tipo": "incidente",
+   "quando": "2027-01-02T19:13:00Z"
+  },
+  {
+   "id": "a9590076dd678cf6",
+   "strada": "A1 Firenze-Roma",
+   "testo": "veicolo fermo o in avaria dalle 19:50 del 2 gennaio 2027 tra Svincolo Valdichiana e Svincolo Chiusi-Chianciano in direzione Roma",
+   "tipo": "chiusura",
+   "quando": "2027-01-02T19:13:00Z",
+   "lat": 43.21152,
+   "lon": 11.8068,
+   "da": "Valdichiana",
+   "lat2": 43.00708,
+   "lon2": 11.91386,
+   "a": "Chiusi-Chianciano",
+   "km": 29.2,
+   "dirlat": 41.8933203,
+   "dirlon": 12.4829321,
+   "dir": "Roma"
+  },
+  {
+   "id": "18494c0adc2fbaf7",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 20:06 del 2 gennaio 2027 tra Svincolo Foggia e Svincolo San Severo in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2027-01-02T19:13:00Z",
+   "lat": 41.5033,
+   "lon": 15.56694,
+   "da": "Foggia",
+   "lat2": 41.69199,
+   "lon2": 15.40778,
+   "a": "San Severo",
+   "km": 29.8,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "773124d8432b13e0",
+   "strada": "A10 Genova-Ventimiglia",
+   "testo": "lavori tra 349 m prima di Svincolo Ventimiglia e 3,603 km dopo Area di servizio Bordighera in direzione Genova",
+   "tipo": "lavori",
+   "quando": "2027-01-02T19:12:00Z",
+   "lat": 43.80098,
+   "lon": 7.59639,
+   "da": "Ventimiglia",
+   "lat2": 43.79937,
+   "lon2": 7.66929,
+   "a": "Bordighera",
+   "km": 7.0,
+   "dirlat": 44.40726,
+   "dirlon": 8.9338624,
+   "dir": "Genova"
+  },
+  {
+   "id": "c769c92930e24f19",
+   "strada": "A55 Diramazione Per Pinerolo",
+   "testo": "veicolo in avaria a Svincolo Piscina in direzione Svincolo S.R. 23",
+   "tipo": "altro",
+   "quando": "2027-01-02T19:11:00Z",
+   "lat": 44.9194418,
+   "lon": 7.4262115,
+   "da": "Piscina",
+   "indicativo": true,
+   "dirlat": 43.0609009,
+   "dirlon": 11.6022184,
+   "dir": "Svincolo S.R. 23"
+  },
+  {
+   "id": "f84591cc062431fc",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "tratto chiuso causa allagamento tra 4,6 km dopo Incrocio Inizio Variante Di Ponte A Moriano e 1,4 km prima di Incrocio Piaggione",
+   "tipo": "chiusura",
+   "quando": "2027-01-02T19:11:00Z"
+  },
+  {
+   "id": "c2fd6bd5d65c8c1f",
+   "strada": "A6 Torino-Savona",
+   "testo": "veicolo in avaria a Svincolo Altare in direzione Savona",
+   "tipo": "altro",
+   "quando": "2027-01-02T19:10:00Z",
+   "lat": 44.34516,
+   "lon": 8.32298,
+   "da": "Altare",
+   "dirlat": 44.2334238,
+   "dirlon": 8.2525727,
+   "dir": "Savona"
+  },
+  {
+   "id": "5f5fcc0206ae9f1d",
+   "strada": "A21 Torino-Brescia",
+   "testo": "GPL esaurito a Area di servizio Crocetta in direzione Brescia",
+   "tipo": "altro",
+   "quando": "2027-01-02T19:10:00Z",
+   "lat": 44.90442,
+   "lon": 8.36686,
+   "da": "Crocetta",
+   "dirlat": 45.7795805,
+   "dirlon": 10.425873,
+   "dir": "Brescia"
+  },
+  {
+   "id": "f6ab196a77f81bf6",
+   "strada": "SS12 Dell abetone E Del Brennero",
+   "testo": "tratto chiuso causa allagamento tra 786 m dopo Incrocio Ponte A Moriano e Incrocio Fine Variante Di Ponte A Moriano",
+   "tipo": "chiusura",
+   "quando": "2027-01-02T19:09:00Z"
+  },
+  {
+   "id": "2f8d6459f7123f90",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "veicolo fermo o in avaria dalle 20:03 del 2 gennaio 2027 tra Svincolo Pontebba e Svincolo Carnia in direzione autostrada Torino-Trieste",
+   "tipo": "altro",
+   "quando": "2027-01-02T19:04:00Z",
+   "lat": 46.50919,
+   "lon": 13.32345,
+   "da": "Pontebba",
+   "lat2": 46.36698,
+   "lon2": 13.08116,
+   "a": "Carnia",
+   "km": 29.3,
+   "dirlat": 45.6496485,
+   "dirlon": 13.7772781,
+   "dir": "Trieste"
+  },
+  {
+   "id": "0766cb855707feab",
+   "strada": "A1 Bologna-Firenze",
+   "testo": "personale su strada dalle 20:02 del 2 gennaio 2027 tra Svincolo Calenzano-Sesto Fiorentino e Svincolo Barberino di Mugello in direzione Bologna",
+   "tipo": "altro",
+   "quando": "2027-01-02T19:03:00Z",
+   "lat": 43.8544,
+   "lon": 11.1753,
+   "da": "Calenzano-Sesto Fiorentino",
+   "lat2": 43.98346,
+   "lon2": 11.21441,
+   "a": "Barberino di Mugello",
+   "km": 17.6,
+   "dirlat": 44.4938203,
+   "dirlon": 11.3426327,
+   "dir": "Bologna"
+  },
   {
    "id": "caab3acefefb8c2b",
    "strada": "A1 Firenze-Roma",
@@ -24,23 +184,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "7b14012da8e8e067",
-   "strada": "A56 Tangenziale Di Napoli",
-   "testo": "veicolo fermo o in avaria dalle 19:58 del 2 gennaio 2027 tra Svincolo Corso Malta e Svincolo Capodimonte in direzione Pozzuoli",
-   "tipo": "altro",
-   "quando": "2027-01-02T19:00:00Z",
-   "lat": 40.87229,
-   "lon": 14.28002,
-   "da": "Corso Malta",
-   "lat2": 40.86684,
-   "lon2": 14.24429,
-   "a": "Capodimonte",
-   "km": 3.7,
-   "dirlat": 40.822643,
-   "dirlon": 14.1219109,
-   "dir": "Pozzuoli"
   },
   {
    "id": "26a36c9dbf7f1c1d",
@@ -102,40 +245,6 @@
    "dirlat": 41.1257843,
    "dirlon": 16.8620293,
    "dir": "Bari"
-  },
-  {
-   "id": "231b15f5d65b87b9",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "personale su strada causa lavori dalle 19:53 alle 20:38 del 2 gennaio 2027 tra Svincolo Udine Sud-Tangenziale e Svincolo Udine Nord in direzione Tarvisio",
-   "tipo": "lavori",
-   "quando": "2027-01-02T18:54:00Z",
-   "lat": 46.01351,
-   "lon": 13.22637,
-   "da": "Udine Sud-Tangenziale",
-   "lat2": 46.11451,
-   "lon2": 13.20508,
-   "a": "Udine Nord",
-   "km": 13.6,
-   "dirlat": 46.5052624,
-   "dirlon": 13.5783734,
-   "dir": "Tarvisio"
-  },
-  {
-   "id": "a9590076dd678cf6",
-   "strada": "A1 Firenze-Roma",
-   "testo": "veicolo fermo o in avaria dalle 19:50 del 2 gennaio 2027 tra Svincolo Valdichiana e Svincolo Chiusi-Chianciano in direzione Roma",
-   "tipo": "chiusura",
-   "quando": "2027-01-02T18:53:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.00708,
-   "lon2": 11.91386,
-   "a": "Chiusi-Chianciano",
-   "km": 29.2,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
   },
   {
    "id": "80fc398c7a4f5d36",
@@ -435,42 +544,6 @@
    "dir": "Canosa"
   },
   {
-   "id": "59f6f9087bec6967",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "materiali dispersi a Svincolo Andora in direzione In Uscita",
-   "tipo": "altro",
-   "quando": "2027-01-02T18:22:00Z",
-   "lat": 43.97532,
-   "lon": 8.14103,
-   "da": "Andora",
-   "dirlat": 40.8804425,
-   "dirlon": 14.0917508,
-   "dir": "In Uscita"
-  },
-  {
-   "id": "c96e709eeddfd437",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "veicolo in avaria a Svincolo Imperia Ovest in direzione Genova",
-   "tipo": "altro",
-   "quando": "2027-01-02T18:22:00Z",
-   "lat": 43.87841,
-   "lon": 7.99771,
-   "da": "Imperia Ovest",
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
-   "id": "428d81a7a05e4491",
-   "strada": "A32 Torino-Bardonecchia",
-   "testo": "vento forte tra Svincolo Susa Ovest-Venaus e Svincolo Circonvallazione Oulx",
-   "tipo": "meteo",
-   "quando": "2027-01-02T18:21:00Z",
-   "lat2": 45.04006,
-   "lon2": 6.82121,
-   "a": "Circonvallazione Oulx"
-  },
-  {
    "id": "3e4ba80aeb7c39d1",
    "strada": "A50 Tangenziale Ovest Di Milano",
    "testo": "veicolo in avaria tra Svincolo Uscita 7bis: Quinto De Stampi e Svincolo SS.412 Della Val Tidone: Pavia-Opera in direzione Allacciamento A1 Milano-Napoli",
@@ -483,13 +556,6 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
-  },
-  {
-   "id": "091afab6062f813f",
-   "strada": "A12 Raccordo SGC FiPiLi",
-   "testo": "pedoni dalle 19:19 del 2 gennaio 2027 tra Incrocio FiPiLi e Rotatoria Livorno Stagno",
-   "tipo": "altro",
-   "quando": "2027-01-02T18:20:00Z"
   },
   {
    "id": "94ebc2b6dd68a342",
@@ -561,23 +627,6 @@
    "dir": "Roma"
   },
   {
-   "id": "adc2c6a37fc6d73f",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "code a tratti per 1 km tra 6,17 km prima di Svincolo Deiva Marina e 4,469 km dopo Svincolo Sestri Levante in direzione Genova",
-   "tipo": "code",
-   "quando": "2027-01-02T18:12:00Z",
-   "lat": 44.2435,
-   "lon": 9.54622,
-   "da": "Deiva Marina",
-   "lat2": 44.27368,
-   "lon2": 9.42238,
-   "a": "Sestri Levante",
-   "km": 12.5,
-   "dirlat": 44.40726,
-   "dirlon": 8.9338624,
-   "dir": "Genova"
-  },
-  {
    "id": "ae68548d970e8254",
    "strada": "SS63 Del Valico Del Cerreto",
    "testo": "corsia chiusa causa fondo stradale dissestato tra 2,211 km dopo Incrocio Fivizzano e 15,876 km prima di Incrocio Valico Del Cerreto",
@@ -628,23 +677,6 @@
    "dirlat": 43.7697955,
    "dirlon": 11.2556404,
    "dir": "Firenze"
-  },
-  {
-   "id": "996817b786b8452f",
-   "strada": "A10 Genova-Ventimiglia",
-   "testo": "code a tratti per 1 km causa traffico intenso tra 4,703 km dopo Area di servizio Bordighera e 349 m prima di Svincolo Ventimiglia in direzione Ventimiglia",
-   "tipo": "code",
-   "quando": "2027-01-02T18:06:00Z",
-   "lat": 43.79937,
-   "lon": 7.66929,
-   "da": "Bordighera",
-   "lat2": 43.80098,
-   "lon2": 7.59639,
-   "a": "Ventimiglia",
-   "km": 7.0,
-   "dirlat": 43.7917623,
-   "dirlon": 7.6033131,
-   "dir": "Ventimiglia"
   },
   {
    "id": "0e16aa687d8a6fb9",
@@ -745,26 +777,6 @@
    "km": 14.7
   },
   {
-   "id": "e182f31b21972432",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "incidente causa imprecisate a Allacciamento Interconnessione Tangenziale Sud in direzione Allacciamento A32 Torino-Bardonecchia",
-   "tipo": "incidente",
-   "quando": "2027-01-02T17:53:00Z"
-  },
-  {
-   "id": "f398c434e1b7980a",
-   "strada": "A55 Tangenziale Nord Di Torino",
-   "testo": "traffico rallentato con code a tratti tra Svincolo Regina Margherita e Allacciamento Interconnessione Tangenziale Sud in direzione Allacciamento A32 Torino-Bardonecchia",
-   "tipo": "code",
-   "quando": "2027-01-02T17:53:00Z",
-   "lat": 45.10471,
-   "lon": 7.59961,
-   "da": "Regina Margherita",
-   "dirlat": 45.078339,
-   "dirlon": 6.703205,
-   "dir": "Bardonecchia"
-  },
-  {
    "id": "4948a6ac65b5d90a",
    "strada": "A1 Firenze-Roma",
    "testo": "veicolo fermo o in avaria dalle 18:51 del 2 gennaio 2027 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
@@ -804,23 +816,6 @@
    "dirlat": 41.8933203,
    "dirlon": 12.4829321,
    "dir": "Roma"
-  },
-  {
-   "id": "e9c5ded89ca91a3c",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "veicolo fermo o in avaria dalle 18:42 del 2 gennaio 2027 tra Svincolo Carnia e Svincolo Pontebba in direzione Tarvisio",
-   "tipo": "altro",
-   "quando": "2027-01-02T17:45:00Z",
-   "lat": 46.36698,
-   "lon": 13.08116,
-   "da": "Carnia",
-   "lat2": 46.50919,
-   "lon2": 13.32345,
-   "a": "Pontebba",
-   "km": 29.3,
-   "dirlat": 46.5052624,
-   "dirlon": 13.5783734,
-   "dir": "Tarvisio"
   },
   {
    "id": "bf9094e748af9ed3",
@@ -923,23 +918,6 @@
    "a": "Pian Di Vedoia-SS51 Di Alemagna",
    "indicativo": true,
    "km": 24.3
-  },
-  {
-   "id": "bbbe9d735ddc4a90",
-   "strada": "A14 Pescara-Bari",
-   "testo": "personale su strada causa lavori dalle 18:29 alle 19:14 del 2 gennaio 2027 tra Svincolo Vasto Nord-Casalbordino e Svincolo Vasto Sud in direzione Bari",
-   "tipo": "lavori",
-   "quando": "2027-01-02T17:31:00Z",
-   "lat": 42.15779,
-   "lon": 14.64282,
-   "da": "Vasto Nord-Casalbordino",
-   "lat2": 42.05791,
-   "lon2": 14.77133,
-   "a": "Vasto Sud",
-   "km": 18.4,
-   "dirlat": 41.1257843,
-   "dirlon": 16.8620293,
-   "dir": "Bari"
   },
   {
    "id": "8cf4a239ce4f1d75",
@@ -1220,19 +1198,6 @@
    "quando": "2027-01-02T16:43:00Z"
   },
   {
-   "id": "755fa7ef6b7c5032",
-   "strada": "SS372 Telesina",
-   "testo": "veicolo in avaria a Incrocio Gioia Sannitica in direzione Incrocio Casello Caianello A1 Milano-Napoli",
-   "tipo": "altro",
-   "quando": "2027-01-02T16:43:00Z",
-   "lat": 41.25301,
-   "lon": 14.41425,
-   "da": "Gioia Sannitica",
-   "dirlat": 40.8358846,
-   "dirlon": 14.2487679,
-   "dir": "Napoli"
-  },
-  {
    "id": "a500809e3550f573",
    "strada": "SS434 Transpolesana",
    "testo": "incidente a Incrocio Ca Di Ferro E Ca Degli Oppi in direzione Incrocio Tangenziale Sud di Verona - A4",
@@ -1252,6 +1217,13 @@
    "lon2": 12.7721,
    "a": "Campobello Di Mazara",
    "km": 44.1
+  },
+  {
+   "id": "bae8751eb6fedddc",
+   "strada": "A14 Ramo Casalecchio",
+   "testo": "pioggia dalle 17:38 del 2 gennaio 2027 tra Allacciamento A1 Milano-Napoli e Allacciamento A14 Bologna-Taranto",
+   "tipo": "meteo",
+   "quando": "2027-01-02T16:39:00Z"
   },
   {
    "id": "aspi557381",
@@ -5479,6 +5451,27 @@
    "dirlat": 45.930175,
    "dirlon": 8.431222,
    "dir": "Gravellona Toce"
+  },
+  {
+   "id": "aspi15144",
+   "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
+   "testo": "cantiere tra Courmayeur Sud - All. A05-Ss26Dir (dal km 138.5 al km 143.05) in direzione Monte Bianco: corsia unica (regolazione traffico), limite 60 km/h · dal 02/01 23:00 al 03/01 23:00",
+   "tipo": "lavori",
+   "inizio": "2027-01-02T22:00+00:00",
+   "fine": "2027-01-03T22:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 45.7796959601587,
+   "lon": 6.97282556737048,
+   "da": "Courmayeur Sud - All. A05-Ss26Dir",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.813743811872,
+   "lon2": 6.95591361074378,
+   "km": 4.6,
+   "dirlat": 44.2472592,
+   "dirlon": 7.5206967,
+   "dir": "Monte Bianco"
   },
   {
    "id": "aspi464691",
