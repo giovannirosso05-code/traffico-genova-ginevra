@@ -1,34 +1,101 @@
 {
- "aggiornato": "2027-01-02T04:01+00:00",
+ "aggiornato": "2027-01-02T04:17+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
-  "Autostrade (cantieri)": "ok (234 cantieri)",
+  "Autostrade (cantieri)": "ok (235 cantieri)",
   "Francia": "ok (384 eventi)",
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d374a5295d5d82c5",
+   "strada": "SS5 Via Tiburtina Valeria",
+   "testo": "mezzi spargisale in azione tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria",
+   "tipo": "altro",
+   "quando": "2027-01-02T04:15:00Z"
+  },
+  {
+   "id": "4f092a66867553fe",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "personale su strada dalle 05:12 del 2 gennaio 2027 a Svincolo Libero Aosta Ovest in direzione da Torino",
+   "tipo": "altro",
+   "quando": "2027-01-02T04:13:00Z"
+  },
+  {
+   "id": "7bd8d42c31dee4b1",
+   "strada": "A6 Torino-Savona",
+   "testo": "animali morti a Svincolo Ceva in direzione Torino",
+   "tipo": "altro",
+   "quando": "2027-01-02T04:12:00Z",
+   "lat": 44.37298,
+   "lon": 8.04001,
+   "da": "Ceva",
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "02a9c78591a1411d",
+   "strada": "A21 Torino-Brescia",
+   "testo": "animali morti a Svincolo Castel S.Giovanni in direzione Torino",
+   "tipo": "altro",
+   "quando": "2027-01-02T04:10:00Z",
+   "lat": 45.0590671,
+   "lon": 9.4341783,
+   "da": "Castel S.Giovanni",
+   "indicativo": true,
+   "dirlat": 45.0677551,
+   "dirlon": 7.6824892,
+   "dir": "Torino"
+  },
+  {
+   "id": "2856616b3472e6c0",
+   "strada": "A35 BreBeMi",
+   "testo": "nebbia a banchi tra Allacciamento Bariano e Svincolo SP19(BS)",
+   "tipo": "meteo",
+   "quando": "2027-01-02T04:09:00Z",
+   "lat": 45.5085,
+   "lon": 9.68941,
+   "da": "Bariano"
+  },
+  {
+   "id": "54e1afd817007e7e",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "pioggia tra Svincolo Fornovo e Allacciamento A12 Genova-Rosignano",
+   "tipo": "meteo",
+   "quando": "2027-01-02T04:09:00Z",
+   "lat": 44.69476,
+   "lon": 10.08696,
+   "da": "Fornovo"
+  },
+  {
+   "id": "ad05d24e63bc2084",
+   "strada": "SS258 Marecchia",
+   "testo": "presenza di alberi sulla carreggiata a Incrocio Badia Tebalda in direzione Incrocio Rimini - SS16 Adriatica",
+   "tipo": "altro",
+   "quando": "2027-01-02T04:07:00Z"
+  },
+  {
+   "id": "0b1a33555f740504",
+   "strada": "A1 Roma-Napoli",
+   "testo": "pioggia dalle 05:04 del 2 gennaio 2027 tra Allacciamento A1 Nord/Diramazione Capodichino e Allacciamento A3 Napoli-Salerno",
+   "tipo": "meteo",
+   "quando": "2027-01-02T04:05:00Z"
+  },
+  {
+   "id": "c864638377f4e339",
+   "strada": "SS336 Dell aeroporto Della Malpensa",
+   "testo": "mezzi spargisale in azione tra 10,7 km dopo Terminal 2 - Aeroporto Malpensa e Incrocio SS232",
+   "tipo": "altro",
+   "quando": "2027-01-02T04:03:00Z"
+  },
   {
    "id": "70d487820ec370bd",
    "strada": "SS37 Del Maloja",
    "testo": "mezzi spargisale in azione tra Incrocio Chiavenna - SS36 Lago Di Como E Dello Spluga e 12 m prima di Incrocio Castasegna/Confine Con La Svizzera",
    "tipo": "altro",
    "quando": "2027-01-02T04:01:00Z"
-  },
-  {
-   "id": "0c5ea5c224b99eef",
-   "strada": "SS36 Del Lago Di Como E Dello Spluga",
-   "testo": "mezzi spargisale in azione tra 1,301 km dopo Incrocio Prata Camportaccio e 2,69 km prima di Incrocio Campodolcino",
-   "tipo": "altro",
-   "quando": "2027-01-02T04:01:00Z",
-   "lat": 46.2867018,
-   "lon": 9.4263366,
-   "da": "Prata Camportaccio",
-   "lat2": 46.4043271,
-   "lon2": 9.3497395,
-   "a": "Campodolcino",
-   "indicativo": true,
-   "km": 17.2
   },
   {
    "id": "8b76bff14e8e037e",
@@ -123,16 +190,6 @@
    "km": 113.6
   },
   {
-   "id": "7f91a874e7848244",
-   "strada": "A1 Bologna-Firenze",
-   "testo": "perdita di carico causa perdita accidentale dalle 04:50 del 2 gennaio 2027 a Svincolo Barberino di Mugello",
-   "tipo": "altro",
-   "quando": "2027-01-02T03:52:00Z",
-   "lat": 43.98346,
-   "lon": 11.21441,
-   "da": "Barberino di Mugello"
-  },
-  {
    "id": "9ddadf69e6a707de",
    "strada": "SS26 Della Valle D aosta",
    "testo": "neve tra 5,615 km dopo Incrocio Chatillon - Strada Reg. 47 e 9,846 km prima di Incrocio Piccolo S.Bernardo/Confine Con La Francia",
@@ -206,23 +263,6 @@
    "quando": "2027-01-02T03:35:00Z"
   },
   {
-   "id": "62c2690d403e278f",
-   "strada": "A1 Firenze-Roma",
-   "testo": "incidente dalle 04:30 del 2 gennaio 2027 tra Svincolo Fabro e Svincolo Orvieto in direzione Roma",
-   "tipo": "incidente",
-   "quando": "2027-01-02T03:31:00Z",
-   "lat": 42.87944,
-   "lon": 12.01636,
-   "da": "Fabro",
-   "lat2": 42.71551,
-   "lon2": 12.14887,
-   "a": "Orvieto",
-   "km": 25.4,
-   "dirlat": 41.8933203,
-   "dirlon": 12.4829321,
-   "dir": "Roma"
-  },
-  {
    "id": "14b5587a3b54c002",
    "strada": "A5 Torino-Courmayeur",
    "testo": "pioggia tra Svincolo Verres e Svincolo Chatillon-Saint Vincent",
@@ -245,20 +285,6 @@
    "lat": 45.74757,
    "lon": 7.62028,
    "da": "Chatillon-Saint Vincent"
-  },
-  {
-   "id": "3b7b38734dbcbdda",
-   "strada": "SS7QuaDir Lago Patria - SS7 Quater Via Domiziana-Ischitella Lido",
-   "testo": "incidente a Incrocio SS7Quater - Domitiana in direzione Lago Patria",
-   "tipo": "incidente",
-   "quando": "2027-01-02T03:19:00Z",
-   "lat": 40.8769629,
-   "lon": 14.0918666,
-   "da": "SS7Quater - Domitiana",
-   "indicativo": true,
-   "dirlat": 40.9259155,
-   "dirlon": 14.037214,
-   "dir": "Lago Patria"
   },
   {
    "id": "2fab2bf83fca440a",
@@ -293,23 +319,6 @@
    "dir": "Pescara"
   },
   {
-   "id": "ddfa3227de221470",
-   "strada": "A11 Firenze-Pisa",
-   "testo": "perdita di carico dalle 03:37 del 2 gennaio 2027 tra Svincolo Prato Ovest e Svincolo Pistoia in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2027-01-02T02:57:00Z",
-   "lat": 43.87863,
-   "lon": 11.03288,
-   "da": "Prato Ovest",
-   "lat2": 43.91443,
-   "lon2": 10.91479,
-   "a": "Pistoia",
-   "km": 12.3,
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
    "id": "a38f5d714a960b74",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "vento forte dalle 00:13 del 2 gennaio 2027 tra Svincolo Carnia e Svincolo Malborghetto-Valbruna",
@@ -329,16 +338,6 @@
    "testo": "neve tra 1,664 km dopo Incrocio Cima Gogna - SS48 Delle Dolomiti e Incrocio Passo Di Monte Croce Comelico",
    "tipo": "meteo",
    "quando": "2027-01-02T02:15:00Z"
-  },
-  {
-   "id": "562b70ba81fb7020",
-   "strada": "A15 Parma-La Spezia",
-   "testo": "pioggia tra Svincolo Borgotaro e Allacciamento A12 Genova-Rosignano",
-   "tipo": "meteo",
-   "quando": "2027-01-02T02:13:00Z",
-   "lat": 44.57116,
-   "lon": 9.95151,
-   "da": "Borgotaro"
   },
   {
    "id": "429a257beefb3190",
@@ -1076,33 +1075,6 @@
    "testo": "vento forte dalle 16:43 del 1 gennaio 2027 tra Allacciamento A7 Milano-Genova e Allacciamento A10 - A06 al Km 45",
    "tipo": "meteo",
    "quando": "2027-01-01T16:00:00Z"
-  },
-  {
-   "id": "f16ab5a7851fb157",
-   "strada": "SS16 Adriatica",
-   "testo": "traffico rallentato causa fondo stradale dissestato a Incrocio Cesano Di Senigallia in direzione Incrocio Otranto - SS173 Delle Terme Salentine",
-   "tipo": "code",
-   "quando": "2027-01-01T15:59:00Z"
-  },
-  {
-   "id": "eb203db5d5a9d17c",
-   "strada": "A12 Genova-Rosignano",
-   "testo": "vento forte tra Svincolo Deiva Marina e Svincolo Livorno - Raccordo Per Livorno",
-   "tipo": "meteo",
-   "quando": "2027-01-01T15:57:00Z",
-   "lat": 44.2435,
-   "lon": 9.54622,
-   "da": "Deiva Marina"
-  },
-  {
-   "id": "24f09f7a9f00cd82",
-   "strada": "SS1 Via Aurelia",
-   "testo": "vento forte tra Incrocio Termine Abitato Di Sestri Levante e Incrocio Lavagna",
-   "tipo": "meteo",
-   "quando": "2027-01-01T15:50:00Z",
-   "lat2": 44.31637,
-   "lon2": 9.3529,
-   "a": "Lavagna"
   },
   {
    "id": "aspi557381",
@@ -5268,6 +5240,27 @@
    "dirlat": 44.40726,
    "dirlon": 8.9338624,
    "dir": "Genova"
+  },
+  {
+   "id": "aspi15131",
+   "strada": "A5 Torino - Aosta - Monte Bianco (Autostrade)",
+   "testo": "cantiere tra Svincolo Aosta Ovest-Aymavilles - Svincolo Morgex (dal km 127.79 al km 130.8) in direzione Monte Bianco: corsia unica (regolazione traffico), limite 60 km/h · dal 02/01 08:00 al 04/01 08:00",
+   "tipo": "lavori",
+   "inizio": "2027-01-02T07:00+00:00",
+   "fine": "2027-01-04T07:00+00:00",
+   "corsie": "corsia unica",
+   "lat": 45.7388915010281,
+   "lon": 7.0800979018458,
+   "da": "Svincolo Aosta Ovest-Aymavilles - Svincolo Morgex",
+   "paese": "Italia",
+   "fonte": "Autostrade per l'Italia",
+   "url": "https://www.autostrade.it/it/infoviabilita/cantieri-previsti",
+   "lat2": 45.7472778544622,
+   "lon2": 7.05056055823626,
+   "km": 3.0,
+   "dirlat": 44.2472592,
+   "dirlon": 7.5206967,
+   "dir": "Monte Bianco"
   },
   {
    "id": "aspi15135",
