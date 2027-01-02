@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T10:10+00:00",
+ "aggiornato": "2027-01-02T10:12+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,46 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "d257eb957970ccb6",
+   "strada": "SS81 Piceno Aprutina",
+   "testo": "presenza di alberi sulla carreggiata a Incrocio Penne in direzione Incrocio Casoli - SS84 Frentana",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:11:00Z",
+   "lat": 42.9854982,
+   "lon": 13.7985333,
+   "da": "Penne",
+   "indicativo": true,
+   "dirlat": 42.2302372,
+   "dirlon": 14.4007951,
+   "dir": "SS84 Frentana"
+  },
+  {
+   "id": "ced206843e717793",
+   "strada": "A1 Milano-Bologna",
+   "testo": "code a tratti causa traffico intenso dalle 09:42 del 2 gennaio 2027 tra Svincolo Modena Sud e Allacciamento A22 Modena-Brennero in direzione Milano",
+   "tipo": "code",
+   "quando": "2027-01-02T10:11:00Z",
+   "lat": 44.57894,
+   "lon": 10.98035,
+   "da": "Modena Sud",
+   "dirlat": 45.4641943,
+   "dirlon": 9.1896346,
+   "dir": "Milano"
+  },
+  {
+   "id": "84d6379831aa0b5c",
+   "strada": "A14 Pescara-Bari",
+   "testo": "veicolo fermo o in avaria dalle 11:08 del 2 gennaio 2027 tra Allacciamento Bari Nord - Raccordo Per La Tangenziale e Svincolo Bitonto in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2027-01-02T10:11:00Z",
+   "lat2": 41.14145,
+   "lon2": 16.68787,
+   "a": "Bitonto",
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
   {
    "id": "02841aac84d9fc5d",
    "strada": "A32 Torino-Bardonecchia",
@@ -25,23 +65,6 @@
    "dirlat": 45.078339,
    "dirlon": 6.703205,
    "dir": "Bardonecchia"
-  },
-  {
-   "id": "23d53954e057f9f8",
-   "strada": "A1 Firenze-Roma",
-   "testo": "traffico rallentato causa traffico intenso dalle 10:24 del 2 gennaio 2027 tra Svincolo Valdichiana e Svincolo Valdarno in direzione Firenze",
-   "tipo": "code",
-   "quando": "2027-01-02T10:09:00Z",
-   "lat": 43.21152,
-   "lon": 11.8068,
-   "da": "Valdichiana",
-   "lat2": 43.54707,
-   "lon2": 11.55982,
-   "a": "Valdarno",
-   "km": 50.8,
-   "dirlat": 43.7697955,
-   "dirlon": 11.2556404,
-   "dir": "Firenze"
   },
   {
    "id": "05786b07840b2f84",
@@ -139,17 +162,6 @@
    "da": "Settebagni"
   },
   {
-   "id": "1fe6c8f506499559",
-   "strada": "SS63 Del Valico Del Cerreto",
-   "testo": "traffico rallentato causa presenza di alberi sulla carreggiata a Incrocio Valico Del Cerreto",
-   "tipo": "code",
-   "quando": "2027-01-02T10:07:00Z",
-   "lat": 44.3074062,
-   "lon": 10.2247601,
-   "da": "Valico Del Cerreto",
-   "indicativo": true
-  },
-  {
    "id": "94a616d75a633cc8",
    "strada": "A1 Diramazione Roma Nord",
    "testo": "code causa traffico congestionato dalle 11:06 del 2 gennaio 2027 tra Barriera Di Roma Nord e Allacciamento A1 Milano-Napoli in direzione autostrada Milano-Napoli",
@@ -161,6 +173,17 @@
    "dirlat": 40.8358846,
    "dirlon": 14.2487679,
    "dir": "Napoli"
+  },
+  {
+   "id": "e16c1ba5ab3bbd6c",
+   "strada": "SS163 Amalfitana",
+   "testo": "senso unico alternato causa lavori di manutenzione dalle 08:30 del 4 alle 17:00 del 22 gennaio 2027 tra Incrocio Colli Di Fontanelle - SS145 Sorrentina e Incrocio Positano",
+   "tipo": "lavori",
+   "quando": "2027-01-02T10:07:00Z",
+   "lat2": 45.5059371,
+   "lon2": 9.2228967,
+   "a": "Positano",
+   "indicativo": true
   },
   {
    "id": "a200a69a48d7f717",
@@ -834,19 +857,6 @@
    "km": 23.3
   },
   {
-   "id": "ced206843e717793",
-   "strada": "A1 Milano-Bologna",
-   "testo": "code a tratti causa traffico intenso dalle 09:42 del 2 gennaio 2027 tra Svincolo Modena Sud e Allacciamento A22 Modena-Brennero in direzione Milano",
-   "tipo": "code",
-   "quando": "2027-01-02T09:35:00Z",
-   "lat": 44.57894,
-   "lon": 10.98035,
-   "da": "Modena Sud",
-   "dirlat": 45.4641943,
-   "dirlon": 9.1896346,
-   "dir": "Milano"
-  },
-  {
    "id": "cd7e3e4e956bcffc",
    "strada": "Genova Strada Aldo Moro",
    "testo": "detriti dispersi a Strada Aldo Moro in direzione levante",
@@ -1318,13 +1328,6 @@
    "lat": 43.5101034,
    "lon": 13.2659207,
    "da": "Jesi - SS76 Della Val D esino"
-  },
-  {
-   "id": "351333a4a64ce524",
-   "strada": "T1-TRF.Bia Traforo Del Monte Bianco",
-   "testo": "neve dalle 08:35 del 2 gennaio 2027 tra Svincolo Piazzale Lato Francese e Svincolo RN205 / Tunnel M.Bianco",
-   "tipo": "meteo",
-   "quando": "2027-01-02T08:00:00Z"
   },
   {
    "id": "aspi557381",
