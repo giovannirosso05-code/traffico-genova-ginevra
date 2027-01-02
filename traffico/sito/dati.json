@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T02:16+00:00",
+ "aggiornato": "2027-01-02T02:31+00:00",
  "fonte": "CCISS, Autostrade per l'Italia, Bison Futé, opentransportdata.swiss",
  "fonti": {
   "Italia": "ok (100 eventi)",
@@ -8,6 +8,47 @@
   "Svizzera": "errore: HTTPError 403 { \"error\": \"Access to this API has been disallowed\" }"
  },
  "eventi": [
+  {
+   "id": "2e6a950579c36adb",
+   "strada": "A5 Torino-Courmayeur",
+   "testo": "nevischio tra Svincolo Nus e Svincolo Aosta Est-Autoporto",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:31:00Z",
+   "lat": 45.74156,
+   "lon": 7.47786,
+   "da": "Nus"
+  },
+  {
+   "id": "3d9a840e53c4fdf9",
+   "strada": "A14 Ancona-Pescara",
+   "testo": "perdita di carico dalle 03:30 del 2 gennaio 2027 tra Svincolo Val Vibrata e Svincolo Teramo-Giulianova-Mosciano in direzione Pescara",
+   "tipo": "altro",
+   "quando": "2027-01-02T02:30:00Z",
+   "lat": 42.84195,
+   "lon": 13.90283,
+   "da": "Val Vibrata",
+   "lat2": 42.71665,
+   "lon2": 13.91362,
+   "a": "Teramo-Giulianova-Mosciano",
+   "km": 16.8,
+   "dirlat": 42.3097631,
+   "dirlon": 13.9579989,
+   "dir": "Pescara"
+  },
+  {
+   "id": "a38f5d714a960b74",
+   "strada": "A23 Palmanova-Tarvisio",
+   "testo": "vento forte dalle 00:13 del 2 gennaio 2027 tra Svincolo Carnia e Svincolo Malborghetto-Valbruna",
+   "tipo": "meteo",
+   "quando": "2027-01-02T02:29:00Z",
+   "lat": 46.36698,
+   "lon": 13.08116,
+   "da": "Carnia",
+   "lat2": 46.50683,
+   "lon2": 13.48249,
+   "a": "Malborghetto-Valbruna",
+   "km": 41.4
+  },
   {
    "id": "0b1899c818ddd3c5",
    "strada": "SS52 Carnica",
@@ -82,35 +123,11 @@
    "da": "Courmayeur Sud"
   },
   {
-   "id": "2ea89cfd1a784eeb",
-   "strada": "S03 Strada Grande Comunicazione Fi-Pi-Li (diramazione per Pisa)",
-   "testo": "animali sulla strada dalle 03:07 del 2 gennaio 2027 tra Svincolo Gello - Allacciamento Fi-Pi-Li per Livorno e Svincolo Cascina in direzione Pisa",
-   "tipo": "altro",
-   "quando": "2027-01-02T02:08:00Z",
-   "lat2": 43.66684,
-   "lon2": 10.52943,
-   "a": "Cascina",
-   "dirlat": 43.4714722,
-   "dirlon": 10.6797912,
-   "dir": "Pisa"
-  },
-  {
    "id": "e21c644dae093020",
    "strada": "SS42 Del Tonale E Della Mendola",
    "testo": "traffico rallentato causa perdita di liquido sull asfalto a Incrocio Borgo Terzo",
    "tipo": "code",
    "quando": "2027-01-02T02:03:00Z"
-  },
-  {
-   "id": "f43faa32f63af07e",
-   "strada": "SS361 Septempedana",
-   "testo": "presenza di alberi sulla carreggiata a Incrocio Passo Di Treia",
-   "tipo": "altro",
-   "quando": "2027-01-02T02:01:00Z",
-   "lat": 43.2839545,
-   "lon": 13.3287709,
-   "da": "Passo Di Treia",
-   "indicativo": true
   },
   {
    "id": "1170bdc4d46f3dfd",
@@ -459,20 +476,6 @@
    "da": "Maratea"
   },
   {
-   "id": "bca0780ca21cc849",
-   "strada": "A23 Palmanova-Tarvisio",
-   "testo": "vento forte dalle 00:13 del 2 gennaio 2027 tra Svincolo Pontebba e Svincolo Malborghetto-Valbruna",
-   "tipo": "meteo",
-   "quando": "2027-01-01T23:14:00Z",
-   "lat": 46.50919,
-   "lon": 13.32345,
-   "da": "Pontebba",
-   "lat2": 46.50683,
-   "lon2": 13.48249,
-   "a": "Malborghetto-Valbruna",
-   "km": 14.6
-  },
-  {
    "id": "a7d799a3d2ca5bef",
    "strada": "A23 Palmanova-Tarvisio",
    "testo": "nevischio dalle 21:31 del 1 gennaio 2027 tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato",
@@ -692,24 +695,6 @@
    "testo": "neve tra 392 m dopo Incrocio Pelos Di Cadore e 7,751 km prima di Incrocio S.Stefano Di Cadore",
    "tipo": "meteo",
    "quando": "2027-01-01T20:25:00Z"
-  },
-  {
-   "id": "da0199e665d42f15",
-   "strada": "SS39 Del Passo Di Aprica",
-   "testo": "neve tra Incrocio Tresenda - SS38 Dello Stelvio e 85 m prima di Incrocio Passo Dell aprica",
-   "tipo": "meteo",
-   "quando": "2027-01-01T20:17:00Z",
-   "lat2": 46.1543295,
-   "lon2": 10.1541791,
-   "a": "Passo Dell aprica",
-   "indicativo": true
-  },
-  {
-   "id": "65c77707ec8c1870",
-   "strada": "SS33 Del Sempione",
-   "testo": "neve tra 154 m dopo Incrocio Feriolo - SS33 Racc Del Sempione e Incrocio Sempione/Svizzera",
-   "tipo": "meteo",
-   "quando": "2027-01-01T20:11:00Z"
   },
   {
    "id": "652f46d3660d1864",
@@ -1079,6 +1064,29 @@
    "lon2": 7.3120816,
    "a": "Variney - SS27",
    "indicativo": true
+  },
+  {
+   "id": "453446b9c5280bdd",
+   "strada": "A15 Parma-La Spezia",
+   "testo": "lavori tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest in direzione La Spezia",
+   "tipo": "lavori",
+   "quando": "2027-01-01T13:08:00Z",
+   "lat2": 44.82158,
+   "lon2": 10.20626,
+   "a": "Parma Ovest",
+   "dirlat": 44.238366,
+   "dirlon": 9.6912326,
+   "dir": "La Spezia"
+  },
+  {
+   "id": "c403f4cc18bb7231",
+   "strada": "SS26 Della Valle D aosta",
+   "testo": "neve tra 4,52 km dopo Incrocio Aosta e 9,846 km prima di Incrocio Piccolo S.Bernardo/Confine Con La Francia",
+   "tipo": "meteo",
+   "quando": "2027-01-01T13:07:00Z",
+   "lat": 45.73952,
+   "lon": 7.38881,
+   "da": "Aosta"
   },
   {
    "id": "aspi557381",
